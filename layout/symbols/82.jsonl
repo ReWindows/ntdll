@@ -1,11 +1,11 @@
 {"/rva":1205032,"/size":0,"/vaddr":6443655976,"@id":"??_C@_0CE@NJHOKOOH@Loading?5procedure?50x?$CFlx?5by?5ordi@"}
-{"/rva":1258176,"/size":0,"/vaddr":6443709120,"@id":"??_C@_0DO@CNLHHAHI@Loading?5the?5shim?5engine?5DLL?5?$CC?$CFw@"}
+{"/rva":1258192,"/size":0,"/vaddr":6443709136,"@id":"??_C@_0DO@CNLHHAHI@Loading?5the?5shim?5engine?5DLL?5?$CC?$CFw@"}
 {"/rva":1188512,"/size":0,"/vaddr":6443639456,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
 {"/rva":1237144,"/size":0,"/vaddr":6443688088,"@id":"??_C@_1BG@EIECPFI@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAO?$AAn?$AAe?$AA?5?$AAX@"}
 {"/rva":1236888,"/size":0,"/vaddr":6443687832,"@id":"??_C@_1BI@IMILOLDB@?$AAM?$AAa?$AAk?$AAe?$AAr?$AA?5?$AAB?$AAo?$AAa?$AAr?$AAd@"}
 {"/rva":1190032,"/size":0,"/vaddr":6443640976,"@id":"??_C@_1EE@NILCEPIN@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu@"}
 {"/rva":1185328,"/size":0,"/vaddr":6443636272,"@id":"??_C@_1O@PILNADBK@?$AAL?$AAa?$AAt?$AAe?$AAs?$AAt@"}
-{"/rva":1494256,"/size":0,"/vaddr":6443945200,"@id":"HotPatchSpareGlobal16"}
+{"/rva":1494224,"/size":0,"/vaddr":6443945168,"@id":"HotPatchSpareGlobal16"}
 {"/rva":653840,"/size":0,"/vaddr":6443104784,"@id":"NtOpenKeyTransacted"}
 {"/rva":654896,"/size":0,"/vaddr":6443105840,"@id":"NtQueryDirectoryFileEx"}
 {"/rva":93664,"/size":0,"/vaddr":6442544608,"@id":"RtlAnsiStringToUnicodeSize"}
@@ -23,7 +23,7 @@
 {"/procedure_size":28,"/rva":682088,"/size":28,"/vaddr":6443133032,"@id":"RtlpTpWaitCheckReset$fin$0"}
 {"/rva":1124980,"/size":124,"/vaddr":6443575924,"@id":"TppETWTimerCancelNtTimer"}
 {"/rva":1167744,"/size":0,"/vaddr":6443618688,"@id":"TppIopCleanupGroupMemberVFuncs"}
-{"/rva":1496680,"/size":0,"/vaddr":6443947624,"@id":"TppPoolpDefaultPoolCpuSetLock"}
+{"/rva":1496656,"/size":0,"/vaddr":6443947600,"@id":"TppPoolpDefaultPoolCpuSetLock"}
 {"/rva":651216,"/size":32,"/vaddr":6443102160,"@id":"ZwDeleteAtom"}
 {"/rva":1201892,"/size":0,"/vaddr":6443652836,"@id":"__lconv_static_W_decimal"}
 {"/rva":582800,"/size":112,"/vaddr":6443033744,"@id":"_wcsnicmp"}

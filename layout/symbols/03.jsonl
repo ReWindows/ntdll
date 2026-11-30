@@ -1,9 +1,9 @@
-{"/rva":1269296,"/size":0,"/vaddr":6443720240,"@id":"??_C@_0GE@JMDGNLMA@RtlFindActivationContextSection@"}
-{"/rva":1302048,"/size":0,"/vaddr":6443752992,"@id":"??_C@_0P@NCPMIHJ@RtlCompactHeap@"}
+{"/rva":1269312,"/size":0,"/vaddr":6443720256,"@id":"??_C@_0GE@JMDGNLMA@RtlFindActivationContextSection@"}
+{"/rva":1302024,"/size":0,"/vaddr":6443752968,"@id":"??_C@_0P@NCPMIHJ@RtlCompactHeap@"}
 {"/rva":35184,"/size":48,"/vaddr":6442486128,"@id":"CsrFreeCaptureBuffer"}
 {"/rva":333368,"/size":88,"/vaddr":6442784312,"@id":"EtwpRemoveRegistrationFromTable"}
 {"/rva":304964,"/size":268,"/vaddr":6442755908,"@id":"IsProgramFilesPath"}
-{"/rva":1496776,"/size":0,"/vaddr":6443947720,"@id":"LdrpAdvapi32DllHandle"}
+{"/rva":1496760,"/size":0,"/vaddr":6443947704,"@id":"LdrpAdvapi32DllHandle"}
 {"/rva":872464,"/size":476,"/vaddr":6443323408,"@id":"LdrpCheckRedirection"}
 {"/rva":83780,"/size":332,"/vaddr":6442534724,"@id":"LdrpInsertModuleToIndexLockHeld"}
 {"/rva":441140,"/size":544,"/vaddr":6442892084,"@id":"LdrpRecordUnloadEvent"}
@@ -20,7 +20,7 @@
 {"/rva":144960,"/size":136,"/vaddr":6442595904,"@id":"RtlReAllocateHeap"}
 {"/rva":304704,"/size":100,"/vaddr":6442755648,"@id":"RtlSetThreadErrorMode"}
 {"/rva":875024,"/size":0,"/vaddr":6443325968,"@id":"RtlStatMemoryStream"}
-{"/rva":1486304,"/size":0,"/vaddr":6443937248,"@id":"RtlpDefaultHeapDebuggingOptions"}
+{"/rva":1486272,"/size":0,"/vaddr":6443937216,"@id":"RtlpDefaultHeapDebuggingOptions"}
 {"/rva":1109176,"/size":224,"/vaddr":6443560120,"@id":"RtlpHpVaMgrCtxStart"}
 {"/rva":237716,"/size":956,"/vaddr":6442688660,"@id":"RtlpInheritAcl2"}
 {"/rva":133036,"/size":52,"/vaddr":6442583980,"@id":"RtlpMuiRegFreeLanguageList"}

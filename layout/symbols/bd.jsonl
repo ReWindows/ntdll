@@ -1,6 +1,6 @@
-{"/rva":1258864,"/size":0,"/vaddr":6443709808,"@id":"??_C@_0BF@FNBJIACI@LdrpTouchThreadStack@"}
-{"/rva":1264304,"/size":0,"/vaddr":6443715248,"@id":"??_C@_0EA@MOIDJOKE@AVRF?3?5exception?5raised?5in?5provi@"}
-{"/rva":1268752,"/size":0,"/vaddr":6443719696,"@id":"??_C@_0HB@FCFPPCJK@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return@"}
+{"/rva":1258880,"/size":0,"/vaddr":6443709824,"@id":"??_C@_0BF@FNBJIACI@LdrpTouchThreadStack@"}
+{"/rva":1264320,"/size":0,"/vaddr":6443715264,"@id":"??_C@_0EA@MOIDJOKE@AVRF?3?5exception?5raised?5in?5provi@"}
+{"/rva":1268768,"/size":0,"/vaddr":6443719712,"@id":"??_C@_0HB@FCFPPCJK@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return@"}
 {"/rva":531776,"/size":64,"/vaddr":6442982720,"@id":"EtwGetTraceEnableLevel"}
 {"/rva":646944,"/size":0,"/vaddr":6443097888,"@id":"NtCreateSection"}
 {"/rva":656176,"/size":0,"/vaddr":6443107120,"@id":"NtRecoverEnlistment"}
@@ -10,10 +10,10 @@
 {"/rva":1061552,"/size":251,"/vaddr":6443512496,"@id":"RtlWow64PopAllCrossProcessWorkFromWorkList"}
 {"/rva":532624,"/size":576,"/vaddr":6442983568,"@id":"RtlpAddVectoredHandler"}
 {"/rva":340712,"/size":548,"/vaddr":6442791656,"@id":"RtlpCopyLegacyContextX86"}
-{"/rva":1498032,"/size":0,"/vaddr":6443948976,"@id":"RtlpCrtHeapAddress"}
-{"/rva":1496932,"/size":0,"/vaddr":6443947876,"@id":"RtlpDisableHeapLookaside"}
+{"/rva":1498016,"/size":0,"/vaddr":6443948960,"@id":"RtlpCrtHeapAddress"}
+{"/rva":1496916,"/size":0,"/vaddr":6443947860,"@id":"RtlpDisableHeapLookaside"}
 {"/rva":1167424,"/size":0,"/vaddr":6443618368,"@id":"RtlpDosAUXDevice"}
-{"/rva":1484416,"/size":0,"/vaddr":6443935360,"@id":"RtlpHpHeapGlobals"}
+{"/rva":1484384,"/size":0,"/vaddr":6443935328,"@id":"RtlpHpHeapGlobals"}
 {"/rva":1083136,"/size":92,"/vaddr":6443534080,"@id":"RtlpHpPerHeapStackTraceInitialize"}
 {"/rva":26156,"/size":276,"/vaddr":6442477100,"@id":"RtlpHpSegMgrReserve"}
 {"/rva":304804,"/size":160,"/vaddr":6442755748,"@id":"RtlpResetDriveEnvironment"}

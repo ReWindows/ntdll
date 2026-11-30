@@ -1,9 +1,9 @@
-{"/rva":1257016,"/size":0,"/vaddr":6443707960,"@id":"??_C@_0BK@IODOFKLI@minkernel?2ntdll?2ldrfind?4c@"}
+{"/rva":1257032,"/size":0,"/vaddr":6443707976,"@id":"??_C@_0BK@IODOFKLI@minkernel?2ntdll?2ldrfind?4c@"}
 {"/rva":1215648,"/size":0,"/vaddr":6443666592,"@id":"??_C@_1BC@NAEGMMKI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2@"}
 {"/rva":1213264,"/size":0,"/vaddr":6443664208,"@id":"??_C@_1BO@GOMBKADA@?$AAK?$AAE?$AAR?$AAN?$AAE?$AAL?$AAB?$AAA?$AAS?$AAE?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":1188280,"/size":0,"/vaddr":6443639224,"@id":"??_C@_1DM@KIMGBAPO@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAO?$AAn?$AAe?$AAC?$AAo?$AAr?$AAe?$AA?9@"}
-{"/rva":1250576,"/size":0,"/vaddr":6443701520,"@id":"??_C@_1OA@PIKOLIIF@?$AAF?$AAo?$AAr?$AAc?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAs?$AAe?$AAg?$AAm?$AAe@"}
-{"/rva":1254488,"/size":0,"/vaddr":6443705432,"@id":"AppModelLibraryLoadFailureApplicationBinary"}
+{"/rva":1249808,"/size":0,"/vaddr":6443700752,"@id":"??_C@_1OA@PIKOLIIF@?$AAF?$AAo?$AAr?$AAc?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAs?$AAe?$AAg?$AAm?$AAe@"}
+{"/rva":1254504,"/size":0,"/vaddr":6443705448,"@id":"AppModelLibraryLoadFailureApplicationBinary"}
 {"/rva":659744,"/size":16,"/vaddr":6443110688,"@id":"DbgBreakPoint"}
 {"/procedure_size":29,"/rva":683480,"/size":29,"/vaddr":6443134424,"@id":"LdrAddDllDirectory$fin$0"}
 {"/rva":30844,"/size":272,"/vaddr":6442481788,"@id":"LdrEnsureMrdataHeapExists"}
@@ -20,7 +20,7 @@
 {"/rva":523200,"/size":80,"/vaddr":6442974144,"@id":"RtlRealPredecessor"}
 {"/rva":963728,"/size":197,"/vaddr":6443414672,"@id":"RtlUpcaseUnicodeStringToAnsiString"}
 {"/rva":666160,"/size":48,"/vaddr":6443117104,"@id":"RtlpExecuteHandlerForUnwind"}
-{"/rva":1486824,"/size":0,"/vaddr":6443937768,"@id":"RtlpHypervisorSharedUserVa"}
+{"/rva":1486792,"/size":0,"/vaddr":6443937736,"@id":"RtlpHypervisorSharedUserVa"}
 {"/rva":258236,"/size":504,"/vaddr":6442709180,"@id":"RtlpInitializeUserList"}
 {"/rva":412924,"/size":196,"/vaddr":6442863868,"@id":"RtlpWaitOnAddressWithTimeout"}
 {"/rva":560112,"/size":48,"/vaddr":6443011056,"@id":"TpCallbackLeaveCriticalSectionOnCompletion"}
