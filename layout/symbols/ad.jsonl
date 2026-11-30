@@ -1,10 +1,10 @@
 {"/rva":1377752,"/size":0,"/vaddr":6443828696,"@id":"??_C@_0BO@EEABNODO@LdrpPrepareModuleForExecution@"}
 {"/rva":1286992,"/size":0,"/vaddr":6443737936,"@id":"??_C@_1BC@GNJGMHML@?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr?$AAN?$AAt@"}
-{"/rva":1204360,"/size":340,"/vaddr":6443655304,"@id":"EtwpAddDebugInfoEvents"}
-{"/rva":1139292,"/size":132,"/vaddr":6443590236,"@id":"GetUCBytes"}
+{"/rva":1204504,"/size":340,"/vaddr":6443655448,"@id":"EtwpAddDebugInfoEvents"}
+{"/rva":1139420,"/size":132,"/vaddr":6443590364,"@id":"GetUCBytes"}
 {"/rva":331668,"/size":108,"/vaddr":6442782612,"@id":"LdrpReleaseLoaderLock"}
-{"/rva":665872,"/size":0,"/vaddr":6443116816,"@id":"NtDeleteFile"}
-{"/rva":1065888,"/size":192,"/vaddr":6443516832,"@id":"RtlDeregisterSecureMemoryCacheCallback"}
+{"/rva":665936,"/size":0,"/vaddr":6443116880,"@id":"NtDeleteFile"}
+{"/rva":1066016,"/size":192,"/vaddr":6443516960,"@id":"RtlDeregisterSecureMemoryCacheCallback"}
 {"/rva":532496,"/size":52,"/vaddr":6442983440,"@id":"RtlInitializeHandleTable"}
 {"/rva":81160,"/size":104,"/vaddr":6442532104,"@id":"RtlStringCbCopyW"}
 {"/rva":289140,"/size":312,"/vaddr":6442740084,"@id":"RtlpDecommitBlock"}
@@ -12,4 +12,4 @@
 {"/rva":270880,"/size":576,"/vaddr":6442721824,"@id":"RtlpReAllocateHeapInternal"}
 {"/rva":390484,"/size":108,"/vaddr":6442841428,"@id":"StringCbPrintfW"}
 {"/rva":546384,"/size":556,"/vaddr":6442997328,"@id":"TpReleasePool"}
-{"/procedure_size":48,"/rva":700210,"/size":48,"/vaddr":6443151154,"@id":"TppCritSetThread$fin$1"}
+{"/procedure_size":48,"/rva":700274,"/size":48,"/vaddr":6443151218,"@id":"TppCritSetThread$fin$1"}

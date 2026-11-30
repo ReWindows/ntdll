@@ -3,13 +3,13 @@
 {"/rva":1388848,"/size":0,"/vaddr":6443839792,"@id":"??_C@_0HC@NOEIDEDC@SXS?3?5Assembly?5directory?5name?5st@"}
 {"/rva":1604608,"/size":0,"/vaddr":6444055552,"@id":"CsrPortMemoryRemoteDelta"}
 {"/rva":177636,"/size":64,"/vaddr":6442628580,"@id":"LdrpGenRandom"}
-{"/rva":658160,"/size":16,"/vaddr":6443109104,"@id":"NtdllMessageWindowProc_A"}
-{"/rva":1064944,"/size":16,"/vaddr":6443515888,"@id":"RtlEnterUmsSchedulingMode"}
+{"/rva":658224,"/size":16,"/vaddr":6443109168,"@id":"NtdllMessageWindowProc_A"}
+{"/rva":1065072,"/size":16,"/vaddr":6443516016,"@id":"RtlEnterUmsSchedulingMode"}
 {"/rva":338032,"/size":332,"/vaddr":6442788976,"@id":"RtlFlsSetValue"}
-{"/procedure_size":34,"/rva":698670,"/size":34,"/vaddr":6443149614,"@id":"RtlGetUserInfoHeap$filt$0"}
+{"/procedure_size":34,"/rva":698734,"/size":34,"/vaddr":6443149678,"@id":"RtlGetUserInfoHeap$filt$0"}
 {"/rva":539504,"/size":928,"/vaddr":6442990448,"@id":"RtlpAssemblyStorageMapResolutionDefaultCallback"}
 {"/rva":542696,"/size":40,"/vaddr":6442993640,"@id":"RtlpComputeBackupIndex"}
-{"/rva":979888,"/size":284,"/vaddr":6443430832,"@id":"RtlpCreateIFEOKeyFilterKey"}
+{"/rva":979952,"/size":284,"/vaddr":6443430896,"@id":"RtlpCreateIFEOKeyFilterKey"}
 {"/rva":298924,"/size":324,"/vaddr":6442749868,"@id":"RtlpHeapRemoveListEntry"}
 {"/rva":421644,"/size":128,"/vaddr":6442872588,"@id":"RtlpHpLfhContextAllocate"}
 {"/rva":421544,"/size":100,"/vaddr":6442872488,"@id":"RtlpHpVsContextAllocate"}
@@ -20,6 +20,6 @@
 {"/rva":328900,"/size":60,"/vaddr":6442779844,"@id":"RtlpWaitOnAddressWakeEntireList"}
 {"/rva":1335232,"/size":0,"/vaddr":6443786176,"@id":"SecondsToStartOf1980"}
 {"/rva":1606504,"/size":0,"/vaddr":6444057448,"@id":"TppPoolpDefaultPoolCpuSetCount"}
-{"/rva":666608,"/size":32,"/vaddr":6443117552,"@id":"ZwFlushKey"}
-{"/rva":668848,"/size":32,"/vaddr":6443119792,"@id":"ZwOpenSymbolicLinkObject"}
-{"/rva":1606528,"/size":0,"/vaddr":6444057472,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUmgwooUwzbglmzUlyquivUznwGEUkxsOlyq@ntdll"}
+{"/rva":666672,"/size":32,"/vaddr":6443117616,"@id":"ZwFlushKey"}
+{"/rva":668912,"/size":32,"/vaddr":6443119856,"@id":"ZwOpenSymbolicLinkObject"}
+{"/rva":1606544,"/size":0,"/vaddr":6444057488,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUmgwooUwzbglmzUlyquivUznwGEUkxsOlyq@ntdll"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":534032,"/size":136,"@id":"LdrGetDllDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876836,"/size":136,"@id":"LdrpAppxEtwGenericIntegrityFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663440,"/size":32,"@id":"NtAlpcSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664944,"/size":32,"@id":"NtCreatePort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665456,"/size":32,"@id":"NtCreateTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671152,"/size":32,"@id":"NtRemoveProcessDebug"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876900,"/size":136,"@id":"LdrpAppxEtwGenericIntegrityFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663504,"/size":32,"@id":"NtAlpcSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665008,"/size":32,"@id":"NtCreatePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665520,"/size":32,"@id":"NtCreateTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671216,"/size":32,"@id":"NtRemoveProcessDebug"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427840,"/size":752,"@id":"RtlCreateAndSetSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465232,"/size":16,"@id":"RtlFlsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426560,"/size":28,"@id":"RtlPopFrame"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":372576,"/size":96,"@id":"RtlUserThreadStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126576,"/size":372,"@id":"RtlpFindEnvironmentHashEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276448,"/size":1216,"@id":"RtlpHpSegReAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148152,"/size":124,"@id":"RtlpLogHeapCreateEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1034664,"/size":860,"@id":"RtlpMUIEnumerateFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148280,"/size":124,"@id":"RtlpLogHeapCreateEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1034792,"/size":860,"@id":"RtlpMUIEnumerateFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320896,"/size":112,"@id":"TpReleaseWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559056,"/size":144,"@id":"TppWorkCancelPendingCallbacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646232,"/size":81,"@id":"_whiteout"}
