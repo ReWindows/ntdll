@@ -3,7 +3,7 @@
 {"/rva":1259264,"/size":0,"/vaddr":6443710208,"@id":"??_C@_0CI@LPNKPMNF@AVRF?3?5?9?$CK?9?5final?5list?5of?5provide@"}
 {"/rva":1256480,"/size":0,"/vaddr":6443707424,"@id":"??_C@_0DJ@CJMGMKMH@Unable?5to?5build?5import?5redirect@"}
 {"/rva":1231432,"/size":0,"/vaddr":6443682376,"@id":"??_C@_1BI@OOPIIBCP@?$AAC?$AAo?$AAn?$AAv?$AAe?$AAr?$AAt?$AAi?$AAb?$AAl?$AAe@"}
-{"/rva":1306728,"/size":0,"/vaddr":6443757672,"@id":"??_C@_1DE@JGIJLCKE@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AAU?$AAs@"}
+{"/rva":1306856,"/size":0,"/vaddr":6443757800,"@id":"??_C@_1DE@JGIJLCKE@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AAU?$AAs@"}
 {"/rva":1249840,"/size":0,"/vaddr":6443700784,"@id":"??_C@_1EK@ONFECCIN@?$AAF?$AAa?$AAi?$AAl?$AAe?$AAd?$AA?5?$AAt?$AAo?$AA?5?$AAr?$AAe?$AAt?$AAr?$AAi@"}
 {"/rva":1256288,"/size":0,"/vaddr":6443707232,"@id":"??_C@_1M@PBFCDPHC@?$AAU?$AAT?$AAF?$AA?9?$AA8@"}
 {"/rva":832480,"/size":80,"/vaddr":6443283424,"@id":"CsrVerifyRegion"}
@@ -19,7 +19,7 @@
 {"/procedure_size":63,"/rva":678818,"/size":63,"/vaddr":6443129762,"@id":"LdrpInitializeNode$filt$1"}
 {"/rva":1487216,"/size":0,"/vaddr":6443938160,"@id":"LdrpUnloadIndex"}
 {"/rva":467616,"/size":300,"/vaddr":6442918560,"@id":"RtlActivateActivationContextEx"}
-{"/rva":1033244,"/size":116,"/vaddr":6443484188,"@id":"RtlComputeLfnChecksum"}
+{"/rva":1033420,"/size":116,"/vaddr":6443484364,"@id":"RtlComputeLfnChecksum"}
 {"/rva":493392,"/size":80,"/vaddr":6442944336,"@id":"RtlContinueLongJump"}
 {"/rva":481488,"/size":228,"/vaddr":6442932432,"@id":"RtlNtStatusToDosErrorNoTeb"}
 {"/rva":538896,"/size":16,"/vaddr":6442989840,"@id":"RtlNumberGenericTableElements"}
@@ -28,7 +28,7 @@
 {"/rva":493296,"/size":96,"/vaddr":6442944240,"@id":"RtlpDeleteData"}
 {"/rva":510208,"/size":212,"/vaddr":6442961152,"@id":"RtlpInitializeWnf"}
 {"/rva":1164480,"/size":0,"/vaddr":6443615424,"@id":"RtlpTheEmptyActivationContextWrapped"}
-{"/rva":952484,"/size":348,"/vaddr":6443403428,"@id":"RtlpValidLabelSubjectContext"}
+{"/rva":952660,"/size":348,"/vaddr":6443403604,"@id":"RtlpValidLabelSubjectContext"}
 {"/rva":655632,"/size":32,"/vaddr":6443106576,"@id":"ZwSetInformationVirtualMemory"}
 {"/rva":589488,"/size":48,"/vaddr":6443040432,"@id":"longjmp"}
 {"/rva":636392,"/size":228,"/vaddr":6443087336,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

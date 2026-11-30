@@ -11,9 +11,9 @@
 {"/rva":524016,"/size":48,"/vaddr":6442974960,"@id":"RtlUserFiberStart"}
 {"/rva":556272,"/size":16,"/vaddr":6443007216,"@id":"RtlZeroMemory"}
 {"/rva":61028,"/size":112,"/vaddr":6442511972,"@id":"RtlpHpHeapValidateProtection"}
-{"/rva":1054200,"/size":32,"/vaddr":6443505144,"@id":"RtlpStdLockAcquire"}
+{"/rva":1054376,"/size":32,"/vaddr":6443505320,"@id":"RtlpStdLockAcquire"}
 {"/rva":1489792,"/size":0,"/vaddr":6443940736,"@id":"RtlpValidateHeapHdrsEnable"}
-{"/rva":1026576,"/size":1952,"/vaddr":6443477520,"@id":"RtlpValidateHeapSegment"}
+{"/rva":1026752,"/size":1952,"/vaddr":6443477696,"@id":"RtlpValidateHeapSegment"}
 {"/rva":496944,"/size":112,"/vaddr":6442947888,"@id":"TpWaitForAlpcCompletion"}
 {"/rva":645712,"/size":32,"/vaddr":6443096656,"@id":"ZwAcquireProcessActivityReference"}
 {"/rva":655504,"/size":32,"/vaddr":6443106448,"@id":"ZwSetInformationSymbolicLink"}

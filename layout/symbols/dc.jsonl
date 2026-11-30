@@ -11,14 +11,14 @@
 {"/rva":645872,"/size":0,"/vaddr":6443096816,"@id":"NtAdjustTokenClaimsAndDeviceGroups"}
 {"/rva":541392,"/size":0,"/vaddr":6442992336,"@id":"RtlAddRefMemoryStream"}
 {"/procedure_size":129,"/rva":674208,"/size":129,"/vaddr":6443125152,"@id":"RtlGetFullPathName_Ustr$fin$0"}
-{"/rva":963664,"/size":16,"/vaddr":6443414608,"@id":"RtlInitUTF8StringEx"}
+{"/rva":963840,"/size":16,"/vaddr":6443414784,"@id":"RtlInitUTF8StringEx"}
 {"/rva":515264,"/size":96,"/vaddr":6442966208,"@id":"RtlInitializeGenericTableAvl"}
 {"/rva":874608,"/size":0,"/vaddr":6443325552,"@id":"RtlQueryInterfaceMemoryStream"}
 {"/procedure_size":105,"/rva":429648,"/size":105,"/vaddr":6442880592,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":278576,"/size":1356,"/vaddr":6442729520,"@id":"RtlpGetTokenNamedObjectPath"}
 {"/rva":26944,"/size":96,"/vaddr":6442477888,"@id":"RtlpHpGCFlushCallback"}
 {"/rva":359088,"/size":512,"/vaddr":6442810032,"@id":"RtlpQueryTimeZoneInformationWorker"}
-{"/rva":1092784,"/size":160,"/vaddr":6443543728,"@id":"RtlpStackTraceDatabaseLogPrefix"}
+{"/rva":1092960,"/size":160,"/vaddr":6443543904,"@id":"RtlpStackTraceDatabaseLogPrefix"}
 {"/rva":654480,"/size":32,"/vaddr":6443105424,"@id":"ZwRestoreKey"}
 {"/rva":656784,"/size":32,"/vaddr":6443107728,"@id":"ZwThawTransactions"}
 {"/rva":617184,"/size":48,"/vaddr":6443068128,"@id":"_snwprintf_s"}

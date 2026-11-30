@@ -2,7 +2,7 @@
 {"/rva":1296208,"/size":0,"/vaddr":6443747152,"@id":"??_C@_0O@CPHFHPH@SegmentCommit@"}
 {"/rva":1208792,"/size":0,"/vaddr":6443659736,"@id":"??_C@_19EJGOEFGP@?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":1231920,"/size":0,"/vaddr":6443682864,"@id":"??_C@_1BA@NGJEKKJM@?$AAM?$AAe?$AAd?$AAi?$AAc?$AAa?$AAl@"}
-{"/rva":1306264,"/size":0,"/vaddr":6443757208,"@id":"??_C@_1M@JJBFPLJB@?$AAE?$AAv?$AAe?$AAn?$AAt@"}
+{"/rva":1306232,"/size":0,"/vaddr":6443757176,"@id":"??_C@_1M@JJBFPLJB@?$AAE?$AAv?$AAe?$AAn?$AAt@"}
 {"/rva":1482664,"/size":0,"/vaddr":6443933608,"@id":"AVrfpVerifierStopMessageFunction"}
 {"/rva":356860,"/size":232,"/vaddr":6442807804,"@id":"EtwpGetNextAvailableLoggerId"}
 {"/rva":84148,"/size":352,"/vaddr":6442535092,"@id":"LdrpCompleteMapModule"}
@@ -10,14 +10,14 @@
 {"/rva":650640,"/size":0,"/vaddr":6443101584,"@id":"NtIsSystemResumeAutomatic"}
 {"/rva":650960,"/size":0,"/vaddr":6443101904,"@id":"NtLockRegistryKey"}
 {"/rva":656528,"/size":0,"/vaddr":6443107472,"@id":"NtSubscribeWnfStateChange"}
-{"/procedure_size":688,"/rva":1138612,"/size":688,"/vaddr":6443589556,"@id":"PsspWalkHandleTable"}
+{"/procedure_size":688,"/rva":1138788,"/size":688,"/vaddr":6443589732,"@id":"PsspWalkHandleTable"}
 {"/rva":260720,"/size":280,"/vaddr":6442711664,"@id":"RtlCreateServiceSid"}
 {"/rva":551008,"/size":112,"/vaddr":6443001952,"@id":"RtlImageRvaToVa"}
 {"/rva":488464,"/size":32,"/vaddr":6442939408,"@id":"RtlReleasePebLock"}
 {"/rva":484960,"/size":60,"/vaddr":6442935904,"@id":"RtlSetSecurityObject"}
 {"/rva":558184,"/size":60,"/vaddr":6443009128,"@id":"RtlpUnwindOpSlots"}
 {"/procedure_size":28,"/rva":676395,"/size":28,"/vaddr":6443127339,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
-{"/rva":1124208,"/size":128,"/vaddr":6443575152,"@id":"TppETWTimerCancelled"}
+{"/rva":1124384,"/size":128,"/vaddr":6443575328,"@id":"TppETWTimerCancelled"}
 {"/rva":651184,"/size":32,"/vaddr":6443102128,"@id":"ZwMapUserPhysicalPages"}
 {"/rva":654384,"/size":32,"/vaddr":6443105328,"@id":"ZwRequestPort"}
 {"/rva":1504512,"/size":0,"/vaddr":6443955456,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUorynrmUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcachemin"}

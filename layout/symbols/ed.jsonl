@@ -2,7 +2,7 @@
 {"/rva":1300608,"/size":0,"/vaddr":6443751552,"@id":"??_C@_09NILFLICP@read?5from@"}
 {"/rva":1248568,"/size":0,"/vaddr":6443699512,"@id":"??_C@_0BC@JHLIPNEA@LdrLockLoaderLock@"}
 {"/rva":1250072,"/size":0,"/vaddr":6443701016,"@id":"??_C@_0BK@LBKPCGGL@LdrpFindLoadedDllInternal@"}
-{"/rva":1305904,"/size":0,"/vaddr":6443756848,"@id":"??_C@_0IB@FCPILMLF@ThreadPool?3?5attempt?5to?5terminat@"}
+{"/rva":1305888,"/size":0,"/vaddr":6443756832,"@id":"??_C@_0IB@FCPILMLF@ThreadPool?3?5attempt?5to?5terminat@"}
 {"/rva":1252976,"/size":0,"/vaddr":6443703920,"@id":"??_C@_1BC@FJJJFDD@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$DL@"}
 {"/rva":1271496,"/size":0,"/vaddr":6443722440,"@id":"??_C@_1BO@JOOJEFDK@?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AAF?$AAu?$AAl?$AAl?$AAP?$AAa?$AAt?$AAh@"}
 {"/rva":495632,"/size":176,"/vaddr":6442946576,"@id":"LdrpGetFileDriverStoreRoot"}
@@ -10,11 +10,11 @@
 {"/rva":646864,"/size":0,"/vaddr":6443097808,"@id":"NtAlpcSendWaitReceivePort"}
 {"/rva":644320,"/size":0,"/vaddr":6443095264,"@id":"NtDuplicateObject"}
 {"/rva":649776,"/size":0,"/vaddr":6443100720,"@id":"NtFlushInstallUILanguage"}
-{"/rva":1131056,"/size":48,"/vaddr":6443582000,"@id":"PssNtFreeWalkMarker"}
+{"/rva":1131232,"/size":48,"/vaddr":6443582176,"@id":"PssNtFreeWalkMarker"}
 {"/procedure_size":384,"/rva":625856,"/size":384,"/vaddr":6443076800,"@id":"ReadStringDelimited#1"}
 {"/rva":419568,"/size":328,"/vaddr":6442870512,"@id":"RtlAddProcessTrustLabelAce"}
-{"/rva":1010816,"/size":211,"/vaddr":6443461760,"@id":"RtlCreateUmsThreadContext"}
-{"/rva":1125360,"/size":16,"/vaddr":6443576304,"@id":"RtlDeleteTimerQueue"}
+{"/rva":1010992,"/size":211,"/vaddr":6443461936,"@id":"RtlCreateUmsThreadContext"}
+{"/rva":1125536,"/size":16,"/vaddr":6443576480,"@id":"RtlDeleteTimerQueue"}
 {"/rva":362896,"/size":128,"/vaddr":6442813840,"@id":"RtlGetCurrentUmsThread"}
 {"/rva":547168,"/size":96,"/vaddr":6442998112,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
 {"/rva":636064,"/size":224,"/vaddr":6443087008,"@id":"RtlPrepareForProcessCloning"}

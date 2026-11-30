@@ -12,12 +12,12 @@
 {"/rva":644128,"/size":0,"/vaddr":6443095072,"@id":"RtlGetNativeSystemInformation"}
 {"/rva":433760,"/size":0,"/vaddr":6442884704,"@id":"RtlInitializeConditionVariable"}
 {"/rva":426752,"/size":784,"/vaddr":6442877696,"@id":"RtlInstallFunctionTableCallback"}
-{"/rva":1044208,"/size":96,"/vaddr":6443495152,"@id":"RtlIsPartialPlaceholderFileHandle"}
-{"/rva":923888,"/size":2656,"/vaddr":6443374832,"@id":"RtlQueryImageMitigationPolicy"}
+{"/rva":1044384,"/size":96,"/vaddr":6443495328,"@id":"RtlIsPartialPlaceholderFileHandle"}
+{"/rva":923888,"/size":2720,"/vaddr":6443374832,"@id":"RtlQueryImageMitigationPolicy"}
 {"/rva":79216,"/size":136,"/vaddr":6442530160,"@id":"RtlReleaseActivationContext"}
 {"/rva":454012,"/size":84,"/vaddr":6442904956,"@id":"RtlpFreeTebLanguageList"}
-{"/rva":1063216,"/size":152,"/vaddr":6443514160,"@id":"RtlpHasMachineUILock"}
-{"/rva":1068572,"/size":116,"/vaddr":6443519516,"@id":"RtlpMuiRegGetString"}
+{"/rva":1063392,"/size":152,"/vaddr":6443514336,"@id":"RtlpHasMachineUILock"}
+{"/rva":1068748,"/size":116,"/vaddr":6443519692,"@id":"RtlpMuiRegGetString"}
 {"/rva":373832,"/size":584,"/vaddr":6442824776,"@id":"RtlpTimeToTimeFieldsNoLeapSeconds"}
 {"/rva":1247672,"/size":0,"/vaddr":6443698616,"@id":"UserDiagnosticGuid"}
 {"/rva":663600,"/size":32,"/vaddr":6443114544,"@id":"XSaveSHelper"}

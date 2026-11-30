@@ -7,7 +7,7 @@
 {"/rva":1483824,"/size":0,"/vaddr":6443934768,"@id":"LdrpSystem32"}
 {"/rva":494896,"/size":320,"/vaddr":6442945840,"@id":"RtlDuplicateUnicodeString"}
 {"/rva":262288,"/size":192,"/vaddr":6442713232,"@id":"RtlGetSystemTimePrecise"}
-{"/rva":938432,"/size":560,"/vaddr":6443389376,"@id":"RtlResetRtlTranslations"}
+{"/rva":938608,"/size":560,"/vaddr":6443389552,"@id":"RtlResetRtlTranslations"}
 {"/rva":910836,"/size":300,"/vaddr":6443361780,"@id":"RtlResetStackOverflow"}
 {"/rva":499664,"/size":552,"/vaddr":6442950608,"@id":"RtlVerifyVersionInfo"}
 {"/procedure_size":101,"/rva":912416,"/size":101,"/vaddr":6443363360,"@id":"RtlWideCharArrayCopyStringWorker"}
@@ -15,7 +15,7 @@
 {"/rva":379948,"/size":192,"/vaddr":6442830892,"@id":"RtlpFcReferenceFeatureConfigurationBuffers"}
 {"/rva":11496,"/size":88,"/vaddr":6442462440,"@id":"RtlpHpLargeWalkHeap"}
 {"/rva":27040,"/size":324,"/vaddr":6442477984,"@id":"RtlpHpSegPageRangeShrink"}
-{"/rva":962224,"/size":128,"/vaddr":6443413168,"@id":"RtlpImageDirectoryEntryToData32"}
+{"/rva":962400,"/size":128,"/vaddr":6443413344,"@id":"RtlpImageDirectoryEntryToData32"}
 {"/rva":902424,"/size":280,"/vaddr":6443353368,"@id":"RtlpWow64OpenThreadProcess"}
 {"/rva":663632,"/size":32,"/vaddr":6443114576,"@id":"XRestoreSHelper"}
 {"/rva":642464,"/size":32,"/vaddr":6443093408,"@id":"ZwAcceptConnectPort"}
