@@ -4,10 +4,10 @@
 {"/rva":1280216,"/size":0,"/vaddr":6443731160,"@id":"??_C@_1CE@GCKIPCGP@?$AAA?$AAl?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAe?$AAC?$AAo?$AAd?$AAe?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
 {"/rva":1110628,"/size":260,"/vaddr":6443561572,"@id":"EtwpDemuxUmTraceHandle"}
 {"/rva":923976,"/size":136,"/vaddr":6443374920,"@id":"ImportTablepInsertModuleSorted"}
-{"/rva":1467728,"/size":0,"/vaddr":6443918672,"@id":"LdrpCODScenarioLock"}
+{"/rva":1467760,"/size":0,"/vaddr":6443918704,"@id":"LdrpCODScenarioLock"}
 {"/rva":849948,"/size":468,"/vaddr":6443300892,"@id":"LdrpLoadEnclaveModule"}
-{"/rva":1463200,"/size":0,"/vaddr":6443914144,"@id":"LdrpSystemDllBase"}
-{"/rva":1458832,"/size":0,"/vaddr":6443909776,"@id":"NlsAnsiToUnicodeData"}
+{"/rva":1463232,"/size":0,"/vaddr":6443914176,"@id":"LdrpSystemDllBase"}
+{"/rva":1458864,"/size":0,"/vaddr":6443909808,"@id":"NlsAnsiToUnicodeData"}
 {"/rva":563328,"/size":156,"/vaddr":6443014272,"@id":"PssNtValidateDescriptor"}
 {"/rva":287904,"/size":448,"/vaddr":6442738848,"@id":"RtlCanonicalizeDomainName"}
 {"/rva":886032,"/size":736,"/vaddr":6443336976,"@id":"RtlCloneUserProcess"}
@@ -20,7 +20,7 @@
 {"/rva":959856,"/size":1040,"/vaddr":6443410800,"@id":"RtlpConvertAbsoluteToRelativeSecurityAttribute"}
 {"/rva":971124,"/size":460,"/vaddr":6443422068,"@id":"RtlpCopyBitMapTailToHead"}
 {"/rva":450568,"/size":440,"/vaddr":6442901512,"@id":"RtlpHpSegPageRangeHandleCommit"}
-{"/rva":1468496,"/size":0,"/vaddr":6443919440,"@id":"RtlpLeaksCount"}
+{"/rva":1468528,"/size":0,"/vaddr":6443919472,"@id":"RtlpLeaksCount"}
 {"/procedure_size":27,"/rva":689999,"/size":27,"/vaddr":6443140943,"@id":"TpSetDefaultPoolStackInformation$fin$0"}
 {"/rva":656416,"/size":32,"/vaddr":6443107360,"@id":"ZwReplyWaitReceivePort"}
 {"/rva":1170672,"/size":0,"/vaddr":6443621616,"@id":"__real@3fe921fb54442d18"}

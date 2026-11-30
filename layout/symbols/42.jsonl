@@ -6,7 +6,7 @@
 {"/rva":1231872,"/size":0,"/vaddr":6443682816,"@id":"HeapSnapshotSnap"}
 {"/rva":344848,"/size":40,"/vaddr":6442795792,"@id":"LdrGetDllPath"}
 {"/rva":927736,"/size":360,"/vaddr":6443378680,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
-{"/rva":1458272,"/size":0,"/vaddr":6443909216,"@id":"NlsMbAnsiCodePageTables"}
+{"/rva":1458304,"/size":0,"/vaddr":6443909248,"@id":"NlsMbAnsiCodePageTables"}
 {"/rva":659920,"/size":0,"/vaddr":6443110864,"@id":"NtAlpcCreatePort"}
 {"/rva":666544,"/size":0,"/vaddr":6443117488,"@id":"NtQueryInformationWorkerFactory"}
 {"/procedure_size":561,"/rva":1129972,"/size":561,"/vaddr":6443580916,"@id":"PsspDumpThread"}
@@ -21,5 +21,5 @@
 {"/rva":664784,"/size":32,"/vaddr":6443115728,"@id":"ZwNotifyChangeDirectoryFile"}
 {"/rva":668112,"/size":32,"/vaddr":6443119056,"@id":"ZwRollbackTransaction"}
 {"/rva":593408,"/size":224,"/vaddr":6443044352,"@id":"_snwprintf"}
-{"/rva":1467776,"/size":0,"/vaddr":6443918720,"@id":"g_SxsCurrentDeadActivationContexts"}
-{"/rva":1467784,"/size":0,"/vaddr":6443918728,"@id":"g_SxsFreeActivationContexts"}
+{"/rva":1467808,"/size":0,"/vaddr":6443918752,"@id":"g_SxsCurrentDeadActivationContexts"}
+{"/rva":1467816,"/size":0,"/vaddr":6443918760,"@id":"g_SxsFreeActivationContexts"}

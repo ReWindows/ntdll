@@ -1,13 +1,13 @@
 {"/rva":1277312,"/size":0,"/vaddr":6443728256,"@id":"??_C@_03CNODDBJO@?3?$CFu?$AA@"}
 {"/rva":1179440,"/size":0,"/vaddr":6443630384,"@id":"??_C@_0CF@LFMLKFBJ@Stack?5trace?5database?5size?5is?5?$CFId@"}
-{"/rva":1284608,"/size":0,"/vaddr":6443735552,"@id":"??_C@_0DM@GHMIGCOM@About?5to?5rellocate?5block?5at?5?$CFp?5t@"}
-{"/rva":1285488,"/size":0,"/vaddr":6443736432,"@id":"??_C@_0EK@GAEMMPJH@Heap?5Segment?5at?5?$CFp?5contains?5inva@"}
+{"/rva":1284512,"/size":0,"/vaddr":6443735456,"@id":"??_C@_0DM@GHMIGCOM@About?5to?5rellocate?5block?5at?5?$CFp?5t@"}
+{"/rva":1285360,"/size":0,"/vaddr":6443736304,"@id":"??_C@_0EK@GAEMMPJH@Heap?5Segment?5at?5?$CFp?5contains?5inva@"}
 {"/rva":1170048,"/size":0,"/vaddr":6443620992,"@id":"??_C@_1DA@LMPHJKLA@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?$AA@"}
 {"/rva":1280488,"/size":0,"/vaddr":6443731432,"@id":"??_C@_1DE@JIOMGOFI@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAN?$AAu?$AAm?$AAb?$AAe?$AAr?$AA?9?$AAA?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AA?$AA@"}
 {"/rva":1110520,"/size":68,"/vaddr":6443561464,"@id":"EtwpCheckForEnoughStackSpace"}
 {"/procedure_size":27,"/rva":684752,"/size":27,"/vaddr":6443135696,"@id":"LdrpGetFileSizeFromLoadAsDataTable$fin$0"}
-{"/rva":1462016,"/size":0,"/vaddr":6443912960,"@id":"LdrpLargePageDllKeyHandle"}
-{"/rva":1458864,"/size":0,"/vaddr":6443909808,"@id":"NlsMbOemCodePageTag"}
+{"/rva":1462048,"/size":0,"/vaddr":6443912992,"@id":"LdrpLargePageDllKeyHandle"}
+{"/rva":1458896,"/size":0,"/vaddr":6443909840,"@id":"NlsMbOemCodePageTag"}
 {"/rva":1439440,"/size":0,"/vaddr":6443890384,"@id":"NormalizationListHead"}
 {"/rva":665008,"/size":0,"/vaddr":6443115952,"@id":"NtOpenIoCompletion"}
 {"/rva":667568,"/size":0,"/vaddr":6443118512,"@id":"NtReleaseWorkerFactoryWorker"}
@@ -18,7 +18,7 @@
 {"/rva":476928,"/size":388,"/vaddr":6442927872,"@id":"RtlQueryPackageClaims"}
 {"/rva":214960,"/size":64,"/vaddr":6442665904,"@id":"RtlReleaseRelativeName"}
 {"/rva":1136004,"/size":820,"/vaddr":6443586948,"@id":"RtlStackDbContextSerialize"}
-{"/rva":1455328,"/size":0,"/vaddr":6443906272,"@id":"RtlpLowFragHeapRandomData"}
+{"/rva":1455360,"/size":0,"/vaddr":6443906304,"@id":"RtlpLowFragHeapRandomData"}
 {"/rva":975192,"/size":136,"/vaddr":6443426136,"@id":"RtlpRecordBootStatusData"}
 {"/rva":507504,"/size":32,"/vaddr":6442958448,"@id":"RtlpSearchProtectedPolicyEntry"}
 {"/rva":1146880,"/size":0,"/vaddr":6443597824,"@id":"RtlpSlashSlashDot"}
