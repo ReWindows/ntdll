@@ -1,5 +1,5 @@
-{"/rva":1250000,"/size":0,"/vaddr":6443700944,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule@"}
-{"/rva":1302808,"/size":0,"/vaddr":6443753752,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corr@"}
+{"/rva":1250016,"/size":0,"/vaddr":6443700960,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule@"}
+{"/rva":1302824,"/size":0,"/vaddr":6443753768,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corr@"}
 {"/rva":898048,"/size":192,"/vaddr":6443348992,"@id":"AVrfpVerifierStopInitialize"}
 {"/rva":85632,"/size":260,"/vaddr":6442536576,"@id":"LdrpFindDllActivationContext"}
 {"/rva":310392,"/size":304,"/vaddr":6442761336,"@id":"LdrpVerifyAlternateResourceModuleEx"}
@@ -13,7 +13,7 @@
 {"/procedure_size":94,"/rva":429488,"/size":94,"/vaddr":6442880432,"@id":"RtlWideCharArrayCopyWorker"}
 {"/rva":280536,"/size":484,"/vaddr":6442731480,"@id":"RtlpCreateLowFragHeap"}
 {"/rva":240500,"/size":160,"/vaddr":6442691444,"@id":"RtlpMuiRegGetOrAddString"}
-{"/rva":1483840,"/size":0,"/vaddr":6443934784,"@id":"TlsBitMap"}
+{"/rva":1487936,"/size":0,"/vaddr":6443938880,"@id":"TlsBitMap"}
 {"/procedure_size":56,"/rva":680648,"/size":56,"/vaddr":6443131592,"@id":"TppAlpcpFree$fin$0"}
 {"/rva":653792,"/size":32,"/vaddr":6443104736,"@id":"ZwRaiseException"}
 {"/rva":656256,"/size":32,"/vaddr":6443107200,"@id":"ZwSetWnfProcessNotificationEvent"}

@@ -1,5 +1,5 @@
-{"/rva":1296256,"/size":0,"/vaddr":6443747200,"@id":"??_C@_0BL@NFIJLEAJ@DeCommitTotalFreeThreshold@"}
-{"/rva":1266672,"/size":0,"/vaddr":6443717616,"@id":"??_C@_0EI@BBBOKDNG@RtlpQueryFilesInAssemblyInforma@"}
+{"/rva":1296272,"/size":0,"/vaddr":6443747216,"@id":"??_C@_0BL@NFIJLEAJ@DeCommitTotalFreeThreshold@"}
+{"/rva":1266688,"/size":0,"/vaddr":6443717632,"@id":"??_C@_0EI@BBBOKDNG@RtlpQueryFilesInAssemblyInforma@"}
 {"/rva":1187464,"/size":0,"/vaddr":6443638408,"@id":"??_C@_0N@IIJNFABN@SE_DllLoaded@"}
 {"/rva":1232000,"/size":0,"/vaddr":6443682944,"@id":"??_C@_1BC@BDONHKCN@?$AAP?$AAr?$AAi?$AAn?$AAt?$AAi?$AAn?$AAg@"}
 {"/rva":357540,"/size":364,"/vaddr":6442808484,"@id":"EtwpGetRegDwordValue"}
@@ -8,7 +8,7 @@
 {"/rva":74276,"/size":124,"/vaddr":6442525220,"@id":"LdrProtectMrdata"}
 {"/rva":843376,"/size":256,"/vaddr":6443294320,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
 {"/rva":391176,"/size":184,"/vaddr":6442842120,"@id":"LdrpAppCompatRedirect"}
-{"/rva":1459184,"/size":0,"/vaddr":6443910128,"@id":"LdrpDllNotificationLock"}
+{"/rva":1463280,"/size":0,"/vaddr":6443914224,"@id":"LdrpDllNotificationLock"}
 {"/rva":516324,"/size":284,"/vaddr":6442967268,"@id":"LdrpGetParentLangId"}
 {"/rva":513552,"/size":48,"/vaddr":6442964496,"@id":"MD5Init"}
 {"/rva":642240,"/size":16,"/vaddr":6443093184,"@id":"NtdllEditWndProcWorker"}
@@ -28,5 +28,5 @@
 {"/rva":650784,"/size":32,"/vaddr":6443101728,"@id":"ZwLoadKey2"}
 {"/rva":651712,"/size":32,"/vaddr":6443102656,"@id":"ZwOpenObjectAuditAlarm"}
 {"/rva":654208,"/size":32,"/vaddr":6443105152,"@id":"ZwRenameTransactionManager"}
-{"/rva":1276064,"/size":0,"/vaddr":6443727008,"@id":"crc64Mult_"}
+{"/rva":1276080,"/size":0,"/vaddr":6443727024,"@id":"crc64Mult_"}
 {"/procedure_size":128,"/rva":602280,"/size":128,"/vaddr":6443053224,"@id":"write_string#2"}

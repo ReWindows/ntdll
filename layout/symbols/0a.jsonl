@@ -1,9 +1,9 @@
-{"/rva":1249976,"/size":0,"/vaddr":6443700920,"@id":"??_C@_0BB@DBFDAGDJ@LdrCreateEnclave@"}
-{"/rva":1250952,"/size":0,"/vaddr":6443701896,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine@"}
-{"/rva":1248696,"/size":0,"/vaddr":6443699640,"@id":"??_C@_0BK@DFNKGAHA@minkernel?2ntdll?2ldrddag?4c@"}
+{"/rva":1249992,"/size":0,"/vaddr":6443700936,"@id":"??_C@_0BB@DBFDAGDJ@LdrCreateEnclave@"}
+{"/rva":1250968,"/size":0,"/vaddr":6443701912,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine@"}
+{"/rva":1248712,"/size":0,"/vaddr":6443699656,"@id":"??_C@_0BK@DFNKGAHA@minkernel?2ntdll?2ldrddag?4c@"}
 {"/rva":79100,"/size":116,"/vaddr":6442530044,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":839604,"/size":232,"/vaddr":6443290548,"@id":"LdrpCreatePendingEnclaveModule"}
-{"/rva":1483712,"/size":0,"/vaddr":6443934656,"@id":"LdrpWorkQueueLock"}
+{"/rva":1487808,"/size":0,"/vaddr":6443938752,"@id":"LdrpWorkQueueLock"}
 {"/rva":654656,"/size":0,"/vaddr":6443105600,"@id":"NtRollforwardTransactionManager"}
 {"/rva":288992,"/size":1648,"/vaddr":6442739936,"@id":"RtlGetFileMUIPath"}
 {"/rva":120976,"/size":656,"/vaddr":6442571920,"@id":"RtlGetFullPathName_UstrEx"}
@@ -16,7 +16,7 @@
 {"/rva":51104,"/size":376,"/vaddr":6442502048,"@id":"RtlpIdnToUnicodeWorker"}
 {"/rva":657728,"/size":48,"/vaddr":6443108672,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":1001472,"/size":212,"/vaddr":6443452416,"@id":"RtlpSetHeapDebuggingInformation"}
-{"/rva":1488424,"/size":0,"/vaddr":6443939368,"@id":"TppPoolpGlobalPoolLock"}
+{"/rva":1492520,"/size":0,"/vaddr":6443943464,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1194168,"/size":0,"/vaddr":6443645112,"@id":"__real@3fc99999999643a3"}
 {"/rva":615824,"/size":0,"/vaddr":6443066768,"@id":"_itow_s"}
 {"/rva":619856,"/size":96,"/vaddr":6443070800,"@id":"sscanf_s"}

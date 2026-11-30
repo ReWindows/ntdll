@@ -1,8 +1,8 @@
-{"/rva":1254240,"/size":0,"/vaddr":6443705184,"@id":"??_C@_0BD@JDIKDNHA@LdrShutdownProcess@"}
-{"/rva":1263632,"/size":0,"/vaddr":6443714576,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CF@"}
-{"/rva":1270576,"/size":0,"/vaddr":6443721520,"@id":"??_C@_0KB@NKIJHLHC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5@"}
+{"/rva":1254256,"/size":0,"/vaddr":6443705200,"@id":"??_C@_0BD@JDIKDNHA@LdrShutdownProcess@"}
+{"/rva":1263648,"/size":0,"/vaddr":6443714592,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CF@"}
+{"/rva":1270592,"/size":0,"/vaddr":6443721536,"@id":"??_C@_0KB@NKIJHLHC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5@"}
 {"/rva":1206352,"/size":0,"/vaddr":6443657296,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
-{"/rva":1306328,"/size":0,"/vaddr":6443757272,"@id":"??_C@_1BE@NPGPGCB@?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe@"}
+{"/rva":1306344,"/size":0,"/vaddr":6443757288,"@id":"??_C@_1BE@NPGPGCB@?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe@"}
 {"/rva":1187272,"/size":0,"/vaddr":6443638216,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":1188760,"/size":0,"/vaddr":6443639704,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":1206976,"/size":0,"/vaddr":6443657920,"@id":"??_C@_1IC@FCEANDLG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5@"}
@@ -21,12 +21,12 @@
 {"/rva":6672,"/size":80,"/vaddr":6442457616,"@id":"RtlMapSecurityErrorToNtStatus"}
 {"/rva":306688,"/size":32,"/vaddr":6442757632,"@id":"RtlULongLongMult"}
 {"/rva":542284,"/size":192,"/vaddr":6442993228,"@id":"RtlpHpLargeAllocSize"}
-{"/rva":1489809,"/size":0,"/vaddr":6443940753,"@id":"RtlpIsDrainRequired"}
+{"/rva":1493905,"/size":0,"/vaddr":6443944849,"@id":"RtlpIsDrainRequired"}
 {"/rva":244140,"/size":148,"/vaddr":6442695084,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/rva":410360,"/size":88,"/vaddr":6442861304,"@id":"RtlpOptimizeConditionVariableWaitList"}
 {"/rva":954704,"/size":96,"/vaddr":6443405648,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":60212,"/size":96,"/vaddr":6442511156,"@id":"RtlpUpdateUCRIndexInsert"}
-{"/rva":1478596,"/size":0,"/vaddr":6443929540,"@id":"SRWLockSpinCycleCount"}
+{"/rva":1482692,"/size":0,"/vaddr":6443933636,"@id":"SRWLockSpinCycleCount"}
 {"/rva":908484,"/size":124,"/vaddr":6443359428,"@id":"SetAssertBufferPtrinPeb"}
 {"/rva":344896,"/size":80,"/vaddr":6442795840,"@id":"TppCheckForTransactions"}
 {"/rva":75864,"/size":104,"/vaddr":6442526808,"@id":"TppIopValidateIo"}
@@ -35,5 +35,5 @@
 {"/rva":657280,"/size":32,"/vaddr":6443108224,"@id":"ZwWaitForWorkViaWorkerFactory"}
 {"/rva":1195600,"/size":0,"/vaddr":6443646544,"@id":"__real@3f2e7517ef6d98f8"}
 {"/rva":579744,"/size":28,"/vaddr":6443030688,"@id":"_vscprintf"}
-{"/rva":1477688,"/size":0,"/vaddr":6443928632,"@id":"gSystemLocale"}
+{"/rva":1481784,"/size":0,"/vaddr":6443932728,"@id":"gSystemLocale"}
 {"/rva":1188200,"/size":0,"/vaddr":6443639144,"@id":"szSlashDynamicDst"}

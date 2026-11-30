@@ -1,11 +1,11 @@
 {"/rva":1198992,"/size":0,"/vaddr":6443649936,"@id":"??_C@_0BC@EKFCNHAB@LdrpNameToOrdinal@"}
-{"/rva":1296648,"/size":0,"/vaddr":6443747592,"@id":"??_C@_0BD@CCCOPIHC@FrontHeapLockCount@"}
+{"/rva":1296664,"/size":0,"/vaddr":6443747608,"@id":"??_C@_0BD@CCCOPIHC@FrontHeapLockCount@"}
 {"/rva":1198792,"/size":0,"/vaddr":6443649736,"@id":"??_C@_0BK@PLPGIOHA@minkernel?2ntdll?2ldrsnap?4c@"}
 {"/rva":538076,"/size":112,"/vaddr":6442989020,"@id":"EtwpAllocateUmGuidEntry"}
 {"/rva":349752,"/size":44,"/vaddr":6442800696,"@id":"EtwpWaitForBufferReferenceCount"}
 {"/rva":523968,"/size":0,"/vaddr":6442974912,"@id":"LdrQueryModuleInfoLocalLoaderUnlock32"}
 {"/rva":394292,"/size":68,"/vaddr":6442845236,"@id":"LdrpDependencyExist"}
-{"/rva":1247328,"/size":0,"/vaddr":6443698272,"@id":"M_strAceEmailPrefix"}
+{"/rva":1247344,"/size":0,"/vaddr":6443698288,"@id":"M_strAceEmailPrefix"}
 {"/rva":644784,"/size":0,"/vaddr":6443095728,"@id":"NtApphelpCacheControl"}
 {"/rva":648736,"/size":0,"/vaddr":6443099680,"@id":"NtCreateUserProcess"}
 {"/rva":1105224,"/size":92,"/vaddr":6443556168,"@id":"RtlHpHeapManagerStart"}
@@ -14,7 +14,7 @@
 {"/rva":835104,"/size":48,"/vaddr":6443286048,"@id":"RtlQueryThreadProfiling"}
 {"/rva":541392,"/size":0,"/vaddr":6442992336,"@id":"RtlReportSqmEscalation"}
 {"/rva":397056,"/size":96,"/vaddr":6442848000,"@id":"RtlUpcaseUnicodeToOemN"}
-{"/rva":1479760,"/size":0,"/vaddr":6443930704,"@id":"RtlpDynamicFunctionTableLock"}
+{"/rva":1483856,"/size":0,"/vaddr":6443934800,"@id":"RtlpDynamicFunctionTableLock"}
 {"/rva":282220,"/size":180,"/vaddr":6442733164,"@id":"RtlpFcStartSubscriptionManager"}
 {"/rva":517424,"/size":128,"/vaddr":6442968368,"@id":"RtlpHpLfhBucketAllocateSlot"}
 {"/rva":1123600,"/size":156,"/vaddr":6443574544,"@id":"TppETWCallbackStop"}
