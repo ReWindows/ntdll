@@ -10,6 +10,7 @@
 {"@id":"RtlImpersonateSelf","symbol_ids":["RtlImpersonateSelf"]}
 {"@id":"RtlRestoreContext","symbol_ids":["RtlRestoreContext"]}
 {"@id":"RtlRestoreLastWin32Error","symbol_ids":["RtlRestoreLastWin32Error","RtlSetLastWin32Error"]}
+{"@id":"RtlWow64GetSharedInfoProcess","symbol_ids":["RtlWow64GetSharedInfoProcess"]}
 {"@id":"RtlpComputeMergedAcl2","symbol_ids":["RtlpComputeMergedAcl2"]}
 {"@id":"RtlpTpIoCallback","symbol_ids":["RtlpTpIoCallback"]}
 {"@id":"TpReleaseAlpcCompletion","symbol_ids":["TpReleaseAlpcCompletion"]}

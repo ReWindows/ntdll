@@ -2,6 +2,7 @@
 {"@id":"LdrRemoveLoadAsDataTable$fin$0","symbol_ids":["LdrRemoveLoadAsDataTable$fin$0"]}
 {"@id":"LdrResGetRCConfig","symbol_ids":["LdrResGetRCConfig"]}
 {"@id":"LdrpCompareServiceChecksum","symbol_ids":["LdrpCompareServiceChecksum"]}
+{"@id":"NtCallEnclave","symbol_ids":["NtCallEnclave","ZwCallEnclave"]}
 {"@id":"NtDeleteDriverEntry","symbol_ids":["NtDeleteDriverEntry","ZwDeleteDriverEntry"]}
 {"@id":"NtMakePermanentObject","symbol_ids":["NtMakePermanentObject","ZwMakePermanentObject"]}
 {"@id":"NtReplyWaitReceivePortEx","symbol_ids":["NtReplyWaitReceivePortEx","ZwReplyWaitReceivePortEx"]}

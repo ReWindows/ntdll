@@ -2,6 +2,7 @@
 {"@id":"LdrpMapDllFullPath","symbol_ids":["LdrpMapDllFullPath"]}
 {"@id":"NtCancelIoFileEx","symbol_ids":["NtCancelIoFileEx","ZwCancelIoFileEx"]}
 {"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel","symbol_ids":["OpenGlobalizationUserSettingsKey_ForSingleUserModel"]}
+{"@id":"ResCKeInitRuntimeViewEx","symbol_ids":["ResCKeInitRuntimeViewEx"]}
 {"@id":"ResCKeOpenRuntimeView","symbol_ids":["ResCKeOpenRuntimeView"]}
 {"@id":"RtlAvlRemoveNode","symbol_ids":["RtlAvlRemoveNode"]}
 {"@id":"RtlGetFrame","symbol_ids":["RtlGetFrame"]}
@@ -9,6 +10,5 @@
 {"@id":"RtlOsDeploymentState","symbol_ids":["RtlOsDeploymentState"]}
 {"@id":"RtlpAllocateUserBlockFromHeap","symbol_ids":["RtlpAllocateUserBlockFromHeap"]}
 {"@id":"RtlpHeapQueryTotalReserveSize","symbol_ids":["RtlpHeapQueryTotalReserveSize"]}
-{"@id":"RtlpOpenImageFileOptionsKey","symbol_ids":["RtlpOpenImageFileOptionsKey"]}
 {"@id":"RtlpUpdateHeapWatermarks","symbol_ids":["RtlpUpdateHeapWatermarks"]}
 {"@id":"TppAllocAlpcCompletion$fin$1","symbol_ids":["TppAllocAlpcCompletion$fin$1"]}

@@ -10,6 +10,7 @@
 {"@id":"RtlQueryInformationActiveActivationContext","symbol_ids":["RtlQueryInformationActiveActivationContext"]}
 {"@id":"RtlQueryProcessHeapInformation","symbol_ids":["RtlQueryProcessHeapInformation"]}
 {"@id":"RtlSetAttributesSecurityDescriptor","symbol_ids":["RtlSetAttributesSecurityDescriptor"]}
+{"@id":"RtlSetProxiedProcessId","symbol_ids":["RtlSetProxiedProcessId"]}
 {"@id":"RtlWow64GetThreadSelectorEntry","symbol_ids":["RtlWow64GetThreadSelectorEntry"]}
 {"@id":"RtlpGetLowFragHeapMetadataSize","symbol_ids":["RtlpGetLowFragHeapMetadataSize"]}
 {"@id":"RtlpLowFragHeapAllocateFromZone","symbol_ids":["RtlpLowFragHeapAllocateFromZone"]}

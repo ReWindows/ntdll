@@ -3,6 +3,7 @@
 {"@id":"LdrpBuildForwarderLink","symbol_ids":["LdrpBuildForwarderLink"]}
 {"@id":"LdrpLogDllStateEx2","symbol_ids":["LdrpLogDllStateEx2"]}
 {"@id":"LdrpTargetCompare","symbol_ids":["LdrpTargetCompare"]}
+{"@id":"NtNotifyChangeDirectoryFileEx","symbol_ids":["NtNotifyChangeDirectoryFileEx","ZwNotifyChangeDirectoryFileEx"]}
 {"@id":"NtReplyWaitReceivePort","symbol_ids":["NtReplyWaitReceivePort","ZwReplyWaitReceivePort"]}
 {"@id":"PsspDumpObject_Mutant","symbol_ids":["PsspDumpObject_Mutant"]}
 {"@id":"ReadStringDelimited#2","symbol_ids":["ReadStringDelimited"]}

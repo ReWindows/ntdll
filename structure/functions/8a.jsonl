@@ -1,6 +1,7 @@
 {"@id":"LdrUnlockLoaderLock","symbol_ids":["LdrUnlockLoaderLock"]}
 {"@id":"LdrpGetFromMUIMemCache","symbol_ids":["LdrpGetFromMUIMemCache"]}
 {"@id":"LdrpInitializeApplicationVerifierPackage","symbol_ids":["LdrpInitializeApplicationVerifierPackage"]}
+{"@id":"LdrpPayloadRestrictionMitigationsEnabled","symbol_ids":["LdrpPayloadRestrictionMitigationsEnabled"]}
 {"@id":"NtAlpcConnectPortEx","symbol_ids":["NtAlpcConnectPortEx","ZwAlpcConnectPortEx"]}
 {"@id":"NtCommitTransaction","symbol_ids":["NtCommitTransaction","ZwCommitTransaction"]}
 {"@id":"NtQueryMultipleValueKey","symbol_ids":["NtQueryMultipleValueKey","ZwQueryMultipleValueKey"]}

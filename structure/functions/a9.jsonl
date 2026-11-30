@@ -1,5 +1,6 @@
 {"@id":"EtwpAddLogHeaderToLogFile","symbol_ids":["EtwpAddLogHeaderToLogFile"]}
 {"@id":"LdrVerifyImageMatchesChecksumEx$filt$1","symbol_ids":["LdrVerifyImageMatchesChecksumEx$filt$1"]}
+{"@id":"LdrpCompareModuleName","symbol_ids":["LdrpCompareModuleName"]}
 {"@id":"LdrpFindLoadedDllByMappingFile","symbol_ids":["LdrpFindLoadedDllByMappingFile"]}
 {"@id":"LdrpMergeLangFallbackLists","symbol_ids":["LdrpMergeLangFallbackLists"]}
 {"@id":"NtQueryInformationThread","symbol_ids":["NtQueryInformationThread","ZwQueryInformationThread"]}
@@ -8,6 +9,7 @@
 {"@id":"RtlDeregisterWaitEx$fin$0","symbol_ids":["RtlDeregisterWaitEx$fin$0"]}
 {"@id":"RtlGetFullPathName_U","symbol_ids":["RtlGetFullPathName_U"]}
 {"@id":"RtlGetVersion","symbol_ids":["RtlGetVersion"]}
+{"@id":"RtlQueryThreadPlaceholderCompatibilityMode","symbol_ids":["RtlQueryThreadPlaceholderCompatibilityMode"]}
 {"@id":"RtlQueryVolumeDiskSpeedPolicy","symbol_ids":["RtlQueryVolumeDiskSpeedPolicy"]}
 {"@id":"RtlValidSid","symbol_ids":["RtlValidSid"]}
 {"@id":"RtlpHpLfhSubsegmentFindEmptyUnits","symbol_ids":["RtlpHpLfhSubsegmentFindEmptyUnits"]}

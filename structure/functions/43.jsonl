@@ -2,10 +2,12 @@
 {"@id":"NtEnumerateBootEntries","symbol_ids":["NtEnumerateBootEntries","ZwEnumerateBootEntries"]}
 {"@id":"NtSetSystemEnvironmentValueEx","symbol_ids":["NtSetSystemEnvironmentValueEx","ZwSetSystemEnvironmentValueEx"]}
 {"@id":"NtdllpFreeStringRoutine","symbol_ids":["NtdllpFreeStringRoutine","RtlDeleteBoundaryDescriptor"]}
+{"@id":"RtlCallEnclave","symbol_ids":["RtlCallEnclave"]}
 {"@id":"RtlGetUserInfoHeap$fin$1","symbol_ids":["RtlGetUserInfoHeap$fin$1"]}
 {"@id":"RtlUnlockCurrentThread","symbol_ids":["RtlUnlockCurrentThread"]}
 {"@id":"RtlpHpSegFree","symbol_ids":["RtlpHpSegFree"]}
 {"@id":"RtlpHpStackDbLogStackDbSnapshot","symbol_ids":["RtlpHpStackDbLogStackDbSnapshot"]}
+{"@id":"RtlpHpTlLogGCScheduled","symbol_ids":["RtlpHpTlLogGCScheduled"]}
 {"@id":"RtlpReportHeapFailure","symbol_ids":["RtlpReportHeapFailure"]}
 {"@id":"RtlpTpETWCallbackStop","symbol_ids":["RtlpTpETWCallbackStop","TppETWCallbackStop"]}
 {"@id":"TpPostWork","symbol_ids":["TpPostWork"]}

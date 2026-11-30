@@ -9,6 +9,7 @@
 {"@id":"RtlAllocateMemoryBlockLookaside","symbol_ids":["RtlAllocateMemoryBlockLookaside"]}
 {"@id":"RtlCheckHeldCriticalSections","symbol_ids":["RtlCheckHeldCriticalSections"]}
 {"@id":"RtlDecodePointer","symbol_ids":["RtlDecodePointer"]}
+{"@id":"RtlInitializeCorrelationVector","symbol_ids":["RtlInitializeCorrelationVector"]}
 {"@id":"RtlQueryTimeZoneInformation","symbol_ids":["RtlQueryTimeZoneInformation"]}
 {"@id":"RtlUnlockModuleSection","symbol_ids":["RtlUnlockModuleSection"]}
 {"@id":"RtlpGuardSynchronizeRestorePc","symbol_ids":["RtlpGuardSynchronizeRestorePc"]}
@@ -17,4 +18,3 @@
 {"@id":"RtlpWnfWalkUserSubscriptionList$fin$0","symbol_ids":["RtlpWnfWalkUserSubscriptionList$fin$0"]}
 {"@id":"TpAllocIoCompletion$fin$0","symbol_ids":["TpAllocIoCompletion$fin$0"]}
 {"@id":"TppInitializeTimerSubQueue","symbol_ids":["TppInitializeTimerSubQueue"]}
-{"@id":"_ResCGetRegistryFlags","symbol_ids":["_ResCGetRegistryFlags"]}

@@ -6,6 +6,7 @@
 {"@id":"NtFlushVirtualMemory","symbol_ids":["NtFlushVirtualMemory","ZwFlushVirtualMemory"]}
 {"@id":"NtQueryInformationEnlistment","symbol_ids":["NtQueryInformationEnlistment","ZwQueryInformationEnlistment"]}
 {"@id":"RtlCheckPortableOperatingSystem","symbol_ids":["RtlCheckPortableOperatingSystem"]}
+{"@id":"RtlCreateInvertedFunctionTableCacheEntry","symbol_ids":["RtlCreateInvertedFunctionTableCacheEntry"]}
 {"@id":"RtlDecodeRemotePointer","symbol_ids":["RtlDecodeRemotePointer"]}
 {"@id":"RtlQueueWorkItem","symbol_ids":["RtlQueueWorkItem"]}
 {"@id":"RtlRealPredecessor","symbol_ids":["RtlRealPredecessor"]}
@@ -13,6 +14,5 @@
 {"@id":"RtlpExecuteHandlerForUnwind","symbol_ids":["RtlpExecuteHandlerForUnwind"]}
 {"@id":"RtlpInitializeUserList","symbol_ids":["RtlpInitializeUserList"]}
 {"@id":"RtlpWaitOnAddressWithTimeout","symbol_ids":["RtlpWaitOnAddressWithTimeout"]}
-{"@id":"SbpRecalculateDynamicContext","symbol_ids":["SbpRecalculateDynamicContext"]}
 {"@id":"TpCallbackLeaveCriticalSectionOnCompletion","symbol_ids":["TpCallbackLeaveCriticalSectionOnCompletion"]}
 {"@id":"_except1","symbol_ids":["_except1"]}

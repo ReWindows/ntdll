@@ -1,4 +1,5 @@
 {"@id":"ComposeHangulLVT","symbol_ids":["ComposeHangulLVT"]}
+{"@id":"GetProcessIptTraceSize","symbol_ids":["GetProcessIptTraceSize"]}
 {"@id":"LdrpDoPostSnapWork","symbol_ids":["LdrpDoPostSnapWork"]}
 {"@id":"LdrpFindTlsEntry","symbol_ids":["LdrpFindTlsEntry"]}
 {"@id":"LdrpInitializeDllPath","symbol_ids":["LdrpInitializeDllPath"]}
@@ -9,6 +10,8 @@
 {"@id":"RtlMultiAppendUnicodeStringBuffer","symbol_ids":["RtlMultiAppendUnicodeStringBuffer"]}
 {"@id":"RtlSidIsHigherLevel","symbol_ids":["RtlSidIsHigherLevel"]}
 {"@id":"RtlpGetHeapProtection","symbol_ids":["RtlpGetHeapProtection"]}
+{"@id":"RtlpGetLastContiguosBase64Position","symbol_ids":["RtlpGetLastContiguosBase64Position"]}
+{"@id":"RtlpLogHeapUnlockEvent","symbol_ids":["RtlpLogHeapUnlockEvent"]}
 {"@id":"RtlpMuiRegConfigListAddLanguage","symbol_ids":["RtlpMuiRegConfigListAddLanguage"]}
 {"@id":"RtlpWow64ThunkEnvironment32To64","symbol_ids":["RtlpWow64ThunkEnvironment32To64"]}
 {"@id":"TpSetTimerEx","symbol_ids":["TpSetTimerEx"]}

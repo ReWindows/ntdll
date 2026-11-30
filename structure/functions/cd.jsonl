@@ -6,8 +6,10 @@
 {"@id":"NtGetNextProcess","symbol_ids":["NtGetNextProcess","ZwGetNextProcess"]}
 {"@id":"ResCCultureMapCreateAndPopulate","symbol_ids":["ResCCultureMapCreateAndPopulate"]}
 {"@id":"RtlControlStackTraceDataBase","symbol_ids":["RtlControlStackTraceDataBase"]}
+{"@id":"RtlInitializeHeapGC","symbol_ids":["RtlInitializeHeapGC"]}
 {"@id":"RtlpFreeActivationContextStackFrame","symbol_ids":["RtlpFreeActivationContextStackFrame"]}
 {"@id":"RtlpGetStackLimits","symbol_ids":["RtlpGetStackLimits"]}
+{"@id":"RtlpOpenImageFileOptionsKeyEx","symbol_ids":["RtlpOpenImageFileOptionsKeyEx"]}
 {"@id":"SbGetContextDetailsById","symbol_ids":["SbGetContextDetailsById"]}
 {"@id":"WerEscalationLazyInit","symbol_ids":["WerEscalationLazyInit"]}
 {"@id":"_ResGetFileSizeEx","symbol_ids":["_ResGetFileSizeEx"]}

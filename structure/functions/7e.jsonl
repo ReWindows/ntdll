@@ -1,5 +1,6 @@
 {"@id":"CsrClientConnectToServer","symbol_ids":["CsrClientConnectToServer"]}
 {"@id":"ImportTablepInsertFunctionSorted","symbol_ids":["ImportTablepInsertFunctionSorted","ImportTablepInsertModuleSorted"]}
+{"@id":"LdrIsEnclaveAddress","symbol_ids":["LdrIsEnclaveAddress"]}
 {"@id":"NtOpenThreadToken","symbol_ids":["NtOpenThreadToken","ZwOpenThreadToken"]}
 {"@id":"NtUnloadKeyEx","symbol_ids":["NtUnloadKeyEx","ZwUnloadKeyEx"]}
 {"@id":"NtdllHkINLPCWPSTRUCT_W","symbol_ids":["NtdllHkINLPCWPSTRUCT_W"]}
@@ -10,11 +11,9 @@
 {"@id":"RtlTimeToTimeFields","symbol_ids":["RtlTimeToTimeFields"]}
 {"@id":"RtlpComputeDllPath","symbol_ids":["RtlpComputeDllPath"]}
 {"@id":"RtlpHpLfhSubsegmentCreate","symbol_ids":["RtlpHpLfhSubsegmentCreate"]}
-{"@id":"RtlpHpProtectHeap","symbol_ids":["RtlpHpProtectHeap"]}
 {"@id":"RtlpInsertAssemblyStorageMapEntry","symbol_ids":["RtlpInsertAssemblyStorageMapEntry"]}
 {"@id":"TpInitializePackage","symbol_ids":["TpInitializePackage"]}
 {"@id":"TppPrepareDirectParams","symbol_ids":["TppPrepareDirectParams"]}
-{"@id":"WerpGetProcessSnapshot","symbol_ids":["WerpGetProcessSnapshot"]}
 {"@id":"_input_l","symbol_ids":["_input_l"]}
 {"@id":"_itoa","symbol_ids":["_itoa"]}
 {"@id":"sqrt","symbol_ids":["sqrt"]}

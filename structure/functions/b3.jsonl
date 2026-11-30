@@ -1,6 +1,7 @@
 {"@id":"BasepInitializeFindFileHandle","symbol_ids":["BasepInitializeFindFileHandle"]}
 {"@id":"CfgAddressToBitState","symbol_ids":["CfgAddressToBitState"]}
 {"@id":"EvtIntReportEventAndSourceAsync","symbol_ids":["EvtIntReportEventAndSourceAsync"]}
+{"@id":"LdrpDeleteEnclave","symbol_ids":["LdrpDeleteEnclave"]}
 {"@id":"LdrpDereferenceModule","symbol_ids":["LdrpDereferenceModule"]}
 {"@id":"NtCreateFile","symbol_ids":["NtCreateFile","ZwCreateFile"]}
 {"@id":"NtSuspendThread","symbol_ids":["NtSuspendThread","ZwSuspendThread"]}

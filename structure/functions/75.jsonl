@@ -2,6 +2,7 @@
 {"@id":"LdrpPrepareModuleForExecution","symbol_ids":["LdrpPrepareModuleForExecution"]}
 {"@id":"NtQuerySystemEnvironmentValue","symbol_ids":["NtQuerySystemEnvironmentValue","ZwQuerySystemEnvironmentValue"]}
 {"@id":"ResCCultureMapPopulate","symbol_ids":["ResCCultureMapPopulate"]}
+{"@id":"RtlCSparseBitmapBitsClear","symbol_ids":["RtlCSparseBitmapBitsClear"]}
 {"@id":"RtlCreateEnvironment","symbol_ids":["RtlCreateEnvironment"]}
 {"@id":"RtlInsertInvertedFunctionTable","symbol_ids":["RtlInsertInvertedFunctionTable"]}
 {"@id":"RtlIsThreadWithinLoaderCallout","symbol_ids":["RtlIsThreadWithinLoaderCallout"]}

@@ -3,6 +3,7 @@
 {"@id":"NtQuerySymbolicLinkObject","symbol_ids":["NtQuerySymbolicLinkObject","ZwQuerySymbolicLinkObject"]}
 {"@id":"NtSetThreadExecutionState","symbol_ids":["NtSetThreadExecutionState","ZwSetThreadExecutionState"]}
 {"@id":"RtlDecompressFragmentNS","symbol_ids":["RtlDecompressFragmentNS"]}
+{"@id":"RtlpHpHeapProtect","symbol_ids":["RtlpHpHeapProtect"]}
 {"@id":"RtlpOptimizeWaitOnAddressWaitList","symbol_ids":["RtlpOptimizeWaitOnAddressWaitList"]}
 {"@id":"RtlpProbeUserBufferSafe","symbol_ids":["RtlpProbeUserBufferSafe"]}
 {"@id":"TppAlpcpFree","symbol_ids":["TppAlpcpFree"]}

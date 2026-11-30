@@ -3,6 +3,7 @@
 {"@id":"NtAlpcDisconnectPort","symbol_ids":["NtAlpcDisconnectPort","ZwAlpcDisconnectPort"]}
 {"@id":"NtOpenSemaphore","symbol_ids":["NtOpenSemaphore","ZwOpenSemaphore"]}
 {"@id":"NtQuerySecurityObject","symbol_ids":["NtQuerySecurityObject","ZwQuerySecurityObject"]}
+{"@id":"RtlDosLongPathNameToRelativeNtPathName_U_WithStatus","symbol_ids":["RtlDosLongPathNameToRelativeNtPathName_U_WithStatus"]}
 {"@id":"RtlGetThreadPreferredUILanguages","symbol_ids":["RtlGetThreadPreferredUILanguages"]}
 {"@id":"TpIsTimerSet","symbol_ids":["TpIsTimerSet"]}
 {"@id":"TppTimerpValidateTimer","symbol_ids":["TppTimerpValidateTimer"]}

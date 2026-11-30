@@ -1,13 +1,13 @@
 {"@id":"LdrQueryImageFileExecutionOptions","symbol_ids":["LdrQueryImageFileExecutionOptions"]}
+{"@id":"LdrpFindOrPrepareEnclaveModule","symbol_ids":["LdrpFindOrPrepareEnclaveModule"]}
 {"@id":"LdrpNameToOrdinal","symbol_ids":["LdrpNameToOrdinal"]}
 {"@id":"NtClearEvent","symbol_ids":["NtClearEvent","ZwClearEvent"]}
 {"@id":"NtUmsThreadYield","symbol_ids":["NtUmsThreadYield","ZwUmsThreadYield"]}
 {"@id":"RtlAnsiCharToUnicodeChar","symbol_ids":["RtlAnsiCharToUnicodeChar"]}
 {"@id":"RtlSetSearchPathMode","symbol_ids":["RtlSetSearchPathMode"]}
 {"@id":"RtlpFindNextActivationContextSection","symbol_ids":["RtlpFindNextActivationContextSection"]}
+{"@id":"RtlpHpVsSubsegmentFree","symbol_ids":["RtlpHpVsSubsegmentFree"]}
 {"@id":"RtlpReferenceCurrentDirectory","symbol_ids":["RtlpReferenceCurrentDirectory"]}
-{"@id":"RtlpSparseBitmapCtxPrepareRanges","symbol_ids":["RtlpSparseBitmapCtxPrepareRanges"]}
-{"@id":"RtlpValidKnownAce","symbol_ids":["RtlpValidKnownAce"]}
 {"@id":"SignalStartWerSvc","symbol_ids":["SignalStartWerSvc"]}
 {"@id":"_ResFindFirstFileExW","symbol_ids":["_ResFindFirstFileExW"]}
 {"@id":"write_multi_char","symbol_ids":["write_multi_char"]}

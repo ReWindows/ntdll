@@ -10,6 +10,7 @@
 {"@id":"RtlGetSuiteMask","symbol_ids":["RtlGetSuiteMask"]}
 {"@id":"RtlIsCriticalSectionLocked","symbol_ids":["RtlIsCriticalSectionLocked"]}
 {"@id":"RtlValidateHeap","symbol_ids":["RtlValidateHeap"]}
+{"@id":"RtlpHpHeapCreate","symbol_ids":["RtlpHpHeapCreate"]}
 {"@id":"RtlpHpLfhBucketInitialize","symbol_ids":["RtlpHpLfhBucketInitialize"]}
 {"@id":"RtlpQueryCriticalSectionOwnerInformation","symbol_ids":["RtlpQueryCriticalSectionOwnerInformation"]}
 {"@id":"RtlpReAllocateHeap$filt$4","symbol_ids":["RtlpReAllocateHeap$filt$4"]}
