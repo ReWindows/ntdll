@@ -1,6 +1,6 @@
-{"/rva":1689600,"/size":0,"/vaddr":6444140544,"@id":"??_C@_0BB@DBFDAGDJ@LdrCreateEnclave@"}
+{"/rva":1689608,"/size":0,"/vaddr":6444140552,"@id":"??_C@_0BB@DBFDAGDJ@LdrCreateEnclave@"}
 {"/rva":1556584,"/size":0,"/vaddr":6444007528,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine@"}
-{"/rva":1665536,"/size":0,"/vaddr":6444116480,"@id":"??_C@_1CE@GJJBJPEE@?$AAF?$AAe?$AAa?$AAt?$AAu?$AAr?$AAe?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAm?$AAe@"}
+{"/rva":1665752,"/size":0,"/vaddr":6444116696,"@id":"??_C@_1CE@GJJBJPEE@?$AAF?$AAe?$AAa?$AAt?$AAu?$AAr?$AAe?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAm?$AAe@"}
 {"/procedure_size":18,"/rva":1127112,"/size":18,"/vaddr":6443578056,"@id":"LZ4HC_rotatePattern"}
 {"/rva":671632,"/size":112,"/vaddr":6443122576,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":358376,"/size":232,"/vaddr":6442809320,"@id":"LdrpCreatePendingEnclaveModule"}
@@ -25,8 +25,8 @@
 {"/rva":1461152,"/size":48,"/vaddr":6443912096,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":1328896,"/size":300,"/vaddr":6443779840,"@id":"RtlpSetHeapDebuggingInformation"}
 {"/rva":1499712,"/size":64,"/vaddr":6443950656,"@id":"ScpCfgHandleInvalidCallTarget_Nop"}
-{"/rva":1909376,"/size":0,"/vaddr":6444360320,"@id":"TppMaximumGroups"}
-{"/rva":1909416,"/size":0,"/vaddr":6444360360,"@id":"TppPoolpGlobalPoolLock"}
+{"/rva":1909360,"/size":0,"/vaddr":6444360304,"@id":"TppMaximumGroups"}
+{"/rva":1909408,"/size":0,"/vaddr":6444360352,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1625784,"/size":0,"/vaddr":6444076728,"@id":"__real@3fc99999999643a3"}
 {"/rva":1243344,"/size":0,"/vaddr":6443694288,"@id":"_itow_s"}
 {"/rva":1247408,"/size":96,"/vaddr":6443698352,"@id":"sscanf_s"}

@@ -1,4 +1,4 @@
-{"/rva":1802312,"/size":0,"/vaddr":6444253256,"@id":"Feature_PackagedComElevationSupport_v2__private_descriptor"}
+{"/rva":1802440,"/size":0,"/vaddr":6444253384,"@id":"Feature_PackagedComElevationSupport_v2__private_descriptor"}
 {"/rva":571820,"/size":360,"/vaddr":6443022764,"@id":"LdrpLoadPatchedNtdll"}
 {"/rva":1445296,"/size":0,"/vaddr":6443896240,"@id":"NtAccessCheck"}
 {"/rva":1449664,"/size":0,"/vaddr":6443900608,"@id":"NtAlpcOpenSenderProcess"}
@@ -11,13 +11,13 @@
 {"/rva":1273392,"/size":160,"/vaddr":6443724336,"@id":"RtlpQueryProcessDebugInformationFromWow64"}
 {"/procedure_size":68,"/rva":1484196,"/size":68,"/vaddr":6443935140,"@id":"TpAllocPoolInternal$fin$1"}
 {"/rva":95264,"/size":928,"/vaddr":6442546208,"@id":"TppCleanupGroupMemberInitialize"}
-{"/rva":1909400,"/size":0,"/vaddr":6444360344,"@id":"TppPoolpSerializedPool"}
+{"/rva":1909392,"/size":0,"/vaddr":6444360336,"@id":"TppPoolpSerializedPool"}
 {"/rva":1116800,"/size":0,"/vaddr":6443567744,"@id":"WinSqmCommonDatapointSetStreamEx"}
 {"/rva":1451008,"/size":32,"/vaddr":6443901952,"@id":"ZwCreateIoRing"}
 {"/rva":1452640,"/size":32,"/vaddr":6443903584,"@id":"ZwEnableLastKnownGood"}
 {"/rva":1458400,"/size":32,"/vaddr":6443909344,"@id":"ZwSetContextThread"}
 {"/rva":1888452,"/size":0,"/vaddr":6444339396,"@id":"__ft_g_token"}
-{"/rva":1690328,"/size":0,"/vaddr":6444141272,"@id":"__imp_RtlCaptureContext"}
+{"/rva":1690360,"/size":0,"/vaddr":6444141304,"@id":"__imp_RtlCaptureContext"}
 {"/rva":1621704,"/size":0,"/vaddr":6444072648,"@id":"__real@3fa3f197f1e85ed9"}
 {"/rva":1621640,"/size":0,"/vaddr":6444072584,"@id":"_fltused"}
 {"/rva":1894320,"/size":0,"/vaddr":6444345264,"@id":"gBaseAddress"}
