@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1433808,"/size":20,"@id":"Feature_573990203__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980820,"/size":188,"@id":"LdrpAcquireSchedulerSharedDataSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980836,"/size":188,"@id":"LdrpAcquireSchedulerSharedDataSlot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1088212,"/size":252,"@id":"LdrpCreateSoftwareEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1503760,"/size":136,"@id":"LdrpProtectedCopyMemory$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056428,"/size":180,"@id":"LdrpSetModuleSigningLevel"}
@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1478592,"/size":32,"@id":"NtQueryIoRingCapabilities"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1480000,"/size":32,"@id":"NtRevertContainerImpersonation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1285216,"/size":16,"@id":"RtlConvertToAutoInheritSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828496,"/size":64,"@id":"RtlFreeThreadActivationContextStack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562624,"/size":128,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835528,"/size":96,"@id":"RtlpHpLargeAllocGetMetadata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828512,"/size":64,"@id":"RtlFreeThreadActivationContextStack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562640,"/size":128,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835544,"/size":96,"@id":"RtlpHpLargeAllocGetMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365344,"/size":1008,"@id":"RtlpHpSizeHeapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1380160,"/size":48,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1288800,"/size":48,"@id":"ShipAssertGetBufferInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929104,"/size":56,"@id":"TppCallbackPerformDeferredWork"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929120,"/size":56,"@id":"TppCallbackPerformDeferredWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1256432,"/size":352,"@id":"_makepath_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1215696,"/size":96,"@id":"_wcslwr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1429972,"/size":541,"@id":"gen_bitlen"}

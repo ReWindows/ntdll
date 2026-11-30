@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1196500,"/size":164,"@id":"AVrfpEnableVerifierOptions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750240,"/size":480,"@id":"LdrGetDllHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750256,"/size":480,"@id":"LdrGetDllHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172064,"/size":1472,"@id":"LdrpConvertLangFallbackListToMultiSz"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926720,"/size":312,"@id":"LdrpLogDllRelocationEtwEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926736,"/size":312,"@id":"LdrpLogDllRelocationEtwEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115504,"/size":1264,"@id":"LdrpLogInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1471648,"/size":32,"@id":"NtAlpcImpersonateClientContainerOfPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469296,"/size":32,"@id":"NtQueryAttributesFile"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1086960,"/size":256,"@id":"RtlSetFeatureConfigurations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1318272,"/size":96,"@id":"RtlUpperString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1094048,"/size":176,"@id":"RtlpGetLocaleDataKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461840,"/size":260,"@id":"RtlpHpSegLfhVsCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":438736,"/size":188,"@id":"RtlpHpVaMgrCtxAllocatorFind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629808,"/size":352,"@id":"RtlpMuiRegLoadRegistryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986568,"/size":340,"@id":"SbpRetrieveCompatibilityManifest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461856,"/size":260,"@id":"RtlpHpSegLfhVsCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438752,"/size":188,"@id":"RtlpHpVaMgrCtxAllocatorFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629824,"/size":352,"@id":"RtlpMuiRegLoadRegistryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":986584,"/size":340,"@id":"SbpRetrieveCompatibilityManifest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1415808,"/size":866,"@id":"fill_window"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":515520,"/size":2752,"@id":"LdrGetProcedureAddressForCaller"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515536,"/size":2752,"@id":"LdrGetProcedureAddressForCaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283216,"/size":5456,"@id":"LdrLoadAlternateResourceModuleEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":880064,"/size":56,"@id":"LdrpHandleReplacedModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":880080,"/size":56,"@id":"LdrpHandleReplacedModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1498016,"/size":29,"@id":"LdrpSnapModule$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1473760,"/size":32,"@id":"NtCreateThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1477920,"/size":32,"@id":"NtQueryBootEntryOrder"}
@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1172424,"/size":272,"@id":"RtlGetExtendedContextLength3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1452264,"/size":188,"@id":"RtlUnicodeStringCatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1508588,"/size":67,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559620,"/size":956,"@id":"RtlpCSparseBitmapPageDecommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559636,"/size":956,"@id":"RtlpCSparseBitmapPageDecommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011860,"/size":108,"@id":"RtlpGetCustomCultureRegKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":455264,"/size":104,"@id":"RtlpHpLfhSlotInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455280,"/size":104,"@id":"RtlpHpLfhSlotInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239524,"/size":380,"@id":"RtlpHpSegMgrRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1499935,"/size":30,"@id":"RtlpProbeUserBufferSafe$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1179896,"/size":272,"@id":"SymCryptSha256Result"}

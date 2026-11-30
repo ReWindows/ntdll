@@ -1,7 +1,7 @@
 {"/rva":1597336,"/size":0,"/vaddr":6444048280,"@id":"??_C@_0BB@JMMKNFHP@?3?3?$CFhs?$CFu?4?$CFu?4?$CFu?4?$CFu@"}
-{"/rva":1580048,"/size":0,"/vaddr":6444030992,"@id":"??_C@_0DJ@HCAICHGM@Allocating?5a?5data?5table?5entry?5f@"}
+{"/rva":1580032,"/size":0,"/vaddr":6444030976,"@id":"??_C@_0DJ@HCAICHGM@Allocating?5a?5data?5table?5entry?5f@"}
 {"/rva":1585168,"/size":0,"/vaddr":6444036112,"@id":"??_C@_0EE@IDDLJONK@Packaged?5DLL?5search?5path?5comput@"}
-{"/rva":877344,"/size":224,"/vaddr":6443328288,"@id":"LdrpEventAddUnicodeString"}
+{"/rva":877360,"/size":224,"/vaddr":6443328304,"@id":"LdrpEventAddUnicodeString"}
 {"/rva":404748,"/size":96,"/vaddr":6442855692,"@id":"LdrpQueueDeferredTlsData"}
 {"/rva":1476704,"/size":0,"/vaddr":6443927648,"@id":"NtNotifyChangeMultipleKeys"}
 {"/rva":1468464,"/size":0,"/vaddr":6443919408,"@id":"NtQueryVirtualMemory"}
@@ -10,11 +10,11 @@
 {"/rva":1084736,"/size":16,"/vaddr":6443535680,"@id":"RtlCreateAtomTable"}
 {"/rva":1386208,"/size":608,"/vaddr":6443837152,"@id":"RtlDecompressFragmentLZNT1"}
 {"/rva":1025440,"/size":0,"/vaddr":6443476384,"@id":"RtlInitNlsTables"}
-{"/rva":773392,"/size":320,"/vaddr":6443224336,"@id":"RtlIpv6AddressToStringExW"}
-{"/rva":728336,"/size":608,"/vaddr":6443179280,"@id":"RtlMakeSelfRelativeSD"}
-{"/rva":951840,"/size":256,"/vaddr":6443402784,"@id":"RtlTimeToElapsedTimeFields"}
+{"/rva":773408,"/size":320,"/vaddr":6443224352,"@id":"RtlIpv6AddressToStringExW"}
+{"/rva":728352,"/size":608,"/vaddr":6443179296,"@id":"RtlMakeSelfRelativeSD"}
+{"/rva":951856,"/size":256,"/vaddr":6443402800,"@id":"RtlTimeToElapsedTimeFields"}
 {"/rva":1172696,"/size":84,"/vaddr":6443623640,"@id":"RtlpGetEntireXStateAreaLength2"}
-{"/rva":447136,"/size":312,"/vaddr":6442898080,"@id":"RtlpHpVaMgrRangeFind"}
+{"/rva":447152,"/size":312,"/vaddr":6442898096,"@id":"RtlpHpVaMgrRangeFind"}
 {"/rva":398864,"/size":112,"/vaddr":6442849808,"@id":"RtlpIsLFHZoneAllocation"}
 {"/rva":1203516,"/size":116,"/vaddr":6443654460,"@id":"RtlpValidAttributeAce"}
 {"/rva":1064576,"/size":96,"/vaddr":6443515520,"@id":"TpSetPoolThreadBasePriority"}

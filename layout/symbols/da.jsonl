@@ -1,7 +1,7 @@
 {"/rva":1640912,"/size":0,"/vaddr":6444091856,"@id":"??_C@_0BL@IACDIBFN@LdrpGenericExceptionFilter@"}
 {"/rva":1661488,"/size":0,"/vaddr":6444112432,"@id":"??_C@_0EH@KHJLEPEI@AVRF?3?5Failed?5to?5find?5?$GAVerifierS@"}
 {"/rva":1598352,"/size":0,"/vaddr":6444049296,"@id":"??_C@_0GP@CKEDAPEP@?$CIThis?9?$DOPrivateDynamicallyAlloca@"}
-{"/rva":1572216,"/size":0,"/vaddr":6444023160,"@id":"??_C@_17CNBAFMOM@?$AAA?$AAU?$AAX@"}
+{"/rva":1572200,"/size":0,"/vaddr":6444023144,"@id":"??_C@_17CNBAFMOM@?$AAA?$AAU?$AAX@"}
 {"/rva":1593856,"/size":0,"/vaddr":6444044800,"@id":"??_C@_1BG@OLJFPOOD@?$AAW?$AAP?$AA?3?$AA?1?$AA?1?$AAS?$AAK?$AAU?$AAI?$AAD@"}
 {"/rva":1660216,"/size":0,"/vaddr":6444111160,"@id":"??_C@_1BM@LMNMHOPK@?$AA?2?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?2@"}
 {"/rva":98512,"/size":240,"/vaddr":6442549456,"@id":"FindNodeOrParent"}
@@ -10,11 +10,11 @@
 {"/procedure_size":225,"/rva":1498096,"/size":225,"/vaddr":6443949040,"@id":"RtlGetImageFileMachines$filt$0"}
 {"/rva":1350528,"/size":0,"/vaddr":6443801472,"@id":"RtlGetNextUmsListItem"}
 {"/rva":1178908,"/size":84,"/vaddr":6443629852,"@id":"RtlLockProcessHeapOnProcessTerminate"}
-{"/rva":677728,"/size":0,"/vaddr":6443128672,"@id":"RtlUnicodeStringToAnsiSize"}
-{"/rva":811824,"/size":96,"/vaddr":6443262768,"@id":"RtlWow64GetCurrentMachine"}
+{"/rva":677744,"/size":0,"/vaddr":6443128688,"@id":"RtlUnicodeStringToAnsiSize"}
+{"/rva":811840,"/size":96,"/vaddr":6443262784,"@id":"RtlWow64GetCurrentMachine"}
 {"/rva":1329116,"/size":736,"/vaddr":6443780060,"@id":"RtlpAddLanguagesToMultiSZ"}
-{"/rva":478884,"/size":192,"/vaddr":6442929828,"@id":"RtlpHpLfhContextPrivateHeatMapCreate"}
-{"/rva":820096,"/size":736,"/vaddr":6443271040,"@id":"RtlpHpStackTraceAllocAdd"}
-{"/rva":488688,"/size":672,"/vaddr":6442939632,"@id":"TpWaitForTimer"}
+{"/rva":478900,"/size":192,"/vaddr":6442929844,"@id":"RtlpHpLfhContextPrivateHeatMapCreate"}
+{"/rva":820112,"/size":736,"/vaddr":6443271056,"@id":"RtlpHpStackTraceAllocAdd"}
+{"/rva":488704,"/size":672,"/vaddr":6442939648,"@id":"TpWaitForTimer"}
 {"/rva":1472960,"/size":32,"/vaddr":6443923904,"@id":"ZwCreateEventPair"}
 {"/rva":1473920,"/size":32,"/vaddr":6443924864,"@id":"ZwCreateTokenEx"}

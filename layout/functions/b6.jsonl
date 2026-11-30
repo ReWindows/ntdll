@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1275524,"/size":20,"@id":"GetHotpatchTestRuntimeFunctionState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823268,"/size":184,"@id":"LdrpInitializeTlsHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823284,"/size":184,"@id":"LdrpInitializeTlsHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1480416,"/size":32,"@id":"NtSetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1480832,"/size":32,"@id":"NtSetInformationCpuPartition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1399824,"/size":48,"@id":"RtlCompressWorkSpaceSizeLz4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332520,"/size":912,"@id":"RtlDebugAllocateHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886864,"/size":1152,"@id":"RtlFxToFnFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988800,"/size":16,"@id":"RtlIdentifierAuthoritySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":900256,"/size":612,"@id":"RtlpFindUCREntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886880,"/size":1152,"@id":"RtlFxToFnFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988816,"/size":16,"@id":"RtlIdentifierAuthoritySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900272,"/size":612,"@id":"RtlpFindUCREntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1203908,"/size":36,"@id":"RtlpInitializeLegacyDosDevicePathState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1383880,"/size":136,"@id":"RtlpLogHeapWalkEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1384016,"/size":1044,"@id":"RtlpPrintErrorInformation"}

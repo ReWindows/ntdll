@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1423040,"/size":92,"@id":"LZ4_resetStreamHC_fast"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1100608,"/size":32,"@id":"LdrpCgRoutineCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":958808,"/size":192,"@id":"LdrpGetFileDriverStoreRoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":958824,"/size":192,"@id":"LdrpGetFileDriverStoreRoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1471872,"/size":32,"@id":"NtAlpcSendWaitReceivePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469264,"/size":32,"@id":"NtDuplicateObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475008,"/size":32,"@id":"NtFlushInstallUILanguage"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1080176,"/size":96,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1457536,"/size":304,"@id":"RtlPrepareForProcessCloning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1403516,"/size":108,"@id":"RtlpFcQueryAllInternalFeatureConfigurationsFromBufferSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749368,"/size":156,"@id":"RtlpGetDirPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749384,"/size":156,"@id":"RtlpGetDirPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391172,"/size":680,"@id":"RtlpHpSegWalk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1365144,"/size":552,"@id":"RtlpRcuCurrentThreadData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458960,"/size":32,"@id":"RtlpTlsHeapAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458976,"/size":32,"@id":"RtlpTlsHeapAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1502233,"/size":60,"@id":"RtlpTpTimerCallback$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1254072,"/size":32,"@id":"_get_printf_count_output"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1439760,"/size":456,"@id":"EtwTraceEventInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1507849,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518272,"/size":220,"@id":"LdrpInitializeGraphRecurse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":534952,"/size":260,"@id":"LdrpInitializeInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518288,"/size":220,"@id":"LdrpInitializeGraphRecurse"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534968,"/size":260,"@id":"LdrpInitializeInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90356,"/size":708,"@id":"LdrpLogEtwHotPatchStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1472768,"/size":32,"@id":"NtCreateCrossVmMutant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1477440,"/size":32,"@id":"NtOpenTransaction"}
@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1495824,"/size":38,"@id":"RtlDispatchAPC$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1458112,"/size":104,"@id":"RtlEncodeRemotePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1105824,"/size":240,"@id":"RtlLargeIntegerToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756496,"/size":2508,"@id":"RtlQueryEnvironmentVariable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756512,"/size":2508,"@id":"RtlQueryEnvironmentVariable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400608,"/size":837,"@id":"RtlpAcquireSRWLockExclusiveContended"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450160,"/size":68,"@id":"RtlpHpMetadataHeapCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450176,"/size":68,"@id":"RtlpHpMetadataHeapCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1111092,"/size":360,"@id":"RtlpHpSegMgrCommitInitiate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514188,"/size":200,"@id":"RtlpTpETWCallbackEnqueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514204,"/size":200,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1211296,"/size":48,"@id":"_i64toa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1211696,"/size":48,"@id":"_i64tow"}

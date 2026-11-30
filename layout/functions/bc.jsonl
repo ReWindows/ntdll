@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":685296,"/size":636,"@id":"GetOverlayFilePathUsingChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685312,"/size":636,"@id":"GetOverlayFilePathUsingChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1506334,"/size":29,"@id":"LdrpProtectAndRelocateImage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":952144,"/size":240,"@id":"LdrpWorkCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":952160,"/size":240,"@id":"LdrpWorkCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1470912,"/size":32,"@id":"NtAlertThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1473088,"/size":32,"@id":"NtCreateJobObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1474496,"/size":32,"@id":"NtDeleteWnfStateData"}
@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1482432,"/size":32,"@id":"NtTranslateFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1013392,"/size":20,"@id":"RtlDisownModuleHeapAllocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1364352,"/size":208,"@id":"RtlRcuAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454792,"/size":28,"@id":"RtlpHpLfhContextLockExtension"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441632,"/size":1904,"@id":"RtlpHpSegMgrCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449192,"/size":192,"@id":"RtlpHpVaMgrCtxQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705552,"/size":7360,"@id":"RtlpNewSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1000648,"/size":264,"@id":"RtlpProcessHeapsInsert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804968,"/size":248,"@id":"RtlpTpIoDllLoaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454808,"/size":28,"@id":"RtlpHpLfhContextLockExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441648,"/size":1904,"@id":"RtlpHpSegMgrCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449208,"/size":192,"@id":"RtlpHpVaMgrCtxQuery"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705568,"/size":7360,"@id":"RtlpNewSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1000664,"/size":264,"@id":"RtlpProcessHeapsInsert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804984,"/size":248,"@id":"RtlpTpIoDllLoaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310744,"/size":116,"@id":"StringCchPrintfW"}
