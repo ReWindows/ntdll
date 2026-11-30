@@ -3,7 +3,7 @@
 {"/rva":1170744,"/size":0,"/vaddr":6443621688,"@id":"??_C@_1BE@DNDHOCGP@?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy?$AA?$AA@"}
 {"/rva":1057040,"/size":0,"/vaddr":6443507984,"@id":"??_C@_1EA@FMIONCIH@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?2?$AAM?$AAu?$AAi?$AAC?$AAa?$AAc?$AAh?$AAe?$AAd?$AA?$AA@"}
 {"/rva":1060104,"/size":0,"/vaddr":6443511048,"@id":"??_C@_1M@NGDNBJPL@?$AAR?$AAX?$AAA?$AAC?$AAT?$AA?$AA@"}
-{"/rva":1018276,"/size":132,"/vaddr":6443469220,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":1018324,"/size":132,"/vaddr":6443469268,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":1405728,"/size":0,"/vaddr":6443856672,"@id":"KiUserInvertedFunctionTable"}
 {"/rva":108556,"/size":148,"/vaddr":6442559500,"@id":"LdrIsResItemExist"}
 {"/rva":489680,"/size":0,"/vaddr":6442940624,"@id":"LdrProcessInitializationComplete"}
@@ -16,7 +16,7 @@
 {"/rva":441936,"/size":528,"/vaddr":6442892880,"@id":"RtlGetSystemPreferredUILanguages"}
 {"/rva":490192,"/size":192,"/vaddr":6442941136,"@id":"RtlLockCurrentThread"}
 {"/rva":412896,"/size":16,"/vaddr":6442863840,"@id":"RtlRunOnceInitialize"}
-{"/procedure_size":184,"/rva":916404,"/size":184,"/vaddr":6443367348,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/procedure_size":184,"/rva":771092,"/size":184,"/vaddr":6443222036,"@id":"RtlStringExHandleOtherFlagsW"}
 {"/rva":226976,"/size":44,"/vaddr":6442677920,"@id":"RtlpHpSegLfhAllocate"}
 {"/rva":1339136,"/size":0,"/vaddr":6443790080,"@id":"RtlpLowFragHeapGlobalFlags"}
 {"/rva":513536,"/size":96,"/vaddr":6442964480,"@id":"TppJobpValidateJob"}

@@ -1,6 +1,6 @@
 {"/rva":1113904,"/size":0,"/vaddr":6443564848,"@id":"??_C@_0CC@KAFENPMP@RtlpInsertAssemblyStorageMapEntr@"}
 {"/rva":63284,"/size":636,"/vaddr":6442514228,"@id":"EtwpEventWriteFull"}
-{"/rva":832080,"/size":32,"/vaddr":6443283024,"@id":"LdrFindResourceDirectory_U"}
+{"/rva":832272,"/size":32,"/vaddr":6443283216,"@id":"LdrFindResourceDirectory_U"}
 {"/rva":478120,"/size":120,"/vaddr":6442929064,"@id":"LdrpInitializePerUserWindowsDirectory"}
 {"/rva":609904,"/size":0,"/vaddr":6443060848,"@id":"NtUnsubscribeWnfStateChange"}
 {"/rva":13840,"/size":96,"/vaddr":6442464784,"@id":"RtlCreateTagHeap"}
@@ -12,7 +12,7 @@
 {"/rva":486596,"/size":172,"/vaddr":6442937540,"@id":"RtlpInitializeStaticCriticalSection"}
 {"/rva":514404,"/size":336,"/vaddr":6442965348,"@id":"TppBarrierAdjust"}
 {"/rva":11864,"/size":88,"/vaddr":6442462808,"@id":"TppETWPoolCreate"}
-{"/rva":822000,"/size":32,"/vaddr":6443272944,"@id":"WinSqmGetInstrumentationProperty"}
+{"/rva":822192,"/size":32,"/vaddr":6443273136,"@id":"WinSqmGetInstrumentationProperty"}
 {"/rva":604544,"/size":16,"/vaddr":6443055488,"@id":"ZwCancelTimer"}
 {"/rva":605504,"/size":16,"/vaddr":6443056448,"@id":"ZwCreateEnlistment"}
 {"/rva":954808,"/size":836,"/vaddr":6443405752,"@id":"_RtlpMuiRegLoadInstalled"}

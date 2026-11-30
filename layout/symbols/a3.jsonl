@@ -11,11 +11,11 @@
 {"/rva":605856,"/size":0,"/vaddr":6443056800,"@id":"NtCreateThreadEx"}
 {"/rva":607728,"/size":0,"/vaddr":6443058672,"@id":"NtQueryBootEntryOrder"}
 {"/rva":602416,"/size":16,"/vaddr":6443053360,"@id":"NtdllDialogWndProc_W"}
-{"/rva":1015524,"/size":296,"/vaddr":6443466468,"@id":"ResCDirectoryFree"}
-{"/procedure_size":30,"/rva":967454,"/size":30,"/vaddr":6443418398,"@id":"RtlDebugCompactHeap$filt$0"}
-{"/procedure_size":30,"/rva":972128,"/size":30,"/vaddr":6443423072,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
-{"/rva":823780,"/size":172,"/vaddr":6443274724,"@id":"RtlUnicodeStringCatString"}
-{"/procedure_size":58,"/rva":860551,"/size":58,"/vaddr":6443311495,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
+{"/rva":1015572,"/size":296,"/vaddr":6443466516,"@id":"ResCDirectoryFree"}
+{"/procedure_size":30,"/rva":967430,"/size":30,"/vaddr":6443418374,"@id":"RtlDebugCompactHeap$filt$0"}
+{"/procedure_size":30,"/rva":972104,"/size":30,"/vaddr":6443423048,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
+{"/rva":823972,"/size":172,"/vaddr":6443274916,"@id":"RtlUnicodeStringCatString"}
+{"/procedure_size":58,"/rva":860743,"/size":58,"/vaddr":6443311687,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
 {"/rva":56976,"/size":152,"/vaddr":6442507920,"@id":"RtlpAllocDeallocQueryBuffer"}
 {"/procedure_size":30,"/rva":629403,"/size":30,"/vaddr":6443080347,"@id":"RtlpProbeUserBufferSafe$filt$0"}
 {"/rva":604960,"/size":16,"/vaddr":6443055904,"@id":"ZwAlpcCreateSecurityContext"}

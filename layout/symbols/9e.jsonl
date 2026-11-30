@@ -1,7 +1,7 @@
 {"/rva":1075440,"/size":0,"/vaddr":6443526384,"@id":"??_C@_1BC@KHIEHEMG@?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4?$AA?$AA@"}
 {"/rva":1060208,"/size":0,"/vaddr":6443511152,"@id":"??_C@_1JK@FKEAKDJE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":432784,"/size":80,"/vaddr":6442883728,"@id":"LdrFindEntryForAddress"}
-{"/rva":773328,"/size":68,"/vaddr":6443224272,"@id":"LdrResolveDelayLoadsFromDll"}
+{"/rva":773520,"/size":68,"/vaddr":6443224464,"@id":"LdrResolveDelayLoadsFromDll"}
 {"/rva":350484,"/size":64,"/vaddr":6442801428,"@id":"LdrpComputeTlsSizeAndAlignment"}
 {"/rva":441792,"/size":144,"/vaddr":6442892736,"@id":"LdrpFindLoadedDllByMapping"}
 {"/rva":605760,"/size":0,"/vaddr":6443056704,"@id":"NtCreateProcess"}
@@ -16,7 +16,7 @@
 {"/rva":1083632,"/size":0,"/vaddr":6443534576,"@id":"RtlIsSystemAceType"}
 {"/rva":55088,"/size":36,"/vaddr":6442506032,"@id":"RtlQueryRegistryValuesEx"}
 {"/rva":399856,"/size":208,"/vaddr":6442850800,"@id":"RtlReleaseResource"}
-{"/rva":873204,"/size":332,"/vaddr":6443324148,"@id":"RtlpAutoCompleteLanguageFallback"}
+{"/rva":873396,"/size":332,"/vaddr":6443324340,"@id":"RtlpAutoCompleteLanguageFallback"}
 {"/rva":514740,"/size":48,"/vaddr":6442965684,"@id":"TppItePush"}
 {"/rva":609936,"/size":16,"/vaddr":6443060880,"@id":"ZwVdmControl"}
 {"/rva":489920,"/size":12,"/vaddr":6442940864,"@id":"_filwbuf_s"}

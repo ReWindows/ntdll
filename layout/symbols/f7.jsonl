@@ -3,9 +3,9 @@
 {"/rva":1166384,"/size":0,"/vaddr":6443617328,"@id":"??_C@_0P@NCPMIHJ@RtlCompactHeap?$AA@"}
 {"/rva":1170112,"/size":0,"/vaddr":6443621056,"@id":"??_C@_1O@GENAPJEI@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$CK?$AA?$AA@"}
 {"/rva":490992,"/size":88,"/vaddr":6442941936,"@id":"AVrfDllLoadNotification"}
-{"/rva":807176,"/size":264,"/vaddr":6443258120,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
+{"/rva":807368,"/size":264,"/vaddr":6443258312,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
 {"/rva":57820,"/size":308,"/vaddr":6442508764,"@id":"EtwpSetProviderTraits"}
-{"/rva":831360,"/size":720,"/vaddr":6443282304,"@id":"LdrEnumResources"}
+{"/rva":831552,"/size":720,"/vaddr":6443282496,"@id":"LdrEnumResources"}
 {"/rva":433064,"/size":56,"/vaddr":6442884008,"@id":"LdrpCompareModuleBaseAddressRange"}
 {"/rva":526480,"/size":416,"/vaddr":6442977424,"@id":"LdrpGetModuleInfoFromVirtualMemory"}
 {"/rva":605104,"/size":0,"/vaddr":6443056048,"@id":"NtAlpcOpenSenderThread"}
@@ -18,7 +18,7 @@
 {"/rva":401008,"/size":20,"/vaddr":6442851952,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
 {"/rva":466720,"/size":32,"/vaddr":6442917664,"@id":"RtlIsProcessorFeaturePresent"}
 {"/rva":767456,"/size":128,"/vaddr":6443218400,"@id":"RtlStringCbPrintfW"}
-{"/rva":889200,"/size":260,"/vaddr":6443340144,"@id":"RtlpGetTagName"}
+{"/rva":889392,"/size":260,"/vaddr":6443340336,"@id":"RtlpGetTagName"}
 {"/rva":166224,"/size":416,"/vaddr":6442617168,"@id":"RtlpHpVsFreeChunkInsert"}
 {"/rva":947880,"/size":308,"/vaddr":6443398824,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/rva":20640,"/size":100,"/vaddr":6442471584,"@id":"RtlpQueryPhysicalMemoryPolicy"}

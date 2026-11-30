@@ -5,7 +5,7 @@
 {"/rva":1054080,"/size":0,"/vaddr":6443505024,"@id":"??_C@_19PBHPHAE@?$AA?$CF?$AA?$CF?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":69868,"/size":240,"/vaddr":6442520812,"@id":"EtwpReserveTraceBuffer"}
 {"/rva":124432,"/size":168,"/vaddr":6442575376,"@id":"GetNameFromLangListNode"}
-{"/rva":791600,"/size":100,"/vaddr":6443242544,"@id":"LdrInitializeMrdata"}
+{"/rva":791792,"/size":100,"/vaddr":6443242736,"@id":"LdrInitializeMrdata"}
 {"/rva":261896,"/size":284,"/vaddr":6442712840,"@id":"LdrpAllocatePlaceHolder"}
 {"/rva":100332,"/size":356,"/vaddr":6442551276,"@id":"LdrpFindLoadedDllInternal"}
 {"/procedure_size":139,"/rva":429908,"/size":139,"/vaddr":6442880852,"@id":"LdrpReadMemory"}
@@ -23,8 +23,8 @@
 {"/rva":920576,"/size":156,"/vaddr":6443371520,"@id":"RtlpMatchUserLanguage"}
 {"/rva":122696,"/size":240,"/vaddr":6442573640,"@id":"RtlpMuiRegGetInstalledLanguageIndexByName"}
 {"/rva":422560,"/size":116,"/vaddr":6442873504,"@id":"RtlpValidateContextFlags"}
-{"/rva":986224,"/size":1500,"/vaddr":6443437168,"@id":"RtlpWalkLFHBlock"}
+{"/rva":986216,"/size":1500,"/vaddr":6443437160,"@id":"RtlpWalkLFHBlock"}
 {"/rva":1058552,"/size":0,"/vaddr":6443509496,"@id":"RtlpWin32NtUncRoot"}
 {"/rva":501868,"/size":100,"/vaddr":6442952812,"@id":"TppAlpcpValidateAlpc"}
-{"/rva":1026248,"/size":172,"/vaddr":6443477192,"@id":"_ResOpenFileMapping"}
+{"/rva":1026296,"/size":172,"/vaddr":6443477240,"@id":"_ResOpenFileMapping"}
 {"/procedure_size":247,"/rva":153448,"/size":247,"/vaddr":6442604392,"@id":"sxsisol_CanonicalizeFullPathFileName"}

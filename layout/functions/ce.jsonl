@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":273712,"/size":192,"@id":"LdrpComputeLazyDllPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288080,"/size":32,"@id":"RtlDestroyEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492064,"/size":32,"@id":"RtlFindLeastSignificantBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":899824,"/size":64,"@id":"RtlInitStrongEnumerationHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900016,"/size":64,"@id":"RtlInitStrongEnumerationHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145536,"/size":752,"@id":"RtlMultiByteToUnicodeN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885996,"/size":196,"@id":"RtlSetHeapDebuggingInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886188,"/size":196,"@id":"RtlSetHeapDebuggingInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323068,"/size":36,"@id":"RtlULongAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179888,"/size":6208,"@id":"RtlpFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157696,"/size":852,"@id":"RtlpIsDosDeviceName_Ustr"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":7512,"/size":508,"@id":"SendMessageToWERService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452088,"/size":72,"@id":"TimeToDaysAndFraction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466272,"/size":92,"@id":"TppPoolRemoveWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1020388,"/size":668,"@id":"_ResCCreateMappingExclusive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1020436,"/size":668,"@id":"_ResCCreateMappingExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62720,"/size":272,"@id":"_ResQueryValueKey"}

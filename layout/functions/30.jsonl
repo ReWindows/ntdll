@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":417664,"/size":48,"@id":"InitializeSListHead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510080,"/size":112,"@id":"LdrAddRefDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275040,"/size":16,"@id":"LdrUnloadAlternateResourceModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777520,"/size":224,"@id":"LdrpConstructModernAppKeyName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777712,"/size":224,"@id":"LdrpConstructModernAppKeyName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13016,"/size":416,"@id":"LdrpCorInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628881,"/size":60,"@id":"LdrpInitializeNode$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340768,"/size":296,"@id":"RtlActivateActivationContextEx"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":449424,"/size":188,"@id":"RtlNtStatusToDosErrorNoTeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489088,"/size":16,"@id":"RtlNumberGenericTableElements"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412784,"/size":16,"@id":"RtlQueryDepthSList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814528,"/size":32,"@id":"RtlQueueApcWow64Thread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814720,"/size":32,"@id":"RtlQueueApcWow64Thread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454688,"/size":96,"@id":"RtlpDeleteData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233580,"/size":32,"@id":"RtlpHpSegLockAcquire"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502448,"/size":212,"@id":"RtlpInitializeWnf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852420,"/size":352,"@id":"RtlpValidLabelSubjectContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852612,"/size":352,"@id":"RtlpValidLabelSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554080,"/size":48,"@id":"longjmp"}

@@ -4,9 +4,9 @@
 {"/rva":58128,"/size":80,"/vaddr":6442509072,"@id":"EtwUnregisterTraceGuids"}
 {"/rva":1340920,"/size":0,"/vaddr":6443791864,"@id":"EtwpRegistrationTable"}
 {"/rva":486832,"/size":32,"/vaddr":6442937776,"@id":"LdrSetDllManifestProber"}
-{"/rva":773556,"/size":408,"/vaddr":6443224500,"@id":"LdrpCheckComponentOnDemandEtwEvent"}
+{"/rva":773748,"/size":408,"/vaddr":6443224692,"@id":"LdrpCheckComponentOnDemandEtwEvent"}
 {"/rva":537792,"/size":336,"/vaddr":6442988736,"@id":"LdrpCorFixupImage"}
-{"/rva":780804,"/size":7624,"/vaddr":6443231748,"@id":"LdrpInitializeProcess"}
+{"/rva":780996,"/size":7624,"/vaddr":6443231940,"@id":"LdrpInitializeProcess"}
 {"/rva":100084,"/size":24,"/vaddr":6442551028,"@id":"LdrpReleaseDllPath"}
 {"/rva":604032,"/size":0,"/vaddr":6443054976,"@id":"NtAdjustPrivilegesToken"}
 {"/rva":604528,"/size":0,"/vaddr":6443055472,"@id":"NtSetValueKey"}

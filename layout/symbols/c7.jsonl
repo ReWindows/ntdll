@@ -1,5 +1,5 @@
 {"/rva":999200,"/size":420,"/vaddr":6443450144,"@id":"EtwTraceEventInstance"}
-{"/rva":1327938,"/size":0,"/vaddr":6443778882,"@id":"EtwpReplySend"}
+{"/rva":1327942,"/size":0,"/vaddr":6443778886,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":633930,"/size":29,"/vaddr":6443084874,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1050912,"/size":0,"/vaddr":6443501856,"@id":"LdrpComPlusInstallRootName"}
 {"/rva":281224,"/size":204,"/vaddr":6442732168,"@id":"LdrpInitializeGraphRecurse"}
@@ -7,14 +7,14 @@
 {"/rva":607520,"/size":0,"/vaddr":6443058464,"@id":"NtOpenTransaction"}
 {"/rva":603328,"/size":0,"/vaddr":6443054272,"@id":"NtQueryDefaultLocale"}
 {"/rva":373024,"/size":96,"/vaddr":6442823968,"@id":"RtlCompressBufferXpressHuff"}
-{"/rva":908128,"/size":218,"/vaddr":6443359072,"@id":"RtlCreateUmsCompletionList"}
+{"/rva":908320,"/size":218,"/vaddr":6443359264,"@id":"RtlCreateUmsCompletionList"}
 {"/procedure_size":38,"/rva":631467,"/size":38,"/vaddr":6443082411,"@id":"RtlDispatchAPC$fin$0"}
-{"/rva":816224,"/size":100,"/vaddr":6443267168,"@id":"RtlEncodeRemotePointer"}
-{"/rva":867936,"/size":240,"/vaddr":6443318880,"@id":"RtlLargeIntegerToUnicode"}
+{"/rva":816416,"/size":100,"/vaddr":6443267360,"@id":"RtlEncodeRemotePointer"}
+{"/rva":868128,"/size":240,"/vaddr":6443319072,"@id":"RtlLargeIntegerToUnicode"}
 {"/rva":217424,"/size":520,"/vaddr":6442668368,"@id":"RtlQueryEnvironmentVariable"}
 {"/rva":5764,"/size":0,"/vaddr":6442456708,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/rva":1339192,"/size":0,"/vaddr":6443790136,"@id":"RtlpTpIoRegistered"}
-{"/rva":861248,"/size":0,"/vaddr":6443312192,"@id":"RtlxAnsiStringToUnicodeSize"}
+{"/rva":861440,"/size":0,"/vaddr":6443312384,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1073568,"/size":0,"/vaddr":6443524512,"@id":"SHA256Magic"}
 {"/rva":1009076,"/size":108,"/vaddr":6443460020,"@id":"StringCchCopyNW"}
 {"/rva":605760,"/size":16,"/vaddr":6443056704,"@id":"ZwCreateProcess"}

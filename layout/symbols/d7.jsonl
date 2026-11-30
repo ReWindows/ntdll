@@ -7,12 +7,12 @@
 {"/rva":602224,"/size":16,"/vaddr":6443053168,"@id":"NtdllDefWindowProc_W"}
 {"/rva":602432,"/size":16,"/vaddr":6443053376,"@id":"NtdllEditWndProc_A"}
 {"/rva":530416,"/size":668,"/vaddr":6442981360,"@id":"PssNtWalkSnapshot"}
-{"/rva":861456,"/size":96,"/vaddr":6443312400,"@id":"RtlAppendStringToString"}
-{"/procedure_size":30,"/rva":971659,"/size":30,"/vaddr":6443422603,"@id":"RtlDebugReAllocateHeap$filt$0"}
+{"/rva":861648,"/size":96,"/vaddr":6443312592,"@id":"RtlAppendStringToString"}
+{"/procedure_size":30,"/rva":971635,"/size":30,"/vaddr":6443422579,"@id":"RtlDebugReAllocateHeap$filt$0"}
 {"/rva":939504,"/size":192,"/vaddr":6443390448,"@id":"RtlQueryValidationRunlevel"}
 {"/rva":470480,"/size":160,"/vaddr":6442921424,"@id":"RtlpGetNameFromLangInfoNode"}
 {"/rva":960432,"/size":76,"/vaddr":6443411376,"@id":"RtlpHpExtrasReportBusyBlock"}
-{"/rva":981476,"/size":96,"/vaddr":6443432420,"@id":"RtlpLogHeapFreeEvent"}
+{"/rva":981452,"/size":96,"/vaddr":6443432396,"@id":"RtlpLogHeapFreeEvent"}
 {"/rva":1335984,"/size":0,"/vaddr":6443786928,"@id":"Wow64ApcRoutine"}
 {"/rva":604160,"/size":16,"/vaddr":6443055104,"@id":"ZwQueryVolumeInformationFile"}
 {"/rva":581120,"/size":28,"/vaddr":6443032064,"@id":"_ultow_s"}
