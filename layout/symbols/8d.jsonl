@@ -6,11 +6,11 @@
 {"/rva":1184016,"/size":0,"/vaddr":6443634960,"@id":"??_C@_1HI@LOGLGABO@?$AAT?$AAe?$AAr?$AAm?$AAi?$AAn?$AAa?$AAl?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe@"}
 {"/rva":5208,"/size":676,"/vaddr":6442456152,"@id":"LdrQueryProcessModuleInformationEx"}
 {"/rva":83136,"/size":352,"/vaddr":6442534080,"@id":"LdrpFindLoadedDllByMappingLockHeld"}
-{"/rva":646912,"/size":0,"/vaddr":6443097856,"@id":"NtAssociateWaitCompletionPacket"}
-{"/rva":645408,"/size":0,"/vaddr":6443096352,"@id":"NtCancelTimer"}
-{"/rva":653376,"/size":0,"/vaddr":6443104320,"@id":"NtQuerySecurityAttributesToken"}
-{"/rva":643344,"/size":0,"/vaddr":6443094288,"@id":"NtReleaseMutant"}
-{"/rva":1028384,"/size":129,"/vaddr":6443479328,"@id":"RtlIsNameInExpression"}
+{"/rva":647168,"/size":0,"/vaddr":6443098112,"@id":"NtAssociateWaitCompletionPacket"}
+{"/rva":645664,"/size":0,"/vaddr":6443096608,"@id":"NtCancelTimer"}
+{"/rva":653632,"/size":0,"/vaddr":6443104576,"@id":"NtQuerySecurityAttributesToken"}
+{"/rva":643600,"/size":0,"/vaddr":6443094544,"@id":"NtReleaseMutant"}
+{"/rva":1028608,"/size":129,"/vaddr":6443479552,"@id":"RtlIsNameInExpression"}
 {"/rva":86828,"/size":772,"/vaddr":6442537772,"@id":"RtlpComputeLangListCheckSum"}
 {"/procedure_size":516,"/rva":199632,"/size":516,"/vaddr":6442650576,"@id":"RtlpCopyContext"}
 {"/rva":39552,"/size":40,"/vaddr":6442490496,"@id":"RtlpTpWaitFinalizationCallback"}
