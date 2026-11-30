@@ -3,6 +3,7 @@
 {"@id":"LdrpDecrementModuleLoadCountEx","symbol_ids":["LdrpDecrementModuleLoadCountEx"]}
 {"@id":"Normalization__GetSecondDecomposedCharPlane0","symbol_ids":["Normalization__GetSecondDecomposedCharPlane0"]}
 {"@id":"NtCreateKeyedEvent","symbol_ids":["NtCreateKeyedEvent","ZwCreateKeyedEvent"]}
+{"@id":"RtlAddGroupAffinityEx","symbol_ids":["RtlAddGroupAffinityEx"]}
 {"@id":"RtlClearBits","symbol_ids":["RtlClearBits"]}
 {"@id":"RtlDeleteElementGenericTableAvlEx","symbol_ids":["RtlDeleteElementGenericTableAvlEx"]}
 {"@id":"RtlDoesFileExists_UstrEx","symbol_ids":["RtlDoesFileExists_UstrEx"]}
@@ -12,6 +13,8 @@
 {"@id":"RtlSetAttributesSecurityDescriptor","symbol_ids":["RtlSetAttributesSecurityDescriptor"]}
 {"@id":"RtlSetProxiedProcessId","symbol_ids":["RtlSetProxiedProcessId"]}
 {"@id":"RtlWow64GetThreadSelectorEntry","symbol_ids":["RtlWow64GetThreadSelectorEntry"]}
+{"@id":"RtlpGetLowFragHeapMetadataSize","symbol_ids":["RtlpGetLowFragHeapMetadataSize"]}
+{"@id":"RtlpHpLfhHeatMapDecayCounts","symbol_ids":["RtlpHpLfhHeatMapDecayCounts"]}
 {"@id":"RtlpLowFragHeapAllocateFromZone","symbol_ids":["RtlpLowFragHeapAllocateFromZone"]}
 {"@id":"RtlpWaitOnCriticalSection","symbol_ids":["RtlpWaitOnCriticalSection"]}
 {"@id":"ScpCfgDispatchUserCallTarget_Fptr","symbol_ids":["ScpCfgDispatchUserCallTarget_Fptr"]}

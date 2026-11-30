@@ -1,6 +1,5 @@
 {"@id":"CsrAllocateCaptureBuffer","symbol_ids":["CsrAllocateCaptureBuffer"]}
 {"@id":"EtwpCheckForPrivatePreEnable","symbol_ids":["EtwpCheckForPrivatePreEnable"]}
-{"@id":"LZ4MID_compress","symbol_ids":["LZ4MID_compress"]}
 {"@id":"LdrpAppxGetRemediationRegistryKey","symbol_ids":["LdrpAppxGetRemediationRegistryKey"]}
 {"@id":"LdrpSectionTableFromVirtualAddress","symbol_ids":["LdrpSectionTableFromVirtualAddress"]}
 {"@id":"NpClose","symbol_ids":["NpClose"]}
@@ -11,11 +10,11 @@
 {"@id":"RtlKnownExceptionFilter","symbol_ids":["RtlKnownExceptionFilter"]}
 {"@id":"RtlUTF8StringToUnicodeString","symbol_ids":["RtlUTF8StringToUnicodeString"]}
 {"@id":"RtlpGetLengthWithoutLastPathElement","symbol_ids":["RtlpGetLengthWithoutLastPathElement"]}
+{"@id":"RtlpHpLfhSubsegmentDecommitPages","symbol_ids":["RtlpHpLfhSubsegmentDecommitPages"]}
 {"@id":"RtlpHpStackTraceAllocRemove","symbol_ids":["RtlpHpStackTraceAllocRemove"]}
 {"@id":"RtlpIsNameInExpressionPrivate","symbol_ids":["RtlpIsNameInExpressionPrivate"]}
 {"@id":"RtlpLockAtomTable","symbol_ids":["RtlpLockAtomTable"]}
 {"@id":"RtlpLogHeapValidateEvent","symbol_ids":["RtlpLogHeapValidateEvent"]}
-{"@id":"RtlpMuiRegFreeStringPool","symbol_ids":["RtlpMuiRegFreeStringPool"]}
 {"@id":"RtlpSanitizeContext","symbol_ids":["RtlpSanitizeContext"]}
 {"@id":"RtlpTreeDoubleRotateNodes","symbol_ids":["RtlpTreeDoubleRotateNodes"]}
 {"@id":"ScpCfgValidateUserCallTarget_Nop","symbol_ids":["ScpCfgValidateUserCallTarget_Nop"]}

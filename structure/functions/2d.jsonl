@@ -1,5 +1,4 @@
 {"@id":"LdrpInitializeSnapsBuffer","symbol_ids":["LdrpInitializeSnapsBuffer"]}
-{"@id":"LdrpRelocateImage","symbol_ids":["LdrpRelocateImage"]}
 {"@id":"LdrpUnsuppressAddressTakenIat","symbol_ids":["LdrpUnsuppressAddressTakenIat"]}
 {"@id":"Normalization__NormalizeCharacter","symbol_ids":["Normalization__NormalizeCharacter"]}
 {"@id":"NtAlpcImpersonateClientOfPort","symbol_ids":["NtAlpcImpersonateClientOfPort","ZwAlpcImpersonateClientOfPort"]}
@@ -8,6 +7,7 @@
 {"@id":"NtReadFile","symbol_ids":["NtReadFile","ZwReadFile"]}
 {"@id":"RtlFreeAnsiString","symbol_ids":["RtlFreeAnsiString","RtlFreeUTF8String","RtlFreeUnicodeString"]}
 {"@id":"RtlInterlockedClearBitRunEx","symbol_ids":["RtlInterlockedClearBitRunEx"]}
+{"@id":"RtlSizeOfAffinityEx","symbol_ids":["RtlSizeOfAffinityEx"]}
 {"@id":"RtlpCaptureContext2","symbol_ids":["RtlpCaptureContext2"]}
 {"@id":"RtlpFcWnfCallback","symbol_ids":["RtlpFcWnfCallback"]}
 {"@id":"RtlpHpSegLargeRangeAllocate","symbol_ids":["RtlpHpSegLargeRangeAllocate"]}

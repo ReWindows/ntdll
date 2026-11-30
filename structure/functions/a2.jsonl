@@ -1,12 +1,8 @@
 {"@id":"?Cleanup@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAXPEAU1@@Z","symbol_ids":["?Cleanup@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAXPEAU1@@Z"]}
-{"@id":"ApiSetpIsFeatureEnabled","symbol_ids":["ApiSetpIsFeatureEnabled"]}
 {"@id":"EtwpEventApiCallback","symbol_ids":["EtwpEventApiCallback"]}
-{"@id":"EtwpReleasePrivateBuffers","symbol_ids":["EtwpReleasePrivateBuffers"]}
-{"@id":"NpFreeVirtualMemory","symbol_ids":["NpFreeVirtualMemory"]}
 {"@id":"NtCreateIoCompletion","symbol_ids":["NtCreateIoCompletion","ZwCreateIoCompletion"]}
 {"@id":"NtOpenDirectoryObject","symbol_ids":["NtOpenDirectoryObject","ZwOpenDirectoryObject"]}
 {"@id":"NtdllDispatchHook_W","symbol_ids":["NtdllDispatchHook_W"]}
-{"@id":"NtdllUMenuWndProc_W","symbol_ids":["NtdllUMenuWndProc_W"]}
 {"@id":"RtlIsNonEmptyDirectoryReparsePointAllowed","symbol_ids":["RtlIsNonEmptyDirectoryReparsePointAllowed"]}
 {"@id":"RtlQueryProcessModuleInformation","symbol_ids":["RtlQueryProcessModuleInformation"]}
 {"@id":"RtlRcuSynchronize","symbol_ids":["RtlRcuSynchronize"]}
@@ -15,6 +11,7 @@
 {"@id":"RtlpRtlpCtWaitForWnfQuiescentWorker","symbol_ids":["RtlpRtlpCtWaitForWnfQuiescentWorker"]}
 {"@id":"RtlpUnwindHandler","symbol_ids":["RtlpUnwindHandler"]}
 {"@id":"RtlpWakeSRWLock","symbol_ids":["RtlpWakeSRWLock"]}
+{"@id":"SbCleanupTrace","symbol_ids":["SbCleanupTrace"]}
 {"@id":"TpAllocIoCompletion$fin$1","symbol_ids":["TpAllocIoCompletion$fin$1"]}
 {"@id":"__except_validate_context_record","symbol_ids":["__except_validate_context_record"]}
 {"@id":"_snprintf","symbol_ids":["_snprintf"]}

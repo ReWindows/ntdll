@@ -1,14 +1,16 @@
 {"@id":"EtwpRelogEvent","symbol_ids":["EtwpRelogEvent"]}
 {"@id":"LdrpCallInitRoutineInternal","symbol_ids":["LdrpCallInitRoutineInternal"]}
-{"@id":"NpFlushProcessWriteBuffers","symbol_ids":["NpFlushProcessWriteBuffers"]}
 {"@id":"NtAllocateLocallyUniqueId","symbol_ids":["NtAllocateLocallyUniqueId","ZwAllocateLocallyUniqueId"]}
 {"@id":"NtReplacePartitionUnit","symbol_ids":["NtReplacePartitionUnit","ZwReplacePartitionUnit"]}
 {"@id":"NtSetTimerResolution","symbol_ids":["NtSetTimerResolution","ZwSetTimerResolution"]}
+{"@id":"RtlAllocateHeapFast","symbol_ids":["RtlAllocateHeapFast"]}
 {"@id":"RtlCheckBootStatusIntegrity","symbol_ids":["RtlCheckBootStatusIntegrity"]}
 {"@id":"RtlCompressBufferXpressHuffMax","symbol_ids":["RtlCompressBufferXpressHuffMax"]}
 {"@id":"RtlGetThreadWorkOnBehalfTicket","symbol_ids":["RtlGetThreadWorkOnBehalfTicket"]}
 {"@id":"RtlInsertElementGenericTable","symbol_ids":["RtlInsertElementGenericTable"]}
 {"@id":"RtlIsValidHandle","symbol_ids":["RtlIsValidHandle"]}
+{"@id":"RtlStringExHandleOtherFlagsW#1","symbol_ids":["RtlStringExHandleOtherFlagsW"]}
+{"@id":"RtlpCompareActivationContextStringSectionEntryByPseudoKey","symbol_ids":["RtlpCompareActivationContextStringSectionEntryByPseudoKey"]}
 {"@id":"RtlpDosPathNameToRelativeNtPathName_U","symbol_ids":["RtlpDosPathNameToRelativeNtPathName_U"]}
 {"@id":"RtlpHpHeapReportCounters","symbol_ids":["RtlpHpHeapReportCounters"]}
 {"@id":"RtlpHpLfhPrivateSlotShutdown","symbol_ids":["RtlpHpLfhPrivateSlotShutdown"]}

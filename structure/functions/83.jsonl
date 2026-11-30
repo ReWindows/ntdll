@@ -2,6 +2,7 @@
 {"@id":"NtSetInformationDebugObject","symbol_ids":["NtSetInformationDebugObject","ZwSetInformationDebugObject"]}
 {"@id":"RtlEnableEarlyCriticalSectionEventCreation","symbol_ids":["RtlEnableEarlyCriticalSectionEventCreation"]}
 {"@id":"RtlIsCurrentThread","symbol_ids":["RtlIsCurrentThread"]}
+{"@id":"RtlOrAffinityEx","symbol_ids":["RtlOrAffinityEx"]}
 {"@id":"RtlRetrieveNtUserPfn","symbol_ids":["RtlRetrieveNtUserPfn"]}
 {"@id":"RtlSetCurrentDirectory_U","symbol_ids":["RtlSetCurrentDirectory_U"]}
 {"@id":"RtlTestBit","symbol_ids":["RtlTestBit"]}

@@ -1,7 +1,7 @@
 {"@id":"AVrfpEnableVerifierOptions","symbol_ids":["AVrfpEnableVerifierOptions"]}
+{"@id":"Feature_Servicing_KernelArm64FpLrContextControl__private_IsEnabledNoReportingNoInline","symbol_ids":["Feature_Servicing_KernelArm64FpLrContextControl__private_IsEnabledNoReportingNoInline"]}
 {"@id":"LdrGetDllHandle","symbol_ids":["LdrGetDllHandle"]}
 {"@id":"LdrpConvertLangFallbackListToMultiSz","symbol_ids":["LdrpConvertLangFallbackListToMultiSz"]}
-{"@id":"LdrpLogDllRelocationEtwEvent","symbol_ids":["LdrpLogDllRelocationEtwEvent"]}
 {"@id":"LdrpLogInternal","symbol_ids":["LdrpLogInternal"]}
 {"@id":"NtAlpcImpersonateClientContainerOfPort","symbol_ids":["NtAlpcImpersonateClientContainerOfPort","ZwAlpcImpersonateClientContainerOfPort"]}
 {"@id":"NtQueryAttributesFile","symbol_ids":["NtQueryAttributesFile","ZwQueryAttributesFile"]}
@@ -10,7 +10,6 @@
 {"@id":"RtlSetFeatureConfigurations","symbol_ids":["RtlSetFeatureConfigurations"]}
 {"@id":"RtlUpperString","symbol_ids":["RtlUpperString"]}
 {"@id":"RtlpGetLocaleDataKey","symbol_ids":["RtlpGetLocaleDataKey"]}
-{"@id":"RtlpHpSegLfhVsCommit","symbol_ids":["RtlpHpSegLfhVsCommit"]}
 {"@id":"RtlpHpVaMgrCtxAllocatorFind","symbol_ids":["RtlpHpVaMgrCtxAllocatorFind"]}
 {"@id":"RtlpMuiRegLoadRegistryInfo","symbol_ids":["RtlpMuiRegLoadRegistryInfo"]}
 {"@id":"SbpRetrieveCompatibilityManifest","symbol_ids":["SbpRetrieveCompatibilityManifest"]}

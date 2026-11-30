@@ -6,6 +6,7 @@
 {"@id":"NtQueryInformationToken","symbol_ids":["NtQueryInformationToken","ZwQueryInformationToken"]}
 {"@id":"NtWaitForWorkViaWorkerFactory","symbol_ids":["NtWaitForWorkViaWorkerFactory","ZwWaitForWorkViaWorkerFactory"]}
 {"@id":"PsspWalkInfoClass_PSS_WALK_HANDLES","symbol_ids":["PsspWalkInfoClass_PSS_WALK_HANDLES"]}
+{"@id":"RtlFreeHeapFast","symbol_ids":["RtlFreeHeapFast"]}
 {"@id":"RtlFreeUserFiberShadowStack","symbol_ids":["RtlFreeUserFiberShadowStack"]}
 {"@id":"RtlWow64PopCrossProcessWorkFromFreeList","symbol_ids":["RtlWow64PopCrossProcessWorkFromFreeList"]}
 {"@id":"RtlpFcBufferManagerDereferenceBuffers","symbol_ids":["RtlpFcBufferManagerDereferenceBuffers"]}

@@ -1,3 +1,4 @@
+{"@id":"Feature_Servicing_KernelArm64FpLrContextControl__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_KernelArm64FpLrContextControl__private_IsEnabledFallback"]}
 {"@id":"LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry","symbol_ids":["LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry"]}
 {"@id":"NtSetIntervalProfile","symbol_ids":["NtSetIntervalProfile","ZwSetIntervalProfile"]}
 {"@id":"RtlCompareMemory","symbol_ids":["RtlCompareMemory"]}
@@ -8,6 +9,7 @@
 {"@id":"RtlRemoveInvertedFunctionTable","symbol_ids":["RtlRemoveInvertedFunctionTable"]}
 {"@id":"RtlRestoreSystemBootStatusDefaults","symbol_ids":["RtlRestoreSystemBootStatusDefaults"]}
 {"@id":"RtlpHpLfhContextSlotAllocate","symbol_ids":["RtlpHpLfhContextSlotAllocate"]}
+{"@id":"RtlpHpPgGetUserSize","symbol_ids":["RtlpHpPgGetUserSize"]}
 {"@id":"RtlpOpenBaseImageFileOptionsKeyEx","symbol_ids":["RtlpOpenBaseImageFileOptionsKeyEx"]}
 {"@id":"RtlpTpIoLookup","symbol_ids":["RtlpTpIoLookup"]}
 {"@id":"SymCryptMd4Init","symbol_ids":["SymCryptMd4Init"]}
@@ -16,5 +18,6 @@
 {"@id":"ValidateStd3Range","symbol_ids":["ValidateStd3Range"]}
 {"@id":"_SafeReallocBlob","symbol_ids":["_SafeReallocBlob"]}
 {"@id":"__except_validate_jump_buffer","symbol_ids":["__except_validate_jump_buffer"]}
+{"@id":"_ltow_s","symbol_ids":["_ltow_s"]}
 {"@id":"_ungetwc_nolock","symbol_ids":["_ungetwc_nolock"]}
 {"@id":"wcscpy_s","symbol_ids":["wcscpy_s"]}

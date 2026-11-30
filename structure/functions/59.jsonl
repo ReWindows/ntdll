@@ -4,13 +4,13 @@
 {"@id":"LdrpLogVsmEnclaveLdrInitializeEnclaveTelemetry","symbol_ids":["LdrpLogVsmEnclaveLdrInitializeEnclaveTelemetry"]}
 {"@id":"NtAreMappedFilesTheSame","symbol_ids":["NtAreMappedFilesTheSame","ZwAreMappedFilesTheSame"]}
 {"@id":"NtCreateEnclave","symbol_ids":["NtCreateEnclave","ZwCreateEnclave"]}
-{"@id":"RtlAllocateHeap$filt$0","symbol_ids":["RtlAllocateHeap$filt$0"]}
 {"@id":"RtlRemoteCall","symbol_ids":["RtlRemoteCall"]}
 {"@id":"RtlRemovePointerMapping","symbol_ids":["RtlRemovePointerMapping"]}
 {"@id":"RtlSetThreadPreferredUILanguages","symbol_ids":["RtlSetThreadPreferredUILanguages"]}
 {"@id":"RtlTryAcquireSRWLockExclusive","symbol_ids":["RtlTryAcquireSRWLockExclusive"]}
 {"@id":"RtlpGetCustomCultureData","symbol_ids":["RtlpGetCustomCultureData"]}
 {"@id":"RtlpHeapFatalExceptionFilter","symbol_ids":["RtlpHeapFatalExceptionFilter"]}
+{"@id":"RtlpHpPgSamplingProcessInitialize","symbol_ids":["RtlpHpPgSamplingProcessInitialize"]}
 {"@id":"TpSetPoolMaxThreads","symbol_ids":["TpSetPoolMaxThreads"]}
 {"@id":"TppCancelTimer","symbol_ids":["TppCancelTimer"]}
 {"@id":"Xp10CompressBuffer","symbol_ids":["Xp10CompressBuffer"]}

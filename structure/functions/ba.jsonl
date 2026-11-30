@@ -15,5 +15,6 @@
 {"@id":"RtlpGetActivationContextDataStorageMapAndRosterHeader","symbol_ids":["RtlpGetActivationContextDataStorageMapAndRosterHeader"]}
 {"@id":"RtlpHpLfhBucketCheckAndUpdate","symbol_ids":["RtlpHpLfhBucketCheckAndUpdate"]}
 {"@id":"RtlpHpSegPageRangeSplit","symbol_ids":["RtlpHpSegPageRangeSplit"]}
+{"@id":"RtlpHpSegSuballocatorCommit","symbol_ids":["RtlpHpSegSuballocatorCommit"]}
 {"@id":"RtlpUnregisterLockedMemoryBlockLookaside","symbol_ids":["RtlpUnregisterLockedMemoryBlockLookaside"]}
 {"@id":"TpCallbackSendPendingAlpcMessage","symbol_ids":["TpCallbackSendPendingAlpcMessage"]}

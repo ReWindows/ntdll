@@ -1,11 +1,11 @@
 {"@id":"EtwEventWriteEx","symbol_ids":["EtwEventWriteEx"]}
 {"@id":"LdrpCondenseGraphRecurse","symbol_ids":["LdrpCondenseGraphRecurse"]}
-{"@id":"LdrpDynamicShimModule","symbol_ids":["LdrpDynamicShimModule"]}
 {"@id":"NtPrivilegedServiceAuditAlarm","symbol_ids":["NtPrivilegedServiceAuditAlarm","ZwPrivilegedServiceAuditAlarm"]}
 {"@id":"RtlAllocateHandle","symbol_ids":["RtlAllocateHandle"]}
 {"@id":"RtlCreateAtomTableEx","symbol_ids":["RtlCreateAtomTableEx"]}
 {"@id":"RtlDeleteAtomFromAtomTable","symbol_ids":["RtlDeleteAtomFromAtomTable"]}
 {"@id":"RtlDowncaseUnicodeString$fin$0","symbol_ids":["RtlDowncaseUnicodeString$fin$0"]}
+{"@id":"RtlFreeHeapFull","symbol_ids":["RtlFreeHeapFull"]}
 {"@id":"RtlGetParentLocaleName","symbol_ids":["RtlGetParentLocaleName"]}
 {"@id":"RtlInitializeCriticalSection","symbol_ids":["RtlInitializeCriticalSection"]}
 {"@id":"RtlQueryTagHeap","symbol_ids":["RtlQueryTagHeap"]}

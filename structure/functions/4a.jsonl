@@ -1,6 +1,5 @@
 {"@id":"CsrCaptureTimeout","symbol_ids":["CsrCaptureTimeout"]}
 {"@id":"DbgUiConnectToDbg","symbol_ids":["DbgUiConnectToDbg"]}
-{"@id":"Feature_PackagedComElevationSupport_v2__private_IsEnabledFallback","symbol_ids":["Feature_PackagedComElevationSupport_v2__private_IsEnabledFallback"]}
 {"@id":"LdrGetDllFullName","symbol_ids":["LdrGetDllFullName"]}
 {"@id":"LdrpSnapModule","symbol_ids":["LdrpSnapModule"]}
 {"@id":"NtAlpcAcceptConnectPort","symbol_ids":["NtAlpcAcceptConnectPort","ZwAlpcAcceptConnectPort"]}
@@ -10,6 +9,7 @@
 {"@id":"RtlGetCurrentPeb","symbol_ids":["RtlGetCurrentPeb"]}
 {"@id":"RtlImageNtHeaderEx$filt$0","symbol_ids":["RtlImageNtHeaderEx$filt$0"]}
 {"@id":"RtlInterlockedSetBitRun","symbol_ids":["RtlInterlockedSetBitRun"]}
+{"@id":"RtlpFcLinearSearchInSortedArray","symbol_ids":["RtlpFcLinearSearchInSortedArray"]}
 {"@id":"RtlpFcUpdateLocalConfiguration","symbol_ids":["RtlpFcUpdateLocalConfiguration"]}
 {"@id":"RtlpHpVaMgrCtxDecommit","symbol_ids":["RtlpHpVaMgrCtxDecommit"]}
 {"@id":"RtlpLogHeapSubSegmentFree","symbol_ids":["RtlpLogHeapSubSegmentFree"]}

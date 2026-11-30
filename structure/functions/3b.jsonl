@@ -3,7 +3,7 @@
 {"@id":"EtwpFreeStreamIndexMap","symbol_ids":["EtwpFreeStreamIndexMap"]}
 {"@id":"LdrProcessRelocationBlockLongLong","symbol_ids":["LdrProcessRelocationBlockLongLong"]}
 {"@id":"LdrpFindLoadedDllByAddress","symbol_ids":["LdrpFindLoadedDllByAddress"]}
-{"@id":"MD5Update","symbol_ids":["MD5Update"]}
+{"@id":"MD5Update","symbol_ids":["MD5Update","RtlpMD5Update"]}
 {"@id":"RtlCSparseBitmapBitmaskWrite","symbol_ids":["RtlCSparseBitmapBitmaskWrite"]}
 {"@id":"RtlCreateAcl","symbol_ids":["RtlCreateAcl"]}
 {"@id":"RtlCutoverTimeToSystemTime","symbol_ids":["RtlCutoverTimeToSystemTime"]}
@@ -14,7 +14,6 @@
 {"@id":"RtlpHpLargeAllocSize","symbol_ids":["RtlpHpLargeAllocSize"]}
 {"@id":"RtlpInitCodePageTables","symbol_ids":["RtlpInitCodePageTables"]}
 {"@id":"RtlpUnWaitCriticalSection","symbol_ids":["RtlpUnWaitCriticalSection"]}
-{"@id":"RtlpUpdateUCRIndexInsert","symbol_ids":["RtlpUpdateUCRIndexInsert"]}
 {"@id":"SetAssertBufferPtrinPeb","symbol_ids":["SetAssertBufferPtrinPeb"]}
 {"@id":"TppIopValidateIo","symbol_ids":["TppIopValidateIo"]}
 {"@id":"__ft_marker_array_record_impression","symbol_ids":["__ft_marker_array_record_impression"]}

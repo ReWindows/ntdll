@@ -1,5 +1,6 @@
 {"@id":"AlpcGetHeaderSize","symbol_ids":["AlpcGetHeaderSize"]}
 {"@id":"EtwpUpdateUmLogger","symbol_ids":["EtwpUpdateUmLogger"]}
+{"@id":"Feature_3842719032__private_IsEnabledFallback","symbol_ids":["Feature_3842719032__private_IsEnabledFallback"]}
 {"@id":"LdrDeleteEnclave","symbol_ids":["LdrDeleteEnclave"]}
 {"@id":"LdrOpenImageFileOptionsKey","symbol_ids":["LdrOpenImageFileOptionsKey","RtlOpenImageFileOptionsKey"]}
 {"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0","symbol_ids":["LdrpGetAlternateResourceModuleHandleEx$fin$0"]}
@@ -8,7 +9,7 @@
 {"@id":"NtSetWnfProcessNotificationEvent","symbol_ids":["NtSetWnfProcessNotificationEvent","ZwSetWnfProcessNotificationEvent"]}
 {"@id":"OpenGlobalizationUserSettingsKey","symbol_ids":["OpenGlobalizationUserSettingsKey"]}
 {"@id":"RtlAcquirePebLock","symbol_ids":["RtlAcquirePebLock"]}
-{"@id":"RtlDebugWalkHeap$filt$0","symbol_ids":["RtlDebugWalkHeap$filt$0","RtlpHpHeapHandleError$filt$0"]}
+{"@id":"RtlDebugWalkHeap$filt$0","symbol_ids":["RtlDebugWalkHeap$filt$0"]}
 {"@id":"RtlRunEncodeUnicodeString","symbol_ids":["RtlRunEncodeUnicodeString"]}
 {"@id":"RtlpDecrementWnfSerializationGroup","symbol_ids":["RtlpDecrementWnfSerializationGroup"]}
 {"@id":"RtlpGetDefaultTrustSubjectContext","symbol_ids":["RtlpGetDefaultTrustSubjectContext"]}

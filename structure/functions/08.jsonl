@@ -5,6 +5,7 @@
 {"@id":"NtCloseObjectAuditAlarm","symbol_ids":["NtCloseObjectAuditAlarm","ZwCloseObjectAuditAlarm"]}
 {"@id":"NtShutdownSystem","symbol_ids":["NtShutdownSystem","ZwShutdownSystem"]}
 {"@id":"RtlAddAce","symbol_ids":["RtlAddAce"]}
+{"@id":"RtlSetVolatileMemory","symbol_ids":["RtlSetVolatileMemory"]}
 {"@id":"RtlpConsoleFallbackNameFromLocaleName","symbol_ids":["RtlpConsoleFallbackNameFromLocaleName"]}
 {"@id":"RtlpGetCustomCultureDataFromFile","symbol_ids":["RtlpGetCustomCultureDataFromFile"]}
 {"@id":"SwitchedRtlGetVersion_Win8","symbol_ids":["SwitchedRtlGetVersion_Win8","WinSqmCommonDatapointDelete","WinSqmCommonDatapointSetDWORD","WinSqmCommonDatapointSetDWORD64","WinSqmCommonDatapointSetStreamEx","WinSqmCommonDatapointSetString","WinSqmIsSessionDisabled","WinSqmSetEscalationInfo"]}

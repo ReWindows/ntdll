@@ -8,6 +8,7 @@
 {"@id":"NtAllocateVirtualMemoryEx","symbol_ids":["NtAllocateVirtualMemoryEx","ZwAllocateVirtualMemoryEx"]}
 {"@id":"NtQuerySemaphore","symbol_ids":["NtQuerySemaphore","ZwQuerySemaphore"]}
 {"@id":"RtlGetCriticalSectionRecursionCount","symbol_ids":["RtlGetCriticalSectionRecursionCount"]}
+{"@id":"RtlIsSubsetAffinityEx","symbol_ids":["RtlIsSubsetAffinityEx"]}
 {"@id":"RtlLcidToLocaleName","symbol_ids":["RtlLcidToLocaleName"]}
 {"@id":"RtlPublishWnfStateData","symbol_ids":["RtlPublishWnfStateData"]}
 {"@id":"RtlSetSaclSecurityDescriptor","symbol_ids":["RtlSetSaclSecurityDescriptor"]}
@@ -20,7 +21,6 @@
 {"@id":"RtlpHpStackTraceEventWriter","symbol_ids":["RtlpHpStackTraceEventWriter"]}
 {"@id":"RtlpHpVaMgrRangeCommitProcess","symbol_ids":["RtlpHpVaMgrRangeCommitProcess"]}
 {"@id":"RtlpNameprepAsciiWorker","symbol_ids":["RtlpNameprepAsciiWorker"]}
-{"@id":"ScRsa32Compat_Md5ExportAndWipe","symbol_ids":["ScRsa32Compat_Md5ExportAndWipe"]}
 {"@id":"TppStartThreadData","symbol_ids":["TppStartThreadData"]}
 {"@id":"_decomp","symbol_ids":["_decomp"]}
 {"@id":"_lfind","symbol_ids":["_lfind"]}

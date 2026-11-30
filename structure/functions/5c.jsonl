@@ -4,6 +4,7 @@
 {"@id":"NtIsProcessInJob","symbol_ids":["NtIsProcessInJob","ZwIsProcessInJob"]}
 {"@id":"NtOpenProcessTokenEx","symbol_ids":["NtOpenProcessTokenEx","ZwOpenProcessTokenEx"]}
 {"@id":"PsspHandleStreamSizeCalculator","symbol_ids":["PsspHandleStreamSizeCalculator"]}
+{"@id":"RtlAllocateHeapFast$filt$0","symbol_ids":["RtlAllocateHeapFast$filt$0","RtlAllocateHeapFull$filt$0","RtlFreeHeapFast$filt$0","RtlFreeHeapFull$filt$0","RtlReAllocateHeapFast$filt$0","RtlReAllocateHeapFull$filt$0"]}
 {"@id":"RtlCSparseBitmapBitmaskRead","symbol_ids":["RtlCSparseBitmapBitmaskRead"]}
 {"@id":"RtlConvertDeviceFamilyInfoToString","symbol_ids":["RtlConvertDeviceFamilyInfoToString"]}
 {"@id":"RtlDeNormalizeProcessParams","symbol_ids":["RtlDeNormalizeProcessParams"]}

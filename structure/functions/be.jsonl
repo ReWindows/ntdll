@@ -1,12 +1,14 @@
 {"@id":"EtwEventProviderEnabled","symbol_ids":["EtwEventProviderEnabled"]}
 {"@id":"EvtIntReportAuthzEventAndSourceAsync","symbol_ids":["EvtIntReportAuthzEventAndSourceAsync"]}
+{"@id":"Feature_PackagedComElevationSupport__private_IsEnabledFallback","symbol_ids":["Feature_PackagedComElevationSupport__private_IsEnabledFallback"]}
 {"@id":"LdrpInitializeKernel32Functions","symbol_ids":["LdrpInitializeKernel32Functions"]}
-{"@id":"LdrpIsModuleUnderSystem32","symbol_ids":["LdrpIsModuleUnderSystem32"]}
 {"@id":"NtOpenThread","symbol_ids":["NtOpenThread","ZwOpenThread"]}
 {"@id":"NtQueryDefaultUILanguage","symbol_ids":["NtQueryDefaultUILanguage","ZwQueryDefaultUILanguage"]}
 {"@id":"NtWaitForKeyedEvent","symbol_ids":["NtWaitForKeyedEvent","ZwWaitForKeyedEvent"]}
 {"@id":"OpenIptDevice","symbol_ids":["OpenIptDevice"]}
+{"@id":"RtlFcpCompareFeatureIdToFeatureUsageSubscription","symbol_ids":["RtlFcpCompareFeatureIdToFeatureUsageSubscription"]}
 {"@id":"RtlGetCallersAddress","symbol_ids":["RtlGetCallersAddress"]}
+{"@id":"RtlUnregisterAvailableCpusChangeNotification","symbol_ids":["RtlUnregisterAvailableCpusChangeNotification"]}
 {"@id":"RtlUpcaseUnicodeStringToOemString$fin$0","symbol_ids":["RtlUpcaseUnicodeStringToOemString$fin$0"]}
 {"@id":"RtlpCompareAces","symbol_ids":["RtlpCompareAces"]}
 {"@id":"RtlpMuiRegGetOrAddStringToPool","symbol_ids":["RtlpMuiRegGetOrAddStringToPool"]}

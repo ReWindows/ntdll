@@ -4,7 +4,6 @@
 {"@id":"LdrpCorValidateImage","symbol_ids":["LdrpCorValidateImage"]}
 {"@id":"LdrpInitializeShimDllDependencies","symbol_ids":["LdrpInitializeShimDllDependencies"]}
 {"@id":"LdrpSearchResourceSection_U","symbol_ids":["LdrpSearchResourceSection_U"]}
-{"@id":"NpGetContextThread","symbol_ids":["NpGetContextThread"]}
 {"@id":"PssNtValidateDescriptor$filt$0","symbol_ids":["PssNtValidateDescriptor$filt$0"]}
 {"@id":"RtlBackoff","symbol_ids":["RtlBackoff"]}
 {"@id":"RtlEnumerateGenericTableWithoutSplaying","symbol_ids":["RtlEnumerateGenericTableWithoutSplaying"]}
@@ -16,7 +15,6 @@
 {"@id":"RtlpFtQueryConfiguration","symbol_ids":["RtlpFtQueryConfiguration"]}
 {"@id":"RtlpHpReAllocateHeapSlow","symbol_ids":["RtlpHpReAllocateHeapSlow"]}
 {"@id":"RtlpHpVsContextInitialize","symbol_ids":["RtlpHpVsContextInitialize"]}
-{"@id":"RtlpxVirtualUnwind","symbol_ids":["RtlpxVirtualUnwind"]}
 {"@id":"SbpParseFuncName","symbol_ids":["SbpParseFuncName"]}
 {"@id":"TpAllocWork$fin$0","symbol_ids":["TpAllocWork$fin$0"]}
 {"@id":"TppValidateCleanupGroupMember","symbol_ids":["TppValidateCleanupGroupMember"]}

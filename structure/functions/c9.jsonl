@@ -2,7 +2,7 @@
 {"@id":"LdrVerifyMappedImageMatchesChecksum","symbol_ids":["LdrVerifyMappedImageMatchesChecksum"]}
 {"@id":"LdrpInitializeNtdllDataTableEntry","symbol_ids":["LdrpInitializeNtdllDataTableEntry"]}
 {"@id":"LdrpProcessDetachNode$filt$0","symbol_ids":["LdrpProcessDetachNode$filt$0"]}
-{"@id":"MD4Init","symbol_ids":["MD4Init"]}
+{"@id":"MD4Init","symbol_ids":["MD4Init","RtlpMD4Init"]}
 {"@id":"NormalizationList__Lookup","symbol_ids":["NormalizationList__Lookup"]}
 {"@id":"NpQueryVirtualMemory","symbol_ids":["NpQueryVirtualMemory"]}
 {"@id":"NtFlushBuffersFile","symbol_ids":["NtFlushBuffersFile","ZwFlushBuffersFile"]}

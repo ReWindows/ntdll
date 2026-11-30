@@ -3,7 +3,6 @@
 {"@id":"EtwRegisterTraceGuidsA","symbol_ids":["EtwRegisterTraceGuidsA"]}
 {"@id":"EtwpDereferenceUmGuidEntry","symbol_ids":["EtwpDereferenceUmGuidEntry"]}
 {"@id":"InitializeSListHead","symbol_ids":["InitializeSListHead","RtlInitializeSListHead"]}
-{"@id":"LZ4HC_searchExtDict","symbol_ids":["LZ4HC_searchExtDict"]}
 {"@id":"LdrAddRefDll","symbol_ids":["LdrAddRefDll"]}
 {"@id":"LdrUnloadAlternateResourceModule","symbol_ids":["LdrUnloadAlternateResourceModule"]}
 {"@id":"LdrpConstructModernAppKeyName","symbol_ids":["LdrpConstructModernAppKeyName"]}
@@ -14,8 +13,10 @@
 {"@id":"RtlContinueLongJump","symbol_ids":["RtlContinueLongJump"]}
 {"@id":"RtlNtStatusToDosErrorNoTeb","symbol_ids":["RtlNtStatusToDosErrorNoTeb"]}
 {"@id":"RtlNumberGenericTableElements","symbol_ids":["RtlNumberGenericTableElements"]}
+{"@id":"RtlQueryDepthSList","symbol_ids":["RtlQueryDepthSList"]}
 {"@id":"RtlQueueApcWow64Thread","symbol_ids":["RtlQueueApcWow64Thread"]}
 {"@id":"RtlpDeleteData","symbol_ids":["RtlpDeleteData"]}
+{"@id":"RtlpHpPgContextFree","symbol_ids":["RtlpHpPgContextFree"]}
 {"@id":"RtlpInitializeWnf","symbol_ids":["RtlpInitializeWnf"]}
 {"@id":"RtlpValidLabelSubjectContext","symbol_ids":["RtlpValidLabelSubjectContext"]}
 {"@id":"longjmp","symbol_ids":["longjmp"]}

@@ -1,5 +1,5 @@
+{"@id":"??$RtlpUnwindPrologue@VCDirectFnEnt@@VCDirectUnwindInfo@@VCDirectMemoryAccessors@@PEAU_CONTEXT@@@@YAJ_K00VCDirectFnEnt@@PEAU_CONTEXT@@PEAEPEAV0@PEAU_AMD64_UNWIND_PARAMS@@@Z","symbol_ids":["??$RtlpUnwindPrologue@VCDirectFnEnt@@VCDirectUnwindInfo@@VCDirectMemoryAccessors@@PEAU_CONTEXT@@@@YAJ_K00VCDirectFnEnt@@PEAU_CONTEXT@@PEAEPEAV0@PEAU_AMD64_UNWIND_PARAMS@@@Z"]}
 {"@id":"AVrfpSnapDllImports","symbol_ids":["AVrfpSnapDllImports"]}
-{"@id":"ApiSetpEvaluateContract","symbol_ids":["ApiSetpEvaluateContract"]}
 {"@id":"DeleteNodeFromTree","symbol_ids":["DeleteNodeFromTree"]}
 {"@id":"NtListenPort","symbol_ids":["NtListenPort","ZwListenPort"]}
 {"@id":"RtlAddAccessAllowedAceEx","symbol_ids":["RtlAddAccessAllowedAceEx"]}
@@ -10,6 +10,7 @@
 {"@id":"RtlNormalizeString","symbol_ids":["RtlNormalizeString"]}
 {"@id":"RtlpDebugPageHeapDestroy","symbol_ids":["RtlpDebugPageHeapDestroy"]}
 {"@id":"RtlpHpHeapAllocate","symbol_ids":["RtlpHpHeapAllocate"]}
+{"@id":"RtlpHpHeapHandleError$filt$0","symbol_ids":["RtlpHpHeapHandleError$filt$0"]}
 {"@id":"RtlpHpLfhOwnerGetSubsegment","symbol_ids":["RtlpHpLfhOwnerGetSubsegment"]}
 {"@id":"RtlpHpTlLogMemStats","symbol_ids":["RtlpHpTlLogMemStats"]}
 {"@id":"RtlpHpVaMgrRangeDecommit","symbol_ids":["RtlpHpVaMgrRangeDecommit"]}

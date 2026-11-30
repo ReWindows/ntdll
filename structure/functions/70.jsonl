@@ -1,4 +1,5 @@
 {"@id":"EtwSetMark","symbol_ids":["EtwSetMark"]}
+{"@id":"Feature_Arm64VcRedistRedirect__private_IsEnabledFallback","symbol_ids":["Feature_Arm64VcRedistRedirect__private_IsEnabledFallback"]}
 {"@id":"LdrpCallInitRoutine","symbol_ids":["LdrpCallInitRoutine"]}
 {"@id":"LdrpMinimalMapModule","symbol_ids":["LdrpMinimalMapModule"]}
 {"@id":"NtLockVirtualMemory","symbol_ids":["NtLockVirtualMemory","ZwLockVirtualMemory"]}
@@ -8,9 +9,11 @@
 {"@id":"PsspCaptureHandleInformation","symbol_ids":["PsspCaptureHandleInformation"]}
 {"@id":"RtlAddAuditAccessAceEx","symbol_ids":["RtlAddAuditAccessAceEx"]}
 {"@id":"RtlCreateHashTableEx","symbol_ids":["RtlCreateHashTableEx"]}
+{"@id":"RtlInitializeHeapLogging","symbol_ids":["RtlInitializeHeapLogging"]}
 {"@id":"RtlReportCriticalFailure","symbol_ids":["RtlReportCriticalFailure"]}
 {"@id":"RtlUnlockBootStatusData","symbol_ids":["RtlUnlockBootStatusData"]}
 {"@id":"RtlpCallVectoredHandlers","symbol_ids":["RtlpCallVectoredHandlers"]}
+{"@id":"RtlpHpAllocateHeapInternal","symbol_ids":["RtlpHpAllocateHeapInternal"]}
 {"@id":"RtlpHpLargeFree","symbol_ids":["RtlpHpLargeFree"]}
 {"@id":"TpSetPoolWorkerThreadIdleTimeout","symbol_ids":["TpSetPoolWorkerThreadIdleTimeout"]}
 {"@id":"Xp10ScatteredBitBufferReadBytes","symbol_ids":["Xp10ScatteredBitBufferReadBytes"]}
