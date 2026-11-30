@@ -1,10 +1,10 @@
-{"/rva":1237504,"/size":0,"/vaddr":6443688448,"@id":"??_C@_0EJ@LLDONOBJ@NtSetInformationProcess?3?5Process@"}
+{"/rva":1237488,"/size":0,"/vaddr":6443688432,"@id":"??_C@_0EJ@LLDONOBJ@NtSetInformationProcess?3?5Process@"}
 {"/rva":331776,"/size":112,"/vaddr":6442782720,"@id":"EtwpCreateEtwThread"}
 {"/rva":854164,"/size":180,"/vaddr":6443305108,"@id":"LdrpGetDelayloadDescriptor"}
-{"/rva":1033556,"/size":352,"/vaddr":6443484500,"@id":"Normalization__CanCombinableCharactersCombine"}
+{"/rva":1033624,"/size":352,"/vaddr":6443484568,"@id":"Normalization__CanCombinableCharactersCombine"}
 {"/rva":989568,"/size":240,"/vaddr":6443440512,"@id":"RtlCmEncodeMemIoResource"}
 {"/rva":889632,"/size":16,"/vaddr":6443340576,"@id":"RtlCommitDebugInfo"}
-{"/procedure_size":39,"/rva":1078604,"/size":39,"/vaddr":6443529548,"@id":"RtlDebugCompactHeap$fin$1"}
+{"/procedure_size":39,"/rva":1078684,"/size":39,"/vaddr":6443529628,"@id":"RtlDebugCompactHeap$fin$1"}
 {"/rva":541872,"/size":0,"/vaddr":6442992816,"@id":"RtlFinalReleaseOutOfProcessMemoryStream"}
 {"/rva":366848,"/size":1216,"/vaddr":6442817792,"@id":"RtlIsTextUnicode"}
 {"/rva":261824,"/size":228,"/vaddr":6442712768,"@id":"RtlLCIDToCultureName"}
@@ -12,7 +12,7 @@
 {"/rva":451776,"/size":224,"/vaddr":6442902720,"@id":"RtlSidDominates"}
 {"/rva":920448,"/size":112,"/vaddr":6443371392,"@id":"RtlpEnsureLiveDeadListsInitialized"}
 {"/rva":974616,"/size":304,"/vaddr":6443425560,"@id":"RtlpGetSetBootStatusData"}
-{"/rva":1097964,"/size":212,"/vaddr":6443548908,"@id":"RtlpHpApplySegmentHeapConfigurations"}
+{"/rva":1098044,"/size":212,"/vaddr":6443548988,"@id":"RtlpHpApplySegmentHeapConfigurations"}
 {"/rva":1020788,"/size":224,"/vaddr":6443471732,"@id":"RtlpMatchUILanguage"}
 {"/rva":205048,"/size":248,"/vaddr":6442655992,"@id":"RtlpQueryRunLevel"}
 {"/rva":1456816,"/size":0,"/vaddr":6443907760,"@id":"RtlpStackTraceDatabase"}

@@ -1,9 +1,9 @@
-{"/rva":1237928,"/size":0,"/vaddr":6443688872,"@id":"??_C@_0BN@KOLBCFLF@LdrpFindDllActivationContext?$AA@"}
-{"/rva":1232560,"/size":0,"/vaddr":6443683504,"@id":"??_C@_0CA@PFJAAEPL@LdrVerifyImageMatchesChecksumEx?$AA@"}
+{"/rva":1237912,"/size":0,"/vaddr":6443688856,"@id":"??_C@_0BN@KOLBCFLF@LdrpFindDllActivationContext?$AA@"}
+{"/rva":1232544,"/size":0,"/vaddr":6443683488,"@id":"??_C@_0CA@PFJAAEPL@LdrVerifyImageMatchesChecksumEx?$AA@"}
 {"/rva":1178992,"/size":0,"/vaddr":6443629936,"@id":"??_C@_0CP@KJIIEJMD@Delaying?5execution?5failed?5with?5s@"}
-{"/rva":1240904,"/size":0,"/vaddr":6443691848,"@id":"??_C@_0DD@HFCKPFDL@AVRF?3?5initialized?5provider?5?$CFws?5?$CI@"}
-{"/rva":1251600,"/size":0,"/vaddr":6443702544,"@id":"??_C@_0KB@NKIJHLHC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5?5@"}
-{"/rva":1253028,"/size":0,"/vaddr":6443703972,"@id":"??_C@_15BJIDFOEN@?$AAD?$AAO?$AA?$AA@"}
+{"/rva":1240888,"/size":0,"/vaddr":6443691832,"@id":"??_C@_0DD@HFCKPFDL@AVRF?3?5initialized?5provider?5?$CFws?5?$CI@"}
+{"/rva":1251584,"/size":0,"/vaddr":6443702528,"@id":"??_C@_0KB@NKIJHLHC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5?5@"}
+{"/rva":1253012,"/size":0,"/vaddr":6443703956,"@id":"??_C@_15BJIDFOEN@?$AAD?$AAO?$AA?$AA@"}
 {"/rva":480008,"/size":168,"/vaddr":6442930952,"@id":"LdrpCheckKnownDllFullPath"}
 {"/rva":1147152,"/size":0,"/vaddr":6443598096,"@id":"LdrpKernel32DllName"}
 {"/rva":662752,"/size":0,"/vaddr":6443113696,"@id":"NtEnumerateTransactionObject"}
@@ -15,7 +15,7 @@
 {"/rva":925664,"/size":288,"/vaddr":6443376608,"@id":"RtlGrowFunctionTable"}
 {"/rva":403232,"/size":840,"/vaddr":6442854176,"@id":"RtlSwitchedVVI"}
 {"/rva":674737,"/size":0,"/vaddr":6443125681,"@id":"RtlpExecuteUmsThread"}
-{"/rva":1067680,"/size":84,"/vaddr":6443518624,"@id":"RtlpHpStackTraceDisable"}
+{"/rva":1067760,"/size":84,"/vaddr":6443518704,"@id":"RtlpHpStackTraceDisable"}
 {"/procedure_size":29,"/rva":687881,"/size":29,"/vaddr":6443138825,"@id":"TppCleanupGroupMemberInitialize$fin$1"}
 {"/rva":352548,"/size":580,"/vaddr":6442803492,"@id":"WerEscalationReadImageVersionInfoForModuleBase"}
 {"/rva":1553672,"/size":0,"/vaddr":6444004616,"@id":"__security_cookie_complement"}

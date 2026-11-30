@@ -1,11 +1,11 @@
-{"/rva":1237608,"/size":0,"/vaddr":6443688552,"@id":"??_C@_0CP@HMJKNAEI@?$CB?$CB?$CB?5Detour?5detected?0?5disable?5par@"}
-{"/rva":1238632,"/size":0,"/vaddr":6443689576,"@id":"??_C@_0DH@COKBCNAP@TlsVector?5?$CFp?5Index?5?$CFd?5?3?5?$CFd?5bytes@"}
-{"/rva":1239136,"/size":0,"/vaddr":6443690080,"@id":"??_C@_0EK@DGKMIJBL@Locating?5export?5at?5ordinal?5?$CFd?5fo@"}
-{"/rva":1248848,"/size":0,"/vaddr":6443699792,"@id":"??_C@_0FB@PHECDDLC@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5asked?5to?5use?5@"}
+{"/rva":1237592,"/size":0,"/vaddr":6443688536,"@id":"??_C@_0CP@HMJKNAEI@?$CB?$CB?$CB?5Detour?5detected?0?5disable?5par@"}
+{"/rva":1238616,"/size":0,"/vaddr":6443689560,"@id":"??_C@_0DH@COKBCNAP@TlsVector?5?$CFp?5Index?5?$CFd?5?3?5?$CFd?5bytes@"}
+{"/rva":1239120,"/size":0,"/vaddr":6443690064,"@id":"??_C@_0EK@DGKMIJBL@Locating?5export?5at?5ordinal?5?$CFd?5fo@"}
+{"/rva":1248832,"/size":0,"/vaddr":6443699776,"@id":"??_C@_0FB@PHECDDLC@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5asked?5to?5use?5@"}
 {"/rva":476460,"/size":260,"/vaddr":6442927404,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/procedure_size":69,"/rva":852648,"/size":69,"/vaddr":6443303592,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/rva":271992,"/size":140,"/vaddr":6442722936,"@id":"LdrpDecrementModuleLoadCountEx"}
-{"/rva":1034636,"/size":116,"/vaddr":6443485580,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/rva":1034704,"/size":116,"/vaddr":6443485648,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
 {"/rva":661216,"/size":0,"/vaddr":6443112160,"@id":"NtCreateKeyedEvent"}
 {"/rva":219952,"/size":160,"/vaddr":6442670896,"@id":"RtlClearBits"}
 {"/rva":441008,"/size":92,"/vaddr":6442891952,"@id":"RtlDeleteElementGenericTableAvlEx"}
@@ -17,7 +17,7 @@
 {"/rva":949184,"/size":48,"/vaddr":6443400128,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/rva":559952,"/size":48,"/vaddr":6443010896,"@id":"RtlSetProxiedProcessId"}
 {"/rva":906384,"/size":416,"/vaddr":6443357328,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/rva":1090076,"/size":64,"/vaddr":6443541020,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/rva":1090156,"/size":64,"/vaddr":6443541100,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":482404,"/size":264,"/vaddr":6442933348,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/rva":387636,"/size":436,"/vaddr":6442838580,"@id":"RtlpWaitOnCriticalSection"}
 {"/rva":558256,"/size":64,"/vaddr":6443009200,"@id":"TpCallbackSetEventOnCompletion"}

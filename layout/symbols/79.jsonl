@@ -1,5 +1,5 @@
-{"/rva":1241144,"/size":0,"/vaddr":6443692088,"@id":"??_C@_0BH@HPOEHLGK@AVRF?3?5chain?3?5dll?3?5?$CFws?6?$AA@"}
-{"/rva":1235504,"/size":0,"/vaddr":6443686448,"@id":"??_C@_0EF@NCEIEIKL@Loading?5WOW64?5image?5management?5D@"}
+{"/rva":1241128,"/size":0,"/vaddr":6443692072,"@id":"??_C@_0BH@HPOEHLGK@AVRF?3?5chain?3?5dll?3?5?$CFws?6?$AA@"}
+{"/rva":1235488,"/size":0,"/vaddr":6443686432,"@id":"??_C@_0EF@NCEIEIKL@Loading?5WOW64?5image?5management?5D@"}
 {"/procedure_size":29,"/rva":878257,"/size":29,"/vaddr":6443329201,"@id":"LdrpInitializeProcess$fin$0"}
 {"/rva":1467576,"/size":0,"/vaddr":6443918520,"@id":"LdrpVchLock"}
 {"/rva":660064,"/size":0,"/vaddr":6443111008,"@id":"NtAlpcQueryInformation"}
@@ -16,9 +16,9 @@
 {"/rva":994628,"/size":92,"/vaddr":6443445572,"@id":"RtlpCallInterceptRoutine"}
 {"/rva":481792,"/size":176,"/vaddr":6442932736,"@id":"RtlpEnsureBufferSize"}
 {"/rva":996372,"/size":252,"/vaddr":6443447316,"@id":"RtlpGetContainingRange"}
-{"/rva":1099168,"/size":36,"/vaddr":6443550112,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
-{"/rva":652396,"/size":76,"/vaddr":6443103340,"@id":"RtlpHpEnvQueryProcessorCount"}
-{"/rva":1116612,"/size":156,"/vaddr":6443567556,"@id":"TppETWCallbackEnqueue"}
+{"/rva":1099248,"/size":36,"/vaddr":6443550192,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
+{"/rva":652780,"/size":76,"/vaddr":6443103724,"@id":"RtlpHpEnvQueryProcessorCount"}
+{"/rva":1116692,"/size":156,"/vaddr":6443567636,"@id":"TppETWCallbackEnqueue"}
 {"/rva":449196,"/size":52,"/vaddr":6442900140,"@id":"WerpProcessId"}
 {"/rva":664512,"/size":32,"/vaddr":6443115456,"@id":"ZwNotifyChangeDirectoryFileEx"}
 {"/rva":666016,"/size":32,"/vaddr":6443116960,"@id":"ZwQueryInformationByName"}

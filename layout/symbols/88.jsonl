@@ -1,13 +1,13 @@
-{"/rva":1283092,"/size":0,"/vaddr":6443734036,"@id":"??_C@_05BOOEKJH@Flags?$AA@"}
-{"/rva":1253136,"/size":0,"/vaddr":6443704080,"@id":"??_C@_0EO@HEAMCGFP@RTL?3?5Pid?4Tid?5?$CFp?4?$CFp?0?5owner?5tid?5?$CFp@"}
-{"/rva":1192208,"/size":0,"/vaddr":6443643152,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAD?$AAo?$AAn?$AAt?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?$AA@"}
-{"/rva":1112836,"/size":124,"/vaddr":6443563780,"@id":"EtwpAddEventToBuffer"}
+{"/rva":1283076,"/size":0,"/vaddr":6443734020,"@id":"??_C@_05BOOEKJH@Flags?$AA@"}
+{"/rva":1253120,"/size":0,"/vaddr":6443704064,"@id":"??_C@_0EO@HEAMCGFP@RTL?3?5Pid?4Tid?5?$CFp?4?$CFp?0?5owner?5tid?5?$CFp@"}
+{"/rva":1192192,"/size":0,"/vaddr":6443643136,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAD?$AAo?$AAn?$AAt?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?$AA@"}
+{"/rva":1112916,"/size":124,"/vaddr":6443563860,"@id":"EtwpAddEventToBuffer"}
 {"/rva":1463104,"/size":0,"/vaddr":6443914048,"@id":"LdrpUseImpersonatedDeviceMap"}
 {"/rva":660768,"/size":0,"/vaddr":6443111712,"@id":"NtCompressKey"}
 {"/rva":656496,"/size":0,"/vaddr":6443107440,"@id":"NtQueryValueKey"}
 {"/rva":667584,"/size":0,"/vaddr":6443118528,"@id":"NtResetWriteWatch"}
 {"/rva":669568,"/size":0,"/vaddr":6443120512,"@id":"NtSinglePhaseReject"}
-{"/rva":1131968,"/size":1788,"/vaddr":6443582912,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
+{"/rva":1132056,"/size":1796,"/vaddr":6443583000,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
 {"/rva":387616,"/size":20,"/vaddr":6442838560,"@id":"RtlDllShutdownInProgress"}
 {"/rva":483856,"/size":48,"/vaddr":6442934800,"@id":"RtlInitializeSListHead"}
 {"/rva":1147008,"/size":0,"/vaddr":6443597952,"@id":"RtlpEmptyString"}
@@ -18,5 +18,5 @@
 {"/rva":1147600,"/size":0,"/vaddr":6443598544,"@id":"TppAlpcpCleanupGroupMemberVFuncs"}
 {"/rva":665920,"/size":32,"/vaddr":6443116864,"@id":"ZwQueryEaFile"}
 {"/rva":666144,"/size":32,"/vaddr":6443117088,"@id":"ZwQueryInformationResourceManager"}
-{"/rva":1059048,"/size":1128,"/vaddr":6443509992,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
+{"/rva":1059128,"/size":1128,"/vaddr":6443510072,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
 {"/procedure_size":89,"/rva":647020,"/size":89,"/vaddr":6443097964,"@id":"write_string#3"}

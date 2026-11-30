@@ -1,6 +1,6 @@
-{"/rva":1283600,"/size":0,"/vaddr":6443734544,"@id":"??_C@_0BD@CCCOPIHC@FrontHeapLockCount?$AA@"}
-{"/rva":1277032,"/size":0,"/vaddr":6443727976,"@id":"??_C@_0BF@OAIKOAAM@?$CFld?5leaks?5detected?4?6?$AA@"}
-{"/rva":1252176,"/size":0,"/vaddr":6443703120,"@id":"??_C@_0KG@MDPJOBJC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5?5@"}
+{"/rva":1283584,"/size":0,"/vaddr":6443734528,"@id":"??_C@_0BD@CCCOPIHC@FrontHeapLockCount?$AA@"}
+{"/rva":1277016,"/size":0,"/vaddr":6443727960,"@id":"??_C@_0BF@OAIKOAAM@?$CFld?5leaks?5detected?4?6?$AA@"}
+{"/rva":1252160,"/size":0,"/vaddr":6443703104,"@id":"??_C@_0KG@MDPJOBJC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5?5@"}
 {"/rva":394740,"/size":172,"/vaddr":6442845684,"@id":"LdrProtectMrdataHeap"}
 {"/rva":851728,"/size":52,"/vaddr":6443302672,"@id":"LdrQueryNextListEntry32"}
 {"/rva":176180,"/size":112,"/vaddr":6442627124,"@id":"LdrpAcquireLoaderLock"}
@@ -9,10 +9,10 @@
 {"/rva":655168,"/size":16,"/vaddr":6443106112,"@id":"NtdllEditWndProc_A"}
 {"/rva":563088,"/size":224,"/vaddr":6443014032,"@id":"PssNtWalkSnapshot"}
 {"/rva":966816,"/size":96,"/vaddr":6443417760,"@id":"RtlAppendStringToString"}
-{"/procedure_size":30,"/rva":1082804,"/size":30,"/vaddr":6443533748,"@id":"RtlDebugReAllocateHeap$filt$0"}
-{"/rva":1041184,"/size":192,"/vaddr":6443492128,"@id":"RtlQueryValidationRunlevel"}
+{"/procedure_size":30,"/rva":1082884,"/size":30,"/vaddr":6443533828,"@id":"RtlDebugReAllocateHeap$filt$0"}
+{"/rva":1041264,"/size":192,"/vaddr":6443492208,"@id":"RtlQueryValidationRunlevel"}
 {"/rva":547264,"/size":160,"/vaddr":6442998208,"@id":"RtlpGetNameFromLangInfoNode"}
-{"/rva":1072440,"/size":132,"/vaddr":6443523384,"@id":"RtlpLogHeapFreeEvent"}
+{"/rva":1072520,"/size":132,"/vaddr":6443523464,"@id":"RtlpLogHeapFreeEvent"}
 {"/rva":912120,"/size":84,"/vaddr":6443363064,"@id":"WerpBreakIntoDebuggerIfPresent"}
 {"/rva":1540648,"/size":0,"/vaddr":6443991592,"@id":"Wow64ApcRoutine"}
 {"/rva":658096,"/size":32,"/vaddr":6443109040,"@id":"ZwQueryVolumeInformationFile"}

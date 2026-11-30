@@ -1,10 +1,10 @@
 {"/rva":1163264,"/size":0,"/vaddr":6443614208,"@id":"??_C@_04OMOICEBF@EXT?9?$AA@"}
 {"/rva":1166276,"/size":0,"/vaddr":6443617220,"@id":"??_C@_05PBFMPBMC@ffff?3?$AA@"}
-{"/rva":1278832,"/size":0,"/vaddr":6443729776,"@id":"??_C@_08KNKBHFKG@write?5to?$AA@"}
-{"/rva":1237368,"/size":0,"/vaddr":6443688312,"@id":"??_C@_0BG@CNAOBOAP@LdrpCompleteMapModule?$AA@"}
+{"/rva":1278816,"/size":0,"/vaddr":6443729760,"@id":"??_C@_08KNKBHFKG@write?5to?$AA@"}
+{"/rva":1237352,"/size":0,"/vaddr":6443688296,"@id":"??_C@_0BG@CNAOBOAP@LdrpCompleteMapModule?$AA@"}
 {"/rva":1180216,"/size":0,"/vaddr":6443631160,"@id":"??_C@_0DB@MMJJEGNH@Failed?5to?5initialize?5Parallel?5lo@"}
-{"/rva":1277584,"/size":0,"/vaddr":6443728528,"@id":"??_C@_0DC@EBFNFNIL@?5Leaked?5Block?50x?$CFp?5size?50x?$CFp?5?$CIst@"}
-{"/rva":1241480,"/size":0,"/vaddr":6443692424,"@id":"??_C@_0DC@OBKHLHPO@AVRF?3?5internal?5error?3?5New?5thunk?5@"}
+{"/rva":1277568,"/size":0,"/vaddr":6443728512,"@id":"??_C@_0DC@EBFNFNIL@?5Leaked?5Block?50x?$CFp?5size?50x?$CFp?5?$CIst@"}
+{"/rva":1241464,"/size":0,"/vaddr":6443692408,"@id":"??_C@_0DC@OBKHLHPO@AVRF?3?5internal?5error?3?5New?5thunk?5@"}
 {"/rva":312348,"/size":40,"/vaddr":6442763292,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/rva":860076,"/size":224,"/vaddr":6443311020,"@id":"LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry"}
 {"/rva":668832,"/size":0,"/vaddr":6443119776,"@id":"NtSetIntervalProfile"}
@@ -25,7 +25,7 @@
 {"/rva":541872,"/size":0,"/vaddr":6442992816,"@id":"WinSqmEndSession"}
 {"/rva":661216,"/size":32,"/vaddr":6443112160,"@id":"ZwCreateKeyedEvent"}
 {"/rva":668288,"/size":32,"/vaddr":6443119232,"@id":"ZwSetDefaultUILanguage"}
-{"/procedure_size":85,"/rva":1062632,"/size":85,"/vaddr":6443513576,"@id":"_SafeReallocBlob"}
+{"/procedure_size":85,"/rva":1062712,"/size":85,"/vaddr":6443513656,"@id":"_SafeReallocBlob"}
 {"/rva":614808,"/size":72,"/vaddr":6443065752,"@id":"__except_validate_jump_buffer"}
 {"/rva":631408,"/size":48,"/vaddr":6443082352,"@id":"_ltow_s"}
 {"/rva":650916,"/size":168,"/vaddr":6443101860,"@id":"_ungetwc_nolock"}

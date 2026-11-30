@@ -1,8 +1,8 @@
-{"/rva":1253360,"/size":0,"/vaddr":6443704304,"@id":"??_C@_0BO@POGOFHC@?5NumberOfWaitingShared?5?$DN?5?$CFlx?6?$AA@"}
-{"/rva":1276920,"/size":0,"/vaddr":6443727864,"@id":"??_C@_0CJ@NAGLDNBO@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@"}
-{"/rva":1251552,"/size":0,"/vaddr":6443702496,"@id":"??_C@_0CP@PLOPKHNF@SXS?3?5?$CFs?$CI?$CJ?5passed?5the?5empty?5activ@"}
+{"/rva":1253344,"/size":0,"/vaddr":6443704288,"@id":"??_C@_0BO@POGOFHC@?5NumberOfWaitingShared?5?$DN?5?$CFlx?6?$AA@"}
+{"/rva":1276904,"/size":0,"/vaddr":6443727848,"@id":"??_C@_0CJ@NAGLDNBO@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@"}
+{"/rva":1251536,"/size":0,"/vaddr":6443702480,"@id":"??_C@_0CP@PLOPKHNF@SXS?3?5?$CFs?$CI?$CJ?5passed?5the?5empty?5activ@"}
 {"/rva":1152448,"/size":0,"/vaddr":6443603392,"@id":"Crc64Ctrl"}
-{"/procedure_size":33,"/rva":1110284,"/size":33,"/vaddr":6443561228,"@id":"EtwpCheckForEnoughStackSpace$filt$0"}
+{"/procedure_size":33,"/rva":1110364,"/size":33,"/vaddr":6443561308,"@id":"EtwpCheckForEnoughStackSpace$filt$0"}
 {"/rva":880484,"/size":212,"/vaddr":6443331428,"@id":"LdrpCaptureCriticalThunks"}
 {"/rva":542860,"/size":68,"/vaddr":6442993804,"@id":"LdrpGetDelayloadAPIInfo"}
 {"/rva":405700,"/size":80,"/vaddr":6442856644,"@id":"LdrpInitParallelLoadingSupport"}
@@ -11,8 +11,8 @@
 {"/rva":239056,"/size":260,"/vaddr":6442690000,"@id":"RtlCleanUpTEBLangLists"}
 {"/rva":891056,"/size":634,"/vaddr":6443342000,"@id":"RtlQueryProcessLockInformation"}
 {"/rva":211272,"/size":384,"/vaddr":6442662216,"@id":"RtlpAllocateActivationContextStackFrame"}
-{"/rva":1076480,"/size":64,"/vaddr":6443527424,"@id":"RtlpFreeReadOnlyHeap"}
-{"/rva":1069252,"/size":240,"/vaddr":6443520196,"@id":"RtlpHpStackTraceSerialize"}
+{"/rva":1076560,"/size":64,"/vaddr":6443527504,"@id":"RtlpFreeReadOnlyHeap"}
+{"/rva":1069332,"/size":240,"/vaddr":6443520276,"@id":"RtlpHpStackTraceSerialize"}
 {"/rva":1468496,"/size":0,"/vaddr":6443919440,"@id":"RtlpLDCrtPage"}
 {"/rva":283952,"/size":124,"/vaddr":6442734896,"@id":"RtlpValidFilterAclSubjectContext"}
 {"/rva":562352,"/size":0,"/vaddr":6443013296,"@id":"WinSqmCommonDatapointSetString"}
