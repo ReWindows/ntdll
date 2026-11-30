@@ -11,7 +11,7 @@
 {"/rva":95424,"/size":2480,"/vaddr":6442546368,"@id":"LdrpFindLoadedDllByName"}
 {"/rva":858260,"/size":572,"/vaddr":6443309204,"@id":"LdrpInitShimEngine"}
 {"/rva":864096,"/size":152,"/vaddr":6443315040,"@id":"LdrpInitializationFailure"}
-{"/rva":1897360,"/size":0,"/vaddr":6444348304,"@id":"LdrpReleaseActCtxW"}
+{"/rva":1897368,"/size":0,"/vaddr":6444348312,"@id":"LdrpReleaseActCtxW"}
 {"/rva":1437744,"/size":0,"/vaddr":6443888688,"@id":"NtReadFileScatter"}
 {"/rva":1451840,"/size":0,"/vaddr":6443902784,"@id":"NtWaitHighEventPair"}
 {"/rva":1435680,"/size":16,"/vaddr":6443886624,"@id":"NtdllEditWndProc_W"}
@@ -32,4 +32,4 @@
 {"/rva":1447776,"/size":32,"/vaddr":6443898720,"@id":"ZwQuerySecurityObject"}
 {"/rva":1627128,"/size":0,"/vaddr":6444078072,"@id":"__real@3ff921fb50000000"}
 {"/rva":1625712,"/size":0,"/vaddr":6444076656,"@id":"_wctype"}
-{"/rva":1897176,"/size":0,"/vaddr":6444348120,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
+{"/rva":1897184,"/size":0,"/vaddr":6444348128,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
