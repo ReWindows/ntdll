@@ -4,12 +4,12 @@
 {"/rva":387564,"/size":980,"/vaddr":6442838508,"@id":"EvtIntReportEventWorker"}
 {"/rva":53880,"/size":288,"/vaddr":6442504824,"@id":"LdrpPrepareModuleForExecution"}
 {"/rva":686016,"/size":0,"/vaddr":6443136960,"@id":"NtQuerySystemEnvironmentValue"}
-{"/rva":1070896,"/size":136,"/vaddr":6443521840,"@id":"ResCCultureMapPopulate"}
+{"/rva":1070944,"/size":136,"/vaddr":6443521888,"@id":"ResCCultureMapPopulate"}
 {"/rva":417664,"/size":32,"/vaddr":6442868608,"@id":"RtlCreateEnvironment"}
 {"/rva":1086080,"/size":0,"/vaddr":6443537024,"@id":"RtlDecompressBufferProcs"}
 {"/rva":59000,"/size":268,"/vaddr":6442509944,"@id":"RtlInsertInvertedFunctionTable"}
 {"/rva":544240,"/size":32,"/vaddr":6442995184,"@id":"RtlIsThreadWithinLoaderCallout"}
-{"/rva":954912,"/size":128,"/vaddr":6443405856,"@id":"RtlMultipleAllocateHeap"}
+{"/rva":955104,"/size":128,"/vaddr":6443406048,"@id":"RtlMultipleAllocateHeap"}
 {"/rva":494576,"/size":76,"/vaddr":6442945520,"@id":"RtlpHpExtrasMove"}
 {"/rva":1377952,"/size":0,"/vaddr":6443828896,"@id":"RtlpHpStackDbContext"}
 {"/rva":1005504,"/size":232,"/vaddr":6443456448,"@id":"RtlpRefreshCachedUILanguage"}
@@ -17,8 +17,8 @@
 {"/rva":1082672,"/size":0,"/vaddr":6443533616,"@id":"TppSimplepCleanupGroupMemberVFuncs"}
 {"/rva":539664,"/size":0,"/vaddr":6442990608,"@id":"WinSqmSetDWORD64"}
 {"/rva":677040,"/size":32,"/vaddr":6443127984,"@id":"ZwOpenFile"}
-{"/rva":1063344,"/size":76,"/vaddr":6443514288,"@id":"_ResCloseHandle"}
+{"/rva":1063392,"/size":76,"/vaddr":6443514336,"@id":"_ResCloseHandle"}
 {"/rva":1114416,"/size":0,"/vaddr":6443565360,"@id":"__real@3dd0b4611a600000"}
 {"/rva":1110304,"/size":0,"/vaddr":6443561248,"@id":"__real@3ff921fb54442d18"}
-{"/rva":625600,"/size":32,"/vaddr":6443076544,"@id":"iswascii"}
+{"/rva":625408,"/size":32,"/vaddr":6443076352,"@id":"iswascii"}
 {"/rva":1103464,"/size":0,"/vaddr":6443554408,"@id":"szStandardBias"}

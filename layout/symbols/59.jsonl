@@ -5,7 +5,7 @@
 {"/rva":1175024,"/size":0,"/vaddr":6443625968,"@id":"??_C@_1DA@BIDALBLD@?$AAD?$AAo?$AAn?$AAt?$AAI?$AAn?$AAc?$AAl?$AAu?$AAd?$AAe?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1164144,"/size":0,"/vaddr":6443615088,"@id":"AppModelLibraryLoadFailureSystemBinary"}
 {"/rva":1387184,"/size":0,"/vaddr":6443838128,"@id":"CsrServerApiRoutine"}
-{"/rva":856560,"/size":112,"/vaddr":6443307504,"@id":"LdrSetImplicitPathOptions"}
+{"/rva":856752,"/size":112,"/vaddr":6443307696,"@id":"LdrSetImplicitPathOptions"}
 {"/rva":30776,"/size":240,"/vaddr":6442481720,"@id":"LdrpCallTlsInitializers"}
 {"/rva":39812,"/size":444,"/vaddr":6442490756,"@id":"LdrpLoadForwardedDll"}
 {"/rva":679808,"/size":0,"/vaddr":6443130752,"@id":"NtAreMappedFilesTheSame"}
@@ -15,7 +15,7 @@
 {"/rva":337376,"/size":16,"/vaddr":6442788320,"@id":"RtlTryAcquireSRWLockExclusive"}
 {"/rva":979084,"/size":120,"/vaddr":6443430028,"@id":"RtlpGetCustomCultureData"}
 {"/rva":484652,"/size":68,"/vaddr":6442935596,"@id":"RtlpGetLegacyContextLength"}
-{"/rva":929904,"/size":32,"/vaddr":6443380848,"@id":"RtlpHeapFatalExceptionFilter"}
+{"/rva":930096,"/size":32,"/vaddr":6443381040,"@id":"RtlpHeapFatalExceptionFilter"}
 {"/rva":245932,"/size":100,"/vaddr":6442696876,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/rva":1185256,"/size":0,"/vaddr":6443636200,"@id":"RtlpRestrictedMapping"}
 {"/rva":1388440,"/size":0,"/vaddr":6443839384,"@id":"RtlpUnloadEventTraceEx"}
@@ -27,4 +27,4 @@
 {"/rva":677648,"/size":32,"/vaddr":6443128592,"@id":"ZwYieldExecution"}
 {"/rva":613024,"/size":80,"/vaddr":6443063968,"@id":"__iscsym"}
 {"/rva":615008,"/size":48,"/vaddr":6443065952,"@id":"_memccpy"}
-{"/rva":617220,"/size":172,"/vaddr":6443068164,"@id":"_vswprintf_l"}
+{"/rva":617028,"/size":172,"/vaddr":6443067972,"@id":"_vswprintf_l"}

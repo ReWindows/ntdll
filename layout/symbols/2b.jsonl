@@ -3,7 +3,7 @@
 {"/rva":1208480,"/size":0,"/vaddr":6443659424,"@id":"??_C@_0EG@FOJKMAGM@Go?5determine?5why?5that?5thread?5has@"}
 {"/rva":1129040,"/size":0,"/vaddr":6443579984,"@id":"??_C@_17PFHGFFKC@?$AAP?$AAR?$AAN?$AA?$AA@"}
 {"/rva":1107032,"/size":0,"/vaddr":6443557976,"@id":"??_C@_1BM@JMKJILKC@?$AAS?$AAh?$AAu?$AAt?$AAd?$AAo?$AAw?$AAn?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":864832,"/size":12,"/vaddr":6443315776,"@id":"CsrSetPriorityClass"}
+{"/rva":865024,"/size":12,"/vaddr":6443315968,"@id":"CsrSetPriorityClass"}
 {"/rva":854800,"/size":96,"/vaddr":6443305744,"@id":"DbgUiRemoteBreakin"}
 {"/rva":1362432,"/size":0,"/vaddr":6443813376,"@id":"LdrpDebugFlags"}
 {"/procedure_size":91,"/rva":456992,"/size":91,"/vaddr":6442907936,"@id":"LdrpProtectedCopyMemory"}
@@ -16,10 +16,10 @@
 {"/rva":365312,"/size":120,"/vaddr":6442816256,"@id":"RtlGetAppContainerSidType"}
 {"/rva":469648,"/size":144,"/vaddr":6442920592,"@id":"RtlPrefixString"}
 {"/rva":522544,"/size":416,"/vaddr":6442973488,"@id":"RtlQueryActivationContextApplicationSettings"}
-{"/procedure_size":27,"/rva":868326,"/size":27,"/vaddr":6443319270,"@id":"RtlQueryCriticalSectionOwner$fin$0"}
-{"/rva":1049936,"/size":224,"/vaddr":6443500880,"@id":"RtlSparseBitmapCtxMetadataForBit"}
+{"/procedure_size":27,"/rva":868518,"/size":27,"/vaddr":6443319462,"@id":"RtlQueryCriticalSectionOwner$fin$0"}
+{"/rva":1049984,"/size":224,"/vaddr":6443500928,"@id":"RtlSparseBitmapCtxMetadataForBit"}
 {"/rva":992832,"/size":576,"/vaddr":6443443776,"@id":"RtlStdInitializeStackDatabase"}
-{"/rva":904816,"/size":80,"/vaddr":6443355760,"@id":"RtlValidProcessProtection"}
+{"/rva":905008,"/size":80,"/vaddr":6443355952,"@id":"RtlValidProcessProtection"}
 {"/rva":1373828,"/size":0,"/vaddr":6443824772,"@id":"RtlpDiskSpeedPolicy"}
 {"/rva":551776,"/size":448,"/vaddr":6443002720,"@id":"RtlpMergeSecurityAttributeInformation"}
 {"/rva":994888,"/size":344,"/vaddr":6443445832,"@id":"RtlpStdLogCapturedStackTrace"}
@@ -27,5 +27,5 @@
 {"/rva":683680,"/size":32,"/vaddr":6443134624,"@id":"ZwMakeTemporaryObject"}
 {"/rva":684032,"/size":32,"/vaddr":6443134976,"@id":"ZwOpenEventPair"}
 {"/rva":684320,"/size":32,"/vaddr":6443135264,"@id":"ZwOpenPartition"}
-{"/rva":1062628,"/size":168,"/vaddr":6443513572,"@id":"_ResCDupString"}
-{"/rva":860696,"/size":60,"/vaddr":6443311640,"@id":"_TlgCreateWsz"}
+{"/rva":1062676,"/size":168,"/vaddr":6443513620,"@id":"_ResCDupString"}
+{"/rva":860888,"/size":60,"/vaddr":6443311832,"@id":"_TlgCreateWsz"}

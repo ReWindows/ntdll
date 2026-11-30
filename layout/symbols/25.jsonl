@@ -7,7 +7,7 @@
 {"/rva":987140,"/size":48,"/vaddr":6443438084,"@id":"ComposeHangulLV"}
 {"/rva":17408,"/size":288,"/vaddr":6442468352,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
 {"/rva":382752,"/size":164,"/vaddr":6442833696,"@id":"EtwEventWriteNoRegistration"}
-{"/rva":855636,"/size":843,"/vaddr":6443306580,"@id":"LdrQueryProcessModuleInformationEx2"}
+{"/rva":855828,"/size":843,"/vaddr":6443306772,"@id":"LdrQueryProcessModuleInformationEx2"}
 {"/rva":598388,"/size":64,"/vaddr":6443049332,"@id":"LdrpInitializeNlsInfo"}
 {"/rva":50052,"/size":660,"/vaddr":6442500996,"@id":"LdrpResolveDllName"}
 {"/rva":513988,"/size":68,"/vaddr":6442964932,"@id":"NormBuffer__AppendEx"}
@@ -16,7 +16,7 @@
 {"/rva":577024,"/size":240,"/vaddr":6443027968,"@id":"RtlCompressBufferLZNT1"}
 {"/rva":348448,"/size":52,"/vaddr":6442799392,"@id":"RtlEqualSid"}
 {"/rva":40496,"/size":0,"/vaddr":6442491440,"@id":"RtlInitAnsiString"}
-{"/rva":865312,"/size":12,"/vaddr":6443316256,"@id":"RtlWriteMemoryStream"}
+{"/rva":865504,"/size":12,"/vaddr":6443316448,"@id":"RtlWriteMemoryStream"}
 {"/rva":181856,"/size":664,"/vaddr":6442632800,"@id":"RtlpFindUnicodeStringInSection"}
 {"/rva":553932,"/size":52,"/vaddr":6443004876,"@id":"RtlpLocateXStateChunk"}
 {"/rva":1100808,"/size":0,"/vaddr":6443551752,"@id":"RtlpTheEmptyActivationContextData"}

@@ -6,8 +6,8 @@
 {"/rva":996688,"/size":128,"/vaddr":6443447632,"@id":"RtlTraceDatabaseFind"}
 {"/rva":996864,"/size":32,"/vaddr":6443447808,"@id":"RtlTraceDatabaseUnlock"}
 {"/rva":554544,"/size":32,"/vaddr":6443005488,"@id":"RtlWaitOnAddress"}
-{"/rva":964856,"/size":340,"/vaddr":6443415800,"@id":"RtlpCopyLegacyContextArm"}
-{"/rva":875020,"/size":440,"/vaddr":6443325964,"@id":"RtlpCopyRemoteDebugInformation"}
+{"/rva":965048,"/size":340,"/vaddr":6443415992,"@id":"RtlpCopyLegacyContextArm"}
+{"/rva":875212,"/size":440,"/vaddr":6443326156,"@id":"RtlpCopyRemoteDebugInformation"}
 {"/rva":469356,"/size":164,"/vaddr":6442920300,"@id":"RtlpHpExtrasGet"}
 {"/rva":437140,"/size":140,"/vaddr":6442888084,"@id":"RtlpHpLfhCacheAddSubsegment"}
 {"/rva":548652,"/size":164,"/vaddr":6442999596,"@id":"RtlpHpSegReportSegment"}
@@ -16,6 +16,6 @@
 {"/rva":678656,"/size":32,"/vaddr":6443129600,"@id":"ZwAccessCheckByTypeResultListAndAuditAlarmByHandle"}
 {"/rva":681120,"/size":32,"/vaddr":6443132064,"@id":"ZwCreateResourceManager"}
 {"/rva":616704,"/size":80,"/vaddr":6443067648,"@id":"_strupr"}
-{"/rva":629824,"/size":160,"/vaddr":6443080768,"@id":"strcat"}
-{"/rva":616896,"/size":192,"/vaddr":6443067840,"@id":"swprintf"}
-{"/rva":901008,"/size":48,"/vaddr":6443351952,"@id":"vDbgPrintEx"}
+{"/rva":629632,"/size":160,"/vaddr":6443080576,"@id":"strcat"}
+{"/rva":632896,"/size":192,"/vaddr":6443083840,"@id":"swprintf"}
+{"/rva":901200,"/size":48,"/vaddr":6443352144,"@id":"vDbgPrintEx"}

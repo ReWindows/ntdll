@@ -3,12 +3,12 @@
 {"/rva":1108728,"/size":0,"/vaddr":6443559672,"@id":"??_C@_0CP@NMPFABLH@Tag?5?$CF04x?5?$CI?$CFws?$CJ?5size?5incorrect?5?$CI?$CF@"}
 {"/rva":1118776,"/size":0,"/vaddr":6443569720,"@id":"??_C@_0DO@PNDPHKOL@LdrpPreprocessDllName?5for?5DLL?5?$CFw@"}
 {"/rva":1129024,"/size":0,"/vaddr":6443579968,"@id":"??_C@_17KMAOGHDG@?$AAL?$AAP?$AAT?$AA?$AA@"}
-{"/rva":857920,"/size":116,"/vaddr":6443308864,"@id":"LdrpEventAddUnicodeString"}
+{"/rva":858112,"/size":116,"/vaddr":6443309056,"@id":"LdrpEventAddUnicodeString"}
 {"/rva":115204,"/size":96,"/vaddr":6442566148,"@id":"LdrpQueueDeferredTlsData"}
 {"/rva":683936,"/size":0,"/vaddr":6443134880,"@id":"NtNotifyChangeMultipleKeys"}
 {"/rva":676528,"/size":0,"/vaddr":6443127472,"@id":"NtQueryVirtualMemory"}
 {"/rva":675392,"/size":16,"/vaddr":6443126336,"@id":"NtdllCtfHookProcWorker"}
-{"/rva":869696,"/size":272,"/vaddr":6443320640,"@id":"RtlCompleteProcessCloning"}
+{"/rva":869888,"/size":272,"/vaddr":6443320832,"@id":"RtlCompleteProcessCloning"}
 {"/rva":449136,"/size":16,"/vaddr":6442900080,"@id":"RtlCreateAtomTable"}
 {"/rva":1032928,"/size":560,"/vaddr":6443483872,"@id":"RtlDecompressFragmentLZNT1"}
 {"/rva":548320,"/size":112,"/vaddr":6442999264,"@id":"RtlInitNlsTables"}
@@ -17,10 +17,10 @@
 {"/rva":465728,"/size":332,"/vaddr":6442916672,"@id":"RtlMakeSelfRelativeSD"}
 {"/rva":524752,"/size":152,"/vaddr":6442975696,"@id":"RtlTimeToElapsedTimeFields"}
 {"/rva":4608,"/size":96,"/vaddr":6442455552,"@id":"RtlpIsLFHZoneAllocation"}
-{"/rva":928344,"/size":116,"/vaddr":6443379288,"@id":"RtlpValidAttributeAce"}
+{"/rva":928536,"/size":116,"/vaddr":6443379480,"@id":"RtlpValidAttributeAce"}
 {"/rva":553760,"/size":96,"/vaddr":6443004704,"@id":"TpSetPoolThreadBasePriority"}
 {"/rva":676080,"/size":32,"/vaddr":6443127024,"@id":"ZwQueryDefaultLocale"}
-{"/rva":1065276,"/size":168,"/vaddr":6443516220,"@id":"_ResFindClose"}
+{"/rva":1065324,"/size":168,"/vaddr":6443516268,"@id":"_ResFindClose"}
 {"/rva":1115632,"/size":0,"/vaddr":6443566576,"@id":"__real@3f3c8034c85dfff0"}
 {"/rva":1389880,"/size":0,"/vaddr":6443840824,"@id":"g_SxsLiveActivationContexts"}
 {"/rva":657712,"/size":160,"/vaddr":6443108656,"@id":"strcat_s"}

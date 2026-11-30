@@ -5,7 +5,7 @@
 {"/rva":1149872,"/size":0,"/vaddr":6443600816,"@id":"??_C@_1CA@LAHCJKMK@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAy?$AA?5?$AAT?$AAa?$AAb?$AAl?$AAe?$AAt?$AA?$AA@"}
 {"/rva":1128256,"/size":0,"/vaddr":6443579200,"@id":"??_C@_1CC@OJNEDPCA@?$AAR?$AAE?$AAM?$AAO?$AAV?$AAA?$AAB?$AAL?$AAE?$AAS?$AAT?$AAO?$AAR?$AAA?$AAG?$AAE?$AA?$AA@"}
 {"/rva":690240,"/size":48,"/vaddr":6443141184,"@id":"KiUserApcHandler"}
-{"/rva":963480,"/size":216,"/vaddr":6443414424,"@id":"LdrVerifyMappedImageMatchesChecksum"}
+{"/rva":963672,"/size":216,"/vaddr":6443414616,"@id":"LdrVerifyMappedImageMatchesChecksum"}
 {"/procedure_size":60,"/rva":705008,"/size":60,"/vaddr":6443155952,"@id":"LdrpProcessDetachNode$filt$0"}
 {"/rva":1384968,"/size":0,"/vaddr":6443835912,"@id":"LdrpStaticTlsBitmapVector"}
 {"/rva":1098400,"/size":0,"/vaddr":6443549344,"@id":"LoadFailure"}
@@ -18,11 +18,11 @@
 {"/procedure_size":122,"/rva":383216,"/size":122,"/vaddr":6442834160,"@id":"PsspFreeLinkedHandleList"}
 {"/rva":463104,"/size":448,"/vaddr":6442914048,"@id":"RtlAvlInsertNodeEx"}
 {"/rva":196800,"/size":64,"/vaddr":6442647744,"@id":"RtlCompareUnicodeString"}
-{"/rva":968976,"/size":416,"/vaddr":6443419920,"@id":"RtlExecuteUmsThread"}
+{"/rva":969168,"/size":416,"/vaddr":6443420112,"@id":"RtlExecuteUmsThread"}
 {"/rva":542016,"/size":64,"/vaddr":6442992960,"@id":"RtlGetActiveConsoleId"}
 {"/rva":587600,"/size":32,"/vaddr":6443038544,"@id":"RtlGetProcessHeapsCallback"}
 {"/rva":127232,"/size":548,"/vaddr":6442578176,"@id":"RtlLoadString"}
-{"/rva":939232,"/size":16,"/vaddr":6443390176,"@id":"RtlQueryDynamicTimeZoneInformation"}
+{"/rva":939424,"/size":16,"/vaddr":6443390368,"@id":"RtlQueryDynamicTimeZoneInformation"}
 {"/rva":1185600,"/size":0,"/vaddr":6443636544,"@id":"RtlpBitsClearAnywhere"}
 {"/rva":271272,"/size":172,"/vaddr":6442722216,"@id":"RtlpHeapAddListEntry"}
 {"/rva":692912,"/size":1024,"/vaddr":6443143856,"@id":"RtlpUmsSwitchSequence"}

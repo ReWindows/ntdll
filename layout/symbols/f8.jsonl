@@ -1,7 +1,7 @@
 {"/rva":1109016,"/size":0,"/vaddr":6443559960,"@id":"??_C@_0CO@DOLLCJPN@Invalid?5allocation?5size?5?9?5?$CFIx?5?$CIe@"}
 {"/rva":1211064,"/size":0,"/vaddr":6443662008,"@id":"??_C@_0DH@CLALMMLF@?$CK?$CK?$CK?5RtlpMuiRegLoadLicInformation@"}
 {"/rva":1166944,"/size":0,"/vaddr":6443617888,"@id":"??_C@_0DP@NBPADFJL@LDR?3MRDATA?3?5Process?5initializati@"}
-{"/rva":883588,"/size":2108,"/vaddr":6443334532,"@id":"AvrfMiniLoadDll"}
+{"/rva":883780,"/size":2108,"/vaddr":6443334724,"@id":"AvrfMiniLoadDll"}
 {"/rva":1039860,"/size":252,"/vaddr":6443490804,"@id":"EtwpGenerateFileName"}
 {"/rva":560024,"/size":104,"/vaddr":6443010968,"@id":"InitSecurityCookie"}
 {"/rva":690480,"/size":144,"/vaddr":6443141424,"@id":"KiUserCallbackDispatcherHandler"}
@@ -10,13 +10,13 @@
 {"/rva":151556,"/size":412,"/vaddr":6442602500,"@id":"LdrpLangFallbackListFindNode"}
 {"/rva":129428,"/size":2932,"/vaddr":6442580372,"@id":"LdrpSearchResourceSection_U"}
 {"/procedure_size":139,"/rva":704224,"/size":139,"/vaddr":6443155168,"@id":"PssNtValidateDescriptor$filt$0"}
-{"/rva":1048168,"/size":184,"/vaddr":6443499112,"@id":"ResCDirectoryValidate"}
+{"/rva":1048216,"/size":184,"/vaddr":6443499160,"@id":"ResCDirectoryValidate"}
 {"/rva":435008,"/size":144,"/vaddr":6442885952,"@id":"RtlBackoff"}
 {"/rva":436208,"/size":128,"/vaddr":6442887152,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/rva":963792,"/size":16,"/vaddr":6443414736,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/rva":963984,"/size":16,"/vaddr":6443414928,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/rva":483040,"/size":92,"/vaddr":6442933984,"@id":"RtlLookupEntryHashTable"}
 {"/rva":360784,"/size":96,"/vaddr":6442811728,"@id":"RtlSetGroupSecurityDescriptor"}
-{"/rva":865312,"/size":0,"/vaddr":6443316256,"@id":"RtlSetMemoryStreamSize"}
+{"/rva":865504,"/size":0,"/vaddr":6443316448,"@id":"RtlSetMemoryStreamSize"}
 {"/rva":434880,"/size":48,"/vaddr":6442885824,"@id":"RtlSubtreePredecessor"}
 {"/rva":90184,"/size":192,"/vaddr":6442541128,"@id":"RtlpHpVsContextInitialize"}
 {"/rva":1362384,"/size":0,"/vaddr":6443813328,"@id":"RtlpSecMemListHead"}
@@ -26,5 +26,5 @@
 {"/rva":1385128,"/size":0,"/vaddr":6443836072,"@id":"Wow64PrepareForDebuggerAttach"}
 {"/rva":678064,"/size":32,"/vaddr":6443129008,"@id":"ZwTerminateThread"}
 {"/rva":652704,"/size":16,"/vaddr":6443103648,"@id":"_flswbuf"}
-{"/rva":617392,"/size":28,"/vaddr":6443068336,"@id":"_vsnprintf"}
+{"/rva":617200,"/size":28,"/vaddr":6443068144,"@id":"_vsnprintf"}
 {"/rva":1389781,"/size":0,"/vaddr":6443840725,"@id":"g_SxsKeepActivationContextsAlive"}

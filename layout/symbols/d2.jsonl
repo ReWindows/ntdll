@@ -10,7 +10,7 @@
 {"/rva":550144,"/size":64,"/vaddr":6443001088,"@id":"RtlCopyString"}
 {"/rva":550464,"/size":104,"/vaddr":6443001408,"@id":"RtlDeleteHashTable"}
 {"/rva":484224,"/size":128,"/vaddr":6442935168,"@id":"RtlGetExtendedContextLength"}
-{"/rva":886592,"/size":32,"/vaddr":6443337536,"@id":"RtlWow64SetThreadContext"}
+{"/rva":886784,"/size":32,"/vaddr":6443337728,"@id":"RtlWow64SetThreadContext"}
 {"/rva":547408,"/size":68,"/vaddr":6442998352,"@id":"RtlpCopyMappedMemoryEx"}
 {"/rva":25980,"/size":500,"/vaddr":6442476924,"@id":"WerpGlobalFlagsForProcess"}
 {"/rva":561864,"/size":984,"/vaddr":6443012808,"@id":"XpressBuildHuffmanDecodingTable"}
@@ -18,4 +18,4 @@
 {"/rva":686912,"/size":32,"/vaddr":6443137856,"@id":"ZwResumeProcess"}
 {"/rva":688928,"/size":32,"/vaddr":6443139872,"@id":"ZwSubscribeWnfStateChange"}
 {"/rva":662296,"/size":88,"/vaddr":6443113240,"@id":"_safecrt_mbtowc"}
-{"/rva":616896,"/size":0,"/vaddr":6443067840,"@id":"_swprintf"}
+{"/rva":632896,"/size":0,"/vaddr":6443083840,"@id":"_swprintf"}

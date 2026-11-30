@@ -3,11 +3,11 @@
 {"/rva":675408,"/size":0,"/vaddr":6443126352,"@id":"NtAccessCheck"}
 {"/rva":679584,"/size":0,"/vaddr":6443130528,"@id":"NtAlpcOpenSenderProcess"}
 {"/rva":681824,"/size":0,"/vaddr":6443132768,"@id":"NtDeleteObjectAuditAlarm"}
-{"/rva":935760,"/size":32,"/vaddr":6443386704,"@id":"RtlNumberOfClearBits"}
+{"/rva":935952,"/size":32,"/vaddr":6443386896,"@id":"RtlNumberOfClearBits"}
 {"/rva":226224,"/size":4784,"/vaddr":6442677168,"@id":"RtlpAllocateHeapInternal"}
 {"/rva":83444,"/size":444,"/vaddr":6442534388,"@id":"RtlpCreateWnfNameSubscription"}
 {"/rva":546468,"/size":124,"/vaddr":6442997412,"@id":"RtlpHpConvertCreationFlags"}
-{"/rva":875600,"/size":160,"/vaddr":6443326544,"@id":"RtlpQueryProcessDebugInformationFromWow64"}
+{"/rva":875792,"/size":160,"/vaddr":6443326736,"@id":"RtlpQueryProcessDebugInformationFromWow64"}
 {"/procedure_size":63,"/rva":709707,"/size":63,"/vaddr":6443160651,"@id":"TpAllocPoolInternal$fin$1"}
 {"/rva":188516,"/size":680,"/vaddr":6442639460,"@id":"TppCleanupGroupMemberInitialize"}
 {"/rva":1389552,"/size":0,"/vaddr":6443840496,"@id":"TppPoolpSerializedPool"}

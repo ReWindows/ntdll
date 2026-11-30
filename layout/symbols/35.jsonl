@@ -1,4 +1,4 @@
-{"/rva":1071844,"/size":0,"/vaddr":6443522788,"@id":"??$StackPush@H@@YAHHPEAX@Z"}
+{"/rva":1047368,"/size":0,"/vaddr":6443498312,"@id":"??$StackPush@H@@YAHHPEAX@Z"}
 {"/rva":1211152,"/size":0,"/vaddr":6443662096,"@id":"??_C@_0BN@DNAIKFFE@Critical?5error?5detected?5?$CFlx?6?$AA@"}
 {"/rva":1172392,"/size":0,"/vaddr":6443623336,"@id":"??_C@_1BI@CPNGMKLH@?$AAv?$AAr?$AAf?$AAc?$AAo?$AAr?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1106856,"/size":0,"/vaddr":6443557800,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
@@ -6,7 +6,7 @@
 {"/rva":137384,"/size":760,"/vaddr":6442588328,"@id":"InitializeTEBUserLangList"}
 {"/rva":677648,"/size":0,"/vaddr":6443128592,"@id":"NtYieldExecution"}
 {"/rva":675200,"/size":16,"/vaddr":6443126144,"@id":"NtdllMDIActivateDlgProc_A"}
-{"/rva":865312,"/size":0,"/vaddr":6443316256,"@id":"RtlCommitMemoryStream"}
+{"/rva":865504,"/size":0,"/vaddr":6443316448,"@id":"RtlCommitMemoryStream"}
 {"/rva":1026312,"/size":254,"/vaddr":6443477256,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":560544,"/size":1320,"/vaddr":6443011488,"@id":"RtlDecompressBufferXpressHuff"}
 {"/rva":459280,"/size":416,"/vaddr":6442910224,"@id":"RtlDeleteFunctionTable"}
@@ -15,7 +15,7 @@
 {"/rva":450944,"/size":320,"/vaddr":6442901888,"@id":"RtlLookupAtomInAtomTable"}
 {"/rva":557552,"/size":0,"/vaddr":6443008496,"@id":"RtlWow64EnableFsRedirection"}
 {"/rva":487400,"/size":244,"/vaddr":6442938344,"@id":"RtlpAffinitizeSegmentInfoForBucket"}
-{"/rva":917996,"/size":336,"/vaddr":6443368940,"@id":"RtlpCompareKnownAces"}
+{"/rva":918188,"/size":336,"/vaddr":6443369132,"@id":"RtlpCompareKnownAces"}
 {"/rva":471228,"/size":132,"/vaddr":6442922172,"@id":"RtlpGetModifiedProcessCookie"}
 {"/rva":435908,"/size":300,"/vaddr":6442886852,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":708416,"/size":37,"/vaddr":6443159360,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}

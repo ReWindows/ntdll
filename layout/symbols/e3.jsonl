@@ -5,14 +5,14 @@
 {"/rva":495536,"/size":336,"/vaddr":6442946480,"@id":"RtlDuplicateUnicodeString"}
 {"/rva":397104,"/size":192,"/vaddr":6442848048,"@id":"RtlGetSystemTimePrecise"}
 {"/rva":558512,"/size":416,"/vaddr":6443009456,"@id":"RtlResetRtlTranslations"}
-{"/rva":892264,"/size":296,"/vaddr":6443343208,"@id":"RtlResetStackOverflow"}
+{"/rva":892456,"/size":296,"/vaddr":6443343400,"@id":"RtlResetStackOverflow"}
 {"/rva":82816,"/size":296,"/vaddr":6442533760,"@id":"RtlSubscribeWnfStateChangeNotificationInternal"}
 {"/rva":539024,"/size":640,"/vaddr":6442989968,"@id":"RtlVerifyVersionInfo"}
 {"/procedure_size":92,"/rva":446252,"/size":92,"/vaddr":6442897196,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/rva":362128,"/size":1088,"/vaddr":6442813072,"@id":"RtlpCombineAcls"}
 {"/rva":189676,"/size":352,"/vaddr":6442640620,"@id":"RtlpHpSegPageRangeShrink"}
 {"/rva":282724,"/size":144,"/vaddr":6442733668,"@id":"RtlpImageDirectoryEntryToData32"}
-{"/rva":887304,"/size":280,"/vaddr":6443338248,"@id":"RtlpWow64OpenThreadProcess"}
+{"/rva":887496,"/size":280,"/vaddr":6443338440,"@id":"RtlpWow64OpenThreadProcess"}
 {"/rva":694448,"/size":32,"/vaddr":6443145392,"@id":"XRestoreSHelper"}
 {"/rva":675472,"/size":32,"/vaddr":6443126416,"@id":"ZwAcceptConnectPort"}
 {"/rva":683040,"/size":32,"/vaddr":6443133984,"@id":"ZwGetWriteWatch"}

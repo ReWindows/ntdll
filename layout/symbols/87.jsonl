@@ -17,7 +17,7 @@
 {"/rva":272876,"/size":252,"/vaddr":6442723820,"@id":"RtlpHpLfhSubsegmentCommitBlock"}
 {"/rva":1389464,"/size":0,"/vaddr":6443840408,"@id":"RtlpHpMetadataHeapInitVar"}
 {"/rva":487080,"/size":32,"/vaddr":6442938024,"@id":"RtlpHpTagMappingComparison"}
-{"/rva":1056624,"/size":116,"/vaddr":6443507568,"@id":"RtlpStackDbEntryCleanup"}
+{"/rva":1056672,"/size":116,"/vaddr":6443507616,"@id":"RtlpStackDbEntryCleanup"}
 {"/rva":578952,"/size":84,"/vaddr":6443029896,"@id":"TppAreNodeWorkersSteadyState"}
 {"/rva":682816,"/size":32,"/vaddr":6443133760,"@id":"ZwGetCurrentProcessorNumberEx"}
 {"/rva":687712,"/size":32,"/vaddr":6443138656,"@id":"ZwSetIRTimer"}
@@ -25,4 +25,4 @@
 {"/rva":616432,"/size":16,"/vaddr":6443067376,"@id":"_stricmp"}
 {"/rva":656016,"/size":96,"/vaddr":6443106960,"@id":"_strset_s"}
 {"/rva":666312,"/size":280,"/vaddr":6443117256,"@id":"_swoutput_s"}
-{"/rva":627104,"/size":800,"/vaddr":6443078048,"@id":"qsort"}
+{"/rva":626912,"/size":800,"/vaddr":6443077856,"@id":"qsort"}

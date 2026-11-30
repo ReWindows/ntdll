@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":996688,"/size":128,"@id":"RtlTraceDatabaseFind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996864,"/size":32,"@id":"RtlTraceDatabaseUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554544,"/size":32,"@id":"RtlWaitOnAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964856,"/size":340,"@id":"RtlpCopyLegacyContextArm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":875020,"/size":440,"@id":"RtlpCopyRemoteDebugInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965048,"/size":340,"@id":"RtlpCopyLegacyContextArm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875212,"/size":440,"@id":"RtlpCopyRemoteDebugInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469356,"/size":164,"@id":"RtlpHpExtrasGet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437140,"/size":140,"@id":"RtlpHpLfhCacheAddSubsegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548652,"/size":164,"@id":"RtlpHpSegReportSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338528,"/size":640,"@id":"TppAllocAlpcCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616704,"/size":80,"@id":"_strupr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629824,"/size":160,"@id":"strcat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":901008,"/size":48,"@id":"vDbgPrintEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629632,"/size":160,"@id":"strcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":901200,"/size":48,"@id":"vDbgPrintEx"}

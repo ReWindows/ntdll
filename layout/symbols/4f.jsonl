@@ -5,7 +5,7 @@
 {"/rva":1389016,"/size":0,"/vaddr":6443839960,"@id":"LdrpTlsLock"}
 {"/rva":572848,"/size":64,"/vaddr":6443023792,"@id":"RtlAddAuditAccessAce"}
 {"/rva":31968,"/size":208,"/vaddr":6442482912,"@id":"RtlExitUserProcess"}
-{"/rva":934352,"/size":16,"/vaddr":6443385296,"@id":"RtlFindNextForwardRunClear"}
+{"/rva":934544,"/size":16,"/vaddr":6443385488,"@id":"RtlFindNextForwardRunClear"}
 {"/rva":488832,"/size":224,"/vaddr":6442939776,"@id":"RtlFreeActivationContextStack"}
 {"/procedure_size":31,"/rva":706486,"/size":31,"/vaddr":6443157430,"@id":"RtlQueryInformationActivationContext$fin$0"}
 {"/rva":136464,"/size":96,"/vaddr":6442587408,"@id":"RtlUpcaseUnicodeChar"}
@@ -20,4 +20,4 @@
 {"/rva":676816,"/size":32,"/vaddr":6443127760,"@id":"ZwTerminateProcess"}
 {"/rva":1114248,"/size":0,"/vaddr":6443565192,"@id":"__real@3f70000000000000"}
 {"/rva":612380,"/size":164,"/vaddr":6443063324,"@id":"__report_securityfailure"}
-{"/rva":617200,"/size":20,"/vaddr":6443068144,"@id":"_vswprintf"}
+{"/rva":617008,"/size":20,"/vaddr":6443067952,"@id":"_vswprintf"}

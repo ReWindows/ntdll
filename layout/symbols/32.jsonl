@@ -4,7 +4,7 @@
 {"/rva":682560,"/size":0,"/vaddr":6443133504,"@id":"NtFlushWriteBuffer"}
 {"/rva":678160,"/size":0,"/vaddr":6443129104,"@id":"NtQueryEvent"}
 {"/rva":691040,"/size":192,"/vaddr":6443141984,"@id":"RtlCaptureContext"}
-{"/rva":963920,"/size":16,"/vaddr":6443414864,"@id":"RtlWeaklyEnumerateEntryHashTable"}
+{"/rva":964112,"/size":16,"/vaddr":6443415056,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/rva":193556,"/size":112,"/vaddr":6442644500,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/rva":484628,"/size":24,"/vaddr":6442935572,"@id":"RtlpGetContextFlagsLocation"}
 {"/rva":1031796,"/size":148,"/vaddr":6443482740,"@id":"RtlpHpLargeAllocationDestroy"}
@@ -14,4 +14,4 @@
 {"/rva":681376,"/size":32,"/vaddr":6443132320,"@id":"ZwCreateTransaction"}
 {"/rva":681984,"/size":32,"/vaddr":6443132928,"@id":"ZwDisableLastKnownGood"}
 {"/rva":1114448,"/size":0,"/vaddr":6443565392,"@id":"__real@3e5ae600b42fdfa7"}
-{"/rva":632000,"/size":48,"/vaddr":6443082944,"@id":"strrchr"}
+{"/rva":631808,"/size":48,"/vaddr":6443082752,"@id":"strrchr"}
