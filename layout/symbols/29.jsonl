@@ -3,8 +3,8 @@
 {"/rva":1285912,"/size":0,"/vaddr":6443736856,"@id":"??_C@_1CE@DBBJFFBK@?$AAr?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAb?$AAr?$AAo?$AAk?$AAe?$AAr?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":1165248,"/size":0,"/vaddr":6443616192,"@id":"??_C@_1HK@BCFBOMIG@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?2?$AAM?$AAu?$AAi?$AAC?$AAa?$AAc?$AAh?$AAe?$AAd?$AA?2@"}
 {"/rva":1167584,"/size":0,"/vaddr":6443618528,"@id":"??_C@_1IG@IDLMENCF@?$AAC?$AAl?$AAe?$AAa?$AAn?$AAu?$AAp?$AA?5?$AAG?$AAr?$AAo?$AAu?$AAp?$AA?$AA?$AAI?$AAO?$AA?$AA?$AAA?$AAl?$AAp?$AAc?$AA?$AA?$AAP?$AAo?$AAo?$AAl?$AA?$AA?$AAT?$AAi?$AAm?$AAe?$AAr@"}
-{"/rva":1455216,"/size":0,"/vaddr":6443906160,"@id":"EtwpRegistrationSequence"}
-{"/rva":1467200,"/size":0,"/vaddr":6443918144,"@id":"InitRegistryInfoCritSect"}
+{"/rva":1455212,"/size":0,"/vaddr":6443906156,"@id":"EtwpRegistrationSequence"}
+{"/rva":1467168,"/size":0,"/vaddr":6443918112,"@id":"InitRegistryInfoCritSect"}
 {"/rva":557280,"/size":48,"/vaddr":6443008224,"@id":"LdrQueryInLoadOrderModuleList"}
 {"/rva":157076,"/size":76,"/vaddr":6442608020,"@id":"LdrpAllocateFileNameBufferIfNeeded"}
 {"/procedure_size":36,"/rva":689332,"/size":36,"/vaddr":6443140276,"@id":"LdrpAllocateTls$filt$0"}
@@ -21,7 +21,7 @@
 {"/rva":428764,"/size":340,"/vaddr":6442879708,"@id":"RtlpHpSegContextCompact"}
 {"/rva":1072860,"/size":176,"/vaddr":6443523804,"@id":"RtlpLogHeapSubSegmentAllocCached"}
 {"/rva":512752,"/size":488,"/vaddr":6442963696,"@id":"RtlpQueryExtendedInformationHeap"}
-{"/rva":1467568,"/size":0,"/vaddr":6443918512,"@id":"RtlpTpIoDllNotificationCookie"}
+{"/rva":1467536,"/size":0,"/vaddr":6443918480,"@id":"RtlpTpIoDllNotificationCookie"}
 {"/rva":1119752,"/size":188,"/vaddr":6443570696,"@id":"SbpResolveBasedOnName"}
 {"/rva":207456,"/size":64,"/vaddr":6442658400,"@id":"TpWaitForJobNotification"}
 {"/rva":661104,"/size":32,"/vaddr":6443112048,"@id":"ZwCreateProfileEx"}

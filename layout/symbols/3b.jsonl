@@ -15,7 +15,7 @@
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"RtlInitializeAtomPackage"}
 {"/rva":562240,"/size":80,"/vaddr":6443013184,"@id":"RtlMapSecurityErrorToNtStatus"}
 {"/rva":420364,"/size":128,"/vaddr":6442871308,"@id":"RtlpHpLargeAllocSize"}
-{"/rva":1468536,"/size":0,"/vaddr":6443919480,"@id":"RtlpIsDrainRequired"}
+{"/rva":1468504,"/size":0,"/vaddr":6443919448,"@id":"RtlpIsDrainRequired"}
 {"/rva":263612,"/size":148,"/vaddr":6442714556,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/rva":363892,"/size":76,"/vaddr":6442814836,"@id":"RtlpOptimizeConditionVariableWaitList"}
 {"/rva":956512,"/size":96,"/vaddr":6443407456,"@id":"RtlpUnWaitCriticalSection"}
@@ -28,5 +28,5 @@
 {"/rva":670000,"/size":32,"/vaddr":6443120944,"@id":"ZwWaitForWorkViaWorkerFactory"}
 {"/rva":1176144,"/size":0,"/vaddr":6443627088,"@id":"__real@3f2e7517ef6d98f8"}
 {"/rva":595184,"/size":28,"/vaddr":6443046128,"@id":"_vscprintf"}
-{"/rva":1456864,"/size":0,"/vaddr":6443907808,"@id":"gSystemLocale"}
+{"/rva":1456832,"/size":0,"/vaddr":6443907776,"@id":"gSystemLocale"}
 {"/rva":1167200,"/size":0,"/vaddr":6443618144,"@id":"szSlashDynamicDst"}
