@@ -816,6 +816,8 @@ extern "C" {
 // Export: RtlSecondsSince1970ToTime (ABI unverified)
 // Export: RtlMapSecurityErrorToNtStatus (ABI unverified)
 // Export: Feature_Servicing_2206c_38427507__private_IsEnabledPreCheck (ABI unverified)
+// Export: Feature_Servicing_2206c_38427507__private_areDependenciesEnabled (ABI unverified)
+// Export: Feature_Servicing_Type1_Telemetry__private_areDependenciesEnabled (ABI unverified)
 // Export: SwitchedRtlGetVersion_Win8 (ABI unverified)
 // Export: WinSqmCommonDatapointDelete (ABI unverified)
 // Export: WinSqmCommonDatapointSetDWORD (ABI unverified)
