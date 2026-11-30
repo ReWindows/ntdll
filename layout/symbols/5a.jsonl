@@ -11,7 +11,7 @@
 {"/rva":851168,"/size":176,"/vaddr":6443302112,"@id":"LdrQueryModuleServiceTags"}
 {"/rva":170068,"/size":288,"/vaddr":6442621012,"@id":"LdrpFindKnownDll"}
 {"/rva":1440120,"/size":0,"/vaddr":6443891064,"@id":"LdrpLoaderLock_DEBUG"}
-{"/rva":974028,"/size":468,"/vaddr":6443424972,"@id":"LdrpMergeParentBaseLanguagesToList"}
+{"/rva":974156,"/size":468,"/vaddr":6443425100,"@id":"LdrpMergeParentBaseLanguagesToList"}
 {"/rva":1458840,"/size":0,"/vaddr":6443909784,"@id":"Nls844UnicodeUpcaseTable"}
 {"/rva":658448,"/size":0,"/vaddr":6443109392,"@id":"NtCancelTimer2"}
 {"/rva":653760,"/size":16,"/vaddr":6443104704,"@id":"NtdllGhostWndProcWorker"}
@@ -21,7 +21,7 @@
 {"/rva":31664,"/size":256,"/vaddr":6442482608,"@id":"RtlImageNtHeaderEx"}
 {"/rva":940368,"/size":256,"/vaddr":6443391312,"@id":"RtlInitCodePageTable"}
 {"/rva":398960,"/size":284,"/vaddr":6442849904,"@id":"RtlInitializeCriticalSectionEx"}
-{"/rva":1042096,"/size":116,"/vaddr":6443493040,"@id":"RtlWow64PopCrossProcessWork"}
+{"/rva":1042224,"/size":116,"/vaddr":6443493168,"@id":"RtlWow64PopCrossProcessWork"}
 {"/rva":1184016,"/size":0,"/vaddr":6443634960,"@id":"RtlpIntegerWChars"}
 {"/rva":201200,"/size":80,"/vaddr":6442652144,"@id":"TpAllocPool"}
 {"/rva":192728,"/size":108,"/vaddr":6442643672,"@id":"TppCleanupGroupAddMember"}

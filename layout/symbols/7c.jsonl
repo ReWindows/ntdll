@@ -4,7 +4,7 @@
 {"/rva":491744,"/size":128,"/vaddr":6442942688,"@id":"LdrLogNewDataDllLoad"}
 {"/rva":1541064,"/size":0,"/vaddr":6443992008,"@id":"LdrpMrdataUnprotected"}
 {"/rva":661552,"/size":0,"/vaddr":6443112496,"@id":"NtGetNlsSectionPtr"}
-{"/procedure_size":562,"/rva":1124704,"/size":562,"/vaddr":6443575648,"@id":"PsspHandleDumper"}
+{"/procedure_size":562,"/rva":1124832,"/size":562,"/vaddr":6443575776,"@id":"PsspHandleDumper"}
 {"/rva":568016,"/size":80,"/vaddr":6443018960,"@id":"RtlAddAccessDeniedObjectAce"}
 {"/rva":209396,"/size":288,"/vaddr":6442660340,"@id":"RtlGetAssemblyStorageRoot"}
 {"/rva":13344,"/size":160,"/vaddr":6442464288,"@id":"RtlGetExtendedContextLength2"}
@@ -15,6 +15,6 @@
 {"/rva":130656,"/size":436,"/vaddr":6442581600,"@id":"RtlpHpVsChunkDecommit"}
 {"/rva":369536,"/size":140,"/vaddr":6442820480,"@id":"TpCheckTerminateWorker"}
 {"/rva":191572,"/size":168,"/vaddr":6442642516,"@id":"TppCleanupGroupMemberCallbackProlog"}
-{"/rva":1113512,"/size":36,"/vaddr":6443564456,"@id":"TppReportExceptionFilter"}
+{"/rva":1113640,"/size":36,"/vaddr":6443564584,"@id":"TppReportExceptionFilter"}
 {"/rva":1175072,"/size":0,"/vaddr":6443626016,"@id":"__real@3ba3198a2e037073"}
 {"/rva":587952,"/size":36,"/vaddr":6443038896,"@id":"__security_check_cookie"}

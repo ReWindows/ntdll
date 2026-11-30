@@ -13,14 +13,14 @@
 {"/rva":661840,"/size":0,"/vaddr":6443112784,"@id":"NtIsSystemResumeAutomatic"}
 {"/rva":662160,"/size":0,"/vaddr":6443113104,"@id":"NtLockRegistryKey"}
 {"/rva":667696,"/size":0,"/vaddr":6443118640,"@id":"NtSubscribeWnfStateChange"}
-{"/procedure_size":687,"/rva":1125392,"/size":687,"/vaddr":6443576336,"@id":"PsspWalkHandleTable"}
+{"/procedure_size":687,"/rva":1125520,"/size":687,"/vaddr":6443576464,"@id":"PsspWalkHandleTable"}
 {"/rva":306640,"/size":280,"/vaddr":6442757584,"@id":"RtlCreateServiceSid"}
 {"/rva":528480,"/size":112,"/vaddr":6442979424,"@id":"RtlImageRvaToVa"}
 {"/rva":506208,"/size":32,"/vaddr":6442957152,"@id":"RtlReleasePebLock"}
 {"/rva":508112,"/size":48,"/vaddr":6442959056,"@id":"RtlSetSecurityObject"}
 {"/rva":650664,"/size":72,"/vaddr":6443101608,"@id":"RtlpUnwindOpSlots"}
 {"/procedure_size":28,"/rva":690235,"/size":28,"/vaddr":6443141179,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
-{"/rva":1114988,"/size":128,"/vaddr":6443565932,"@id":"TppETWTimerCancelled"}
+{"/rva":1115116,"/size":128,"/vaddr":6443566060,"@id":"TppETWTimerCancelled"}
 {"/rva":662384,"/size":32,"/vaddr":6443113328,"@id":"ZwMapUserPhysicalPages"}
 {"/rva":665552,"/size":32,"/vaddr":6443116496,"@id":"ZwRequestPort"}
 {"/rva":1481136,"/size":0,"/vaddr":6443932080,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUorynrmUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcachemin"}

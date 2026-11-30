@@ -10,14 +10,14 @@
 {"/rva":661936,"/size":0,"/vaddr":6443112880,"@id":"NtLoadDriver"}
 {"/rva":663952,"/size":0,"/vaddr":6443114896,"@id":"NtQueryEaFile"}
 {"/rva":654624,"/size":0,"/vaddr":6443105568,"@id":"NtWaitForMultipleObjects32"}
-{"/rva":1127828,"/size":1396,"/vaddr":6443578772,"@id":"PsspDuplicateSnapshotLocalToRemote"}
+{"/rva":1127956,"/size":1396,"/vaddr":6443578900,"@id":"PsspDuplicateSnapshotLocalToRemote"}
 {"/rva":468112,"/size":384,"/vaddr":6442919056,"@id":"RtlAddMandatoryAce"}
 {"/rva":457728,"/size":192,"/vaddr":6442908672,"@id":"RtlEnumerateEntryHashTable"}
 {"/rva":668800,"/size":16,"/vaddr":6443119744,"@id":"RtlFirstEntrySList"}
 {"/rva":1225480,"/size":0,"/vaddr":6443676424,"@id":"RtlIsSystemAceType"}
 {"/rva":340240,"/size":36,"/vaddr":6442791184,"@id":"RtlQueryRegistryValuesEx"}
 {"/rva":449072,"/size":212,"/vaddr":6442900016,"@id":"RtlReleaseResource"}
-{"/rva":977360,"/size":336,"/vaddr":6443428304,"@id":"RtlpAutoCompleteLanguageFallback"}
+{"/rva":977488,"/size":336,"/vaddr":6443428432,"@id":"RtlpAutoCompleteLanguageFallback"}
 {"/rva":473336,"/size":48,"/vaddr":6442924280,"@id":"TppItePush"}
 {"/rva":909728,"/size":364,"/vaddr":6443360672,"@id":"WerpCreateCrashDataSection"}
 {"/rva":668368,"/size":32,"/vaddr":6443119312,"@id":"ZwVdmControl"}

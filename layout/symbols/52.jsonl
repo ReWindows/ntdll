@@ -11,11 +11,11 @@
 {"/rva":661968,"/size":0,"/vaddr":6443112912,"@id":"NtLoadEnclaveData"}
 {"/rva":655296,"/size":0,"/vaddr":6443106240,"@id":"NtOpenThreadTokenEx"}
 {"/rva":653920,"/size":0,"/vaddr":6443104864,"@id":"NtWaitForSingleObject"}
-{"/rva":967472,"/size":640,"/vaddr":6443418416,"@id":"RtlNumberOfSetBitsInRange"}
-{"/rva":1062800,"/size":40,"/vaddr":6443513744,"@id":"RtlpHpStackDbFreeRoutine"}
-{"/rva":1009060,"/size":168,"/vaddr":6443460004,"@id":"RtlpInitializeLeakDetection"}
-{"/rva":1067692,"/size":744,"/vaddr":6443518636,"@id":"RtlpLocateRelatedBlocks"}
-{"/rva":1018448,"/size":636,"/vaddr":6443469392,"@id":"RtlpOpenAndMapCustomCultureFile"}
+{"/rva":967600,"/size":640,"/vaddr":6443418544,"@id":"RtlNumberOfSetBitsInRange"}
+{"/rva":1062928,"/size":40,"/vaddr":6443513872,"@id":"RtlpHpStackDbFreeRoutine"}
+{"/rva":1009188,"/size":168,"/vaddr":6443460132,"@id":"RtlpInitializeLeakDetection"}
+{"/rva":1067820,"/size":744,"/vaddr":6443518764,"@id":"RtlpLocateRelatedBlocks"}
+{"/rva":1018576,"/size":636,"/vaddr":6443469520,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/rva":387100,"/size":80,"/vaddr":6442838044,"@id":"RtlpWaitCouldDeadlock"}
 {"/rva":202416,"/size":80,"/vaddr":6442653360,"@id":"TpSetPoolMaxThreadsSoftLimit"}
 {"/rva":560848,"/size":0,"/vaddr":6443011792,"@id":"WinSqmCommonDatapointSetDWORD"}
