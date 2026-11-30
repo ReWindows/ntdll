@@ -1043,6 +1043,7 @@ extern "C" {
 // Export: RtlNotifyFeatureToggleUsage (ABI unverified)
 // Export: RtlIsFeatureEnabledForEnterprise (ABI unverified)
 // Export: RtlUnhandledExceptionFilter (ABI unverified)
+// Export: RtlQueryAllInternalFeatureConfigurations (ABI unverified)
 // Export: NtdllDefWindowProc_A (ABI unverified)
 // Export: NtdllDefWindowProc_W (ABI unverified)
 // Export: NtdllDialogWndProc_A (ABI unverified)
