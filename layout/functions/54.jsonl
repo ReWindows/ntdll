@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405792,"/size":48,"@id":"DWORDToBigEndian"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682944,"/size":32,"@id":"NtFlushBuffersFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683360,"/size":32,"@id":"NtGetCurrentProcessorNumber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684768,"/size":32,"@id":"NtOpenKeyTransactedEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684992,"/size":32,"@id":"NtOpenResourceManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685632,"/size":32,"@id":"NtQueryBootOptions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688896,"/size":32,"@id":"NtSetSystemPowerState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682928,"/size":32,"@id":"NtFlushBuffersFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683344,"/size":32,"@id":"NtGetCurrentProcessorNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684752,"/size":32,"@id":"NtOpenKeyTransactedEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684976,"/size":32,"@id":"NtOpenResourceManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685616,"/size":32,"@id":"NtQueryBootOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688880,"/size":32,"@id":"NtSetSystemPowerState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521376,"/size":32,"@id":"RtlCompressWorkSpaceSizeXpressLz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":939200,"/size":1152,"@id":"RtlGenerate8dot3Name"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383876,"/size":172,"@id":"RtlpApplyAclToObject"}

@@ -6,13 +6,13 @@
 {"/rva":452612,"/size":148,"/vaddr":6442903556,"@id":"LdrpFreeLoadContextOfNode"}
 {"/rva":452556,"/size":56,"/vaddr":6442903500,"@id":"LdrpFreeReplacedModule"}
 {"/rva":71948,"/size":332,"/vaddr":6442522892,"@id":"LdrpLoadDll"}
-{"/rva":679392,"/size":0,"/vaddr":6443130336,"@id":"NtAddDriverEntry"}
-{"/rva":681888,"/size":0,"/vaddr":6443132832,"@id":"NtCreateToken"}
-{"/rva":677712,"/size":0,"/vaddr":6443128656,"@id":"NtDelayExecution"}
-{"/rva":688480,"/size":0,"/vaddr":6443139424,"@id":"NtSetInformationVirtualMemory"}
-{"/rva":689760,"/size":0,"/vaddr":6443140704,"@id":"NtUnloadKey"}
-{"/rva":690080,"/size":0,"/vaddr":6443141024,"@id":"NtWaitForDebugEvent"}
-{"/rva":879088,"/size":288,"/vaddr":6443330032,"@id":"PfxInsertPrefix"}
+{"/rva":679376,"/size":0,"/vaddr":6443130320,"@id":"NtAddDriverEntry"}
+{"/rva":681872,"/size":0,"/vaddr":6443132816,"@id":"NtCreateToken"}
+{"/rva":677696,"/size":0,"/vaddr":6443128640,"@id":"NtDelayExecution"}
+{"/rva":688464,"/size":0,"/vaddr":6443139408,"@id":"NtSetInformationVirtualMemory"}
+{"/rva":689744,"/size":0,"/vaddr":6443140688,"@id":"NtUnloadKey"}
+{"/rva":690064,"/size":0,"/vaddr":6443141008,"@id":"NtWaitForDebugEvent"}
+{"/rva":879280,"/size":288,"/vaddr":6443330224,"@id":"PfxInsertPrefix"}
 {"/rva":296796,"/size":296,"/vaddr":6442747740,"@id":"ResCOpenRegistryKey"}
 {"/rva":404928,"/size":272,"/vaddr":6442855872,"@id":"RtlAllocateAndInitializeSid"}
 {"/rva":235952,"/size":64,"/vaddr":6442686896,"@id":"RtlGuardCheckImageBase"}
@@ -25,4 +25,4 @@
 {"/procedure_size":29,"/rva":705068,"/size":29,"/vaddr":6443156012,"@id":"TpAllocPoolInternal$fin$0"}
 {"/rva":521960,"/size":272,"/vaddr":6442972904,"@id":"TppPoolpFree"}
 {"/rva":1331856,"/size":0,"/vaddr":6443782800,"@id":"UseCOR"}
-{"/rva":680192,"/size":32,"/vaddr":6443131136,"@id":"ZwAlpcImpersonateClientOfPort"}
+{"/rva":680176,"/size":32,"/vaddr":6443131120,"@id":"ZwAlpcImpersonateClientOfPort"}

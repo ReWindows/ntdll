@@ -1,11 +1,11 @@
-{"/rva":1013872,"/size":0,"/vaddr":6443464816,"@id":"??$InitStack@H@@YAHPEAPEAXI@Z"}
+{"/rva":1028644,"/size":0,"/vaddr":6443479588,"@id":"??$InitStack@H@@YAHPEAPEAXI@Z"}
 {"/rva":1123056,"/size":0,"/vaddr":6443574000,"@id":"??_C@_0BC@BHGIGKLK@LdrGetDllHandleEx?$AA@"}
 {"/rva":1071312,"/size":0,"/vaddr":6443522256,"@id":"??_C@_1CK@PBPNFNEK@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAH?$AAe?$AAa?$AAp?$AAO?$AAn?$AAl?$AAy?$AA?$AA@"}
-{"/rva":832652,"/size":156,"/vaddr":6443283596,"@id":"LdrpFatalExceptionFilter"}
+{"/rva":832844,"/size":156,"/vaddr":6443283788,"@id":"LdrpFatalExceptionFilter"}
 {"/rva":1397536,"/size":0,"/vaddr":6443848480,"@id":"LdrpInvertedFunctionTable"}
 {"/rva":1327104,"/size":0,"/vaddr":6443778048,"@id":"LoadAsDataCrits"}
-{"/rva":675424,"/size":16,"/vaddr":6443126368,"@id":"NtdllComboListBoxProc_A"}
-{"/rva":1029636,"/size":236,"/vaddr":6443480580,"@id":"ResCHitsCreateAndPopulate"}
+{"/rva":675408,"/size":16,"/vaddr":6443126352,"@id":"NtdllComboListBoxProc_A"}
+{"/rva":1029644,"/size":228,"/vaddr":6443480588,"@id":"ResCHitsCreateAndPopulate"}
 {"/rva":208224,"/size":160,"/vaddr":6442659168,"@id":"RtlCaptureStackBackTrace"}
 {"/rva":556800,"/size":660,"/vaddr":6443007744,"@id":"RtlCreateSystemVolumeInformationFolder"}
 {"/procedure_size":30,"/rva":714563,"/size":30,"/vaddr":6443165507,"@id":"RtlDebugAllocateHeap$filt$0"}
@@ -16,4 +16,4 @@
 {"/rva":317400,"/size":184,"/vaddr":6442768344,"@id":"RtlpInitEnvironmentBlock"}
 {"/rva":9436,"/size":116,"/vaddr":6442460380,"@id":"RtlpLockStack"}
 {"/rva":531168,"/size":0,"/vaddr":6442982112,"@id":"WinSqmSetIfMaxDWORD"}
-{"/rva":677008,"/size":32,"/vaddr":6443127952,"@id":"ZwFreeVirtualMemory"}
+{"/rva":676992,"/size":32,"/vaddr":6443127936,"@id":"ZwFreeVirtualMemory"}

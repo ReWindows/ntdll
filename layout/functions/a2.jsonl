@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346300,"/size":324,"@id":"EtwpEventApiCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302976,"/size":84,"@id":"EtwpReleasePrivateBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681184,"/size":32,"@id":"NtCreateIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678864,"/size":32,"@id":"NtOpenDirectoryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675760,"/size":16,"@id":"NtdllDispatchHook_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681168,"/size":32,"@id":"NtCreateIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678848,"/size":32,"@id":"NtOpenDirectoryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675744,"/size":16,"@id":"NtdllDispatchHook_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443572,"/size":252,"@id":"RtlQueryProcessModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352388,"/size":268,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429444,"/size":92,"@id":"RtlpIsALicensedLIPLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989468,"/size":136,"@id":"RtlpLogHeapReuseThresholdActivate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695056,"/size":96,"@id":"RtlpUnwindHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695040,"/size":96,"@id":"RtlpUnwindHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480684,"/size":244,"@id":"RtlpWakeSRWLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374640,"/size":112,"@id":"SbCleanupTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712520,"/size":82,"@id":"TpAllocIoCompletion$fin$1"}

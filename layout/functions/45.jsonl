@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21140,"/size":88,"@id":"LdrpPinNodeRecurse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331892,"/size":92,"@id":"LdrpTryAcquireLoaderLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688096,"/size":32,"@id":"NtSetHighEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688128,"/size":32,"@id":"NtSetHighWaitLowEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688080,"/size":32,"@id":"NtSetHighEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688112,"/size":32,"@id":"NtSetHighWaitLowEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521088,"/size":80,"@id":"RtlEndEnumerationHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523712,"/size":280,"@id":"RtlQueryHeapInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712854,"/size":33,"@id":"RtlQueryWnfStateData$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456496,"/size":464,"@id":"RtlUnicodeToOemN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693376,"/size":32,"@id":"RtlZeroMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693360,"/size":32,"@id":"RtlZeroMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":957128,"/size":32,"@id":"RtlpStdLockAcquire"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983496,"/size":1956,"@id":"RtlpValidateHeapSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441664,"/size":112,"@id":"TpWaitForAlpcCompletion"}

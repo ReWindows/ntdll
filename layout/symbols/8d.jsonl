@@ -8,12 +8,12 @@
 {"/rva":1323900,"/size":0,"/vaddr":6443774844,"@id":"EtwpProvLockOwner"}
 {"/rva":444200,"/size":888,"/vaddr":6442895144,"@id":"LdrQueryProcessModuleInformationEx"}
 {"/rva":203472,"/size":328,"/vaddr":6442654416,"@id":"LdrpFindLoadedDllByMappingLockHeld"}
-{"/rva":680512,"/size":0,"/vaddr":6443131456,"@id":"NtAssociateWaitCompletionPacket"}
-{"/rva":679136,"/size":0,"/vaddr":6443130080,"@id":"NtCancelTimer"}
-{"/rva":686400,"/size":0,"/vaddr":6443137344,"@id":"NtQuerySecurityAttributesToken"}
-{"/rva":677072,"/size":0,"/vaddr":6443128016,"@id":"NtReleaseMutant"}
+{"/rva":680496,"/size":0,"/vaddr":6443131440,"@id":"NtAssociateWaitCompletionPacket"}
+{"/rva":679120,"/size":0,"/vaddr":6443130064,"@id":"NtCancelTimer"}
+{"/rva":686384,"/size":0,"/vaddr":6443137328,"@id":"NtQuerySecurityAttributesToken"}
+{"/rva":677056,"/size":0,"/vaddr":6443128000,"@id":"NtReleaseMutant"}
 {"/rva":550668,"/size":76,"/vaddr":6443001612,"@id":"ResCIncrementCMFMissCount"}
-{"/rva":1028460,"/size":164,"/vaddr":6443479404,"@id":"ResCLoadCultureMap"}
+{"/rva":1028316,"/size":164,"/vaddr":6443479260,"@id":"ResCLoadCultureMap"}
 {"/rva":947888,"/size":123,"/vaddr":6443398832,"@id":"RtlIsNameInExpression"}
 {"/rva":67560,"/size":744,"/vaddr":6442518504,"@id":"RtlpComputeLangListCheckSum"}
 {"/rva":221232,"/size":448,"/vaddr":6442672176,"@id":"RtlpCopyContext"}

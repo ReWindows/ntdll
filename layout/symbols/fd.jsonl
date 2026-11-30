@@ -7,7 +7,7 @@
 {"/rva":244480,"/size":516,"/vaddr":6442695424,"@id":"GetLCIDFromLangListNodeWithLICCheck"}
 {"/rva":52568,"/size":104,"/vaddr":6442503512,"@id":"LdrpMakePermanentImageCommit"}
 {"/rva":1009164,"/size":428,"/vaddr":6443460108,"@id":"PsspWalkInfoClass_PSS_WALK_VA_SPACE"}
-{"/rva":925904,"/size":16,"/vaddr":6443376848,"@id":"RtlEndWeakEnumerationHashTable"}
+{"/rva":926096,"/size":16,"/vaddr":6443377040,"@id":"RtlEndWeakEnumerationHashTable"}
 {"/rva":492768,"/size":264,"/vaddr":6442943712,"@id":"RtlGetActiveActivationContext"}
 {"/rva":187376,"/size":1140,"/vaddr":6442638320,"@id":"RtlRbRemoveNode"}
 {"/rva":313792,"/size":252,"/vaddr":6442764736,"@id":"RtlStringFromGUIDEx"}
@@ -16,8 +16,8 @@
 {"/rva":962096,"/size":284,"/vaddr":6443413040,"@id":"RtlpGetWindowsPolicy"}
 {"/rva":1319600,"/size":0,"/vaddr":6443770544,"@id":"RtlpHeapFailureInfo"}
 {"/rva":12008,"/size":236,"/vaddr":6442462952,"@id":"WerpAllocateAndInitializeSid"}
-{"/rva":679424,"/size":32,"/vaddr":6443130368,"@id":"ZwAdjustGroupsToken"}
-{"/rva":683488,"/size":32,"/vaddr":6443134432,"@id":"ZwGetNextProcess"}
-{"/rva":684544,"/size":32,"/vaddr":6443135488,"@id":"ZwNotifyChangeSession"}
+{"/rva":679408,"/size":32,"/vaddr":6443130352,"@id":"ZwAdjustGroupsToken"}
+{"/rva":683472,"/size":32,"/vaddr":6443134416,"@id":"ZwGetNextProcess"}
+{"/rva":684528,"/size":32,"/vaddr":6443135472,"@id":"ZwNotifyChangeSession"}
 {"/rva":614400,"/size":48,"/vaddr":6443065344,"@id":"_ltoa"}
-{"/rva":648156,"/size":220,"/vaddr":6443099100,"@id":"_umatherr"}
+{"/rva":648140,"/size":220,"/vaddr":6443099084,"@id":"_umatherr"}

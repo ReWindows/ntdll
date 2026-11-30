@@ -3,15 +3,15 @@
 {"/rva":1142672,"/size":0,"/vaddr":6443593616,"@id":"??_C@_1KM@IAIDLDJP@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":1335968,"/size":0,"/vaddr":6443786912,"@id":"EtwpPrivSessionLock"}
 {"/rva":1397320,"/size":0,"/vaddr":6443848264,"@id":"LdrpMrdataBase"}
-{"/rva":684128,"/size":0,"/vaddr":6443135072,"@id":"NtLockProductActivationKeys"}
-{"/rva":679072,"/size":0,"/vaddr":6443130016,"@id":"NtPowerInformation"}
+{"/rva":684112,"/size":0,"/vaddr":6443135056,"@id":"NtLockProductActivationKeys"}
+{"/rva":679056,"/size":0,"/vaddr":6443130000,"@id":"NtPowerInformation"}
 {"/rva":1029872,"/size":160,"/vaddr":6443480816,"@id":"ResCSegmentCreateAndPopulate"}
 {"/rva":526656,"/size":40,"/vaddr":6442977600,"@id":"RtlDestroyProcessParameters"}
 {"/rva":550144,"/size":16,"/vaddr":6443001088,"@id":"RtlDoesFileExists_U"}
 {"/rva":267264,"/size":848,"/vaddr":6442718208,"@id":"RtlFindClearBitsAndSet"}
 {"/rva":321168,"/size":192,"/vaddr":6442772112,"@id":"RtlFindLastBackwardRunClear"}
 {"/rva":427824,"/size":112,"/vaddr":6442878768,"@id":"RtlInsertElementGenericTableAvl"}
-{"/rva":859484,"/size":72,"/vaddr":6443310428,"@id":"RtlpAllocateDirPrefixBlock"}
+{"/rva":859676,"/size":72,"/vaddr":6443310620,"@id":"RtlpAllocateDirPrefixBlock"}
 {"/rva":56564,"/size":152,"/vaddr":6442507508,"@id":"RtlpGetActivationContextData"}
 {"/rva":959020,"/size":152,"/vaddr":6443409964,"@id":"RtlpGuardGrantSuppressedCallAccess"}
 {"/rva":107848,"/size":600,"/vaddr":6442558792,"@id":"RtlpHpLfhSubsegmentFreeBlock"}
@@ -19,4 +19,4 @@
 {"/rva":38400,"/size":416,"/vaddr":6442489344,"@id":"TpAllocWait"}
 {"/rva":1335200,"/size":0,"/vaddr":6443786144,"@id":"TppHeapTag"}
 {"/rva":1070064,"/size":0,"/vaddr":6443521008,"@id":"__lconv_static_decimal"}
-{"/rva":647468,"/size":636,"/vaddr":6443098412,"@id":"_raise_exc_ex"}
+{"/rva":647452,"/size":636,"/vaddr":6443098396,"@id":"_raise_exc_ex"}

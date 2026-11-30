@@ -9,10 +9,10 @@
 {"/rva":1330880,"/size":0,"/vaddr":6443781824,"@id":"LdrpLargePageDllKeyHandle"}
 {"/rva":1327074,"/size":0,"/vaddr":6443778018,"@id":"NlsMbOemCodePageTag"}
 {"/rva":1321360,"/size":0,"/vaddr":6443772304,"@id":"NormalizationListHead"}
-{"/rva":684640,"/size":0,"/vaddr":6443135584,"@id":"NtOpenIoCompletion"}
-{"/rva":687040,"/size":0,"/vaddr":6443137984,"@id":"NtReleaseWorkerFactoryWorker"}
-{"/rva":675216,"/size":16,"/vaddr":6443126160,"@id":"NtdllMenuWndProc_W"}
-{"/rva":851536,"/size":296,"/vaddr":6443302480,"@id":"RtlApplicationVerifierStop"}
+{"/rva":684624,"/size":0,"/vaddr":6443135568,"@id":"NtOpenIoCompletion"}
+{"/rva":687024,"/size":0,"/vaddr":6443137968,"@id":"NtReleaseWorkerFactoryWorker"}
+{"/rva":675200,"/size":16,"/vaddr":6443126144,"@id":"NtdllMenuWndProc_W"}
+{"/rva":851728,"/size":296,"/vaddr":6443302672,"@id":"RtlApplicationVerifierStop"}
 {"/rva":216128,"/size":2448,"/vaddr":6442667072,"@id":"RtlDispatchException"}
 {"/rva":348104,"/size":56,"/vaddr":6442799048,"@id":"RtlLogStackBackTraceEx"}
 {"/rva":312544,"/size":364,"/vaddr":6442763488,"@id":"RtlQueryPackageClaims"}
@@ -24,5 +24,5 @@
 {"/rva":536864,"/size":48,"/vaddr":6442987808,"@id":"RtlxOemStringToUnicodeSize"}
 {"/procedure_size":28,"/rva":706043,"/size":28,"/vaddr":6443156987,"@id":"TppCleanupGroupRemoveMember$fin$0"}
 {"/rva":1005548,"/size":92,"/vaddr":6443456492,"@id":"TppETWPoolThreadMin"}
-{"/rva":689312,"/size":32,"/vaddr":6443140256,"@id":"ZwStartProfile"}
+{"/rva":689296,"/size":32,"/vaddr":6443140240,"@id":"ZwStartProfile"}
 {"/rva":1323872,"/size":0,"/vaddr":6443774816,"@id":"__@@_PchSym_@00@nrmpvimvoUgsivzwklloUxlnkzgUwzbglmzUlyquivUznwGEUgkxlnkzgOlyq@tpcompat"}

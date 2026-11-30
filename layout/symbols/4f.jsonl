@@ -11,12 +11,12 @@
 {"/rva":68304,"/size":96,"/vaddr":6442519248,"@id":"RtlUpcaseUnicodeChar"}
 {"/procedure_size":49,"/rva":707263,"/size":49,"/vaddr":6443158207,"@id":"RtlUpcaseUnicodeString$fin$0"}
 {"/rva":276840,"/size":88,"/vaddr":6442727784,"@id":"RtlpFreeHandleForAtom"}
-{"/rva":673736,"/size":100,"/vaddr":6443124680,"@id":"RtlpSameFunction"}
+{"/rva":673732,"/size":100,"/vaddr":6443124676,"@id":"RtlpSameFunction"}
 {"/rva":956256,"/size":52,"/vaddr":6443407200,"@id":"RtlpStackTraceDatabaseHeapEnum"}
 {"/rva":475412,"/size":396,"/vaddr":6442926356,"@id":"SwitchedRtlGetVersion"}
 {"/procedure_size":33,"/rva":708870,"/size":33,"/vaddr":6443159814,"@id":"TppWorkerThread$filt$6"}
-{"/rva":685920,"/size":32,"/vaddr":6443136864,"@id":"ZwQueryInformationPort"}
-{"/rva":677456,"/size":32,"/vaddr":6443128400,"@id":"ZwTerminateProcess"}
+{"/rva":685904,"/size":32,"/vaddr":6443136848,"@id":"ZwQueryInformationPort"}
+{"/rva":677440,"/size":32,"/vaddr":6443128384,"@id":"ZwTerminateProcess"}
 {"/rva":1066120,"/size":0,"/vaddr":6443517064,"@id":"__real@3f70000000000000"}
 {"/rva":612856,"/size":152,"/vaddr":6443063800,"@id":"__report_securityfailure"}
 {"/rva":617728,"/size":20,"/vaddr":6443068672,"@id":"_vswprintf"}

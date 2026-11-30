@@ -3,10 +3,10 @@
 {"/rva":1127824,"/size":0,"/vaddr":6443578768,"@id":"??_C@_0EK@DGKMIJBL@Locating?5export?5at?5ordinal?5?$CFd?5fo@"}
 {"/rva":1137600,"/size":0,"/vaddr":6443588544,"@id":"??_C@_0FB@PHECDDLC@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5asked?5to?5use?5@"}
 {"/rva":1050128,"/size":0,"/vaddr":6443501072,"@id":"??_C@_1EE@OJCENIPO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs@"}
-{"/procedure_size":76,"/rva":825011,"/size":76,"/vaddr":6443275955,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
+{"/procedure_size":76,"/rva":825203,"/size":76,"/vaddr":6443276147,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/rva":36168,"/size":248,"/vaddr":6442487112,"@id":"LdrpDecrementModuleLoadCountEx"}
 {"/rva":952792,"/size":116,"/vaddr":6443403736,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
-{"/rva":681312,"/size":0,"/vaddr":6443132256,"@id":"NtCreateKeyedEvent"}
+{"/rva":681296,"/size":0,"/vaddr":6443132240,"@id":"NtCreateKeyedEvent"}
 {"/rva":263376,"/size":176,"/vaddr":6442714320,"@id":"RtlClearBits"}
 {"/rva":428432,"/size":108,"/vaddr":6442879376,"@id":"RtlDeleteElementGenericTableAvlEx"}
 {"/rva":99480,"/size":344,"/vaddr":6442550424,"@id":"RtlDoesFileExists_UstrEx"}
@@ -14,8 +14,8 @@
 {"/rva":536864,"/size":0,"/vaddr":6442987808,"@id":"RtlOemStringToUnicodeSize"}
 {"/rva":531328,"/size":48,"/vaddr":6442982272,"@id":"RtlQueryInformationActiveActivationContext"}
 {"/rva":607104,"/size":952,"/vaddr":6443058048,"@id":"RtlQueryProcessHeapInformation"}
-{"/rva":881280,"/size":48,"/vaddr":6443332224,"@id":"RtlSetAttributesSecurityDescriptor"}
-{"/rva":852160,"/size":416,"/vaddr":6443303104,"@id":"RtlWow64GetThreadSelectorEntry"}
+{"/rva":881472,"/size":48,"/vaddr":6443332416,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/rva":852352,"/size":416,"/vaddr":6443303296,"@id":"RtlWow64GetThreadSelectorEntry"}
 {"/rva":133024,"/size":32,"/vaddr":6442583968,"@id":"RtlpFreeEnvBlock"}
 {"/rva":992516,"/size":64,"/vaddr":6443443460,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":272576,"/size":56,"/vaddr":6442723520,"@id":"RtlpInitializeActivationContextStackFrameList"}
@@ -24,5 +24,5 @@
 {"/rva":542480,"/size":64,"/vaddr":6442993424,"@id":"TpCallbackSetEventOnCompletion"}
 {"/rva":46568,"/size":156,"/vaddr":6442497512,"@id":"TppEnqueueTimer"}
 {"/rva":549568,"/size":16,"/vaddr":6443000512,"@id":"WinSqmStartSessionForPartner"}
-{"/rva":678512,"/size":32,"/vaddr":6443129456,"@id":"ZwCreateProcessEx"}
+{"/rva":678496,"/size":32,"/vaddr":6443129440,"@id":"ZwCreateProcessEx"}
 {"/procedure_size":116,"/rva":614992,"/size":116,"/vaddr":6443065936,"@id":"x64tow"}
