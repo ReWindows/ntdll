@@ -11,10 +11,10 @@
 {"/rva":669291,"/size":0,"/vaddr":6443120235,"@id":"RtlCallEnclaveReturn"}
 {"/rva":577136,"/size":192,"/vaddr":6443028080,"@id":"RtlCreateUserProcessEx"}
 {"/rva":1035408,"/size":32,"/vaddr":6443486352,"@id":"RtlKnownExceptionFilter"}
-{"/rva":1467610,"/size":0,"/vaddr":6443918554,"@id":"RtlpCriticalSectionVerifier"}
-{"/rva":1467640,"/size":0,"/vaddr":6443918584,"@id":"RtlpExceptionLog2"}
+{"/rva":1467578,"/size":0,"/vaddr":6443918522,"@id":"RtlpCriticalSectionVerifier"}
+{"/rva":1467608,"/size":0,"/vaddr":6443918552,"@id":"RtlpExceptionLog2"}
 {"/rva":429732,"/size":256,"/vaddr":6442880676,"@id":"RtlpGetLengthWithoutLastPathElement"}
-{"/rva":1456240,"/size":0,"/vaddr":6443907184,"@id":"RtlpHeapInvalidBreakPoint"}
+{"/rva":1456208,"/size":0,"/vaddr":6443907152,"@id":"RtlpHeapInvalidBreakPoint"}
 {"/procedure_size":92,"/rva":682416,"/size":92,"/vaddr":6443133360,"@id":"RtlpHpFreeWithExceptionProtection$filt$0"}
 {"/rva":351936,"/size":444,"/vaddr":6442802880,"@id":"RtlpHpLfhSubsegmentDecommitPages"}
 {"/rva":1066324,"/size":392,"/vaddr":6443517268,"@id":"RtlpHpStackTraceAllocRemove"}
