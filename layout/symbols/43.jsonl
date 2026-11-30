@@ -1,8 +1,8 @@
 {"/rva":1210064,"/size":0,"/vaddr":6443661008,"@id":"??_C@_0EA@FDEEKDFG@?5?$CK?$CK?$CK?5Restarting?5wait?5on?5critsec?5@"}
 {"/rva":1107080,"/size":0,"/vaddr":6443558024,"@id":"??_C@_1M@FGBPMFBM@?$AA?4?$AAi?$AAn?$AAi?$AAt?$AA?$AA@"}
-{"/rva":684848,"/size":0,"/vaddr":6443135792,"@id":"NtAlpcCreateResourceReserve"}
-{"/rva":687696,"/size":0,"/vaddr":6443138640,"@id":"NtEnumerateBootEntries"}
-{"/rva":693968,"/size":0,"/vaddr":6443144912,"@id":"NtSetSystemEnvironmentValueEx"}
+{"/rva":684864,"/size":0,"/vaddr":6443135808,"@id":"NtAlpcCreateResourceReserve"}
+{"/rva":687712,"/size":0,"/vaddr":6443138656,"@id":"NtEnumerateBootEntries"}
+{"/rva":693984,"/size":0,"/vaddr":6443144928,"@id":"NtSetSystemEnvironmentValueEx"}
 {"/rva":38112,"/size":0,"/vaddr":6442489056,"@id":"NtdllpFreeStringRoutine"}
 {"/procedure_size":70,"/rva":717738,"/size":70,"/vaddr":6443168682,"@id":"RtlGetUserInfoHeap$fin$1"}
 {"/rva":9008,"/size":140,"/vaddr":6442459952,"@id":"RtlUnlockCurrentThread"}
@@ -12,6 +12,6 @@
 {"/rva":4340,"/size":0,"/vaddr":6442455284,"@id":"RtlpTpETWCallbackStop"}
 {"/rva":1385200,"/size":0,"/vaddr":6443836144,"@id":"TlsExpansionBitMap"}
 {"/rva":249584,"/size":312,"/vaddr":6442700528,"@id":"TpPostWork"}
-{"/rva":678520,"/size":12,"/vaddr":6443129464,"@id":"_filbuf_s"}
-{"/rva":653840,"/size":124,"/vaddr":6443104784,"@id":"_sptype"}
-{"/rva":657708,"/size":184,"/vaddr":6443108652,"@id":"_wctomb_s_l"}
+{"/rva":678536,"/size":12,"/vaddr":6443129480,"@id":"_filbuf_s"}
+{"/rva":653872,"/size":124,"/vaddr":6443104816,"@id":"_sptype"}
+{"/rva":657740,"/size":184,"/vaddr":6443108684,"@id":"_wctomb_s_l"}
