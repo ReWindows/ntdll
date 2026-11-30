@@ -1,13 +1,13 @@
 {"/rva":1276112,"/size":0,"/vaddr":6443727056,"@id":"??_C@_0BD@GNGEMOED@LdrpResolveDllName@"}
 {"/rva":1388288,"/size":0,"/vaddr":6443839232,"@id":"??_C@_0ED@NELNFADP@Second?5initialization?5stack?5tra@"}
-{"/rva":1421520,"/size":0,"/vaddr":6443872464,"@id":"??_C@_0EM@FJLCOGDC@RtlpGetBitState?$CILookupTable?0?5?$CIU@"}
-{"/rva":980588,"/size":224,"/vaddr":6443431532,"@id":"LdrpArmProcessRelocation"}
-{"/rva":968604,"/size":576,"/vaddr":6443419548,"@id":"LdrpCnvrtShortToLongFileName"}
+{"/rva":1421568,"/size":0,"/vaddr":6443872512,"@id":"??_C@_0EM@FJLCOGDC@RtlpGetBitState?$CILookupTable?0?5?$CIU@"}
+{"/rva":980636,"/size":224,"/vaddr":6443431580,"@id":"LdrpArmProcessRelocation"}
+{"/rva":968652,"/size":576,"/vaddr":6443419596,"@id":"LdrpCnvrtShortToLongFileName"}
 {"/rva":1598624,"/size":0,"/vaddr":6444049568,"@id":"LdrpHeap"}
 {"/rva":447668,"/size":756,"/vaddr":6442898612,"@id":"LdrpInitializeNode"}
 {"/rva":1367240,"/size":0,"/vaddr":6443818184,"@id":"LoaderFatalErrorThread"}
 {"/rva":665552,"/size":0,"/vaddr":6443116496,"@id":"NtDeleteValueKey"}
-{"/rva":971088,"/size":144,"/vaddr":6443422032,"@id":"RtlCreateUserProcess"}
+{"/rva":971136,"/size":144,"/vaddr":6443422080,"@id":"RtlCreateUserProcess"}
 {"/rva":649408,"/size":64,"/vaddr":6443100352,"@id":"RtlIsCurrentThreadAttachExempt"}
 {"/rva":288932,"/size":192,"/vaddr":6442739876,"@id":"RtlpCollectFreeBlocks"}
 {"/rva":127312,"/size":136,"/vaddr":6442578256,"@id":"RtlpCreateProcessRegistryInfo"}
@@ -20,6 +20,6 @@
 {"/rva":667568,"/size":32,"/vaddr":6443118512,"@id":"ZwMapViewOfSectionEx"}
 {"/rva":659328,"/size":32,"/vaddr":6443110272,"@id":"ZwWaitForMultipleObjects32"}
 {"/rva":658752,"/size":32,"/vaddr":6443109696,"@id":"ZwWriteFile"}
-{"/rva":1239484,"/size":112,"/vaddr":6443690428,"@id":"_AppendStandardOverlayFilePath"}
-{"/rva":1132724,"/size":204,"/vaddr":6443583668,"@id":"_RtlpMuiRegInitAnyLanguage"}
+{"/rva":1239532,"/size":112,"/vaddr":6443690476,"@id":"_AppendStandardOverlayFilePath"}
+{"/rva":1132772,"/size":204,"/vaddr":6443583716,"@id":"_RtlpMuiRegInitAnyLanguage"}
 {"/rva":1288008,"/size":0,"/vaddr":6443738952,"@id":"__real@3e21eeb69037ab78"}

@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5312,"/size":288,"@id":"RtlQueryProcessModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298300,"/size":272,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":96,"@id":"RtlpIsALicensedLIPLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1147948,"/size":152,"@id":"RtlpLogHeapReuseThresholdActivate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1114464,"/size":64,"@id":"RtlpRtlpCtWaitForWnfQuiescentWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1147996,"/size":152,"@id":"RtlpLogHeapReuseThresholdActivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114512,"/size":64,"@id":"RtlpRtlpCtWaitForWnfQuiescentWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679168,"/size":96,"@id":"RtlpUnwindHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202480,"/size":232,"@id":"RtlpWakeSRWLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333968,"/size":96,"@id":"SbCleanupTrace"}
@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":590496,"/size":176,"@id":"_snprintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589664,"/size":48,"@id":"_ui64tow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606032,"/size":80,"@id":"strchr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881584,"/size":184,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881768,"/size":168,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881584,"/size":240,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881824,"/size":160,"@id":"wil_details_MapReportingKind"}

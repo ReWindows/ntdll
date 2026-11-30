@@ -14,8 +14,8 @@
 {"/rva":5312,"/size":288,"/vaddr":6442456256,"@id":"RtlQueryProcessModuleInformation"}
 {"/rva":298300,"/size":272,"/vaddr":6442749244,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/rva":50736,"/size":96,"/vaddr":6442501680,"@id":"RtlpIsALicensedLIPLanguage"}
-{"/rva":1147948,"/size":152,"/vaddr":6443598892,"@id":"RtlpLogHeapReuseThresholdActivate"}
-{"/rva":1114464,"/size":64,"/vaddr":6443565408,"@id":"RtlpRtlpCtWaitForWnfQuiescentWorker"}
+{"/rva":1147996,"/size":152,"/vaddr":6443598940,"@id":"RtlpLogHeapReuseThresholdActivate"}
+{"/rva":1114512,"/size":64,"/vaddr":6443565456,"@id":"RtlpRtlpCtWaitForWnfQuiescentWorker"}
 {"/rva":679168,"/size":96,"/vaddr":6443130112,"@id":"RtlpUnwindHandler"}
 {"/rva":202480,"/size":232,"/vaddr":6442653424,"@id":"RtlpWakeSRWLock"}
 {"/rva":333968,"/size":96,"/vaddr":6442784912,"@id":"SbCleanupTrace"}
@@ -26,5 +26,5 @@
 {"/rva":590496,"/size":176,"/vaddr":6443041440,"@id":"_snprintf"}
 {"/rva":589664,"/size":48,"/vaddr":6443040608,"@id":"_ui64tow"}
 {"/rva":606032,"/size":80,"/vaddr":6443056976,"@id":"strchr"}
-{"/rva":881584,"/size":184,"/vaddr":6443332528,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/rva":881768,"/size":168,"/vaddr":6443332712,"@id":"wil_details_MapReportingKind"}
+{"/rva":881584,"/size":240,"/vaddr":6443332528,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/rva":881824,"/size":160,"/vaddr":6443332768,"@id":"wil_details_MapReportingKind"}

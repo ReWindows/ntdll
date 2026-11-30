@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208276,"/size":108,"@id":"LdrpChangeMrdataProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884708,"/size":232,"@id":"LdrpCreatePendingEnclaveModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921296,"/size":220,"@id":"LdrpLoadDependentModuleW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884756,"/size":232,"@id":"LdrpCreatePendingEnclaveModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921344,"/size":220,"@id":"LdrpLoadDependentModuleW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649760,"/size":104,"@id":"LdrpResetAppPackagesPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671216,"/size":32,"@id":"NtRollforwardTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38176,"/size":1260,"@id":"RtlGetFileMUIPath"}
@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":363904,"/size":112,"@id":"RtlQueryEnvironmentVariable_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396512,"/size":136,"@id":"RtlRegisterFeatureConfigurationChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485632,"/size":612,"@id":"RtlSetUserValueHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1139140,"/size":30,"@id":"RtlpAnalyzeHeapFailure$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058816,"/size":68,"@id":"RtlpCopyKernelCetChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":959880,"/size":152,"@id":"RtlpEnsureTailingSlashAndAddToList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139188,"/size":30,"@id":"RtlpAnalyzeHeapFailure$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058864,"/size":68,"@id":"RtlpCopyKernelCetChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959928,"/size":152,"@id":"RtlpEnsureTailingSlashAndAddToList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1242008,"/size":28,"@id":"RtlpFcConfigurationTypeToBufferType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1191872,"/size":96,"@id":"RtlpHpLargeAllocReport"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1191920,"/size":96,"@id":"RtlpHpLargeAllocReport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58400,"/size":376,"@id":"RtlpIdnToUnicodeWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051584,"/size":200,"@id":"RtlpSetHeapDebuggingInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051632,"/size":200,"@id":"RtlpSetHeapDebuggingInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629344,"/size":48,"@id":"_itow_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633440,"/size":96,"@id":"sscanf_s"}

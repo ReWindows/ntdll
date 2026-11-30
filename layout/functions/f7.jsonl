@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":584044,"/size":80,"@id":"AVrfDllLoadNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":939668,"/size":264,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":939716,"/size":264,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195464,"/size":328,"@id":"EtwpSetProviderTraits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967760,"/size":720,"@id":"LdrEnumResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967808,"/size":720,"@id":"LdrEnumResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558552,"/size":408,"@id":"LdrpGetModuleInfoFromVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662832,"/size":32,"@id":"NtAlpcOpenSenderThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663664,"/size":32,"@id":"NtConnectPort"}
@@ -12,12 +12,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83440,"/size":48,"@id":"RtlCreateSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490848,"/size":20,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180464,"/size":28,"@id":"RtlIsProcessorFeaturePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":932712,"/size":120,"@id":"RtlStringCbPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048724,"/size":244,"@id":"RtlpGetTagName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932760,"/size":120,"@id":"RtlStringCbPrintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048772,"/size":244,"@id":"RtlpGetTagName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385744,"/size":204,"@id":"RtlpGetTimeZoneInfoHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1050848,"/size":332,"@id":"RtlpHpRemoteStackSerializeWriter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1050896,"/size":332,"@id":"RtlpHpRemoteStackSerializeWriter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433728,"/size":316,"@id":"RtlpHpVsFreeChunkInsert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1125316,"/size":308,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1125364,"/size":308,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302364,"/size":100,"@id":"RtlpQueryPhysicalMemoryPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1115784,"/size":76,"@id":"RtlpTraceDatabaseAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115832,"/size":76,"@id":"RtlpTraceDatabaseAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322224,"/size":56,"@id":"TpWorkOnBehalfSetTicket"}

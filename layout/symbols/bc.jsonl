@@ -1,9 +1,9 @@
-{"/rva":1419768,"/size":0,"/vaddr":6443870712,"@id":"??_C@_0BA@KMLINNFI@Parameter3?3?5?$CFp?6@"}
+{"/rva":1419696,"/size":0,"/vaddr":6443870640,"@id":"??_C@_0BA@KMLINNFI@Parameter3?3?5?$CFp?6@"}
 {"/rva":1370920,"/size":0,"/vaddr":6443821864,"@id":"??_C@_0DK@PGGGOCMM@Finding?5the?5shim?5engine?5entry?5f@"}
 {"/rva":1304048,"/size":0,"/vaddr":6443754992,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":1369304,"/size":0,"/vaddr":6443820248,"@id":"??_C@_1CM@KAPIJJGN@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP@"}
 {"/rva":45000,"/size":272,"/vaddr":6442495944,"@id":"GetOverlayFilePathUsingChecksum"}
-{"/procedure_size":29,"/rva":901927,"/size":29,"/vaddr":6443352871,"@id":"LdrpProtectAndRelocateImage$filt$0"}
+{"/procedure_size":29,"/rva":901975,"/size":29,"/vaddr":6443352919,"@id":"LdrpProtectAndRelocateImage$filt$0"}
 {"/rva":587200,"/size":288,"/vaddr":6443038144,"@id":"LdrpTableDispatchUserCallTargetXFG"}
 {"/rva":69952,"/size":240,"/vaddr":6442520896,"@id":"LdrpWorkCallback"}
 {"/rva":662032,"/size":0,"/vaddr":6443112976,"@id":"NtAlertThread"}
@@ -17,7 +17,7 @@
 {"/rva":411200,"/size":160,"/vaddr":6442862144,"@id":"RtlpHpVaMgrCtxQuery"}
 {"/rva":93120,"/size":4892,"/vaddr":6442544064,"@id":"RtlpNewSecurityObject"}
 {"/rva":728198,"/size":232,"/vaddr":6443179142,"@id":"RtlpTpIoDllLoaded"}
-{"/rva":955044,"/size":116,"/vaddr":6443405988,"@id":"StringCchPrintfW"}
+{"/rva":955092,"/size":116,"/vaddr":6443406036,"@id":"StringCchPrintfW"}
 {"/rva":202212,"/size":104,"/vaddr":6442653156,"@id":"TppPHDelete"}
 {"/rva":1254512,"/size":0,"/vaddr":6443705456,"@id":"TppTimerpCleanupGroupMemberVFuncs"}
 {"/rva":661376,"/size":16,"/vaddr":6443112320,"@id":"ZwQuerySystemTime"}

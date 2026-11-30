@@ -2,14 +2,14 @@
 {"/rva":1281792,"/size":0,"/vaddr":6443732736,"@id":"??_C@_0BH@MDCCNKEN@LdrpComputeLazyDllPath@"}
 {"/rva":1304760,"/size":0,"/vaddr":6443755704,"@id":"??_C@_0BJ@MOOIFPKM@Wow64PrepareForException@"}
 {"/rva":1412504,"/size":0,"/vaddr":6443863448,"@id":"??_C@_0CJ@NAGLDNBO@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@"}
-{"/rva":1422064,"/size":0,"/vaddr":6443873008,"@id":"??_C@_0ED@KFDANBGF@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
+{"/rva":1422128,"/size":0,"/vaddr":6443873072,"@id":"??_C@_0ED@KFDANBGF@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
 {"/rva":1391808,"/size":0,"/vaddr":6443842752,"@id":"??_C@_1BI@NCAMIPEM@?$AAr?$AAd?$AAp?$AAi?$AAn?$AAi?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":1684160,"/size":0,"/vaddr":6444135104,"@id":"AvrfpAPILookupCallbackRoutine"}
-{"/rva":1094132,"/size":68,"/vaddr":6443545076,"@id":"CfgAddressToBitState"}
+{"/rva":1094180,"/size":68,"/vaddr":6443545124,"@id":"CfgAddressToBitState"}
 {"/rva":340256,"/size":112,"/vaddr":6442791200,"@id":"EvtIntReportEventAndSourceAsync"}
-{"/rva":885180,"/size":132,"/vaddr":6443336124,"@id":"LdrpDeleteEnclave"}
+{"/rva":885228,"/size":132,"/vaddr":6443336172,"@id":"LdrpDeleteEnclave"}
 {"/rva":140508,"/size":276,"/vaddr":6442591452,"@id":"LdrpDereferenceModule"}
-{"/rva":899180,"/size":380,"/vaddr":6443350124,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
+{"/rva":899228,"/size":380,"/vaddr":6443350172,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
 {"/rva":1601792,"/size":0,"/vaddr":6444052736,"@id":"LdrpPathLock"}
 {"/rva":661216,"/size":0,"/vaddr":6443112160,"@id":"NtCreateFile"}
 {"/rva":673200,"/size":0,"/vaddr":6443124144,"@id":"NtSuspendThread"}
@@ -22,7 +22,7 @@
 {"/rva":489996,"/size":508,"/vaddr":6442940940,"@id":"RtlpEnumProcessHeaps"}
 {"/rva":411116,"/size":84,"/vaddr":6442862060,"@id":"RtlpHpQueryVA"}
 {"/rva":1253824,"/size":0,"/vaddr":6443704768,"@id":"SlashSystem32SlashString"}
-{"/rva":1600988,"/size":0,"/vaddr":6444051932,"@id":"TppNumberNodes"}
+{"/rva":1600992,"/size":0,"/vaddr":6444051936,"@id":"TppNumberNodes"}
 {"/rva":658880,"/size":32,"/vaddr":6443109824,"@id":"ZwReplyPort"}
 {"/rva":1288072,"/size":0,"/vaddr":6443739016,"@id":"__real@3fa5555555555555"}
 {"/rva":880476,"/size":28,"/vaddr":6443331420,"@id":"wil_atomic_uint32_compare_exchange_relaxed"}
