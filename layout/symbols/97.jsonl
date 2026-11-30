@@ -1,14 +1,14 @@
 {"/rva":1527464,"/size":0,"/vaddr":6443978408,"@id":"??_C@_0BF@EPJGNFBO@Unmapping?5DLL?5?$CC?$CFwZ?$CC?6@"}
-{"/rva":1662552,"/size":0,"/vaddr":6444113496,"@id":"??_C@_0BG@DLDBJBKM@LdrpInitializeProcess@"}
+{"/rva":1662432,"/size":0,"/vaddr":6444113376,"@id":"??_C@_0BG@DLDBJBKM@LdrpInitializeProcess@"}
 {"/rva":1527032,"/size":0,"/vaddr":6443977976,"@id":"??_C@_0BI@GEDFNLCJ@minkernel?2ldr?2ldrinit?4c@"}
 {"/rva":1603592,"/size":0,"/vaddr":6444054536,"@id":"??_C@_0CB@ECNGEMGO@?5NumberOfWaitingExclusive?5?$DN?5?$CFlx@"}
-{"/rva":1668232,"/size":0,"/vaddr":6444119176,"@id":"??_C@_0CF@DAGDPBIJ@__ShouldApplyRedirectionToFunct@"}
+{"/rva":1668312,"/size":0,"/vaddr":6444119256,"@id":"??_C@_0CF@DAGDPBIJ@__ShouldApplyRedirectionToFunct@"}
 {"/rva":1529048,"/size":0,"/vaddr":6443979992,"@id":"??_C@_0DA@MHMBOCBK@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5inval@"}
 {"/rva":1528976,"/size":0,"/vaddr":6443979920,"@id":"??_C@_0EE@LFILKAKA@SXS?3?5?$CFs?$CI?$CJ?5Active?5frame?5is?5not?5t@"}
 {"/rva":1602752,"/size":0,"/vaddr":6444053696,"@id":"??_C@_0FJ@DAEEJIJM@SXS?3?5RtlGetAssemblyStorageRoot?$CI@"}
 {"/rva":1522032,"/size":0,"/vaddr":6443972976,"@id":"??_C@_0GI@PNODLECP@RtlFindActivationContextSection@"}
 {"/rva":1523376,"/size":0,"/vaddr":6443974320,"@id":"??_C@_1BE@MCHPLFCF@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
-{"/rva":1660480,"/size":0,"/vaddr":6444111424,"@id":"??_C@_1FO@KIMINELN@?$AA?2?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAs?$AAy?$AAs?$AAt@"}
+{"/rva":1660544,"/size":0,"/vaddr":6444111488,"@id":"??_C@_1FO@KIMINELN@?$AA?2?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAs?$AAy?$AAs?$AAt@"}
 {"/rva":1536104,"/size":0,"/vaddr":6443987048,"@id":"??_C@_1O@NBACDNPA@?$AA?4?$AAL?$AAo?$AAc?$AAa?$AAl@"}
 {"/rva":1873592,"/size":0,"/vaddr":6444324536,"@id":"Feature_Servicing_KernelArm64FpLrContextControl__private_reporting"}
 {"/rva":1432416,"/size":0,"/vaddr":6443883360,"@id":"NtDeletePrivateNamespace"}
@@ -16,7 +16,7 @@
 {"/rva":1162544,"/size":16,"/vaddr":6443613488,"@id":"RtlGetReturnAddressHijackTarget"}
 {"/rva":1070256,"/size":96,"/vaddr":6443521200,"@id":"RtlQueryElevationFlags"}
 {"/rva":1124792,"/size":280,"/vaddr":6443575736,"@id":"RtlpFcUpdateUsageSubscriptions"}
-{"/rva":1894304,"/size":0,"/vaddr":6444345248,"@id":"RtlpGetCurrentProcessorNumberHow"}
+{"/rva":1894272,"/size":0,"/vaddr":6444345216,"@id":"RtlpGetCurrentProcessorNumberHow"}
 {"/rva":548656,"/size":488,"/vaddr":6442999600,"@id":"RtlpGetUserOrMachineUILanguage4NLS"}
 {"/rva":906528,"/size":368,"/vaddr":6443357472,"@id":"RtlpHpLfhSubsegmentReformatAsMulti"}
 {"/rva":1119312,"/size":32,"/vaddr":6443570256,"@id":"RtlpHpSegMgrLock"}

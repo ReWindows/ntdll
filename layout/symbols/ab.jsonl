@@ -5,7 +5,7 @@
 {"/rva":1404252,"/size":100,"/vaddr":6443855196,"@id":"EtwpFindAndLockBufferForFlushing"}
 {"/rva":739696,"/size":212,"/vaddr":6443190640,"@id":"EtwpIncrementUmLoggerFile"}
 {"/rva":1603388,"/size":0,"/vaddr":6444054332,"@id":"Feature_TestConfVar_logged_traits"}
-{"/rva":1779240,"/size":0,"/vaddr":6444230184,"@id":"Feature_UxAccOptimization__private_descriptor"}
+{"/rva":1779368,"/size":0,"/vaddr":6444230312,"@id":"Feature_UxAccOptimization__private_descriptor"}
 {"/rva":1020888,"/size":112,"/vaddr":6443471832,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/rva":865520,"/size":592,"/vaddr":6443316464,"@id":"LdrpResCompareResourceNames"}
 {"/rva":1429440,"/size":0,"/vaddr":6443880384,"@id":"NtAlpcCreateSecurityContext"}
@@ -20,11 +20,11 @@
 {"/rva":379264,"/size":0,"/vaddr":6442830208,"@id":"RtlRestoreLastWin32Error"}
 {"/rva":379264,"/size":80,"/vaddr":6442830208,"@id":"RtlSetLastWin32Error"}
 {"/rva":1005360,"/size":128,"/vaddr":6443456304,"@id":"RtlWow64GetSharedInfoProcess"}
-{"/rva":1894336,"/size":0,"/vaddr":6444345280,"@id":"RtlpAffinityState"}
+{"/rva":1894304,"/size":0,"/vaddr":6444345248,"@id":"RtlpAffinityState"}
 {"/rva":808532,"/size":812,"/vaddr":6443259476,"@id":"RtlpComputeMergedAcl2"}
 {"/rva":960640,"/size":496,"/vaddr":6443411584,"@id":"RtlpTpIoCallback"}
 {"/rva":413456,"/size":172,"/vaddr":6442864400,"@id":"TpReleaseAlpcCompletion"}
 {"/rva":1500400,"/size":0,"/vaddr":6443951344,"@id":"TppTimerpTaskVFuncs"}
-{"/rva":1894292,"/size":0,"/vaddr":6444345236,"@id":"UcWnfChangeStamp"}
+{"/rva":1894256,"/size":0,"/vaddr":6444345200,"@id":"UcWnfChangeStamp"}
 {"/rva":1433376,"/size":32,"/vaddr":6443884320,"@id":"ZwGetCurrentProcessorNumber"}
 {"/rva":1434752,"/size":32,"/vaddr":6443885696,"@id":"ZwOpenEnlistment"}

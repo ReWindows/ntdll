@@ -1,18 +1,18 @@
 {"/rva":1528384,"/size":0,"/vaddr":6443979328,"@id":"??_C@_0BM@KDCOCPEB@minkernel?2ldr?2ldrredirect?4c@"}
-{"/rva":1644288,"/size":0,"/vaddr":6444095232,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
+{"/rva":1644392,"/size":0,"/vaddr":6444095336,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
 {"/rva":1627024,"/size":0,"/vaddr":6444077968,"@id":"??_C@_0FE@NGCGCHAC@Number?5of?5free?5blocks?5in?5arena?5@"}
 {"/rva":1599216,"/size":0,"/vaddr":6444050160,"@id":"??_C@_1CA@NGLLFDHA@?$AAD?$AAi?$AAg?$AAi?$AAt?$AAa?$AAl?$AA?5?$AAS?$AAi?$AAg?$AAn?$AAa?$AAg?$AAe@"}
 {"/rva":1541544,"/size":0,"/vaddr":6443992488,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
 {"/rva":1605544,"/size":0,"/vaddr":6444056488,"@id":"??_C@_1DK@DKGPACEB@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu@"}
 {"/rva":1548768,"/size":0,"/vaddr":6443999712,"@id":"??_C@_1EC@EEAGLMFE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu@"}
 {"/rva":745440,"/size":140,"/vaddr":6443196384,"@id":"EtwpStopLoggerInstance"}
-{"/rva":1900232,"/size":0,"/vaddr":6444351176,"@id":"Feature_SettingsDel__private_featureState"}
+{"/rva":1900200,"/size":0,"/vaddr":6444351144,"@id":"Feature_SettingsDel__private_featureState"}
 {"/rva":929968,"/size":60,"/vaddr":6443380912,"@id":"FindLabelEnd"}
 {"/rva":342736,"/size":576,"/vaddr":6442793680,"@id":"LdrInitSecurityCookie"}
 {"/rva":522608,"/size":1920,"/vaddr":6442973552,"@id":"LdrpFindLoadedDllByName"}
 {"/rva":683684,"/size":572,"/vaddr":6443134628,"@id":"LdrpInitShimEngine"}
 {"/rva":687516,"/size":152,"/vaddr":6443138460,"@id":"LdrpInitializationFailure"}
-{"/rva":1889256,"/size":0,"/vaddr":6444340200,"@id":"LdrpReleaseActCtxW"}
+{"/rva":1889264,"/size":0,"/vaddr":6444340208,"@id":"LdrpReleaseActCtxW"}
 {"/rva":1426800,"/size":0,"/vaddr":6443877744,"@id":"NtReadFileScatter"}
 {"/rva":1440896,"/size":0,"/vaddr":6443891840,"@id":"NtWaitHighEventPair"}
 {"/rva":1424736,"/size":16,"/vaddr":6443875680,"@id":"NtdllEditWndProc_W"}
@@ -33,4 +33,4 @@
 {"/rva":1436832,"/size":32,"/vaddr":6443887776,"@id":"ZwQuerySecurityObject"}
 {"/rva":1595896,"/size":0,"/vaddr":6444046840,"@id":"__real@3ff921fb50000000"}
 {"/rva":1594480,"/size":0,"/vaddr":6444045424,"@id":"_wctype"}
-{"/rva":1889072,"/size":0,"/vaddr":6444340016,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
+{"/rva":1889080,"/size":0,"/vaddr":6444340024,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
