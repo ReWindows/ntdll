@@ -10,7 +10,7 @@
 {"/rva":1908080,"/size":0,"/vaddr":6444359024,"@id":"CsrProcessId"}
 {"/procedure_size":249,"/rva":1007984,"/size":249,"/vaddr":6443458928,"@id":"LdrpCheckPagesForTampering"}
 {"/rva":15152,"/size":240,"/vaddr":6442466096,"@id":"LdrpGetImageSize"}
-{"/rva":1898748,"/size":0,"/vaddr":6444349692,"@id":"LdrpHotPatchInitialized"}
+{"/rva":1898760,"/size":0,"/vaddr":6444349704,"@id":"LdrpHotPatchInitialized"}
 {"/rva":1878012,"/size":0,"/vaddr":6444328956,"@id":"LdrpPolicyBits"}
 {"/rva":743448,"/size":168,"/vaddr":6443194392,"@id":"NormBuffer__GetLastChar"}
 {"/rva":1440416,"/size":0,"/vaddr":6443891360,"@id":"NtAlpcDeletePortSection"}
@@ -26,7 +26,7 @@
 {"/rva":714144,"/size":48,"/vaddr":6443165088,"@id":"RtlpHpLfhSubsegmentReserveBlock"}
 {"/rva":528624,"/size":544,"/vaddr":6442979568,"@id":"RtlpInheritAcl"}
 {"/rva":707652,"/size":188,"/vaddr":6443158596,"@id":"RtlpLogHeapSubSegmentFreeCached"}
-{"/rva":1897104,"/size":0,"/vaddr":6444348048,"@id":"RtlpTpIoTreeLock"}
+{"/rva":1897128,"/size":0,"/vaddr":6444348072,"@id":"RtlpTpIoTreeLock"}
 {"/rva":1436752,"/size":32,"/vaddr":6443887696,"@id":"ZwClose"}
 {"/rva":1441664,"/size":32,"/vaddr":6443892608,"@id":"ZwCreateCrossVmEvent"}
 {"/rva":1443968,"/size":32,"/vaddr":6443894912,"@id":"ZwFlushInstructionCache"}
