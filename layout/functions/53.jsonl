@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500416,"/size":64,"@id":"LdrQueryImageFileExecutionOptions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840688,"/size":288,"@id":"LdrpFindOrPrepareEnclaveModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644032,"/size":32,"@id":"NtClearEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656528,"/size":32,"@id":"NtUmsThreadYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840944,"/size":288,"@id":"LdrpFindOrPrepareEnclaveModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644304,"/size":32,"@id":"NtClearEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656800,"/size":32,"@id":"NtUmsThreadYield"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398240,"/size":192,"@id":"RtlAnsiCharToUnicodeChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522624,"/size":168,"@id":"RtlSetSearchPathMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118624,"/size":412,"@id":"RtlpFindNextActivationContextSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17696,"/size":72,"@id":"RtlpHpVsSubsegmentFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381728,"/size":228,"@id":"RtlpReferenceCurrentDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227584,"/size":80,"@id":"RtlpValidKnownAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":906104,"/size":172,"@id":"SignalStartWerSvc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906360,"/size":172,"@id":"SignalStartWerSvc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602208,"/size":81,"@id":"write_multi_char"}
