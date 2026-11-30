@@ -9,6 +9,7 @@
 {"@id":"RtlWaitOnAddress","symbol_ids":["RtlWaitOnAddress"]}
 {"@id":"RtlpCopyLegacyContextArm","symbol_ids":["RtlpCopyLegacyContextArm"]}
 {"@id":"RtlpCopyRemoteDebugInformation","symbol_ids":["RtlpCopyRemoteDebugInformation"]}
+{"@id":"RtlpEnsureSegHeapLockedForWalk","symbol_ids":["RtlpEnsureSegHeapLockedForWalk"]}
 {"@id":"RtlpHpExtrasGet","symbol_ids":["RtlpHpExtrasGet"]}
 {"@id":"RtlpHpLfhSlotActiveSubsegmentReset","symbol_ids":["RtlpHpLfhSlotActiveSubsegmentReset"]}
 {"@id":"RtlpHpSegReportSegment","symbol_ids":["RtlpHpSegReportSegment"]}

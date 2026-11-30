@@ -1,4 +1,5 @@
 {"@id":"Feature_Servicing_LoaderSnapsBuffer__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_LoaderSnapsBuffer__private_IsEnabledFallback"]}
+{"@id":"LdrpCheckKnownDllFullPath","symbol_ids":["LdrpCheckKnownDllFullPath"]}
 {"@id":"NtEnumerateTransactionObject","symbol_ids":["NtEnumerateTransactionObject","ZwEnumerateTransactionObject"]}
 {"@id":"NtFindAtom","symbol_ids":["NtFindAtom","ZwFindAtom"]}
 {"@id":"NtQueryDebugFilterState","symbol_ids":["NtQueryDebugFilterState","ZwQueryDebugFilterState"]}
@@ -8,6 +9,7 @@
 {"@id":"RtlGrowFunctionTable","symbol_ids":["RtlGrowFunctionTable"]}
 {"@id":"RtlSwitchedVVI","symbol_ids":["RtlSwitchedVVI"]}
 {"@id":"RtlpFcMapSingleBuffer","symbol_ids":["RtlpFcMapSingleBuffer"]}
+{"@id":"RtlpHpStackTraceDisable","symbol_ids":["RtlpHpStackTraceDisable"]}
 {"@id":"RtlpInitAndCallLcidToCultureName","symbol_ids":["RtlpInitAndCallLcidToCultureName"]}
 {"@id":"RtlpSynchronizeHeapLoggingStateCallback","symbol_ids":["RtlpSynchronizeHeapLoggingStateCallback"]}
 {"@id":"TppCleanupGroupMemberInitialize$fin$1","symbol_ids":["TppCleanupGroupMemberInitialize$fin$1"]}
