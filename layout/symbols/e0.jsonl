@@ -4,7 +4,7 @@
 {"/rva":1279488,"/size":0,"/vaddr":6443730432,"@id":"??_C@_1IO@MNHMIIKM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":535288,"/size":360,"/vaddr":6442986232,"@id":"LdrpInitializePolicy"}
 {"/rva":1146992,"/size":0,"/vaddr":6443597936,"@id":"LdrpKernelbaseDllName"}
-{"/rva":1462848,"/size":0,"/vaddr":6443913792,"@id":"LdrpStatistics"}
+{"/rva":1462880,"/size":0,"/vaddr":6443913824,"@id":"LdrpStatistics"}
 {"/rva":655584,"/size":0,"/vaddr":6443106528,"@id":"NtCreateProcessEx"}
 {"/rva":663920,"/size":0,"/vaddr":6443114864,"@id":"NtQueryQuotaInformationFile"}
 {"/rva":652992,"/size":16,"/vaddr":6443103936,"@id":"NtdllDialogWndProcWorker"}
@@ -32,5 +32,5 @@
 {"/rva":454724,"/size":72,"/vaddr":6442905668,"@id":"RtlpValidateKeyTrust"}
 {"/rva":1440432,"/size":0,"/vaddr":6443891376,"@id":"ShowSnaps"}
 {"/procedure_size":37,"/rva":686015,"/size":37,"/vaddr":6443136959,"@id":"TppIopExecuteCallback$fin$0"}
-{"/rva":1467632,"/size":0,"/vaddr":6443918576,"@id":"TppPoolpGlobalPoolMaxThreads"}
+{"/rva":1467664,"/size":0,"/vaddr":6443918608,"@id":"TppPoolpGlobalPoolMaxThreads"}
 {"/rva":655072,"/size":32,"/vaddr":6443106016,"@id":"ZwQueryAttributesFile"}
