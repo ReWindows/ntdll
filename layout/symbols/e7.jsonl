@@ -1,7 +1,7 @@
 {"/rva":1238096,"/size":0,"/vaddr":6443689040,"@id":"??_C@_0GF@LOFCHEHI@Process?5initialization?5raised?5ex@"}
 {"/rva":1250384,"/size":0,"/vaddr":6443701328,"@id":"??_C@_0JP@IPHGCGDE@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5informa@"}
 {"/rva":1174448,"/size":0,"/vaddr":6443625392,"@id":"??_C@_1IA@LECPAJIF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":899792,"/size":152,"/vaddr":6443350736,"@id":"AVrfInternalHeapFreeNotification"}
+{"/rva":899808,"/size":152,"/vaddr":6443350752,"@id":"AVrfInternalHeapFreeNotification"}
 {"/rva":330180,"/size":204,"/vaddr":6442781124,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/rva":207852,"/size":236,"/vaddr":6442658796,"@id":"GetOverlayFilePath"}
 {"/rva":670640,"/size":0,"/vaddr":6443121584,"@id":"InterlockedPushListSList"}
@@ -12,13 +12,13 @@
 {"/rva":1220536,"/size":0,"/vaddr":6443671480,"@id":"Magic10000"}
 {"/rva":666880,"/size":0,"/vaddr":6443117824,"@id":"NtRegisterThreadTerminatePort"}
 {"/rva":654976,"/size":16,"/vaddr":6443105920,"@id":"NtdllImeWndProc_A"}
-{"/rva":1015680,"/size":112,"/vaddr":6443466624,"@id":"RtlEthernetAddressToStringA"}
+{"/rva":1015696,"/size":112,"/vaddr":6443466640,"@id":"RtlEthernetAddressToStringA"}
 {"/rva":570912,"/size":192,"/vaddr":6443021856,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/rva":549760,"/size":32,"/vaddr":6443000704,"@id":"RtlIsMultiUsersInSessionSku"}
-{"/rva":889680,"/size":304,"/vaddr":6443340624,"@id":"RtlNewSecurityGrantedAccess"}
+{"/rva":889696,"/size":304,"/vaddr":6443340640,"@id":"RtlNewSecurityGrantedAccess"}
 {"/rva":528256,"/size":112,"/vaddr":6442979200,"@id":"RtlSystemTimeToLocalTime"}
 {"/rva":387872,"/size":100,"/vaddr":6442838816,"@id":"RtlpGetLFHContext"}
-{"/rva":1090448,"/size":544,"/vaddr":6443541392,"@id":"RtlpHpTlLogVAChange"}
+{"/rva":1090464,"/size":544,"/vaddr":6443541408,"@id":"RtlpHpTlLogVAChange"}
 {"/rva":570792,"/size":120,"/vaddr":6443021736,"@id":"RtlpTpIoDllUnloaded"}
 {"/rva":520492,"/size":76,"/vaddr":6442971436,"@id":"RtlpUpdateHeapRates"}
 {"/rva":207808,"/size":44,"/vaddr":6442658752,"@id":"TpSetPoolStackInformation"}

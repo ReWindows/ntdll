@@ -3,7 +3,7 @@
 {"/rva":1241808,"/size":0,"/vaddr":6443692752,"@id":"??_C@_0EA@OCPKFPKK@Init?5routine?5?$CFp?5for?5DLL?5?$CC?$CFwZ?$CC?5fa@"}
 {"/rva":1237848,"/size":0,"/vaddr":6443688792,"@id":"??_C@_0P@KEOCLEFC@LdrpSearchPath?$AA@"}
 {"/rva":1220064,"/size":0,"/vaddr":6443671008,"@id":"??_C@_1BG@NCGPPIEL@?$AAN?$AAe?$AAt?$AAw?$AAo?$AAr?$AAk?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":925688,"/size":436,"/vaddr":6443376632,"@id":"ApiSetQuerySchemaInfo"}
+{"/rva":925704,"/size":436,"/vaddr":6443376648,"@id":"ApiSetQuerySchemaInfo"}
 {"/rva":1469168,"/size":0,"/vaddr":6443920112,"@id":"CsrClientProcess"}
 {"/rva":1469240,"/size":0,"/vaddr":6443920184,"@id":"CsrPortBaseTag"}
 {"/rva":448336,"/size":240,"/vaddr":6442899280,"@id":"EtwEventActivityIdControl"}
@@ -13,11 +13,11 @@
 {"/rva":504336,"/size":160,"/vaddr":6442955280,"@id":"LdrGetDllHandleByName"}
 {"/rva":461412,"/size":68,"/vaddr":6442912356,"@id":"LdrpUpdateStatistics"}
 {"/rva":659040,"/size":0,"/vaddr":6443109984,"@id":"NtAllocateReserveObject"}
-{"/rva":970864,"/size":16,"/vaddr":6443421808,"@id":"RtlInitializeBitMapEx"}
-{"/rva":1020672,"/size":172,"/vaddr":6443471616,"@id":"RtlIsValidLocaleName"}
+{"/rva":970880,"/size":16,"/vaddr":6443421824,"@id":"RtlInitializeBitMapEx"}
+{"/rva":1020688,"/size":172,"/vaddr":6443471632,"@id":"RtlIsValidLocaleName"}
 {"/rva":370336,"/size":80,"/vaddr":6442821280,"@id":"RtlUnsubscribeWnfNotificationWithCompletionCallback"}
-{"/procedure_size":33,"/rva":921696,"/size":33,"/vaddr":6443372640,"@id":"RtlpEnsureLiveDeadListsInitialized$fin$0"}
-{"/rva":1020844,"/size":164,"/vaddr":6443471788,"@id":"RtlpGetAlternateCodePage"}
+{"/procedure_size":33,"/rva":921712,"/size":33,"/vaddr":6443372656,"@id":"RtlpEnsureLiveDeadListsInitialized$fin$0"}
+{"/rva":1020860,"/size":164,"/vaddr":6443471804,"@id":"RtlpGetAlternateCodePage"}
 {"/rva":517032,"/size":152,"/vaddr":6442967976,"@id":"RtlpMuiRegGetInstalledLangInfoIndex"}
 {"/rva":295144,"/size":328,"/vaddr":6442746088,"@id":"RtlpOwnerAcesPresent"}
 {"/rva":402680,"/size":244,"/vaddr":6442853624,"@id":"RtlpVerCompare"}

@@ -5,7 +5,7 @@
 {"/rva":475308,"/size":260,"/vaddr":6442926252,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/procedure_size":69,"/rva":853800,"/size":69,"/vaddr":6443304744,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/rva":270600,"/size":140,"/vaddr":6442721544,"@id":"LdrpDecrementModuleLoadCountEx"}
-{"/rva":1035772,"/size":116,"/vaddr":6443486716,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/rva":1035788,"/size":116,"/vaddr":6443486732,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
 {"/rva":660896,"/size":0,"/vaddr":6443111840,"@id":"NtCreateKeyedEvent"}
 {"/rva":219552,"/size":160,"/vaddr":6442670496,"@id":"RtlClearBits"}
 {"/rva":439856,"/size":92,"/vaddr":6442890800,"@id":"RtlDeleteElementGenericTableAvlEx"}
@@ -13,11 +13,11 @@
 {"/rva":555552,"/size":28,"/vaddr":6443006496,"@id":"RtlEncodeSystemPointer"}
 {"/rva":157472,"/size":0,"/vaddr":6442608416,"@id":"RtlOemStringToUnicodeSize"}
 {"/rva":200272,"/size":48,"/vaddr":6442651216,"@id":"RtlQueryInformationActiveActivationContext"}
-{"/rva":891200,"/size":951,"/vaddr":6443342144,"@id":"RtlQueryProcessHeapInformation"}
-{"/rva":950320,"/size":48,"/vaddr":6443401264,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/rva":891216,"/size":951,"/vaddr":6443342160,"@id":"RtlQueryProcessHeapInformation"}
+{"/rva":950336,"/size":48,"/vaddr":6443401280,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/rva":558544,"/size":48,"/vaddr":6443009488,"@id":"RtlSetProxiedProcessId"}
-{"/rva":907520,"/size":416,"/vaddr":6443358464,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/rva":1091212,"/size":64,"/vaddr":6443542156,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/rva":907536,"/size":416,"/vaddr":6443358480,"@id":"RtlWow64GetThreadSelectorEntry"}
+{"/rva":1091228,"/size":64,"/vaddr":6443542172,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":481252,"/size":264,"/vaddr":6442932196,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/rva":386244,"/size":436,"/vaddr":6442837188,"@id":"RtlpWaitOnCriticalSection"}
 {"/rva":556848,"/size":64,"/vaddr":6443007792,"@id":"TpCallbackSetEventOnCompletion"}

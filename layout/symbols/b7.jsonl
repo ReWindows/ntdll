@@ -8,14 +8,14 @@
 {"/rva":656656,"/size":0,"/vaddr":6443107600,"@id":"NtOpenProcess"}
 {"/rva":669536,"/size":0,"/vaddr":6443120480,"@id":"NtTestAlert"}
 {"/rva":252188,"/size":440,"/vaddr":6442703132,"@id":"ResourceEntryBinarySearch"}
-{"/rva":1004160,"/size":52,"/vaddr":6443455104,"@id":"RtlSetExtendedFeaturesMask"}
+{"/rva":1004176,"/size":52,"/vaddr":6443455120,"@id":"RtlSetExtendedFeaturesMask"}
 {"/rva":529376,"/size":44,"/vaddr":6442980320,"@id":"RtlSetThreadPlaceholderCompatibilityMode"}
 {"/rva":385680,"/size":28,"/vaddr":6442836624,"@id":"RtlWakeAddressAll"}
 {"/rva":354856,"/size":160,"/vaddr":6442805800,"@id":"RtlpCheckPseudoEnvironmentVariable"}
-{"/rva":984252,"/size":500,"/vaddr":6443435196,"@id":"RtlpGetDefaultLanguageBaseOrParent"}
+{"/rva":984268,"/size":500,"/vaddr":6443435212,"@id":"RtlpGetDefaultLanguageBaseOrParent"}
 {"/rva":507784,"/size":72,"/vaddr":6442958728,"@id":"RtlpOpenThreadToken"}
 {"/rva":478532,"/size":92,"/vaddr":6442929476,"@id":"RtlpOptimizeSRWLockList"}
-{"/rva":1040772,"/size":224,"/vaddr":6443491716,"@id":"RtlpStdExtendLowerWatermark"}
+{"/rva":1040788,"/size":224,"/vaddr":6443491732,"@id":"RtlpStdExtendLowerWatermark"}
 {"/rva":195920,"/size":240,"/vaddr":6442646864,"@id":"RtlpTpWorkUnposted"}
 {"/rva":582848,"/size":464,"/vaddr":6443033792,"@id":"RtlpVerifyAndCommitUILanguageSettings"}
 {"/rva":186512,"/size":324,"/vaddr":6442637456,"@id":"TpAllocWork"}

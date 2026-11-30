@@ -2,8 +2,8 @@
 {"/rva":1236240,"/size":0,"/vaddr":6443687184,"@id":"??_C@_1BE@MCHPLFCF@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":1237104,"/size":0,"/vaddr":6443688048,"@id":"??_C@_1CO@MHPIJHGD@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAn?$AAt?$AAr?$AAy?$AA?$AA@"}
 {"/rva":1246592,"/size":0,"/vaddr":6443697536,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":1111720,"/size":104,"/vaddr":6443562664,"@id":"EtwpFindAndLockBufferForFlushing"}
-{"/rva":1112480,"/size":212,"/vaddr":6443563424,"@id":"EtwpIncrementUmLoggerFile"}
+{"/rva":1111736,"/size":104,"/vaddr":6443562680,"@id":"EtwpFindAndLockBufferForFlushing"}
+{"/rva":1112496,"/size":212,"/vaddr":6443563440,"@id":"EtwpIncrementUmLoggerFile"}
 {"/rva":359500,"/size":112,"/vaddr":6442810444,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/rva":233880,"/size":360,"/vaddr":6442684824,"@id":"LdrpResCompareResourceNames"}
 {"/rva":659424,"/size":0,"/vaddr":6443110368,"@id":"NtAlpcCreateSecurityContext"}
@@ -16,11 +16,11 @@
 {"/rva":672432,"/size":816,"/vaddr":6443123376,"@id":"RtlRestoreContext"}
 {"/rva":321520,"/size":0,"/vaddr":6442772464,"@id":"RtlRestoreLastWin32Error"}
 {"/rva":321520,"/size":128,"/vaddr":6442772464,"@id":"RtlSetLastWin32Error"}
-{"/rva":907344,"/size":128,"/vaddr":6443358288,"@id":"RtlWow64GetSharedInfoProcess"}
+{"/rva":907360,"/size":128,"/vaddr":6443358304,"@id":"RtlWow64GetSharedInfoProcess"}
 {"/rva":1459680,"/size":0,"/vaddr":6443910624,"@id":"RtlpAffinityState"}
 {"/rva":570060,"/size":532,"/vaddr":6443021004,"@id":"RtlpComputeMergedAcl2"}
-{"/rva":1077680,"/size":12,"/vaddr":6443528624,"@id":"RtlpProtectInvertedFunctionTable"}
-{"/rva":1120016,"/size":332,"/vaddr":6443570960,"@id":"RtlpTpIoCallback"}
+{"/rva":1077696,"/size":12,"/vaddr":6443528640,"@id":"RtlpProtectInvertedFunctionTable"}
+{"/rva":1120032,"/size":332,"/vaddr":6443570976,"@id":"RtlpTpIoCallback"}
 {"/rva":206864,"/size":112,"/vaddr":6442657808,"@id":"TpReleaseAlpcCompletion"}
 {"/rva":1151584,"/size":0,"/vaddr":6443602528,"@id":"TppTimerpTaskVFuncs"}
 {"/rva":663008,"/size":32,"/vaddr":6443113952,"@id":"ZwGetCurrentProcessorNumber"}

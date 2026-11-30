@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327332,"/size":380,"@id":"EtwpDisableTraceProviders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572844,"/size":116,"@id":"EtwpTraceUmMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460432,"/size":40,"@id":"LdrGetProcedureAddressEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":880836,"/size":676,"@id":"LdrpQueryIllegalCWDDevices"}
+{"/cfg_edges":[],"/instructions":[],"/rva":880852,"/size":676,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436656,"/size":208,"@id":"MD5Final"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664928,"/size":32,"@id":"NtOpenTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655984,"/size":32,"@id":"NtQueryInformationFile"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":669728,"/size":32,"@id":"NtUnloadDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657296,"/size":32,"@id":"NtWriteVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81952,"/size":164,"@id":"RtlLeaveCriticalSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029744,"/size":32,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029760,"/size":32,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445408,"/size":352,"@id":"RtlReportSilentProcessExit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487824,"/size":416,"@id":"RtlpMuiRegTryToAppendLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524496,"/size":288,"@id":"RtlpNtQueryValueKey"}

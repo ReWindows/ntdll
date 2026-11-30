@@ -1,12 +1,12 @@
 {"/rva":1281512,"/size":0,"/vaddr":6443732456,"@id":"??_C@_0BN@DNAIKFFE@Critical?5error?5detected?5?$CFlx?6?$AA@"}
 {"/rva":1243664,"/size":0,"/vaddr":6443694608,"@id":"??_C@_1BI@CPNGMKLH@?$AAv?$AAr?$AAf?$AAc?$AAo?$AAr?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1240288,"/size":0,"/vaddr":6443691232,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":1110464,"/size":96,"/vaddr":6443561408,"@id":"EtwCreateTraceInstanceId"}
+{"/rva":1110480,"/size":96,"/vaddr":6443561424,"@id":"EtwCreateTraceInstanceId"}
 {"/rva":244104,"/size":748,"/vaddr":6442695048,"@id":"InitializeTEBUserLangList"}
 {"/rva":657680,"/size":0,"/vaddr":6443108624,"@id":"NtYieldExecution"}
 {"/rva":655200,"/size":16,"/vaddr":6443106144,"@id":"NtdllMDIActivateDlgProc_A"}
-{"/rva":884288,"/size":0,"/vaddr":6443335232,"@id":"RtlCommitMemoryStream"}
-{"/rva":1082252,"/size":254,"/vaddr":6443533196,"@id":"RtlDebugQueryTagHeap"}
+{"/rva":884304,"/size":0,"/vaddr":6443335248,"@id":"RtlCommitMemoryStream"}
+{"/rva":1082268,"/size":254,"/vaddr":6443533212,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":363184,"/size":1300,"/vaddr":6442814128,"@id":"RtlDecompressBufferXpressHuff"}
 {"/rva":452320,"/size":496,"/vaddr":6442903264,"@id":"RtlDeleteFunctionTable"}
 {"/rva":485040,"/size":32,"/vaddr":6442935984,"@id":"RtlGetCurrentTransaction"}
@@ -14,8 +14,8 @@
 {"/rva":470784,"/size":320,"/vaddr":6442921728,"@id":"RtlLookupAtomInAtomTable"}
 {"/rva":559920,"/size":0,"/vaddr":6443010864,"@id":"RtlWow64EnableFsRedirection"}
 {"/rva":378284,"/size":244,"/vaddr":6442829228,"@id":"RtlpAffinitizeSegmentInfoForBucket"}
-{"/rva":950760,"/size":320,"/vaddr":6443401704,"@id":"RtlpCompareKnownAces"}
-{"/rva":1064916,"/size":120,"/vaddr":6443515860,"@id":"RtlpGetModifiedProcessCookie"}
+{"/rva":950776,"/size":320,"/vaddr":6443401720,"@id":"RtlpCompareKnownAces"}
+{"/rva":1064932,"/size":120,"/vaddr":6443515876,"@id":"RtlpGetModifiedProcessCookie"}
 {"/rva":82116,"/size":252,"/vaddr":6442533060,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":683952,"/size":37,"/vaddr":6443134896,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/rva":14512,"/size":3696,"/vaddr":6442465456,"@id":"RtlpWalkFrameChain"}

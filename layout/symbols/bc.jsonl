@@ -10,13 +10,13 @@
 {"/rva":662144,"/size":0,"/vaddr":6443113088,"@id":"NtDeleteWnfStateData"}
 {"/rva":656336,"/size":0,"/vaddr":6443107280,"@id":"NtSetInformationProcess"}
 {"/rva":669664,"/size":0,"/vaddr":6443120608,"@id":"NtTranslateFilePath"}
-{"/rva":1010704,"/size":196,"/vaddr":6443461648,"@id":"RtlpAttachThreadToUmsCompletionList"}
+{"/rva":1010720,"/size":196,"/vaddr":6443461664,"@id":"RtlpAttachThreadToUmsCompletionList"}
 {"/rva":1150992,"/size":0,"/vaddr":6443601936,"@id":"RtlpDosCONOUTDevice"}
 {"/rva":394488,"/size":388,"/vaddr":6442845432,"@id":"RtlpHpSegMgrCommit"}
 {"/rva":417140,"/size":164,"/vaddr":6442868084,"@id":"RtlpHpVaMgrCtxQuery"}
 {"/rva":271184,"/size":5096,"/vaddr":6442722128,"@id":"RtlpNewSecurityObject"}
 {"/rva":570616,"/size":176,"/vaddr":6443021560,"@id":"RtlpTpIoDllLoaded"}
-{"/rva":915272,"/size":124,"/vaddr":6443366216,"@id":"StringCchPrintfW"}
+{"/rva":915288,"/size":124,"/vaddr":6443366232,"@id":"StringCchPrintfW"}
 {"/rva":183596,"/size":104,"/vaddr":6442634540,"@id":"TppPHDelete"}
 {"/rva":1151552,"/size":0,"/vaddr":6443602496,"@id":"TppTimerpCleanupGroupMemberVFuncs"}
 {"/rva":658320,"/size":16,"/vaddr":6443109264,"@id":"ZwQuerySystemTime"}
