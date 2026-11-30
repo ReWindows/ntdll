@@ -1,6 +1,8 @@
 {"@id":"LdrGetDllHandleByName$filt$0","symbol_ids":["LdrGetDllHandleByName$filt$0"]}
 {"@id":"LdrQueryNextListEntry","symbol_ids":["LdrQueryNextListEntry"]}
+{"@id":"LdrpWaitForInitializationComplete","symbol_ids":["LdrpWaitForInitializationComplete"]}
 {"@id":"RtlFlushNonVolatileMemoryRanges","symbol_ids":["RtlFlushNonVolatileMemoryRanges"]}
+{"@id":"RtlFreeUnicodeString","symbol_ids":["RtlFreeUnicodeString"]}
 {"@id":"RtlGetCurrentServiceSessionId","symbol_ids":["RtlGetCurrentServiceSessionId"]}
 {"@id":"RtlInitBarrier","symbol_ids":["RtlInitBarrier"]}
 {"@id":"RtlUniform","symbol_ids":["RtlUniform"]}

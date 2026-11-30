@@ -4,6 +4,7 @@
 {"@id":"EtwpInitLoggerContext","symbol_ids":["EtwpInitLoggerContext"]}
 {"@id":"EtwpTraceUmEvent","symbol_ids":["EtwpTraceUmEvent"]}
 {"@id":"LdrShutdownThread$fin$1","symbol_ids":["LdrShutdownThread$fin$1"]}
+{"@id":"LdrpInitializationComplete","symbol_ids":["LdrpInitializationComplete"]}
 {"@id":"LdrpValidateIntegrityContinuity","symbol_ids":["LdrpValidateIntegrityContinuity"]}
 {"@id":"PssNtQuerySnapshot","symbol_ids":["PssNtQuerySnapshot"]}
 {"@id":"RtlAcquireResourceShared","symbol_ids":["RtlAcquireResourceShared"]}
@@ -17,4 +18,6 @@
 {"@id":"RtlpCheckBusyBlockTail","symbol_ids":["RtlpCheckBusyBlockTail"]}
 {"@id":"RtlpCheckRelativeDrive","symbol_ids":["RtlpCheckRelativeDrive"]}
 {"@id":"RtlpGetHeapInterceptorIndex","symbol_ids":["RtlpGetHeapInterceptorIndex"]}
+{"@id":"SwitchedRtlGetVersion_Current","symbol_ids":["SwitchedRtlGetVersion_Current","WinSqmIsOptedIn"]}
 {"@id":"TpReleaseCleanupGroupMembers$fin$0","symbol_ids":["TpReleaseCleanupGroupMembers$fin$0"]}
+{"@id":"Xp10ValidateFrameHeaderAndFillParameters","symbol_ids":["Xp10ValidateFrameHeaderAndFillParameters"]}

@@ -8,9 +8,10 @@
 {"@id":"RtlCreateAcl","symbol_ids":["RtlCreateAcl"]}
 {"@id":"RtlCutoverTimeToSystemTime","symbol_ids":["RtlCutoverTimeToSystemTime"]}
 {"@id":"RtlDelete","symbol_ids":["RtlDelete"]}
+{"@id":"RtlInitializeAtomPackage","symbol_ids":["RtlInitializeAtomPackage"]}
 {"@id":"RtlMapSecurityErrorToNtStatus","symbol_ids":["RtlMapSecurityErrorToNtStatus"]}
-{"@id":"RtlULongLongMult","symbol_ids":["RtlULongLongMult"]}
 {"@id":"RtlpHpLargeAllocSize","symbol_ids":["RtlpHpLargeAllocSize"]}
+{"@id":"RtlpInitCodePageTables","symbol_ids":["RtlpInitCodePageTables"]}
 {"@id":"RtlpMuiRegGetStringIndexInPool","symbol_ids":["RtlpMuiRegGetStringIndexInPool"]}
 {"@id":"RtlpOptimizeConditionVariableWaitList","symbol_ids":["RtlpOptimizeConditionVariableWaitList"]}
 {"@id":"RtlpUnWaitCriticalSection","symbol_ids":["RtlpUnWaitCriticalSection"]}

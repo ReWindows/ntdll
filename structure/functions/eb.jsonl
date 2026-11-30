@@ -1,3 +1,4 @@
+{"@id":"LdrpLoadPatchedNtdll","symbol_ids":["LdrpLoadPatchedNtdll"]}
 {"@id":"NtAccessCheck","symbol_ids":["NtAccessCheck","ZwAccessCheck"]}
 {"@id":"NtAlpcOpenSenderProcess","symbol_ids":["NtAlpcOpenSenderProcess","ZwAlpcOpenSenderProcess"]}
 {"@id":"NtDeleteObjectAuditAlarm","symbol_ids":["NtDeleteObjectAuditAlarm","ZwDeleteObjectAuditAlarm"]}
@@ -9,3 +10,4 @@
 {"@id":"RtlpQueryProcessDebugInformationFromWow64","symbol_ids":["RtlpQueryProcessDebugInformationFromWow64"]}
 {"@id":"TpAllocPoolInternal$fin$1","symbol_ids":["TpAllocPoolInternal$fin$1"]}
 {"@id":"TppCleanupGroupMemberInitialize","symbol_ids":["TppCleanupGroupMemberInitialize"]}
+{"@id":"WinSqmCommonDatapointSetStreamEx","symbol_ids":["WinSqmCommonDatapointSetStreamEx"]}

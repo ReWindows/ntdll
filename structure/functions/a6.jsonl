@@ -7,6 +7,7 @@
 {"@id":"LdrpQuerySxSMUIFile$fin$0","symbol_ids":["LdrpQuerySxSMUIFile$fin$0"]}
 {"@id":"NormBuffer__IsBlocked","symbol_ids":["NormBuffer__IsBlocked"]}
 {"@id":"NtAlpcCancelMessage","symbol_ids":["NtAlpcCancelMessage","ZwAlpcCancelMessage"]}
+{"@id":"NtChangeProcessState","symbol_ids":["NtChangeProcessState","ZwChangeProcessState"]}
 {"@id":"NtCreateMutant","symbol_ids":["NtCreateMutant","ZwCreateMutant"]}
 {"@id":"NtGetMUIRegistryInfo","symbol_ids":["NtGetMUIRegistryInfo","ZwGetMUIRegistryInfo"]}
 {"@id":"NtProtectVirtualMemory","symbol_ids":["NtProtectVirtualMemory","ZwProtectVirtualMemory"]}
@@ -16,6 +17,7 @@
 {"@id":"RtlCultureNameToLCID","symbol_ids":["RtlCultureNameToLCID"]}
 {"@id":"RtlDebugSetUserValueHeap$fin$1","symbol_ids":["RtlDebugSetUserValueHeap$fin$1"]}
 {"@id":"RtlSleepConditionVariableCS","symbol_ids":["RtlSleepConditionVariableCS"]}
+{"@id":"RtlpCalculateSubsegmentSizeIndex","symbol_ids":["RtlpCalculateSubsegmentSizeIndex"]}
 {"@id":"RtlpCompareConfigNodeWithSpec","symbol_ids":["RtlpCompareConfigNodeWithSpec"]}
 {"@id":"RtlpCreateNewDirectoryReference","symbol_ids":["RtlpCreateNewDirectoryReference"]}
 {"@id":"RtlpHeapTrkAllocCacheAligned","symbol_ids":["RtlpHeapTrkAllocCacheAligned"]}

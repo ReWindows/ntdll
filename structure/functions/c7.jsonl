@@ -1,7 +1,8 @@
 {"@id":"EtwTraceEventInstance","symbol_ids":["EtwTraceEventInstance"]}
-{"@id":"Feature_SearchPackagePaths__private_IsEnabledDeviceUsage","symbol_ids":["Feature_SearchPackagePaths__private_IsEnabledDeviceUsage"]}
 {"@id":"LdrVerifyImageMatchesChecksumEx$filt$0","symbol_ids":["LdrVerifyImageMatchesChecksumEx$filt$0"]}
 {"@id":"LdrpInitializeGraphRecurse","symbol_ids":["LdrpInitializeGraphRecurse"]}
+{"@id":"LdrpInitializeInternal","symbol_ids":["LdrpInitializeInternal"]}
+{"@id":"LdrpLogEtwHotPatchStatus","symbol_ids":["LdrpLogEtwHotPatchStatus"]}
 {"@id":"NtCreateCrossVmMutant","symbol_ids":["NtCreateCrossVmMutant","ZwCreateCrossVmMutant"]}
 {"@id":"NtOpenTransaction","symbol_ids":["NtOpenTransaction","ZwOpenTransaction"]}
 {"@id":"NtQueryDefaultLocale","symbol_ids":["NtQueryDefaultLocale","ZwQueryDefaultLocale"]}

@@ -1,5 +1,6 @@
 {"@id":"EtwpFillProcessorStreamIndexMap","symbol_ids":["EtwpFillProcessorStreamIndexMap"]}
 {"@id":"ImportTablepHashCanonicalLists","symbol_ids":["ImportTablepHashCanonicalLists"]}
+{"@id":"LdrpLoadCustomNtdll","symbol_ids":["LdrpLoadCustomNtdll"]}
 {"@id":"Normalization__Normalize","symbol_ids":["Normalization__Normalize"]}
 {"@id":"NtGetTickCount","symbol_ids":["NtGetTickCount","RtlGetTickCount"]}
 {"@id":"NtRollbackRegistryTransaction","symbol_ids":["NtRollbackRegistryTransaction","ZwRollbackRegistryTransaction"]}
@@ -14,6 +15,6 @@
 {"@id":"RtlpHpVsContextFreeInternal","symbol_ids":["RtlpHpVsContextFreeInternal"]}
 {"@id":"RtlpIsALicensedRegularLanguage","symbol_ids":["RtlpIsALicensedRegularLanguage"]}
 {"@id":"RtlpStackDbSegmentFindOrCreate","symbol_ids":["RtlpStackDbSegmentFindOrCreate"]}
-{"@id":"RtlpVirtualUnwind","symbol_ids":["RtlpVirtualUnwind"]}
 {"@id":"TppCritSetThread$fin$2","symbol_ids":["TppCritSetThread$fin$2"]}
+{"@id":"Xp10ValidateParametersAndFillFrameHeader","symbol_ids":["Xp10ValidateParametersAndFillFrameHeader"]}
 {"@id":"_fgetwc_nolock","symbol_ids":["_fgetwc_nolock"]}

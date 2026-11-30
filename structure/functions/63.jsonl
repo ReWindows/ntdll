@@ -1,7 +1,9 @@
 {"@id":"EtwWriteUMSecurityEvent","symbol_ids":["EtwWriteUMSecurityEvent"]}
 {"@id":"NtAssignProcessToJobObject","symbol_ids":["NtAssignProcessToJobObject","ZwAssignProcessToJobObject"]}
 {"@id":"NtQueryInstallUILanguage","symbol_ids":["NtQueryInstallUILanguage","ZwQueryInstallUILanguage"]}
+{"@id":"NtSetInformationIoRing","symbol_ids":["NtSetInformationIoRing","ZwSetInformationIoRing"]}
 {"@id":"RtlFreeHandle","symbol_ids":["RtlFreeHandle"]}
+{"@id":"RtlIsEnclaveFeaturePresent","symbol_ids":["RtlIsEnclaveFeaturePresent"]}
 {"@id":"RtlRunOnceExecuteOnce","symbol_ids":["RtlRunOnceExecuteOnce"]}
 {"@id":"RtlSetAllBits","symbol_ids":["RtlSetAllBits"]}
 {"@id":"RtlSetProcessDebugInformation","symbol_ids":["RtlSetProcessDebugInformation"]}

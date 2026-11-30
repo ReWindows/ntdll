@@ -1,6 +1,7 @@
 {"@id":"?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z","symbol_ids":["?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z"]}
 {"@id":"EtwTraceMessageVa","symbol_ids":["EtwTraceMessageVa"]}
 {"@id":"KiUserApcDispatch","symbol_ids":["KiUserApcDispatch","KiUserApcDispatcher"]}
+{"@id":"NtChangeThreadState","symbol_ids":["NtChangeThreadState","ZwChangeThreadState"]}
 {"@id":"NtManageHotPatch","symbol_ids":["NtManageHotPatch","ZwManageHotPatch"]}
 {"@id":"NtOpenPartition","symbol_ids":["NtOpenPartition","ZwOpenPartition"]}
 {"@id":"RtlCapabilityCheck","symbol_ids":["RtlCapabilityCheck"]}
@@ -12,4 +13,3 @@
 {"@id":"RtlpLogHeapDecommit","symbol_ids":["RtlpLogHeapDecommit"]}
 {"@id":"RtlpReAllocateHeap","symbol_ids":["RtlpReAllocateHeap"]}
 {"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe","symbol_ids":["WerEscalationReadImageVersionInfoForModuleBaseSafe"]}
-{"@id":"sxsisol_InitUnicodeStringBufferAroundUnicodeStrings","symbol_ids":["sxsisol_InitUnicodeStringBufferAroundUnicodeStrings"]}

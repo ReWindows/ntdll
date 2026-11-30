@@ -1,6 +1,7 @@
 {"@id":"AlpcRegisterCompletionList","symbol_ids":["AlpcRegisterCompletionList"]}
 {"@id":"CountUnicodeToUTF8","symbol_ids":["CountUnicodeToUTF8"]}
 {"@id":"LdrSetDefaultDllDirectories","symbol_ids":["LdrSetDefaultDllDirectories"]}
+{"@id":"LdrpGetBaseNameFromFullName","symbol_ids":["LdrpGetBaseNameFromFullName"]}
 {"@id":"NtAlertResumeThread","symbol_ids":["NtAlertResumeThread","ZwAlertResumeThread"]}
 {"@id":"NtDeviceIoControlFile","symbol_ids":["NtDeviceIoControlFile","ZwDeviceIoControlFile"]}
 {"@id":"NtLoadEnclaveData","symbol_ids":["NtLoadEnclaveData","ZwLoadEnclaveData"]}
@@ -14,3 +15,4 @@
 {"@id":"RtlpOpenAndMapCustomCultureFile","symbol_ids":["RtlpOpenAndMapCustomCultureFile"]}
 {"@id":"RtlpWaitCouldDeadlock","symbol_ids":["RtlpWaitCouldDeadlock"]}
 {"@id":"TpSetPoolMaxThreadsSoftLimit","symbol_ids":["TpSetPoolMaxThreadsSoftLimit"]}
+{"@id":"WinSqmCommonDatapointSetDWORD","symbol_ids":["WinSqmCommonDatapointSetDWORD"]}

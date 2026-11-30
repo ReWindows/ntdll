@@ -6,8 +6,11 @@
 {"@id":"RtlGetThreadErrorMode","symbol_ids":["RtlGetThreadErrorMode"]}
 {"@id":"RtlIsPackageSid","symbol_ids":["RtlIsPackageSid"]}
 {"@id":"RtlLockHeapManagerForCloning","symbol_ids":["RtlLockHeapManagerForCloning"]}
+{"@id":"RtlReadMemoryStream","symbol_ids":["RtlReadMemoryStream","RtlReadOutOfProcessMemoryStream"]}
+{"@id":"RtlWow64ChangeThreadState","symbol_ids":["RtlWow64ChangeThreadState"]}
 {"@id":"RtlZeroHeap$fin$1","symbol_ids":["RtlZeroHeap$fin$1"]}
 {"@id":"RtlpCaptureContext","symbol_ids":["RtlpCaptureContext"]}
+{"@id":"RtlpClearEnvironmentHashTable","symbol_ids":["RtlpClearEnvironmentHashTable"]}
 {"@id":"RtlpFlushHeapsCallback","symbol_ids":["RtlpFlushHeapsCallback"]}
 {"@id":"RtlpFreeUserBlock","symbol_ids":["RtlpFreeUserBlock"]}
 {"@id":"RtlpGetActivationContextDataStorageMapAndRosterHeader","symbol_ids":["RtlpGetActivationContextDataStorageMapAndRosterHeader"]}

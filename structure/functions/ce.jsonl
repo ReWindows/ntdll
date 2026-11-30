@@ -1,13 +1,14 @@
+{"@id":"GetModuleFullPathNameUnicode","symbol_ids":["GetModuleFullPathNameUnicode"]}
 {"@id":"LdrpAcquireTlsIndex","symbol_ids":["LdrpAcquireTlsIndex"]}
 {"@id":"LdrpComputeLazyDllPath","symbol_ids":["LdrpComputeLazyDllPath"]}
-{"@id":"RtlDestroyEnvironment","symbol_ids":["RtlDestroyEnvironment","RtlDestroyProcessParameters"]}
+{"@id":"RtlDestroyEnvironment","symbol_ids":["RtlDestroyEnvironment"]}
 {"@id":"RtlFindLeastSignificantBit","symbol_ids":["RtlFindLeastSignificantBit"]}
 {"@id":"RtlInitStrongEnumerationHashTable","symbol_ids":["RtlInitStrongEnumerationHashTable"]}
 {"@id":"RtlIsPartialPlaceholder","symbol_ids":["RtlIsPartialPlaceholder"]}
 {"@id":"RtlMultiByteToUnicodeN","symbol_ids":["RtlMultiByteToUnicodeN"]}
 {"@id":"RtlRaiseCustomSystemEventTrigger","symbol_ids":["RtlRaiseCustomSystemEventTrigger"]}
 {"@id":"RtlSetHeapDebuggingInformation","symbol_ids":["RtlSetHeapDebuggingInformation"]}
-{"@id":"RtlULongAdd","symbol_ids":["RtlULongAdd"]}
+{"@id":"RtlpFlsDataCleanup","symbol_ids":["RtlpFlsDataCleanup"]}
 {"@id":"RtlpFreeHeap","symbol_ids":["RtlpFreeHeap"]}
 {"@id":"RtlpIsDosDeviceName_Ustr","symbol_ids":["RtlpIsDosDeviceName_Ustr"]}
 {"@id":"RtlpTpResumeImpersonation","symbol_ids":["RtlpTpResumeImpersonation"]}

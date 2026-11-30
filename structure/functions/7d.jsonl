@@ -2,6 +2,7 @@
 {"@id":"EtwpCheckForPrivatePreEnable","symbol_ids":["EtwpCheckForPrivatePreEnable"]}
 {"@id":"LdrpAppxGetRemediationRegistryKey","symbol_ids":["LdrpAppxGetRemediationRegistryKey"]}
 {"@id":"LdrpSectionTableFromVirtualAddress","symbol_ids":["LdrpSectionTableFromVirtualAddress"]}
+{"@id":"NpClose","symbol_ids":["NpClose"]}
 {"@id":"NtEnumerateDriverEntries","symbol_ids":["NtEnumerateDriverEntries","ZwEnumerateDriverEntries"]}
 {"@id":"NtdllGhostWndProc_W","symbol_ids":["NtdllGhostWndProc_W"]}
 {"@id":"RtlCreateUserProcessEx","symbol_ids":["RtlCreateUserProcessEx"]}
@@ -14,6 +15,7 @@
 {"@id":"RtlpIsNameInExpressionPrivate","symbol_ids":["RtlpIsNameInExpressionPrivate"]}
 {"@id":"RtlpLockAtomTable","symbol_ids":["RtlpLockAtomTable"]}
 {"@id":"RtlpLogHeapValidateEvent","symbol_ids":["RtlpLogHeapValidateEvent"]}
+{"@id":"RtlpMuiRegFreeStringPool","symbol_ids":["RtlpMuiRegFreeStringPool"]}
 {"@id":"RtlpSanitizeContext","symbol_ids":["RtlpSanitizeContext"]}
 {"@id":"RtlpTreeDoubleRotateNodes","symbol_ids":["RtlpTreeDoubleRotateNodes"]}
 {"@id":"TpReleaseWait","symbol_ids":["TpReleaseWait"]}

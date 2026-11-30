@@ -3,6 +3,7 @@
 {"@id":"NtAllocateUserPhysicalPagesEx","symbol_ids":["NtAllocateUserPhysicalPagesEx","ZwAllocateUserPhysicalPagesEx"]}
 {"@id":"NtYieldExecution","symbol_ids":["NtYieldExecution","ZwYieldExecution"]}
 {"@id":"NtdllMDIActivateDlgProc_A","symbol_ids":["NtdllMDIActivateDlgProc_A"]}
+{"@id":"RtlCommitMemoryStream","symbol_ids":["RtlCommitMemoryStream"]}
 {"@id":"RtlDebugQueryTagHeap","symbol_ids":["RtlDebugQueryTagHeap"]}
 {"@id":"RtlDecompressBufferXpressHuff","symbol_ids":["RtlDecompressBufferXpressHuff"]}
 {"@id":"RtlDeleteFunctionTable","symbol_ids":["RtlDeleteFunctionTable"]}
@@ -10,6 +11,7 @@
 {"@id":"RtlGetCurrentTransaction","symbol_ids":["RtlGetCurrentTransaction"]}
 {"@id":"RtlInsertElementGenericTableFull","symbol_ids":["RtlInsertElementGenericTableFull"]}
 {"@id":"RtlLookupAtomInAtomTable","symbol_ids":["RtlLookupAtomInAtomTable"]}
+{"@id":"RtlWow64EnableFsRedirection","symbol_ids":["RtlWow64EnableFsRedirection"]}
 {"@id":"RtlpAffinitizeSegmentInfoForBucket","symbol_ids":["RtlpAffinitizeSegmentInfoForBucket"]}
 {"@id":"RtlpCompareKnownAces","symbol_ids":["RtlpCompareKnownAces"]}
 {"@id":"RtlpGetModifiedProcessCookie","symbol_ids":["RtlpGetModifiedProcessCookie"]}

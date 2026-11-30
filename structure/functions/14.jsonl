@@ -7,6 +7,7 @@
 {"@id":"RtlDeleteElementGenericTableAvlEx","symbol_ids":["RtlDeleteElementGenericTableAvlEx"]}
 {"@id":"RtlDoesFileExists_UstrEx","symbol_ids":["RtlDoesFileExists_UstrEx"]}
 {"@id":"RtlEncodeSystemPointer","symbol_ids":["RtlEncodeSystemPointer"]}
+{"@id":"RtlOemStringToUnicodeSize","symbol_ids":["RtlOemStringToUnicodeSize","RtlxOemStringToUnicodeSize"]}
 {"@id":"RtlQueryInformationActiveActivationContext","symbol_ids":["RtlQueryInformationActiveActivationContext"]}
 {"@id":"RtlQueryProcessHeapInformation","symbol_ids":["RtlQueryProcessHeapInformation"]}
 {"@id":"RtlSetAttributesSecurityDescriptor","symbol_ids":["RtlSetAttributesSecurityDescriptor"]}
@@ -17,4 +18,5 @@
 {"@id":"RtlpWaitOnCriticalSection","symbol_ids":["RtlpWaitOnCriticalSection"]}
 {"@id":"TpCallbackSetEventOnCompletion","symbol_ids":["TpCallbackSetEventOnCompletion"]}
 {"@id":"TppEnqueueTimer","symbol_ids":["TppEnqueueTimer"]}
+{"@id":"WinSqmStartSessionForPartner","symbol_ids":["WinSqmStartSessionForPartner"]}
 {"@id":"x64tow","symbol_ids":["x64tow"]}

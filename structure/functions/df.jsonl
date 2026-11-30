@@ -3,6 +3,7 @@
 {"@id":"NtIsUILanguageComitted","symbol_ids":["NtIsUILanguageComitted","ZwIsUILanguageComitted"]}
 {"@id":"RtlCreateProcessReflection","symbol_ids":["RtlCreateProcessReflection"]}
 {"@id":"RtlFillNonVolatileMemory","symbol_ids":["RtlFillNonVolatileMemory"]}
+{"@id":"RtlGetImageFileMachines","symbol_ids":["RtlGetImageFileMachines"]}
 {"@id":"RtlQueueWorkItem$fin$0","symbol_ids":["RtlQueueWorkItem$fin$0"]}
 {"@id":"RtlStringCopyWorkerW","symbol_ids":["RtlStringCopyWorkerW"]}
 {"@id":"RtlUShortAdd","symbol_ids":["RtlUShortAdd"]}
@@ -10,3 +11,4 @@
 {"@id":"RtlpGetInstalledLanguageType","symbol_ids":["RtlpGetInstalledLanguageType"]}
 {"@id":"RtlpProcessIFEOKeyFilter","symbol_ids":["RtlpProcessIFEOKeyFilter"]}
 {"@id":"TppWorkpExecuteCallback","symbol_ids":["TppWorkpExecuteCallback"]}
+{"@id":"WinSqmCheckEscalationSetString","symbol_ids":["WinSqmCheckEscalationSetString"]}

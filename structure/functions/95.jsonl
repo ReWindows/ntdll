@@ -5,11 +5,11 @@
 {"@id":"NtCreateTokenEx","symbol_ids":["NtCreateTokenEx","ZwCreateTokenEx"]}
 {"@id":"NtRemoveProcessDebug","symbol_ids":["NtRemoveProcessDebug","ZwRemoveProcessDebug"]}
 {"@id":"RtlCreateAndSetSD","symbol_ids":["RtlCreateAndSetSD"]}
-{"@id":"RtlCreateUmsCompletionList$fin$0","symbol_ids":["RtlCreateUmsCompletionList$fin$0"]}
 {"@id":"RtlFlsFree","symbol_ids":["RtlFlsFree"]}
 {"@id":"RtlPopFrame","symbol_ids":["RtlPopFrame"]}
 {"@id":"RtlQueryPerformanceFrequency","symbol_ids":["RtlQueryPerformanceFrequency"]}
 {"@id":"RtlUserThreadStart","symbol_ids":["RtlUserThreadStart"]}
+{"@id":"RtlpFindEnvironmentHashEntry","symbol_ids":["RtlpFindEnvironmentHashEntry"]}
 {"@id":"RtlpHpSegReAlloc","symbol_ids":["RtlpHpSegReAlloc"]}
 {"@id":"RtlpLogHeapCreateEvent","symbol_ids":["RtlpLogHeapCreateEvent"]}
 {"@id":"RtlpMUIEnumerateFolder","symbol_ids":["RtlpMUIEnumerateFolder"]}

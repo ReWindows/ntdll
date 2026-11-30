@@ -1,4 +1,5 @@
 {"@id":"LdrpInitializePolicy","symbol_ids":["LdrpInitializePolicy"]}
+{"@id":"LdrpLoadDependentModuleA","symbol_ids":["LdrpLoadDependentModuleA"]}
 {"@id":"NtCreateProcessEx","symbol_ids":["NtCreateProcessEx","ZwCreateProcessEx"]}
 {"@id":"NtQueryQuotaInformationFile","symbol_ids":["NtQueryQuotaInformationFile","ZwQueryQuotaInformationFile"]}
 {"@id":"NtdllDialogWndProcWorker","symbol_ids":["NtdllDialogWndProcWorker"]}
@@ -6,7 +7,7 @@
 {"@id":"PsspSampleCounters","symbol_ids":["PsspSampleCounters"]}
 {"@id":"RtlCreateUserStack$filt$1","symbol_ids":["RtlCreateUserStack$filt$1"]}
 {"@id":"RtlDebugGetUserInfoHeap$filt$0","symbol_ids":["RtlDebugGetUserInfoHeap$filt$0"]}
-{"@id":"RtlDeleteUmsThreadContext","symbol_ids":["RtlDeleteUmsThreadContext"]}
+{"@id":"RtlDeleteUmsThreadContext","symbol_ids":["RtlDeleteUmsThreadContext","RtlExecuteUmsThread"]}
 {"@id":"RtlIsCapabilitySid","symbol_ids":["RtlIsCapabilitySid"]}
 {"@id":"RtlIsMultiSessionSku","symbol_ids":["RtlIsMultiSessionSku"]}
 {"@id":"RtlLockModuleSection","symbol_ids":["RtlLockModuleSection"]}

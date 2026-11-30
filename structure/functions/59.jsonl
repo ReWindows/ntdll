@@ -1,4 +1,3 @@
-{"@id":"?RtlpFlsDataCleanup@@YAXPEAU_RTLP_FLS_CONTEXT@@PEAU_RTLP_FLS_DATA@@K@Z","symbol_ids":["?RtlpFlsDataCleanup@@YAXPEAU_RTLP_FLS_CONTEXT@@PEAU_RTLP_FLS_DATA@@K@Z","RtlpFlsDataCleanup"]}
 {"@id":"LdrSetImplicitPathOptions","symbol_ids":["LdrSetImplicitPathOptions"]}
 {"@id":"LdrpCallTlsInitializers","symbol_ids":["LdrpCallTlsInitializers"]}
 {"@id":"LdrpLoadForwardedDll","symbol_ids":["LdrpLoadForwardedDll"]}
@@ -6,6 +5,7 @@
 {"@id":"NtAreMappedFilesTheSame","symbol_ids":["NtAreMappedFilesTheSame","ZwAreMappedFilesTheSame"]}
 {"@id":"NtCreateEnclave","symbol_ids":["NtCreateEnclave","ZwCreateEnclave"]}
 {"@id":"RtlRemoteCall","symbol_ids":["RtlRemoteCall"]}
+{"@id":"RtlRemovePointerMapping","symbol_ids":["RtlRemovePointerMapping"]}
 {"@id":"RtlSetThreadPreferredUILanguages","symbol_ids":["RtlSetThreadPreferredUILanguages"]}
 {"@id":"RtlTryAcquireSRWLockExclusive","symbol_ids":["RtlTryAcquireSRWLockExclusive"]}
 {"@id":"RtlpGetCustomCultureData","symbol_ids":["RtlpGetCustomCultureData"]}
@@ -13,6 +13,7 @@
 {"@id":"RtlpHpConvertFlagsToSegmentFlags","symbol_ids":["RtlpHpConvertFlagsToSegmentFlags"]}
 {"@id":"TpSetPoolMaxThreads","symbol_ids":["TpSetPoolMaxThreads"]}
 {"@id":"TppCancelTimer","symbol_ids":["TppCancelTimer"]}
+{"@id":"Xp10CompressBuffer","symbol_ids":["Xp10CompressBuffer"]}
 {"@id":"__iscsym","symbol_ids":["__iscsym"]}
 {"@id":"_memccpy","symbol_ids":["_memccpy"]}
 {"@id":"_vswprintf_l","symbol_ids":["_vswprintf_l"]}

@@ -1,6 +1,7 @@
 {"@id":"EtwpFinalizeRelogFileHeaderStats","symbol_ids":["EtwpFinalizeRelogFileHeaderStats"]}
 {"@id":"LdrQueryOptionalDelayLoadedAPI","symbol_ids":["LdrQueryOptionalDelayLoadedAPI"]}
 {"@id":"LdrResSearchResource","symbol_ids":["LdrResSearchResource"]}
+{"@id":"NtCreateProcessStateChange","symbol_ids":["NtCreateProcessStateChange","ZwCreateProcessStateChange"]}
 {"@id":"RtlDeleteTimer$fin$0","symbol_ids":["RtlDeleteTimer$fin$0"]}
 {"@id":"RtlUmsThreadYield","symbol_ids":["RtlUmsThreadYield"]}
 {"@id":"RtlUnregisterFeatureConfigurationChangeNotification","symbol_ids":["RtlUnregisterFeatureConfigurationChangeNotification"]}
@@ -10,3 +11,6 @@
 {"@id":"StringCbPrintfA","symbol_ids":["StringCbPrintfA"]}
 {"@id":"TppFastAlpcAdjustConcurrencyCount","symbol_ids":["TppFastAlpcAdjustConcurrencyCount"]}
 {"@id":"TppTerminateProcess","symbol_ids":["TppTerminateProcess"]}
+{"@id":"WinSqmEventWrite","symbol_ids":["WinSqmEventWrite"]}
+{"@id":"__cpu_features_init","symbol_ids":["__cpu_features_init"]}
+{"@id":"_vscwprintf_helper","symbol_ids":["_vscwprintf_helper"]}

@@ -1,6 +1,7 @@
+{"@id":"ImageTlsCallbackCaller","symbol_ids":["ImageTlsCallbackCaller"]}
 {"@id":"NtOpenKeyTransacted","symbol_ids":["NtOpenKeyTransacted","ZwOpenKeyTransacted"]}
 {"@id":"NtQueryDirectoryFileEx","symbol_ids":["NtQueryDirectoryFileEx","ZwQueryDirectoryFileEx"]}
-{"@id":"RtlAnsiStringToUnicodeSize","symbol_ids":["RtlAnsiStringToUnicodeSize","RtlOemStringToUnicodeSize","RtlxAnsiStringToUnicodeSize","RtlxOemStringToUnicodeSize"]}
+{"@id":"RtlAnsiStringToUnicodeSize","symbol_ids":["RtlAnsiStringToUnicodeSize","RtlxAnsiStringToUnicodeSize"]}
 {"@id":"RtlAppendPathElement","symbol_ids":["RtlAppendPathElement"]}
 {"@id":"RtlCustomCPToUnicodeN","symbol_ids":["RtlCustomCPToUnicodeN"]}
 {"@id":"RtlInitAnsiStringEx","symbol_ids":["RtlInitAnsiStringEx"]}

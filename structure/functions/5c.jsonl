@@ -10,7 +10,7 @@
 {"@id":"RtlIntegerToChar","symbol_ids":["RtlIntegerToChar"]}
 {"@id":"RtlInterlockedPushListSListEx","symbol_ids":["RtlInterlockedPushListSListEx"]}
 {"@id":"RtlWow64LogMessageInEventLogger","symbol_ids":["RtlWow64LogMessageInEventLogger"]}
-{"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid","symbol_ids":["RtlpCompareActivationContextGuidSectionEntryByGuid","RtlpCompareProtectedPolicyEntry","RtlpSearchProtectedPolicyEntry"]}
+{"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid","symbol_ids":["RtlpCompareActivationContextGuidSectionEntryByGuid","RtlpComparePropertyEntry","RtlpCompareProtectedPolicyEntry","RtlpSearchPropertyEntry","RtlpSearchProtectedPolicyEntry"]}
 {"@id":"RtlpHpHeapExtendContext","symbol_ids":["RtlpHpHeapExtendContext"]}
 {"@id":"RtlpMuiRegResizeLanguages","symbol_ids":["RtlpMuiRegResizeLanguages"]}
 {"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList","symbol_ids":["RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"]}

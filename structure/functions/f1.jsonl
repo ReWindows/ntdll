@@ -4,6 +4,7 @@
 {"@id":"LdrpFindLoadedDllByHandle","symbol_ids":["LdrpFindLoadedDllByHandle"]}
 {"@id":"LdrpGetFullPath","symbol_ids":["LdrpGetFullPath"]}
 {"@id":"LdrpLogDeprecatedDllEtwEvent","symbol_ids":["LdrpLogDeprecatedDllEtwEvent"]}
+{"@id":"MayBeLocaleName","symbol_ids":["MayBeLocaleName"]}
 {"@id":"NtAllocateVirtualMemoryEx","symbol_ids":["NtAllocateVirtualMemoryEx","ZwAllocateVirtualMemoryEx"]}
 {"@id":"NtQuerySemaphore","symbol_ids":["NtQuerySemaphore","ZwQuerySemaphore"]}
 {"@id":"RtlDebugZeroHeap$fin$1","symbol_ids":["RtlDebugZeroHeap$fin$1"]}
@@ -13,6 +14,7 @@
 {"@id":"RtlSetSaclSecurityDescriptor","symbol_ids":["RtlSetSaclSecurityDescriptor"]}
 {"@id":"RtlStdReleaseStackTrace","symbol_ids":["RtlStdReleaseStackTrace"]}
 {"@id":"RtlVirtualUnwind","symbol_ids":["RtlVirtualUnwind"]}
+{"@id":"RtlWow64EnableFsRedirectionEx","symbol_ids":["RtlWow64EnableFsRedirectionEx"]}
 {"@id":"RtlpDebugPageHeapCreate","symbol_ids":["RtlpDebugPageHeapCreate"]}
 {"@id":"RtlpFcSectionTypeToBufferType","symbol_ids":["RtlpFcSectionTypeToBufferType"]}
 {"@id":"RtlpHpGetUserInfo","symbol_ids":["RtlpHpGetUserInfo"]}
@@ -20,6 +22,7 @@
 {"@id":"RtlpHpStackTraceEventWriter","symbol_ids":["RtlpHpStackTraceEventWriter"]}
 {"@id":"RtlpNameprepAsciiWorker","symbol_ids":["RtlpNameprepAsciiWorker"]}
 {"@id":"TppStartThreadData","symbol_ids":["TppStartThreadData"]}
+{"@id":"WinSqmGetEscalationRuleStatus","symbol_ids":["WinSqmGetEscalationRuleStatus"]}
 {"@id":"_decomp","symbol_ids":["_decomp"]}
 {"@id":"_lfind","symbol_ids":["_lfind"]}
 {"@id":"adapt","symbol_ids":["adapt"]}

@@ -1,5 +1,5 @@
 {"@id":"LdrGetKnownDllSectionHandle","symbol_ids":["LdrGetKnownDllSectionHandle"]}
-{"@id":"LdrQueryModuleInfoLocalLoaderLock32","symbol_ids":["LdrQueryModuleInfoLocalLoaderLock32","LdrQueryModuleInfoLocalLoaderUnlock32","LdrStandardizeSystemPath","RtlDebugPrintTimes","RtlEndStrongEnumerationHashTable","RtlFinalReleaseOutOfProcessMemoryStream","RtlInitMemoryStream","RtlInitOutOfProcessMemoryStream","RtlpHpAppCompatDontChangePolicy","RtlpWaitForCriticalSection","TpDbgSetLogRoutine","WinSqmAddToAverageDWORD","WinSqmAddToStream","WinSqmAddToStreamEx","WinSqmEndSession","WinSqmIncrementDWORD","WinSqmSetDWORD","WinSqmSetDWORD64","WinSqmSetIfMaxDWORD","WinSqmSetIfMinDWORD","WinSqmSetString","__misaligned_access"]}
+{"@id":"LdrQueryModuleInfoLocalLoaderLock32","symbol_ids":["LdrQueryModuleInfoLocalLoaderLock32","LdrQueryModuleInfoLocalLoaderUnlock32","RtlDebugPrintTimes","RtlpHpAppCompatDontChangePolicy"]}
 {"@id":"NtContinueEx","symbol_ids":["NtContinueEx","ZwContinueEx"]}
 {"@id":"NtCreateEnlistment","symbol_ids":["NtCreateEnlistment","ZwCreateEnlistment"]}
 {"@id":"NtCreateThread","symbol_ids":["NtCreateThread","ZwCreateThread"]}

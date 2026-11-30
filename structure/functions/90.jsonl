@@ -5,6 +5,7 @@
 {"@id":"LdrpIssueEnclaveCall","symbol_ids":["LdrpIssueEnclaveCall"]}
 {"@id":"LdrpMapDllRetry","symbol_ids":["LdrpMapDllRetry"]}
 {"@id":"LdrpMultiSZCchLength","symbol_ids":["LdrpMultiSZCchLength"]}
+{"@id":"NtCreateThreadStateChange","symbol_ids":["NtCreateThreadStateChange","ZwCreateThreadStateChange"]}
 {"@id":"NtOpenJobObject","symbol_ids":["NtOpenJobObject","ZwOpenJobObject"]}
 {"@id":"NtQueryInformationJobObject","symbol_ids":["NtQueryInformationJobObject","ZwQueryInformationJobObject"]}
 {"@id":"NtQueryInformationPort","symbol_ids":["NtQueryInformationPort","ZwQueryInformationPort"]}

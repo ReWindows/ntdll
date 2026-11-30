@@ -8,6 +8,7 @@
 {"@id":"LdrpQuerySxSMUIFile","symbol_ids":["LdrpQuerySxSMUIFile"]}
 {"@id":"NtCreateCrossVmEvent","symbol_ids":["NtCreateCrossVmEvent","ZwCreateCrossVmEvent"]}
 {"@id":"NtSetDefaultHardErrorPort","symbol_ids":["NtSetDefaultHardErrorPort","ZwSetDefaultHardErrorPort"]}
+{"@id":"NtSubmitIoRing","symbol_ids":["NtSubmitIoRing","ZwSubmitIoRing"]}
 {"@id":"NtdllDefWindowProc_A","symbol_ids":["NtdllDefWindowProc_A"]}
 {"@id":"RtlCompressBufferXpressLzStandard","symbol_ids":["RtlCompressBufferXpressLzStandard"]}
 {"@id":"RtlCrc64","symbol_ids":["RtlCrc64"]}
@@ -28,4 +29,3 @@
 {"@id":"TpReleaseCleanupGroupMembers$fin$1","symbol_ids":["TpReleaseCleanupGroupMembers$fin$1"]}
 {"@id":"TppETWCallbackCancel","symbol_ids":["TppETWCallbackCancel"]}
 {"@id":"TppInitializeTimerQueue","symbol_ids":["TppInitializeTimerQueue"]}
-{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}

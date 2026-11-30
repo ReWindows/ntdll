@@ -3,6 +3,7 @@
 {"@id":"LdrInitializeThunk","symbol_ids":["LdrInitializeThunk"]}
 {"@id":"LdrpMapAndSnapDependency","symbol_ids":["LdrpMapAndSnapDependency"]}
 {"@id":"NormBuffer__GetCurrentOutputChar","symbol_ids":["NormBuffer__GetCurrentOutputChar"]}
+{"@id":"NpMapViewOfSection","symbol_ids":["NpMapViewOfSection"]}
 {"@id":"NtAdjustGroupsToken","symbol_ids":["NtAdjustGroupsToken","ZwAdjustGroupsToken"]}
 {"@id":"NtAllocateUserPhysicalPages","symbol_ids":["NtAllocateUserPhysicalPages","ZwAllocateUserPhysicalPages"]}
 {"@id":"NtQueryInformationTransaction","symbol_ids":["NtQueryInformationTransaction","ZwQueryInformationTransaction"]}
@@ -15,7 +16,6 @@
 {"@id":"RtlpFcQueryAllFeatureUsageSubscriptionNotificationsFromBufferSet","symbol_ids":["RtlpFcQueryAllFeatureUsageSubscriptionNotificationsFromBufferSet"]}
 {"@id":"RtlpHpParametersVerify","symbol_ids":["RtlpHpParametersVerify"]}
 {"@id":"RtlpHpVaMgrFree","symbol_ids":["RtlpHpVaMgrFree"]}
-{"@id":"RtlpReAllocateHeap$fin$5","symbol_ids":["RtlpReAllocateHeap$fin$5"]}
 {"@id":"RtlpTimeToTimeFields","symbol_ids":["RtlpTimeToTimeFields"]}
 {"@id":"WerpEscalationReadUlongFromKey","symbol_ids":["WerpEscalationReadUlongFromKey"]}
 {"@id":"x64toa_s","symbol_ids":["x64toa_s"]}

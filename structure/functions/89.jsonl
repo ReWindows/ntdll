@@ -6,7 +6,7 @@
 {"@id":"NtCreateEvent","symbol_ids":["NtCreateEvent","ZwCreateEvent"]}
 {"@id":"NtSystemDebugControl","symbol_ids":["NtSystemDebugControl","ZwSystemDebugControl"]}
 {"@id":"RtlAddAuditAccessObjectAce","symbol_ids":["RtlAddAuditAccessObjectAce"]}
-{"@id":"RtlCloneMemoryStream","symbol_ids":["RtlCloneMemoryStream","RtlCommitMemoryStream","RtlCopyMemoryStreamTo","RtlCopyOutOfProcessMemoryStreamTo","RtlLockMemoryStreamRegion","RtlQueryInterfaceMemoryStream","RtlReadMemoryStream","RtlReadOutOfProcessMemoryStream","RtlRevertMemoryStream","RtlSeekMemoryStream","RtlSetMemoryStreamSize","RtlStatMemoryStream","RtlUnlockMemoryStreamRegion","RtlWriteMemoryStream"]}
+{"@id":"RtlCloneMemoryStream","symbol_ids":["RtlCloneMemoryStream"]}
 {"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus","symbol_ids":["RtlDosLongPathNameToNtPathName_U_WithStatus"]}
 {"@id":"RtlRaiseNoncontinuableException","symbol_ids":["RtlRaiseNoncontinuableException"]}
 {"@id":"RtlpApplyLengthFunction","symbol_ids":["RtlpApplyLengthFunction"]}

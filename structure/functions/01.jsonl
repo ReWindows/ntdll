@@ -13,6 +13,7 @@
 {"@id":"RtlSetThreadIsCritical","symbol_ids":["RtlSetThreadIsCritical"]}
 {"@id":"RtlTryAcquireSRWLockShared","symbol_ids":["RtlTryAcquireSRWLockShared"]}
 {"@id":"RtlpAddHeapToProtectedList","symbol_ids":["RtlpAddHeapToProtectedList"]}
+{"@id":"RtlpFlsAlloc","symbol_ids":["RtlpFlsAlloc"]}
 {"@id":"RtlpGetChainHead","symbol_ids":["RtlpGetChainHead"]}
 {"@id":"RtlpHpTagContextGetTag","symbol_ids":["RtlpHpTagContextGetTag"]}
 {"@id":"RtlpHpVsSubsegmentCreate","symbol_ids":["RtlpHpVsSubsegmentCreate"]}

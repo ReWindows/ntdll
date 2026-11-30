@@ -1,6 +1,5 @@
 {"@id":"CsrFreeCaptureBuffer","symbol_ids":["CsrFreeCaptureBuffer"]}
 {"@id":"EtwpRemoveRegistrationFromTable","symbol_ids":["EtwpRemoveRegistrationFromTable"]}
-{"@id":"IsProgramFilesPath","symbol_ids":["IsProgramFilesPath"]}
 {"@id":"LdrpCheckRedirection","symbol_ids":["LdrpCheckRedirection"]}
 {"@id":"LdrpInsertModuleToIndexLockHeld","symbol_ids":["LdrpInsertModuleToIndexLockHeld"]}
 {"@id":"LdrpRecordUnloadEvent","symbol_ids":["LdrpRecordUnloadEvent"]}
@@ -15,6 +14,7 @@
 {"@id":"RtlFindSetBitsAndClear","symbol_ids":["RtlFindSetBitsAndClear"]}
 {"@id":"RtlReAllocateHeap","symbol_ids":["RtlReAllocateHeap"]}
 {"@id":"RtlSetThreadErrorMode","symbol_ids":["RtlSetThreadErrorMode"]}
+{"@id":"RtlStatMemoryStream","symbol_ids":["RtlStatMemoryStream"]}
 {"@id":"RtlpHpVaMgrCtxStart","symbol_ids":["RtlpHpVaMgrCtxStart"]}
 {"@id":"RtlpInheritAcl2","symbol_ids":["RtlpInheritAcl2"]}
 {"@id":"RtlpMuiRegFreeLanguageList","symbol_ids":["RtlpMuiRegFreeLanguageList"]}
