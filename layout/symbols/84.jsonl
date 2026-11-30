@@ -1,7 +1,7 @@
 {"/rva":1575812,"/size":0,"/vaddr":6444026756,"@id":"??_C@_05PBFMPBMC@ffff?3@"}
 {"/rva":1559520,"/size":0,"/vaddr":6444010464,"@id":"??_C@_0BP@BNDLCAHI@VirtualProtect?5Failed?50x?$CFp?5?$CFx?6@"}
 {"/rva":1559984,"/size":0,"/vaddr":6444010928,"@id":"??_C@_0CI@GIEGGAKA@AVRF?3?5provider?5?$CFws?5is?5not?5a?5DLL@"}
-{"/rva":1685016,"/size":0,"/vaddr":6444135960,"@id":"??_C@_1BI@JCJLLHAP@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAI?$AAP?$AAT@"}
+{"/rva":1684992,"/size":0,"/vaddr":6444135936,"@id":"??_C@_1BI@JCJLLHAP@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAI?$AAP?$AAT@"}
 {"/rva":1530672,"/size":0,"/vaddr":6443981616,"@id":"Feature_Servicing_VBSEnclavesForArgon__private_requiresFeatures"}
 {"/rva":1650180,"/size":0,"/vaddr":6444101124,"@id":"Feature_Standalone_25_03_NonSec_logged_traits"}
 {"/rva":1917120,"/size":0,"/vaddr":6444368064,"@id":"LdrpLoaderLockAcquisitionCount"}
@@ -17,9 +17,9 @@
 {"/rva":185368,"/size":196,"/vaddr":6442636312,"@id":"RtlpHpLfhContextLockUnlock"}
 {"/rva":1187024,"/size":328,"/vaddr":6443637968,"@id":"RtlpHpVaMgrRangeCommit"}
 {"/rva":1920688,"/size":0,"/vaddr":6444371632,"@id":"RtlpLeakList"}
-{"/rva":1898664,"/size":0,"/vaddr":6444349608,"@id":"RtlpLockedSectionListLock"}
+{"/rva":1898656,"/size":0,"/vaddr":6444349600,"@id":"RtlpLockedSectionListLock"}
 {"/rva":174568,"/size":184,"/vaddr":6442625512,"@id":"RtlpLogHeapExtendEvent"}
-{"/rva":1898672,"/size":0,"/vaddr":6444349616,"@id":"RtlpProtectedPoliciesSRWLock"}
+{"/rva":1898664,"/size":0,"/vaddr":6444349608,"@id":"RtlpProtectedPoliciesSRWLock"}
 {"/rva":238480,"/size":688,"/vaddr":6442689424,"@id":"RtlpWaitOnAddress"}
 {"/rva":1430360,"/size":256,"/vaddr":6443881304,"@id":"SbpLookup"}
 {"/rva":1452560,"/size":32,"/vaddr":6443903504,"@id":"ZwAccessCheckByType"}

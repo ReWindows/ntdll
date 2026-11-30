@@ -7,8 +7,8 @@
 {"/rva":1567008,"/size":0,"/vaddr":6444017952,"@id":"??_C@_15EFLNJKHH@?$AA?$CF?$AAu@"}
 {"/rva":1573640,"/size":0,"/vaddr":6444024584,"@id":"??_C@_1BC@OACMOHID@?$AA?2?$AAW?$AAi?$AAn?$AAS?$AAx?$AAS?$AA?2@"}
 {"/rva":1549392,"/size":0,"/vaddr":6444000336,"@id":"??_C@_1IG@DIKBIGCF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":1669664,"/size":0,"/vaddr":6444120608,"@id":"??_C@_1IO@MNHMIIKM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":1685824,"/size":0,"/vaddr":6444136768,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":1669632,"/size":0,"/vaddr":6444120576,"@id":"??_C@_1IO@MNHMIIKM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1685760,"/size":0,"/vaddr":6444136704,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":1427776,"/size":456,"/vaddr":6443878720,"@id":"EtwTraceEventInstance"}
 {"/rva":1925000,"/size":0,"/vaddr":6444375944,"@id":"Feature_KVS_BugFixes_54616183__private_featureState"}
 {"/procedure_size":29,"/rva":1490003,"/size":29,"/vaddr":6443940947,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
@@ -30,10 +30,10 @@
 {"/rva":193648,"/size":80,"/vaddr":6442644592,"@id":"RtlpHpMetadataHeapCreate"}
 {"/rva":1166052,"/size":360,"/vaddr":6443616996,"@id":"RtlpHpSegMgrCommitInitiate"}
 {"/rva":704940,"/size":200,"/vaddr":6443155884,"@id":"RtlpTpETWCallbackEnqueue"}
-{"/rva":1913680,"/size":0,"/vaddr":6444364624,"@id":"RtlpTpIoRegistered"}
+{"/rva":1913648,"/size":0,"/vaddr":6444364592,"@id":"RtlpTpIoRegistered"}
 {"/rva":916480,"/size":0,"/vaddr":6443367424,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1576176,"/size":0,"/vaddr":6444027120,"@id":"SHA256Magic"}
-{"/rva":1913916,"/size":0,"/vaddr":6444364860,"@id":"SpecialMachineFramesInitialized"}
+{"/rva":1913900,"/size":0,"/vaddr":6444364844,"@id":"SpecialMachineFramesInitialized"}
 {"/rva":1455536,"/size":32,"/vaddr":6443906480,"@id":"ZwCreateProcess"}
 {"/rva":1457552,"/size":32,"/vaddr":6443908496,"@id":"ZwGetMUIRegistryInfo"}
 {"/rva":1449440,"/size":32,"/vaddr":6443900384,"@id":"ZwWorkerFactoryWorkerReady"}

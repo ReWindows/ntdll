@@ -1,6 +1,6 @@
 {"/rva":1689984,"/size":0,"/vaddr":6444140928,"@id":"??_C@_0BB@DBFDAGDJ@LdrCreateEnclave@"}
 {"/rva":1556832,"/size":0,"/vaddr":6444007776,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine@"}
-{"/rva":1667264,"/size":0,"/vaddr":6444118208,"@id":"??_C@_1CE@GJJBJPEE@?$AAF?$AAe?$AAa?$AAt?$AAu?$AAr?$AAe?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAm?$AAe@"}
+{"/rva":1667480,"/size":0,"/vaddr":6444118424,"@id":"??_C@_1CE@GJJBJPEE@?$AAF?$AAe?$AAa?$AAt?$AAu?$AAr?$AAe?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAm?$AAe@"}
 {"/procedure_size":18,"/rva":1153368,"/size":18,"/vaddr":6443604312,"@id":"LZ4HC_rotatePattern"}
 {"/rva":261472,"/size":112,"/vaddr":6442712416,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":781580,"/size":244,"/vaddr":6443232524,"@id":"LdrpCreatePendingEnclaveModule"}
@@ -26,7 +26,7 @@
 {"/rva":1337520,"/size":300,"/vaddr":6443788464,"@id":"RtlpSetHeapDebuggingInformation"}
 {"/rva":1503808,"/size":64,"/vaddr":6443954752,"@id":"ScpCfgHandleInvalidCallTarget_Nop"}
 {"/rva":1913552,"/size":0,"/vaddr":6444364496,"@id":"TppMaximumGroups"}
-{"/rva":1913624,"/size":0,"/vaddr":6444364568,"@id":"TppPoolpGlobalPoolLock"}
+{"/rva":1913600,"/size":0,"/vaddr":6444364544,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1629112,"/size":0,"/vaddr":6444080056,"@id":"__real@3fc99999999643a3"}
 {"/rva":1251760,"/size":0,"/vaddr":6443702704,"@id":"_itow_s"}
 {"/rva":1255824,"/size":96,"/vaddr":6443706768,"@id":"sscanf_s"}
