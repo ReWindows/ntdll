@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":847928,"/size":200,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405780,"/size":84,"@id":"LdrpCreateLoaderEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854320,"/size":148,"@id":"LdrpFindDelayloadedMethodInDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663232,"/size":32,"@id":"NtFilterTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663968,"/size":32,"@id":"NtImpersonateAnonymousToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663248,"/size":32,"@id":"NtFilterTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663984,"/size":32,"@id":"NtImpersonateAnonymousToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508464,"/size":536,"@id":"RtlAcquirePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286512,"/size":144,"@id":"RtlSidDominatesForTrust"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1136880,"/size":1732,"@id":"RtlStackDbStackAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1136780,"/size":1732,"@id":"RtlStackDbStackAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569024,"/size":444,"@id":"RtlpGetNtProductTypeFromRegistry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1024404,"/size":331,"@id":"RtlpHeapTrkDumpStacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532672,"/size":32,"@id":"RtlpHpSegVsAllocate"}

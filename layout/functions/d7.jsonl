@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":394740,"/size":172,"@id":"LdrProtectMrdataHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852032,"/size":52,"@id":"LdrQueryNextListEntry32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176180,"/size":112,"@id":"LdrpAcquireLoaderLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660480,"/size":32,"@id":"NtAlpcRevokeSecurityContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655312,"/size":16,"@id":"NtdllDefWindowProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655520,"/size":16,"@id":"NtdllEditWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660496,"/size":32,"@id":"NtAlpcRevokeSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655328,"/size":16,"@id":"NtdllDefWindowProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655536,"/size":16,"@id":"NtdllEditWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563152,"/size":224,"@id":"PssNtWalkSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":967120,"/size":96,"@id":"RtlAppendStringToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1083124,"/size":30,"@id":"RtlDebugReAllocateHeap$filt$0"}

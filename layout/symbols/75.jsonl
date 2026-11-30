@@ -3,7 +3,7 @@
 {"/rva":1191152,"/size":0,"/vaddr":6443642096,"@id":"??_C@_1DM@PBJCPGDO@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAR?$AAt?$AAl?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AA?$AA@"}
 {"/rva":316300,"/size":980,"/vaddr":6442767244,"@id":"EvtIntReportEventWorker"}
 {"/rva":169188,"/size":288,"/vaddr":6442620132,"@id":"LdrpPrepareModuleForExecution"}
-{"/rva":667104,"/size":0,"/vaddr":6443118048,"@id":"NtQuerySystemEnvironmentValue"}
+{"/rva":667120,"/size":0,"/vaddr":6443118064,"@id":"NtQuerySystemEnvironmentValue"}
 {"/rva":416816,"/size":720,"/vaddr":6442867760,"@id":"RtlCSparseBitmapBitsClear"}
 {"/rva":347264,"/size":32,"/vaddr":6442798208,"@id":"RtlCreateEnvironment"}
 {"/rva":1150400,"/size":0,"/vaddr":6443601344,"@id":"RtlDecompressBufferProcs"}
@@ -14,7 +14,7 @@
 {"/rva":1040180,"/size":220,"/vaddr":6443491124,"@id":"RtlpStdExtendUpperWatermark"}
 {"/rva":1147504,"/size":0,"/vaddr":6443598448,"@id":"TppSimplepCleanupGroupMemberVFuncs"}
 {"/rva":541936,"/size":0,"/vaddr":6442992880,"@id":"WinSqmSetDWORD64"}
-{"/rva":657744,"/size":32,"/vaddr":6443108688,"@id":"ZwOpenFile"}
+{"/rva":657760,"/size":32,"/vaddr":6443108704,"@id":"ZwOpenFile"}
 {"/rva":1174832,"/size":0,"/vaddr":6443625776,"@id":"__real@3dd0b4611a600000"}
 {"/rva":1170720,"/size":0,"/vaddr":6443621664,"@id":"__real@3ff921fb54442d18"}
 {"/rva":604096,"/size":32,"/vaddr":6443055040,"@id":"iswascii"}

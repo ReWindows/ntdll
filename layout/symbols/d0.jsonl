@@ -9,8 +9,8 @@
 {"/rva":541952,"/size":0,"/vaddr":6442992896,"@id":"LdrProcessInitializationComplete"}
 {"/rva":155560,"/size":432,"/vaddr":6442606504,"@id":"LdrpPreprocessDllName"}
 {"/rva":1031768,"/size":148,"/vaddr":6443482712,"@id":"NormBuffer__AppendAndSortDecomposed"}
-{"/rva":657936,"/size":0,"/vaddr":6443108880,"@id":"NtFsControlFile"}
-{"/rva":669408,"/size":0,"/vaddr":6443120352,"@id":"NtSetSecurityObject"}
+{"/rva":657952,"/size":0,"/vaddr":6443108896,"@id":"NtFsControlFile"}
+{"/rva":669424,"/size":0,"/vaddr":6443120368,"@id":"NtSetSecurityObject"}
 {"/rva":206064,"/size":360,"/vaddr":6442657008,"@id":"RtlCreateActivationContext"}
 {"/rva":556192,"/size":16,"/vaddr":6443007136,"@id":"RtlGetLongestNtPathLength"}
 {"/rva":499984,"/size":528,"/vaddr":6442950928,"@id":"RtlGetSystemPreferredUILanguages"}
@@ -22,8 +22,8 @@
 {"/rva":936296,"/size":512,"/vaddr":6443387240,"@id":"RtlpIsEmptyImageFileOptionsKey"}
 {"/rva":1466544,"/size":0,"/vaddr":6443917488,"@id":"RtlpLowFragHeapGlobalFlags"}
 {"/rva":206768,"/size":96,"/vaddr":6442657712,"@id":"TppJobpValidateJob"}
-{"/rva":663872,"/size":32,"/vaddr":6443114816,"@id":"ZwGetNlsSectionPtr"}
-{"/rva":664896,"/size":32,"/vaddr":6443115840,"@id":"ZwNotifyChangeKey"}
-{"/rva":665216,"/size":32,"/vaddr":6443116160,"@id":"ZwOpenKeyedEvent"}
-{"/rva":667104,"/size":32,"/vaddr":6443118048,"@id":"ZwQuerySystemEnvironmentValue"}
+{"/rva":663888,"/size":32,"/vaddr":6443114832,"@id":"ZwGetNlsSectionPtr"}
+{"/rva":664912,"/size":32,"/vaddr":6443115856,"@id":"ZwNotifyChangeKey"}
+{"/rva":665232,"/size":32,"/vaddr":6443116176,"@id":"ZwOpenKeyedEvent"}
+{"/rva":667120,"/size":32,"/vaddr":6443118064,"@id":"ZwQuerySystemEnvironmentValue"}
 {"/rva":591888,"/size":48,"/vaddr":6443042832,"@id":"atoi"}

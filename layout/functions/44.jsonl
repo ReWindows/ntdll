@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":651852,"/size":120,"@id":"EvaluateFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651852,"/size":124,"@id":"EvaluateFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":848352,"/size":220,"@id":"LdrpCreateSoftwareEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693204,"/size":136,"@id":"LdrpProtectedCopyMemory$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586976,"/size":132,"@id":"LdrpSetModuleSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661888,"/size":32,"@id":"NtCreateProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668032,"/size":32,"@id":"NtRevertContainerImpersonation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661904,"/size":32,"@id":"NtCreateProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668048,"/size":32,"@id":"NtRevertContainerImpersonation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888368,"/size":16,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484736,"/size":56,"@id":"RtlFreeThreadActivationContextStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384352,"/size":108,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}

@@ -4,10 +4,10 @@
 {"/rva":1241328,"/size":0,"/vaddr":6443692272,"@id":"??_C@_0CA@JMNPIJOP@AVRF?3?5chain?3?5thunk?3?5?$CFs?5?$DN?$DN?5?$CFs?5?$DP?6?$AA@"}
 {"/rva":1163600,"/size":0,"/vaddr":6443614544,"@id":"??_C@_1GM@KMBKPNGP@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4?$AAm?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?4?$AAc?$AAo?$AAm?$AA?1?$AAS?$AAM?$AAI@"}
 {"/rva":550620,"/size":132,"/vaddr":6443001564,"@id":"EtwpIsPrivateLoggerOn"}
-{"/rva":661728,"/size":0,"/vaddr":6443112672,"@id":"NtCreatePagingFile"}
-{"/rva":663392,"/size":0,"/vaddr":6443114336,"@id":"NtFlushProcessWriteBuffers"}
-{"/rva":658736,"/size":0,"/vaddr":6443109680,"@id":"NtResumeThread"}
-{"/rva":668672,"/size":0,"/vaddr":6443119616,"@id":"NtSetDriverEntryOrder"}
+{"/rva":661744,"/size":0,"/vaddr":6443112688,"@id":"NtCreatePagingFile"}
+{"/rva":663408,"/size":0,"/vaddr":6443114352,"@id":"NtFlushProcessWriteBuffers"}
+{"/rva":658752,"/size":0,"/vaddr":6443109696,"@id":"NtResumeThread"}
+{"/rva":668688,"/size":0,"/vaddr":6443119632,"@id":"NtSetDriverEntryOrder"}
 {"/rva":971936,"/size":16,"/vaddr":6443422880,"@id":"RtlBarrierForDelete"}
 {"/procedure_size":39,"/rva":1084409,"/size":39,"/vaddr":6443535353,"@id":"RtlDebugSizeHeap$fin$1"}
 {"/rva":1015552,"/size":320,"/vaddr":6443466496,"@id":"RtlEthernetStringToAddressA"}
@@ -16,7 +16,7 @@
 {"/rva":508176,"/size":288,"/vaddr":6442959120,"@id":"RtlSidHashLookup"}
 {"/rva":1468448,"/size":0,"/vaddr":6443919392,"@id":"RtlpGlobalTagHeap"}
 {"/rva":1069448,"/size":124,"/vaddr":6443520392,"@id":"RtlpHpStackTraceRemoveStack"}
-{"/rva":1451932,"/size":0,"/vaddr":6443902876,"@id":"RtlpMaxNumberOfProtectedHeaps"}
+{"/rva":1451928,"/size":0,"/vaddr":6443902872,"@id":"RtlpMaxNumberOfProtectedHeaps"}
 {"/rva":313380,"/size":156,"/vaddr":6442764324,"@id":"RtlpMuiRegGetLanguageSpec"}
-{"/rva":657712,"/size":32,"/vaddr":6443108656,"@id":"ZwEnumerateKey"}
+{"/rva":657728,"/size":32,"/vaddr":6443108672,"@id":"ZwEnumerateKey"}
 {"/procedure_size":541,"/rva":610688,"/size":541,"/vaddr":6443061632,"@id":"strtoxlX"}

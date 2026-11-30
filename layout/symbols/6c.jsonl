@@ -5,8 +5,8 @@
 {"/rva":903656,"/size":192,"/vaddr":6443354600,"@id":"AVrfpVerifierStopInitialize"}
 {"/rva":140016,"/size":260,"/vaddr":6442590960,"@id":"LdrpFindDllActivationContext"}
 {"/rva":239316,"/size":284,"/vaddr":6442690260,"@id":"LdrpVerifyAlternateResourceModuleEx"}
-{"/rva":662848,"/size":0,"/vaddr":6443113792,"@id":"NtDeleteWnfStateName"}
-{"/rva":663936,"/size":0,"/vaddr":6443114880,"@id":"NtGetWriteWatch"}
+{"/rva":662864,"/size":0,"/vaddr":6443113808,"@id":"NtDeleteWnfStateName"}
+{"/rva":663952,"/size":0,"/vaddr":6443114896,"@id":"NtGetWriteWatch"}
 {"/rva":535888,"/size":68,"/vaddr":6442986832,"@id":"RtlAbortRXact"}
 {"/rva":1083664,"/size":328,"/vaddr":6443534608,"@id":"RtlDebugSetUserValueHeap"}
 {"/rva":480320,"/size":976,"/vaddr":6442931264,"@id":"RtlDecompressBufferXpressLz"}
@@ -17,8 +17,8 @@
 {"/rva":247400,"/size":160,"/vaddr":6442698344,"@id":"RtlpMuiRegGetOrAddString"}
 {"/rva":1463072,"/size":0,"/vaddr":6443914016,"@id":"TlsBitMap"}
 {"/procedure_size":56,"/rva":693702,"/size":56,"/vaddr":6443144646,"@id":"TppAlpcpFree$fin$0"}
-{"/rva":667328,"/size":32,"/vaddr":6443118272,"@id":"ZwRaiseException"}
-{"/rva":669792,"/size":32,"/vaddr":6443120736,"@id":"ZwSetWnfProcessNotificationEvent"}
+{"/rva":667344,"/size":32,"/vaddr":6443118288,"@id":"ZwRaiseException"}
+{"/rva":669808,"/size":32,"/vaddr":6443120752,"@id":"ZwSetWnfProcessNotificationEvent"}
 {"/procedure_size":186,"/rva":621924,"/size":186,"/vaddr":6443072868,"@id":"_exception_enabled"}
 {"/rva":592448,"/size":48,"/vaddr":6443043392,"@id":"_ltow"}
 {"/rva":630188,"/size":28,"/vaddr":6443081132,"@id":"wctomb_s"}

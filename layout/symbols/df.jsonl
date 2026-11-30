@@ -7,7 +7,7 @@
 {"/rva":526924,"/size":84,"/vaddr":6442977868,"@id":"LdrpDestroyNode"}
 {"/rva":882592,"/size":208,"/vaddr":6443333536,"@id":"LdrpUnlockTlsDelayedReclaimTable"}
 {"/rva":1217296,"/size":0,"/vaddr":6443668240,"@id":"Magic86400000"}
-{"/rva":664192,"/size":0,"/vaddr":6443115136,"@id":"NtIsUILanguageComitted"}
+{"/rva":664208,"/size":0,"/vaddr":6443115152,"@id":"NtIsUILanguageComitted"}
 {"/rva":883760,"/size":1440,"/vaddr":6443334704,"@id":"RtlCreateProcessReflection"}
 {"/procedure_size":144,"/rva":690453,"/size":144,"/vaddr":6443141397,"@id":"RtlQueueWorkItem$fin$0"}
 {"/procedure_size":115,"/rva":7396,"/size":115,"/vaddr":6442458340,"@id":"RtlStringCopyWorkerW"}
@@ -18,5 +18,5 @@
 {"/rva":1150112,"/size":0,"/vaddr":6443601056,"@id":"RtlpRegistryPaths"}
 {"/rva":442048,"/size":448,"/vaddr":6442892992,"@id":"TppWorkpExecuteCallback"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"WinSqmCheckEscalationSetString"}
-{"/rva":670304,"/size":32,"/vaddr":6443121248,"@id":"ZwTraceControl"}
+{"/rva":670320,"/size":32,"/vaddr":6443121264,"@id":"ZwTraceControl"}
 {"/rva":1178304,"/size":0,"/vaddr":6443629248,"@id":"__lookuptable"}

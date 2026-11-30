@@ -5,9 +5,9 @@
 {"/rva":537608,"/size":360,"/vaddr":6442988552,"@id":"LdrpInitializePolicy"}
 {"/rva":1146992,"/size":0,"/vaddr":6443597936,"@id":"LdrpKernelbaseDllName"}
 {"/rva":1462880,"/size":0,"/vaddr":6443913824,"@id":"LdrpStatistics"}
-{"/rva":658576,"/size":0,"/vaddr":6443109520,"@id":"NtCreateProcessEx"}
-{"/rva":666912,"/size":0,"/vaddr":6443117856,"@id":"NtQueryQuotaInformationFile"}
-{"/rva":655984,"/size":16,"/vaddr":6443106928,"@id":"NtdllDialogWndProcWorker"}
+{"/rva":658592,"/size":0,"/vaddr":6443109536,"@id":"NtCreateProcessEx"}
+{"/rva":666928,"/size":0,"/vaddr":6443117872,"@id":"NtQueryQuotaInformationFile"}
+{"/rva":656000,"/size":16,"/vaddr":6443106944,"@id":"NtdllDialogWndProcWorker"}
 {"/procedure_size":95,"/rva":1127440,"/size":95,"/vaddr":6443578384,"@id":"PsspDumpObject_Section"}
 {"/procedure_size":96,"/rva":1122796,"/size":96,"/vaddr":6443573740,"@id":"PsspSampleCounters"}
 {"/procedure_size":18,"/rva":692619,"/size":18,"/vaddr":6443143563,"@id":"RtlCreateUserStack$filt$1"}
@@ -33,4 +33,4 @@
 {"/rva":1440432,"/size":0,"/vaddr":6443891376,"@id":"ShowSnaps"}
 {"/procedure_size":37,"/rva":688573,"/size":37,"/vaddr":6443139517,"@id":"TppIopExecuteCallback$fin$0"}
 {"/rva":1467688,"/size":0,"/vaddr":6443918632,"@id":"TppPoolpGlobalPoolMaxThreads"}
-{"/rva":658064,"/size":32,"/vaddr":6443109008,"@id":"ZwQueryAttributesFile"}
+{"/rva":658080,"/size":32,"/vaddr":6443109024,"@id":"ZwQueryAttributesFile"}

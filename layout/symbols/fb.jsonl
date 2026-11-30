@@ -6,8 +6,8 @@
 {"/rva":651148,"/size":292,"/vaddr":6443102092,"@id":"LdrpCompareResourceNamesWithValidation"}
 {"/rva":294016,"/size":112,"/vaddr":6442744960,"@id":"LdrpPinModule"}
 {"/rva":220264,"/size":300,"/vaddr":6442671208,"@id":"LdrpWriteBackProtectedDelayLoad"}
-{"/rva":660832,"/size":0,"/vaddr":6443111776,"@id":"NtCommitComplete"}
-{"/rva":655408,"/size":16,"/vaddr":6443106352,"@id":"NtdllButtonWndProc_W"}
+{"/rva":660848,"/size":0,"/vaddr":6443111792,"@id":"NtCommitComplete"}
+{"/rva":655424,"/size":16,"/vaddr":6443106368,"@id":"NtdllButtonWndProc_W"}
 {"/rva":1458848,"/size":0,"/vaddr":6443909792,"@id":"OemDefaultChar"}
 {"/rva":1019552,"/size":64,"/vaddr":6443470496,"@id":"RtlGetConsoleSessionForegroundProcessId"}
 {"/rva":6336,"/size":220,"/vaddr":6442457280,"@id":"RtlLargeIntegerToChar"}
@@ -18,8 +18,8 @@
 {"/rva":533840,"/size":260,"/vaddr":6442984784,"@id":"RtlpModuleEnumeratorCallback"}
 {"/rva":531992,"/size":40,"/vaddr":6442982936,"@id":"RtlpValidateSidBuffer"}
 {"/rva":197928,"/size":252,"/vaddr":6442648872,"@id":"TppCallbackMayRunLongProlog"}
-{"/rva":660800,"/size":32,"/vaddr":6443111744,"@id":"ZwCancelWaitCompletionPacket"}
-{"/rva":665440,"/size":32,"/vaddr":6443116384,"@id":"ZwOpenResourceManager"}
+{"/rva":660816,"/size":32,"/vaddr":6443111760,"@id":"ZwCancelWaitCompletionPacket"}
+{"/rva":665456,"/size":32,"/vaddr":6443116400,"@id":"ZwOpenResourceManager"}
 {"/rva":1170656,"/size":0,"/vaddr":6443621600,"@id":"__real@3fdca6be4c993b3c"}
 {"/procedure_size":44,"/rva":694848,"/size":44,"/vaddr":6443145792,"@id":"_ctrlfp$filt$0"}
 {"/rva":604080,"/size":16,"/vaddr":6443055024,"@id":"iswalpha"}

@@ -5,8 +5,8 @@
 {"/rva":1231992,"/size":0,"/vaddr":6443682936,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
 {"/rva":1467716,"/size":0,"/vaddr":6443918660,"@id":"LdrpCODScenarioTriggered"}
 {"/rva":859672,"/size":260,"/vaddr":6443310616,"@id":"LdrpLogVsmEnclaveLdrCreateEnclaveTelemetry"}
-{"/rva":667904,"/size":0,"/vaddr":6443118848,"@id":"NtResetEvent"}
-{"/rva":659040,"/size":0,"/vaddr":6443109984,"@id":"NtSetInformationObject"}
+{"/rva":667920,"/size":0,"/vaddr":6443118864,"@id":"NtResetEvent"}
+{"/rva":659056,"/size":0,"/vaddr":6443110000,"@id":"NtSetInformationObject"}
 {"/rva":143696,"/size":64,"/vaddr":6442594640,"@id":"RtlCreateUnicodeStringFromAsciiz"}
 {"/rva":193904,"/size":336,"/vaddr":6442644848,"@id":"RtlDeleteTimer"}
 {"/rva":215392,"/size":48,"/vaddr":6442666336,"@id":"RtlDosPathNameToNtPathName_U"}
@@ -14,8 +14,8 @@
 {"/rva":1255504,"/size":0,"/vaddr":6443706448,"@id":"RtlpBootStatusFields"}
 {"/rva":1467360,"/size":0,"/vaddr":6443918304,"@id":"RtlpCapChkTelemetryRunOnceCtx"}
 {"/rva":489848,"/size":368,"/vaddr":6442940792,"@id":"RtlpCreateHashTable"}
-{"/rva":671200,"/size":64,"/vaddr":6443122144,"@id":"RtlpInterlockedPushEntrySList"}
+{"/rva":671216,"/size":64,"/vaddr":6443122160,"@id":"RtlpInterlockedPushEntrySList"}
 {"/rva":893840,"/size":120,"/vaddr":6443344784,"@id":"RtlpSetProcessDebugInformationRemote"}
 {"/rva":207104,"/size":104,"/vaddr":6442658048,"@id":"TpReleaseJobNotification"}
-{"/rva":659968,"/size":32,"/vaddr":6443110912,"@id":"ZwAlpcCreatePort"}
+{"/rva":659984,"/size":32,"/vaddr":6443110928,"@id":"ZwAlpcCreatePort"}
 {"/rva":614480,"/size":124,"/vaddr":6443065424,"@id":"wcstombs"}

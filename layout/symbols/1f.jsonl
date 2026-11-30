@@ -9,13 +9,13 @@
 {"/rva":1181456,"/size":0,"/vaddr":6443632400,"@id":"??_C@_0FF@BNJIFIDH@Found?5circular?5dependent?5DLL?3?5?$CC?$CF@"}
 {"/rva":1284720,"/size":0,"/vaddr":6443735664,"@id":"??_C@_0M@BBFBOFBP@RtlFreeHeap?$AA@"}
 {"/rva":1167768,"/size":0,"/vaddr":6443618712,"@id":"??_C@_1BA@NOKOJJED@?$AAA?$AAp?$AAi?$AAP?$AAo?$AAr?$AAt?$AA?$AA@"}
-{"/rva":671026,"/size":0,"/vaddr":6443121970,"@id":"DbgBreakPointWithStatusEnd"}
+{"/rva":671042,"/size":0,"/vaddr":6443121986,"@id":"DbgBreakPointWithStatusEnd"}
 {"/rva":1113608,"/size":320,"/vaddr":6443564552,"@id":"EtwpProviderArrivalCallback"}
 {"/rva":541936,"/size":0,"/vaddr":6442992880,"@id":"LdrStandardizeSystemPath"}
 {"/rva":314836,"/size":332,"/vaddr":6442765780,"@id":"LdrpLogCFGModuleInfoTelemetry"}
-{"/rva":657680,"/size":0,"/vaddr":6443108624,"@id":"NtQueryPerformanceCounter"}
+{"/rva":657696,"/size":0,"/vaddr":6443108640,"@id":"NtQueryPerformanceCounter"}
 {"/rva":548672,"/size":576,"/vaddr":6442999616,"@id":"RtlCreateQueryDebugBuffer"}
-{"/rva":1138612,"/size":400,"/vaddr":6443589556,"@id":"RtlStackDbStackRemove"}
+{"/rva":1138512,"/size":400,"/vaddr":6443589456,"@id":"RtlStackDbStackRemove"}
 {"/rva":554960,"/size":144,"/vaddr":6443005904,"@id":"RtlTestAndPublishWnfStateData"}
 {"/procedure_size":64,"/rva":692160,"/size":64,"/vaddr":6443143104,"@id":"RtlUnicodeStringToAnsiString$fin$0"}
 {"/rva":360420,"/size":92,"/vaddr":6442811364,"@id":"RtlpGetBlockSizeEx"}
@@ -28,6 +28,6 @@
 {"/rva":201636,"/size":84,"/vaddr":6442652580,"@id":"TpPoolReferenceExistingGlobalPool"}
 {"/rva":1117400,"/size":124,"/vaddr":6443568344,"@id":"TppETWPoolClose"}
 {"/rva":204224,"/size":384,"/vaddr":6442655168,"@id":"TppJobpExecuteCallback"}
-{"/rva":659808,"/size":32,"/vaddr":6443110752,"@id":"ZwAllocateVirtualMemoryEx"}
-{"/rva":662848,"/size":32,"/vaddr":6443113792,"@id":"ZwDeleteWnfStateName"}
-{"/rva":656240,"/size":32,"/vaddr":6443107184,"@id":"ZwWaitForSingleObject"}
+{"/rva":659824,"/size":32,"/vaddr":6443110768,"@id":"ZwAllocateVirtualMemoryEx"}
+{"/rva":662864,"/size":32,"/vaddr":6443113808,"@id":"ZwDeleteWnfStateName"}
+{"/rva":656256,"/size":32,"/vaddr":6443107200,"@id":"ZwWaitForSingleObject"}

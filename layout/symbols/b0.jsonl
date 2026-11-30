@@ -1,6 +1,6 @@
 {"/rva":1214808,"/size":0,"/vaddr":6443665752,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW?$AA@"}
 {"/rva":1235104,"/size":0,"/vaddr":6443686048,"@id":"??_C@_0EH@KJIIAHGN@Building?5shim?5engine?5DLL?5system3@"}
-{"/rva":1286640,"/size":0,"/vaddr":6443737584,"@id":"??_C@_1BG@CLMGIAOK@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAL?$AAa?$AAb?$AAE?$AAx?$AA?$AA@"}
+{"/rva":1286504,"/size":0,"/vaddr":6443737448,"@id":"??_C@_1BG@CLMGIAOK@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAL?$AAa?$AAb?$AAE?$AAx?$AA?$AA@"}
 {"/rva":1216248,"/size":0,"/vaddr":6443667192,"@id":"??_C@_1CC@HNKKPDIO@?$AAP?$AAo?$AAi?$AAn?$AAt?$AA?5?$AAo?$AAf?$AA?5?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AA?$AA@"}
 {"/rva":1164048,"/size":0,"/vaddr":6443614992,"@id":"??_C@_1EE@NILCEPIN@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy?$AA?5?$AAE?$AAn?$AAt?$AAe@"}
 {"/rva":1540764,"/size":0,"/vaddr":6443991708,"@id":"AvrfAppVerifierMode"}
@@ -8,8 +8,8 @@
 {"/rva":338504,"/size":284,"/vaddr":6442789448,"@id":"EtwpCreateRegGuidsContext"}
 {"/rva":140276,"/size":300,"/vaddr":6442591220,"@id":"LdrpLoadKnownDll"}
 {"/rva":1458824,"/size":0,"/vaddr":6443909768,"@id":"NlsOemToUnicodeData"}
-{"/rva":662144,"/size":0,"/vaddr":6443113088,"@id":"NtCreateTimer"}
-{"/rva":664128,"/size":0,"/vaddr":6443115072,"@id":"NtInitiatePowerAction"}
+{"/rva":662160,"/size":0,"/vaddr":6443113104,"@id":"NtCreateTimer"}
+{"/rva":664144,"/size":0,"/vaddr":6443115088,"@id":"NtInitiatePowerAction"}
 {"/rva":1015440,"/size":112,"/vaddr":6443466384,"@id":"RtlEthernetAddressToStringW"}
 {"/rva":1029312,"/size":16,"/vaddr":6443480256,"@id":"RtlReportFatalFailure"}
 {"/rva":562256,"/size":48,"/vaddr":6443013200,"@id":"RtlSecondsSince1970ToTime"}
@@ -20,6 +20,6 @@
 {"/rva":1455592,"/size":0,"/vaddr":6443906536,"@id":"RtlpHpEnvEnableSimulatedLargePageCommit"}
 {"/rva":975968,"/size":136,"/vaddr":6443426912,"@id":"RtlpQueryTimeZoneKeyNameRoutine"}
 {"/rva":1147408,"/size":0,"/vaddr":6443598352,"@id":"TppWaitpCleanupGroupMemberVFuncs"}
-{"/rva":663520,"/size":32,"/vaddr":6443114464,"@id":"ZwFreezeRegistry"}
-{"/rva":663904,"/size":32,"/vaddr":6443114848,"@id":"ZwGetNotificationResourceManager"}
+{"/rva":663536,"/size":32,"/vaddr":6443114480,"@id":"ZwFreezeRegistry"}
+{"/rva":663920,"/size":32,"/vaddr":6443114864,"@id":"ZwGetNotificationResourceManager"}
 {"/rva":493404,"/size":1124,"/vaddr":6442944348,"@id":"_LdrpInitialize"}

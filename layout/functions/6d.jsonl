@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461584,"/size":40,"@id":"LdrGetProcedureAddressEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":880004,"/size":676,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437808,"/size":208,"@id":"MD5Final"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665600,"/size":32,"@id":"NtOpenTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656656,"/size":32,"@id":"NtQueryInformationFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658320,"/size":32,"@id":"NtQueueApcThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670400,"/size":32,"@id":"NtUnloadDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657968,"/size":32,"@id":"NtWriteVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665616,"/size":32,"@id":"NtOpenTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656672,"/size":32,"@id":"NtQueryInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658336,"/size":32,"@id":"NtQueueApcThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670416,"/size":32,"@id":"NtUnloadDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657984,"/size":32,"@id":"NtWriteVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81952,"/size":164,"@id":"RtlLeaveCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028912,"/size":32,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446560,"/size":352,"@id":"RtlReportSilentProcessExit"}

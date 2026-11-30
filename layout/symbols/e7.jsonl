@@ -4,14 +4,14 @@
 {"/rva":898960,"/size":152,"/vaddr":6443349904,"@id":"AVrfInternalHeapFreeNotification"}
 {"/rva":331572,"/size":204,"/vaddr":6442782516,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/rva":207852,"/size":236,"/vaddr":6442658796,"@id":"GetOverlayFilePath"}
-{"/rva":671312,"/size":0,"/vaddr":6443122256,"@id":"InterlockedPushListSList"}
+{"/rva":671328,"/size":0,"/vaddr":6443122272,"@id":"InterlockedPushListSList"}
 {"/rva":140976,"/size":368,"/vaddr":6442591920,"@id":"LdrLoadDll"}
 {"/rva":226240,"/size":144,"/vaddr":6442677184,"@id":"LdrResFindResourceDirectory"}
 {"/rva":859932,"/size":224,"/vaddr":6443310876,"@id":"LdrpLogVsmEnclaveLdrDeleteEnclaveTelemetry"}
 {"/rva":854940,"/size":228,"/vaddr":6443305884,"@id":"LdrpResolveDelayloadAddress"}
 {"/rva":1216904,"/size":0,"/vaddr":6443667848,"@id":"Magic10000"}
-{"/rva":667552,"/size":0,"/vaddr":6443118496,"@id":"NtRegisterThreadTerminatePort"}
-{"/rva":655648,"/size":16,"/vaddr":6443106592,"@id":"NtdllImeWndProc_A"}
+{"/rva":667568,"/size":0,"/vaddr":6443118512,"@id":"NtRegisterThreadTerminatePort"}
+{"/rva":655664,"/size":16,"/vaddr":6443106608,"@id":"NtdllImeWndProc_A"}
 {"/rva":1014848,"/size":112,"/vaddr":6443465792,"@id":"RtlEthernetAddressToStringA"}
 {"/rva":572384,"/size":192,"/vaddr":6443023328,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/rva":550976,"/size":32,"/vaddr":6443001920,"@id":"RtlIsMultiUsersInSessionSku"}
@@ -23,7 +23,7 @@
 {"/rva":521708,"/size":76,"/vaddr":6442972652,"@id":"RtlpUpdateHeapRates"}
 {"/rva":207808,"/size":44,"/vaddr":6442658752,"@id":"TpSetPoolStackInformation"}
 {"/procedure_size":33,"/rva":685554,"/size":33,"/vaddr":6443136498,"@id":"TppWorkerThread$filt$2"}
-{"/rva":657648,"/size":32,"/vaddr":6443108592,"@id":"ZwOpenProcessTokenEx"}
+{"/rva":657664,"/size":32,"/vaddr":6443108608,"@id":"ZwOpenProcessTokenEx"}
 {"/rva":608291,"/size":0,"/vaddr":6443059235,"@id":"___entry_from_strcat_in_strcpy"}
 {"/rva":622116,"/size":304,"/vaddr":6443073060,"@id":"_handle_error"}
 {"/rva":630656,"/size":48,"/vaddr":6443081600,"@id":"_i64toa_s"}

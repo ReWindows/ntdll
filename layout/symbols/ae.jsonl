@@ -11,7 +11,7 @@
 {"/rva":926256,"/size":128,"/vaddr":6443377200,"@id":"RtlLookupFunctionTable"}
 {"/rva":1003524,"/size":492,"/vaddr":6443454468,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/rva":137824,"/size":112,"/vaddr":6442588768,"@id":"RtlpHeapListCompare"}
-{"/rva":653208,"/size":36,"/vaddr":6443104152,"@id":"RtlpHpReleaseQueuedLockExclusive"}
+{"/rva":653224,"/size":36,"/vaddr":6443104168,"@id":"RtlpHpReleaseQueuedLockExclusive"}
 {"/rva":381640,"/size":308,"/vaddr":6442832584,"@id":"RtlpHpSegSegmentAllocate"}
 {"/rva":124032,"/size":2112,"/vaddr":6442574976,"@id":"RtlpHpVsChunkSplit"}
 {"/rva":360512,"/size":224,"/vaddr":6442811456,"@id":"RtlpLookupCurDirSetting"}
@@ -20,7 +20,7 @@
 {"/rva":191836,"/size":628,"/vaddr":6442642780,"@id":"TppWorkCallbackPrologRelease"}
 {"/procedure_size":33,"/rva":685620,"/size":33,"/vaddr":6443136564,"@id":"TppWorkerThread$filt$3"}
 {"/rva":912016,"/size":168,"/vaddr":6443362960,"@id":"WerReportExceptionWorker"}
-{"/rva":661504,"/size":32,"/vaddr":6443112448,"@id":"ZwCreateJobSet"}
-{"/rva":657200,"/size":32,"/vaddr":6443108144,"@id":"ZwRequestWaitReplyPort"}
+{"/rva":661520,"/size":32,"/vaddr":6443112464,"@id":"ZwCreateJobSet"}
+{"/rva":657216,"/size":32,"/vaddr":6443108160,"@id":"ZwRequestWaitReplyPort"}
 {"/rva":1174680,"/size":0,"/vaddr":6443625624,"@id":"__real@3fb70c3192d751c2"}
-{"/rva":683408,"/size":48,"/vaddr":6443134352,"@id":"_get_fpsr"}
+{"/rva":683424,"/size":32,"/vaddr":6443134368,"@id":"_get_fpsr"}

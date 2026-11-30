@@ -4,7 +4,7 @@
 {"/rva":903144,"/size":512,"/vaddr":6443354088,"@id":"AVrfpSnapDllImports"}
 {"/rva":441100,"/size":412,"/vaddr":6442892044,"@id":"DeleteNodeFromTree"}
 {"/rva":337492,"/size":328,"/vaddr":6442788436,"@id":"EtwpQueryPartitionRegistryInformationUm"}
-{"/rva":664224,"/size":0,"/vaddr":6443115168,"@id":"NtListenPort"}
+{"/rva":664240,"/size":0,"/vaddr":6443115184,"@id":"NtListenPort"}
 {"/rva":518400,"/size":36,"/vaddr":6442969344,"@id":"RtlAddAccessAllowedAceEx"}
 {"/rva":484608,"/size":128,"/vaddr":6442935552,"@id":"RtlAllocateActivationContextStack"}
 {"/rva":975424,"/size":64,"/vaddr":6443426368,"@id":"RtlCreateRegistryKey"}
@@ -20,9 +20,9 @@
 {"/rva":1051780,"/size":244,"/vaddr":6443502724,"@id":"RtlpMuiRegGetOrAddLangInfo"}
 {"/rva":528792,"/size":88,"/vaddr":6442979736,"@id":"TppFreeThreadData"}
 {"/rva":541936,"/size":0,"/vaddr":6442992880,"@id":"WinSqmIncrementDWORD"}
-{"/rva":656272,"/size":32,"/vaddr":6443107216,"@id":"ZwCallbackReturn"}
-{"/rva":662400,"/size":32,"/vaddr":6443113344,"@id":"ZwCreateWaitablePort"}
-{"/rva":664320,"/size":32,"/vaddr":6443115264,"@id":"ZwLoadKey"}
+{"/rva":656288,"/size":32,"/vaddr":6443107232,"@id":"ZwCallbackReturn"}
+{"/rva":662416,"/size":32,"/vaddr":6443113360,"@id":"ZwCreateWaitablePort"}
+{"/rva":664336,"/size":32,"/vaddr":6443115280,"@id":"ZwLoadKey"}
 {"/rva":632752,"/size":64,"/vaddr":6443083696,"@id":"_snscanf_s"}
 {"/rva":595772,"/size":180,"/vaddr":6443046716,"@id":"_vsnprintf_l"}
 {"/rva":1281640,"/size":0,"/vaddr":6443732584,"@id":"szDynamicDaylightDisabled"}

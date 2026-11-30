@@ -2,10 +2,10 @@
 {"/rva":1253376,"/size":0,"/vaddr":6443704320,"@id":"??_C@_0DA@GALAENKK@RTL?3?5Acquire?5Shared?5Sem?5Timeout?5@"}
 {"/rva":1249248,"/size":0,"/vaddr":6443700192,"@id":"??_C@_0GF@KJOPMKPI@RtlpLocateActivationContextSecti@"}
 {"/rva":545184,"/size":96,"/vaddr":6442996128,"@id":"EtwpGetMaxLogger"}
-{"/rva":671120,"/size":0,"/vaddr":6443122064,"@id":"FirstEntrySList"}
+{"/rva":671136,"/size":0,"/vaddr":6443122080,"@id":"FirstEntrySList"}
 {"/rva":43344,"/size":272,"/vaddr":6442494288,"@id":"LdrpFindLoadedDllByNameLockHeld"}
-{"/rva":670144,"/size":0,"/vaddr":6443121088,"@id":"NtTerminateEnclave"}
-{"/rva":655760,"/size":16,"/vaddr":6443106704,"@id":"NtdllHkINLPCWPRETSTRUCT_W"}
+{"/rva":670160,"/size":0,"/vaddr":6443121104,"@id":"NtTerminateEnclave"}
+{"/rva":655776,"/size":16,"/vaddr":6443106720,"@id":"NtdllHkINLPCWPRETSTRUCT_W"}
 {"/procedure_size":458,"/rva":626804,"/size":458,"/vaddr":6443077748,"@id":"ReadString#2"}
 {"/rva":556976,"/size":96,"/vaddr":6443007920,"@id":"RtlDestroyMemoryBlockLookaside"}
 {"/rva":522528,"/size":48,"/vaddr":6442973472,"@id":"RtlGetControlSecurityDescriptor"}
@@ -20,8 +20,8 @@
 {"/rva":1540836,"/size":0,"/vaddr":6443991780,"@id":"RtlpProtectedPoliciesTotalCount"}
 {"/procedure_size":37,"/rva":686002,"/size":37,"/vaddr":6443136946,"@id":"TppWorkerThread$fin$7"}
 {"/rva":912508,"/size":116,"/vaddr":6443363452,"@id":"WerpCreateCompletionEvent"}
-{"/rva":664224,"/size":32,"/vaddr":6443115168,"@id":"ZwListenPort"}
-{"/rva":665696,"/size":32,"/vaddr":6443116640,"@id":"ZwPlugPlayControl"}
-{"/rva":666848,"/size":32,"/vaddr":6443117792,"@id":"ZwQueryOpenSubKeysEx"}
-{"/rva":657904,"/size":32,"/vaddr":6443108848,"@id":"ZwQueryTimer"}
+{"/rva":664240,"/size":32,"/vaddr":6443115184,"@id":"ZwListenPort"}
+{"/rva":665712,"/size":32,"/vaddr":6443116656,"@id":"ZwPlugPlayControl"}
+{"/rva":666864,"/size":32,"/vaddr":6443117808,"@id":"ZwQueryOpenSubKeysEx"}
+{"/rva":657920,"/size":32,"/vaddr":6443108864,"@id":"ZwQueryTimer"}
 {"/rva":1174736,"/size":0,"/vaddr":6443625680,"@id":"__real@3fe0000000000000"}

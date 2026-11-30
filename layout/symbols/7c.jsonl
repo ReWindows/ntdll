@@ -1,9 +1,9 @@
 {"/rva":1242792,"/size":0,"/vaddr":6443693736,"@id":"??_C@_1CE@OGDJKNMF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAs?$AAc?$AAa?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1166032,"/size":0,"/vaddr":6443616976,"@id":"??_C@_1IA@GPBHBJN@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":671984,"/size":96,"/vaddr":6443122928,"@id":"KiRaiseUserExceptionDispatcher"}
+{"/rva":672000,"/size":96,"/vaddr":6443122944,"@id":"KiRaiseUserExceptionDispatcher"}
 {"/rva":493056,"/size":128,"/vaddr":6442944000,"@id":"LdrLogNewDataDllLoad"}
 {"/rva":1541072,"/size":0,"/vaddr":6443992016,"@id":"LdrpMrdataUnprotected"}
-{"/rva":663872,"/size":0,"/vaddr":6443114816,"@id":"NtGetNlsSectionPtr"}
+{"/rva":663888,"/size":0,"/vaddr":6443114832,"@id":"NtGetNlsSectionPtr"}
 {"/procedure_size":562,"/rva":1127744,"/size":562,"/vaddr":6443578688,"@id":"PsspHandleDumper"}
 {"/rva":569584,"/size":80,"/vaddr":6443020528,"@id":"RtlAddAccessDeniedObjectAce"}
 {"/rva":209892,"/size":288,"/vaddr":6442660836,"@id":"RtlGetAssemblyStorageRoot"}
@@ -18,5 +18,5 @@
 {"/rva":1116552,"/size":36,"/vaddr":6443567496,"@id":"TppReportExceptionFilter"}
 {"/rva":1174816,"/size":0,"/vaddr":6443625760,"@id":"__real@3ba3198a2e037073"}
 {"/rva":589520,"/size":36,"/vaddr":6443040464,"@id":"__security_check_cookie"}
-{"/rva":1359000,"/size":0,"/vaddr":6443809944,"@id":"g_Feature_2683562299_61252281_FeatureDescriptorDetails"}
-{"/rva":1467632,"/size":0,"/vaddr":6443918576,"@id":"g_Feature_2683562299_61252281_cachedstate"}
+{"/rva":1358960,"/size":0,"/vaddr":6443809904,"@id":"g_Feature_2683562299_61252281_FeatureDescriptorDetails"}
+{"/rva":1467628,"/size":0,"/vaddr":6443918572,"@id":"g_Feature_2683562299_61252281_cachedstate"}

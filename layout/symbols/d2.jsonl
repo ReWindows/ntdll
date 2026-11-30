@@ -1,11 +1,11 @@
 {"/rva":1238720,"/size":0,"/vaddr":6443689664,"@id":"??_C@_0BC@IFEGPMPJ@LdrpInitializeTls?$AA@"}
 {"/rva":1238264,"/size":0,"/vaddr":6443689208,"@id":"??_C@_0DF@POFIHGBG@Init?5routine?5?$CFp?5of?5DLL?5?$CC?$CFwZ?$CC?5rai@"}
-{"/rva":1286896,"/size":0,"/vaddr":6443737840,"@id":"??_C@_0ED@JIMNPJPL@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5retu@"}
+{"/rva":1286736,"/size":0,"/vaddr":6443737680,"@id":"??_C@_0ED@JIMNPJPL@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5retu@"}
 {"/rva":1254032,"/size":0,"/vaddr":6443704976,"@id":"??_C@_0ED@NELNFADP@Second?5initialization?5stack?5trac@"}
 {"/rva":1231504,"/size":0,"/vaddr":6443682448,"@id":"??_C@_1DI@FJENBGDK@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AAP?$AAe?$AAn?$AAd?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":1467432,"/size":0,"/vaddr":6443918376,"@id":"EtwpProvLock"}
+{"/rva":1467416,"/size":0,"/vaddr":6443918360,"@id":"EtwpProvLock"}
 {"/rva":542544,"/size":156,"/vaddr":6442993488,"@id":"LdrFindResourceEx_U"}
-{"/rva":658704,"/size":0,"/vaddr":6443109648,"@id":"NtQuerySection"}
+{"/rva":658720,"/size":0,"/vaddr":6443109664,"@id":"NtQuerySection"}
 {"/rva":558480,"/size":64,"/vaddr":6443009424,"@id":"RtlCopyString"}
 {"/rva":521536,"/size":172,"/vaddr":6442972480,"@id":"RtlDeleteHashTable"}
 {"/rva":13264,"/size":80,"/vaddr":6442464208,"@id":"RtlGetExtendedContextLength"}
@@ -13,8 +13,8 @@
 {"/rva":556240,"/size":80,"/vaddr":6443007184,"@id":"RtlpCopyMappedMemoryEx"}
 {"/rva":448752,"/size":444,"/vaddr":6442899696,"@id":"WerpGlobalFlagsForProcess"}
 {"/rva":365876,"/size":972,"/vaddr":6442816820,"@id":"XpressBuildHuffmanDecodingTable"}
-{"/rva":656688,"/size":32,"/vaddr":6443107632,"@id":"ZwOpenKey"}
-{"/rva":668000,"/size":32,"/vaddr":6443118944,"@id":"ZwResumeProcess"}
-{"/rva":670016,"/size":32,"/vaddr":6443120960,"@id":"ZwSubscribeWnfStateChange"}
+{"/rva":656704,"/size":32,"/vaddr":6443107648,"@id":"ZwOpenKey"}
+{"/rva":668016,"/size":32,"/vaddr":6443118960,"@id":"ZwResumeProcess"}
+{"/rva":670032,"/size":32,"/vaddr":6443120976,"@id":"ZwSubscribeWnfStateChange"}
 {"/rva":640232,"/size":84,"/vaddr":6443091176,"@id":"_safecrt_mbtowc"}
 {"/rva":595056,"/size":0,"/vaddr":6443046000,"@id":"_swprintf"}

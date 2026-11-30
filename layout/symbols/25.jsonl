@@ -12,7 +12,7 @@
 {"/rva":170968,"/size":420,"/vaddr":6442621912,"@id":"LdrpResolveDllName"}
 {"/rva":1214916,"/size":0,"/vaddr":6443665860,"@id":"LdrpThunkVariableBytes"}
 {"/rva":540120,"/size":76,"/vaddr":6442991064,"@id":"NormBuffer__AppendEx"}
-{"/rva":661600,"/size":0,"/vaddr":6443112544,"@id":"NtCreateLowBoxToken"}
+{"/rva":661616,"/size":0,"/vaddr":6443112560,"@id":"NtCreateLowBoxToken"}
 {"/rva":1130688,"/size":180,"/vaddr":6443581632,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
 {"/rva":500544,"/size":240,"/vaddr":6442951488,"@id":"RtlCompressBufferLZNT1"}
 {"/rva":452000,"/size":56,"/vaddr":6442902944,"@id":"RtlEqualSid"}
@@ -22,7 +22,7 @@
 {"/rva":1004952,"/size":40,"/vaddr":6443455896,"@id":"RtlpLocateXStateChunk"}
 {"/rva":1163560,"/size":0,"/vaddr":6443614504,"@id":"RtlpTheEmptyActivationContextData"}
 {"/rva":1117088,"/size":0,"/vaddr":6443568032,"@id":"RtlpTpETWCallbackStart"}
-{"/rva":659648,"/size":32,"/vaddr":6443110592,"@id":"ZwAlertThreadByThreadId"}
-{"/rva":661728,"/size":32,"/vaddr":6443112672,"@id":"ZwCreatePagingFile"}
+{"/rva":659664,"/size":32,"/vaddr":6443110608,"@id":"ZwAlertThreadByThreadId"}
+{"/rva":661744,"/size":32,"/vaddr":6443112688,"@id":"ZwCreatePagingFile"}
 {"/rva":1178594,"/size":0,"/vaddr":6443629538,"@id":"__lconv_static_null"}
 {"/procedure_size":311,"/rva":631904,"/size":311,"/vaddr":6443082848,"@id":"xtow_s"}
