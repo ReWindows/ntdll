@@ -1,13 +1,13 @@
 {"/rva":1185100,"/size":0,"/vaddr":6443636044,"@id":"??_C@_06FIAELKPP@HEAP?3?5@"}
 {"/rva":1257048,"/size":0,"/vaddr":6443707992,"@id":"??_C@_0P@KEOCLEFC@LdrpSearchPath@"}
 {"/rva":1188264,"/size":0,"/vaddr":6443639208,"@id":"??_C@_1BA@LEPJIIOK@?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn@"}
-{"/rva":1306552,"/size":0,"/vaddr":6443757496,"@id":"??_C@_1DO@NJNPPJHL@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAL?$AAa?$AAn?$AAg@"}
+{"/rva":1306728,"/size":0,"/vaddr":6443757672,"@id":"??_C@_1DO@NJNPPJHL@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":1280064,"/size":0,"/vaddr":6443731008,"@id":"??_C@_1KA@LCEEGHG@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":312268,"/size":156,"/vaddr":6442763212,"@id":"EtwpAddReloggedHeaderExtensionEvents"}
 {"/rva":868780,"/size":168,"/vaddr":6443319724,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/rva":62496,"/size":140,"/vaddr":6442513440,"@id":"LdrpQueueWork"}
 {"/rva":657744,"/size":0,"/vaddr":6443108688,"@id":"NtSetInformationSymbolicLink"}
-{"/rva":1484040,"/size":0,"/vaddr":6443934984,"@id":"PrivateLoggerNotificationEntry"}
+{"/rva":1484072,"/size":0,"/vaddr":6443935016,"@id":"PrivateLoggerNotificationEntry"}
 {"/rva":1155560,"/size":298,"/vaddr":6443606504,"@id":"QueryRegistryValue"}
 {"/rva":882288,"/size":64,"/vaddr":6443333232,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/rva":526544,"/size":0,"/vaddr":6442977488,"@id":"RtlInitMemoryStream"}
@@ -17,9 +17,9 @@
 {"/rva":546768,"/size":48,"/vaddr":6442997712,"@id":"RtlpCapChkTelemetryRunOnce"}
 {"/rva":39148,"/size":164,"/vaddr":6442490092,"@id":"RtlpDestroyHeapSegment"}
 {"/procedure_size":235,"/rva":1042580,"/size":235,"/vaddr":6443493524,"@id":"RtlpHeapTrkReportResult"}
-{"/rva":1485968,"/size":0,"/vaddr":6443936912,"@id":"RtlpLeakHeap"}
+{"/rva":1486000,"/size":0,"/vaddr":6443936944,"@id":"RtlpLeakHeap"}
 {"/rva":387904,"/size":160,"/vaddr":6442838848,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
-{"/rva":1485612,"/size":0,"/vaddr":6443936556,"@id":"RtlpWaitOnAddressSpinCycleCount"}
+{"/rva":1485644,"/size":0,"/vaddr":6443936588,"@id":"RtlpWaitOnAddressSpinCycleCount"}
 {"/procedure_size":235,"/rva":680558,"/size":235,"/vaddr":6443131502,"@id":"TpAllocPoolInternal$fin$2"}
 {"/rva":650288,"/size":32,"/vaddr":6443101232,"@id":"ZwCreateMailslotFile"}
 {"/rva":655664,"/size":32,"/vaddr":6443106608,"@id":"ZwQuerySecurityAttributesToken"}

@@ -3,7 +3,7 @@
 {"/rva":1213936,"/size":0,"/vaddr":6443664880,"@id":"??_C@_1CO@KPLMNPIA@?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AAO?$AAR?$AA_?$AAA?$AAR?$AAC?$AAH?$AAI@"}
 {"/rva":908644,"/size":256,"/vaddr":6443359588,"@id":"GetShipAssertBuffer"}
 {"/rva":81996,"/size":180,"/vaddr":6442532940,"@id":"LdrpGenSecurityCookie"}
-{"/rva":1491840,"/size":0,"/vaddr":6443942784,"@id":"LdrpLoadCompleteEvent"}
+{"/rva":1491872,"/size":0,"/vaddr":6443942816,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":393468,"/size":504,"/vaddr":6442844412,"@id":"LdrpProcessWork"}
 {"/rva":923428,"/size":216,"/vaddr":6443374372,"@id":"LdrpTraceLoadMUIDll"}
 {"/rva":655600,"/size":0,"/vaddr":6443106544,"@id":"NtQueryPortInformationProcess"}
@@ -22,4 +22,4 @@
 {"/rva":645504,"/size":32,"/vaddr":6443096448,"@id":"ZwCreateKey"}
 {"/rva":646240,"/size":32,"/vaddr":6443097184,"@id":"ZwDelayExecution"}
 {"/rva":657488,"/size":32,"/vaddr":6443108432,"@id":"ZwSetHighEventPair"}
-{"/rva":1492112,"/size":0,"/vaddr":6443943056,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}
+{"/rva":1492144,"/size":0,"/vaddr":6443943088,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}
