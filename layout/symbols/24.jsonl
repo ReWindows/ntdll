@@ -2,11 +2,11 @@
 {"/rva":1569232,"/size":0,"/vaddr":6444020176,"@id":"??_C@_0DM@PIJMEOHP@Initializing?5the?5shim?5DLL?5?$CC?$CFwZ?$CC@"}
 {"/rva":1680624,"/size":0,"/vaddr":6444131568,"@id":"??_C@_0N@MKKNPMJD@stream?5error@"}
 {"/rva":1542384,"/size":0,"/vaddr":6443993328,"@id":"??_C@_1BE@IOCEGDOC@?$AAN?$AAo?$AAt?$AA?5?$AAf?$AAo?$AAu?$AAn?$AAd@"}
-{"/rva":1686432,"/size":0,"/vaddr":6444137376,"@id":"??_C@_1BK@JHLNAEJL@?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":1686344,"/size":0,"/vaddr":6444137288,"@id":"??_C@_1BK@JHLNAEJL@?$AAa?$AAd?$AAv?$AAa?$AAp?$AAi?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":1551056,"/size":0,"/vaddr":6444002000,"@id":"??_C@_1IC@DEDEABDL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1670352,"/size":0,"/vaddr":6444121296,"@id":"??_C@_1LA@IMJDKNPN@?$AAF?$AAo?$AAr?$AAc?$AAe?$AA?5?$AAl?$AAf?$AAh?$AA?5?$AAs?$AAu?$AAb?$AAs?$AAe@"}
 {"/rva":921120,"/size":96,"/vaddr":6443372064,"@id":"AlpcInitializeMessageAttribute"}
-{"/rva":1910344,"/size":0,"/vaddr":6444361288,"@id":"LdrpRedirectionTree"}
+{"/rva":1910352,"/size":0,"/vaddr":6444361296,"@id":"LdrpRedirectionTree"}
 {"/rva":1886200,"/size":0,"/vaddr":6444337144,"@id":"LdrpUserDllDirectories"}
 {"/rva":1917552,"/size":0,"/vaddr":6444368496,"@id":"LoadAsDataTableCount"}
 {"/rva":180272,"/size":1408,"/vaddr":6442631216,"@id":"RtlCheckTokenMembershipEx"}
@@ -16,8 +16,8 @@
 {"/rva":429184,"/size":108,"/vaddr":6442880128,"@id":"RtlpAllocateListLookup"}
 {"/rva":762460,"/size":436,"/vaddr":6443213404,"@id":"RtlpFindRegTziForCurrentYear"}
 {"/rva":980608,"/size":288,"/vaddr":6443431552,"@id":"TpSetDefaultPoolStackInformation"}
-{"/rva":1453168,"/size":32,"/vaddr":6443904112,"@id":"ZwAlpcDeleteSecurityContext"}
-{"/rva":1459376,"/size":32,"/vaddr":6443910320,"@id":"ZwPssCaptureVaSpaceBulk"}
-{"/rva":1459728,"/size":32,"/vaddr":6443910672,"@id":"ZwQueryInformationAtom"}
+{"/rva":1453376,"/size":32,"/vaddr":6443904320,"@id":"ZwAlpcDeleteSecurityContext"}
+{"/rva":1459584,"/size":32,"/vaddr":6443910528,"@id":"ZwPssCaptureVaSpaceBulk"}
+{"/rva":1459936,"/size":32,"/vaddr":6443910880,"@id":"ZwQueryInformationAtom"}
 {"/rva":1230592,"/size":32,"/vaddr":6443681536,"@id":"_fclrf"}
 {"/rva":1551440,"/size":0,"/vaddr":6444002384,"@id":"szBias"}

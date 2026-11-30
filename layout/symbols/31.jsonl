@@ -4,8 +4,8 @@
 {"/procedure_size":66,"/rva":1018280,"/size":66,"/vaddr":6443469224,"@id":"LZ4HC_reverseCountPattern"}
 {"/rva":26064,"/size":176,"/vaddr":6442477008,"@id":"LdrpHashUnicodeString"}
 {"/rva":1014164,"/size":140,"/vaddr":6443465108,"@id":"LdrpInitializeSmtDelayedSleepQueryRegistry"}
-{"/rva":1457136,"/size":0,"/vaddr":6443908080,"@id":"NtGetNextThread"}
-{"/rva":1460624,"/size":0,"/vaddr":6443911568,"@id":"NtQuerySystemInformationEx"}
+{"/rva":1457344,"/size":0,"/vaddr":6443908288,"@id":"NtGetNextThread"}
+{"/rva":1460832,"/size":0,"/vaddr":6443911776,"@id":"NtQuerySystemInformationEx"}
 {"/rva":1265392,"/size":672,"/vaddr":6443716336,"@id":"RtlComputeImportTableHash"}
 {"/rva":1029456,"/size":392,"/vaddr":6443480400,"@id":"RtlDeleteTimerQueueEx"}
 {"/rva":1118672,"/size":16,"/vaddr":6443569616,"@id":"RtlEqualWnfChangeStamps"}
@@ -14,7 +14,7 @@
 {"/rva":329656,"/size":92,"/vaddr":6442780600,"@id":"RtlpInitializeSegmentInfoForBucket"}
 {"/rva":525040,"/size":672,"/vaddr":6442975984,"@id":"RtlpMUIRegPatchLicenseInfortmation"}
 {"/rva":779060,"/size":176,"/vaddr":6443230004,"@id":"RtlpSetRequestedFrontEndHeap"}
-{"/procedure_size":76,"/rva":1486588,"/size":76,"/vaddr":6443937532,"@id":"RtlpTpIoAlloc$fin$0"}
+{"/procedure_size":76,"/rva":1486780,"/size":76,"/vaddr":6443937724,"@id":"RtlpTpIoAlloc$fin$0"}
 {"/rva":1503552,"/size":128,"/vaddr":6443954496,"@id":"ScpCfgValidateUserCallTarget_ES"}
 {"/rva":1186544,"/size":32,"/vaddr":6443637488,"@id":"__isascii"}
 {"/rva":1624416,"/size":0,"/vaddr":6444075360,"@id":"__real@3efa01a019f4ec90"}

@@ -5,9 +5,9 @@
 {"/rva":1029280,"/size":0,"/vaddr":6443480224,"@id":"LdrQueryModuleInfoLocalLoaderUnlock32"}
 {"/rva":909648,"/size":80,"/vaddr":6443360592,"@id":"LdrpDependencyExist"}
 {"/rva":1570360,"/size":0,"/vaddr":6444021304,"@id":"M_strAceEmailPrefix"}
-{"/rva":1451360,"/size":0,"/vaddr":6443902304,"@id":"NtApphelpCacheControl"}
-{"/rva":1454256,"/size":0,"/vaddr":6443905200,"@id":"NtCopyFileChunk"}
-{"/rva":1455600,"/size":0,"/vaddr":6443906544,"@id":"NtCreateUserProcess"}
+{"/rva":1451568,"/size":0,"/vaddr":6443902512,"@id":"NtApphelpCacheControl"}
+{"/rva":1454464,"/size":0,"/vaddr":6443905408,"@id":"NtCopyFileChunk"}
+{"/rva":1455808,"/size":0,"/vaddr":6443906752,"@id":"NtCreateUserProcess"}
 {"/rva":954256,"/size":368,"/vaddr":6443405200,"@id":"RtlHpGlobalsInitialize"}
 {"/rva":863692,"/size":100,"/vaddr":6443314636,"@id":"RtlHpHeapManagerStart"}
 {"/rva":917536,"/size":32,"/vaddr":6443368480,"@id":"RtlIsCriticalSectionLockedByThread"}
@@ -19,11 +19,11 @@
 {"/rva":1917584,"/size":0,"/vaddr":6444368528,"@id":"RtlpDynamicFunctionTableLock"}
 {"/rva":641916,"/size":180,"/vaddr":6443092860,"@id":"RtlpFcStartSubscriptionManager"}
 {"/rva":886300,"/size":200,"/vaddr":6443337244,"@id":"TppETWCallbackStop"}
-{"/procedure_size":33,"/rva":1483028,"/size":33,"/vaddr":6443933972,"@id":"TppWorkerThread$fin$1"}
+{"/procedure_size":33,"/rva":1483220,"/size":33,"/vaddr":6443934164,"@id":"TppWorkerThread$fin$1"}
 {"/rva":1098304,"/size":0,"/vaddr":6443549248,"@id":"WinSqmEventEnabled"}
 {"/rva":1098304,"/size":0,"/vaddr":6443549248,"@id":"WinSqmStartSqmOptinListener"}
-{"/rva":1462416,"/size":32,"/vaddr":6443913360,"@id":"ZwSetInformationDebugObject"}
-{"/rva":1462928,"/size":32,"/vaddr":6443913872,"@id":"ZwSetLowEventPair"}
+{"/rva":1462624,"/size":32,"/vaddr":6443913568,"@id":"ZwSetInformationDebugObject"}
+{"/rva":1463136,"/size":32,"/vaddr":6443914080,"@id":"ZwSetLowEventPair"}
 {"/rva":1515552,"/size":16,"/vaddr":6443966496,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
 {"/rva":1190304,"/size":112,"/vaddr":6443641248,"@id":"_strupr_s"}
 {"/rva":1190928,"/size":32,"/vaddr":6443641872,"@id":"_vscwprintf"}

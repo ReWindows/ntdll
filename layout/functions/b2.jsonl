@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1271428,"/size":172,"@id":"ApiSetpSearchForSectionIndex_V7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1271624,"/size":184,"@id":"ApiSetpSearchForSectionIndex_V7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407332,"/size":300,"@id":"EtwpFlushUmLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1434896,"/size":480,"@id":"LdrHotPatchNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1463120,"/size":32,"@id":"NtSetSystemInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1435104,"/size":480,"@id":"LdrHotPatchNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1463328,"/size":32,"@id":"NtSetSystemInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352684,"/size":1352,"@id":"RtlDebugReAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434880,"/size":128,"@id":"RtlGetNtProductType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1303648,"/size":32,"@id":"RtlLockBootStatusData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1344112,"/size":128,"@id":"RtlTraceDatabaseFind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1344288,"/size":32,"@id":"RtlTraceDatabaseUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1303856,"/size":32,"@id":"RtlLockBootStatusData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1344320,"/size":128,"@id":"RtlTraceDatabaseFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1344496,"/size":32,"@id":"RtlTraceDatabaseUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638896,"/size":672,"@id":"RtlWaitOnAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1180060,"/size":344,"@id":"RtlpCopyLegacyContextArm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592528,"/size":452,"@id":"RtlpCopyRemoteDebugInformation"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1091156,"/size":204,"@id":"RtlpHpSegReportSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":817140,"/size":716,"@id":"TppAllocAlpcCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1190224,"/size":80,"@id":"_strupr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1472944,"/size":192,"@id":"strcat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1271888,"/size":48,"@id":"vDbgPrintEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1473136,"/size":192,"@id":"strcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1272096,"/size":48,"@id":"vDbgPrintEx"}

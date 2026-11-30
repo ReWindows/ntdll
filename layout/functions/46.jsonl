@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":314816,"/size":192,"@id":"LdrpGenSecurityCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475472,"/size":480,"@id":"LdrpProcessWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646480,"/size":240,"@id":"LdrpTraceLoadMUIDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1460336,"/size":32,"@id":"NtQueryPortInformationProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1460544,"/size":32,"@id":"NtQueryPortInformationProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":256,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179104,"/size":460,"@id":"RtlValidAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330448,"/size":9584,"@id":"RtlpAllocateHeap"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":779404,"/size":1940,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585644,"/size":196,"@id":"RtlpQueryCriticalSectionOwner64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450352,"/size":880,"@id":"RtlpTpWorkCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1336184,"/size":92,"@id":"__ft_process_marker_get_handle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1336392,"/size":92,"@id":"__ft_process_marker_get_handle"}

@@ -9,11 +9,11 @@
 {"/rva":1917568,"/size":0,"/vaddr":6444368512,"@id":"AlternateResourceModuleCount"}
 {"/rva":715408,"/size":64,"/vaddr":6443166352,"@id":"LdrQueryImageFileExecutionOptions"}
 {"/rva":724644,"/size":248,"/vaddr":6443175588,"@id":"LdrpFindOrPrepareEnclaveModule"}
-{"/rva":1910312,"/size":0,"/vaddr":6444361256,"@id":"LdrpRetryingModuleIndex"}
-{"/rva":1450912,"/size":0,"/vaddr":6443901856,"@id":"NtClearEvent"}
-{"/rva":1464016,"/size":0,"/vaddr":6443914960,"@id":"NtUmsThreadYield"}
+{"/rva":1910320,"/size":0,"/vaddr":6444361264,"@id":"LdrpRetryingModuleIndex"}
+{"/rva":1451120,"/size":0,"/vaddr":6443902064,"@id":"NtClearEvent"}
+{"/rva":1464224,"/size":0,"/vaddr":6443915168,"@id":"NtUmsThreadYield"}
 {"/rva":834640,"/size":544,"/vaddr":6443285584,"@id":"RtlAnsiCharToUnicodeChar"}
-{"/rva":1296528,"/size":896,"/vaddr":6443747472,"@id":"RtlFindClearBitsAndSetEx"}
+{"/rva":1296736,"/size":896,"/vaddr":6443747680,"@id":"RtlFindClearBitsAndSetEx"}
 {"/rva":997312,"/size":272,"/vaddr":6443448256,"@id":"RtlSetSearchPathMode"}
 {"/rva":1520192,"/size":0,"/vaddr":6443971136,"@id":"RtlpDosDevicesPrefix"}
 {"/rva":281664,"/size":448,"/vaddr":6442732608,"@id":"RtlpFindNextActivationContextSection"}
@@ -22,7 +22,7 @@
 {"/rva":211404,"/size":148,"/vaddr":6442662348,"@id":"RtlpHpLfhBucketCleanup"}
 {"/rva":219508,"/size":64,"/vaddr":6442670452,"@id":"RtlpHpVsSubsegmentFree"}
 {"/rva":7024,"/size":768,"/vaddr":6442457968,"@id":"RtlpReferenceCurrentDirectory"}
-{"/rva":1326184,"/size":200,"/vaddr":6443777128,"@id":"RtlpValidateContextFlags2"}
+{"/rva":1326392,"/size":200,"/vaddr":6443777336,"@id":"RtlpValidateContextFlags2"}
 {"/rva":582844,"/size":180,"/vaddr":6443033788,"@id":"SignalStartWerSvc"}
 {"/rva":1520520,"/size":0,"/vaddr":6443971464,"@id":"TppWorkpCleanupGroupMemberVFuncs"}
 {"/rva":1620120,"/size":0,"/vaddr":6444071064,"@id":"__real@3c7007887af0cbbc"}
