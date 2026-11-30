@@ -2,10 +2,10 @@
 {"/rva":1322832,"/size":0,"/vaddr":6443773776,"@id":"??_C@_0EH@KJIIAHGN@Building?5shim?5engine?5DLL?5system@"}
 {"/rva":1340404,"/size":0,"/vaddr":6443791348,"@id":"??_C@_15OEMMNBIC@?$AA0?$AAx@"}
 {"/rva":1253416,"/size":0,"/vaddr":6443704360,"@id":"??_C@_1DG@MFCDPHEL@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAR?$AAe?$AAs@"}
-{"/procedure_size":199,"/rva":925052,"/size":199,"/vaddr":6443375996,"@id":"LdrpMapCleanModuleView"}
+{"/procedure_size":199,"/rva":925068,"/size":199,"/vaddr":6443376012,"@id":"LdrpMapCleanModuleView"}
 {"/rva":1634952,"/size":0,"/vaddr":6444085896,"@id":"LdrpMrdataHeapUnprotected"}
 {"/rva":559188,"/size":296,"/vaddr":6443010132,"@id":"LdrpRelocateImage"}
-{"/rva":925396,"/size":440,"/vaddr":6443376340,"@id":"LdrpUnsuppressAddressTakenIat"}
+{"/rva":925412,"/size":440,"/vaddr":6443376356,"@id":"LdrpUnsuppressAddressTakenIat"}
 {"/rva":589976,"/size":232,"/vaddr":6443040920,"@id":"Normalization__NormalizeCharacter"}
 {"/rva":674976,"/size":0,"/vaddr":6443125920,"@id":"NtAlpcImpersonateClientOfPort"}
 {"/rva":676928,"/size":0,"/vaddr":6443127872,"@id":"NtCreateSectionEx"}
@@ -15,9 +15,9 @@
 {"/rva":687888,"/size":128,"/vaddr":6443138832,"@id":"RtlpCaptureContext2"}
 {"/rva":724544,"/size":114,"/vaddr":6443175488,"@id":"RtlpFcWnfCallback"}
 {"/rva":187040,"/size":220,"/vaddr":6442637984,"@id":"RtlpHeapGenerateRandomValue32"}
-{"/rva":1180996,"/size":392,"/vaddr":6443631940,"@id":"RtlpHpSegLargeRangeAllocate"}
-{"/rva":1147812,"/size":376,"/vaddr":6443598756,"@id":"RtlpHpTagQueryHeapsRemote"}
-{"/rva":1215240,"/size":32,"/vaddr":6443666184,"@id":"RtlpStackDbStackComparitor"}
+{"/rva":1181012,"/size":392,"/vaddr":6443631956,"@id":"RtlpHpSegLargeRangeAllocate"}
+{"/rva":1147828,"/size":376,"/vaddr":6443598772,"@id":"RtlpHpTagQueryHeapsRemote"}
+{"/rva":1215256,"/size":32,"/vaddr":6443666200,"@id":"RtlpStackDbStackComparitor"}
 {"/rva":130432,"/size":212,"/vaddr":6442581376,"@id":"TppWaitCompletion"}
 {"/rva":129120,"/size":80,"/vaddr":6442580064,"@id":"TppWorkpFree"}
 {"/rva":675712,"/size":32,"/vaddr":6443126656,"@id":"ZwCompareObjects"}

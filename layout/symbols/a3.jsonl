@@ -1,7 +1,7 @@
 {"/rva":1374480,"/size":0,"/vaddr":6443825424,"@id":"??_C@_0BN@KLOBBEB@Enabling?5heap?5debug?5options?6@"}
 {"/rva":1278320,"/size":0,"/vaddr":6443729264,"@id":"??_C@_1GG@PEPDLAMB@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt@"}
 {"/rva":1329360,"/size":0,"/vaddr":6443780304,"@id":"??_C@_1JI@IDAENJPE@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":1190088,"/size":152,"/vaddr":6443641032,"@id":"EtwpGetStackExtendedHeaderItem"}
+{"/rva":1190104,"/size":152,"/vaddr":6443641048,"@id":"EtwpGetStackExtendedHeaderItem"}
 {"/rva":241616,"/size":1536,"/vaddr":6442692560,"@id":"LdrGetProcedureAddressForCaller"}
 {"/rva":1550804,"/size":0,"/vaddr":6444001748,"@id":"LdrInitState"}
 {"/rva":270016,"/size":2804,"/vaddr":6442720960,"@id":"LdrLoadAlternateResourceModuleEx"}
@@ -10,10 +10,10 @@
 {"/rva":677024,"/size":0,"/vaddr":6443127968,"@id":"NtCreateThreadEx"}
 {"/rva":681120,"/size":0,"/vaddr":6443132064,"@id":"NtQueryBootEntryOrder"}
 {"/rva":670096,"/size":16,"/vaddr":6443121040,"@id":"NtdllDialogWndProc_W"}
-{"/procedure_size":34,"/rva":1067948,"/size":34,"/vaddr":6443518892,"@id":"RtlDebugCompactHeap$filt$0"}
-{"/procedure_size":34,"/rva":1074723,"/size":34,"/vaddr":6443525667,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
-{"/rva":960008,"/size":140,"/vaddr":6443410952,"@id":"RtlUnicodeStringCatString"}
-{"/procedure_size":67,"/rva":1008848,"/size":67,"/vaddr":6443459792,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
+{"/procedure_size":34,"/rva":1067964,"/size":34,"/vaddr":6443518908,"@id":"RtlDebugCompactHeap$filt$0"}
+{"/procedure_size":34,"/rva":1074739,"/size":34,"/vaddr":6443525683,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
+{"/rva":960024,"/size":140,"/vaddr":6443410968,"@id":"RtlUnicodeStringCatString"}
+{"/procedure_size":67,"/rva":1008864,"/size":67,"/vaddr":6443459808,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
 {"/rva":42332,"/size":152,"/vaddr":6442493276,"@id":"RtlpAllocDeallocQueryBuffer"}
 {"/rva":361208,"/size":720,"/vaddr":6442812152,"@id":"RtlpCSparseBitmapPageDecommit"}
 {"/rva":361928,"/size":116,"/vaddr":6442812872,"@id":"RtlpHpSegMgrRelease"}

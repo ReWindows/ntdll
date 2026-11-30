@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":941376,"/size":164,"@id":"AVrfInternalHeapFreeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941392,"/size":164,"@id":"AVrfInternalHeapFreeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32596,"/size":204,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686448,"/size":80,"@id":"InterlockedPushListSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241152,"/size":464,"@id":"LdrLoadDll"}
@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":897240,"/size":244,"@id":"LdrpResolveDelayloadAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682688,"/size":32,"@id":"NtRegisterThreadTerminatePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670240,"/size":16,"@id":"NtdllImeWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1083600,"/size":112,"@id":"RtlEthernetAddressToStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1083616,"/size":112,"@id":"RtlEthernetAddressToStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594464,"/size":188,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543280,"/size":32,"@id":"RtlIsMultiUsersInSessionSku"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931072,"/size":304,"@id":"RtlNewSecurityGrantedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931088,"/size":304,"@id":"RtlNewSecurityGrantedAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539984,"/size":100,"@id":"RtlSystemTimeToLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498932,"/size":100,"@id":"RtlpGetLFHContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148972,"/size":308,"@id":"RtlpHpTlLogVAChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148988,"/size":308,"@id":"RtlpHpTlLogVAChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727544,"/size":116,"@id":"RtlpTpIoDllUnloaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537576,"/size":88,"@id":"RtlpUpdateHeapRates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6688,"/size":304,"@id":"RtlpWow64SuspendThread"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":966720,"/size":80,"@id":"DbgPrintReturnControlC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966736,"/size":80,"@id":"DbgPrintReturnControlC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31848,"/size":216,"@id":"EtwpInsertGuidEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587200,"/size":272,"@id":"LdrResRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601840,"/size":112,"@id":"LdrSetMUICacheType"}
@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":710474,"/size":29,"@id":"LdrpTouchThreadStack$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670992,"/size":32,"@id":"NtRemoveIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376144,"/size":80,"@id":"RtlComputeCrc32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071542,"/size":206,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071558,"/size":206,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374912,"/size":128,"@id":"RtlDelayExecution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277648,"/size":1460,"@id":"RtlDosSearchPath_Ustr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148188,"/size":136,"@id":"RtlHpInitializeHeapManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1180884,"/size":73,"@id":"RtlpHpSegGetDescriptorValidateSafe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148204,"/size":136,"@id":"RtlHpInitializeHeapManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1180900,"/size":73,"@id":"RtlpHpSegGetDescriptorValidateSafe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189440,"/size":20,"@id":"RtlpHpSegLfhVsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161616,"/size":48,"@id":"RtlpHpStackLoggingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1123008,"/size":2136,"@id":"RtlpMuiRegLoadLicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1123024,"/size":2136,"@id":"RtlpMuiRegLoadLicInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462152,"/size":88,"@id":"TpDereferenceGlobalPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604912,"/size":464,"@id":"__C_specific_handler"}

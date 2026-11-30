@@ -6,8 +6,8 @@
 {"/rva":901056,"/size":764,"/vaddr":6443352000,"@id":"LdrpLogIntegrityContinuityTelemetry"}
 {"/rva":210804,"/size":76,"/vaddr":6442661748,"@id":"LdrpMakePermanentImageCommit"}
 {"/rva":669256,"/size":152,"/vaddr":6443120200,"@id":"ProviderHandleRemove"}
-{"/rva":1205912,"/size":432,"/vaddr":6443656856,"@id":"PsspWalkInfoClass_PSS_WALK_VA_SPACE"}
-{"/rva":1056144,"/size":16,"/vaddr":6443507088,"@id":"RtlEndWeakEnumerationHashTable"}
+{"/rva":1205928,"/size":432,"/vaddr":6443656872,"@id":"PsspWalkInfoClass_PSS_WALK_VA_SPACE"}
+{"/rva":1056160,"/size":16,"/vaddr":6443507104,"@id":"RtlEndWeakEnumerationHashTable"}
 {"/rva":330864,"/size":204,"/vaddr":6442781808,"@id":"RtlGetActiveActivationContext"}
 {"/rva":107664,"/size":2192,"/vaddr":6442558608,"@id":"RtlRbRemoveNode"}
 {"/rva":479232,"/size":256,"/vaddr":6442930176,"@id":"RtlStringFromGUIDEx"}
@@ -15,7 +15,7 @@
 {"/procedure_size":48,"/rva":710682,"/size":48,"/vaddr":6443161626,"@id":"RtlpCopyMappedMemoryEx$filt$0"}
 {"/rva":1537920,"/size":0,"/vaddr":6443988864,"@id":"RtlpHeapFailureInfo"}
 {"/rva":525900,"/size":36,"/vaddr":6442976844,"@id":"RtlpWnfNameSubscriptionCompareByStateName"}
-{"/rva":954652,"/size":240,"/vaddr":6443405596,"@id":"WerpAllocateAndInitializeSid"}
+{"/rva":954668,"/size":240,"/vaddr":6443405612,"@id":"WerpAllocateAndInitializeSid"}
 {"/rva":674144,"/size":32,"/vaddr":6443125088,"@id":"ZwAdjustGroupsToken"}
 {"/rva":678784,"/size":32,"/vaddr":6443129728,"@id":"ZwGetNextProcess"}
 {"/rva":679968,"/size":32,"/vaddr":6443130912,"@id":"ZwNotifyChangeSession"}

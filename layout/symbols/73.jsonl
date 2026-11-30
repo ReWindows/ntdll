@@ -2,7 +2,7 @@
 {"/rva":1249696,"/size":0,"/vaddr":6443700640,"@id":"??_C@_0CF@EKBLGBJB@DLL?5?$CFwZ?5was?5redirected?5to?5?$CFwZ?5b@"}
 {"/rva":1281760,"/size":0,"/vaddr":6443732704,"@id":"??_C@_1CC@ELLNMH@?$AAS?$AAm?$AAt?$AAD?$AAe?$AAl?$AAa?$AAy?$AAM?$AAa?$AAx?$AAY?$AAi?$AAe?$AAl@"}
 {"/rva":1249824,"/size":0,"/vaddr":6443700768,"@id":"??_C@_1DG@EPEALJFE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAM?$AAa?$AAp?$AAp?$AAi@"}
-{"/rva":1150592,"/size":688,"/vaddr":6443601536,"@id":"LZNT1CompressChunk"}
+{"/rva":1150608,"/size":688,"/vaddr":6443601552,"@id":"LZNT1CompressChunk"}
 {"/procedure_size":27,"/rva":706085,"/size":27,"/vaddr":6443157029,"@id":"LdrAddLoadAsDataTable$fin$0"}
 {"/rva":886864,"/size":256,"/vaddr":6443337808,"@id":"LdrInitializeEnclave"}
 {"/rva":332936,"/size":184,"/vaddr":6442783880,"@id":"LdrpFindExistingModule"}
@@ -10,7 +10,7 @@
 {"/rva":679072,"/size":0,"/vaddr":6443130016,"@id":"NtInitializeRegistry"}
 {"/rva":680128,"/size":0,"/vaddr":6443131072,"@id":"NtOpenKeyEx"}
 {"/rva":680384,"/size":0,"/vaddr":6443131328,"@id":"NtOpenProcessToken"}
-{"/rva":938416,"/size":16,"/vaddr":6443389360,"@id":"RtlRemoveVectoredContinueHandler"}
+{"/rva":938432,"/size":16,"/vaddr":6443389376,"@id":"RtlRemoveVectoredContinueHandler"}
 {"/rva":60540,"/size":136,"/vaddr":6442511484,"@id":"RtlpCapabilityCheckSystemCapability"}
 {"/rva":134700,"/size":376,"/vaddr":6442585644,"@id":"RtlpCreateUCREntry"}
 {"/rva":1539704,"/size":0,"/vaddr":6443990648,"@id":"RtlpLargestLfhBlock"}

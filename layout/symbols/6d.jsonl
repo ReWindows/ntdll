@@ -8,9 +8,9 @@
 {"/rva":1277912,"/size":0,"/vaddr":6443728856,"@id":"??_C@_1BO@MHOCFOI@?$AAW?$AAi?$AAn?$AA3?$AA2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt@"}
 {"/rva":1284008,"/size":0,"/vaddr":6443734952,"@id":"??_C@_1CM@LOJPCJHB@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAi?$AAa?$AAl?$AA?5?$AAA?$AAu?$AAt?$AAo@"}
 {"/rva":591028,"/size":376,"/vaddr":6443041972,"@id":"EtwpDisableTraceProviders"}
-{"/rva":1190748,"/size":832,"/vaddr":6443641692,"@id":"EtwpTraceUmMessage"}
+{"/rva":1190764,"/size":832,"/vaddr":6443641708,"@id":"EtwpTraceUmMessage"}
 {"/rva":469648,"/size":40,"/vaddr":6442920592,"@id":"LdrGetProcedureAddressEx"}
-{"/rva":920672,"/size":624,"/vaddr":6443371616,"@id":"LdrpQueryIllegalCWDDevices"}
+{"/rva":920692,"/size":624,"/vaddr":6443371636,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/rva":387872,"/size":208,"/vaddr":6442838816,"@id":"MD5Final"}
 {"/rva":680608,"/size":0,"/vaddr":6443131552,"@id":"NtOpenTimer"}
 {"/rva":671248,"/size":0,"/vaddr":6443122192,"@id":"NtQueryInformationFile"}
@@ -19,9 +19,9 @@
 {"/rva":672560,"/size":0,"/vaddr":6443123504,"@id":"NtWriteVirtualMemory"}
 {"/rva":1221536,"/size":0,"/vaddr":6443672480,"@id":"RtlFcpCompareFeatureIdToFeature"}
 {"/rva":243152,"/size":336,"/vaddr":6442694096,"@id":"RtlLeaveCriticalSection"}
-{"/rva":1098336,"/size":48,"/vaddr":6443549280,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
+{"/rva":1098352,"/size":48,"/vaddr":6443549296,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
 {"/rva":346240,"/size":352,"/vaddr":6442797184,"@id":"RtlReportSilentProcessExit"}
-{"/rva":1147452,"/size":176,"/vaddr":6443598396,"@id":"RtlpFlsCloneComplete"}
+{"/rva":1147468,"/size":176,"/vaddr":6443598412,"@id":"RtlpFlsCloneComplete"}
 {"/rva":326556,"/size":392,"/vaddr":6442777500,"@id":"RtlpMuiRegTryToAppendLanguageName"}
 {"/rva":538416,"/size":276,"/vaddr":6442989360,"@id":"RtlpNtQueryValueKey"}
 {"/rva":199068,"/size":372,"/vaddr":6442650012,"@id":"RtlpRemoveHeapFromUnprotectedList"}

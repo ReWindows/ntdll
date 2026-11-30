@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1190088,"/size":152,"@id":"EtwpGetStackExtendedHeaderItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190104,"/size":152,"@id":"EtwpGetStackExtendedHeaderItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241616,"/size":1536,"@id":"LdrGetProcedureAddressForCaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270016,"/size":2804,"@id":"LdrLoadAlternateResourceModuleEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437920,"/size":56,"@id":"LdrpHandleReplacedModule"}
@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":677024,"/size":32,"@id":"NtCreateThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681120,"/size":32,"@id":"NtQueryBootEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670096,"/size":16,"@id":"NtdllDialogWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067948,"/size":34,"@id":"RtlDebugCompactHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074723,"/size":34,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960008,"/size":140,"@id":"RtlUnicodeStringCatString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1008848,"/size":67,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067964,"/size":34,"@id":"RtlDebugCompactHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074739,"/size":34,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":960024,"/size":140,"@id":"RtlUnicodeStringCatString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008864,"/size":67,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42332,"/size":152,"@id":"RtlpAllocDeallocQueryBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361208,"/size":720,"@id":"RtlpCSparseBitmapPageDecommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361928,"/size":116,"@id":"RtlpHpSegMgrRelease"}

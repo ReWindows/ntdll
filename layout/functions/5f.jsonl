@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":886448,"/size":272,"@id":"LdrCreateEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604016,"/size":96,"@id":"LdrpDispatchUserCallTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":983636,"/size":92,"@id":"LdrpResValidateFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983652,"/size":92,"@id":"LdrpResValidateFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680000,"/size":32,"@id":"NtOpenEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680352,"/size":32,"@id":"NtOpenPrivateNamespace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967008,"/size":32,"@id":"RtlGetFunctionTableListHead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930768,"/size":304,"@id":"RtlNewInstanceSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007616,"/size":192,"@id":"RtlPinAtomInAtomTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967024,"/size":32,"@id":"RtlGetFunctionTableListHead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930784,"/size":304,"@id":"RtlNewInstanceSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007632,"/size":192,"@id":"RtlPinAtomInAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384800,"/size":16,"@id":"RtlTimeFieldsToTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511372,"/size":416,"@id":"RtlpHpLfhBucketUpdateAffinityMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126564,"/size":88,"@id":"TpAdjustBindingCount"}

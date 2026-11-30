@@ -3,7 +3,7 @@
 {"/rva":1320208,"/size":0,"/vaddr":6443771152,"@id":"??_C@_1CK@GBKKCJGO@?$AAb?$AAc?$AAr?$AAy?$AAp?$AAt?$AAp?$AAr?$AAi?$AAm?$AAi?$AAt?$AAi?$AAv?$AAe@"}
 {"/rva":1319264,"/size":0,"/vaddr":6443770208,"@id":"??_C@_1DI@FJENBGDK@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":1375680,"/size":0,"/vaddr":6443826624,"@id":"??_C@_1IC@LJOADGCI@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":945148,"/size":220,"/vaddr":6443396092,"@id":"AVrfpQueryProcessVerifierOptions"}
+{"/rva":945164,"/size":220,"/vaddr":6443396108,"@id":"AVrfpQueryProcessVerifierOptions"}
 {"/rva":77072,"/size":208,"/vaddr":6442528016,"@id":"A_SHAUpdate"}
 {"/rva":91576,"/size":376,"/vaddr":6442542520,"@id":"EtwpRegisterProvider"}
 {"/rva":266344,"/size":280,"/vaddr":6442717288,"@id":"LdrpCompareResourceNamesWithValidation"}
@@ -12,11 +12,11 @@
 {"/rva":675552,"/size":0,"/vaddr":6443126496,"@id":"NtCommitComplete"}
 {"/rva":682528,"/size":0,"/vaddr":6443133472,"@id":"NtReadVirtualMemoryEx"}
 {"/rva":670000,"/size":16,"/vaddr":6443120944,"@id":"NtdllButtonWndProc_W"}
-{"/rva":1087840,"/size":64,"/vaddr":6443538784,"@id":"RtlGetConsoleSessionForegroundProcessId"}
-{"/rva":1020096,"/size":332,"/vaddr":6443471040,"@id":"RtlLargeIntegerToChar"}
-{"/rva":931376,"/size":784,"/vaddr":6443382320,"@id":"RtlQuerySecurityObject"}
+{"/rva":1087856,"/size":64,"/vaddr":6443538800,"@id":"RtlGetConsoleSessionForegroundProcessId"}
+{"/rva":1020112,"/size":332,"/vaddr":6443471056,"@id":"RtlLargeIntegerToChar"}
+{"/rva":931392,"/size":784,"/vaddr":6443382336,"@id":"RtlQuerySecurityObject"}
 {"/rva":666496,"/size":16,"/vaddr":6443117440,"@id":"RtlWow64CallFunction64"}
-{"/rva":1003008,"/size":416,"/vaddr":6443453952,"@id":"RtlpAddKnownObjectAce"}
+{"/rva":1003024,"/size":416,"/vaddr":6443453968,"@id":"RtlpAddKnownObjectAce"}
 {"/rva":1544224,"/size":0,"/vaddr":6443995168,"@id":"RtlpForceCSDebugInfoCreation"}
 {"/rva":597956,"/size":80,"/vaddr":6443048900,"@id":"RtlpGetNextWnfNameSubscription"}
 {"/rva":560864,"/size":256,"/vaddr":6443011808,"@id":"RtlpModuleEnumeratorCallback"}

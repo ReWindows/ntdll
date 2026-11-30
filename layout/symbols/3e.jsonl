@@ -8,13 +8,13 @@
 {"/rva":592472,"/size":80,"/vaddr":6443043416,"@id":"EtwpSynchronizeWithLogger"}
 {"/rva":260812,"/size":148,"/vaddr":6442711756,"@id":"LdrpBuildForwarderLink"}
 {"/rva":122456,"/size":92,"/vaddr":6442573400,"@id":"LdrpLogDllStateEx2"}
-{"/procedure_size":24,"/rva":925264,"/size":24,"/vaddr":6443376208,"@id":"LdrpTargetCompare"}
+{"/procedure_size":24,"/rva":925280,"/size":24,"/vaddr":6443376224,"@id":"LdrpTargetCompare"}
 {"/rva":679872,"/size":0,"/vaddr":6443130816,"@id":"NtNotifyChangeDirectoryFileEx"}
 {"/rva":671056,"/size":0,"/vaddr":6443122000,"@id":"NtReplyWaitReceivePort"}
-{"/procedure_size":122,"/rva":1204528,"/size":122,"/vaddr":6443655472,"@id":"PsspDumpObject_Mutant"}
+{"/procedure_size":122,"/rva":1204544,"/size":122,"/vaddr":6443655488,"@id":"PsspDumpObject_Mutant"}
 {"/procedure_size":334,"/rva":641964,"/size":334,"/vaddr":6443092908,"@id":"ReadStringDelimited#2"}
-{"/rva":988352,"/size":176,"/vaddr":6443439296,"@id":"RtlApplyRXact"}
-{"/rva":1008176,"/size":16,"/vaddr":6443459120,"@id":"RtlEqualComputerName"}
+{"/rva":988368,"/size":176,"/vaddr":6443439312,"@id":"RtlApplyRXact"}
+{"/rva":1008192,"/size":16,"/vaddr":6443459136,"@id":"RtlEqualComputerName"}
 {"/rva":698048,"/size":0,"/vaddr":6443148992,"@id":"RtlMoveMemory"}
 {"/rva":345776,"/size":36,"/vaddr":6442796720,"@id":"RtlProcessFlsData"}
 {"/rva":458752,"/size":608,"/vaddr":6442909696,"@id":"RtlRegisterWait"}

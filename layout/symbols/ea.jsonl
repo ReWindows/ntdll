@@ -15,11 +15,11 @@
 {"/rva":671280,"/size":0,"/vaddr":6443122224,"@id":"NtOpenKey"}
 {"/rva":511280,"/size":92,"/vaddr":6442962224,"@id":"RtlLocateExtendedFeature2"}
 {"/rva":473384,"/size":260,"/vaddr":6442924328,"@id":"RtlStringCbPrintfExW"}
-{"/procedure_size":312,"/rva":1096320,"/size":312,"/vaddr":6443547264,"@id":"RtlpHeapTrkTrackRemoveHeap"}
-{"/rva":1182964,"/size":224,"/vaddr":6443633908,"@id":"RtlpHpSegProtect"}
-{"/rva":1183696,"/size":244,"/vaddr":6443634640,"@id":"RtlpHpVsChunkAlignSplit"}
-{"/rva":1178016,"/size":84,"/vaddr":6443628960,"@id":"RtlpLogHeapFailure"}
-{"/rva":1119892,"/size":340,"/vaddr":6443570836,"@id":"RtlpMuiRegGetFallbackLanguageInfoByIndex"}
+{"/procedure_size":312,"/rva":1096336,"/size":312,"/vaddr":6443547280,"@id":"RtlpHeapTrkTrackRemoveHeap"}
+{"/rva":1182980,"/size":224,"/vaddr":6443633924,"@id":"RtlpHpSegProtect"}
+{"/rva":1183712,"/size":244,"/vaddr":6443634656,"@id":"RtlpHpVsChunkAlignSplit"}
+{"/rva":1178032,"/size":84,"/vaddr":6443628976,"@id":"RtlpLogHeapFailure"}
+{"/rva":1119908,"/size":340,"/vaddr":6443570852,"@id":"RtlpMuiRegGetFallbackLanguageInfoByIndex"}
 {"/rva":317680,"/size":340,"/vaddr":6442768624,"@id":"RtlpQueryDefaultUILanguage"}
 {"/rva":505524,"/size":272,"/vaddr":6442956468,"@id":"RtlpWakeConditionVariable"}
 {"/rva":125636,"/size":92,"/vaddr":6442576580,"@id":"TppPHInsert"}

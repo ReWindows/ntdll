@@ -1,7 +1,7 @@
 {"/rva":1325168,"/size":0,"/vaddr":6443776112,"@id":"??_C@_1CM@OODOIMLG@?$AAC?$AAW?$AAD?$AAI?$AAl?$AAl?$AAe?$AAg?$AAa?$AAl?$AAI?$AAn?$AAD?$AAL?$AAL@"}
 {"/rva":1254096,"/size":0,"/vaddr":6443705040,"@id":"??_C@_1EC@PPAOAPLC@?$AAR?$AAt?$AAl?$AAp?$AAR?$AAe?$AAs?$AAU?$AAl?$AAt?$AAi?$AAm?$AAa?$AAt?$AAe@"}
 {"/rva":1278816,"/size":0,"/vaddr":6443729760,"@id":"??_C@_1FA@CKFDAPMK@?$AAH?$AAe?$AAa?$AAp?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn?$AAg?$AAA?$AAn?$AAd?$AAL@"}
-{"/rva":943336,"/size":176,"/vaddr":6443394280,"@id":"AVrfpEnableVerifierOptions"}
+{"/rva":943352,"/size":176,"/vaddr":6443394296,"@id":"AVrfpEnableVerifierOptions"}
 {"/rva":1550624,"/size":0,"/vaddr":6444001568,"@id":"HotPatchSpareGlobals"}
 {"/rva":518064,"/size":48,"/vaddr":6442969008,"@id":"LdrGetDllHandle"}
 {"/rva":298004,"/size":528,"/vaddr":6442748948,"@id":"LdrpConvertLangFallbackListToMultiSz"}
@@ -12,9 +12,9 @@
 {"/rva":672656,"/size":0,"/vaddr":6443123600,"@id":"NtQueryAttributesFile"}
 {"/rva":686080,"/size":0,"/vaddr":6443137024,"@id":"NtWaitLowEventPair"}
 {"/rva":895696,"/size":32,"/vaddr":6443346640,"@id":"RtlGetUnloadEventTrace"}
-{"/rva":1108560,"/size":256,"/vaddr":6443559504,"@id":"RtlSetFeatureConfigurations"}
-{"/rva":1009920,"/size":96,"/vaddr":6443460864,"@id":"RtlUpperString"}
-{"/rva":1088984,"/size":168,"/vaddr":6443539928,"@id":"RtlpGetLocaleDataKey"}
+{"/rva":1108576,"/size":256,"/vaddr":6443559520,"@id":"RtlSetFeatureConfigurations"}
+{"/rva":1009936,"/size":96,"/vaddr":6443460880,"@id":"RtlUpperString"}
+{"/rva":1089000,"/size":168,"/vaddr":6443539944,"@id":"RtlpGetLocaleDataKey"}
 {"/rva":193888,"/size":148,"/vaddr":6442644832,"@id":"RtlpHpLfhBucketUpdateStats"}
 {"/rva":146704,"/size":288,"/vaddr":6442597648,"@id":"RtlpHpSegLfhVsCommit"}
 {"/rva":349932,"/size":168,"/vaddr":6442800876,"@id":"RtlpHpVaMgrCtxAllocatorFind"}
