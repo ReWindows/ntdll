@@ -1,11 +1,11 @@
 {"/rva":1265408,"/size":0,"/vaddr":6443716352,"@id":"??_C@_0FP@MHJEMPFN@Walking?5the?5import?5tables?5of?5th@"}
 {"/rva":683922,"/size":0,"/vaddr":6443134866,"@id":"DbgBreakPointWithStatusEnd"}
-{"/rva":1192120,"/size":320,"/vaddr":6443643064,"@id":"EtwpProviderArrivalCallback"}
+{"/rva":1192152,"/size":320,"/vaddr":6443643096,"@id":"EtwpProviderArrivalCallback"}
 {"/rva":664448,"/size":16,"/vaddr":6443115392,"@id":"LdrStandardizeSystemPath"}
 {"/rva":670064,"/size":0,"/vaddr":6443121008,"@id":"NtQueryPerformanceCounter"}
 {"/rva":8320,"/size":592,"/vaddr":6442459264,"@id":"RtlCreateQueryDebugBuffer"}
 {"/rva":666688,"/size":32,"/vaddr":6443117632,"@id":"RtlSetBitEx"}
-{"/rva":1210716,"/size":372,"/vaddr":6443661660,"@id":"RtlStackDbStackRemove"}
+{"/rva":1210748,"/size":372,"/vaddr":6443661692,"@id":"RtlStackDbStackRemove"}
 {"/rva":567424,"/size":144,"/vaddr":6443018368,"@id":"RtlTestAndPublishWnfStateData"}
 {"/procedure_size":64,"/rva":697894,"/size":64,"/vaddr":6443148838,"@id":"RtlUnicodeStringToAnsiString$fin$0"}
 {"/rva":55888,"/size":96,"/vaddr":6442506832,"@id":"RtlpGetBlockSizeEx"}
@@ -16,7 +16,7 @@
 {"/rva":1564600,"/size":0,"/vaddr":6444015544,"@id":"RtlpTpIoRegisteredLock"}
 {"/rva":1114344,"/size":472,"/vaddr":6443565288,"@id":"RtlpWow64CtxToAmd64"}
 {"/rva":461404,"/size":84,"/vaddr":6442912348,"@id":"TpPoolReferenceExistingGlobalPool"}
-{"/rva":1197304,"/size":124,"/vaddr":6443648248,"@id":"TppETWPoolClose"}
+{"/rva":1197336,"/size":124,"/vaddr":6443648280,"@id":"TppETWPoolClose"}
 {"/rva":553360,"/size":336,"/vaddr":6443004304,"@id":"TppJobpExecuteCallback"}
 {"/rva":672256,"/size":32,"/vaddr":6443123200,"@id":"ZwAllocateVirtualMemoryEx"}
 {"/rva":675552,"/size":32,"/vaddr":6443126496,"@id":"ZwDeleteWnfStateName"}

@@ -9,7 +9,7 @@
 {"/rva":1251472,"/size":0,"/vaddr":6443702416,"@id":"??_C@_1IG@DIKBIGCF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1366832,"/size":0,"/vaddr":6443817776,"@id":"??_C@_1IO@MNHMIIKM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1326032,"/size":0,"/vaddr":6443776976,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
-{"/rva":1187376,"/size":416,"/vaddr":6443638320,"@id":"EtwTraceEventInstance"}
+{"/rva":1187408,"/size":416,"/vaddr":6443638352,"@id":"EtwTraceEventInstance"}
 {"/rva":1537452,"/size":0,"/vaddr":6443988396,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":708721,"/size":29,"/vaddr":6443159665,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1251896,"/size":0,"/vaddr":6443702840,"@id":"LdrpComPlusInstallRootName"}
@@ -28,12 +28,12 @@
 {"/rva":223936,"/size":5008,"/vaddr":6442674880,"@id":"RtlQueryEnvironmentVariable"}
 {"/rva":361728,"/size":68,"/vaddr":6442812672,"@id":"RtlpHpMetadataHeapCreate"}
 {"/rva":1180272,"/size":368,"/vaddr":6443631216,"@id":"RtlpHpSegMgrCommitInitiate"}
-{"/rva":1196836,"/size":0,"/vaddr":6443647780,"@id":"RtlpTpETWCallbackEnqueue"}
+{"/rva":1196868,"/size":0,"/vaddr":6443647812,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/rva":1564616,"/size":0,"/vaddr":6444015560,"@id":"RtlpTpIoRegistered"}
 {"/rva":56816,"/size":48,"/vaddr":6442507760,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1266448,"/size":0,"/vaddr":6443717392,"@id":"SHA256Magic"}
 {"/rva":1548146,"/size":0,"/vaddr":6443999090,"@id":"SpecialMachineFramesInitialized"}
-{"/rva":1201704,"/size":120,"/vaddr":6443652648,"@id":"StringCchCopyNW"}
+{"/rva":1201736,"/size":120,"/vaddr":6443652680,"@id":"StringCchCopyNW"}
 {"/rva":674496,"/size":32,"/vaddr":6443125440,"@id":"ZwCreateProcess"}
 {"/rva":676512,"/size":32,"/vaddr":6443127456,"@id":"ZwGetMUIRegistryInfo"}
 {"/rva":668528,"/size":32,"/vaddr":6443119472,"@id":"ZwWorkerFactoryWorkerReady"}

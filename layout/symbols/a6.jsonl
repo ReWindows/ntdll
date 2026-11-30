@@ -5,7 +5,7 @@
 {"/rva":1279296,"/size":0,"/vaddr":6443730240,"@id":"??_C@_1CA@GMIGOPOJ@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AA8?$AA8?$AA2?$AA8?$AA0?$AA8?$AA0@"}
 {"/rva":1315456,"/size":0,"/vaddr":6443766400,"@id":"??_C@_1CC@EGMNKOEC@?$AAT?$AAr?$AAu?$AAs?$AAt?$AAe?$AAd?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAe@"}
 {"/rva":1540896,"/size":0,"/vaddr":6443991840,"@id":"AVrfpVerifierLock"}
-{"/rva":1189192,"/size":100,"/vaddr":6443640136,"@id":"EtwpRegisterPrivateSession"}
+{"/rva":1189224,"/size":100,"/vaddr":6443640168,"@id":"EtwpRegisterPrivateSession"}
 {"/rva":519536,"/size":96,"/vaddr":6442970480,"@id":"LdrDisableThreadCalloutsForDll"}
 {"/rva":902944,"/size":240,"/vaddr":6443353888,"@id":"LdrInitShimEngineDynamic"}
 {"/rva":344128,"/size":656,"/vaddr":6442795072,"@id":"LdrShutdownProcess"}
@@ -35,7 +35,7 @@
 {"/rva":963024,"/size":192,"/vaddr":6443413968,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
 {"/rva":454976,"/size":48,"/vaddr":6442905920,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/rva":430848,"/size":384,"/vaddr":6442881792,"@id":"TpCallbackIndependent"}
-{"/rva":1198528,"/size":132,"/vaddr":6443649472,"@id":"TppETWTimerSetNtTimer"}
+{"/rva":1198560,"/size":132,"/vaddr":6443649504,"@id":"TppETWTimerSetNtTimer"}
 {"/rva":670256,"/size":32,"/vaddr":6443121200,"@id":"ZwOpenSection"}
 {"/rva":670064,"/size":32,"/vaddr":6443121008,"@id":"ZwQueryPerformanceCounter"}
 {"/rva":692352,"/size":3024,"/vaddr":6443143296,"@id":"pow"}

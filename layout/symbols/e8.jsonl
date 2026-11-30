@@ -3,7 +3,7 @@
 {"/rva":1280408,"/size":0,"/vaddr":6443731352,"@id":"??_C@_1CE@PJKAPEDB@?$AAS?$AAa?$AAf?$AAe?$AAD?$AAl?$AAl?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAM?$AAo@"}
 {"/rva":1338480,"/size":0,"/vaddr":6443789424,"@id":"??_C@_1GG@IBGAEKLO@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":1547152,"/size":0,"/vaddr":6443998096,"@id":"?RtlpFlsContext@@3U_RTLP_FLS_CONTEXT@@A"}
-{"/rva":1191904,"/size":216,"/vaddr":6443642848,"@id":"EtwpFindDebugId"}
+{"/rva":1191936,"/size":216,"/vaddr":6443642880,"@id":"EtwpFindDebugId"}
 {"/rva":90408,"/size":248,"/vaddr":6442541352,"@id":"EtwpInsertRegistration"}
 {"/rva":684039,"/size":0,"/vaddr":6443134983,"@id":"ExpInterlockedPopEntrySListResume"}
 {"/rva":921788,"/size":188,"/vaddr":6443372732,"@id":"LdrpBuildImportRedirection"}
@@ -12,7 +12,7 @@
 {"/rva":250656,"/size":656,"/vaddr":6442701600,"@id":"RtlAnsiStringToUnicodeString"}
 {"/rva":516304,"/size":24,"/vaddr":6442967248,"@id":"RtlCreateHashTable"}
 {"/rva":493152,"/size":252,"/vaddr":6442944096,"@id":"RtlDeactivateActivationContext"}
-{"/rva":1207788,"/size":504,"/vaddr":6443658732,"@id":"RtlStackDbContextCleanup"}
+{"/rva":1207820,"/size":504,"/vaddr":6443658764,"@id":"RtlStackDbContextCleanup"}
 {"/rva":1102576,"/size":984,"/vaddr":6443553520,"@id":"RtlUnhandledExceptionFilter2"}
 {"/rva":983664,"/size":368,"/vaddr":6443434608,"@id":"RtlUpcaseUnicodeToCustomCPN"}
 {"/procedure_size":55,"/rva":958976,"/size":55,"/vaddr":6443409920,"@id":"RtlpAddForwarderPath"}
@@ -24,7 +24,7 @@
 {"/rva":959392,"/size":812,"/vaddr":6443410336,"@id":"RtlpLookupSafeCurDirList"}
 {"/rva":471792,"/size":392,"/vaddr":6442922736,"@id":"RtlpQueryPackageIdentityAttributes"}
 {"/rva":298696,"/size":360,"/vaddr":6442749640,"@id":"RtlpWin32NtNameToNtPathName"}
-{"/rva":1196992,"/size":156,"/vaddr":6443647936,"@id":"TppETWCallbackStart"}
+{"/rva":1197024,"/size":156,"/vaddr":6443647968,"@id":"TppETWCallbackStart"}
 {"/rva":672224,"/size":32,"/vaddr":6443123168,"@id":"ZwAllocateUuids"}
 {"/rva":674304,"/size":32,"/vaddr":6443125248,"@id":"ZwCreateMutant"}
 {"/rva":675648,"/size":32,"/vaddr":6443126592,"@id":"ZwDisplayString"}

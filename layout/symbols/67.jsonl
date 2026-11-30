@@ -28,10 +28,10 @@
 {"/rva":517072,"/size":0,"/vaddr":6442968016,"@id":"RtlpComparePropertyEntry"}
 {"/rva":595424,"/size":128,"/vaddr":6443046368,"@id":"RtlpDupTebLanguageList"}
 {"/rva":519080,"/size":180,"/vaddr":6442970024,"@id":"RtlpLocateActivationContextSectionForQuery"}
-{"/rva":1207340,"/size":180,"/vaddr":6443658284,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
+{"/rva":1207372,"/size":180,"/vaddr":6443658316,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
 {"/procedure_size":22,"/rva":701472,"/size":22,"/vaddr":6443152416,"@id":"RtlpWalkFrameChain$filt$0"}
 {"/procedure_size":60,"/rva":703851,"/size":60,"/vaddr":6443154795,"@id":"TpReleaseCleanupGroupMembers$fin$1"}
-{"/rva":1196512,"/size":168,"/vaddr":6443647456,"@id":"TppETWCallbackCancel"}
+{"/rva":1196544,"/size":168,"/vaddr":6443647488,"@id":"TppETWCallbackCancel"}
 {"/rva":475528,"/size":116,"/vaddr":6442926472,"@id":"TppInitializeTimerQueue"}
 {"/rva":668688,"/size":32,"/vaddr":6443119632,"@id":"ZwReadFile"}
 {"/rva":668816,"/size":32,"/vaddr":6443119760,"@id":"ZwReleaseSemaphore"}

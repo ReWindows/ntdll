@@ -5,7 +5,7 @@
 {"/rva":1546272,"/size":0,"/vaddr":6443997216,"@id":"LdrpLoaderLockAcquisitionCount"}
 {"/rva":669776,"/size":0,"/vaddr":6443120720,"@id":"NtMapViewOfSection"}
 {"/rva":679648,"/size":0,"/vaddr":6443130592,"@id":"NtQueryOpenSubKeys"}
-{"/rva":1204064,"/size":392,"/vaddr":6443655008,"@id":"PsspWalkInfoClass_PSS_WALK_THREADS"}
+{"/rva":1204096,"/size":392,"/vaddr":6443655040,"@id":"PsspWalkInfoClass_PSS_WALK_THREADS"}
 {"/rva":104320,"/size":480,"/vaddr":6442555264,"@id":"RtlAcquireSRWLockExclusive"}
 {"/rva":554896,"/size":280,"/vaddr":6443005840,"@id":"RtlAddSIDToBoundaryDescriptorEx"}
 {"/rva":1171504,"/size":1592,"/vaddr":6443622448,"@id":"RtlCompressBufferXpressLzMax"}
@@ -17,7 +17,7 @@
 {"/rva":1141800,"/size":172,"/vaddr":6443592744,"@id":"RtlpLogHeapExtendEvent"}
 {"/rva":1547816,"/size":0,"/vaddr":6443998760,"@id":"RtlpProtectedPoliciesSRWLock"}
 {"/rva":372496,"/size":256,"/vaddr":6442823440,"@id":"RtlpWaitOnAddress"}
-{"/rva":1201108,"/size":260,"/vaddr":6443652052,"@id":"SbpLookup"}
+{"/rva":1201140,"/size":260,"/vaddr":6443652084,"@id":"SbpLookup"}
 {"/rva":671648,"/size":32,"/vaddr":6443122592,"@id":"ZwAccessCheckByType"}
 {"/rva":670480,"/size":32,"/vaddr":6443121424,"@id":"ZwClearEvent"}
 {"/rva":679392,"/size":32,"/vaddr":6443130336,"@id":"ZwQueryInformationWorkerFactory"}
