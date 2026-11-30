@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":940916,"/size":140,"@id":"AVrfpSnapAlreadyLoadedDlls"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979360,"/size":128,"@id":"LdrResFindResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941332,"/size":140,"@id":"AVrfpSnapAlreadyLoadedDlls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979776,"/size":128,"@id":"LdrResFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585200,"/size":272,"@id":"LdrpDispatchUserCallTargetXFG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126328,"/size":1336,"@id":"LdrpLoadResourceFromAlternativeModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101532,"/size":68,"@id":"NormBuffer__RewindOutputCharacter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657488,"/size":32,"@id":"NtAlpcConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101948,"/size":68,"@id":"NormBuffer__RewindOutputCharacter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657792,"/size":32,"@id":"NtAlpcConnectPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561984,"/size":112,"@id":"RtlCapabilityCheckForSingleSessionSku"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521520,"/size":80,"@id":"RtlConvertSharedToExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118656,"/size":816,"@id":"RtlFindActivationContextSectionString"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340288,"/size":416,"@id":"RtlNtStatusToDosError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304976,"/size":168,"@id":"RtlpHpSegMgrAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509120,"/size":412,"@id":"RtlpLogCapabilityCheckLatency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1124068,"/size":536,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718748,"/size":104,"@id":"RtlpSaveX87State"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203168,"/size":336,"@id":"TpSetDefaultPoolMaxThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1124484,"/size":536,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719068,"/size":104,"@id":"RtlpSaveX87State"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203584,"/size":336,"@id":"TpSetDefaultPoolMaxThreads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558736,"/size":96,"@id":"TppTimerpStopCallbackGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":877780,"/size":344,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878120,"/size":436,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

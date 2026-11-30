@@ -3857,6 +3857,7 @@ inline constexpr FieldLayout fields[] = {
     {"_KPRCB", "PerformanceScoreByClass", 4658U, 33212ULL, false},
     {"_KPRCB", "EfficiencyScoreByClass", 4658U, 33228ULL, false},
     {"_KPRCB", "PrcbPad83", 4659U, 33244ULL, false},
+    {"_KPRCB", "NumberOfSecureFaults", 35U, 33336ULL, false},
     {"_KPRCB", "DpcWatchdogProfileSingleDpcThresholdTicks", 34U, 33344ULL, false},
     {"_KPRCB", "PrcbPad82", 18U, 33348ULL, false},
     {"_KPRCB", "CachedStack", 4228U, 33352ULL, false},
