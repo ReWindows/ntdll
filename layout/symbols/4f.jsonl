@@ -4,10 +4,10 @@
 {"/rva":164012,"/size":36,"/vaddr":6442614956,"@id":"LdrpCalcAllocSize"}
 {"/procedure_size":145,"/rva":683797,"/size":145,"/vaddr":6443134741,"@id":"LdrpProcessWork$fin$0"}
 {"/rva":1466712,"/size":0,"/vaddr":6443917656,"@id":"LdrpTlsLock"}
-{"/rva":581712,"/size":64,"/vaddr":6443032656,"@id":"RtlAddAuditAccessAce"}
-{"/rva":421152,"/size":208,"/vaddr":6442872096,"@id":"RtlExitUserProcess"}
-{"/rva":392048,"/size":16,"/vaddr":6442842992,"@id":"RtlFindNextForwardRunClear"}
-{"/rva":474080,"/size":224,"/vaddr":6442925024,"@id":"RtlFreeActivationContextStack"}
+{"/rva":581696,"/size":64,"/vaddr":6443032640,"@id":"RtlAddAuditAccessAce"}
+{"/rva":421136,"/size":208,"/vaddr":6442872080,"@id":"RtlExitUserProcess"}
+{"/rva":392032,"/size":16,"/vaddr":6442842976,"@id":"RtlFindNextForwardRunClear"}
+{"/rva":474064,"/size":224,"/vaddr":6442925008,"@id":"RtlFreeActivationContextStack"}
 {"/procedure_size":31,"/rva":686790,"/size":31,"/vaddr":6443137734,"@id":"RtlQueryInformationActivationContext$fin$0"}
 {"/rva":277152,"/size":88,"/vaddr":6442728096,"@id":"RtlUpcaseUnicodeChar"}
 {"/procedure_size":49,"/rva":684558,"/size":49,"/vaddr":6443135502,"@id":"RtlUpcaseUnicodeString$fin$0"}
@@ -19,8 +19,8 @@
 {"/rva":258156,"/size":468,"/vaddr":6442709100,"@id":"SwitchedRtlGetVersion"}
 {"/procedure_size":33,"/rva":686163,"/size":33,"/vaddr":6443137107,"@id":"TppWorkerThread$filt$6"}
 {"/rva":912128,"/size":72,"/vaddr":6443363072,"@id":"WerpIsDebugPortPresent"}
-{"/rva":663488,"/size":32,"/vaddr":6443114432,"@id":"ZwQueryInformationPort"}
-{"/rva":654544,"/size":32,"/vaddr":6443105488,"@id":"ZwTerminateProcess"}
+{"/rva":663472,"/size":32,"/vaddr":6443114416,"@id":"ZwQueryInformationPort"}
+{"/rva":654528,"/size":32,"/vaddr":6443105472,"@id":"ZwTerminateProcess"}
 {"/rva":1174920,"/size":0,"/vaddr":6443625864,"@id":"__real@3f70000000000000"}
-{"/rva":588268,"/size":164,"/vaddr":6443039212,"@id":"__report_securityfailure"}
-{"/rva":593856,"/size":20,"/vaddr":6443044800,"@id":"_vswprintf"}
+{"/rva":588252,"/size":164,"/vaddr":6443039196,"@id":"__report_securityfailure"}
+{"/rva":593840,"/size":20,"/vaddr":6443044784,"@id":"_vswprintf"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":847712,"/size":112,"@id":"DbgUiIssueRemoteBreakin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668064,"/size":48,"@id":"DebugPrompt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668048,"/size":48,"@id":"DebugPrompt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10680,"/size":104,"@id":"EtwpShutdownCompression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10500,"/size":180,"@id":"EtwpWriteRemainingCompressedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684523,"/size":29,"@id":"LdrShutdownProcess$fin$1"}
@@ -8,14 +8,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":946256,"/size":32,"@id":"PfxInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946880,"/size":192,"@id":"RtlCopySidAndAttributesArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078718,"/size":30,"@id":"RtlDebugCreateTagHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503888,"/size":124,"@id":"RtlDetermineDosPathNameType_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503872,"/size":124,"@id":"RtlDetermineDosPathNameType_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227732,"/size":278,"@id":"RtlGetNeutralFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495392,"/size":96,"@id":"RtlInitializeExtendedContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":551200,"/size":92,"@id":"RtlIsElevatedRid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495376,"/size":96,"@id":"RtlInitializeExtendedContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":551184,"/size":92,"@id":"RtlIsElevatedRid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958672,"/size":64,"@id":"RtlSetInformationAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427964,"/size":53,"@id":"RtlUnicodeStringValidateSrcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427948,"/size":53,"@id":"RtlUnicodeStringValidateSrcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96640,"/size":892,"@id":"RtlpHpSegPageRangeCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131348,"/size":164,"@id":"RtlpHpSegSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1046612,"/size":216,"@id":"RtlpMuiRegAddLanguageByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624848,"/size":260,"@id":"_pow_special"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633648,"/size":48,"@id":"sprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624832,"/size":260,"@id":"_pow_special"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633632,"/size":48,"@id":"sprintf_s"}
