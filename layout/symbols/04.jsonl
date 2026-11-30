@@ -16,9 +16,9 @@
 {"/rva":464544,"/size":112,"/vaddr":6442915488,"@id":"RtlImageRvaToVa"}
 {"/rva":229392,"/size":24,"/vaddr":6442680336,"@id":"RtlReleasePebLock"}
 {"/rva":293808,"/size":48,"/vaddr":6442744752,"@id":"RtlSetSecurityObject"}
-{"/rva":601308,"/size":84,"/vaddr":6443052252,"@id":"RtlpUnwindOpSlots"}
+{"/rva":601312,"/size":80,"/vaddr":6443052256,"@id":"RtlpUnwindOpSlots"}
 {"/procedure_size":28,"/rva":633729,"/size":28,"/vaddr":6443084673,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
 {"/rva":9040,"/size":92,"/vaddr":6442459984,"@id":"TppETWTimerCancelled"}
 {"/rva":607104,"/size":16,"/vaddr":6443058048,"@id":"ZwMapUserPhysicalPages"}
 {"/rva":608576,"/size":16,"/vaddr":6443059520,"@id":"ZwRequestPort"}
-{"/rva":545696,"/size":96,"/vaddr":6442996640,"@id":"_wcsset_s"}
+{"/rva":545888,"/size":96,"/vaddr":6442996832,"@id":"_wcsset_s"}

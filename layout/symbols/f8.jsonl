@@ -10,7 +10,7 @@
 {"/rva":126328,"/size":360,"/vaddr":6442577272,"@id":"LdrpLangFallbackListFindNode"}
 {"/rva":96140,"/size":2808,"/vaddr":6442547084,"@id":"LdrpSearchResourceSection_U"}
 {"/procedure_size":139,"/rva":629536,"/size":139,"/vaddr":6443080480,"@id":"PssNtValidateDescriptor$filt$0"}
-{"/rva":1016076,"/size":184,"/vaddr":6443467020,"@id":"ResCDirectoryValidate"}
+{"/rva":1016228,"/size":184,"/vaddr":6443467172,"@id":"ResCDirectoryValidate"}
 {"/rva":381248,"/size":144,"/vaddr":6442832192,"@id":"RtlBackoff"}
 {"/rva":399136,"/size":128,"/vaddr":6442850080,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
 {"/rva":899888,"/size":16,"/vaddr":6443350832,"@id":"RtlInitWeakEnumerationHashTable"}
@@ -26,6 +26,6 @@
 {"/rva":249808,"/size":40,"/vaddr":6442700752,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":1335840,"/size":0,"/vaddr":6443786784,"@id":"Wow64PrepareForDebuggerAttach"}
 {"/rva":604320,"/size":16,"/vaddr":6443055264,"@id":"ZwTerminateThread"}
-{"/rva":580132,"/size":16,"/vaddr":6443031076,"@id":"_flswbuf"}
-{"/rva":544704,"/size":28,"/vaddr":6442995648,"@id":"_vsnprintf"}
+{"/rva":580128,"/size":16,"/vaddr":6443031072,"@id":"_flswbuf"}
+{"/rva":544896,"/size":28,"/vaddr":6442995840,"@id":"_vsnprintf"}
 {"/rva":1341112,"/size":0,"/vaddr":6443792056,"@id":"g_SxsKeepActivationContextsAlive"}

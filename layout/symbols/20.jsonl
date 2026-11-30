@@ -4,7 +4,7 @@
 {"/rva":1098944,"/size":0,"/vaddr":6443549888,"@id":"??_C@_0FP@MHJEMPFN@Walking?5the?5import?5tables?5of?5the@"}
 {"/rva":1055672,"/size":0,"/vaddr":6443506616,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO?$AA?$AA@"}
 {"/rva":379112,"/size":616,"/vaddr":6442830056,"@id":"CountUTF8ToUnicode"}
-{"/rva":1032928,"/size":153,"/vaddr":6443483872,"@id":"ResCSegmentPopulate"}
+{"/rva":1032944,"/size":153,"/vaddr":6443483888,"@id":"ResCSegmentPopulate"}
 {"/rva":137840,"/size":196,"/vaddr":6442588784,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/rva":147696,"/size":496,"/vaddr":6442598640,"@id":"RtlFindActivationContextSectionGuid"}
 {"/rva":489776,"/size":28,"/vaddr":6442940720,"@id":"RtlGetExtendedFeaturesMask"}
@@ -19,4 +19,4 @@
 {"/rva":478716,"/size":20,"/vaddr":6442929660,"@id":"TppCritResetThread"}
 {"/rva":605152,"/size":16,"/vaddr":6443056096,"@id":"ZwAlpcRevokeSecurityContext"}
 {"/rva":603488,"/size":16,"/vaddr":6443054432,"@id":"ZwImpersonateClientOfPort"}
-{"/rva":553936,"/size":208,"/vaddr":6443004880,"@id":"mbstowcs"}
+{"/rva":554128,"/size":208,"/vaddr":6443005072,"@id":"mbstowcs"}

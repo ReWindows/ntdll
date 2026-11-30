@@ -4,7 +4,7 @@
 {"/rva":811184,"/size":500,"/vaddr":6443262128,"@id":"AVrfpSnapDllImports"}
 {"/rva":395196,"/size":416,"/vaddr":6442846140,"@id":"DeleteNodeFromTree"}
 {"/rva":606896,"/size":0,"/vaddr":6443057840,"@id":"NtListenPort"}
-{"/rva":1032308,"/size":184,"/vaddr":6443483252,"@id":"ResCDirectoryValidateHeader"}
+{"/rva":1032316,"/size":184,"/vaddr":6443483260,"@id":"ResCDirectoryValidateHeader"}
 {"/rva":461728,"/size":36,"/vaddr":6442912672,"@id":"RtlAddAccessAllowedAceEx"}
 {"/rva":444768,"/size":128,"/vaddr":6442895712,"@id":"RtlAllocateActivationContextStack"}
 {"/rva":868240,"/size":64,"/vaddr":6443319184,"@id":"RtlCreateRegistryKey"}
@@ -20,5 +20,5 @@
 {"/rva":606000,"/size":16,"/vaddr":6443056944,"@id":"ZwCreateWaitablePort"}
 {"/rva":606928,"/size":16,"/vaddr":6443057872,"@id":"ZwLoadKey"}
 {"/rva":582272,"/size":64,"/vaddr":6443033216,"@id":"_snscanf_s"}
-{"/rva":544732,"/size":180,"/vaddr":6442995676,"@id":"_vsnprintf_l"}
+{"/rva":544924,"/size":180,"/vaddr":6442995868,"@id":"_vsnprintf_l"}
 {"/rva":1163128,"/size":0,"/vaddr":6443614072,"@id":"szDynamicDaylightDisabled"}
