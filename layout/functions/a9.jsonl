@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34076,"/size":1620,"@id":"EtwpAddLogHeaderToLogFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712276,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712148,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571712,"/size":48,"@id":"LdrpCompareModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343136,"/size":408,"@id":"LdrpFindLoadedDllByMappingFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305960,"/size":1384,"@id":"LdrpMergeLangFallbackLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268120,"/size":56,"@id":"NLS_UPCASE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673168,"/size":32,"@id":"NtQueryInformationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673424,"/size":32,"@id":"NtSetEventBoostPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1072123,"/size":206,"@id":"RtlDebugQueryTagHeap$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707874,"/size":30,"@id":"RtlDeregisterWaitEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673040,"/size":32,"@id":"NtQueryInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673296,"/size":32,"@id":"NtSetEventBoostPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071371,"/size":206,"@id":"RtlDebugQueryTagHeap$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707746,"/size":30,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554192,"/size":48,"@id":"RtlGetFullPathName_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322848,"/size":776,"@id":"RtlGetVersion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514032,"/size":48,"@id":"RtlQueryThreadPlaceholderCompatibilityMode"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":612496,"/size":144,"@id":"_wcsnset_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619344,"/size":240,"@id":"fabs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27144,"/size":600,"@id":"vDbgPrintExWithPrefixInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883616,"/size":152,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883456,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
