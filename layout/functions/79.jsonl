@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":912430,"/size":29,"@id":"LdrpInitializeProcess$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910898,"/size":29,"@id":"LdrpInitializeProcess$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656496,"/size":32,"@id":"NtAlpcQueryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658832,"/size":32,"@id":"NtCreateWnfStateName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664240,"/size":32,"@id":"NtReleaseKeyedEvent"}
@@ -6,14 +6,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":666448,"/size":32,"@id":"NtSetUuidSeed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652160,"/size":32,"@id":"NtWorkerFactoryWorkerReady"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523064,"/size":264,"@id":"RXactpCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925616,"/size":160,"@id":"RtlCreateUserSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1088052,"/size":236,"@id":"RtlIsValidOemCharacter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924080,"/size":160,"@id":"RtlCreateUserSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1086516,"/size":236,"@id":"RtlIsValidOemCharacter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690705,"/size":209,"@id":"RtlUserThreadStart$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954656,"/size":24,"@id":"RtlWnfCompareChangeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953120,"/size":24,"@id":"RtlWnfCompareChangeStamp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716062,"/size":72,"@id":"RtlpCallInterceptRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451712,"/size":176,"@id":"RtlpEnsureBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1045796,"/size":252,"@id":"RtlpGetContainingRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1047040,"/size":36,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044260,"/size":252,"@id":"RtlpGetContainingRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1045504,"/size":36,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417896,"/size":80,"@id":"RtlpHpEnvQueryProcessorCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332828,"/size":56,"@id":"WerpProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135584,"/size":12,"@id":"__misaligned_access"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1134048,"/size":12,"@id":"__misaligned_access"}
