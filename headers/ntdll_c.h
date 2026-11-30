@@ -1038,6 +1038,7 @@ extern "C" {
 // Export: RtlSetBitEx (ABI unverified)
 // Export: RtlTestBitEx (ABI unverified)
 // Export: RtlGetNtGlobalFlags (ABI unverified)
+// Export: RtlIsFeatureEnabledForEnterprise (ABI unverified)
 // Export: RtlUnhandledExceptionFilter (ABI unverified)
 // Export: NtdllDefWindowProc_A (ABI unverified)
 // Export: NtdllDefWindowProc_W (ABI unverified)
