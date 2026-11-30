@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":671392,"/size":2944,"@id":"LZNT1DecompressChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474592,"/size":40,"@id":"LdrInitializeThunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148696,"/size":728,"@id":"LdrpMapAndSnapDependency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098700,"/size":88,"@id":"NormBuffer__GetCurrentOutputChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098764,"/size":88,"@id":"NormBuffer__GetCurrentOutputChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649456,"/size":32,"@id":"NpMapViewOfSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654000,"/size":32,"@id":"NtAdjustGroupsToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654224,"/size":32,"@id":"NtAllocateUserPhysicalPages"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1072322,"/size":173,"@id":"RtlDebugReAllocateHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377984,"/size":384,"@id":"RtlInitializeResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519460,"/size":172,"@id":"RtlStringCbCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1207960,"/size":156,"@id":"RtlTpETWCallbackDequeue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1208024,"/size":156,"@id":"RtlTpETWCallbackDequeue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1237000,"/size":80,"@id":"RtlpFcQueryAllFeatureUsageSubscriptionNotificationsFromBufferSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148412,"/size":248,"@id":"RtlpHpParametersVerify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148476,"/size":248,"@id":"RtlpHpParametersVerify"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410952,"/size":156,"@id":"RtlpHpVaMgrFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364912,"/size":752,"@id":"RtlpTimeToTimeFields"}
 {"/cfg_edges":[],"/instructions":[],"/rva":952752,"/size":168,"@id":"WerpEscalationReadUlongFromKey"}

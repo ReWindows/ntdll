@@ -1,5 +1,5 @@
 {"/rva":1285440,"/size":0,"/vaddr":6443736384,"@id":"??_C@_03IIINPABG@tan@"}
-{"/rva":1413816,"/size":0,"/vaddr":6443864760,"@id":"??_C@_0CJ@BPHMJNHD@heap_failure_multiple_entries_c@"}
+{"/rva":1413800,"/size":0,"/vaddr":6443864744,"@id":"??_C@_0CJ@BPHMJNHD@heap_failure_multiple_entries_c@"}
 {"/rva":1361208,"/size":0,"/vaddr":6443812152,"@id":"??_C@_17KMAOGHDG@?$AAL?$AAP?$AAT@"}
 {"/rva":1385728,"/size":0,"/vaddr":6443836672,"@id":"??_C@_1BG@FALENDFF@?$AAG?$AAC?$AAI?$AAn?$AAt?$AAe?$AAr?$AAv?$AAa?$AAl@"}
 {"/rva":561120,"/size":80,"/vaddr":6443012064,"@id":"AlpcRegisterCompletionList"}
@@ -12,11 +12,11 @@
 {"/rva":652064,"/size":0,"/vaddr":6443103008,"@id":"NtOpenThreadTokenEx"}
 {"/rva":650688,"/size":0,"/vaddr":6443101632,"@id":"NtWaitForSingleObject"}
 {"/rva":1017376,"/size":640,"/vaddr":6443468320,"@id":"RtlNumberOfSetBitsInRange"}
-{"/rva":1114704,"/size":656,"/vaddr":6443565648,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList"}
-{"/rva":1136720,"/size":40,"/vaddr":6443587664,"@id":"RtlpHpStackDbFreeRoutine"}
+{"/rva":1114768,"/size":656,"/vaddr":6443565712,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList"}
+{"/rva":1136784,"/size":40,"/vaddr":6443587728,"@id":"RtlpHpStackDbFreeRoutine"}
 {"/rva":1062052,"/size":164,"/vaddr":6443512996,"@id":"RtlpInitializeLeakDetection"}
-{"/rva":1141480,"/size":732,"/vaddr":6443592424,"@id":"RtlpLocateRelatedBlocks"}
-{"/rva":1089464,"/size":636,"/vaddr":6443540408,"@id":"RtlpOpenAndMapCustomCultureFile"}
+{"/rva":1141544,"/size":732,"/vaddr":6443592488,"@id":"RtlpLocateRelatedBlocks"}
+{"/rva":1089528,"/size":636,"/vaddr":6443540472,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/rva":214192,"/size":84,"/vaddr":6442665136,"@id":"RtlpWaitCouldDeadlock"}
 {"/rva":538320,"/size":96,"/vaddr":6442989264,"@id":"TpSetPoolMaxThreadsSoftLimit"}
 {"/rva":953312,"/size":16,"/vaddr":6443404256,"@id":"WinSqmCommonDatapointSetDWORD"}

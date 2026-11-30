@@ -9,8 +9,8 @@
 {"/procedure_size":370,"/rva":439188,"/size":370,"/vaddr":6442890132,"@id":"LdrpProcessDetachNode"}
 {"/rva":179348,"/size":112,"/vaddr":6442630292,"@id":"LdrpSignalModuleMapped"}
 {"/rva":1324504,"/size":0,"/vaddr":6443775448,"@id":"LeapYearDaysPrecedingMonth"}
-{"/rva":1099824,"/size":120,"/vaddr":6443550768,"@id":"NormBuffer__ReplaceLastStartBase"}
-{"/rva":1101384,"/size":200,"/vaddr":6443552328,"@id":"Normalization__GetLastChar"}
+{"/rva":1099888,"/size":120,"/vaddr":6443550832,"@id":"NormBuffer__ReplaceLastStartBase"}
+{"/rva":1101448,"/size":200,"/vaddr":6443552392,"@id":"Normalization__GetLastChar"}
 {"/rva":654512,"/size":0,"/vaddr":6443105456,"@id":"NtAlpcCreatePortSection"}
 {"/rva":650496,"/size":16,"/vaddr":6443101440,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":217104,"/size":112,"/vaddr":6442668048,"@id":"RtlClearThreadWorkOnBehalfTicket"}
@@ -22,6 +22,6 @@
 {"/procedure_size":261,"/rva":690611,"/size":261,"/vaddr":6443141555,"@id":"RtlSetUserValueHeap$fin$0"}
 {"/rva":958112,"/size":132,"/vaddr":6443409056,"@id":"RtlZombifyActivationContext"}
 {"/rva":346656,"/size":272,"/vaddr":6442797600,"@id":"RtlpCopyXStateChunk"}
-{"/rva":1139648,"/size":528,"/vaddr":6443590592,"@id":"RtlpHpStackTraceHeapSerialize"}
+{"/rva":1139712,"/size":528,"/vaddr":6443590656,"@id":"RtlpHpStackTraceHeapSerialize"}
 {"/rva":432476,"/size":108,"/vaddr":6442883420,"@id":"RtlpHpVsFreeChunkRemove"}
 {"/rva":652000,"/size":32,"/vaddr":6443102944,"@id":"ZwSetEventBoostPriority"}

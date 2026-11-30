@@ -1,7 +1,7 @@
 {"/rva":1273856,"/size":0,"/vaddr":6443724800,"@id":"??_C@_1CO@GMOLDGFF@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr?$AAe?$AAl@"}
 {"/procedure_size":43,"/rva":683693,"/size":43,"/vaddr":6443134637,"@id":"LdrShutdownThread$fin$2"}
 {"/rva":920612,"/size":124,"/vaddr":6443371556,"@id":"LdrpLocateMrdata"}
-{"/rva":1416496,"/size":0,"/vaddr":6443867440,"@id":"LoadMUIDllGuid"}
+{"/rva":1416480,"/size":0,"/vaddr":6443867424,"@id":"LoadMUIDllGuid"}
 {"/rva":662864,"/size":0,"/vaddr":6443113808,"@id":"NtReplaceKey"}
 {"/procedure_size":212,"/rva":692073,"/size":212,"/vaddr":6443143017,"@id":"RtlCreateTagHeap$fin$0"}
 {"/rva":314928,"/size":624,"/vaddr":6442765872,"@id":"RtlCreateTimer"}
@@ -9,7 +9,8 @@
 {"/rva":15168,"/size":64,"/vaddr":6442466112,"@id":"RtlIsValidIndexHandle"}
 {"/rva":565504,"/size":192,"/vaddr":6443016448,"@id":"RtlRestoreThreadPreferredUILanguages"}
 {"/rva":1595116,"/size":0,"/vaddr":6444046060,"@id":"RtlpCaptureActivationContextActivationStacks"}
-{"/rva":1185352,"/size":112,"/vaddr":6443636296,"@id":"RtlpHpLfhOwnerListLockUnlock"}
+{"/procedure_size":70,"/rva":1083796,"/size":70,"/vaddr":6443534740,"@id":"RtlpGetCorrelationVectorLastDotPosition"}
+{"/rva":1185416,"/size":112,"/vaddr":6443636360,"@id":"RtlpHpLfhOwnerListLockUnlock"}
 {"/rva":570756,"/size":652,"/vaddr":6443021700,"@id":"RtlpHpLfhSubsegmentWalk"}
 {"/rva":405196,"/size":44,"/vaddr":6442856140,"@id":"RtlpIsSubSegmentReuseable"}
 {"/rva":296676,"/size":280,"/vaddr":6442747620,"@id":"RtlpMoveHeapBetweenLists"}

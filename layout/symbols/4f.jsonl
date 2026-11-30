@@ -11,12 +11,12 @@
 {"/procedure_size":31,"/rva":684590,"/size":31,"/vaddr":6443135534,"@id":"RtlQueryInformationActivationContext$fin$0"}
 {"/rva":366208,"/size":64,"/vaddr":6442817152,"@id":"RtlUpcaseUnicodeChar"}
 {"/procedure_size":53,"/rva":682113,"/size":53,"/vaddr":6443133057,"@id":"RtlUpcaseUnicodeString$fin$0"}
-{"/rva":1083264,"/size":232,"/vaddr":6443534208,"@id":"RtlValidateCorrelationVector"}
+{"/rva":1083232,"/size":240,"/vaddr":6443534176,"@id":"RtlValidateCorrelationVector"}
 {"/rva":13416,"/size":84,"/vaddr":6442464360,"@id":"RtlpFreeHandleForAtom"}
 {"/procedure_size":692,"/rva":995696,"/size":692,"/vaddr":6443446640,"@id":"RtlpNormalizeAcl"}
 {"/rva":514556,"/size":88,"/vaddr":6442965500,"@id":"RtlpSameFunction"}
-{"/rva":1106736,"/size":56,"/vaddr":6443557680,"@id":"RtlpStackTraceDatabaseHeapEnum"}
-{"/rva":1091460,"/size":396,"/vaddr":6443542404,"@id":"RtlpUnsuppressForwardReferencingCallTarget"}
+{"/rva":1106800,"/size":56,"/vaddr":6443557744,"@id":"RtlpStackTraceDatabaseHeapEnum"}
+{"/rva":1091524,"/size":396,"/vaddr":6443542468,"@id":"RtlpUnsuppressForwardReferencingCallTarget"}
 {"/rva":302232,"/size":488,"/vaddr":6442753176,"@id":"SwitchedRtlGetVersion"}
 {"/rva":949904,"/size":72,"/vaddr":6443400848,"@id":"WerpIsDebugPortPresent"}
 {"/rva":661456,"/size":32,"/vaddr":6443112400,"@id":"ZwQueryInformationPort"}

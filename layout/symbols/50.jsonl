@@ -3,12 +3,12 @@
 {"/rva":1594260,"/size":0,"/vaddr":6444045204,"@id":"AVrfpDebug"}
 {"/rva":877680,"/size":112,"/vaddr":6443328624,"@id":"DbgUiIssueRemoteBreakin"}
 {"/rva":666256,"/size":48,"/vaddr":6443117200,"@id":"DebugPrompt"}
-{"/rva":1200540,"/size":96,"/vaddr":6443651484,"@id":"EtwpShutdownCompression"}
-{"/rva":1201196,"/size":196,"/vaddr":6443652140,"@id":"EtwpWriteRemainingCompressedData"}
+{"/rva":1200604,"/size":96,"/vaddr":6443651548,"@id":"EtwpShutdownCompression"}
+{"/rva":1201260,"/size":196,"/vaddr":6443652204,"@id":"EtwpWriteRemainingCompressedData"}
 {"/procedure_size":29,"/rva":688670,"/size":29,"/vaddr":6443139614,"@id":"LdrShutdownProcess$fin$1"}
 {"/rva":913368,"/size":300,"/vaddr":6443364312,"@id":"LdrpQueryAndUpdateVerifierLaunchCounter"}
 {"/rva":1589856,"/size":0,"/vaddr":6444040800,"@id":"LdrpRedirectionByFunctionCalloutFunc"}
-{"/rva":1101140,"/size":136,"/vaddr":6443552084,"@id":"Normalization__CanCombineWithStartFirstPair"}
+{"/rva":1101204,"/size":136,"/vaddr":6443552148,"@id":"Normalization__CanCombineWithStartFirstPair"}
 {"/rva":985872,"/size":32,"/vaddr":6443436816,"@id":"PfxInitialize"}
 {"/rva":986688,"/size":192,"/vaddr":6443437632,"@id":"RtlCopySidAndAttributesArray"}
 {"/procedure_size":34,"/rva":1067646,"/size":34,"/vaddr":6443518590,"@id":"RtlDebugCreateTagHeap$filt$0"}
@@ -21,7 +21,7 @@
 {"/rva":1586032,"/size":0,"/vaddr":6444036976,"@id":"RtlpExeSearchPath"}
 {"/rva":288560,"/size":976,"/vaddr":6442739504,"@id":"RtlpHpSegPageRangeCommit"}
 {"/rva":420536,"/size":164,"/vaddr":6442871480,"@id":"RtlpHpSegSegmentInitialize"}
-{"/rva":1118068,"/size":216,"/vaddr":6443569012,"@id":"RtlpMuiRegAddLanguageByName"}
+{"/rva":1118132,"/size":216,"/vaddr":6443569076,"@id":"RtlpMuiRegAddLanguageByName"}
 {"/rva":1579128,"/size":0,"/vaddr":6444030072,"@id":"RtlpPtrTree"}
 {"/procedure_size":33,"/rva":684676,"/size":33,"/vaddr":6443135620,"@id":"TppWorkerThread$fin$5"}
 {"/rva":663408,"/size":32,"/vaddr":6443114352,"@id":"ZwSecureConnectPort"}

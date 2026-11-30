@@ -1,5 +1,5 @@
 {"/rva":1277208,"/size":0,"/vaddr":6443728152,"@id":"??_C@_0CE@EGBPIMOH@LdrpThreadTokenUnsetMainThreadT@"}
-{"/rva":1411512,"/size":0,"/vaddr":6443862456,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
+{"/rva":1411496,"/size":0,"/vaddr":6443862440,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
 {"/rva":1408520,"/size":0,"/vaddr":6443859464,"@id":"??_C@_0CO@CCGGHLHH@About?5to?5reallocate?5block?5at?5?$CFp@"}
 {"/rva":1361776,"/size":0,"/vaddr":6443812720,"@id":"??_C@_0DH@GNHBPCPJ@Nonpackaged?5process?5attempted?5t@"}
 {"/rva":1387184,"/size":0,"/vaddr":6443838128,"@id":"??_C@_0O@BJIIKNLL@Crc64?5ReFS?9v1@"}
@@ -11,7 +11,7 @@
 {"/rva":558488,"/size":168,"/vaddr":6443009432,"@id":"LdrpGetImageSize"}
 {"/rva":1590124,"/size":0,"/vaddr":6444041068,"@id":"LdrpHotPatchInitialized"}
 {"/rva":1578708,"/size":0,"/vaddr":6444029652,"@id":"LdrpPolicyBits"}
-{"/rva":1098788,"/size":152,"/vaddr":6443549732,"@id":"NormBuffer__GetLastChar"}
+{"/rva":1098852,"/size":152,"/vaddr":6443549796,"@id":"NormBuffer__GetLastChar"}
 {"/rva":654640,"/size":0,"/vaddr":6443105584,"@id":"NtAlpcDeletePortSection"}
 {"/rva":654672,"/size":0,"/vaddr":6443105616,"@id":"NtAlpcDeleteResourceReserve"}
 {"/rva":663312,"/size":0,"/vaddr":6443114256,"@id":"NtSaveKey"}
@@ -23,8 +23,8 @@
 {"/rva":433680,"/size":1664,"/vaddr":6442884624,"@id":"RtlpComputePath"}
 {"/rva":392044,"/size":228,"/vaddr":6442842988,"@id":"RtlpFlushHeap"}
 {"/rva":96924,"/size":504,"/vaddr":6442547868,"@id":"RtlpInheritAcl"}
-{"/rva":1144728,"/size":176,"/vaddr":6443595672,"@id":"RtlpLogHeapSubSegmentFreeCached"}
-{"/rva":1610496,"/size":0,"/vaddr":6444061440,"@id":"RtlpTpIoTreeLock"}
+{"/rva":1144792,"/size":176,"/vaddr":6443595736,"@id":"RtlpLogHeapSubSegmentFreeCached"}
+{"/rva":1610480,"/size":0,"/vaddr":6444061424,"@id":"RtlpTpIoTreeLock"}
 {"/rva":651040,"/size":32,"/vaddr":6443101984,"@id":"ZwClose"}
 {"/rva":655888,"/size":32,"/vaddr":6443106832,"@id":"ZwCreateCrossVmEvent"}
 {"/rva":658192,"/size":32,"/vaddr":6443109136,"@id":"ZwFlushInstructionCache"}

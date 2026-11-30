@@ -4,7 +4,7 @@
 {"/rva":1592064,"/size":0,"/vaddr":6444043008,"@id":"LdrpEnclaveList"}
 {"/rva":1589280,"/size":0,"/vaddr":6444040224,"@id":"LdrpHashTable"}
 {"/rva":165668,"/size":988,"/vaddr":6442616612,"@id":"LdrpLoadDllInternal"}
-{"/rva":1101904,"/size":40,"/vaddr":6443552848,"@id":"Normalization__GuessCharCountBySize"}
+{"/rva":1101968,"/size":40,"/vaddr":6443552912,"@id":"Normalization__GuessCharCountBySize"}
 {"/rva":1068096,"/size":915,"/vaddr":6443519040,"@id":"RtlDebugFreeHeap"}
 {"/rva":647712,"/size":124,"/vaddr":6443098656,"@id":"RtlLookupFunctionTable"}
 {"/rva":1054916,"/size":492,"/vaddr":6443505860,"@id":"RtlpCopyLegacyContextAmd64"}
@@ -13,7 +13,7 @@
 {"/rva":227792,"/size":2496,"/vaddr":6442678736,"@id":"RtlpHpVsChunkSplit"}
 {"/rva":435496,"/size":220,"/vaddr":6442886440,"@id":"RtlpLookupCurDirSetting"}
 {"/procedure_size":32,"/rva":686048,"/size":32,"/vaddr":6443136992,"@id":"RtlpReAllocateHeap$filt$5"}
-{"/rva":1207344,"/size":220,"/vaddr":6443658288,"@id":"RtlpTpIoDllProcessUnloads"}
+{"/rva":1207408,"/size":220,"/vaddr":6443658352,"@id":"RtlpTpIoDllProcessUnloads"}
 {"/rva":320272,"/size":240,"/vaddr":6442771216,"@id":"TppTimerpExecuteCallback"}
 {"/rva":320936,"/size":712,"/vaddr":6442771880,"@id":"TppWorkCallbackPrologRelease"}
 {"/procedure_size":33,"/rva":684808,"/size":33,"/vaddr":6443135752,"@id":"TppWorkerThread$filt$3"}

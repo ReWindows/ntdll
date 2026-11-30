@@ -1,10 +1,10 @@
 {"/rva":1272024,"/size":0,"/vaddr":6443722968,"@id":"??_C@_0BJ@IBPGLFND@minkernel?2ntdll?2ldrapi?4c@"}
-{"/rva":1414224,"/size":0,"/vaddr":6443865168,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
+{"/rva":1414208,"/size":0,"/vaddr":6443865152,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
 {"/rva":1368032,"/size":0,"/vaddr":6443818976,"@id":"??_C@_0FK@DNJHCCOK@Function?5?$CFs?5raised?5exception?50x@"}
 {"/rva":1375024,"/size":0,"/vaddr":6443825968,"@id":"??_C@_0FO@OFLDABFF@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
 {"/rva":1368688,"/size":0,"/vaddr":6443819632,"@id":"??_C@_0N@OGEMJOHI@ReportEventW@"}
 {"/rva":1386464,"/size":0,"/vaddr":6443837408,"@id":"??_C@_1CA@CHLBGBDI@?$AAs?$AAm?$AAa?$AAr?$AAt?$AAs?$AAc?$AAr?$AAe?$AAe?$AAn?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":1412672,"/size":0,"/vaddr":6443863616,"@id":"??_C@_1DO@PGOAJPNE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1412656,"/size":0,"/vaddr":6443863600,"@id":"??_C@_1DO@PGOAJPNE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":166656,"/size":608,"/vaddr":6442617600,"@id":"LdrRscIsTypeExist"}
 {"/rva":184928,"/size":48,"/vaddr":6442635872,"@id":"LdrpCfgDispatchRoutineCallback"}
 {"/rva":176664,"/size":192,"/vaddr":6442627608,"@id":"LdrpFetchAddressOfSecurityCookie"}
@@ -21,7 +21,7 @@
 {"/procedure_size":43,"/rva":686168,"/size":43,"/vaddr":6443137112,"@id":"RtlpReAllocateHeap$filt$2"}
 {"/rva":1593952,"/size":0,"/vaddr":6444044896,"@id":"RtlpTestHookInit"}
 {"/rva":717110,"/size":90,"/vaddr":6443168054,"@id":"RtlpValidateLFHBlock"}
-{"/rva":1202464,"/size":176,"/vaddr":6443653408,"@id":"TppDirectUnposted"}
+{"/rva":1202528,"/size":176,"/vaddr":6443653472,"@id":"TppDirectUnposted"}
 {"/procedure_size":48,"/rva":360000,"/size":48,"/vaddr":6442810944,"@id":"ValidateStringParameter"}
 {"/rva":352544,"/size":752,"/vaddr":6442803488,"@id":"XpressDoHuffmanPass"}
 {"/rva":658960,"/size":32,"/vaddr":6443109904,"@id":"ZwInitializeRegistry"}

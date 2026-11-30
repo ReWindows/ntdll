@@ -1,7 +1,7 @@
 {"/rva":1363936,"/size":0,"/vaddr":6443814880,"@id":"??_C@_0BD@CNLNKGBC@LdrpLoadShimEngine@"}
 {"/rva":1409576,"/size":0,"/vaddr":6443860520,"@id":"??_C@_0DE@MMBFEMDH@Non?9Dedicated?5free?5list?5element@"}
 {"/rva":1363880,"/size":0,"/vaddr":6443814824,"@id":"??_C@_0DH@JLKAGLIO@Loading?5the?5shim?5DLL?5?$CC?$CFwZ?$CC?5fail@"}
-{"/rva":1416816,"/size":0,"/vaddr":6443867760,"@id":"??_C@_0EF@MBENEBAO@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
+{"/rva":1416880,"/size":0,"/vaddr":6443867824,"@id":"??_C@_0EF@MBENEBAO@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
 {"/rva":1290176,"/size":0,"/vaddr":6443741120,"@id":"??_C@_0FJ@LONDICCE@Running?5the?5init?5routines?5of?5th@"}
 {"/rva":1298384,"/size":0,"/vaddr":6443749328,"@id":"??_C@_1BG@LNIDPFMN@?$AAc?$AAs?$AAr?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":195216,"/size":304,"/vaddr":6442646160,"@id":"EtwNotificationUnregister"}
@@ -12,11 +12,11 @@
 {"/rva":549344,"/size":80,"/vaddr":6443000288,"@id":"RtlGetSearchPath"}
 {"/rva":945360,"/size":208,"/vaddr":6443396304,"@id":"RtlReportException"}
 {"/rva":534512,"/size":640,"/vaddr":6442985456,"@id":"RtlSetProtectedPolicy"}
-{"/rva":1111248,"/size":224,"/vaddr":6443562192,"@id":"RtlTraceDatabaseEnumerate"}
+{"/rva":1111312,"/size":224,"/vaddr":6443562256,"@id":"RtlTraceDatabaseEnumerate"}
 {"/rva":571788,"/size":184,"/vaddr":6443022732,"@id":"RtlpCheckDeviceName"}
-{"/rva":1185640,"/size":128,"/vaddr":6443636584,"@id":"RtlpHpCustomVaCallbacksEncodedComparison"}
+{"/rva":1185704,"/size":128,"/vaddr":6443636648,"@id":"RtlpHpCustomVaCallbacksEncodedComparison"}
 {"/rva":413688,"/size":252,"/vaddr":6442864632,"@id":"RtlpHpSegSegmentFree"}
-{"/rva":1203576,"/size":99,"/vaddr":6443654520,"@id":"TppRaiseInvalidParameter"}
+{"/rva":1203640,"/size":99,"/vaddr":6443654584,"@id":"TppRaiseInvalidParameter"}
 {"/rva":664752,"/size":32,"/vaddr":6443115696,"@id":"ZwSetThreadExecutionState"}
 {"/rva":649376,"/size":48,"/vaddr":6443100320,"@id":"_frnd"}
 {"/rva":1675776,"/size":0,"/vaddr":6444126720,"@id":"g_pfnSE_DllUnloaded"}

@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":652928,"/size":32,"@id":"NtCreateSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662512,"/size":32,"@id":"NtRecoverEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443520,"/size":96,"@id":"RtlGetDaclSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096768,"/size":36,"@id":"RtlIdnToNameprepUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096832,"/size":36,"@id":"RtlIdnToNameprepUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76128,"/size":96,"@id":"RtlInitializeSidEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1114080,"/size":224,"@id":"RtlWow64PopAllCrossProcessWorkFromWorkList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114144,"/size":224,"@id":"RtlWow64PopAllCrossProcessWorkFromWorkList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541600,"/size":576,"@id":"RtlpAddVectoredHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346960,"/size":560,"@id":"RtlpCopyLegacyContextX86"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1136400,"/size":92,"@id":"RtlpHpPerHeapStackTraceInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1136464,"/size":92,"@id":"RtlpHpPerHeapStackTraceInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305128,"/size":304,"@id":"RtlpHpSegMgrReserve"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357412,"/size":172,"@id":"RtlpResetDriveEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931512,"/size":288,"@id":"RtlpValidateRange"}

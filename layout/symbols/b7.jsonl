@@ -8,9 +8,9 @@
 {"/rva":1372000,"/size":0,"/vaddr":6443822944,"@id":"??_C@_1BI@BNEBIHDD@?$AA?2?$AAF?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd?$AAe?$AAr?$AAs@"}
 {"/rva":1410216,"/size":0,"/vaddr":6443861160,"@id":"??_C@_1BK@ONFLBCMH@?$AA?3?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu@"}
 {"/rva":1299480,"/size":0,"/vaddr":6443750424,"@id":"??_C@_1CK@HDNFKEDH@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAE?$AAT?$AAC?$AAL?$AAI?$AAE?$AAN?$AAT?$AAS@"}
-{"/rva":1200392,"/size":148,"/vaddr":6443651336,"@id":"EtwpInitializeCompression"}
+{"/rva":1200456,"/size":148,"/vaddr":6443651400,"@id":"EtwpInitializeCompression"}
 {"/rva":374272,"/size":76,"/vaddr":6442825216,"@id":"EtwpValidateLoggerInfo"}
-{"/rva":1098492,"/size":56,"/vaddr":6443549436,"@id":"IsHangulLV"}
+{"/rva":1098556,"/size":56,"/vaddr":6443549500,"@id":"IsHangulLV"}
 {"/rva":1675904,"/size":0,"/vaddr":6444126848,"@id":"LdrpMaximumUserModeAddress"}
 {"/rva":656112,"/size":0,"/vaddr":6443107056,"@id":"NtCreateEventPair"}
 {"/rva":656752,"/size":0,"/vaddr":6443107696,"@id":"NtCreateRegistryTransaction"}
@@ -23,9 +23,9 @@
 {"/rva":1028876,"/size":468,"/vaddr":6443479820,"@id":"RtlpGetDefaultLanguageBaseOrParent"}
 {"/rva":495464,"/size":72,"/vaddr":6442946408,"@id":"RtlpOpenThreadToken"}
 {"/rva":432024,"/size":104,"/vaddr":6442882968,"@id":"RtlpOptimizeSRWLockList"}
-{"/rva":1106792,"/size":224,"/vaddr":6443557736,"@id":"RtlpStdExtendLowerWatermark"}
+{"/rva":1106856,"/size":224,"/vaddr":6443557800,"@id":"RtlpStdExtendLowerWatermark"}
 {"/rva":324544,"/size":240,"/vaddr":6442775488,"@id":"RtlpTpWorkUnposted"}
 {"/rva":580528,"/size":352,"/vaddr":6443031472,"@id":"RtlpVerifyAndCommitUILanguageSettings"}
-{"/rva":1414488,"/size":0,"/vaddr":6443865432,"@id":"RtlpXcfgEnabledVolatileFeatures"}
+{"/rva":1414472,"/size":0,"/vaddr":6443865416,"@id":"RtlpXcfgEnabledVolatileFeatures"}
 {"/rva":395792,"/size":320,"/vaddr":6442846736,"@id":"TpAllocWork"}
 {"/rva":529168,"/size":64,"/vaddr":6442980112,"@id":"TpCallbackUnloadDllOnCompletion"}

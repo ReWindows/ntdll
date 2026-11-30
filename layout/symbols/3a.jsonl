@@ -1,12 +1,12 @@
 {"/rva":1361952,"/size":0,"/vaddr":6443812896,"@id":"??_C@_0BI@NFANAMKK@LdrpProtectedCopyMemory@"}
-{"/rva":1410888,"/size":0,"/vaddr":6443861832,"@id":"??_C@_0CJ@IHJLMNBP@?6?6?5?$CK?$CK?$CK?5Resource?5timeout?5?$CI?$CFp?$CJ?5in@"}
+{"/rva":1410872,"/size":0,"/vaddr":6443861816,"@id":"??_C@_0CJ@IHJLMNBP@?6?6?5?$CK?$CK?$CK?5Resource?5timeout?5?$CI?$CFp?$CJ?5in@"}
 {"/rva":1273344,"/size":0,"/vaddr":6443724288,"@id":"??_C@_0DE@FFPIECFN@RTL?3?5Edit?5ntos?2rtl?2generr?4c?5to?5@"}
 {"/rva":1408432,"/size":0,"/vaddr":6443859376,"@id":"??_C@_0DJ@LMJEAJHB@Just?5allocated?5block?5at?5?$CFp?5for?5@"}
 {"/rva":1382144,"/size":0,"/vaddr":6443833088,"@id":"??_C@_0EO@HEAMCGFP@RTL?3?5Pid?4Tid?5?$CFp?4?$CFp?0?5owner?5tid?5?$CF@"}
 {"/rva":1365984,"/size":0,"/vaddr":6443816928,"@id":"??_C@_1DC@OGGBPDH@?$AAU?$AAs?$AAe?$AAI?$AAm?$AAp?$AAe?$AAr?$AAs?$AAo?$AAn?$AAa?$AAt?$AAe?$AAd@"}
 {"/rva":663344,"/size":0,"/vaddr":6443114288,"@id":"NtSaveKeyEx"}
 {"/rva":649888,"/size":16,"/vaddr":6443100832,"@id":"NtdllComboBoxWndProc_W"}
-{"/rva":1219712,"/size":864,"/vaddr":6443670656,"@id":"PsspCaptureThreadInformation"}
+{"/rva":1219776,"/size":864,"/vaddr":6443670720,"@id":"PsspCaptureThreadInformation"}
 {"/rva":13808,"/size":12,"/vaddr":6442464752,"@id":"RtlAddAtomToAtomTable"}
 {"/procedure_size":221,"/rva":1037557,"/size":221,"/vaddr":6443488501,"@id":"RtlCompactHeap$fin$1"}
 {"/rva":365792,"/size":416,"/vaddr":6442816736,"@id":"RtlExpandEnvironmentStrings"}
@@ -15,7 +15,7 @@
 {"/rva":428432,"/size":128,"/vaddr":6442879376,"@id":"RtlIsValidProcessTrustLabelSid"}
 {"/rva":362736,"/size":208,"/vaddr":6442813680,"@id":"RtlOemStringToUnicodeString"}
 {"/rva":318732,"/size":212,"/vaddr":6442769676,"@id":"RtlpDecRefWnfUserSubscription"}
-{"/procedure_size":131,"/rva":1093796,"/size":131,"/vaddr":6443544740,"@id":"RtlpHeapTrkFindStack"}
+{"/procedure_size":131,"/rva":1093860,"/size":131,"/vaddr":6443544804,"@id":"RtlpHeapTrkFindStack"}
 {"/rva":291496,"/size":56,"/vaddr":6442742440,"@id":"RtlpHpEnvFreeVA"}
 {"/rva":74820,"/size":340,"/vaddr":6442525764,"@id":"RtlpSetProcUserMachineLangList"}
 {"/rva":460428,"/size":364,"/vaddr":6442911372,"@id":"SbpUpdateCache"}
