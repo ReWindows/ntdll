@@ -14,11 +14,11 @@
 {"/rva":608928,"/size":0,"/vaddr":6443059872,"@id":"NtSetDefaultUILanguage"}
 {"/rva":482720,"/size":32,"/vaddr":6442933664,"@id":"RtlGetSecurityDescriptorRMControl"}
 {"/rva":73376,"/size":1888,"/vaddr":6442524320,"@id":"RtlRaiseException"}
-{"/procedure_size":142,"/rva":818239,"/size":142,"/vaddr":6443269183,"@id":"RtlReportExceptionEx$fin$0"}
+{"/procedure_size":142,"/rva":818047,"/size":142,"/vaddr":6443268991,"@id":"RtlReportExceptionEx$fin$0"}
 {"/rva":1339800,"/size":0,"/vaddr":6443790744,"@id":"RtlpFreezeTimeBias"}
 {"/rva":1167360,"/size":0,"/vaddr":6443618304,"@id":"RtlpHeapHeaderFieldOffsets"}
 {"/rva":226808,"/size":168,"/vaddr":6442677752,"@id":"RtlpHpLfhSubsegmentSizeBlockInternal"}
-{"/rva":939536,"/size":216,"/vaddr":6443390480,"@id":"RtlpInitRandomExVector"}
+{"/rva":939696,"/size":216,"/vaddr":6443390640,"@id":"RtlpInitRandomExVector"}
 {"/rva":174624,"/size":1104,"/vaddr":6442625568,"@id":"RtlpLowFragHeapFree"}
 {"/rva":479616,"/size":64,"/vaddr":6442930560,"@id":"RtlpUnregisterLockedMemoryZone"}
 {"/rva":604656,"/size":16,"/vaddr":6443055600,"@id":"ZwAddBootEntry"}

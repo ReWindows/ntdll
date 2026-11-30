@@ -1,6 +1,6 @@
 {"/rva":1170584,"/size":0,"/vaddr":6443621528,"@id":"??_C@_1BK@NKPBKDBG@?$AAR?$AAe?$AAs?$AAC?$AAa?$AAc?$AAh?$AAe?$AA?4?$AAu?$AAs?$AAg?$AA?$AA@"}
 {"/rva":1053368,"/size":0,"/vaddr":6443504312,"@id":"??_C@_1DA@IFMDNCPF@?$AAP?$AAo?$AAr?$AAt?$AAa?$AAb?$AAl?$AAe?$AAO?$AAp?$AAe?$AAr?$AAa?$AAt?$AAi?$AAn?$AAg?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
-{"/rva":832304,"/size":72,"/vaddr":6443283248,"@id":"LdrGetFileNameFromLoadAsDataTable"}
+{"/rva":832112,"/size":72,"/vaddr":6443283056,"@id":"LdrGetFileNameFromLoadAsDataTable"}
 {"/procedure_size":29,"/rva":624240,"/size":29,"/vaddr":6443075184,"@id":"LdrpCorInitialize$fin$0"}
 {"/rva":497396,"/size":144,"/vaddr":6442948340,"@id":"LdrpSendShimEngineInitialNotifications"}
 {"/rva":1329986,"/size":0,"/vaddr":6443780930,"@id":"NlsAnsiCodePage"}
@@ -15,7 +15,7 @@
 {"/rva":53136,"/size":16,"/vaddr":6442504080,"@id":"RtlQueryTimeZoneInformation"}
 {"/rva":480176,"/size":168,"/vaddr":6442931120,"@id":"RtlUnlockModuleSection"}
 {"/rva":417844,"/size":220,"/vaddr":6442868788,"@id":"RtlpHpVsChunkComputeCost"}
-{"/rva":823312,"/size":352,"/vaddr":6443274256,"@id":"RtlpWnfRetryTimerCallback"}
+{"/rva":823120,"/size":352,"/vaddr":6443274064,"@id":"RtlpWnfRetryTimerCallback"}
 {"/procedure_size":16,"/rva":624664,"/size":16,"/vaddr":6443075608,"@id":"RtlpWnfWalkUserSubscriptionList$fin$0"}
 {"/procedure_size":39,"/rva":632117,"/size":39,"/vaddr":6443083061,"@id":"TpAllocIoCompletion$fin$0"}
 {"/rva":510632,"/size":264,"/vaddr":6442961576,"@id":"TppInitializeTimerSubQueue"}

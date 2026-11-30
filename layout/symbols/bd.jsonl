@@ -5,7 +5,7 @@
 {"/rva":604176,"/size":0,"/vaddr":6443055120,"@id":"NtCreateSection"}
 {"/rva":608352,"/size":0,"/vaddr":6443059296,"@id":"NtRecoverEnlistment"}
 {"/rva":444192,"/size":92,"/vaddr":6442895136,"@id":"RtlGetDaclSecurityDescriptor"}
-{"/rva":926352,"/size":36,"/vaddr":6443377296,"@id":"RtlIdnToNameprepUnicode"}
+{"/rva":926512,"/size":36,"/vaddr":6443377456,"@id":"RtlIdnToNameprepUnicode"}
 {"/rva":323104,"/size":96,"/vaddr":6442774048,"@id":"RtlInitializeSidEx"}
 {"/rva":421056,"/size":256,"/vaddr":6442872000,"@id":"RtlpAddVectoredHandler"}
 {"/rva":422936,"/size":552,"/vaddr":6442873880,"@id":"RtlpCopyLegacyContextX86"}
@@ -13,7 +13,7 @@
 {"/rva":1341116,"/size":0,"/vaddr":6443792060,"@id":"RtlpDisableHeapLookaside"}
 {"/rva":1050152,"/size":0,"/vaddr":6443501096,"@id":"RtlpDosAUXDevice"}
 {"/rva":285852,"/size":160,"/vaddr":6442736796,"@id":"RtlpResetDriveEnvironment"}
-{"/rva":803960,"/size":216,"/vaddr":6443254904,"@id":"RtlpValidateRange"}
+{"/rva":803768,"/size":216,"/vaddr":6443254712,"@id":"RtlpValidateRange"}
 {"/rva":251156,"/size":44,"/vaddr":6442702100,"@id":"TppDestroyTimer"}
 {"/rva":8340,"/size":156,"/vaddr":6442459284,"@id":"WaitForWerSvc"}
 {"/rva":605360,"/size":16,"/vaddr":6443056304,"@id":"ZwCompactKeys"}

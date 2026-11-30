@@ -1,6 +1,6 @@
 {"/rva":1164720,"/size":0,"/vaddr":6443615664,"@id":"??_C@_0L@JMAFPJMA@ForceFlags?$AA@"}
 {"/rva":1161880,"/size":0,"/vaddr":6443612824,"@id":"??_C@_1BM@EEIHICMO@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAU?$AAI?$AAL?$AAo?$AAc?$AAk?$AA?$AA@"}
-{"/rva":1018096,"/size":152,"/vaddr":6443469040,"@id":"BaseFormatObjectAttributes"}
+{"/rva":1018256,"/size":152,"/vaddr":6443469200,"@id":"BaseFormatObjectAttributes"}
 {"/rva":52704,"/size":240,"/vaddr":6442503648,"@id":"EtwEventWriteEndScenario"}
 {"/rva":58440,"/size":60,"/vaddr":6442509384,"@id":"EtwpFreeRegistration"}
 {"/procedure_size":29,"/rva":625672,"/size":29,"/vaddr":6443076616,"@id":"LdrpInitializeThread$fin$1"}
@@ -13,7 +13,7 @@
 {"/rva":399600,"/size":256,"/vaddr":6442850544,"@id":"RtlAcquireResourceExclusive"}
 {"/rva":610256,"/size":0,"/vaddr":6443061200,"@id":"RtlInterlockedPopEntrySList"}
 {"/rva":167352,"/size":2824,"/vaddr":6442618296,"@id":"RtlpDeCommitFreeBlock"}
-{"/rva":961044,"/size":76,"/vaddr":6443411988,"@id":"RtlpDestroyExecutionRequiredRequest"}
+{"/rva":961204,"/size":76,"/vaddr":6443412148,"@id":"RtlpDestroyExecutionRequiredRequest"}
 {"/rva":401284,"/size":428,"/vaddr":6442852228,"@id":"RtlpDetermineDosPathNameType4"}
 {"/rva":298144,"/size":44,"/vaddr":6442749088,"@id":"RtlpInitializeLangRegistryInfo"}
 {"/rva":509744,"/size":128,"/vaddr":6442960688,"@id":"RtlpTpRevertCapture"}
@@ -23,4 +23,4 @@
 {"/rva":604416,"/size":16,"/vaddr":6443055360,"@id":"ZwAccessCheckByTypeAndAuditAlarm"}
 {"/rva":607312,"/size":16,"/vaddr":6443058256,"@id":"ZwOpenKeyTransactedEx"}
 {"/rva":1061608,"/size":0,"/vaddr":6443512552,"@id":"__real@3fddac670561bb4f"}
-{"/rva":587344,"/size":228,"/vaddr":6443038288,"@id":"wcstok_s"}
+{"/rva":587328,"/size":228,"/vaddr":6443038272,"@id":"wcstok_s"}

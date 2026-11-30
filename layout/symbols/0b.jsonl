@@ -11,10 +11,10 @@
 {"/rva":609728,"/size":0,"/vaddr":6443060672,"@id":"NtThawTransactions"}
 {"/rva":1339672,"/size":0,"/vaddr":6443790616,"@id":"RtlCriticalSectionLock"}
 {"/rva":601392,"/size":132,"/vaddr":6443052336,"@id":"RtlRaiseStatus"}
-{"/rva":960348,"/size":440,"/vaddr":6443411292,"@id":"RtlpHpOptIntoSegmentHeap"}
-{"/rva":793472,"/size":896,"/vaddr":6443244416,"@id":"RtlpProcessReflectionStartup"}
+{"/rva":960508,"/size":440,"/vaddr":6443411452,"@id":"RtlpHpOptIntoSegmentHeap"}
+{"/rva":793280,"/size":896,"/vaddr":6443244224,"@id":"RtlpProcessReflectionStartup"}
 {"/rva":1059912,"/size":0,"/vaddr":6443510856,"@id":"RtlpTpWorkTaskCallbacks"}
-{"/rva":941600,"/size":56,"/vaddr":6443392544,"@id":"RtlpTraceDatabaseFree"}
+{"/rva":941760,"/size":56,"/vaddr":6443392704,"@id":"RtlpTraceDatabaseFree"}
 {"/rva":604880,"/size":16,"/vaddr":6443055824,"@id":"ZwAlpcConnectPortEx"}
 {"/rva":607600,"/size":16,"/vaddr":6443058544,"@id":"ZwPrepareComplete"}
 {"/rva":609232,"/size":16,"/vaddr":6443060176,"@id":"ZwSetIoCompletionEx"}

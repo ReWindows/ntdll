@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12272,"/size":48,"@id":"LdrQueryProcessModuleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773184,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772992,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264512,"/size":264,"@id":"LdrpMapViewOfSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605584,"/size":16,"@id":"NtCreateJobSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607840,"/size":16,"@id":"NtQueryInformationAtom"}
@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321136,"/size":64,"@id":"RtlCopySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468768,"/size":464,"@id":"RtlCreateMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495056,"/size":96,"@id":"RtlNumberOfSetBitsUlongPtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":940576,"/size":304,"@id":"RtlTraceDatabaseCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":940736,"/size":304,"@id":"RtlTraceDatabaseCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405664,"/size":208,"@id":"RtlUnicodeStringToOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71160,"/size":92,"@id":"RtlpFunctionAddressTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223700,"/size":332,"@id":"RtlpGetCachedPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":945992,"/size":160,"@id":"RtlpMuiRegCreateStringPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826900,"/size":106,"@id":"RtlpPlaceActivationContextOnLiveList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946152,"/size":160,"@id":"RtlpMuiRegCreateStringPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826708,"/size":106,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251072,"/size":84,"@id":"TppWorkCallbackEpilog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287832,"/size":12,"@id":"ValidateOptionalString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551264,"/size":1096,"@id":"sin"}

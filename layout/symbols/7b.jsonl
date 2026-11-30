@@ -9,7 +9,7 @@
 {"/rva":1405504,"/size":0,"/vaddr":6443856448,"@id":"LdrpMrdataHeap"}
 {"/procedure_size":26,"/rva":628604,"/size":26,"/vaddr":6443079548,"@id":"LdrpProcessDetachNode$fin$1"}
 {"/rva":606960,"/size":0,"/vaddr":6443057904,"@id":"NtLoadKeyEx"}
-{"/rva":1019280,"/size":192,"/vaddr":6443470224,"@id":"ResCGetRegistryLatestIndex"}
+{"/rva":1019440,"/size":192,"/vaddr":6443470384,"@id":"ResCGetRegistryLatestIndex"}
 {"/rva":146288,"/size":336,"/vaddr":6442597232,"@id":"RtlDeactivateActivationContextUnsafeFast"}
 {"/procedure_size":26,"/rva":633228,"/size":26,"/vaddr":6443084172,"@id":"RtlDeleteTimer$fin$1"}
 {"/rva":486896,"/size":128,"/vaddr":6442937840,"@id":"RtlGetExePath"}
@@ -18,7 +18,7 @@
 {"/rva":396260,"/size":220,"/vaddr":6442847204,"@id":"RtlpHpLfhSlotAddSubsegment"}
 {"/rva":455916,"/size":52,"/vaddr":6442906860,"@id":"RtlpIsProtectedHeap"}
 {"/rva":198432,"/size":384,"/vaddr":6442649376,"@id":"RtlpLfhBlockBitmapAllocate"}
-{"/rva":951656,"/size":456,"/vaddr":6443402600,"@id":"RtlpMuiRegValidateConfigNode"}
+{"/rva":951816,"/size":456,"/vaddr":6443402760,"@id":"RtlpMuiRegValidateConfigNode"}
 {"/procedure_size":27,"/rva":633835,"/size":27,"/vaddr":6443084779,"@id":"RtlpTpIoDllLoaded$fin$0"}
 {"/rva":243504,"/size":0,"/vaddr":6442694448,"@id":"TppAlpcpCallbackEpilog"}
 {"/rva":1335848,"/size":0,"/vaddr":6443786792,"@id":"UseWOW64"}

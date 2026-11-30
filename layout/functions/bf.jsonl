@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606816,"/size":16,"@id":"NtInitializeNlsFiles"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608240,"/size":16,"@id":"NtQueryTimerResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340688,"/size":80,"@id":"RtlActivateActivationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859616,"/size":16,"@id":"RtlExtendMemoryBlockLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859584,"/size":16,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412752,"/size":32,"@id":"RtlSubAuthoritySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366928,"/size":48,"@id":"RtlpInvalidatePathCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347940,"/size":44,"@id":"RtlpSparseBitmapCtxLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500736,"/size":48,"@id":"TpAllocAlpcCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1005952,"/size":64,"@id":"TpCallbackReleaseMutexOnCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006112,"/size":64,"@id":"TpCallbackReleaseMutexOnCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562076,"/size":132,"@id":"_vsprintf_l"}

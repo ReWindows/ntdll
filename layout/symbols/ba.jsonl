@@ -1,4 +1,4 @@
-{"/rva":1014092,"/size":144,"/vaddr":6443465036,"@id":"??$GetEntryIndex@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@$0A@@@YAHPEAU_RESCDIRECTORY@@U_RESCACHEID@@I@Z"}
+{"/rva":1014252,"/size":144,"/vaddr":6443465196,"@id":"??$GetEntryIndex@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@$0A@@@YAHPEAU_RESCDIRECTORY@@U_RESCACHEID@@I@Z"}
 {"/rva":1104528,"/size":0,"/vaddr":6443555472,"@id":"??_C@_0BG@OEKPHNHP@AVrfAPILookupCallback?$AA@"}
 {"/rva":1168056,"/size":0,"/vaddr":6443619000,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corru@"}
 {"/rva":1103656,"/size":0,"/vaddr":6443554600,"@id":"??_C@_0CL@DMEPGNJH@undeleted?5critical?5section?5in?5fr@"}
@@ -11,13 +11,13 @@
 {"/rva":602944,"/size":16,"/vaddr":6443053888,"@id":"NtdllImeWndProcWorker"}
 {"/procedure_size":51,"/rva":535184,"/size":51,"/vaddr":6442986128,"@id":"PsspDumpObject_Process"}
 {"/rva":531084,"/size":292,"/vaddr":6442982028,"@id":"PsspWalkInfoClass_PSS_WALK_AUXILIARY_PAGES"}
-{"/rva":1030784,"/size":164,"/vaddr":6443481728,"@id":"ResCReloadCultureMap"}
-{"/rva":908720,"/size":59,"/vaddr":6443359664,"@id":"RtlDeleteUmsCompletionList"}
+{"/rva":1030944,"/size":164,"/vaddr":6443481888,"@id":"ResCReloadCultureMap"}
+{"/rva":908688,"/size":59,"/vaddr":6443359632,"@id":"RtlDeleteUmsCompletionList"}
 {"/rva":470208,"/size":100,"/vaddr":6442921152,"@id":"RtlGetThreadErrorMode"}
 {"/rva":482032,"/size":80,"/vaddr":6442932976,"@id":"RtlIsPackageSid"}
-{"/rva":885048,"/size":280,"/vaddr":6443335992,"@id":"RtlLockHeapManagerForCloning"}
-{"/rva":791728,"/size":0,"/vaddr":6443242672,"@id":"RtlReadMemoryStream"}
-{"/procedure_size":85,"/rva":904907,"/size":85,"/vaddr":6443355851,"@id":"RtlZeroHeap$fin$1"}
+{"/rva":885016,"/size":280,"/vaddr":6443335960,"@id":"RtlLockHeapManagerForCloning"}
+{"/rva":791536,"/size":0,"/vaddr":6443242480,"@id":"RtlReadMemoryStream"}
+{"/procedure_size":85,"/rva":904875,"/size":85,"/vaddr":6443355819,"@id":"RtlZeroHeap$fin$1"}
 {"/rva":611184,"/size":128,"/vaddr":6443062128,"@id":"RtlpCaptureContext"}
 {"/rva":34336,"/size":24,"/vaddr":6442485280,"@id":"RtlpFlushHeapsCallback"}
 {"/rva":171936,"/size":412,"/vaddr":6442622880,"@id":"RtlpFreeUserBlock"}

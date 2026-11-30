@@ -2,7 +2,7 @@
 {"/rva":1096520,"/size":0,"/vaddr":6443547464,"@id":"??_C@_0DK@PGGGOCMM@Finding?5the?5shim?5engine?5entry?5fa@"}
 {"/rva":1079264,"/size":0,"/vaddr":6443530208,"@id":"??_C@_1CC@NKOFCMFO@?$AAD?$AAO?$AAC?$AAU?$AAM?$AAE?$AAN?$AAT?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
 {"/rva":132992,"/size":180,"/vaddr":6442583936,"@id":"ApiSetpSearchForApiSetHost"}
-{"/procedure_size":35,"/rva":998378,"/size":35,"/vaddr":6443449322,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/procedure_size":35,"/rva":998538,"/size":35,"/vaddr":6443449482,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/rva":38536,"/size":40,"/vaddr":6442489480,"@id":"EtwpFreeStreamIndexMap"}
 {"/rva":471696,"/size":212,"/vaddr":6442922640,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/rva":432864,"/size":200,"/vaddr":6442883808,"@id":"LdrpFindLoadedDllByAddress"}
@@ -18,8 +18,8 @@
 {"/rva":417476,"/size":92,"/vaddr":6442868420,"@id":"RtlpOptimizeConditionVariableWaitList"}
 {"/rva":222448,"/size":80,"/vaddr":6442673392,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":30060,"/size":92,"/vaddr":6442481004,"@id":"RtlpUpdateUCRIndexInsert"}
-{"/rva":819496,"/size":120,"/vaddr":6443270440,"@id":"SetAssertBufferPtrinPeb"}
-{"/rva":1006276,"/size":80,"/vaddr":6443457220,"@id":"TppCheckForTransactions"}
+{"/rva":819304,"/size":120,"/vaddr":6443270248,"@id":"SetAssertBufferPtrinPeb"}
+{"/rva":1006436,"/size":80,"/vaddr":6443457380,"@id":"TppCheckForTransactions"}
 {"/rva":248440,"/size":88,"/vaddr":6442699384,"@id":"TppIopValidateIo"}
 {"/rva":608416,"/size":16,"/vaddr":6443059360,"@id":"ZwRegisterThreadTerminatePort"}
 {"/rva":609200,"/size":16,"/vaddr":6443060144,"@id":"ZwSetIntervalProfile"}

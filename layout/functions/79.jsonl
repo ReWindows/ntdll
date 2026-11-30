@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":788620,"/size":29,"@id":"LdrpInitializeProcess$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788428,"/size":29,"@id":"LdrpInitializeProcess$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605120,"/size":16,"@id":"NtAlpcQueryInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606016,"/size":16,"@id":"NtCreateWnfStateName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608432,"/size":16,"@id":"NtReleaseKeyedEvent"}
@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":609472,"/size":16,"@id":"NtSetUuidSeed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603008,"/size":16,"@id":"NtWorkerFactoryWorkerReady"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515860,"/size":336,"@id":"RXactpCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798688,"/size":128,"@id":"RtlCreateUserSecurityObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":918428,"/size":308,"@id":"RtlIsValidOemCharacter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798496,"/size":128,"@id":"RtlCreateUserSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":918588,"/size":308,"@id":"RtlIsValidOemCharacter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624532,"/size":98,"@id":"RtlUserThreadStart$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822224,"/size":24,"@id":"RtlWnfCompareChangeStamp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887332,"/size":92,"@id":"RtlpCallInterceptRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822032,"/size":24,"@id":"RtlWnfCompareChangeStamp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887300,"/size":92,"@id":"RtlpCallInterceptRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427344,"/size":176,"@id":"RtlpEnsureBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888860,"/size":268,"@id":"RtlpGetContainingRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960160,"/size":28,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815772,"/size":156,"@id":"RtlpWow64CheckRunningSoftwareCpu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888828,"/size":268,"@id":"RtlpGetContainingRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":960320,"/size":28,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815580,"/size":156,"@id":"RtlpWow64CheckRunningSoftwareCpu"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285712,"/size":52,"@id":"WerpProcessId"}
