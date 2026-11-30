@@ -7,7 +7,7 @@
 {"/rva":604112,"/size":0,"/vaddr":6443055056,"@id":"NtYieldExecution"}
 {"/rva":602784,"/size":16,"/vaddr":6443053728,"@id":"NtdllMDIActivateDlgProc_A"}
 {"/rva":791536,"/size":0,"/vaddr":6443242480,"@id":"RtlCommitMemoryStream"}
-{"/rva":969988,"/size":254,"/vaddr":6443420932,"@id":"RtlDebugQueryTagHeap"}
+{"/rva":970012,"/size":254,"/vaddr":6443420956,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":370176,"/size":1344,"/vaddr":6442821120,"@id":"RtlDecompressBufferXpressHuff"}
 {"/rva":459232,"/size":388,"/vaddr":6442910176,"@id":"RtlDeleteFunctionTable"}
 {"/rva":434064,"/size":24,"/vaddr":6442885008,"@id":"RtlGetCurrentTransaction"}
@@ -16,7 +16,7 @@
 {"/rva":495552,"/size":0,"/vaddr":6442946496,"@id":"RtlWow64EnableFsRedirection"}
 {"/rva":435992,"/size":244,"/vaddr":6442886936,"@id":"RtlpAffinitizeSegmentInfoForBucket"}
 {"/rva":847536,"/size":348,"/vaddr":6443298480,"@id":"RtlpCompareKnownAces"}
-{"/rva":978496,"/size":120,"/vaddr":6443429440,"@id":"RtlpGetModifiedProcessCookie"}
+{"/rva":978520,"/size":120,"/vaddr":6443429464,"@id":"RtlpGetModifiedProcessCookie"}
 {"/rva":398716,"/size":260,"/vaddr":6442849660,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":625072,"/size":37,"/vaddr":6443076016,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/procedure_size":79,"/rva":629439,"/size":79,"/vaddr":6443080383,"@id":"RtlpSetUserValueHeapInternal$fin$0"}
@@ -25,5 +25,5 @@
 {"/rva":607488,"/size":16,"/vaddr":6443058432,"@id":"ZwOpenThread"}
 {"/rva":604304,"/size":16,"/vaddr":6443055248,"@id":"ZwResumeThread"}
 {"/rva":1065672,"/size":0,"/vaddr":6443516616,"@id":"__real@3fd5555555555538"}
-{"/rva":571316,"/size":16,"/vaddr":6443022260,"@id":"_controlfp"}
+{"/rva":571332,"/size":16,"/vaddr":6443022276,"@id":"_controlfp"}
 {"/rva":581088,"/size":32,"/vaddr":6443032032,"@id":"_ui64tow_s"}

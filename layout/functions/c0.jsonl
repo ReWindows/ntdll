@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":444896,"/size":16,"@id":"RtlCopyLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845632,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624198,"/size":18,"@id":"RtlCreateUserStack$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971712,"/size":392,"@id":"RtlDebugSetUserFlagsHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971736,"/size":392,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149024,"/size":1172,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826864,"/size":48,"@id":"RtlIsActivationContextActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":935904,"/size":64,"@id":"RtlStdDeleteStackDatabase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":912212,"/size":148,"@id":"RtlpGetHeapBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":978648,"/size":136,"@id":"RtlpHeapLogRangeCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978672,"/size":136,"@id":"RtlpHeapLogRangeCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15260,"/size":76,"@id":"RtlpHpSegHeapAddSegment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981684,"/size":136,"@id":"RtlpLogHeapSubSegmentActivate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975016,"/size":440,"@id":"RtlpValidateHeapHeaders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981708,"/size":136,"@id":"RtlpLogHeapSubSegmentActivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":975040,"/size":440,"@id":"RtlpValidateHeapHeaders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6684,"/size":148,"@id":"TppETWTimerSet"}

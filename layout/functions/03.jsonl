@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":605392,"/size":16,"@id":"NtCompareTokens"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604064,"/size":16,"@id":"NtContinue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609232,"/size":16,"@id":"NtSetIoCompletionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573184,"/size":148,"@id":"RaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573200,"/size":148,"@id":"RaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860032,"/size":96,"@id":"RtlDowncaseUnicodeChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613152,"/size":16,"@id":"RtlFillMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863376,"/size":944,"@id":"RtlFindSetBitsAndClear"}
@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":514788,"/size":44,"@id":"TppIteWakeWaiters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539808,"/size":24,"@id":"__report_rangecheckfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580288,"/size":48,"@id":"_ltoa_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560576,"/size":64,"@id":"strtoul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560384,"/size":64,"@id":"strtoul"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562352,"/size":48,"@id":"wcschr"}

@@ -8,13 +8,13 @@
 {"/rva":418624,"/size":496,"/vaddr":6442869568,"@id":"LdrLoadAlternateResourceModule"}
 {"/rva":612272,"/size":0,"/vaddr":6443063216,"@id":"RcConsolidateFrames"}
 {"/rva":458544,"/size":36,"/vaddr":6442909488,"@id":"RtlUnicodeToMultiByteSize"}
-{"/rva":980588,"/size":100,"/vaddr":6443431532,"@id":"RtlpLogHeapAllocateEvent"}
+{"/rva":980612,"/size":100,"/vaddr":6443431556,"@id":"RtlpLogHeapAllocateEvent"}
 {"/procedure_size":32,"/rva":626414,"/size":32,"/vaddr":6443077358,"@id":"RtlpReAllocateHeap$filt$1"}
-{"/rva":987716,"/size":112,"/vaddr":6443438660,"@id":"RtlpWalkLowFragHeapSegment"}
+{"/rva":987724,"/size":112,"/vaddr":6443438668,"@id":"RtlpWalkLowFragHeapSegment"}
 {"/rva":495824,"/size":64,"/vaddr":6442946768,"@id":"RtlpWnfMetaCallbackProc"}
 {"/rva":510320,"/size":100,"/vaddr":6442961264,"@id":"TpUnreserveTaskPost"}
 {"/rva":468528,"/size":92,"/vaddr":6442919472,"@id":"TppIopFree"}
 {"/rva":1331104,"/size":0,"/vaddr":6443782048,"@id":"UnicodeDefaultChar"}
 {"/rva":8020,"/size":84,"/vaddr":6442458964,"@id":"WerpFreeSid"}
 {"/rva":608368,"/size":16,"/vaddr":6443059312,"@id":"ZwRecoverResourceManager"}
-{"/rva":558768,"/size":208,"/vaddr":6443009712,"@id":"strncmp"}
+{"/rva":558576,"/size":208,"/vaddr":6443009520,"@id":"strncmp"}

@@ -13,7 +13,7 @@
 {"/rva":1057192,"/size":0,"/vaddr":6443508136,"@id":"RtlpAppPackageAuthority"}
 {"/rva":430476,"/size":148,"/vaddr":6442881420,"@id":"RtlpCommitQueryDebugInfo"}
 {"/rva":44468,"/size":300,"/vaddr":6442495412,"@id":"RtlpCreateSerializationGroup"}
-{"/rva":978616,"/size":32,"/vaddr":6443429560,"@id":"RtlpHeapHandleError"}
+{"/rva":978640,"/size":32,"/vaddr":6443429584,"@id":"RtlpHeapHandleError"}
 {"/rva":1340880,"/size":0,"/vaddr":6443791824,"@id":"RtlpHpMetadataHeapInitVar"}
 {"/rva":519428,"/size":92,"/vaddr":6442970372,"@id":"TppAreNodeWorkersSteadyState"}
 {"/rva":606656,"/size":16,"/vaddr":6443057600,"@id":"ZwGetCurrentProcessorNumberEx"}
@@ -22,4 +22,4 @@
 {"/rva":543872,"/size":16,"/vaddr":6442994816,"@id":"_stricmp"}
 {"/rva":583440,"/size":96,"/vaddr":6443034384,"@id":"_strset_s"}
 {"/rva":593756,"/size":280,"/vaddr":6443044700,"@id":"_swoutput_s"}
-{"/rva":554608,"/size":800,"/vaddr":6443005552,"@id":"qsort"}
+{"/rva":554416,"/size":800,"/vaddr":6443005360,"@id":"qsort"}

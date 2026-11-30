@@ -9,7 +9,7 @@
 {"/rva":260512,"/size":260,"/vaddr":6442711456,"@id":"LdrpGetFullPath"}
 {"/rva":472504,"/size":136,"/vaddr":6442923448,"@id":"LdrpLogDeprecatedDllEtwEvent"}
 {"/rva":608160,"/size":0,"/vaddr":6443059104,"@id":"NtQuerySemaphore"}
-{"/procedure_size":39,"/rva":973384,"/size":39,"/vaddr":6443424328,"@id":"RtlDebugZeroHeap$fin$1"}
+{"/procedure_size":39,"/rva":973408,"/size":39,"/vaddr":6443424352,"@id":"RtlDebugZeroHeap$fin$1"}
 {"/rva":427520,"/size":32,"/vaddr":6442878464,"@id":"RtlGetCriticalSectionRecursionCount"}
 {"/rva":127376,"/size":308,"/vaddr":6442578320,"@id":"RtlLcidToLocaleName"}
 {"/rva":470640,"/size":120,"/vaddr":6442921584,"@id":"RtlPublishWnfStateData"}
@@ -27,7 +27,7 @@
 {"/rva":606400,"/size":16,"/vaddr":6443057344,"@id":"ZwFilterToken"}
 {"/rva":1065664,"/size":0,"/vaddr":6443516608,"@id":"__real@3fd5555555550877"}
 {"/rva":1067056,"/size":0,"/vaddr":6443518000,"@id":"__real@3fe62e42e0000000"}
-{"/rva":575336,"/size":316,"/vaddr":6443026280,"@id":"_decomp"}
+{"/rva":575352,"/size":316,"/vaddr":6443026296,"@id":"_decomp"}
 {"/rva":542208,"/size":192,"/vaddr":6442993152,"@id":"_lfind"}
 {"/rva":11180,"/size":100,"/vaddr":6442462124,"@id":"adapt"}
 {"/procedure_size":74,"/rva":596476,"/size":74,"/vaddr":6443047420,"@id":"write_multi_char#2"}

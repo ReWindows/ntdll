@@ -17,7 +17,7 @@
 {"/rva":1071744,"/size":0,"/vaddr":6443522688,"@id":"RtlpBucketSizeIndexReuseThreshold"}
 {"/rva":874848,"/size":544,"/vaddr":6443325792,"@id":"RtlpConvertCultureNamesToLCIDs"}
 {"/rva":361732,"/size":32,"/vaddr":6442812676,"@id":"RtlpHpLargeLockAcquire"}
-{"/rva":988620,"/size":120,"/vaddr":6443439564,"@id":"RtlpHpSegReportPageRange"}
+{"/rva":988628,"/size":120,"/vaddr":6443439572,"@id":"RtlpHpSegReportPageRange"}
 {"/rva":298188,"/size":356,"/vaddr":6442749132,"@id":"RtlpMuiRegCreateAndLoadRegistryInfo"}
 {"/rva":400064,"/size":48,"/vaddr":6442851008,"@id":"RtlpNonNegativeDecrement"}
 {"/rva":354864,"/size":256,"/vaddr":6442805808,"@id":"RtlpResUltimateFallbackInfo"}
@@ -29,4 +29,4 @@
 {"/rva":603616,"/size":16,"/vaddr":6443054560,"@id":"ZwSetInformationFile"}
 {"/rva":560640,"/size":720,"/vaddr":6443011584,"@id":"tan"}
 {"/rva":561904,"/size":112,"/vaddr":6443012848,"@id":"toupper"}
-{"/procedure_size":71,"/rva":567268,"/size":71,"/vaddr":6443018212,"@id":"write_char#3"}
+{"/procedure_size":71,"/rva":567284,"/size":71,"/vaddr":6443018228,"@id":"write_char#3"}

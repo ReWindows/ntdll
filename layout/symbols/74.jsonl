@@ -9,7 +9,7 @@
 {"/rva":604304,"/size":0,"/vaddr":6443055248,"@id":"NtResumeThread"}
 {"/rva":608944,"/size":0,"/vaddr":6443059888,"@id":"NtSetDriverEntryOrder"}
 {"/rva":866736,"/size":336,"/vaddr":6443317680,"@id":"RtlBarrierForDelete"}
-{"/procedure_size":39,"/rva":972946,"/size":39,"/vaddr":6443423890,"@id":"RtlDebugSizeHeap$fin$1"}
+{"/procedure_size":39,"/rva":972970,"/size":39,"/vaddr":6443423914,"@id":"RtlDebugSizeHeap$fin$1"}
 {"/rva":915616,"/size":336,"/vaddr":6443366560,"@id":"RtlEthernetStringToAddressA"}
 {"/rva":129152,"/size":80,"/vaddr":6442580096,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":436640,"/size":272,"/vaddr":6442887584,"@id":"RtlSidHashLookup"}
@@ -18,4 +18,4 @@
 {"/rva":302688,"/size":160,"/vaddr":6442753632,"@id":"RtlpMuiRegGetLanguageSpec"}
 {"/rva":347628,"/size":32,"/vaddr":6442798572,"@id":"RtlpSparseBitmapCtxUnlockShared"}
 {"/rva":603792,"/size":16,"/vaddr":6443054736,"@id":"ZwEnumerateKey"}
-{"/procedure_size":564,"/rva":559904,"/size":564,"/vaddr":6443010848,"@id":"strtoxlX"}
+{"/procedure_size":564,"/rva":559712,"/size":564,"/vaddr":6443010656,"@id":"strtoxlX"}

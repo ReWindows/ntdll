@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":605264,"/size":16,"@id":"NtCancelSynchronousIoFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607120,"/size":16,"@id":"NtModifyBootEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494016,"/size":324,"@id":"RtlCompactHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972916,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972992,"/size":104,"@id":"RtlDebugWalkHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972940,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":973016,"/size":104,"@id":"RtlDebugWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174336,"/size":288,"@id":"RtlFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487024,"/size":32,"@id":"RtlFreeOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95296,"/size":68,"@id":"RtlImageRvaToSection"}
@@ -23,4 +23,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5884,"/size":132,"@id":"TppETWCallbackDequeue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":953052,"/size":872,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540960,"/size":48,"@id":"ispunct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553280,"/size":48,"@id":"iswctype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553088,"/size":48,"@id":"iswctype"}

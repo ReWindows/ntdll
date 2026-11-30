@@ -12,8 +12,8 @@
 {"/rva":607120,"/size":0,"/vaddr":6443058064,"@id":"NtModifyBootEntry"}
 {"/rva":612272,"/size":416,"/vaddr":6443063216,"@id":"RcFrameConsolidation"}
 {"/rva":494016,"/size":324,"/vaddr":6442944960,"@id":"RtlCompactHeap"}
-{"/procedure_size":30,"/rva":972916,"/size":30,"/vaddr":6443423860,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/rva":972992,"/size":104,"/vaddr":6443423936,"@id":"RtlDebugWalkHeap"}
+{"/procedure_size":30,"/rva":972940,"/size":30,"/vaddr":6443423884,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/rva":973016,"/size":104,"/vaddr":6443423960,"@id":"RtlDebugWalkHeap"}
 {"/rva":174336,"/size":288,"/vaddr":6442625280,"@id":"RtlFreeHeap"}
 {"/rva":487024,"/size":32,"/vaddr":6442937968,"@id":"RtlFreeOemString"}
 {"/rva":95296,"/size":0,"/vaddr":6442546240,"@id":"RtlImageRvaToSection"}
@@ -32,4 +32,4 @@
 {"/rva":953052,"/size":872,"/vaddr":6443403996,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/rva":1061560,"/size":0,"/vaddr":6443512504,"@id":"__real@3f9f2d2116f053f2"}
 {"/rva":540960,"/size":48,"/vaddr":6442991904,"@id":"ispunct"}
-{"/rva":553280,"/size":48,"/vaddr":6443004224,"@id":"iswctype"}
+{"/rva":553088,"/size":48,"/vaddr":6443004032,"@id":"iswctype"}
