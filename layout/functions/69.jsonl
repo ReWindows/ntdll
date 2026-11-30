@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":851728,"/size":204,"@id":"LdrpIsSubstringFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851624,"/size":204,"@id":"LdrpIsSubstringFound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277296,"/size":96,"@id":"LdrpLogError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642336,"/size":32,"@id":"NtOpenMutant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647648,"/size":32,"@id":"NtUnlockVirtualMemory"}
@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":563936,"/size":480,"@id":"RtlExpandHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":768,"@id":"RtlFindClearBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538384,"/size":48,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889396,"/size":100,"@id":"RtlWideCharArrayCopyStringWorker#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889300,"/size":100,"@id":"RtlWideCharArrayCopyStringWorker#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394676,"/size":212,"@id":"RtlpHpLfhCacheEmpty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031664,"/size":64,"@id":"RtlpNtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031568,"/size":64,"@id":"RtlpNtCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168088,"/size":136,"@id":"RtlpQueryInformationActivationContextBasicInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1080768,"/size":96,"@id":"TpAlpcRegisterCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1080672,"/size":96,"@id":"TpAlpcRegisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504144,"/size":96,"@id":"TpCancelAsyncIoOperation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664979,"/size":149,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624368,"/size":96,"@id":"_sinput_s"}

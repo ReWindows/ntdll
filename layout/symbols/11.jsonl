@@ -1,7 +1,7 @@
 {"/rva":1147232,"/size":0,"/vaddr":6443598176,"@id":"??_C@_04FIHNOPOL@asin?$AA@"}
-{"/rva":1196920,"/size":0,"/vaddr":6443647864,"@id":"??_C@_0CC@KEOGGFBA@LdrpInitializeShimDllDependencie@"}
-{"/rva":1201344,"/size":0,"/vaddr":6443652288,"@id":"??_C@_0EK@PGMPGCEN@Initializing?5the?5application?5ver@"}
-{"/rva":1220920,"/size":0,"/vaddr":6443671864,"@id":"??_C@_1BG@FHGJKDOD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAT?$AAa?$AAg?$AAs?$AA?$AA@"}
+{"/rva":1199256,"/size":0,"/vaddr":6443650200,"@id":"??_C@_0CC@KEOGGFBA@LdrpInitializeShimDllDependencie@"}
+{"/rva":1201360,"/size":0,"/vaddr":6443652304,"@id":"??_C@_0EK@PGMPGCEN@Initializing?5the?5application?5ver@"}
+{"/rva":1220936,"/size":0,"/vaddr":6443671880,"@id":"??_C@_1BG@FHGJKDOD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAT?$AAa?$AAg?$AAs?$AA?$AA@"}
 {"/rva":1425024,"/size":0,"/vaddr":6443875968,"@id":"FastPebLock"}
 {"/rva":231984,"/size":736,"/vaddr":6442682928,"@id":"LdrShutdownThread"}
 {"/rva":244448,"/size":444,"/vaddr":6442695392,"@id":"LdrpApplyFileNameRedirection"}
@@ -11,10 +11,10 @@
 {"/procedure_size":30,"/rva":665637,"/size":30,"/vaddr":6443116581,"@id":"RtlDeleteTimerQueueEx$fin$0"}
 {"/rva":198336,"/size":96,"/vaddr":6442649280,"@id":"RtlFindAceByType"}
 {"/rva":45488,"/size":0,"/vaddr":6442496432,"@id":"RtlGuardRestoreContext"}
-{"/rva":950424,"/size":264,"/vaddr":6443401368,"@id":"RtlUnicodeStringToLcid"}
+{"/rva":950328,"/size":264,"/vaddr":6443401272,"@id":"RtlUnicodeStringToLcid"}
 {"/rva":53984,"/size":432,"/vaddr":6442504928,"@id":"RtlpLookupFunctionEntryForStackWalks"}
-{"/procedure_size":33,"/rva":891947,"/size":33,"/vaddr":6443342891,"@id":"RtlpPlaceActivationContextOnLiveList$fin$0"}
-{"/rva":938144,"/size":0,"/vaddr":6443389088,"@id":"RtlxUnicodeStringToAnsiSize"}
+{"/procedure_size":33,"/rva":891851,"/size":33,"/vaddr":6443342795,"@id":"RtlpPlaceActivationContextOnLiveList$fin$0"}
+{"/rva":938048,"/size":0,"/vaddr":6443388992,"@id":"RtlxUnicodeStringToAnsiSize"}
 {"/rva":539008,"/size":16,"/vaddr":6442989952,"@id":"SwitchedRtlGetVersion_WinBLUE"}
 {"/rva":634544,"/size":32,"/vaddr":6443085488,"@id":"ZwAccessCheckAndAuditAlarm"}
 {"/rva":638016,"/size":32,"/vaddr":6443088960,"@id":"ZwCommitRegistryTransaction"}

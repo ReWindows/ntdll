@@ -1,12 +1,12 @@
 {"/rva":1147224,"/size":0,"/vaddr":6443598168,"@id":"??_C@_04FJHINJAO@tanh?$AA@"}
 {"/rva":1143544,"/size":0,"/vaddr":6443594488,"@id":"??_C@_04GFPJNGEK@ceil?$AA@"}
-{"/rva":1248544,"/size":0,"/vaddr":6443699488,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
-{"/rva":1251288,"/size":0,"/vaddr":6443702232,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
-{"/rva":884292,"/size":252,"/vaddr":6443335236,"@id":"GetShipAssertBuffer"}
+{"/rva":1248560,"/size":0,"/vaddr":6443699504,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
+{"/rva":1251304,"/size":0,"/vaddr":6443702248,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
+{"/rva":884196,"/size":252,"/vaddr":6443335140,"@id":"GetShipAssertBuffer"}
 {"/rva":178988,"/size":176,"/vaddr":6442629932,"@id":"LdrpGenSecurityCookie"}
 {"/rva":1425896,"/size":0,"/vaddr":6443876840,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":272104,"/size":524,"/vaddr":6442723048,"@id":"LdrpProcessWork"}
-{"/rva":899984,"/size":224,"/vaddr":6443350928,"@id":"LdrpTraceLoadMUIDll"}
+{"/rva":899888,"/size":224,"/vaddr":6443350832,"@id":"LdrpTraceLoadMUIDll"}
 {"/rva":643968,"/size":0,"/vaddr":6443094912,"@id":"NtQueryPortInformationProcess"}
 {"/rva":444816,"/size":176,"/vaddr":6442895760,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/rva":226720,"/size":412,"/vaddr":6442677664,"@id":"RtlValidAcl"}
@@ -15,7 +15,7 @@
 {"/rva":513920,"/size":0,"/vaddr":6442964864,"@id":"RtlpHpAppCompatDontChangePolicy"}
 {"/rva":400592,"/size":68,"/vaddr":6442851536,"@id":"RtlpHpTagContextFindFreeTag"}
 {"/rva":385248,"/size":140,"/vaddr":6442836192,"@id":"RtlpHpVaMgrCtxAllocatorReference"}
-{"/rva":1148720,"/size":0,"/vaddr":6443599664,"@id":"RtlpLfhBucketIndexMap"}
+{"/rva":1150960,"/size":0,"/vaddr":6443601904,"@id":"RtlpLfhBucketIndexMap"}
 {"/rva":397640,"/size":1224,"/vaddr":6442848584,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/rva":288784,"/size":720,"/vaddr":6442739728,"@id":"RtlpTpWorkCallback"}
 {"/rva":634160,"/size":32,"/vaddr":6443085104,"@id":"ZwCreateKey"}

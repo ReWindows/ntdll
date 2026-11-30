@@ -1,12 +1,12 @@
-{"/rva":1241752,"/size":0,"/vaddr":6443692696,"@id":"??_C@_0BN@DNAIKFFE@Critical?5error?5detected?5?$CFlx?6?$AA@"}
-{"/rva":1204144,"/size":0,"/vaddr":6443655088,"@id":"??_C@_1BI@CPNGMKLH@?$AAv?$AAr?$AAf?$AAc?$AAo?$AAr?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":1200960,"/size":0,"/vaddr":6443651904,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":1075312,"/size":96,"/vaddr":6443526256,"@id":"EtwCreateTraceInstanceId"}
+{"/rva":1241768,"/size":0,"/vaddr":6443692712,"@id":"??_C@_0BN@DNAIKFFE@Critical?5error?5detected?5?$CFlx?6?$AA@"}
+{"/rva":1204160,"/size":0,"/vaddr":6443655104,"@id":"??_C@_1BI@CPNGMKLH@?$AAv?$AAr?$AAf?$AAc?$AAo?$AAr?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":1200976,"/size":0,"/vaddr":6443651920,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
+{"/rva":1075216,"/size":96,"/vaddr":6443526160,"@id":"EtwCreateTraceInstanceId"}
 {"/rva":202844,"/size":744,"/vaddr":6442653788,"@id":"InitializeTEBUserLangList"}
 {"/rva":635472,"/size":0,"/vaddr":6443086416,"@id":"NtYieldExecution"}
 {"/rva":632992,"/size":16,"/vaddr":6443083936,"@id":"NtdllMDIActivateDlgProc_A"}
-{"/rva":854912,"/size":0,"/vaddr":6443305856,"@id":"RtlCommitMemoryStream"}
-{"/rva":1049456,"/size":254,"/vaddr":6443500400,"@id":"RtlDebugQueryTagHeap"}
+{"/rva":854816,"/size":0,"/vaddr":6443305760,"@id":"RtlCommitMemoryStream"}
+{"/rva":1049360,"/size":254,"/vaddr":6443500304,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":539616,"/size":1312,"/vaddr":6442990560,"@id":"RtlDecompressBufferXpressHuff"}
 {"/rva":434864,"/size":464,"/vaddr":6442885808,"@id":"RtlDeleteFunctionTable"}
 {"/rva":467616,"/size":20,"/vaddr":6442918560,"@id":"RtlGetCurrentTransaction"}
@@ -15,7 +15,7 @@
 {"/rva":538864,"/size":0,"/vaddr":6442989808,"@id":"RtlWow64EnableFsRedirection"}
 {"/rva":476920,"/size":236,"/vaddr":6442927864,"@id":"RtlpAffinitizeSegmentInfoForBucket"}
 {"/rva":279000,"/size":200,"/vaddr":6442729944,"@id":"RtlpCompareKnownAces"}
-{"/rva":1032772,"/size":112,"/vaddr":6443483716,"@id":"RtlpGetModifiedProcessCookie"}
+{"/rva":1032676,"/size":112,"/vaddr":6443483620,"@id":"RtlpGetModifiedProcessCookie"}
 {"/rva":473852,"/size":228,"/vaddr":6442924796,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":661344,"/size":37,"/vaddr":6443112288,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/rva":50336,"/size":3648,"/vaddr":6442501280,"@id":"RtlpWalkFrameChain"}

@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639680,"/size":32,"@id":"NtDeleteBootEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642304,"/size":32,"@id":"NtOpenKeyedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":48,"@id":"RtlAcquireReleaseSRWLockExclusive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":945152,"/size":48,"@id":"RtlGetSystemBootStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":945056,"/size":48,"@id":"RtlGetSystemBootStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508320,"/size":16,"@id":"RtlInitializeBitMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530160,"/size":32,"@id":"RtlIsStateSeparationEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313124,"/size":36,"@id":"RtlpAllocateEnvBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301848,"/size":232,"@id":"RtlpCreateWnfUserSubscription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066508,"/size":276,"@id":"RtlpHeapExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066412,"/size":276,"@id":"RtlpHeapExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389216,"/size":184,"@id":"RtlpHpEnvAllocVA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77648,"/size":992,"@id":"RtlpInsertFreeBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207836,"/size":140,"@id":"RtlpMuiRegCreateLanguageList"}

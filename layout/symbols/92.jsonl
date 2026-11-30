@@ -1,8 +1,8 @@
-{"/rva":1208648,"/size":0,"/vaddr":6443659592,"@id":"??_C@_0CJ@GIJFBGBH@RtlDeactivateActivationContextUn@"}
-{"/rva":1242704,"/size":0,"/vaddr":6443693648,"@id":"??_C@_0GN@CEMLJLGA@This?5means?5the?5data?5could?5not?5be@"}
+{"/rva":1208664,"/size":0,"/vaddr":6443659608,"@id":"??_C@_0CJ@GIJFBGBH@RtlDeactivateActivationContextUn@"}
+{"/rva":1242720,"/size":0,"/vaddr":6443693664,"@id":"??_C@_0GN@CEMLJLGA@This?5means?5the?5data?5could?5not?5be@"}
 {"/rva":1131528,"/size":0,"/vaddr":6443582472,"@id":"??_C@_0O@BAFDFOCI@RtlUnlockHeap?$AA@"}
 {"/rva":1130016,"/size":0,"/vaddr":6443580960,"@id":"??_C@_1HG@LDHOILNO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
-{"/rva":851568,"/size":160,"/vaddr":6443302512,"@id":"LdrpInitializeProcessWrapperFilter"}
+{"/rva":851464,"/size":160,"/vaddr":6443302408,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/rva":461232,"/size":144,"/vaddr":6442912176,"@id":"LdrpQueueWork"}
 {"/rva":646080,"/size":0,"/vaddr":6443097024,"@id":"NtSetInformationSymbolicLink"}
 {"/rva":1418264,"/size":0,"/vaddr":6443869208,"@id":"PrivateLoggerNotificationEntry"}
@@ -10,10 +10,10 @@
 {"/rva":491344,"/size":52,"/vaddr":6442942288,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/rva":513920,"/size":0,"/vaddr":6442964864,"@id":"RtlInitMemoryStream"}
 {"/rva":561280,"/size":340,"/vaddr":6443012224,"@id":"RtlNumberOfSetBits"}
-{"/rva":977232,"/size":1209,"/vaddr":6443428176,"@id":"RtlZeroHeap"}
+{"/rva":977136,"/size":1209,"/vaddr":6443428080,"@id":"RtlZeroHeap"}
 {"/rva":140780,"/size":404,"/vaddr":6442591724,"@id":"RtlpAllocateUserBlock"}
 {"/rva":382564,"/size":148,"/vaddr":6442833508,"@id":"RtlpDestroyHeapSegment"}
-{"/procedure_size":237,"/rva":998456,"/size":237,"/vaddr":6443449400,"@id":"RtlpHeapTrkReportResult"}
+{"/procedure_size":237,"/rva":998360,"/size":237,"/vaddr":6443449304,"@id":"RtlpHeapTrkReportResult"}
 {"/rva":1419888,"/size":0,"/vaddr":6443870832,"@id":"RtlpLeakHeap"}
 {"/rva":298188,"/size":148,"/vaddr":6442749132,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
 {"/procedure_size":241,"/rva":666632,"/size":241,"/vaddr":6443117576,"@id":"TpAllocPoolInternal$fin$2"}

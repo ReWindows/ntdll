@@ -1,11 +1,11 @@
-{"/rva":1218120,"/size":0,"/vaddr":6443669064,"@id":"??_C@_0BK@FJIJAMGM@Critical?5section?5address?4?$AA@"}
-{"/rva":1207568,"/size":0,"/vaddr":6443658512,"@id":"??_C@_0BP@KOOLJGCC@sxsisol_SearchActCtxForDllName?$AA@"}
-{"/rva":1194200,"/size":0,"/vaddr":6443645144,"@id":"??_C@_0P@FKPDOJLJ@DLL?5name?3?5?$CFwZ?6?$AA@"}
-{"/rva":1200816,"/size":0,"/vaddr":6443651760,"@id":"??_C@_1CM@KFDKIEKO@?$AAU?$AAn?$AAl?$AAo?$AAa?$AAd?$AAE?$AAv?$AAe?$AAn?$AAt?$AAT?$AAr?$AAa?$AAc?$AAe?$AAD?$AAe?$AAp?$AAt?$AAh?$AA?$AA@"}
+{"/rva":1218136,"/size":0,"/vaddr":6443669080,"@id":"??_C@_0BK@FJIJAMGM@Critical?5section?5address?4?$AA@"}
+{"/rva":1207584,"/size":0,"/vaddr":6443658528,"@id":"??_C@_0BP@KOOLJGCC@sxsisol_SearchActCtxForDllName?$AA@"}
+{"/rva":1196560,"/size":0,"/vaddr":6443647504,"@id":"??_C@_0P@FKPDOJLJ@DLL?5name?3?5?$CFwZ?6?$AA@"}
+{"/rva":1200832,"/size":0,"/vaddr":6443651776,"@id":"??_C@_1CM@KFDKIEKO@?$AAU?$AAn?$AAl?$AAo?$AAa?$AAd?$AAE?$AAv?$AAe?$AAn?$AAt?$AAT?$AAr?$AAa?$AAc?$AAe?$AAD?$AAe?$AAp?$AAt?$AAh?$AA?$AA@"}
 {"/rva":9508,"/size":204,"/vaddr":6442460452,"@id":"EtwpDisableTraceProviders"}
-{"/rva":1077168,"/size":831,"/vaddr":6443528112,"@id":"EtwpTraceUmMessage"}
+{"/rva":1077072,"/size":831,"/vaddr":6443528016,"@id":"EtwpTraceUmMessage"}
 {"/rva":352448,"/size":48,"/vaddr":6442803392,"@id":"LdrGetProcedureAddressEx"}
-{"/rva":852912,"/size":672,"/vaddr":6443303856,"@id":"LdrpQueryIllegalCWDDevices"}
+{"/rva":852808,"/size":672,"/vaddr":6443303752,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/rva":416864,"/size":208,"/vaddr":6442867808,"@id":"MD5Final"}
 {"/rva":642688,"/size":0,"/vaddr":6443093632,"@id":"NtOpenTimer"}
 {"/rva":633776,"/size":0,"/vaddr":6443084720,"@id":"NtQueryInformationFile"}
@@ -13,7 +13,7 @@
 {"/rva":647488,"/size":0,"/vaddr":6443098432,"@id":"NtUnloadDriver"}
 {"/rva":635088,"/size":0,"/vaddr":6443086032,"@id":"NtWriteVirtualMemory"}
 {"/rva":123536,"/size":144,"/vaddr":6442574480,"@id":"RtlLeaveCriticalSection"}
-{"/rva":1001184,"/size":32,"/vaddr":6443452128,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
+{"/rva":1001088,"/size":32,"/vaddr":6443452032,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
 {"/rva":295424,"/size":352,"/vaddr":6442746368,"@id":"RtlReportSilentProcessExit"}
 {"/rva":461712,"/size":380,"/vaddr":6442912656,"@id":"RtlpMuiRegTryToAppendLanguageName"}
 {"/rva":511472,"/size":288,"/vaddr":6442962416,"@id":"RtlpNtQueryValueKey"}
