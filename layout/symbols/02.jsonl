@@ -7,7 +7,7 @@
 {"/rva":1330032,"/size":0,"/vaddr":6443780976,"@id":"NlsUnicodeToMbOemData"}
 {"/rva":609152,"/size":0,"/vaddr":6443060096,"@id":"NtSetInformationTransactionManager"}
 {"/procedure_size":47,"/rva":535120,"/size":47,"/vaddr":6442986064,"@id":"PsspDumpObject_Semaphore"}
-{"/procedure_size":332,"/rva":576804,"/size":332,"/vaddr":6443027748,"@id":"ReadStringDelimited"}
+{"/procedure_size":332,"/rva":576788,"/size":332,"/vaddr":6443027732,"@id":"ReadStringDelimited"}
 {"/rva":473072,"/size":32,"/vaddr":6442924016,"@id":"RtlCompressWorkSpaceSizeLZNT1"}
 {"/procedure_size":39,"/rva":972158,"/size":39,"/vaddr":6443423102,"@id":"RtlDebugSetUserFlagsHeap$fin$1"}
 {"/rva":370016,"/size":160,"/vaddr":6442820960,"@id":"RtlDecompressBufferEx"}
@@ -18,7 +18,7 @@
 {"/rva":1093056,"/size":0,"/vaddr":6443544000,"@id":"RtlProtectedAccess"}
 {"/rva":940528,"/size":80,"/vaddr":6443391472,"@id":"RtlStackTraceHashFunction"}
 {"/rva":30296,"/size":104,"/vaddr":6442481240,"@id":"RtlpCreateHeapEncoding"}
-{"/rva":600708,"/size":88,"/vaddr":6443051652,"@id":"RtlpTrivialFunction"}
+{"/rva":600712,"/size":88,"/vaddr":6443051656,"@id":"RtlpTrivialFunction"}
 {"/rva":296564,"/size":252,"/vaddr":6442747508,"@id":"RtlpUpdateTEBLanguage"}
 {"/rva":324384,"/size":4580,"/vaddr":6442775328,"@id":"SHATransform"}
 {"/rva":1341068,"/size":0,"/vaddr":6443792012,"@id":"SecurityCookieInitialized"}

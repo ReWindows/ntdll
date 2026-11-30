@@ -21,12 +21,12 @@
 {"/rva":175840,"/size":1440,"/vaddr":6442626784,"@id":"RtlpHpFreeWithExceptionProtection"}
 {"/rva":360256,"/size":432,"/vaddr":6442811200,"@id":"RtlpHpLargeReAlloc"}
 {"/procedure_size":41,"/rva":629777,"/size":41,"/vaddr":6443080721,"@id":"RtlpQueryPseudoEnvironmentVariable$fin$0"}
-{"/rva":600796,"/size":512,"/vaddr":6443051740,"@id":"RtlpUnwindEpilogue"}
+{"/rva":600800,"/size":512,"/vaddr":6443051744,"@id":"RtlpUnwindEpilogue"}
 {"/rva":431516,"/size":40,"/vaddr":6442882460,"@id":"RtlpValidateSDOffsetAndSize"}
 {"/rva":245056,"/size":80,"/vaddr":6442696000,"@id":"TppIopCallbackEpilog"}
 {"/rva":607632,"/size":16,"/vaddr":6443058576,"@id":"ZwPrivilegeCheck"}
 {"/rva":607872,"/size":16,"/vaddr":6443058816,"@id":"ZwQueryInformationJobObject"}
 {"/rva":609488,"/size":16,"/vaddr":6443060432,"@id":"ZwSetVolumeInformationFile"}
 {"/rva":1067152,"/size":0,"/vaddr":6443518096,"@id":"__real@bfe5c28f5c28f5c3"}
-{"/rva":574292,"/size":104,"/vaddr":6443025236,"@id":"_handle_qnan1"}
+{"/rva":574276,"/size":104,"/vaddr":6443025220,"@id":"_handle_qnan1"}
 {"/rva":586784,"/size":272,"/vaddr":6443037728,"@id":"wcsncat_s"}

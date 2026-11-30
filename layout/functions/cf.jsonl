@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430304,"/size":172,"@id":"LdrQueryInLoadOrderModuleList32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766168,"/size":248,"@id":"LdrpAppxEtwIntegrityFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348980,"/size":1076,"@id":"LdrpHandleTlsData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031872,"/size":436,"@id":"ResCDirectoryValidateEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027056,"/size":228,"@id":"ResCGetHighestConsecutiveCacheIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031880,"/size":436,"@id":"ResCDirectoryValidateEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027208,"/size":228,"@id":"ResCGetHighestConsecutiveCacheIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338576,"/size":292,"@id":"RtlCreateVirtualAccountSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445376,"/size":624,"@id":"RtlGetUserPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800325,"/size":27,"@id":"RtlQueryProcessBackTraceInformation$fin$0"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":247200,"/size":256,"@id":"TpSetWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511936,"/size":80,"@id":"TpWaitOutstandingCallbackCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630977,"/size":32,"@id":"TppPoolRemoveWorker$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575828,"/size":132,"@id":"_ctrlfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575812,"/size":132,"@id":"_ctrlfp"}

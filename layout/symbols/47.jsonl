@@ -11,7 +11,7 @@
 {"/rva":1335536,"/size":0,"/vaddr":6443786480,"@id":"LdrpTlsBitmap"}
 {"/rva":603456,"/size":0,"/vaddr":6443054400,"@id":"NtCreateKey"}
 {"/rva":604384,"/size":0,"/vaddr":6443055328,"@id":"NtWriteRequestData"}
-{"/rva":1031540,"/size":164,"/vaddr":6443482484,"@id":"ResCDirectoryCreateAndPopulate"}
+{"/rva":1031548,"/size":164,"/vaddr":6443482492,"@id":"ResCDirectoryCreateAndPopulate"}
 {"/rva":854288,"/size":384,"/vaddr":6443305232,"@id":"RtlAddScopedPolicyIDAce"}
 {"/rva":455536,"/size":64,"/vaddr":6442906480,"@id":"RtlGetOwnerSecurityDescriptor"}
 {"/rva":768960,"/size":520,"/vaddr":6443219904,"@id":"RtlNtPathNameToDosPathName"}
@@ -26,4 +26,4 @@
 {"/rva":606016,"/size":16,"/vaddr":6443056960,"@id":"ZwCreateWnfStateName"}
 {"/rva":603568,"/size":16,"/vaddr":6443054512,"@id":"ZwOpenThreadToken"}
 {"/rva":603680,"/size":16,"/vaddr":6443054624,"@id":"ZwReplyWaitReceivePortEx"}
-{"/rva":558144,"/size":432,"/vaddr":6443009088,"@id":"strncat"}
+{"/rva":558336,"/size":432,"/vaddr":6443009280,"@id":"strncat"}
