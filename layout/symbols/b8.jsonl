@@ -1,7 +1,7 @@
 {"/rva":1372056,"/size":0,"/vaddr":6443823000,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
 {"/rva":1368176,"/size":0,"/vaddr":6443819120,"@id":"??_C@_0FE@NGCGCHAC@Number?5of?5free?5blocks?5in?5arena?5@"}
-{"/rva":1283992,"/size":0,"/vaddr":6443734936,"@id":"??_C@_1CA@NGLLFDHA@?$AAD?$AAi?$AAg?$AAi?$AAt?$AAa?$AAl?$AA?5?$AAS?$AAi?$AAg?$AAn?$AAa?$AAg?$AAe@"}
-{"/rva":1280168,"/size":0,"/vaddr":6443731112,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
+{"/rva":1284104,"/size":0,"/vaddr":6443735048,"@id":"??_C@_1CA@NGLLFDHA@?$AAD?$AAi?$AAg?$AAi?$AAt?$AAa?$AAl?$AA?5?$AAS?$AAi?$AAg?$AAn?$AAa?$AAg?$AAe@"}
+{"/rva":1280280,"/size":0,"/vaddr":6443731224,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
 {"/rva":1343432,"/size":0,"/vaddr":6443794376,"@id":"??_C@_1DK@DKGPACEB@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu@"}
 {"/rva":1253456,"/size":0,"/vaddr":6443704400,"@id":"??_C@_1EC@EEAGLMFE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu@"}
 {"/rva":556728,"/size":76,"/vaddr":6443007672,"@id":"EtwpPopulatePrivateEnableInfoFromGuidEntry"}
@@ -19,10 +19,10 @@
 {"/procedure_size":29,"/rva":706535,"/size":29,"/vaddr":6443157479,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/rva":217104,"/size":188,"/vaddr":6442668048,"@id":"RtlFindMessage"}
 {"/rva":296144,"/size":400,"/vaddr":6442747088,"@id":"RtlIntegerToUnicode"}
-{"/procedure_size":67,"/rva":1009312,"/size":67,"/vaddr":6443460256,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
-{"/rva":1114384,"/size":16,"/vaddr":6443565328,"@id":"RtlWakeAddressAllNoFence"}
+{"/procedure_size":67,"/rva":1009520,"/size":67,"/vaddr":6443460464,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
+{"/rva":1114592,"/size":16,"/vaddr":6443565536,"@id":"RtlWakeAddressAllNoFence"}
 {"/rva":1228872,"/size":0,"/vaddr":6443679816,"@id":"RtlpDosPRNDevice"}
-{"/rva":1044320,"/size":816,"/vaddr":6443495264,"@id":"RtlpExtendedHeapInformationGenerator"}
+{"/rva":1044528,"/size":816,"/vaddr":6443495472,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/rva":565188,"/size":52,"/vaddr":6443016132,"@id":"RtlpHpLargeAllocSizeInternal"}
 {"/rva":1552136,"/size":0,"/vaddr":6444003080,"@id":"RtlpHpNullGUID"}
 {"/rva":135620,"/size":96,"/vaddr":6442586564,"@id":"RtlpUpdateUCRIndexRemove"}

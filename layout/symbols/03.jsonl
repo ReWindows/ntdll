@@ -1,4 +1,4 @@
-{"/rva":1333392,"/size":0,"/vaddr":6443784336,"@id":"??_C@_0GE@JMDGNLMA@RtlFindActivationContextSection@"}
+{"/rva":1333504,"/size":0,"/vaddr":6443784448,"@id":"??_C@_0GE@JMDGNLMA@RtlFindActivationContextSection@"}
 {"/rva":1367464,"/size":0,"/vaddr":6443818408,"@id":"??_C@_0P@NCPMIHJ@RtlCompactHeap@"}
 {"/rva":497344,"/size":48,"/vaddr":6442948288,"@id":"CsrFreeCaptureBuffer"}
 {"/rva":26440,"/size":88,"/vaddr":6442477384,"@id":"EtwpRemoveRegistrationFromTable"}
@@ -6,15 +6,15 @@
 {"/rva":923112,"/size":472,"/vaddr":6443374056,"@id":"LdrpCheckRedirection"}
 {"/rva":117416,"/size":344,"/vaddr":6442568360,"@id":"LdrpInsertModuleToIndexLockHeld"}
 {"/rva":339144,"/size":544,"/vaddr":6442790088,"@id":"LdrpRecordUnloadEvent"}
-{"/rva":983584,"/size":544,"/vaddr":6443434528,"@id":"LdrpResValidateFilePath"}
+{"/rva":983792,"/size":544,"/vaddr":6443434736,"@id":"LdrpResValidateFilePath"}
 {"/rva":674512,"/size":0,"/vaddr":6443125456,"@id":"NtAlertThreadByThreadId"}
 {"/rva":676016,"/size":0,"/vaddr":6443126960,"@id":"NtCompareTokens"}
 {"/rva":673088,"/size":0,"/vaddr":6443124032,"@id":"NtContinue"}
 {"/rva":684656,"/size":0,"/vaddr":6443135600,"@id":"NtSetIoCompletionEx"}
 {"/rva":638704,"/size":148,"/vaddr":6443089648,"@id":"RaiseException"}
-{"/rva":1008000,"/size":32,"/vaddr":6443458944,"@id":"RtlDowncaseUnicodeChar"}
-{"/rva":1084688,"/size":32,"/vaddr":6443535632,"@id":"RtlFillMemory"}
-{"/rva":1013920,"/size":928,"/vaddr":6443464864,"@id":"RtlFindSetBitsAndClear"}
+{"/rva":1008208,"/size":32,"/vaddr":6443459152,"@id":"RtlDowncaseUnicodeChar"}
+{"/rva":1084896,"/size":32,"/vaddr":6443535840,"@id":"RtlFillMemory"}
+{"/rva":1014128,"/size":928,"/vaddr":6443465072,"@id":"RtlFindSetBitsAndClear"}
 {"/rva":148784,"/size":136,"/vaddr":6442599728,"@id":"RtlReAllocateHeap"}
 {"/rva":46464,"/size":100,"/vaddr":6442497408,"@id":"RtlSetThreadErrorMode"}
 {"/rva":926448,"/size":16,"/vaddr":6443377392,"@id":"RtlStatMemoryStream"}

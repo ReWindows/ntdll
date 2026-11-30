@@ -1,9 +1,9 @@
 {"/rva":1255792,"/size":0,"/vaddr":6443706736,"@id":"??_C@_0BF@OFJMAJLA@SE_InstallBeforeInit@"}
 {"/rva":1343808,"/size":0,"/vaddr":6443794752,"@id":"??_C@_0HB@PAHCEONM@?$CK?$CK?$CK?5ASSERT?5FAILED?3?5Input?5parame@"}
-{"/rva":1327736,"/size":0,"/vaddr":6443778680,"@id":"??_C@_1BK@PIIJKLGC@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAl?$AAl?$AAs@"}
+{"/rva":1327848,"/size":0,"/vaddr":6443778792,"@id":"??_C@_1BK@PIIJKLGC@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAl?$AAl?$AAs@"}
 {"/rva":1371288,"/size":0,"/vaddr":6443822232,"@id":"??_C@_1BM@EEIHICMO@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAU?$AAI?$AAL?$AAo?$AAc?$AAk@"}
 {"/rva":1256320,"/size":0,"/vaddr":6443707264,"@id":"??_C@_1CC@GOIMJBIF@?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
-{"/rva":1282360,"/size":0,"/vaddr":6443733304,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd@"}
+{"/rva":1282472,"/size":0,"/vaddr":6443733416,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd@"}
 {"/rva":495632,"/size":96,"/vaddr":6442946576,"@id":"CsrCaptureMessageBuffer"}
 {"/rva":687184,"/size":0,"/vaddr":6443138128,"@id":"KiUserCallbackDispatch"}
 {"/rva":231232,"/size":448,"/vaddr":6442682176,"@id":"LdrpAccessResourceData"}
@@ -12,8 +12,8 @@
 {"/rva":684464,"/size":0,"/vaddr":6443135408,"@id":"NtSetInformationTransaction"}
 {"/rva":572560,"/size":304,"/vaddr":6443023504,"@id":"PssNtFreeSnapshot"}
 {"/rva":1225088,"/size":99,"/vaddr":6443676032,"@id":"RtlFreeMemoryBlockLookaside"}
-{"/rva":1007904,"/size":96,"/vaddr":6443458848,"@id":"RtlResetMemoryZone"}
-{"/rva":1113152,"/size":112,"/vaddr":6443564096,"@id":"RtlUdiv128"}
+{"/rva":1008112,"/size":96,"/vaddr":6443459056,"@id":"RtlResetMemoryZone"}
+{"/rva":1113360,"/size":112,"/vaddr":6443564304,"@id":"RtlUdiv128"}
 {"/rva":510240,"/size":96,"/vaddr":6442961184,"@id":"RtlUnlockMemoryBlockLookaside"}
 {"/procedure_size":160,"/rva":724286,"/size":160,"/vaddr":6443175230,"@id":"RtlpHeapTrkHash"}
 {"/rva":141448,"/size":492,"/vaddr":6442592392,"@id":"RtlpHpAllocVA"}
@@ -23,6 +23,6 @@
 {"/rva":679920,"/size":32,"/vaddr":6443130864,"@id":"ZwMapCMFModule"}
 {"/rva":683600,"/size":32,"/vaddr":6443134544,"@id":"ZwSaveKey"}
 {"/rva":685072,"/size":32,"/vaddr":6443136016,"@id":"ZwSetTimerEx"}
-{"/procedure_size":56,"/rva":1037404,"/size":56,"/vaddr":6443488348,"@id":"_MuiRegAllocArray"}
+{"/procedure_size":56,"/rva":1037612,"/size":56,"/vaddr":6443488556,"@id":"_MuiRegAllocArray"}
 {"/rva":455392,"/size":320,"/vaddr":6442906336,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}
 {"/rva":1523712,"/size":0,"/vaddr":6443974656,"@id":"_pctype"}

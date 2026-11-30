@@ -1,6 +1,6 @@
 {"/rva":1365364,"/size":0,"/vaddr":6443816308,"@id":"??_C@_06HPIHNGNL@Error?6@"}
 {"/rva":1370176,"/size":0,"/vaddr":6443821120,"@id":"??_C@_09NILFLICP@read?5from@"}
-{"/rva":1320968,"/size":0,"/vaddr":6443771912,"@id":"??_C@_0BC@JHLIPNEA@LdrLockLoaderLock@"}
+{"/rva":1321080,"/size":0,"/vaddr":6443772024,"@id":"??_C@_0BC@JHLIPNEA@LdrLockLoaderLock@"}
 {"/rva":1250272,"/size":0,"/vaddr":6443701216,"@id":"??_C@_0BK@LBKPCGGL@LdrpFindLoadedDllInternal@"}
 {"/rva":1375248,"/size":0,"/vaddr":6443826192,"@id":"??_C@_0IB@FCPILMLF@ThreadPool?3?5attempt?5to?5terminat@"}
 {"/rva":1268464,"/size":0,"/vaddr":6443719408,"@id":"??_C@_1BC@FJJJFDD@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$DL@"}
@@ -9,12 +9,12 @@
 {"/rva":675408,"/size":0,"/vaddr":6443126352,"@id":"NtAlpcSendWaitReceivePort"}
 {"/rva":672864,"/size":0,"/vaddr":6443123808,"@id":"NtDuplicateObject"}
 {"/rva":678512,"/size":0,"/vaddr":6443129456,"@id":"NtFlushInstallUILanguage"}
-{"/rva":1203664,"/size":64,"/vaddr":6443654608,"@id":"PssNtFreeWalkMarker"}
+{"/rva":1203872,"/size":64,"/vaddr":6443654816,"@id":"PssNtFreeWalkMarker"}
 {"/procedure_size":424,"/rva":662688,"/size":424,"/vaddr":6443113632,"@id":"ReadStringDelimited#1"}
 {"/rva":580160,"/size":336,"/vaddr":6443031104,"@id":"RtlAddProcessTrustLabelAce"}
-{"/rva":1061504,"/size":16,"/vaddr":6443512448,"@id":"RtlCreateUmsThreadContext"}
-{"/rva":1200496,"/size":16,"/vaddr":6443651440,"@id":"RtlDeleteTimerQueue"}
-{"/rva":1061584,"/size":32,"/vaddr":6443512528,"@id":"RtlGetCurrentUmsThread"}
+{"/rva":1061712,"/size":16,"/vaddr":6443512656,"@id":"RtlCreateUmsThreadContext"}
+{"/rva":1200704,"/size":16,"/vaddr":6443651648,"@id":"RtlDeleteTimerQueue"}
+{"/rva":1061792,"/size":32,"/vaddr":6443512736,"@id":"RtlGetCurrentUmsThread"}
 {"/rva":579136,"/size":96,"/vaddr":6443030080,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
 {"/rva":666480,"/size":224,"/vaddr":6443117424,"@id":"RtlPrepareForProcessCloning"}
 {"/procedure_size":115,"/rva":16708,"/size":115,"/vaddr":6442467652,"@id":"RtlStringCopyWorkerW#1"}

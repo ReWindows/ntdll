@@ -1,6 +1,6 @@
 {"/rva":1372416,"/size":0,"/vaddr":6443823360,"@id":"??_C@_0CC@DPOECGOA@heap_failure_freelists_corrupti@"}
 {"/rva":1254280,"/size":0,"/vaddr":6443705224,"@id":"??_C@_1DA@KKODPNBO@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAC?$AAC?$AAo?$AAn?$AAf@"}
-{"/rva":1277600,"/size":0,"/vaddr":6443728544,"@id":"??_C@_1GM@FIELMNO@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAc?$AAu?$AAr@"}
+{"/rva":1277712,"/size":0,"/vaddr":6443728656,"@id":"??_C@_1GM@FIELMNO@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAc?$AAu?$AAr@"}
 {"/rva":230908,"/size":324,"/vaddr":6442681852,"@id":"LdrpGetRcConfig"}
 {"/procedure_size":60,"/rva":704320,"/size":60,"/vaddr":6443155264,"@id":"LdrpHandleProtectedDelayload$fin$0"}
 {"/rva":1544384,"/size":0,"/vaddr":6443995328,"@id":"LdrpOriginalAppPackagesPath"}
@@ -13,10 +13,10 @@
 {"/rva":353480,"/size":220,"/vaddr":6442804424,"@id":"RtlpCSparseBitmapPageCommit"}
 {"/rva":92488,"/size":100,"/vaddr":6442543432,"@id":"RtlpHpSegFreeRangeRemove"}
 {"/rva":358328,"/size":332,"/vaddr":6442809272,"@id":"RtlpHpVsSubsegmentWalk"}
-{"/rva":1120088,"/size":448,"/vaddr":6443571032,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
-{"/rva":1060572,"/size":548,"/vaddr":6443511516,"@id":"RtlpSetupExtendedBlock"}
-{"/rva":1087952,"/size":48,"/vaddr":6443538896,"@id":"UserDiagnosticProviderCallback"}
+{"/rva":1120296,"/size":448,"/vaddr":6443571240,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
+{"/rva":1060780,"/size":548,"/vaddr":6443511724,"@id":"RtlpSetupExtendedBlock"}
+{"/rva":1088160,"/size":48,"/vaddr":6443539104,"@id":"UserDiagnosticProviderCallback"}
 {"/rva":678256,"/size":32,"/vaddr":6443129200,"@id":"ZwEnumerateDriverEntries"}
 {"/rva":682128,"/size":32,"/vaddr":6443133072,"@id":"ZwQueryOpenSubKeys"}
-{"/rva":1133176,"/size":396,"/vaddr":6443584120,"@id":"_RtlpRemovePendingDeleteLanguages"}
-{"/rva":1217344,"/size":96,"/vaddr":6443668288,"@id":"_StartPathWithLongPathPrefixIfNeeded"}
+{"/rva":1133384,"/size":396,"/vaddr":6443584328,"@id":"_RtlpRemovePendingDeleteLanguages"}
+{"/rva":1217552,"/size":96,"/vaddr":6443668496,"@id":"_StartPathWithLongPathPrefixIfNeeded"}

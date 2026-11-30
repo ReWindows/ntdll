@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":591348,"/size":376,"@id":"EtwpDisableTraceProviders"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1190604,"/size":832,"@id":"EtwpTraceUmMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190812,"/size":832,"@id":"EtwpTraceUmMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469920,"/size":40,"@id":"LdrGetProcedureAddressEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920532,"/size":624,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387744,"/size":208,"@id":"MD5Final"}
@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":672800,"/size":32,"@id":"NtWriteVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1221536,"/size":68,"@id":"RtlFcpCompareFeatureIdToFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243152,"/size":336,"@id":"RtlLeaveCriticalSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098192,"/size":48,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098400,"/size":48,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346112,"/size":352,"@id":"RtlReportSilentProcessExit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1147308,"/size":176,"@id":"RtlpFlsCloneComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1147516,"/size":176,"@id":"RtlpFlsCloneComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326556,"/size":392,"@id":"RtlpMuiRegTryToAppendLanguageName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538688,"/size":276,"@id":"RtlpNtQueryValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199068,"/size":372,"@id":"RtlpRemoveHeapFromUnprotectedList"}

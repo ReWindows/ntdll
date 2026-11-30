@@ -1,7 +1,7 @@
 {"/rva":1366256,"/size":0,"/vaddr":6443817200,"@id":"??_C@_0BB@GKGFCBGK@PseudoTagEntries@"}
 {"/rva":1257496,"/size":0,"/vaddr":6443708440,"@id":"??_C@_0BC@EEALMMAA@LdrpRelocateImage@"}
-{"/rva":1327336,"/size":0,"/vaddr":6443778280,"@id":"??_C@_0BF@FNOHIELI@RegisterEventSourceW@"}
-{"/rva":1339880,"/size":0,"/vaddr":6443790824,"@id":"??_C@_1CO@GNDGOBAE@?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAA?$AAu?$AAd?$AAi?$AAt@"}
+{"/rva":1327448,"/size":0,"/vaddr":6443778392,"@id":"??_C@_0BF@FNOHIELI@RegisterEventSourceW@"}
+{"/rva":1270344,"/size":0,"/vaddr":6443721288,"@id":"??_C@_1CO@GNDGOBAE@?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAA?$AAu?$AAd?$AAi?$AAt@"}
 {"/rva":1551112,"/size":0,"/vaddr":6444002056,"@id":"CentennialIssueTracker_InitializedState"}
 {"/rva":1231056,"/size":0,"/vaddr":6443682000,"@id":"Crc32Ctrl"}
 {"/rva":602368,"/size":0,"/vaddr":6443053312,"@id":"CsrIdentifyAlertableThread"}
@@ -13,7 +13,7 @@
 {"/rva":1548304,"/size":0,"/vaddr":6443999248,"@id":"LdrpWorkCompleteEvent"}
 {"/rva":675344,"/size":0,"/vaddr":6443126288,"@id":"NtAlpcQueryInformationMessage"}
 {"/rva":679024,"/size":0,"/vaddr":6443129968,"@id":"NtGetNextProcess"}
-{"/rva":1105720,"/size":104,"/vaddr":6443556664,"@id":"RtlControlStackTraceDataBase"}
+{"/rva":1105928,"/size":104,"/vaddr":6443556872,"@id":"RtlControlStackTraceDataBase"}
 {"/rva":549072,"/size":144,"/vaddr":6443000016,"@id":"RtlInitializeHeapGC"}
 {"/rva":494860,"/size":284,"/vaddr":6442945804,"@id":"RtlpFreeActivationContextStackFrame"}
 {"/rva":218264,"/size":52,"/vaddr":6442669208,"@id":"RtlpGetStackLimits"}
@@ -21,5 +21,5 @@
 {"/rva":698240,"/size":64,"/vaddr":6443149184,"@id":"RtlpTpWorkCallbackXfgThunk"}
 {"/rva":321492,"/size":40,"/vaddr":6442772436,"@id":"SbGetContextDetailsById"}
 {"/rva":956772,"/size":940,"/vaddr":6443407716,"@id":"WerEscalationLazyInit"}
-{"/rva":1153704,"/size":972,"/vaddr":6443604648,"@id":"Xp10BuildAndWriteHuffmanEncodings"}
+{"/rva":1153912,"/size":972,"/vaddr":6443604856,"@id":"Xp10BuildAndWriteHuffmanEncodings"}
 {"/rva":651888,"/size":96,"/vaddr":6443102832,"@id":"swscanf_s"}

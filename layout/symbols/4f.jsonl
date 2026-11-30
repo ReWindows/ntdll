@@ -1,5 +1,5 @@
-{"/rva":1280688,"/size":0,"/vaddr":6443731632,"@id":"??_C@_04BEADLPGM@INFO@"}
-{"/rva":1282536,"/size":0,"/vaddr":6443733480,"@id":"??_C@_1CC@NNGJHDFE@?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe@"}
+{"/rva":1280800,"/size":0,"/vaddr":6443731744,"@id":"??_C@_04BEADLPGM@INFO@"}
+{"/rva":1282648,"/size":0,"/vaddr":6443733592,"@id":"??_C@_1CC@NNGJHDFE@?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe@"}
 {"/rva":409036,"/size":36,"/vaddr":6442859980,"@id":"LdrpCalcAllocSize"}
 {"/rva":581344,"/size":144,"/vaddr":6443032288,"@id":"LdrpIsExecutableRelocatedImage"}
 {"/procedure_size":145,"/rva":705495,"/size":145,"/vaddr":6443156439,"@id":"LdrpProcessWork$fin$0"}
@@ -11,11 +11,11 @@
 {"/procedure_size":31,"/rva":701871,"/size":31,"/vaddr":6443152815,"@id":"RtlQueryInformationActivationContext$fin$0"}
 {"/rva":376096,"/size":64,"/vaddr":6442827040,"@id":"RtlUpcaseUnicodeChar"}
 {"/procedure_size":53,"/rva":700586,"/size":53,"/vaddr":6443151530,"@id":"RtlUpcaseUnicodeString$fin$0"}
-{"/rva":1084336,"/size":236,"/vaddr":6443535280,"@id":"RtlValidateCorrelationVector"}
+{"/rva":1084544,"/size":236,"/vaddr":6443535488,"@id":"RtlValidateCorrelationVector"}
 {"/rva":402456,"/size":88,"/vaddr":6442853400,"@id":"RtlpFreeHandleForAtom"}
 {"/rva":544420,"/size":88,"/vaddr":6442995364,"@id":"RtlpSameFunction"}
-{"/rva":1107136,"/size":52,"/vaddr":6443558080,"@id":"RtlpStackTraceDatabaseHeapEnum"}
-{"/rva":1091796,"/size":396,"/vaddr":6443542740,"@id":"RtlpUnsuppressForwardReferencingCallTarget"}
+{"/rva":1107344,"/size":52,"/vaddr":6443558288,"@id":"RtlpStackTraceDatabaseHeapEnum"}
+{"/rva":1092004,"/size":396,"/vaddr":6443542948,"@id":"RtlpUnsuppressForwardReferencingCallTarget"}
 {"/rva":334864,"/size":480,"/vaddr":6442785808,"@id":"SwitchedRtlGetVersion"}
 {"/procedure_size":33,"/rva":700995,"/size":33,"/vaddr":6443151939,"@id":"TppWorkerThread$filt$6"}
 {"/rva":955360,"/size":72,"/vaddr":6443406304,"@id":"WerpIsDebugPortPresent"}

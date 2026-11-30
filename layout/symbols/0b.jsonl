@@ -1,6 +1,6 @@
 {"/rva":1372208,"/size":0,"/vaddr":6443823152,"@id":"??_C@_0BN@KBHNCJCM@heap_failure_buffer_underrun@"}
 {"/rva":1374480,"/size":0,"/vaddr":6443825424,"@id":"??_C@_0CO@HBNLODKA@?$CIROUND_UP_TO_POWER2?$CISize?0?5PAGE_@"}
-{"/rva":1323256,"/size":0,"/vaddr":6443774200,"@id":"??_C@_0DM@FECNGMCI@Getting?5the?5shim?5engine?5exports@"}
+{"/rva":1323368,"/size":0,"/vaddr":6443774312,"@id":"??_C@_0DM@FECNGMCI@Getting?5the?5shim?5engine?5exports@"}
 {"/procedure_size":26,"/rva":704906,"/size":26,"/vaddr":6443155850,"@id":"LdrShutdownThread$fin$0"}
 {"/rva":1548208,"/size":0,"/vaddr":6443999152,"@id":"LdrpActualBitmapSize"}
 {"/rva":446840,"/size":136,"/vaddr":6442897784,"@id":"LdrpFindMessageInAlternateModule"}
@@ -10,14 +10,14 @@
 {"/rva":681776,"/size":0,"/vaddr":6443132720,"@id":"NtQueryInformationResourceManager"}
 {"/rva":685712,"/size":0,"/vaddr":6443136656,"@id":"NtThawTransactions"}
 {"/rva":1551864,"/size":0,"/vaddr":6444002808,"@id":"RtlCriticalSectionLock"}
-{"/rva":1023360,"/size":368,"/vaddr":6443474304,"@id":"RtlQueryRegistryValueWithFallback"}
+{"/rva":1023568,"/size":368,"/vaddr":6443474512,"@id":"RtlQueryRegistryValueWithFallback"}
 {"/rva":588224,"/size":96,"/vaddr":6443039168,"@id":"RtlRaiseStatus"}
-{"/rva":1055628,"/size":372,"/vaddr":6443506572,"@id":"RtlpConstructCrossVmObjectPath"}
-{"/rva":1047464,"/size":820,"/vaddr":6443498408,"@id":"RtlpHpOptIntoSegmentHeap"}
-{"/rva":1138400,"/size":116,"/vaddr":6443589344,"@id":"RtlpHpStackTraceConfig"}
+{"/rva":1055836,"/size":372,"/vaddr":6443506780,"@id":"RtlpConstructCrossVmObjectPath"}
+{"/rva":1047672,"/size":820,"/vaddr":6443498616,"@id":"RtlpHpOptIntoSegmentHeap"}
+{"/rva":1138608,"/size":116,"/vaddr":6443589552,"@id":"RtlpHpStackTraceConfig"}
 {"/rva":928176,"/size":896,"/vaddr":6443379120,"@id":"RtlpProcessReflectionStartup"}
 {"/rva":1230400,"/size":0,"/vaddr":6443681344,"@id":"RtlpTpWorkTaskCallbacks"}
-{"/rva":1112172,"/size":56,"/vaddr":6443563116,"@id":"RtlpTraceDatabaseFree"}
+{"/rva":1112380,"/size":56,"/vaddr":6443563324,"@id":"RtlpTraceDatabaseFree"}
 {"/rva":674832,"/size":32,"/vaddr":6443125776,"@id":"ZwAlpcConnectPortEx"}
 {"/rva":680656,"/size":32,"/vaddr":6443131600,"@id":"ZwOpenRegistryTransaction"}
 {"/rva":681040,"/size":32,"/vaddr":6443131984,"@id":"ZwPrepareComplete"}

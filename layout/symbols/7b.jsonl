@@ -1,5 +1,5 @@
 {"/rva":1371388,"/size":0,"/vaddr":6443822332,"@id":"??_C@_13BBDEGPLJ@?$AA?$CK@"}
-{"/rva":1284416,"/size":0,"/vaddr":6443735360,"@id":"??_C@_1CE@OIJJDGME@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAO?$AAn?$AAe?$AA?5?$AAX?$AA?5?$AAD?$AAe?$AAv?$AAK@"}
+{"/rva":1284528,"/size":0,"/vaddr":6443735472,"@id":"??_C@_1CE@OIJJDGME@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAO?$AAn?$AAe?$AA?5?$AAX?$AA?5?$AAD?$AAe?$AAv?$AAK@"}
 {"/rva":531024,"/size":0,"/vaddr":6442981968,"@id":"LdrQueryImageFileExecutionOptionsEx"}
 {"/rva":722346,"/size":86,"/vaddr":6443173290,"@id":"LdrpInitializeHotPatching"}
 {"/rva":1634936,"/size":0,"/vaddr":6444085880,"@id":"LdrpMrdataHeap"}
@@ -9,10 +9,10 @@
 {"/procedure_size":26,"/rva":706698,"/size":26,"/vaddr":6443157642,"@id":"RtlDeleteTimer$fin$1"}
 {"/rva":557792,"/size":132,"/vaddr":6443008736,"@id":"RtlGetExePath"}
 {"/rva":567632,"/size":224,"/vaddr":6443018576,"@id":"RtlQueryWnfStateDataWithExplicitScope"}
-{"/rva":1018208,"/size":112,"/vaddr":6443469152,"@id":"RtlSetAllBitsEx"}
+{"/rva":1018416,"/size":112,"/vaddr":6443469360,"@id":"RtlSetAllBitsEx"}
 {"/rva":545104,"/size":432,"/vaddr":6442996048,"@id":"RtlpFindActivationContextSection_FillOutReturnedData"}
 {"/rva":112520,"/size":116,"/vaddr":6442563464,"@id":"RtlpHpScheduleCompaction"}
-{"/rva":1125528,"/size":452,"/vaddr":6443576472,"@id":"RtlpMuiRegValidateConfigNode"}
+{"/rva":1125736,"/size":452,"/vaddr":6443576680,"@id":"RtlpMuiRegValidateConfigNode"}
 {"/procedure_size":27,"/rva":727710,"/size":27,"/vaddr":6443178654,"@id":"RtlpTpIoDllLoaded$fin$0"}
 {"/rva":467472,"/size":32,"/vaddr":6442918416,"@id":"TppAlpcpCallbackEpilog"}
 {"/rva":1548712,"/size":0,"/vaddr":6443999656,"@id":"UseWOW64"}

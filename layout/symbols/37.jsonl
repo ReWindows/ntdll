@@ -1,10 +1,10 @@
 {"/rva":1255816,"/size":0,"/vaddr":6443706760,"@id":"??_C@_0BB@PFKJEAC@SE_ShimDllLoaded@"}
 {"/rva":1372376,"/size":0,"/vaddr":6443823320,"@id":"??_C@_0CC@DEFHEJOP@heap_failure_cross_heap_operati@"}
-{"/rva":1328768,"/size":0,"/vaddr":6443779712,"@id":"??_C@_0CN@EFLNMJDI@AVRF?3?5Checking?5?$CFws?5for?5duplicat@"}
-{"/rva":1327448,"/size":0,"/vaddr":6443778392,"@id":"??_C@_1BI@NBFJGDDD@?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$DN?$AA?$CF?$AA4?$AAu@"}
+{"/rva":1328880,"/size":0,"/vaddr":6443779824,"@id":"??_C@_0CN@EFLNMJDI@AVRF?3?5Checking?5?$CFws?5for?5duplicat@"}
+{"/rva":1327560,"/size":0,"/vaddr":6443778504,"@id":"??_C@_1BI@NBFJGDDD@?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$DN?$AA?$CF?$AA4?$AAu@"}
 {"/rva":1525392,"/size":0,"/vaddr":6443976336,"@id":"?g_SbTableEntry_VerifyVersionInfoSwitch_RTL@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
-{"/rva":1319648,"/size":0,"/vaddr":6443770592,"@id":"ComponentOnDemand"}
-{"/rva":1187536,"/size":203,"/vaddr":6443638480,"@id":"EtwEnumerateProcessRegGuids"}
+{"/rva":1319760,"/size":0,"/vaddr":6443770704,"@id":"ComponentOnDemand"}
+{"/rva":1187744,"/size":203,"/vaddr":6443638688,"@id":"EtwEnumerateProcessRegGuids"}
 {"/rva":1442568,"/size":0,"/vaddr":6443893512,"@id":"Feature_Servicing_ZeroInitRtlGetImageFileMachines__private_descriptor"}
 {"/rva":674320,"/size":0,"/vaddr":6443125264,"@id":"NtAddBootEntry"}
 {"/rva":677584,"/size":0,"/vaddr":6443128528,"@id":"NtCreateWaitablePort"}
@@ -12,9 +12,9 @@
 {"/rva":562432,"/size":64,"/vaddr":6443013376,"@id":"RtlCompressWorkSpaceSizeXpressHuff"}
 {"/rva":668624,"/size":32,"/vaddr":6443119568,"@id":"RtlGetNtGlobalFlags"}
 {"/rva":140768,"/size":68,"/vaddr":6442591712,"@id":"RtlTryEnterCriticalSection"}
-{"/rva":1142132,"/size":152,"/vaddr":6443593076,"@id":"RtlpLogHeapAffinitySlotAssign"}
+{"/rva":1142340,"/size":152,"/vaddr":6443593284,"@id":"RtlpLogHeapAffinitySlotAssign"}
 {"/rva":466188,"/size":324,"/vaddr":6442917132,"@id":"RtlpQuerySecurityDescriptor"}
-{"/rva":1061120,"/size":368,"/vaddr":6443512064,"@id":"RtlpSysVolTakeOwnership"}
+{"/rva":1061328,"/size":368,"/vaddr":6443512272,"@id":"RtlpSysVolTakeOwnership"}
 {"/rva":437492,"/size":200,"/vaddr":6442888436,"@id":"RtlpWakeSingle"}
 {"/rva":552736,"/size":0,"/vaddr":6443003680,"@id":"WinSqmAddToAverageDWORD"}
 {"/rva":958784,"/size":16,"/vaddr":6443409728,"@id":"WinSqmIsSessionDisabled"}

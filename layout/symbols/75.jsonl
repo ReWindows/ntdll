@@ -1,6 +1,6 @@
-{"/rva":1327672,"/size":0,"/vaddr":6443778616,"@id":"??_C@_1BK@HPELFPNB@?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAT?$AAr?$AAa?$AAc?$AAe?$AAs@"}
-{"/rva":1280056,"/size":0,"/vaddr":6443731000,"@id":"??_C@_1CG@HMNDLOFD@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
-{"/rva":1279200,"/size":0,"/vaddr":6443730144,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":1327784,"/size":0,"/vaddr":6443778728,"@id":"??_C@_1BK@HPELFPNB@?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAT?$AAr?$AAa?$AAc?$AAe?$AAs@"}
+{"/rva":1280168,"/size":0,"/vaddr":6443731112,"@id":"??_C@_1CG@HMNDLOFD@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
+{"/rva":1279312,"/size":0,"/vaddr":6443730256,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":23920,"/size":976,"/vaddr":6442474864,"@id":"EvtIntReportEventWorker"}
 {"/rva":318156,"/size":292,"/vaddr":6442769100,"@id":"LdrpPrepareModuleForExecution"}
 {"/rva":682416,"/size":0,"/vaddr":6443133360,"@id":"NtQuerySystemEnvironmentValue"}
@@ -9,10 +9,10 @@
 {"/rva":1233120,"/size":0,"/vaddr":6443684064,"@id":"RtlDecompressBufferProcs"}
 {"/rva":214172,"/size":112,"/vaddr":6442665116,"@id":"RtlInsertInvertedFunctionTable"}
 {"/rva":562128,"/size":48,"/vaddr":6443013072,"@id":"RtlIsThreadWithinLoaderCallout"}
-{"/rva":1040048,"/size":128,"/vaddr":6443490992,"@id":"RtlMultipleAllocateHeap"}
+{"/rva":1040256,"/size":128,"/vaddr":6443491200,"@id":"RtlMultipleAllocateHeap"}
 {"/rva":691024,"/size":96,"/vaddr":6443141968,"@id":"RtlRaiseExceptionForReturnAddressHijack"}
-{"/rva":1126752,"/size":232,"/vaddr":6443577696,"@id":"RtlpRefreshCachedUILanguage"}
-{"/rva":1107412,"/size":220,"/vaddr":6443558356,"@id":"RtlpStdExtendUpperWatermark"}
+{"/rva":1126960,"/size":232,"/vaddr":6443577904,"@id":"RtlpRefreshCachedUILanguage"}
+{"/rva":1107620,"/size":220,"/vaddr":6443558564,"@id":"RtlpStdExtendUpperWatermark"}
 {"/rva":1229200,"/size":0,"/vaddr":6443680144,"@id":"TppSimplepCleanupGroupMemberVFuncs"}
 {"/rva":958944,"/size":16,"/vaddr":6443409888,"@id":"WinSqmSetDWORD64"}
 {"/rva":672576,"/size":32,"/vaddr":6443123520,"@id":"ZwOpenFile"}

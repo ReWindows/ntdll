@@ -1,5 +1,5 @@
 {"/rva":1249936,"/size":0,"/vaddr":6443700880,"@id":"??_C@_0BJ@EIFJOLID@minkernel?2ntdll?2ldrtls?4c@"}
-{"/rva":1334032,"/size":0,"/vaddr":6443784976,"@id":"??_C@_0JP@IPHGCGDE@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
+{"/rva":1334144,"/size":0,"/vaddr":6443785088,"@id":"??_C@_0JP@IPHGCGDE@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
 {"/rva":581488,"/size":32,"/vaddr":6443032432,"@id":"AlpcRundownCompletionList"}
 {"/rva":230000,"/size":224,"/vaddr":6442680944,"@id":"LdrUnloadDll"}
 {"/rva":1552344,"/size":0,"/vaddr":6444003288,"@id":"LdrpShouldCreateStackTraceDb"}
@@ -7,10 +7,10 @@
 {"/rva":1543776,"/size":0,"/vaddr":6443994720,"@id":"RegistryInfoCritSect"}
 {"/rva":522944,"/size":272,"/vaddr":6442973888,"@id":"RtlFindExportedRoutineByName"}
 {"/rva":206352,"/size":1128,"/vaddr":6442657296,"@id":"RtlIpv6StringToAddressW"}
-{"/rva":1081264,"/size":163,"/vaddr":6443532208,"@id":"RtlIsNameInUnUpcasedExpression"}
+{"/rva":1081472,"/size":163,"/vaddr":6443532416,"@id":"RtlIsNameInUnUpcasedExpression"}
 {"/procedure_size":32,"/rva":704099,"/size":32,"/vaddr":6443155043,"@id":"RtlQueryEnvironmentVariable$filt$1"}
 {"/rva":526848,"/size":192,"/vaddr":6442977792,"@id":"RtlRandomEx"}
-{"/procedure_size":75,"/rva":1098657,"/size":75,"/vaddr":6443549601,"@id":"RtlReportFatalFailure$filt$0"}
+{"/procedure_size":75,"/rva":1098865,"/size":75,"/vaddr":6443549809,"@id":"RtlReportFatalFailure$filt$0"}
 {"/procedure_size":33,"/rva":710782,"/size":33,"/vaddr":6443161726,"@id":"RtlSetEnvironmentStrings$fin$1"}
 {"/rva":346464,"/size":48,"/vaddr":6442797408,"@id":"RtlUpdateClonedCriticalSection"}
 {"/rva":523632,"/size":192,"/vaddr":6442974576,"@id":"RtlpCheckForSameCurdir"}
@@ -19,6 +19,6 @@
 {"/procedure_size":110,"/rva":701480,"/size":110,"/vaddr":6443152424,"@id":"TppWorkerThread$fin$10"}
 {"/rva":131728,"/size":108,"/vaddr":6442582672,"@id":"TppWorkpValidateWork"}
 {"/rva":673872,"/size":32,"/vaddr":6443124816,"@id":"ZwSetInformationObject"}
-{"/rva":1216740,"/size":324,"/vaddr":6443667684,"@id":"_BuildCumulativeOverlayFilePath"}
+{"/rva":1216948,"/size":324,"/vaddr":6443667892,"@id":"_BuildCumulativeOverlayFilePath"}
 {"/rva":610992,"/size":96,"/vaddr":6443061936,"@id":"_wcsicmp"}
 {"/rva":1548576,"/size":0,"/vaddr":6443999520,"@id":"g_pShimEngineModule"}
