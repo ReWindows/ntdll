@@ -5,10 +5,10 @@
 {"/rva":299796,"/size":408,"/vaddr":6442750740,"@id":"EtwpCreateFile"}
 {"/rva":300204,"/size":1040,"/vaddr":6442751148,"@id":"EtwpInitLoggerContext"}
 {"/rva":330980,"/size":824,"/vaddr":6442781924,"@id":"EtwpTraceUmEvent"}
-{"/procedure_size":29,"/rva":675866,"/size":29,"/vaddr":6443126810,"@id":"LdrShutdownThread$fin$1"}
-{"/rva":1496304,"/size":0,"/vaddr":6443947248,"@id":"LdrpForkConditionVariable"}
+{"/procedure_size":29,"/rva":675930,"/size":29,"/vaddr":6443126874,"@id":"LdrShutdownThread$fin$1"}
+{"/rva":1496272,"/size":0,"/vaddr":6443947216,"@id":"LdrpForkConditionVariable"}
 {"/rva":400200,"/size":184,"/vaddr":6442851144,"@id":"LdrpValidateIntegrityContinuity"}
-{"/rva":1131872,"/size":688,"/vaddr":6443582816,"@id":"PssNtQuerySnapshot"}
+{"/rva":1132000,"/size":688,"/vaddr":6443582944,"@id":"PssNtQuerySnapshot"}
 {"/rva":417680,"/size":288,"/vaddr":6442868624,"@id":"RtlAcquireResourceShared"}
 {"/rva":486256,"/size":192,"/vaddr":6442937200,"@id":"RtlCharToInteger"}
 {"/rva":419296,"/size":144,"/vaddr":6442870240,"@id":"RtlDeleteElementGenericTable"}
@@ -17,8 +17,8 @@
 {"/rva":531040,"/size":64,"/vaddr":6442981984,"@id":"RtlLocateLegacyContext"}
 {"/rva":534640,"/size":16,"/vaddr":6442985584,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/rva":531104,"/size":16,"/vaddr":6442982048,"@id":"RtlSetBit"}
-{"/rva":1010136,"/size":556,"/vaddr":6443461080,"@id":"RtlpCheckBusyBlockTail"}
+{"/rva":1010232,"/size":556,"/vaddr":6443461176,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":304312,"/size":392,"/vaddr":6442755256,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":1081640,"/size":48,"/vaddr":6443532584,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":1081736,"/size":48,"/vaddr":6443532680,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":542656,"/size":0,"/vaddr":6442993600,"@id":"SwitchedRtlGetVersion_Current"}
-{"/procedure_size":30,"/rva":678147,"/size":30,"/vaddr":6443129091,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/procedure_size":30,"/rva":678211,"/size":30,"/vaddr":6443129155,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
