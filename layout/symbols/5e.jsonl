@@ -5,8 +5,8 @@
 {"/rva":47656,"/size":136,"/vaddr":6442498600,"@id":"EtwpGetPrivateLoggerContext"}
 {"/rva":446144,"/size":16,"/vaddr":6442897088,"@id":"LdrQueryModuleInfoLocalLoaderLock"}
 {"/rva":1164480,"/size":0,"/vaddr":6443615424,"@id":"LoaderFatalErrorProc"}
-{"/rva":688192,"/size":0,"/vaddr":6443139136,"@id":"NtPropagationComplete"}
-{"/rva":690496,"/size":0,"/vaddr":6443141440,"@id":"NtSerializeBoot"}
+{"/rva":688208,"/size":0,"/vaddr":6443139152,"@id":"NtPropagationComplete"}
+{"/rva":690512,"/size":0,"/vaddr":6443141456,"@id":"NtSerializeBoot"}
 {"/rva":1047992,"/size":136,"/vaddr":6443498936,"@id":"ResCRuntimeUnmapSegment"}
 {"/rva":280672,"/size":272,"/vaddr":6442731616,"@id":"RtlGuardCheckLongJumpTarget"}
 {"/rva":476080,"/size":244,"/vaddr":6442927024,"@id":"RtlLengthSecurityDescriptor"}
@@ -16,8 +16,8 @@
 {"/procedure_size":232,"/rva":582984,"/size":232,"/vaddr":6443033928,"@id":"RtlpHeapTrkTrackRemove"}
 {"/rva":456544,"/size":208,"/vaddr":6442907488,"@id":"RtlpLoadMachineUIByPolicy"}
 {"/rva":1384696,"/size":0,"/vaddr":6443835640,"@id":"RtlpSystem32Dirs"}
-{"/rva":894708,"/size":108,"/vaddr":6443345652,"@id":"RtlpWnfETWEventPublish"}
+{"/rva":894900,"/size":108,"/vaddr":6443345844,"@id":"RtlpWnfETWEventPublish"}
 {"/rva":541568,"/size":108,"/vaddr":6442992512,"@id":"TpDisassociateCallback"}
 {"/rva":286884,"/size":60,"/vaddr":6442737828,"@id":"TppCompleteThreadData"}
-{"/rva":1064620,"/size":76,"/vaddr":6443515564,"@id":"_ResCFlushMappedView"}
-{"/rva":676168,"/size":0,"/vaddr":6443127112,"@id":"_filbuf"}
+{"/rva":1064476,"/size":76,"/vaddr":6443515420,"@id":"_ResCFlushMappedView"}
+{"/rva":655780,"/size":0,"/vaddr":6443106724,"@id":"_filbuf"}

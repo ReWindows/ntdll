@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":710945,"/size":27,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284048,"/size":1072,"@id":"LdrResGetRCConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545632,"/size":112,"@id":"LdrpCompareServiceChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684960,"/size":32,"@id":"NtDeleteDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686880,"/size":32,"@id":"NtMakePermanentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680016,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690240,"/size":32,"@id":"NtRollbackEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1070220,"/size":408,"@id":"ResCGetHighestCacheIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684976,"/size":32,"@id":"NtDeleteDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686896,"/size":32,"@id":"NtMakePermanentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680032,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690256,"/size":32,"@id":"NtRollbackEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1070076,"/size":408,"@id":"ResCGetHighestCacheIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454544,"/size":156,"@id":"RtlAreBitsSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34176,"/size":128,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114528,"/size":112,"@id":"RtlSetDaclSecurityDescriptor"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":411152,"/size":368,"@id":"RtlWaitForWnfMetaNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320748,"/size":680,"@id":"RtlpHpReAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1022036,"/size":184,"@id":"RtlpLogHeapContractEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":963212,"/size":300,"@id":"RtlpQueryExtendedInformationAllHeaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963404,"/size":300,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461184,"/size":264,"@id":"_RtlpMuiRegAddNeutralLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617744,"/size":32,"@id":"_ultow"}

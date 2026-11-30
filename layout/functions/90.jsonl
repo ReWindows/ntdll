@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1061996,"/size":152,"@id":"BaseFormatObjectAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061852,"/size":152,"@id":"BaseFormatObjectAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27808,"/size":228,"@id":"EtwEventWriteEndScenario"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29880,"/size":60,"@id":"EtwpFreeRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708809,"/size":29,"@id":"LdrpInitializeThread$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482676,"/size":316,"@id":"LdrpIsReparsePoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112208,"/size":168,"@id":"LdrpMultiSZCchLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687328,"/size":32,"@id":"NtOpenJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688576,"/size":32,"@id":"NtQueryInformationJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688608,"/size":32,"@id":"NtQueryInformationPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688704,"/size":32,"@id":"NtQueryInformationTransactionManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687344,"/size":32,"@id":"NtOpenJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688592,"/size":32,"@id":"NtQueryInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688624,"/size":32,"@id":"NtQueryInformationPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688720,"/size":32,"@id":"NtQueryInformationTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441168,"/size":256,"@id":"RtlAcquireResourceExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350896,"/size":1520,"@id":"RtlpDeCommitFreeBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1015088,"/size":76,"@id":"RtlpDestroyExecutionRequiredRequest"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":408296,"/size":136,"@id":"RtlpTpRevertCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526832,"/size":264,"@id":"TppSimplepExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709738,"/size":269,"@id":"TppWorkerThread$fin$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663136,"/size":228,"@id":"wcstok_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663152,"/size":228,"@id":"wcstok_s"}

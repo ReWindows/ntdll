@@ -1,4 +1,4 @@
-{"/rva":1048720,"/size":152,"/vaddr":6443499664,"@id":"??$InitStack@I@@YAHPEAPEAXI@Z"}
+{"/rva":1073444,"/size":152,"/vaddr":6443524388,"@id":"??$InitStack@I@@YAHPEAPEAXI@Z"}
 {"/rva":1166704,"/size":0,"/vaddr":6443617648,"@id":"??_C@_03PCCJIL@?$CD?$CFu?$AA@"}
 {"/rva":1118664,"/size":0,"/vaddr":6443569608,"@id":"??_C@_0CL@KNADOGFE@DLL?5search?5path?5passed?5in?5extern@"}
 {"/rva":1177984,"/size":0,"/vaddr":6443628928,"@id":"??_C@_0FJ@JIHIAEPP@RtlpFindUnicodeStringInSection?3?5@"}
@@ -6,7 +6,7 @@
 {"/rva":563408,"/size":32,"/vaddr":6443014352,"@id":"AlpcRundownCompletionList"}
 {"/rva":237472,"/size":168,"/vaddr":6442688416,"@id":"LdrUnloadDll"}
 {"/rva":1385696,"/size":0,"/vaddr":6443836640,"@id":"LdrpShouldCreateStackTraceDb"}
-{"/rva":689792,"/size":0,"/vaddr":6443140736,"@id":"NtRemoveIoCompletionEx"}
+{"/rva":689808,"/size":0,"/vaddr":6443140752,"@id":"NtRemoveIoCompletionEx"}
 {"/rva":1375232,"/size":0,"/vaddr":6443826176,"@id":"RegistryInfoCritSect"}
 {"/rva":498528,"/size":240,"/vaddr":6442949472,"@id":"RtlFindExportedRoutineByName"}
 {"/rva":57552,"/size":1088,"/vaddr":6442508496,"@id":"RtlIpv6StringToAddressW"}
@@ -15,10 +15,10 @@
 {"/procedure_size":33,"/rva":716633,"/size":33,"/vaddr":6443167577,"@id":"RtlSetEnvironmentStrings$fin$1"}
 {"/rva":74752,"/size":44,"/vaddr":6442525696,"@id":"RtlUpdateClonedCriticalSection"}
 {"/rva":494220,"/size":196,"/vaddr":6442945164,"@id":"RtlpCheckForSameCurdir"}
-{"/rva":697664,"/size":48,"/vaddr":6443148608,"@id":"RtlpExceptionHandler"}
+{"/rva":697680,"/size":48,"/vaddr":6443148624,"@id":"RtlpExceptionHandler"}
 {"/rva":1381408,"/size":0,"/vaddr":6443832352,"@id":"RtlpUnloadEventTrace"}
 {"/procedure_size":53,"/rva":710083,"/size":53,"/vaddr":6443161027,"@id":"TppWorkerThread$fin$10"}
 {"/rva":289376,"/size":112,"/vaddr":6442740320,"@id":"TppWorkpValidateWork"}
-{"/rva":681568,"/size":32,"/vaddr":6443132512,"@id":"ZwSetInformationObject"}
-{"/rva":620912,"/size":80,"/vaddr":6443071856,"@id":"_wcsicmp"}
+{"/rva":681584,"/size":32,"/vaddr":6443132528,"@id":"ZwSetInformationObject"}
+{"/rva":621104,"/size":80,"/vaddr":6443072048,"@id":"_wcsicmp"}
 {"/rva":1381216,"/size":0,"/vaddr":6443832160,"@id":"g_pShimEngineModule"}

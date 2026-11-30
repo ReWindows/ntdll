@@ -1,10 +1,10 @@
 {"/rva":1127568,"/size":0,"/vaddr":6443578512,"@id":"??_C@_0L@PPENPPKI@TagEntries?$AA@"}
 {"/rva":463360,"/size":96,"/vaddr":6442914304,"@id":"AlpcUnregisterCompletionListWorkerThread"}
 {"/rva":1164464,"/size":0,"/vaddr":6443615408,"@id":"CurDirDllLoadFailureWarning"}
-{"/rva":693520,"/size":80,"/vaddr":6443144464,"@id":"KiUserCallForwarder"}
+{"/rva":693536,"/size":80,"/vaddr":6443144480,"@id":"KiUserCallForwarder"}
 {"/procedure_size":26,"/rva":708783,"/size":26,"/vaddr":6443159727,"@id":"LdrpInitializeThread$fin$0"}
 {"/rva":238236,"/size":232,"/vaddr":6442689180,"@id":"LdrpMapDllWithSectionHandle"}
-{"/rva":690752,"/size":0,"/vaddr":6443141696,"@id":"NtSetDefaultLocale"}
+{"/rva":690768,"/size":0,"/vaddr":6443141712,"@id":"NtSetDefaultLocale"}
 {"/rva":1207408,"/size":0,"/vaddr":6443658352,"@id":"RtlFatIllegalTable"}
 {"/rva":557872,"/size":32,"/vaddr":6443008816,"@id":"RtlFindMostSignificantBit"}
 {"/rva":584080,"/size":800,"/vaddr":6443035024,"@id":"RtlHeapTrkInitialize"}
@@ -20,7 +20,7 @@
 {"/rva":283792,"/size":256,"/vaddr":6442734736,"@id":"TpAllocTimer"}
 {"/rva":1043040,"/size":48,"/vaddr":6443493984,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/procedure_size":76,"/rva":715101,"/size":76,"/vaddr":6443166045,"@id":"TpSimpleTryPost$fin$1"}
-{"/rva":685280,"/size":32,"/vaddr":6443136224,"@id":"ZwDrawText"}
+{"/rva":685296,"/size":32,"/vaddr":6443136240,"@id":"ZwDrawText"}
 {"/rva":1163959,"/size":0,"/vaddr":6443614903,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":1389644,"/size":0,"/vaddr":6443840588,"@id":"__@@_PchSym_@00@nrmpvimvoUnfrUivhxzxsvUifmgrnvUigoUlyquivUznwGEUhgwzucOlyq@muicrun"}
 {"/rva":1117488,"/size":0,"/vaddr":6443568432,"@id":"__newcumap"}

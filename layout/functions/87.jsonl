@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51324,"/size":204,"@id":"EtwpGetNextRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375732,"/size":332,"@id":"LdrpAllocateTlsEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250376,"/size":32,"@id":"LdrpCompareModuleBaseAddresses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684416,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685696,"/size":32,"@id":"NtFlushKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074108,"/size":92,"@id":"ResCDirectoryPopulate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684432,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685712,"/size":32,"@id":"NtFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074116,"/size":92,"@id":"ResCDirectoryPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416832,"/size":192,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715533,"/size":55,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512384,"/size":96,"@id":"RtlQueryUnbiasedInterruptTime"}
@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1016968,"/size":32,"@id":"RtlpHeapHandleError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304448,"/size":252,"@id":"RtlpHpLfhSubsegmentCommitBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486936,"/size":32,"@id":"RtlpHpTagMappingComparison"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058448,"/size":116,"@id":"RtlpStackDbEntryCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1058304,"/size":116,"@id":"RtlpStackDbEntryCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582200,"/size":84,"@id":"TppAreNodeWorkersSteadyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659248,"/size":96,"@id":"_strset_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669544,"/size":280,"@id":"_swoutput_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630160,"/size":800,"@id":"qsort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659264,"/size":96,"@id":"_strset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669560,"/size":280,"@id":"_swoutput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630352,"/size":800,"@id":"qsort"}

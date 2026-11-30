@@ -3,12 +3,12 @@
 {"/rva":1212600,"/size":0,"/vaddr":6443663544,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
 {"/rva":1214728,"/size":0,"/vaddr":6443665672,"@id":"??_C@_17MBALNCPH@?$AAu?$AAp?$AAd?$AA?$AA@"}
 {"/rva":1128792,"/size":0,"/vaddr":6443579736,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
-{"/rva":891264,"/size":260,"/vaddr":6443342208,"@id":"GetShipAssertBuffer"}
+{"/rva":891456,"/size":260,"/vaddr":6443342400,"@id":"GetShipAssertBuffer"}
 {"/rva":237780,"/size":180,"/vaddr":6442688724,"@id":"LdrpGenSecurityCookie"}
 {"/rva":1380904,"/size":0,"/vaddr":6443831848,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":102700,"/size":448,"/vaddr":6442553644,"@id":"LdrpProcessWork"}
-{"/rva":905980,"/size":212,"/vaddr":6443356924,"@id":"LdrpTraceLoadMUIDll"}
-{"/rva":689024,"/size":0,"/vaddr":6443139968,"@id":"NtQueryPortInformationProcess"}
+{"/rva":906172,"/size":212,"/vaddr":6443357116,"@id":"LdrpTraceLoadMUIDll"}
+{"/rva":689040,"/size":0,"/vaddr":6443139984,"@id":"NtQueryPortInformationProcess"}
 {"/rva":474272,"/size":64,"/vaddr":6442925216,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/rva":374304,"/size":48,"/vaddr":6442825248,"@id":"RtlSparseBitmapCtxSetBits"}
 {"/rva":130896,"/size":608,"/vaddr":6442581840,"@id":"RtlValidAcl"}
@@ -18,7 +18,7 @@
 {"/rva":1120064,"/size":0,"/vaddr":6443571008,"@id":"RtlpLfhBucketIndexMap"}
 {"/rva":362736,"/size":1240,"/vaddr":6442813680,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/rva":282416,"/size":640,"/vaddr":6442733360,"@id":"RtlpTpWorkCallback"}
-{"/rva":679568,"/size":32,"/vaddr":6443130512,"@id":"ZwCreateKey"}
-{"/rva":680304,"/size":32,"/vaddr":6443131248,"@id":"ZwDelayExecution"}
-{"/rva":690880,"/size":32,"/vaddr":6443141824,"@id":"ZwSetHighEventPair"}
+{"/rva":679584,"/size":32,"/vaddr":6443130528,"@id":"ZwCreateKey"}
+{"/rva":680320,"/size":32,"/vaddr":6443131264,"@id":"ZwDelayExecution"}
+{"/rva":690896,"/size":32,"/vaddr":6443141840,"@id":"ZwSetHighEventPair"}
 {"/rva":1381176,"/size":0,"/vaddr":6443832120,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}

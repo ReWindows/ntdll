@@ -18,12 +18,12 @@
 {"/rva":400136,"/size":96,"/vaddr":6442851080,"@id":"RtlpOptimizeConditionVariableWaitList"}
 {"/rva":414256,"/size":80,"/vaddr":6442865200,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":360900,"/size":92,"/vaddr":6442811844,"@id":"RtlpUpdateUCRIndexInsert"}
-{"/rva":891524,"/size":124,"/vaddr":6443342468,"@id":"SetAssertBufferPtrinPeb"}
+{"/rva":891716,"/size":124,"/vaddr":6443342660,"@id":"SetAssertBufferPtrinPeb"}
 {"/rva":1043396,"/size":80,"/vaddr":6443494340,"@id":"TppCheckForTransactions"}
 {"/rva":290528,"/size":88,"/vaddr":6442741472,"@id":"TppIopValidateIo"}
-{"/rva":689696,"/size":32,"/vaddr":6443140640,"@id":"ZwRegisterThreadTerminatePort"}
-{"/rva":691328,"/size":32,"/vaddr":6443142272,"@id":"ZwSetIntervalProfile"}
-{"/rva":692928,"/size":32,"/vaddr":6443143872,"@id":"ZwWaitForWorkViaWorkerFactory"}
+{"/rva":689712,"/size":32,"/vaddr":6443140656,"@id":"ZwRegisterThreadTerminatePort"}
+{"/rva":691344,"/size":32,"/vaddr":6443142288,"@id":"ZwSetIntervalProfile"}
+{"/rva":692944,"/size":32,"/vaddr":6443143888,"@id":"ZwWaitForWorkViaWorkerFactory"}
 {"/rva":1115728,"/size":0,"/vaddr":6443566672,"@id":"__real@3f2e7517ef6d98f8"}
 {"/rva":1374840,"/size":0,"/vaddr":6443825784,"@id":"gSystemLocale"}
 {"/rva":1098640,"/size":0,"/vaddr":6443549584,"@id":"szSlashDynamicDst"}

@@ -8,9 +8,9 @@
 {"/rva":241456,"/size":220,"/vaddr":6442692400,"@id":"LdrpFetchAddressOfSecurityCookie"}
 {"/rva":104588,"/size":52,"/vaddr":6442555532,"@id":"LdrpFreeUnicodeString"}
 {"/rva":82464,"/size":128,"/vaddr":6442533408,"@id":"LdrpLogRelativePathWithAlteredSearchError"}
-{"/rva":686240,"/size":0,"/vaddr":6443137184,"@id":"NtGetNotificationResourceManager"}
-{"/rva":678272,"/size":16,"/vaddr":6443129216,"@id":"NtdllHkINLPCWPSTRUCT_A"}
-{"/rva":917408,"/size":176,"/vaddr":6443368352,"@id":"PfxRemovePrefix"}
+{"/rva":686256,"/size":0,"/vaddr":6443137200,"@id":"NtGetNotificationResourceManager"}
+{"/rva":678288,"/size":16,"/vaddr":6443129232,"@id":"NtdllHkINLPCWPSTRUCT_A"}
+{"/rva":917600,"/size":176,"/vaddr":6443368544,"@id":"PfxRemovePrefix"}
 {"/procedure_size":149,"/rva":500456,"/size":149,"/vaddr":6442951400,"@id":"ReadUlongFromKey"}
 {"/rva":32240,"/size":160,"/vaddr":6442483184,"@id":"ResCKeDirectoryOpenMapping"}
 {"/procedure_size":76,"/rva":713390,"/size":76,"/vaddr":6443164334,"@id":"RtlRegisterWait$fin$1"}
@@ -22,7 +22,7 @@
 {"/rva":1042736,"/size":128,"/vaddr":6443493680,"@id":"TppDirectUnposted"}
 {"/procedure_size":36,"/rva":383884,"/size":36,"/vaddr":6442834828,"@id":"ValidateStringParameter"}
 {"/rva":392144,"/size":736,"/vaddr":6442843088,"@id":"XpressDoHuffmanPass"}
-{"/rva":686432,"/size":32,"/vaddr":6443137376,"@id":"ZwInitializeRegistry"}
+{"/rva":686448,"/size":32,"/vaddr":6443137392,"@id":"ZwInitializeRegistry"}
 {"/rva":1115808,"/size":0,"/vaddr":6443566752,"@id":"__newctype"}
 {"/rva":1114480,"/size":0,"/vaddr":6443565424,"@id":"__real@3f2a01a019e83e5c"}
-{"/rva":669824,"/size":2272,"/vaddr":6443120768,"@id":"_woutput_s"}
+{"/rva":669840,"/size":2272,"/vaddr":6443120784,"@id":"_woutput_s"}

@@ -3,10 +3,10 @@
 {"/rva":1208848,"/size":0,"/vaddr":6443659792,"@id":"??_C@_0FP@KDDLACAE@This?5means?5the?5machine?5is?5out?5of@"}
 {"/rva":1105864,"/size":0,"/vaddr":6443556808,"@id":"??_C@_0M@CDHNGIPM@?$CFu?4?$CFu?4?$CFu?4?$CFu?$AA@"}
 {"/rva":1109688,"/size":0,"/vaddr":6443560632,"@id":"??_C@_1BK@OFMFMHJP@?$AAV?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl?$AAA?$AAl?$AAl?$AAo?$AAc?$AA?$AA@"}
-{"/rva":882092,"/size":116,"/vaddr":6443333036,"@id":"AVrfpEnableHandleVerifier"}
+{"/rva":882284,"/size":116,"/vaddr":6443333228,"@id":"AVrfpEnableHandleVerifier"}
 {"/procedure_size":24,"/rva":707367,"/size":24,"/vaddr":6443158311,"@id":"EtwpTraceUmMessage$fin$0"}
 {"/rva":545136,"/size":496,"/vaddr":6442996080,"@id":"LdrLoadAlternateResourceModule"}
-{"/rva":695232,"/size":0,"/vaddr":6443146176,"@id":"RcConsolidateFrames"}
+{"/rva":695248,"/size":0,"/vaddr":6443146192,"@id":"RcConsolidateFrames"}
 {"/rva":516592,"/size":48,"/vaddr":6442967536,"@id":"RtlUnicodeToMultiByteSize"}
 {"/rva":1021796,"/size":100,"/vaddr":6443472740,"@id":"RtlpLogHeapAllocateEvent"}
 {"/procedure_size":32,"/rva":710366,"/size":32,"/vaddr":6443161310,"@id":"RtlpReAllocateHeap$filt$1"}
@@ -15,5 +15,5 @@
 {"/rva":282316,"/size":100,"/vaddr":6442733260,"@id":"TpUnreserveTaskPost"}
 {"/rva":492128,"/size":96,"/vaddr":6442943072,"@id":"TppIopFree"}
 {"/rva":81452,"/size":84,"/vaddr":6442532396,"@id":"WerpFreeSid"}
-{"/rva":689600,"/size":32,"/vaddr":6443140544,"@id":"ZwRecoverResourceManager"}
-{"/rva":634272,"/size":208,"/vaddr":6443085216,"@id":"strncmp"}
+{"/rva":689616,"/size":32,"/vaddr":6443140560,"@id":"ZwRecoverResourceManager"}
+{"/rva":634464,"/size":208,"/vaddr":6443085408,"@id":"strncmp"}

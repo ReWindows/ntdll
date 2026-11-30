@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":707391,"/size":38,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108192,"/size":396,"@id":"LdrpAllocateModuleEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503124,"/size":240,"@id":"LdrpHandleUnprotectedDelayLoad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865272,"/size":472,"@id":"LdrpIsVerifierActivationFilterMatched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679248,"/size":32,"@id":"NtEnumerateValueKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688256,"/size":32,"@id":"NtPulseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692416,"/size":32,"@id":"NtTraceControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866036,"/size":32,"@id":"NtdllpReallocateStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1063268,"/size":172,"@id":"ResCRequestInitMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865464,"/size":472,"@id":"LdrpIsVerifierActivationFilterMatched"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679264,"/size":32,"@id":"NtEnumerateValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688272,"/size":32,"@id":"NtPulseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692432,"/size":32,"@id":"NtTraceControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866228,"/size":32,"@id":"NtdllpReallocateStringRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063124,"/size":172,"@id":"ResCRequestInitMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532032,"/size":32,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707613,"/size":43,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707188,"/size":39,"@id":"RtlDebugFreeHeap$fin$1"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262960,"/size":2724,"@id":"RtlUnwindEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215276,"/size":156,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377880,"/size":568,"@id":"RtlpHpAllocateHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053156,"/size":180,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053012,"/size":180,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1043152,"/size":64,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}

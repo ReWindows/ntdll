@@ -8,9 +8,9 @@
 {"/rva":1172424,"/size":0,"/vaddr":6443623368,"@id":"??_C@_1BK@GKAGNDBG@?$AAv?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1379528,"/size":0,"/vaddr":6443830472,"@id":"AVrfpVerifierStopMessageFunction"}
 {"/rva":321872,"/size":256,"/vaddr":6442772816,"@id":"LdrpLangFallbackListAppendNode"}
-{"/rva":686496,"/size":0,"/vaddr":6443137440,"@id":"NtIsSystemResumeAutomatic"}
-{"/rva":686816,"/size":0,"/vaddr":6443137760,"@id":"NtLockRegistryKey"}
-{"/rva":692160,"/size":0,"/vaddr":6443143104,"@id":"NtSubscribeWnfStateChange"}
+{"/rva":686512,"/size":0,"/vaddr":6443137456,"@id":"NtIsSystemResumeAutomatic"}
+{"/rva":686832,"/size":0,"/vaddr":6443137776,"@id":"NtLockRegistryKey"}
+{"/rva":692176,"/size":0,"/vaddr":6443143120,"@id":"NtSubscribeWnfStateChange"}
 {"/procedure_size":653,"/rva":22596,"/size":653,"/vaddr":6442473540,"@id":"PsspWalkHandleTable"}
 {"/rva":92272,"/size":288,"/vaddr":6442543216,"@id":"RtlCreateServiceSid"}
 {"/rva":531856,"/size":112,"/vaddr":6442982800,"@id":"RtlImageRvaToVa"}
@@ -19,6 +19,6 @@
 {"/rva":557924,"/size":60,"/vaddr":6443008868,"@id":"RtlpUnwindOpSlots"}
 {"/procedure_size":28,"/rva":712924,"/size":28,"/vaddr":6443163868,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
 {"/rva":8484,"/size":92,"/vaddr":6442459428,"@id":"TppETWTimerCancelled"}
-{"/rva":687008,"/size":32,"/vaddr":6443137952,"@id":"ZwMapUserPhysicalPages"}
-{"/rva":690016,"/size":32,"/vaddr":6443140960,"@id":"ZwRequestPort"}
-{"/rva":621440,"/size":96,"/vaddr":6443072384,"@id":"_wcsset_s"}
+{"/rva":687024,"/size":32,"/vaddr":6443137968,"@id":"ZwMapUserPhysicalPages"}
+{"/rva":690032,"/size":32,"/vaddr":6443140976,"@id":"ZwRequestPort"}
+{"/rva":621632,"/size":96,"/vaddr":6443072576,"@id":"_wcsset_s"}

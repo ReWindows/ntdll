@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62684,"/size":244,"@id":"EtwpGetNextAvaliableLoggerId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866924,"/size":52,"@id":"LdrForkMrdata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867116,"/size":52,"@id":"LdrForkMrdata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248896,"/size":272,"@id":"LdrpFindLoadedDllByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106132,"/size":268,"@id":"LdrpGetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532608,"/size":128,"@id":"LdrpLogDeprecatedDllEtwEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689184,"/size":32,"@id":"NtQuerySemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689200,"/size":32,"@id":"NtQuerySemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1031496,"/size":39,"@id":"RtlDebugZeroHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474240,"/size":32,"@id":"RtlGetCriticalSectionRecursionCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318448,"/size":356,"@id":"RtlLcidToLocaleName"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":651172,"/size":316,"@id":"_decomp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618016,"/size":192,"@id":"_lfind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8384,"/size":100,"@id":"adapt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666132,"/size":81,"@id":"write_multi_char#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666148,"/size":81,"@id":"write_multi_char#2"}

@@ -2,13 +2,13 @@
 {"/rva":1175376,"/size":0,"/vaddr":6443626320,"@id":"??_C@_0BM@JBCICHJG@minkernel?2ntdll?2sxsisol?4cpp?$AA@"}
 {"/rva":1206736,"/size":0,"/vaddr":6443657680,"@id":"??_C@_0BM@OHMMGEEE@Conflicting?5descriptors?5?$CFp?6?$AA@"}
 {"/rva":1185920,"/size":0,"/vaddr":6443636864,"@id":"??_C@_0DO@CDJIIIPD@?6?$CK?$CK?$CK?5Assertion?5failed?3?5?$CFs?$CFs?6?$CK?$CK?$CK?5@"}
-{"/rva":902512,"/size":80,"/vaddr":6443353456,"@id":"DbgPrintReturnControlC"}
+{"/rva":902704,"/size":80,"/vaddr":6443353648,"@id":"DbgPrintReturnControlC"}
 {"/rva":560832,"/size":224,"/vaddr":6443011776,"@id":"LdrResRelease"}
 {"/rva":579536,"/size":112,"/vaddr":6443030480,"@id":"LdrSetMUICacheType"}
 {"/rva":256048,"/size":1888,"/vaddr":6442706992,"@id":"LdrpHandleProtectedDelayload"}
 {"/rva":463552,"/size":1424,"/vaddr":6442914496,"@id":"LdrpSetAlternateResourceModuleHandle"}
 {"/procedure_size":29,"/rva":716844,"/size":29,"/vaddr":6443167788,"@id":"LdrpTouchThreadStack$filt$0"}
-{"/rva":678928,"/size":0,"/vaddr":6443129872,"@id":"NtRemoveIoCompletion"}
+{"/rva":678944,"/size":0,"/vaddr":6443129888,"@id":"NtRemoveIoCompletion"}
 {"/rva":403648,"/size":80,"/vaddr":6442854592,"@id":"RtlComputeCrc32"}
 {"/procedure_size":39,"/rva":1028106,"/size":39,"/vaddr":6443479050,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
 {"/rva":316800,"/size":1408,"/vaddr":6442767744,"@id":"RtlDosSearchPath_Ustr"}
@@ -17,6 +17,6 @@
 {"/rva":1005368,"/size":1388,"/vaddr":6443456312,"@id":"RtlpMuiRegLoadLicInformation"}
 {"/rva":1124136,"/size":0,"/vaddr":6443575080,"@id":"RtlpUnwindOpSlotTable"}
 {"/rva":549112,"/size":72,"/vaddr":6443000056,"@id":"TpDereferenceGlobalPool"}
-{"/rva":688128,"/size":32,"/vaddr":6443139072,"@id":"ZwPrivilegeObjectAuditAlarm"}
+{"/rva":688144,"/size":32,"/vaddr":6443139088,"@id":"ZwPrivilegeObjectAuditAlarm"}
 {"/rva":615792,"/size":448,"/vaddr":6443066736,"@id":"__C_specific_handler"}
 {"/rva":1381152,"/size":0,"/vaddr":6443832096,"@id":"g_pShimmedModuleListLength"}

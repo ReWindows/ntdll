@@ -3,8 +3,8 @@
 {"/rva":1185248,"/size":0,"/vaddr":6443636192,"@id":"??_C@_1EC@EOGKALAO@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AA?5?$AAE?$AAx?$AAi?$AAt@"}
 {"/rva":1213488,"/size":0,"/vaddr":6443664432,"@id":"??_C@_1M@HGOFLOFI@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":1383072,"/size":0,"/vaddr":6443834016,"@id":"LdrpLoaderLockAcquisitionCount"}
-{"/rva":679920,"/size":0,"/vaddr":6443130864,"@id":"NtMapViewOfSection"}
-{"/rva":688960,"/size":0,"/vaddr":6443139904,"@id":"NtQueryOpenSubKeys"}
+{"/rva":679936,"/size":0,"/vaddr":6443130880,"@id":"NtMapViewOfSection"}
+{"/rva":688976,"/size":0,"/vaddr":6443139920,"@id":"NtQueryOpenSubKeys"}
 {"/rva":79172,"/size":380,"/vaddr":6442530116,"@id":"PsspWalkInfoClass_PSS_WALK_THREADS"}
 {"/rva":179072,"/size":400,"/vaddr":6442630016,"@id":"RtlAcquireSRWLockExclusive"}
 {"/rva":91924,"/size":272,"/vaddr":6442542868,"@id":"RtlAddSIDToBoundaryDescriptorEx"}
@@ -18,8 +18,8 @@
 {"/rva":1385360,"/size":0,"/vaddr":6443836304,"@id":"RtlpProtectedPoliciesSRWLock"}
 {"/rva":415316,"/size":248,"/vaddr":6442866260,"@id":"RtlpWaitOnAddress"}
 {"/rva":1044812,"/size":260,"/vaddr":6443495756,"@id":"SbpLookup"}
-{"/rva":681792,"/size":32,"/vaddr":6443132736,"@id":"ZwAccessCheckByType"}
-{"/rva":680624,"/size":32,"/vaddr":6443131568,"@id":"ZwClearEvent"}
-{"/rva":688736,"/size":32,"/vaddr":6443139680,"@id":"ZwQueryInformationWorkerFactory"}
-{"/rva":691520,"/size":32,"/vaddr":6443142464,"@id":"ZwSetQuotaInformationFile"}
+{"/rva":681808,"/size":32,"/vaddr":6443132752,"@id":"ZwAccessCheckByType"}
+{"/rva":680640,"/size":32,"/vaddr":6443131584,"@id":"ZwClearEvent"}
+{"/rva":688752,"/size":32,"/vaddr":6443139696,"@id":"ZwQueryInformationWorkerFactory"}
+{"/rva":691536,"/size":32,"/vaddr":6443142480,"@id":"ZwSetQuotaInformationFile"}
 {"/rva":1371640,"/size":0,"/vaddr":6443822584,"@id":"g_sqmSessionHandle"}
