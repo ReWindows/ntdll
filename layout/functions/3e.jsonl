@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":128412,"/size":148,"@id":"LdrpBuildForwarderLink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71340,"/size":92,"@id":"LdrpLogDllStateEx2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518016,"/size":32,"@id":"LdrpTargetCompare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652000,"/size":32,"@id":"NtNotifyChangeDirectoryFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643376,"/size":32,"@id":"NtReplyWaitReceivePort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1138080,"/size":122,"@id":"PsspDumpObject_Mutant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632588,"/size":435,"@id":"ReadStringDelimited#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":942784,"/size":176,"@id":"RtlApplyRXact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":963200,"/size":16,"@id":"RtlEqualComputerName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652048,"/size":32,"@id":"NtNotifyChangeDirectoryFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643424,"/size":32,"@id":"NtReplyWaitReceivePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1138144,"/size":122,"@id":"PsspDumpObject_Mutant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632636,"/size":435,"@id":"ReadStringDelimited#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":942848,"/size":176,"@id":"RtlApplyRXact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963264,"/size":16,"@id":"RtlEqualComputerName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384448,"/size":20,"@id":"RtlProcessFlsData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48752,"/size":628,"@id":"RtlRegisterWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503312,"/size":272,"@id":"RtlWow64GetProcessMachines"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":532592,"/size":256,"@id":"RtlpNtEnumerateSubKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469932,"/size":708,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39856,"/size":80,"@id":"TpTimerOutstandingCallbackCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545392,"/size":96,"@id":"TppJobpFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545440,"/size":96,"@id":"TppJobpFree"}
