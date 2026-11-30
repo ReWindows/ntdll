@@ -9,8 +9,8 @@
 {"/rva":445628,"/size":412,"/vaddr":6442896572,"@id":"EtwpCreateFile"}
 {"/rva":446040,"/size":1048,"/vaddr":6442896984,"@id":"EtwpInitLoggerContext"}
 {"/rva":372360,"/size":820,"/vaddr":6442823304,"@id":"EtwpTraceUmEvent"}
-{"/procedure_size":29,"/rva":684650,"/size":29,"/vaddr":6443135594,"@id":"LdrShutdownThread$fin$1"}
-{"/rva":1467024,"/size":0,"/vaddr":6443917968,"@id":"LdrpForkConditionVariable"}
+{"/procedure_size":29,"/rva":684842,"/size":29,"/vaddr":6443135786,"@id":"LdrShutdownThread$fin$1"}
+{"/rva":1467056,"/size":0,"/vaddr":6443918000,"@id":"LdrpForkConditionVariable"}
 {"/rva":551292,"/size":180,"/vaddr":6443002236,"@id":"LdrpValidateIntegrityContinuity"}
 {"/rva":561056,"/size":400,"/vaddr":6443012000,"@id":"PssNtQuerySnapshot"}
 {"/rva":424528,"/size":224,"/vaddr":6442875472,"@id":"RtlAcquireResourceShared"}
@@ -21,9 +21,9 @@
 {"/rva":566288,"/size":64,"/vaddr":6443017232,"@id":"RtlLocateLegacyContext"}
 {"/rva":544576,"/size":16,"/vaddr":6442995520,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/rva":541472,"/size":16,"/vaddr":6442992416,"@id":"RtlSetBit"}
-{"/rva":1005240,"/size":560,"/vaddr":6443456184,"@id":"RtlpCheckBusyBlockTail"}
+{"/rva":1005432,"/size":560,"/vaddr":6443456376,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":148392,"/size":392,"/vaddr":6442599336,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":954920,"/size":164,"/vaddr":6443405864,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
-{"/rva":1062692,"/size":48,"/vaddr":6443513636,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":955112,"/size":164,"/vaddr":6443406056,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
+{"/rva":1062884,"/size":48,"/vaddr":6443513828,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"SwitchedRtlGetVersion_Current"}
-{"/procedure_size":30,"/rva":688460,"/size":30,"/vaddr":6443139404,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/procedure_size":30,"/rva":688652,"/size":30,"/vaddr":6443139596,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
