@@ -3,6 +3,7 @@
 {"@id":"LdrpTryAcquireLoaderLock","symbol_ids":["LdrpTryAcquireLoaderLock"]}
 {"@id":"NtSetHighEventPair","symbol_ids":["NtSetHighEventPair","ZwSetHighEventPair"]}
 {"@id":"NtSetHighWaitLowEventPair","symbol_ids":["NtSetHighWaitLowEventPair","ZwSetHighWaitLowEventPair"]}
+{"@id":"ProviderHandleInsert","symbol_ids":["ProviderHandleInsert"]}
 {"@id":"RtlEndEnumerationHashTable","symbol_ids":["RtlEndEnumerationHashTable"]}
 {"@id":"RtlQueryHeapInformation","symbol_ids":["RtlQueryHeapInformation"]}
 {"@id":"RtlQueryWnfStateData$filt$0","symbol_ids":["RtlQueryWnfStateData$filt$0"]}
