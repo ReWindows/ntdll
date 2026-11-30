@@ -12,12 +12,12 @@
 {"/rva":432464,"/size":376,"/vaddr":6442883408,"@id":"Normalization__LoadTables"}
 {"/rva":635536,"/size":0,"/vaddr":6443086480,"@id":"NtCreateEvent"}
 {"/rva":647200,"/size":0,"/vaddr":6443098144,"@id":"NtSystemDebugControl"}
-{"/rva":926752,"/size":112,"/vaddr":6443377696,"@id":"RtlAddAuditAccessObjectAce"}
+{"/rva":926784,"/size":112,"/vaddr":6443377728,"@id":"RtlAddAuditAccessObjectAce"}
 {"/rva":854688,"/size":0,"/vaddr":6443305632,"@id":"RtlCloneMemoryStream"}
 {"/rva":823200,"/size":48,"/vaddr":6443274144,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
 {"/rva":444992,"/size":160,"/vaddr":6442895936,"@id":"RtlpApplyLengthFunction"}
 {"/rva":1193312,"/size":0,"/vaddr":6443644256,"@id":"RtlpBitsClearTotal"}
-{"/rva":975252,"/size":136,"/vaddr":6443426196,"@id":"RtlpCopyExtendedContext"}
+{"/rva":975284,"/size":136,"/vaddr":6443426228,"@id":"RtlpCopyExtendedContext"}
 {"/rva":385592,"/size":236,"/vaddr":6442836536,"@id":"RtlpHpMetadataAlloc"}
 {"/procedure_size":65,"/rva":490864,"/size":65,"/vaddr":6442941808,"@id":"RtlpQueryReadVirtualMemory"}
 {"/rva":887228,"/size":172,"/vaddr":6443338172,"@id":"RtlpWnfETWEventCallback"}
@@ -27,5 +27,5 @@
 {"/rva":635792,"/size":32,"/vaddr":6443086736,"@id":"ZwProtectVirtualMemory"}
 {"/rva":643968,"/size":32,"/vaddr":6443094912,"@id":"ZwQueryPortInformationProcess"}
 {"/rva":644352,"/size":32,"/vaddr":6443095296,"@id":"ZwQueryWnfStateNameInformation"}
-{"/rva":578288,"/size":1920,"/vaddr":6443029232,"@id":"atan2"}
+{"/rva":578496,"/size":1920,"/vaddr":6443029440,"@id":"atan2"}
 {"/rva":1430568,"/size":0,"/vaddr":6443881512,"@id":"g_SxsTrackReleaseStacks"}

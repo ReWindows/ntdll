@@ -3,7 +3,7 @@
 {"/rva":1242192,"/size":0,"/vaddr":6443693136,"@id":"??_C@_1BE@ELICABCK@?$AA?$DM?$AAu?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA?$DO?$AA?$AA@"}
 {"/rva":1200704,"/size":0,"/vaddr":6443651648,"@id":"??_C@_1DC@IJLHIGKN@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1403352,"/size":0,"/vaddr":6443854296,"@id":"LdrpDllNotificationLock_DEBUG"}
-{"/rva":1004680,"/size":72,"/vaddr":6443455624,"@id":"NormBuffer__LastStartBasePair"}
+{"/rva":1004712,"/size":72,"/vaddr":6443455656,"@id":"NormBuffer__LastStartBasePair"}
 {"/rva":636480,"/size":0,"/vaddr":6443087424,"@id":"NtAccessCheckByTypeResultListAndAuditAlarmByHandle"}
 {"/rva":410288,"/size":2128,"/vaddr":6442861232,"@id":"RtlCompressBufferXpressHuffStandard"}
 {"/rva":485712,"/size":216,"/vaddr":6442936656,"@id":"RtlGetCurrentDirectory_U"}
@@ -11,14 +11,14 @@
 {"/rva":166480,"/size":1432,"/vaddr":6442617424,"@id":"RtlQueryInformationActivationContext"}
 {"/rva":446432,"/size":48,"/vaddr":6442897376,"@id":"RtlSetCurrentTransaction"}
 {"/procedure_size":55,"/rva":667864,"/size":55,"/vaddr":6443118808,"@id":"RtlUnicodeStringToOemString$fin$0"}
-{"/rva":937392,"/size":259,"/vaddr":6443388336,"@id":"RtlUpcaseUnicodeStringToCountedOemString"}
+{"/rva":937424,"/size":259,"/vaddr":6443388368,"@id":"RtlUpcaseUnicodeStringToCountedOemString"}
 {"/rva":378740,"/size":44,"/vaddr":6442829684,"@id":"RtlpHeapGenerateRandomValue64"}
-{"/rva":968880,"/size":512,"/vaddr":6443419824,"@id":"RtlpHeapPerformCrossProcessQuery"}
+{"/rva":968912,"/size":512,"/vaddr":6443419856,"@id":"RtlpHeapPerformCrossProcessQuery"}
 {"/rva":200432,"/size":100,"/vaddr":6442651376,"@id":"RtlpLangNameInMultiSzString"}
-{"/rva":946976,"/size":736,"/vaddr":6443397920,"@id":"RtlpSetTimeZoneInformationWorker"}
+{"/rva":947008,"/size":736,"/vaddr":6443397952,"@id":"RtlpSetTimeZoneInformationWorker"}
 {"/procedure_size":143,"/rva":664763,"/size":143,"/vaddr":6443115707,"@id":"RtlpTpWorkCallback$fin$0"}
 {"/rva":888616,"/size":152,"/vaddr":6443339560,"@id":"RtlpWnfSetRetryTimer"}
 {"/rva":164408,"/size":216,"/vaddr":6442615352,"@id":"TppWorkerSwitchNode"}
 {"/rva":642816,"/size":32,"/vaddr":6443093760,"@id":"ZwPrePrepareComplete"}
 {"/rva":644800,"/size":32,"/vaddr":6443095744,"@id":"ZwRenameKey"}
-{"/rva":574624,"/size":100,"/vaddr":6443025568,"@id":"_strlwr_s"}
+{"/rva":574640,"/size":100,"/vaddr":6443025584,"@id":"_strlwr_s"}

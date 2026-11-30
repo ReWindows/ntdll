@@ -4,7 +4,7 @@
 {"/rva":1160728,"/size":0,"/vaddr":6443611672,"@id":"??_C@_1BC@NAEGMMKI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?2?$AA?$AA@"}
 {"/rva":1132712,"/size":0,"/vaddr":6443583656,"@id":"??_C@_1BC@OACMOHID@?$AA?2?$AAW?$AAi?$AAn?$AAS?$AAx?$AAS?$AA?2?$AA?$AA@"}
 {"/rva":1206984,"/size":0,"/vaddr":6443657928,"@id":"??_C@_1CK@BNKGAPAP@?$AAW?$AAM?$AAR?$AAS?$AAe?$AAn?$AAd?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/procedure_size":38,"/rva":1077991,"/size":38,"/vaddr":6443528935,"@id":"EtwpTraceUmMessage$fin$1"}
+{"/procedure_size":38,"/rva":1078023,"/size":38,"/vaddr":6443528967,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/rva":266072,"/size":380,"/vaddr":6442717016,"@id":"LdrpAllocateModuleEntry"}
 {"/rva":831824,"/size":288,"/vaddr":6443282768,"@id":"LdrpHandleUnprotectedDelayLoad"}
 {"/rva":851700,"/size":468,"/vaddr":6443302644,"@id":"LdrpIsVerifierActivationFilterMatched"}
@@ -16,7 +16,7 @@
 {"/rva":853352,"/size":40,"/vaddr":6443304296,"@id":"NtdllpReallocateStringRoutine"}
 {"/rva":512608,"/size":28,"/vaddr":6442963552,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":663660,"/size":43,"/vaddr":6443114604,"@id":"RtlCreateUnicodeString$fin$0"}
-{"/procedure_size":39,"/rva":1048966,"/size":39,"/vaddr":6443499910,"@id":"RtlDebugFreeHeap$fin$1"}
+{"/procedure_size":39,"/rva":1048998,"/size":39,"/vaddr":6443499942,"@id":"RtlDebugFreeHeap$fin$1"}
 {"/rva":463472,"/size":80,"/vaddr":6442914416,"@id":"RtlEncodePointer"}
 {"/rva":341088,"/size":32,"/vaddr":6442792032,"@id":"RtlULongLongSub"}
 {"/rva":295816,"/size":112,"/vaddr":6442746760,"@id":"RtlUnlockProcessHeapOnProcessTerminate"}
@@ -24,7 +24,7 @@
 {"/rva":379300,"/size":152,"/vaddr":6442830244,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/rva":389400,"/size":240,"/vaddr":6442840344,"@id":"RtlpHpAllocateHeap"}
 {"/rva":1429520,"/size":0,"/vaddr":6443880464,"@id":"RtlpNumberOfProtectedHeaps"}
-{"/rva":1082208,"/size":64,"/vaddr":6443533152,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
+{"/rva":1082240,"/size":64,"/vaddr":6443533184,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
 {"/rva":637888,"/size":32,"/vaddr":6443088832,"@id":"ZwCancelTimer2"}
 {"/rva":641536,"/size":32,"/vaddr":6443092480,"@id":"ZwLockFile"}
 {"/rva":635440,"/size":32,"/vaddr":6443086384,"@id":"ZwQueueApcThread"}

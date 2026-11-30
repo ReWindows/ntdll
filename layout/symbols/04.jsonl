@@ -13,7 +13,7 @@
 {"/rva":641248,"/size":0,"/vaddr":6443092192,"@id":"NtIsSystemResumeAutomatic"}
 {"/rva":641600,"/size":0,"/vaddr":6443092544,"@id":"NtLockRegistryKey"}
 {"/rva":647104,"/size":0,"/vaddr":6443098048,"@id":"NtSubscribeWnfStateChange"}
-{"/procedure_size":687,"/rva":1094540,"/size":687,"/vaddr":6443545484,"@id":"PsspWalkHandleTable"}
+{"/procedure_size":687,"/rva":1094572,"/size":687,"/vaddr":6443545516,"@id":"PsspWalkHandleTable"}
 {"/rva":280048,"/size":288,"/vaddr":6442730992,"@id":"RtlCreateServiceSid"}
 {"/rva":512496,"/size":112,"/vaddr":6442963440,"@id":"RtlImageRvaToVa"}
 {"/rva":498768,"/size":32,"/vaddr":6442949712,"@id":"RtlReleasePebLock"}
@@ -24,4 +24,4 @@
 {"/rva":641792,"/size":32,"/vaddr":6443092736,"@id":"ZwMapUserPhysicalPages"}
 {"/rva":644960,"/size":32,"/vaddr":6443095904,"@id":"ZwRequestPort"}
 {"/rva":1444144,"/size":0,"/vaddr":6443895088,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUorynrmUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcachemin"}
-{"/rva":576576,"/size":96,"/vaddr":6443027520,"@id":"_wcsset_s"}
+{"/rva":576784,"/size":96,"/vaddr":6443027728,"@id":"_wcsset_s"}

@@ -10,13 +10,13 @@
 {"/rva":646368,"/size":0,"/vaddr":6443097312,"@id":"NtSetLdtEntries"}
 {"/procedure_size":29,"/rva":669252,"/size":29,"/vaddr":6443120196,"@id":"RtlCheckHeldCriticalSections$fin$0"}
 {"/rva":16976,"/size":736,"/vaddr":6442467920,"@id":"RtlComputePrivatizedDllName_U"}
-{"/rva":527632,"/size":224,"/vaddr":6442978576,"@id":"RtlCreateBoundaryDescriptor"}
+{"/rva":527648,"/size":224,"/vaddr":6442978592,"@id":"RtlCreateBoundaryDescriptor"}
 {"/rva":853392,"/size":60,"/vaddr":6443304336,"@id":"RtlGetNtVersionNumbers"}
 {"/rva":299152,"/size":164,"/vaddr":6442750096,"@id":"RtlLockMemoryZone"}
 {"/rva":325004,"/size":520,"/vaddr":6442775948,"@id":"RtlpGetMUIRedirectedFilePath"}
 {"/rva":887676,"/size":164,"/vaddr":6443338620,"@id":"RtlpWnfETWEventSubscribe"}
-{"/rva":561136,"/size":112,"/vaddr":6443012080,"@id":"TppQueueRemoveHead"}
+{"/rva":561152,"/size":112,"/vaddr":6443012096,"@id":"TppQueueRemoveHead"}
 {"/rva":634576,"/size":32,"/vaddr":6443085520,"@id":"ZwUnmapViewOfSection"}
 {"/rva":1193680,"/size":0,"/vaddr":6443644624,"@id":"_TraceLoggingMetadata"}
 {"/rva":1131432,"/size":0,"/vaddr":6443582376,"@id":"szDaylightStart"}
-{"/rva":616928,"/size":192,"/vaddr":6443067872,"@id":"wcscat_s"}
+{"/rva":616944,"/size":192,"/vaddr":6443067888,"@id":"wcscat_s"}

@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":641344,"/size":32,"@id":"NtLoadDriver"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643360,"/size":32,"@id":"NtQueryEaFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634064,"/size":32,"@id":"NtWaitForMultipleObjects32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1096748,"/size":1388,"@id":"PsspDuplicateSnapshotLocalToRemote"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096780,"/size":1388,"@id":"PsspDuplicateSnapshotLocalToRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443152,"/size":384,"@id":"RtlAddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443824,"/size":240,"@id":"RtlEnumerateEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41120,"/size":48,"@id":"RtlQueryRegistryValuesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444560,"/size":208,"@id":"RtlReleaseResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":951240,"/size":328,"@id":"RtlpAutoCompleteLanguageFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951272,"/size":328,"@id":"RtlpAutoCompleteLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349904,"/size":40,"@id":"TppItePush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883252,"/size":360,"@id":"WerpCreateCrashDataSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571840,"/size":48,"@id":"isxdigit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":600428,"/size":133,"@id":"write_string#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571856,"/size":48,"@id":"isxdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600444,"/size":133,"@id":"write_string#1"}

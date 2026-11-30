@@ -4,13 +4,13 @@
 {"/rva":1216872,"/size":0,"/vaddr":6443667816,"@id":"??_C@_1BG@FOIANHHB@?$AA?5?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?3?$AA?$AA@"}
 {"/rva":1157016,"/size":0,"/vaddr":6443607960,"@id":"??_C@_1DM@CODBBKPE@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAR?$AAt?$AAl?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AAB?$AAL?$AAU?$AAE?$AA?$AA@"}
 {"/rva":1216912,"/size":0,"/vaddr":6443667856,"@id":"??_C@_1M@JAFIDMJJ@?$AAS?$AAR?$AA?5?$AA?9?$AA?5?$AA?$AA@"}
-{"/rva":1075788,"/size":364,"/vaddr":6443526732,"@id":"EtwpBufferingModeFlush"}
+{"/rva":1075820,"/size":364,"/vaddr":6443526764,"@id":"EtwpBufferingModeFlush"}
 {"/rva":1418296,"/size":0,"/vaddr":6443869240,"@id":"EtwpMaxLoggers"}
-{"/rva":1061168,"/size":112,"/vaddr":6443512112,"@id":"LZNT1FindMatchMaximum"}
+{"/rva":1061200,"/size":112,"/vaddr":6443512144,"@id":"LZNT1FindMatchMaximum"}
 {"/rva":291344,"/size":492,"/vaddr":6442742288,"@id":"LdrUnloadAlternateResourceModuleEx"}
-{"/rva":538656,"/size":28,"/vaddr":6442989600,"@id":"LibLoaderTelemetryInitOnce"}
+{"/rva":538672,"/size":28,"/vaddr":6442989616,"@id":"LibLoaderTelemetryInitOnce"}
 {"/rva":1418592,"/size":0,"/vaddr":6443869536,"@id":"NormalizationListLock"}
-{"/rva":515472,"/size":16,"/vaddr":6442966416,"@id":"RtlCrc32"}
+{"/rva":515488,"/size":16,"/vaddr":6442966432,"@id":"RtlCrc32"}
 {"/rva":421552,"/size":80,"/vaddr":6442872496,"@id":"RtlRealSuccessor"}
 {"/rva":1403448,"/size":0,"/vaddr":6443854392,"@id":"RtlpProtectedHeapsList"}
 {"/rva":188068,"/size":112,"/vaddr":6442639012,"@id":"RtlpRemoveHeapFromProtectedList"}
@@ -18,6 +18,6 @@
 {"/rva":644992,"/size":32,"/vaddr":6443095936,"@id":"ZwResetEvent"}
 {"/rva":1139736,"/size":0,"/vaddr":6443590680,"@id":"__real@3ff8000000000000"}
 {"/rva":1139776,"/size":0,"/vaddr":6443590720,"@id":"__real@bff0000000000000"}
-{"/rva":611280,"/size":48,"/vaddr":6443062224,"@id":"_i64tow_s"}
-{"/rva":593072,"/size":80,"/vaddr":6443044016,"@id":"wcscspn"}
-{"/procedure_size":523,"/rva":593800,"/size":523,"/vaddr":6443044744,"@id":"wcstoxlX"}
+{"/rva":611296,"/size":48,"/vaddr":6443062240,"@id":"_i64tow_s"}
+{"/rva":593088,"/size":80,"/vaddr":6443044032,"@id":"wcscspn"}
+{"/procedure_size":523,"/rva":593816,"/size":523,"/vaddr":6443044760,"@id":"wcstoxlX"}

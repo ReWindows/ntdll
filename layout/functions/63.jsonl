@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":512944,"/size":164,"@id":"EtwWriteUMSecurityEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512960,"/size":164,"@id":"EtwWriteUMSecurityEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":884776,"/size":92,"@id":"HashStringToDwordCaseInsensitiveLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637728,"/size":32,"@id":"NtAssignProcessToJobObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643712,"/size":32,"@id":"NtQueryInstallUILanguage"}
@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":506016,"/size":88,"@id":"RtlSetAllBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863344,"/size":424,"@id":"RtlSetProcessDebugInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420192,"/size":516,"@id":"RtlSplay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965672,"/size":448,"@id":"RtlpAllocateTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":965704,"/size":448,"@id":"RtlpAllocateTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385032,"/size":216,"@id":"RtlpHpRegisterEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365792,"/size":72,"@id":"RtlpTpWaitRundown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":933712,"/size":368,"@id":"RtlpValidAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":934312,"/size":124,"@id":"RtlpValidCompoundAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933744,"/size":368,"@id":"RtlpValidAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":934344,"/size":124,"@id":"RtlpValidCompoundAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666183,"/size":46,"@id":"TppAllocAlpcCompletion$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653024,"/size":96,"@id":"__chkstk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620408,"/size":208,"@id":"_safecrt_wctomb_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573832,"/size":632,"@id":"_splitpath_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620424,"/size":208,"@id":"_safecrt_wctomb_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573848,"/size":632,"@id":"_splitpath_helper"}

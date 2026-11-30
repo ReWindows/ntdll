@@ -12,8 +12,8 @@
 {"/rva":16000,"/size":16,"/vaddr":6442466944,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/rva":476128,"/size":32,"/vaddr":6442927072,"@id":"RtlSubAuthoritySid"}
 {"/rva":326772,"/size":284,"/vaddr":6442777716,"@id":"RtlpGetTargetRvaFlag"}
-{"/rva":538220,"/size":36,"/vaddr":6442989164,"@id":"RtlpInvalidatePathCache"}
+{"/rva":538236,"/size":36,"/vaddr":6442989180,"@id":"RtlpInvalidatePathCache"}
 {"/rva":350160,"/size":48,"/vaddr":6442801104,"@id":"TpAllocAlpcCompletion"}
-{"/rva":1082144,"/size":64,"/vaddr":6443533088,"@id":"TpCallbackReleaseMutexOnCompletion"}
+{"/rva":1082176,"/size":64,"/vaddr":6443533120,"@id":"TpCallbackReleaseMutexOnCompletion"}
 {"/rva":639136,"/size":32,"/vaddr":6443090080,"@id":"ZwCreateSemaphore"}
-{"/rva":575080,"/size":136,"/vaddr":6443026024,"@id":"_vsprintf_l"}
+{"/rva":575368,"/size":136,"/vaddr":6443026312,"@id":"_vsprintf_l"}

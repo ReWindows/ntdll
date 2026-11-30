@@ -9,13 +9,13 @@
 {"/rva":16296,"/size":88,"/vaddr":6442467240,"@id":"EtwpSynchronizeWithLogger"}
 {"/rva":231748,"/size":140,"/vaddr":6442682692,"@id":"LdrpBuildForwarderLink"}
 {"/rva":152308,"/size":88,"/vaddr":6442603252,"@id":"LdrpLogDllStateEx2"}
-{"/rva":522960,"/size":32,"/vaddr":6442973904,"@id":"LdrpTargetCompare"}
+{"/rva":522976,"/size":32,"/vaddr":6442973920,"@id":"LdrpTargetCompare"}
 {"/rva":641952,"/size":0,"/vaddr":6443092896,"@id":"NtNotifyChangeDirectoryFileEx"}
 {"/rva":633584,"/size":0,"/vaddr":6443084528,"@id":"NtReplyWaitReceivePort"}
-{"/procedure_size":121,"/rva":1093408,"/size":121,"/vaddr":6443544352,"@id":"PsspDumpObject_Mutant"}
-{"/procedure_size":375,"/rva":607140,"/size":375,"/vaddr":6443058084,"@id":"ReadStringDelimited#2"}
-{"/rva":915728,"/size":176,"/vaddr":6443366672,"@id":"RtlApplyRXact"}
-{"/rva":936192,"/size":16,"/vaddr":6443387136,"@id":"RtlEqualComputerName"}
+{"/procedure_size":121,"/rva":1093440,"/size":121,"/vaddr":6443544384,"@id":"PsspDumpObject_Mutant"}
+{"/procedure_size":375,"/rva":607156,"/size":375,"/vaddr":6443058100,"@id":"ReadStringDelimited#2"}
+{"/rva":915760,"/size":176,"/vaddr":6443366704,"@id":"RtlApplyRXact"}
+{"/rva":936224,"/size":16,"/vaddr":6443387168,"@id":"RtlEqualComputerName"}
 {"/rva":660096,"/size":0,"/vaddr":6443111040,"@id":"RtlMoveMemory"}
 {"/rva":295056,"/size":368,"/vaddr":6442746000,"@id":"RtlProcessFlsData"}
 {"/rva":362048,"/size":628,"/vaddr":6442812992,"@id":"RtlRegisterWait"}
@@ -23,7 +23,7 @@
 {"/rva":148488,"/size":188,"/vaddr":6442599432,"@id":"RtlpAddDebugInfoToCriticalSection"}
 {"/rva":1429524,"/size":0,"/vaddr":6443880468,"@id":"RtlpDisableBreakOnFailureCookie"}
 {"/rva":369028,"/size":188,"/vaddr":6442819972,"@id":"RtlpInitializeLowFragHeap"}
-{"/rva":524960,"/size":256,"/vaddr":6442975904,"@id":"RtlpNtEnumerateSubKey"}
+{"/rva":524976,"/size":256,"/vaddr":6442975920,"@id":"RtlpNtEnumerateSubKey"}
 {"/rva":322000,"/size":712,"/vaddr":6442772944,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}
 {"/rva":364528,"/size":80,"/vaddr":6442815472,"@id":"TpTimerOutstandingCallbackCount"}
 {"/rva":352896,"/size":96,"/vaddr":6442803840,"@id":"TppJobpFree"}

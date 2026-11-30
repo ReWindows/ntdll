@@ -8,10 +8,10 @@
 {"/rva":268564,"/size":440,"/vaddr":6442719508,"@id":"LdrpLoadForwardedDll"}
 {"/rva":637696,"/size":0,"/vaddr":6443088640,"@id":"NtAreMappedFilesTheSame"}
 {"/rva":638432,"/size":0,"/vaddr":6443089376,"@id":"NtCreateEnclave"}
-{"/rva":1000544,"/size":400,"/vaddr":6443451488,"@id":"RtlRemoteCall"}
+{"/rva":1000576,"/size":400,"/vaddr":6443451520,"@id":"RtlRemoteCall"}
 {"/rva":203936,"/size":820,"/vaddr":6442654880,"@id":"RtlSetThreadPreferredUILanguages"}
-{"/rva":537712,"/size":16,"/vaddr":6442988656,"@id":"RtlTryAcquireSRWLockExclusive"}
-{"/rva":992580,"/size":116,"/vaddr":6443443524,"@id":"RtlpGetCustomCultureData"}
+{"/rva":537728,"/size":16,"/vaddr":6442988672,"@id":"RtlTryAcquireSRWLockExclusive"}
+{"/rva":992612,"/size":116,"/vaddr":6443443556,"@id":"RtlpGetCustomCultureData"}
 {"/rva":446596,"/size":60,"/vaddr":6442897540,"@id":"RtlpGetLegacyContextLength"}
 {"/rva":114016,"/size":112,"/vaddr":6442564960,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/rva":1136216,"/size":0,"/vaddr":6443587160,"@id":"RtlpRestrictedMapping"}
@@ -22,6 +22,6 @@
 {"/rva":634928,"/size":32,"/vaddr":6443085872,"@id":"ZwQueryDirectoryFile"}
 {"/rva":643808,"/size":32,"/vaddr":6443094752,"@id":"ZwQueryLicenseValue"}
 {"/rva":635472,"/size":32,"/vaddr":6443086416,"@id":"ZwYieldExecution"}
-{"/rva":571216,"/size":64,"/vaddr":6443022160,"@id":"__iscsym"}
-{"/rva":573120,"/size":40,"/vaddr":6443024064,"@id":"_memccpy"}
-{"/rva":575372,"/size":164,"/vaddr":6443026316,"@id":"_vswprintf_l"}
+{"/rva":571232,"/size":64,"/vaddr":6443022176,"@id":"__iscsym"}
+{"/rva":573136,"/size":40,"/vaddr":6443024080,"@id":"_memccpy"}
+{"/rva":575580,"/size":164,"/vaddr":6443026524,"@id":"_vswprintf_l"}

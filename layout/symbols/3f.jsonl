@@ -2,7 +2,7 @@
 {"/rva":1249432,"/size":0,"/vaddr":6443700376,"@id":"??_C@_0DE@GLPAAFC@Heap?5block?5at?5?$CFp?5is?5not?5last?5blo@"}
 {"/rva":1197088,"/size":0,"/vaddr":6443648032,"@id":"??_C@_0P@GNGPJENG@DLL?5name?3?5?$CFws?6?$AA@"}
 {"/rva":1160520,"/size":0,"/vaddr":6443611464,"@id":"??_C@_1O@KHNIOJEM@?$AA_?$AA_?$AAC?$AAD?$AA_?$AA_?$AA?$AA@"}
-{"/rva":563200,"/size":544,"/vaddr":6443014144,"@id":"LdrAddDllDirectory"}
+{"/rva":563216,"/size":544,"/vaddr":6443014160,"@id":"LdrAddDllDirectory"}
 {"/rva":820668,"/size":332,"/vaddr":6443271612,"@id":"LdrpAppxGetBinaryNameKeyInformation"}
 {"/rva":1426024,"/size":0,"/vaddr":6443876968,"@id":"LdrpWorkInProgress"}
 {"/rva":639456,"/size":0,"/vaddr":6443090400,"@id":"NtCreateWaitCompletionPacket"}
@@ -12,9 +12,9 @@
 {"/rva":510032,"/size":48,"/vaddr":6442960976,"@id":"RtlWakeConditionVariable"}
 {"/rva":303264,"/size":400,"/vaddr":6442754208,"@id":"RtlpWnfProcessCurrentDescriptor"}
 {"/rva":348832,"/size":740,"/vaddr":6442799776,"@id":"TpReleaseCleanupGroupMembers"}
-{"/rva":529684,"/size":48,"/vaddr":6442980628,"@id":"TppUpdatePoolNodeStatus"}
+{"/rva":529700,"/size":48,"/vaddr":6442980644,"@id":"TppUpdatePoolNodeStatus"}
 {"/rva":1115808,"/size":0,"/vaddr":6443566752,"@id":"TppWorkpTaskVFuncs"}
 {"/rva":645664,"/size":32,"/vaddr":6443096608,"@id":"ZwSetDefaultHardErrorPort"}
-{"/rva":574724,"/size":108,"/vaddr":6443025668,"@id":"__ascii_strnicmp"}
-{"/rva":569360,"/size":208,"/vaddr":6443020304,"@id":"_invalid_parameter"}
-{"/rva":588576,"/size":176,"/vaddr":6443039520,"@id":"strcspn"}
+{"/rva":574740,"/size":108,"/vaddr":6443025684,"@id":"__ascii_strnicmp"}
+{"/rva":569376,"/size":208,"/vaddr":6443020320,"@id":"_invalid_parameter"}
+{"/rva":588784,"/size":176,"/vaddr":6443039728,"@id":"strcspn"}

@@ -13,10 +13,10 @@
 {"/rva":632288,"/size":16,"/vaddr":6443083232,"@id":"NtdllScrollBarWndProc_A"}
 {"/rva":821840,"/size":112,"/vaddr":6443272784,"@id":"RtlDisableThreadProfiling"}
 {"/rva":478560,"/size":224,"/vaddr":6442929504,"@id":"RtlRunOnceComplete"}
-{"/rva":1009888,"/size":80,"/vaddr":6443460832,"@id":"RtlStdLogStackTrace"}
+{"/rva":1009920,"/size":80,"/vaddr":6443460864,"@id":"RtlStdLogStackTrace"}
 {"/rva":510704,"/size":64,"/vaddr":6442961648,"@id":"RtlTimeToSecondsSince1980"}
 {"/rva":449856,"/size":320,"/vaddr":6442900800,"@id":"RtlpComputeDllPathWithOptions"}
-{"/rva":1023960,"/size":260,"/vaddr":6443474904,"@id":"RtlpMuiRegResizeStringPool"}
+{"/rva":1023992,"/size":260,"/vaddr":6443474936,"@id":"RtlpMuiRegResizeStringPool"}
 {"/rva":496228,"/size":192,"/vaddr":6442947172,"@id":"RtlpQueryInformationActivationContextCompatibilityInformation"}
 {"/rva":1130680,"/size":0,"/vaddr":6443581624,"@id":"SystemTraceControlGuid"}
 {"/rva":886016,"/size":168,"/vaddr":6443336960,"@id":"WerReportSQMEvent"}
@@ -25,4 +25,4 @@
 {"/rva":644480,"/size":32,"/vaddr":6443095424,"@id":"ZwReadOnlyEnlistment"}
 {"/rva":653024,"/size":96,"/vaddr":6443103968,"@id":"_alloca_probe"}
 {"/rva":1221808,"/size":0,"/vaddr":6443672752,"@id":"crc64Map32_"}
-{"/rva":587328,"/size":160,"/vaddr":6443038272,"@id":"sprintf"}
+{"/rva":587536,"/size":160,"/vaddr":6443038480,"@id":"sprintf"}

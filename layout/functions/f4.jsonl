@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":646208,"/size":32,"@id":"NtSetInformationVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647520,"/size":32,"@id":"NtUnloadKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647840,"/size":32,"@id":"NtWaitForDebugEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915248,"/size":288,"@id":"PfxInsertPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915280,"/size":288,"@id":"PfxInsertPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441440,"/size":272,"@id":"RtlAllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481640,"/size":120,"@id":"RtlGuardCheckImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527424,"/size":208,"@id":"RtlSetEnvironmentStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527440,"/size":208,"@id":"RtlSetEnvironmentStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73392,"/size":72,"@id":"RtlpHpReAllocWithExceptionProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539196,"/size":100,"@id":"RtlpQueryDiskSpeedPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539212,"/size":100,"@id":"RtlpQueryDiskSpeedPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303664,"/size":1112,"@id":"RtlpWnfWalkUserSubscriptionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666604,"/size":29,"@id":"TpAllocPoolInternal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518288,"/size":268,"@id":"TppPoolpFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518304,"/size":268,"@id":"TppPoolpFree"}

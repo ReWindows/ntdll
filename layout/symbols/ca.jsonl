@@ -4,7 +4,7 @@
 {"/rva":1249632,"/size":0,"/vaddr":6443700576,"@id":"??_C@_0EK@GAEMMPJH@Heap?5Segment?5at?5?$CFp?5contains?5inva@"}
 {"/rva":1139184,"/size":0,"/vaddr":6443590128,"@id":"??_C@_1DA@LMPHJKLA@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?$AA@"}
 {"/rva":1244680,"/size":0,"/vaddr":6443695624,"@id":"??_C@_1DE@JIOMGOFI@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAN?$AAu?$AAm?$AAb?$AAe?$AAr?$AA?9?$AAA?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AA?$AA@"}
-{"/rva":1076152,"/size":68,"/vaddr":6443527096,"@id":"EtwpCheckForEnoughStackSpace"}
+{"/rva":1076184,"/size":68,"/vaddr":6443527128,"@id":"EtwpCheckForEnoughStackSpace"}
 {"/procedure_size":27,"/rva":662262,"/size":27,"/vaddr":6443113206,"@id":"LdrpGetFileSizeFromLoadAsDataTable$fin$0"}
 {"/rva":1425120,"/size":0,"/vaddr":6443876064,"@id":"LdrpLargePageDllKeyHandle"}
 {"/rva":1421872,"/size":0,"/vaddr":6443872816,"@id":"NlsMbOemCodePageTag"}
@@ -17,13 +17,13 @@
 {"/rva":148676,"/size":52,"/vaddr":6442599620,"@id":"RtlLogStackBackTraceEx"}
 {"/rva":447472,"/size":376,"/vaddr":6442898416,"@id":"RtlQueryPackageClaims"}
 {"/rva":188928,"/size":56,"/vaddr":6442639872,"@id":"RtlReleaseRelativeName"}
-{"/rva":1101136,"/size":812,"/vaddr":6443552080,"@id":"RtlStackDbContextSerialize"}
+{"/rva":1101168,"/size":812,"/vaddr":6443552112,"@id":"RtlStackDbContextSerialize"}
 {"/rva":394652,"/size":24,"/vaddr":6442845596,"@id":"RtlpHpSegLockRelease"}
 {"/rva":1418336,"/size":0,"/vaddr":6443869280,"@id":"RtlpLowFragHeapRandomData"}
-{"/rva":946124,"/size":148,"/vaddr":6443397068,"@id":"RtlpRecordBootStatusData"}
+{"/rva":946156,"/size":148,"/vaddr":6443397100,"@id":"RtlpRecordBootStatusData"}
 {"/rva":486816,"/size":12,"/vaddr":6442937760,"@id":"RtlpSearchProtectedPolicyEntry"}
 {"/rva":1114976,"/size":0,"/vaddr":6443565920,"@id":"RtlpSlashSlashDot"}
-{"/rva":937872,"/size":48,"/vaddr":6443388816,"@id":"RtlxOemStringToUnicodeSize"}
+{"/rva":937904,"/size":48,"/vaddr":6443388848,"@id":"RtlxOemStringToUnicodeSize"}
 {"/procedure_size":28,"/rva":668181,"/size":28,"/vaddr":6443119125,"@id":"TppCleanupGroupRemoveMember$fin$0"}
-{"/rva":1083188,"/size":120,"/vaddr":6443534132,"@id":"TppETWPoolThreadMin"}
+{"/rva":1083220,"/size":120,"/vaddr":6443534164,"@id":"TppETWPoolThreadMin"}
 {"/rva":647040,"/size":32,"/vaddr":6443097984,"@id":"ZwStartProfile"}

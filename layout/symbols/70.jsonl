@@ -4,7 +4,7 @@
 {"/rva":1180912,"/size":0,"/vaddr":6443631856,"@id":"??_C@_1BI@LDOCLPCL@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAI?$AAo?$AAT?$AA?$AA@"}
 {"/rva":1424960,"/size":0,"/vaddr":6443875904,"@id":"AVrfpPageHeapStopData"}
 {"/rva":1428208,"/size":0,"/vaddr":6443879152,"@id":"CsrPortHeap"}
-{"/rva":562688,"/size":48,"/vaddr":6443013632,"@id":"EtwSetMark"}
+{"/rva":562704,"/size":48,"/vaddr":6443013648,"@id":"EtwSetMark"}
 {"/rva":242968,"/size":200,"/vaddr":6442693912,"@id":"LdrpCallInitRoutine"}
 {"/rva":1429480,"/size":0,"/vaddr":6443880424,"@id":"LdrpDllDirectory"}
 {"/rva":179640,"/size":440,"/vaddr":6442630584,"@id":"LdrpMinimalMapModule"}
@@ -12,11 +12,11 @@
 {"/rva":644928,"/size":0,"/vaddr":6443095872,"@id":"NtReplyWaitReplyPort"}
 {"/rva":646944,"/size":0,"/vaddr":6443097888,"@id":"NtShutdownWorkerFactory"}
 {"/rva":633024,"/size":16,"/vaddr":6443083968,"@id":"NtdllFilteredProcessRedirectingWndProc_A"}
-{"/rva":1092636,"/size":724,"/vaddr":6443543580,"@id":"PsspCaptureHandleInformation"}
-{"/rva":563120,"/size":80,"/vaddr":6443014064,"@id":"RtlAddAuditAccessAceEx"}
-{"/rva":563104,"/size":16,"/vaddr":6443014048,"@id":"RtlCreateHashTableEx"}
-{"/rva":1001284,"/size":190,"/vaddr":6443452228,"@id":"RtlReportCriticalFailure"}
-{"/rva":945392,"/size":68,"/vaddr":6443396336,"@id":"RtlUnlockBootStatusData"}
+{"/rva":1092668,"/size":724,"/vaddr":6443543612,"@id":"PsspCaptureHandleInformation"}
+{"/rva":563136,"/size":80,"/vaddr":6443014080,"@id":"RtlAddAuditAccessAceEx"}
+{"/rva":563120,"/size":16,"/vaddr":6443014064,"@id":"RtlCreateHashTableEx"}
+{"/rva":1001316,"/size":190,"/vaddr":6443452260,"@id":"RtlReportCriticalFailure"}
+{"/rva":945424,"/size":68,"/vaddr":6443396368,"@id":"RtlUnlockBootStatusData"}
 {"/rva":423856,"/size":796,"/vaddr":6442874800,"@id":"RtlpCallVectoredHandlers"}
 {"/rva":258796,"/size":132,"/vaddr":6442709740,"@id":"RtlpFindActivationContextSection_CheckParameters"}
 {"/rva":389640,"/size":160,"/vaddr":6442840584,"@id":"RtlpHpAllocateHeapInternal"}
@@ -26,4 +26,4 @@
 {"/rva":366400,"/size":96,"/vaddr":6442817344,"@id":"TpSetPoolWorkerThreadIdleTimeout"}
 {"/rva":645696,"/size":32,"/vaddr":6443096640,"@id":"ZwSetDefaultLocale"}
 {"/rva":1418232,"/size":0,"/vaddr":6443869176,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUmgwooUlyquivUznwGEUkivxlnkOlyq@pssntlib"}
-{"/rva":593328,"/size":96,"/vaddr":6443044272,"@id":"wcsncpy"}
+{"/rva":593344,"/size":96,"/vaddr":6443044288,"@id":"wcsncpy"}

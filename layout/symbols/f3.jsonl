@@ -10,11 +10,11 @@
 {"/rva":69532,"/size":428,"/vaddr":6442520476,"@id":"LdrpAccessResourceData"}
 {"/rva":644096,"/size":0,"/vaddr":6443095040,"@id":"NtQuerySecurityPolicy"}
 {"/rva":646144,"/size":0,"/vaddr":6443097088,"@id":"NtSetInformationTransaction"}
-{"/rva":542928,"/size":272,"/vaddr":6442993872,"@id":"PssNtFreeSnapshot"}
+{"/rva":542944,"/size":272,"/vaddr":6442993888,"@id":"PssNtFreeSnapshot"}
 {"/rva":1110416,"/size":105,"/vaddr":6443561360,"@id":"RtlFreeMemoryBlockLookaside"}
-{"/rva":936016,"/size":80,"/vaddr":6443386960,"@id":"RtlResetMemoryZone"}
+{"/rva":936048,"/size":80,"/vaddr":6443386992,"@id":"RtlResetMemoryZone"}
 {"/rva":299552,"/size":96,"/vaddr":6442750496,"@id":"RtlUnlockMemoryBlockLookaside"}
-{"/procedure_size":159,"/rva":997292,"/size":159,"/vaddr":6443448236,"@id":"RtlpHeapTrkHash"}
+{"/procedure_size":159,"/rva":997324,"/size":159,"/vaddr":6443448268,"@id":"RtlpHeapTrkHash"}
 {"/rva":71724,"/size":576,"/vaddr":6442522668,"@id":"RtlpHpAllocVA"}
 {"/rva":128820,"/size":256,"/vaddr":6442579764,"@id":"RtlpHpSegFreeRangeInsert"}
 {"/rva":877872,"/size":48,"/vaddr":6443328816,"@id":"RtlpWow64SuspendWorker"}
@@ -22,6 +22,6 @@
 {"/rva":641760,"/size":32,"/vaddr":6443092704,"@id":"ZwMapCMFModule"}
 {"/rva":645312,"/size":32,"/vaddr":6443096256,"@id":"ZwSaveKey"}
 {"/rva":646752,"/size":32,"/vaddr":6443097696,"@id":"ZwSetTimerEx"}
-{"/procedure_size":70,"/rva":960556,"/size":70,"/vaddr":6443411500,"@id":"_MuiRegAllocArray"}
+{"/procedure_size":70,"/rva":960588,"/size":70,"/vaddr":6443411532,"@id":"_MuiRegAllocArray"}
 {"/rva":458260,"/size":320,"/vaddr":6442909204,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}
 {"/rva":1400832,"/size":0,"/vaddr":6443851776,"@id":"_pctype"}

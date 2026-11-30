@@ -5,7 +5,7 @@
 {"/rva":1503880,"/size":0,"/vaddr":6443954824,"@id":"LdrpMrdataBase"}
 {"/rva":641568,"/size":0,"/vaddr":6443092512,"@id":"NtLockProductActivationKeys"}
 {"/rva":636256,"/size":0,"/vaddr":6443087200,"@id":"NtPowerInformation"}
-{"/rva":521920,"/size":48,"/vaddr":6442972864,"@id":"RtlDestroyProcessParameters"}
+{"/rva":521936,"/size":48,"/vaddr":6442972880,"@id":"RtlDestroyProcessParameters"}
 {"/rva":313744,"/size":16,"/vaddr":6442764688,"@id":"RtlDoesFileExists_U"}
 {"/rva":331152,"/size":816,"/vaddr":6442782096,"@id":"RtlFindClearBitsAndSet"}
 {"/rva":313552,"/size":192,"/vaddr":6442764496,"@id":"RtlFindLastBackwardRunClear"}
@@ -19,4 +19,4 @@
 {"/rva":1429584,"/size":0,"/vaddr":6443880528,"@id":"TppHeapTag"}
 {"/rva":645216,"/size":32,"/vaddr":6443096160,"@id":"ZwRollbackRegistryTransaction"}
 {"/rva":1147616,"/size":0,"/vaddr":6443598560,"@id":"__lconv_static_decimal"}
-{"/rva":604832,"/size":632,"/vaddr":6443055776,"@id":"_raise_exc_ex"}
+{"/rva":604848,"/size":632,"/vaddr":6443055792,"@id":"_raise_exc_ex"}
