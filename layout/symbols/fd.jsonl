@@ -16,9 +16,9 @@
 {"/rva":1063108,"/size":284,"/vaddr":6443514052,"@id":"RtlpGetWindowsPolicy"}
 {"/rva":1472496,"/size":0,"/vaddr":6443923440,"@id":"RtlpHeapFailureInfo"}
 {"/rva":906956,"/size":240,"/vaddr":6443357900,"@id":"WerpAllocateAndInitializeSid"}
-{"/rva":645840,"/size":32,"/vaddr":6443096784,"@id":"ZwAdjustGroupsToken"}
-{"/rva":650288,"/size":32,"/vaddr":6443101232,"@id":"ZwGetNextProcess"}
-{"/rva":651440,"/size":32,"/vaddr":6443102384,"@id":"ZwNotifyChangeSession"}
+{"/rva":645792,"/size":32,"/vaddr":6443096736,"@id":"ZwAdjustGroupsToken"}
+{"/rva":650240,"/size":32,"/vaddr":6443101184,"@id":"ZwGetNextProcess"}
+{"/rva":651392,"/size":32,"/vaddr":6443102336,"@id":"ZwNotifyChangeSession"}
 {"/rva":576528,"/size":48,"/vaddr":6443027472,"@id":"_ltoa"}
 {"/rva":609972,"/size":220,"/vaddr":6443060916,"@id":"_umatherr"}
-{"/rva":638360,"/size":60,"/vaddr":6443089304,"@id":"wil_details_StagingConfigFeature_HasUniqueState"}
+{"/rva":638312,"/size":60,"/vaddr":6443089256,"@id":"wil_details_StagingConfigFeature_HasUniqueState"}

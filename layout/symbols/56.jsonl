@@ -4,10 +4,10 @@
 {"/rva":840788,"/size":220,"/vaddr":6443291732,"@id":"LdrpEnclaveAddForwarderModules"}
 {"/rva":1488112,"/size":0,"/vaddr":6443939056,"@id":"LdrpInvertedFunctionTableSRWLock"}
 {"/rva":258724,"/size":336,"/vaddr":6442709668,"@id":"LdrpReportError"}
-{"/rva":1489664,"/size":0,"/vaddr":6443940608,"@id":"NlsMbOemCodePageTables"}
-{"/rva":645248,"/size":0,"/vaddr":6443096192,"@id":"NtAccessCheckByTypeAndAuditAlarm"}
-{"/rva":649040,"/size":0,"/vaddr":6443099984,"@id":"NtDeleteBootEntry"}
-{"/rva":651696,"/size":0,"/vaddr":6443102640,"@id":"NtOpenKeyedEvent"}
+{"/rva":1489680,"/size":0,"/vaddr":6443940624,"@id":"NlsMbOemCodePageTables"}
+{"/rva":645200,"/size":0,"/vaddr":6443096144,"@id":"NtAccessCheckByTypeAndAuditAlarm"}
+{"/rva":648992,"/size":0,"/vaddr":6443099936,"@id":"NtDeleteBootEntry"}
+{"/rva":651648,"/size":0,"/vaddr":6443102592,"@id":"NtOpenKeyedEvent"}
 {"/rva":518016,"/size":48,"/vaddr":6442968960,"@id":"RtlAcquireReleaseSRWLockExclusive"}
 {"/rva":571392,"/size":64,"/vaddr":6443022336,"@id":"RtlGetSystemBootStatus"}
 {"/rva":504352,"/size":16,"/vaddr":6442955296,"@id":"RtlInitializeBitMap"}
@@ -18,6 +18,6 @@
 {"/rva":26528,"/size":212,"/vaddr":6442477472,"@id":"RtlpHpEnvAllocVA"}
 {"/rva":125248,"/size":744,"/vaddr":6442576192,"@id":"RtlpInsertFreeBlock"}
 {"/rva":231868,"/size":144,"/vaddr":6442682812,"@id":"RtlpMuiRegCreateLanguageList"}
-{"/rva":646192,"/size":32,"/vaddr":6443097136,"@id":"ZwAlpcAcceptConnectPort"}
-{"/rva":646416,"/size":32,"/vaddr":6443097360,"@id":"ZwAlpcCreateSectionView"}
-{"/rva":657472,"/size":32,"/vaddr":6443108416,"@id":"_guard_dispatch_icall_nop"}
+{"/rva":646144,"/size":32,"/vaddr":6443097088,"@id":"ZwAlpcAcceptConnectPort"}
+{"/rva":646368,"/size":32,"/vaddr":6443097312,"@id":"ZwAlpcCreateSectionView"}
+{"/rva":657424,"/size":32,"/vaddr":6443108368,"@id":"_guard_dispatch_icall_nop"}

@@ -4,11 +4,11 @@
 {"/rva":477028,"/size":0,"/vaddr":6442927972,"@id":"?RtlpFlsAlloc@@YAJPEAU_RTLP_FLS_CONTEXT@@PEAU_RTLP_FLS_THREAD_CONTEXT@@P6AXPEAX@ZPEAK@Z"}
 {"/rva":1480456,"/size":0,"/vaddr":6443931400,"@id":"AVrfpEnabledSystemWide"}
 {"/rva":356732,"/size":128,"/vaddr":6442807676,"@id":"EtwpAddInstanceIdToLogFileName"}
-{"/rva":657648,"/size":0,"/vaddr":6443108592,"@id":"ExpInterlockedPopEntrySList"}
+{"/rva":657600,"/size":0,"/vaddr":6443108544,"@id":"ExpInterlockedPopEntrySList"}
 {"/rva":1485944,"/size":0,"/vaddr":6443936888,"@id":"HotPatchSpareGlobal14"}
 {"/rva":108600,"/size":116,"/vaddr":6442559544,"@id":"LdrpBuildSystem32FileName"}
 {"/rva":91568,"/size":156,"/vaddr":6442542512,"@id":"LdrpLogDelayLoadTrigger"}
-{"/rva":650224,"/size":0,"/vaddr":6443101168,"@id":"NtGetDevicePowerState"}
+{"/rva":650176,"/size":0,"/vaddr":6443101120,"@id":"NtGetDevicePowerState"}
 {"/rva":1130176,"/size":128,"/vaddr":6443581120,"@id":"PssNtDuplicateSnapshot"}
 {"/rva":513600,"/size":48,"/vaddr":6442964544,"@id":"RtlDeleteSecurityObject"}
 {"/rva":966304,"/size":736,"/vaddr":6443417248,"@id":"RtlFindClearRuns"}
@@ -18,9 +18,9 @@
 {"/rva":242896,"/size":88,"/vaddr":6442693840,"@id":"RtlpNlsGetLcidIndex"}
 {"/rva":513648,"/size":32,"/vaddr":6442964592,"@id":"RtlpNtOpenKey"}
 {"/procedure_size":27,"/rva":675438,"/size":27,"/vaddr":6443126382,"@id":"RtlpSetProcUserMachineLangList$fin$0"}
-{"/rva":1489736,"/size":0,"/vaddr":6443940680,"@id":"RtlpTempBlocks"}
-{"/rva":649552,"/size":32,"/vaddr":6443100496,"@id":"ZwEnumerateSystemEnvironmentValuesEx"}
-{"/rva":654096,"/size":32,"/vaddr":6443105040,"@id":"ZwReleaseKeyedEvent"}
+{"/rva":1489752,"/size":0,"/vaddr":6443940696,"@id":"RtlpTempBlocks"}
+{"/rva":649504,"/size":32,"/vaddr":6443100448,"@id":"ZwEnumerateSystemEnvironmentValuesEx"}
+{"/rva":654048,"/size":32,"/vaddr":6443104992,"@id":"ZwReleaseKeyedEvent"}
 {"/rva":1169584,"/size":0,"/vaddr":6443620528,"@id":"__guard_eh_cont_table"}
 {"/rva":1195560,"/size":0,"/vaddr":6443646504,"@id":"__real@3fb5555555555557"}
 {"/rva":1186448,"/size":0,"/vaddr":6443637392,"@id":"szDaylightBias"}

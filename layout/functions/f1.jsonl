@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66816,"/size":296,"@id":"LdrpFindLoadedDllByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390044,"/size":260,"@id":"LdrpGetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393288,"/size":144,"@id":"LdrpLogDeprecatedDllEtwEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646160,"/size":32,"@id":"NtAllocateVirtualMemoryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653552,"/size":32,"@id":"NtQuerySemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646112,"/size":32,"@id":"NtAllocateVirtualMemoryEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653504,"/size":32,"@id":"NtQuerySemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1024717,"/size":39,"@id":"RtlDebugZeroHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":953264,"/size":48,"@id":"RtlGetCriticalSectionRecursionCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242416,"/size":360,"@id":"RtlLcidToLocaleName"}

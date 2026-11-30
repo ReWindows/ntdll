@@ -5,7 +5,7 @@
 {"/rva":1208352,"/size":0,"/vaddr":6443659296,"@id":"??_C@_1JI@JGOADMNK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1488376,"/size":0,"/vaddr":6443939320,"@id":"EtwpProvLock"}
 {"/rva":528080,"/size":160,"/vaddr":6442979024,"@id":"LdrFindResourceEx_U"}
-{"/rva":644992,"/size":0,"/vaddr":6443095936,"@id":"NtQuerySection"}
+{"/rva":644944,"/size":0,"/vaddr":6443095888,"@id":"NtQuerySection"}
 {"/rva":545712,"/size":64,"/vaddr":6442996656,"@id":"RtlCopyString"}
 {"/rva":503360,"/size":176,"/vaddr":6442954304,"@id":"RtlDeleteHashTable"}
 {"/rva":334768,"/size":80,"/vaddr":6442785712,"@id":"RtlGetExtendedContextLength"}
@@ -14,8 +14,8 @@
 {"/rva":545600,"/size":80,"/vaddr":6442996544,"@id":"RtlpCopyMappedMemoryEx"}
 {"/rva":394884,"/size":440,"/vaddr":6442845828,"@id":"WerpGlobalFlagsForProcess"}
 {"/rva":364352,"/size":1104,"/vaddr":6442815296,"@id":"XpressBuildHuffmanDecodingTable"}
-{"/rva":642976,"/size":32,"/vaddr":6443093920,"@id":"ZwOpenKey"}
-{"/rva":654512,"/size":32,"/vaddr":6443105456,"@id":"ZwResumeProcess"}
-{"/rva":656528,"/size":32,"/vaddr":6443107472,"@id":"ZwSubscribeWnfStateChange"}
+{"/rva":642928,"/size":32,"/vaddr":6443093872,"@id":"ZwOpenKey"}
+{"/rva":654464,"/size":32,"/vaddr":6443105408,"@id":"ZwResumeProcess"}
+{"/rva":656480,"/size":32,"/vaddr":6443107424,"@id":"ZwSubscribeWnfStateChange"}
 {"/rva":624600,"/size":84,"/vaddr":6443075544,"@id":"_safecrt_mbtowc"}
 {"/rva":579552,"/size":0,"/vaddr":6443030496,"@id":"_swprintf"}

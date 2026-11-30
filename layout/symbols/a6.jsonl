@@ -13,11 +13,11 @@
 {"/rva":451364,"/size":52,"/vaddr":6442902308,"@id":"LdrpCondenseGraph"}
 {"/procedure_size":29,"/rva":679604,"/size":29,"/vaddr":6443130548,"@id":"LdrpQuerySxSMUIFile$fin$0"}
 {"/rva":1045972,"/size":168,"/vaddr":6443496916,"@id":"NormBuffer__IsBlocked"}
-{"/rva":646224,"/size":0,"/vaddr":6443097168,"@id":"NtAlpcCancelMessage"}
-{"/rva":648112,"/size":0,"/vaddr":6443099056,"@id":"NtCreateMutant"}
-{"/rva":650256,"/size":0,"/vaddr":6443101200,"@id":"NtGetMUIRegistryInfo"}
-{"/rva":644960,"/size":0,"/vaddr":6443095904,"@id":"NtProtectVirtualMemory"}
-{"/rva":645296,"/size":0,"/vaddr":6443096240,"@id":"NtWaitForMultipleObjects"}
+{"/rva":646176,"/size":0,"/vaddr":6443097120,"@id":"NtAlpcCancelMessage"}
+{"/rva":648064,"/size":0,"/vaddr":6443099008,"@id":"NtCreateMutant"}
+{"/rva":650208,"/size":0,"/vaddr":6443101152,"@id":"NtGetMUIRegistryInfo"}
+{"/rva":644912,"/size":0,"/vaddr":6443095856,"@id":"NtProtectVirtualMemory"}
+{"/rva":645248,"/size":0,"/vaddr":6443096192,"@id":"NtWaitForMultipleObjects"}
 {"/rva":376116,"/size":88,"/vaddr":6442827060,"@id":"PromoteNode"}
 {"/rva":530032,"/size":16,"/vaddr":6442980976,"@id":"RtlAddVectoredExceptionHandler"}
 {"/rva":243792,"/size":348,"/vaddr":6442694736,"@id":"RtlCultureNameToLCID"}
@@ -25,7 +25,7 @@
 {"/rva":410000,"/size":360,"/vaddr":6442860944,"@id":"RtlSleepConditionVariableCS"}
 {"/rva":982484,"/size":156,"/vaddr":6443433428,"@id":"RtlpCompareConfigNodeWithSpec"}
 {"/rva":386860,"/size":456,"/vaddr":6442837804,"@id":"RtlpCreateNewDirectoryReference"}
-{"/rva":1489904,"/size":0,"/vaddr":6443940848,"@id":"RtlpHeapStackTraceLog"}
+{"/rva":1489920,"/size":0,"/vaddr":6443940864,"@id":"RtlpHeapStackTraceLog"}
 {"/procedure_size":295,"/rva":1039324,"/size":295,"/vaddr":6443490268,"@id":"RtlpHeapTrkAllocCacheAligned"}
 {"/rva":1083072,"/size":296,"/vaddr":6443534016,"@id":"RtlpHpStackTraceAddStack"}
 {"/rva":24640,"/size":144,"/vaddr":6442475584,"@id":"RtlpHpVaMgrRegionAllocate"}
@@ -34,6 +34,6 @@
 {"/rva":34848,"/size":48,"/vaddr":6442485792,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/rva":401904,"/size":368,"/vaddr":6442852848,"@id":"TpCallbackIndependent"}
 {"/rva":1124980,"/size":132,"/vaddr":6443575924,"@id":"TppETWTimerSetNtTimer"}
-{"/rva":644160,"/size":32,"/vaddr":6443095104,"@id":"ZwOpenSection"}
-{"/rva":643968,"/size":32,"/vaddr":6443094912,"@id":"ZwQueryPerformanceCounter"}
-{"/rva":667216,"/size":3024,"/vaddr":6443118160,"@id":"pow"}
+{"/rva":644112,"/size":32,"/vaddr":6443095056,"@id":"ZwOpenSection"}
+{"/rva":643920,"/size":32,"/vaddr":6443094864,"@id":"ZwQueryPerformanceCounter"}
+{"/rva":667168,"/size":3024,"/vaddr":6443118112,"@id":"pow"}

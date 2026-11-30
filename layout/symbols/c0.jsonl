@@ -11,14 +11,14 @@
 {"/rva":300576,"/size":1032,"/vaddr":6442751520,"@id":"LdrpResGetResourceDirectory"}
 {"/rva":1114640,"/size":304,"/vaddr":6443565584,"@id":"MD4Update"}
 {"/rva":1045772,"/size":200,"/vaddr":6443496716,"@id":"NormBuffer__Insert"}
-{"/rva":654480,"/size":0,"/vaddr":6443105424,"@id":"NtRestoreKey"}
+{"/rva":654432,"/size":0,"/vaddr":6443105376,"@id":"NtRestoreKey"}
 {"/rva":964144,"/size":192,"/vaddr":6443415088,"@id":"RtlAreBitsClearEx"}
 {"/rva":495808,"/size":16,"/vaddr":6442946752,"@id":"RtlCopyLuid"}
 {"/rva":942544,"/size":48,"/vaddr":6443393488,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/procedure_size":18,"/rva":679562,"/size":18,"/vaddr":6443130506,"@id":"RtlCreateUserStack$filt$0"}
 {"/rva":1023076,"/size":384,"/vaddr":6443474020,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/rva":109024,"/size":1280,"/vaddr":6442559968,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
-{"/rva":657824,"/size":80,"/vaddr":6443108768,"@id":"RtlInterlockedPushListSList"}
+{"/rva":657776,"/size":80,"/vaddr":6443108720,"@id":"RtlInterlockedPushListSList"}
 {"/rva":915824,"/size":48,"/vaddr":6443366768,"@id":"RtlIsActivationContextActive"}
 {"/rva":1052304,"/size":64,"/vaddr":6443503248,"@id":"RtlStdDeleteStackDatabase"}
 {"/rva":1014888,"/size":156,"/vaddr":6443465832,"@id":"RtlpGetHeapBlock"}
@@ -28,7 +28,7 @@
 {"/rva":201888,"/size":1024,"/vaddr":6442652832,"@id":"RtlpUnwindPrologue"}
 {"/rva":1026308,"/size":444,"/vaddr":6443477252,"@id":"RtlpValidateHeapHeaders"}
 {"/rva":1124796,"/size":184,"/vaddr":6443575740,"@id":"TppETWTimerSet"}
-{"/rva":642912,"/size":32,"/vaddr":6443093856,"@id":"ZwQueryObject"}
-{"/rva":642848,"/size":32,"/vaddr":6443093792,"@id":"ZwSetEvent"}
-{"/rva":657136,"/size":32,"/vaddr":6443108080,"@id":"ZwUnsubscribeWnfStateChange"}
+{"/rva":642864,"/size":32,"/vaddr":6443093808,"@id":"ZwQueryObject"}
+{"/rva":642800,"/size":32,"/vaddr":6443093744,"@id":"ZwSetEvent"}
+{"/rva":657088,"/size":32,"/vaddr":6443108032,"@id":"ZwUnsubscribeWnfStateChange"}
 {"/rva":1190152,"/size":0,"/vaddr":6443641096,"@id":"__real@3ff0000000000000"}

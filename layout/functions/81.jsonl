@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1145808,"/size":43,"@id":"AcquireDebugPrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541820,"/size":252,"@id":"LdrRelocateImageWithBias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441288,"/size":840,"@id":"LdrpGetShimEngineInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646128,"/size":32,"@id":"NtAllocateUuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657040,"/size":32,"@id":"NtUnlockFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646080,"/size":32,"@id":"NtAllocateUuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656992,"/size":32,"@id":"NtUnlockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66288,"/size":144,"@id":"RtlCopyUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923392,"/size":128,"@id":"RtlCreateUserFiberShadowStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546328,"/size":211,"@id":"RtlpBase64Encode"}

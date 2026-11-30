@@ -8,8 +8,8 @@
 {"/rva":500400,"/size":64,"/vaddr":6442951344,"@id":"LdrQueryImageFileExecutionOptions"}
 {"/rva":841008,"/size":288,"/vaddr":6443291952,"@id":"LdrpFindOrPrepareEnclaveModule"}
 {"/rva":1487664,"/size":0,"/vaddr":6443938608,"@id":"LdrpRetryingModuleIndex"}
-{"/rva":644384,"/size":0,"/vaddr":6443095328,"@id":"NtClearEvent"}
-{"/rva":656880,"/size":0,"/vaddr":6443107824,"@id":"NtUmsThreadYield"}
+{"/rva":644336,"/size":0,"/vaddr":6443095280,"@id":"NtClearEvent"}
+{"/rva":656832,"/size":0,"/vaddr":6443107776,"@id":"NtUmsThreadYield"}
 {"/rva":398240,"/size":192,"/vaddr":6442849184,"@id":"RtlAnsiCharToUnicodeChar"}
 {"/rva":522608,"/size":168,"/vaddr":6442973552,"@id":"RtlSetSearchPathMode"}
 {"/rva":1163832,"/size":0,"/vaddr":6443614776,"@id":"RtlpDosDevicesPrefix"}

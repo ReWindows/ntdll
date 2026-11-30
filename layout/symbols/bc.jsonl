@@ -4,11 +4,11 @@
 {"/rva":1249576,"/size":0,"/vaddr":6443700520,"@id":"??_C@_1CM@KAPIJJGN@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP@"}
 {"/procedure_size":29,"/rva":680578,"/size":29,"/vaddr":6443131522,"@id":"LdrpProtectAndRelocateImage$filt$0"}
 {"/rva":387728,"/size":140,"/vaddr":6442838672,"@id":"LdrpWorkCallback"}
-{"/rva":645936,"/size":0,"/vaddr":6443096880,"@id":"NtAlertThread"}
-{"/rva":647920,"/size":0,"/vaddr":6443098864,"@id":"NtCreateJobObject"}
-{"/rva":649264,"/size":0,"/vaddr":6443100208,"@id":"NtDeleteWnfStateData"}
-{"/rva":643296,"/size":0,"/vaddr":6443094240,"@id":"NtSetInformationProcess"}
-{"/rva":656848,"/size":0,"/vaddr":6443107792,"@id":"NtTranslateFilePath"}
+{"/rva":645888,"/size":0,"/vaddr":6443096832,"@id":"NtAlertThread"}
+{"/rva":647872,"/size":0,"/vaddr":6443098816,"@id":"NtCreateJobObject"}
+{"/rva":649216,"/size":0,"/vaddr":6443100160,"@id":"NtDeleteWnfStateData"}
+{"/rva":643248,"/size":0,"/vaddr":6443094192,"@id":"NtSetInformationProcess"}
+{"/rva":656800,"/size":0,"/vaddr":6443107744,"@id":"NtTranslateFilePath"}
 {"/rva":522576,"/size":32,"/vaddr":6442973520,"@id":"RtlDisownModuleHeapAllocation"}
 {"/rva":1012848,"/size":200,"/vaddr":6443463792,"@id":"RtlpAttachThreadToUmsCompletionList"}
 {"/rva":1163280,"/size":0,"/vaddr":6443614224,"@id":"RtlpDosCONOUTDevice"}
@@ -19,7 +19,7 @@
 {"/rva":909096,"/size":128,"/vaddr":6443360040,"@id":"StringCchPrintfW"}
 {"/rva":79352,"/size":104,"/vaddr":6442530296,"@id":"TppPHDelete"}
 {"/rva":1163752,"/size":0,"/vaddr":6443614696,"@id":"TppTimerpCleanupGroupMemberVFuncs"}
-{"/rva":645280,"/size":16,"/vaddr":6443096224,"@id":"ZwQuerySystemTime"}
-{"/rva":653744,"/size":32,"/vaddr":6443104688,"@id":"ZwQueryWnfStateData"}
+{"/rva":645232,"/size":16,"/vaddr":6443096176,"@id":"ZwQuerySystemTime"}
+{"/rva":653696,"/size":32,"/vaddr":6443104640,"@id":"ZwQueryWnfStateData"}
 {"/rva":1166144,"/size":0,"/vaddr":6443617088,"@id":"_load_config_used"}
 {"/rva":1488528,"/size":0,"/vaddr":6443939472,"@id":"g_pShimmedModuleList"}

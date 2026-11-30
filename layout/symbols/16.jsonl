@@ -5,8 +5,8 @@
 {"/rva":1232272,"/size":0,"/vaddr":6443683216,"@id":"??_C@_1CM@ECKKBMJ@?$AAS?$AAa?$AAf?$AAe?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAS?$AAe?$AAa?$AAr@"}
 {"/rva":481284,"/size":204,"/vaddr":6442932228,"@id":"InitializeUserOrMachineLangList"}
 {"/rva":388444,"/size":776,"/vaddr":6442839388,"@id":"LdrpSearchPath"}
-{"/rva":642720,"/size":0,"/vaddr":6443093664,"@id":"NtReleaseSemaphore"}
-{"/rva":645392,"/size":0,"/vaddr":6443096336,"@id":"NtTraceEvent"}
+{"/rva":642672,"/size":0,"/vaddr":6443093616,"@id":"NtReleaseSemaphore"}
+{"/rva":645344,"/size":0,"/vaddr":6443096288,"@id":"NtTraceEvent"}
 {"/rva":1111068,"/size":304,"/vaddr":6443562012,"@id":"RtlCSparseBitmapStart"}
 {"/rva":345584,"/size":96,"/vaddr":6442796528,"@id":"RtlExitUserThread"}
 {"/rva":978208,"/size":208,"/vaddr":6443429152,"@id":"RtlGetThreadLangIdByIndex"}
@@ -18,5 +18,5 @@
 {"/rva":335120,"/size":80,"/vaddr":6442786064,"@id":"RtlpSanitizeContextFlags"}
 {"/rva":537600,"/size":128,"/vaddr":6442988544,"@id":"TpSetPoolMinThreads"}
 {"/rva":1120736,"/size":16,"/vaddr":6443571680,"@id":"TppJobpStopCallbackGeneration"}
-{"/rva":646896,"/size":32,"/vaddr":6443097840,"@id":"ZwAlpcSetInformation"}
-{"/rva":654800,"/size":32,"/vaddr":6443105744,"@id":"ZwSaveMergedKeys"}
+{"/rva":646848,"/size":32,"/vaddr":6443097792,"@id":"ZwAlpcSetInformation"}
+{"/rva":654752,"/size":32,"/vaddr":6443105696,"@id":"ZwSaveMergedKeys"}

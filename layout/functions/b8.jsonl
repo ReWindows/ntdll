@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":135484,"/size":436,"@id":"LdrpFindLoadedDllByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439868,"/size":424,"@id":"LdrpInitShimEngine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854232,"/size":168,"@id":"LdrpInitializationFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643872,"/size":32,"@id":"NtReadFileScatter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657360,"/size":32,"@id":"NtWaitHighEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641824,"/size":16,"@id":"NtdllEditWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643824,"/size":32,"@id":"NtReadFileScatter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657312,"/size":32,"@id":"NtWaitHighEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641776,"/size":16,"@id":"NtdllEditWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69424,"/size":144,"@id":"RtlDeleteResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680779,"/size":29,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429824,"/size":188,"@id":"RtlFindMessage"}

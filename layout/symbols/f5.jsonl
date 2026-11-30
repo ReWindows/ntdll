@@ -8,8 +8,8 @@
 {"/rva":840208,"/size":76,"/vaddr":6443291152,"@id":"LdrpDereferenceEnclave"}
 {"/rva":391892,"/size":516,"/vaddr":6442842836,"@id":"LdrpMapDllNtFileName"}
 {"/rva":507136,"/size":56,"/vaddr":6442958080,"@id":"NLS_DOWNCASE"}
-{"/rva":652208,"/size":0,"/vaddr":6443103152,"@id":"NtPrePrepareComplete"}
-{"/rva":644128,"/size":0,"/vaddr":6443095072,"@id":"NtQuerySystemInformation"}
+{"/rva":652160,"/size":0,"/vaddr":6443103104,"@id":"NtPrePrepareComplete"}
+{"/rva":644080,"/size":0,"/vaddr":6443095024,"@id":"NtQuerySystemInformation"}
 {"/rva":941568,"/size":224,"/vaddr":6443392512,"@id":"PfxFindPrefix"}
 {"/rva":973244,"/size":68,"/vaddr":6443424188,"@id":"RtlBootStatusItemInfo"}
 {"/procedure_size":30,"/rva":1009324,"/size":30,"/vaddr":6443460268,"@id":"RtlZeroHeap$filt$0"}

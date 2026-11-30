@@ -11,7 +11,7 @@
 {"/rva":1459184,"/size":0,"/vaddr":6443910128,"@id":"LdrpDllNotificationLock"}
 {"/rva":516324,"/size":284,"/vaddr":6442967268,"@id":"LdrpGetParentLangId"}
 {"/rva":513552,"/size":48,"/vaddr":6442964496,"@id":"MD5Init"}
-{"/rva":642288,"/size":16,"/vaddr":6443093232,"@id":"NtdllEditWndProcWorker"}
+{"/rva":642240,"/size":16,"/vaddr":6443093184,"@id":"NtdllEditWndProcWorker"}
 {"/rva":508464,"/size":16,"/vaddr":6442959408,"@id":"RtlAreAllAccessesGranted"}
 {"/rva":1233336,"/size":0,"/vaddr":6443684280,"@id":"RtlBaseAceType"}
 {"/rva":517760,"/size":120,"/vaddr":6442968704,"@id":"RtlGetElementGenericTable"}
@@ -25,8 +25,8 @@
 {"/procedure_size":33,"/rva":676630,"/size":33,"/vaddr":6443127574,"@id":"TppWorkerThread$filt$4"}
 {"/rva":438068,"/size":64,"/vaddr":6442889012,"@id":"ValidatePointer"}
 {"/rva":1166560,"/size":0,"/vaddr":6443617504,"@id":"Wow64EnvironmentThunkTable"}
-{"/rva":650832,"/size":32,"/vaddr":6443101776,"@id":"ZwLoadKey2"}
-{"/rva":651760,"/size":32,"/vaddr":6443102704,"@id":"ZwOpenObjectAuditAlarm"}
-{"/rva":654256,"/size":32,"/vaddr":6443105200,"@id":"ZwRenameTransactionManager"}
+{"/rva":650784,"/size":32,"/vaddr":6443101728,"@id":"ZwLoadKey2"}
+{"/rva":651712,"/size":32,"/vaddr":6443102656,"@id":"ZwOpenObjectAuditAlarm"}
+{"/rva":654208,"/size":32,"/vaddr":6443105152,"@id":"ZwRenameTransactionManager"}
 {"/rva":1276064,"/size":0,"/vaddr":6443727008,"@id":"crc64Mult_"}
 {"/procedure_size":128,"/rva":602280,"/size":128,"/vaddr":6443053224,"@id":"write_string#2"}

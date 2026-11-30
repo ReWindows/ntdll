@@ -8,12 +8,12 @@
 {"/rva":535772,"/size":224,"/vaddr":6442986716,"@id":"LdrpRelocateImage"}
 {"/rva":293072,"/size":440,"/vaddr":6442744016,"@id":"LdrpUnsuppressAddressTakenIat"}
 {"/rva":525148,"/size":308,"/vaddr":6442976092,"@id":"Normalization__NormalizeCharacter"}
-{"/rva":646672,"/size":0,"/vaddr":6443097616,"@id":"NtAlpcImpersonateClientOfPort"}
-{"/rva":648464,"/size":0,"/vaddr":6443099408,"@id":"NtCreateSectionEx"}
-{"/rva":650480,"/size":0,"/vaddr":6443101424,"@id":"NtImpersonateThread"}
-{"/rva":642592,"/size":0,"/vaddr":6443093536,"@id":"NtReadFile"}
+{"/rva":646624,"/size":0,"/vaddr":6443097568,"@id":"NtAlpcImpersonateClientOfPort"}
+{"/rva":648416,"/size":0,"/vaddr":6443099360,"@id":"NtCreateSectionEx"}
+{"/rva":650432,"/size":0,"/vaddr":6443101376,"@id":"NtImpersonateThread"}
+{"/rva":642544,"/size":0,"/vaddr":6443093488,"@id":"NtReadFile"}
 {"/rva":92000,"/size":0,"/vaddr":6442542944,"@id":"RtlFreeAnsiString"}
-{"/rva":659248,"/size":128,"/vaddr":6443110192,"@id":"RtlpCaptureContext2"}
+{"/rva":659200,"/size":128,"/vaddr":6443110144,"@id":"RtlpCaptureContext2"}
 {"/rva":1056048,"/size":128,"/vaddr":6443506992,"@id":"RtlpFcWnfCallback"}
 {"/rva":42056,"/size":232,"/vaddr":6442493000,"@id":"RtlpHeapGenerateRandomValue32"}
 {"/rva":1108792,"/size":392,"/vaddr":6443559736,"@id":"RtlpHpSegLargeRangeAllocate"}
@@ -21,6 +21,6 @@
 {"/rva":1153240,"/size":32,"/vaddr":6443604184,"@id":"RtlpStackDbStackComparitor"}
 {"/rva":68896,"/size":248,"/vaddr":6442519840,"@id":"TppWaitCompletion"}
 {"/rva":61664,"/size":68,"/vaddr":6442512608,"@id":"TppWorkpFree"}
-{"/rva":647344,"/size":32,"/vaddr":6443098288,"@id":"ZwCompareObjects"}
-{"/rva":655440,"/size":32,"/vaddr":6443106384,"@id":"ZwSetInformationKey"}
+{"/rva":647296,"/size":32,"/vaddr":6443098240,"@id":"ZwCompareObjects"}
+{"/rva":655392,"/size":32,"/vaddr":6443106336,"@id":"ZwSetInformationKey"}
 {"/rva":1190048,"/size":0,"/vaddr":6443640992,"@id":"__real@3c81a62633145c06"}

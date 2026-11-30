@@ -10,8 +10,8 @@
 {"/rva":84500,"/size":124,"/vaddr":6442535444,"@id":"LdrpLogNewDllLoad"}
 {"/rva":541392,"/size":0,"/vaddr":6442992336,"@id":"MatchAll"}
 {"/rva":1047860,"/size":76,"/vaddr":6443498804,"@id":"Normalization__CanCombineWithStartBase"}
-{"/rva":643712,"/size":0,"/vaddr":6443094656,"@id":"NtAccessCheckAndAuditAlarm"}
-{"/rva":654896,"/size":0,"/vaddr":6443105840,"@id":"NtSetBootEntryOrder"}
+{"/rva":643664,"/size":0,"/vaddr":6443094608,"@id":"NtAccessCheckAndAuditAlarm"}
+{"/rva":654848,"/size":0,"/vaddr":6443105792,"@id":"NtSetBootEntryOrder"}
 {"/procedure_size":122,"/rva":1137984,"/size":122,"/vaddr":6443588928,"@id":"PsspDumpObject_Thread"}
 {"/rva":1052208,"/size":16,"/vaddr":6443503152,"@id":"RtlLogStackBackTrace"}
 {"/rva":402768,"/size":32,"/vaddr":6442853712,"@id":"RtlWakeAddressSingle"}
@@ -20,7 +20,7 @@
 {"/rva":16292,"/size":1068,"/vaddr":6442467236,"@id":"RtlpLocalInfoAllocFromCache"}
 {"/procedure_size":32,"/rva":954194,"/size":32,"/vaddr":6443405138,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/rva":1476832,"/size":0,"/vaddr":6443927776,"@id":"RtlpRandomExConstantVector"}
-{"/rva":1489720,"/size":0,"/vaddr":6443940664,"@id":"RtlpSecMemLock"}
+{"/rva":1489736,"/size":0,"/vaddr":6443940680,"@id":"RtlpSecMemLock"}
 {"/rva":408528,"/size":800,"/vaddr":6442859472,"@id":"TpTrimPools"}
 {"/rva":69144,"/size":280,"/vaddr":6442520088,"@id":"TppExecuteWaitCallback"}
 {"/rva":523968,"/size":0,"/vaddr":6442974912,"@id":"WinSqmAddToStream"}

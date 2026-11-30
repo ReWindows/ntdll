@@ -5,9 +5,9 @@
 {"/rva":1297856,"/size":0,"/vaddr":6443748800,"@id":"??_C@_0M@PHEMKBEG@RtlWalkHeap@"}
 {"/rva":898240,"/size":2304,"/vaddr":6443349184,"@id":"AvrfMiniLoadDll"}
 {"/rva":360780,"/size":252,"/vaddr":6442811724,"@id":"EtwpGenerateFileName"}
-{"/rva":1380672,"/size":0,"/vaddr":6443831616,"@id":"Feature_20H2_Enablement__private_descriptor"}
+{"/rva":1380688,"/size":0,"/vaddr":6443831632,"@id":"Feature_20H2_Enablement__private_descriptor"}
 {"/rva":852692,"/size":124,"/vaddr":6443303636,"@id":"InitSecurityCookie"}
-{"/rva":658160,"/size":144,"/vaddr":6443109104,"@id":"KiUserCallbackDispatcherHandler"}
+{"/rva":658112,"/size":144,"/vaddr":6443109056,"@id":"KiUserCallbackDispatcherHandler"}
 {"/rva":544772,"/size":68,"/vaddr":6442995716,"@id":"LdrpCorValidateImage"}
 {"/rva":440964,"/size":324,"/vaddr":6442891908,"@id":"LdrpInitializeShimDllDependencies"}
 {"/rva":243240,"/size":364,"/vaddr":6442694184,"@id":"LdrpLangFallbackListFindNode"}
@@ -28,8 +28,8 @@
 {"/procedure_size":82,"/rva":672566,"/size":82,"/vaddr":6443123510,"@id":"TpAllocWork$fin$0"}
 {"/rva":76172,"/size":44,"/vaddr":6442527116,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":852576,"/size":40,"/vaddr":6443303520,"@id":"VsmEnclaveTelemetryInitOnce"}
-{"/rva":645056,"/size":32,"/vaddr":6443096000,"@id":"ZwTerminateThread"}
+{"/rva":645008,"/size":32,"/vaddr":6443095952,"@id":"ZwTerminateThread"}
 {"/rva":1475652,"/size":0,"/vaddr":6443926596,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUgsivzwklloUmgwooUwzbglmzUlyquivUznwGEUgkkOlyq@tp"}
 {"/rva":614948,"/size":16,"/vaddr":6443065892,"@id":"_flswbuf"}
 {"/rva":580240,"/size":28,"/vaddr":6443031184,"@id":"_vsnprintf"}
-{"/rva":1488585,"/size":0,"/vaddr":6443939529,"@id":"g_SxsKeepActivationContextsAlive"}
+{"/rva":1488601,"/size":0,"/vaddr":6443939545,"@id":"g_SxsKeepActivationContextsAlive"}

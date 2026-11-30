@@ -2,9 +2,9 @@
 {"/rva":1255384,"/size":0,"/vaddr":6443706328,"@id":"??_C@_1DO@MFJFCHAG@?$AAT?$AAr?$AAa?$AAc?$AAk?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":1483784,"/size":0,"/vaddr":6443934728,"@id":"LdrpAppHeaders"}
 {"/rva":527796,"/size":212,"/vaddr":6442978740,"@id":"LdrpRedirectDelayloadFailure"}
-{"/rva":650032,"/size":0,"/vaddr":6443100976,"@id":"NtFreezeTransactions"}
-{"/rva":652240,"/size":0,"/vaddr":6443103184,"@id":"NtPrePrepareEnlistment"}
-{"/rva":657200,"/size":0,"/vaddr":6443108144,"@id":"NtVdmControl"}
+{"/rva":649984,"/size":0,"/vaddr":6443100928,"@id":"NtFreezeTransactions"}
+{"/rva":652192,"/size":0,"/vaddr":6443103136,"@id":"NtPrePrepareEnlistment"}
+{"/rva":657152,"/size":0,"/vaddr":6443108096,"@id":"NtVdmControl"}
 {"/rva":834368,"/size":368,"/vaddr":6443285312,"@id":"RtlAppxIsFileOwnedByTrustedInstaller"}
 {"/rva":1099712,"/size":400,"/vaddr":6443550656,"@id":"RtlDecompressBufferLZNT1"}
 {"/rva":1167864,"/size":0,"/vaddr":6443618808,"@id":"RtlDecompressFragmentProcs"}
@@ -16,7 +16,7 @@
 {"/procedure_size":32,"/rva":674476,"/size":32,"/vaddr":6443125420,"@id":"RtlpReAllocateHeap$filt$0"}
 {"/rva":341744,"/size":796,"/vaddr":6442792688,"@id":"TppCallbackEpilog"}
 {"/rva":68512,"/size":64,"/vaddr":6442519456,"@id":"TppSimplepFree"}
-{"/rva":645872,"/size":32,"/vaddr":6443096816,"@id":"ZwAdjustTokenClaimsAndDeviceGroups"}
-{"/rva":645152,"/size":32,"/vaddr":6443096096,"@id":"ZwQueryEvent"}
+{"/rva":645824,"/size":32,"/vaddr":6443096768,"@id":"ZwAdjustTokenClaimsAndDeviceGroups"}
+{"/rva":645104,"/size":32,"/vaddr":6443096048,"@id":"ZwQueryEvent"}
 {"/rva":1194280,"/size":0,"/vaddr":6443645224,"@id":"__real@3da907db46cc5e42"}
 {"/rva":1195640,"/size":0,"/vaddr":6443646584,"@id":"__real@3fe08046499eb90f"}

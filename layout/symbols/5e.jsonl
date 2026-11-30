@@ -8,8 +8,8 @@
 {"/rva":360476,"/size":148,"/vaddr":6442811420,"@id":"EtwpGetPrivateLoggerContext"}
 {"/rva":7088,"/size":16,"/vaddr":6442458032,"@id":"LdrQueryModuleInfoLocalLoaderLock"}
 {"/rva":1247656,"/size":0,"/vaddr":6443698600,"@id":"LoaderFatalErrorProc"}
-{"/rva":652432,"/size":0,"/vaddr":6443103376,"@id":"NtPropagationComplete"}
-{"/rva":654864,"/size":0,"/vaddr":6443105808,"@id":"NtSerializeBoot"}
+{"/rva":652384,"/size":0,"/vaddr":6443103328,"@id":"NtPropagationComplete"}
+{"/rva":654816,"/size":0,"/vaddr":6443105760,"@id":"NtSerializeBoot"}
 {"/rva":449968,"/size":256,"/vaddr":6442900912,"@id":"RtlGuardCheckLongJumpTarget"}
 {"/rva":463584,"/size":240,"/vaddr":6442914528,"@id":"RtlLengthSecurityDescriptor"}
 {"/rva":224592,"/size":88,"/vaddr":6442675536,"@id":"RtlLengthSidAsUnicodeString"}
@@ -23,4 +23,4 @@
 {"/rva":1121280,"/size":176,"/vaddr":6443572224,"@id":"TpSetPoolThreadCpuSets"}
 {"/rva":132736,"/size":64,"/vaddr":6442583680,"@id":"TppCompleteThreadData"}
 {"/rva":614768,"/size":12,"/vaddr":6443065712,"@id":"_filbuf"}
-{"/rva":1488816,"/size":0,"/vaddr":6443939760,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
+{"/rva":1488832,"/size":0,"/vaddr":6443939776,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

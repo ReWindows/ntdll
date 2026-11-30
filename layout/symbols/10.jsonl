@@ -5,7 +5,7 @@
 {"/rva":553412,"/size":160,"/vaddr":6443004356,"@id":"EtwpGetUmProcessImageInfo"}
 {"/procedure_size":27,"/rva":680947,"/size":27,"/vaddr":6443131891,"@id":"LdrFlushAlternateResourceModules$fin$0"}
 {"/rva":1233304,"/size":0,"/vaddr":6443684248,"@id":"NormalYearDaysPrecedingMonth"}
-{"/rva":641520,"/size":16,"/vaddr":6443092464,"@id":"NtdllMenuWndProc_A"}
+{"/rva":641472,"/size":16,"/vaddr":6443092416,"@id":"NtdllMenuWndProc_A"}
 {"/rva":572960,"/size":112,"/vaddr":6443023904,"@id":"RtlDeleteRegistryValue"}
 {"/rva":385936,"/size":160,"/vaddr":6442836880,"@id":"RtlLockHeap"}
 {"/rva":242308,"/size":108,"/vaddr":6442693252,"@id":"RtlStringCchLengthW"}
@@ -15,8 +15,8 @@
 {"/rva":1015768,"/size":360,"/vaddr":6443466712,"@id":"RtlpPushPageDescriptor"}
 {"/rva":908944,"/size":12,"/vaddr":6443359888,"@id":"ShipAssertMsgW"}
 {"/rva":73864,"/size":412,"/vaddr":6442524808,"@id":"TppCleanupGroupMemberDestroy"}
-{"/rva":647664,"/size":32,"/vaddr":6443098608,"@id":"ZwCreateDebugObject"}
-{"/rva":656560,"/size":32,"/vaddr":6443107504,"@id":"ZwSuspendProcess"}
+{"/rva":647616,"/size":32,"/vaddr":6443098560,"@id":"ZwCreateDebugObject"}
+{"/rva":656512,"/size":32,"/vaddr":6443107456,"@id":"ZwSuspendProcess"}
 {"/rva":576352,"/size":32,"/vaddr":6443027296,"@id":"_atoi64"}
 {"/rva":579772,"/size":0,"/vaddr":6443030716,"@id":"_vscprintf_helper"}
 {"/rva":1227584,"/size":0,"/vaddr":6443678528,"@id":"crc32Map1_"}

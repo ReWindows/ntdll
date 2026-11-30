@@ -4,7 +4,7 @@
 {"/rva":1188736,"/size":0,"/vaddr":6443639680,"@id":"??_C@_1BE@KCEPKGEM@?$AAw?$AAo?$AAw?$AA6?$AA4?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":1231376,"/size":0,"/vaddr":6443682320,"@id":"??_C@_1O@ENCGCKEC@?$AAT?$AAa?$AAb?$AAl?$AAe?$AAt@"}
 {"/rva":890680,"/size":2664,"/vaddr":6443341624,"@id":"AVrfInitializeVerifier"}
-{"/rva":658340,"/size":0,"/vaddr":6443109284,"@id":"KiUserCallbackDispatcherContinue"}
+{"/rva":658292,"/size":0,"/vaddr":6443109236,"@id":"KiUserCallbackDispatcherContinue"}
 {"/rva":873660,"/size":52,"/vaddr":6443324604,"@id":"LdrpHashAsciizString"}
 {"/rva":244368,"/size":168,"/vaddr":6442695312,"@id":"RtlLocaleNameToLcid"}
 {"/procedure_size":116,"/rva":852444,"/size":116,"/vaddr":6443303388,"@id":"RtlStringCopyWorkerW#2"}
@@ -13,7 +13,7 @@
 {"/rva":31412,"/size":116,"/vaddr":6442482356,"@id":"RtlpHpTagAllocateHeap"}
 {"/rva":1121456,"/size":176,"/vaddr":6443572400,"@id":"TppAdjustRunningThreadGoalWithLock"}
 {"/rva":910316,"/size":176,"/vaddr":6443361260,"@id":"WerpEscalationIsDisabled"}
-{"/rva":649328,"/size":32,"/vaddr":6443100272,"@id":"ZwDirectGraphicsCall"}
-{"/rva":651024,"/size":32,"/vaddr":6443101968,"@id":"ZwMakePermanentObject"}
-{"/rva":651568,"/size":32,"/vaddr":6443102512,"@id":"ZwOpenJobObject"}
+{"/rva":649280,"/size":32,"/vaddr":6443100224,"@id":"ZwDirectGraphicsCall"}
+{"/rva":650976,"/size":32,"/vaddr":6443101920,"@id":"ZwMakePermanentObject"}
+{"/rva":651520,"/size":32,"/vaddr":6443102464,"@id":"ZwOpenJobObject"}
 {"/rva":619472,"/size":160,"/vaddr":6443070416,"@id":"memcpy_s"}

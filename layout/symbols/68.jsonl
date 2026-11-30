@@ -2,8 +2,8 @@
 {"/rva":1265504,"/size":0,"/vaddr":6443716448,"@id":"??_C@_0JP@IPHGCGDE@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
 {"/rva":547936,"/size":32,"/vaddr":6442998880,"@id":"AlpcRundownCompletionList"}
 {"/rva":64496,"/size":168,"/vaddr":6442515440,"@id":"LdrUnloadDll"}
-{"/rva":1488760,"/size":0,"/vaddr":6443939704,"@id":"LdrpShouldCreateStackTraceDb"}
-{"/rva":654160,"/size":0,"/vaddr":6443105104,"@id":"NtRemoveIoCompletionEx"}
+{"/rva":1488776,"/size":0,"/vaddr":6443939720,"@id":"LdrpShouldCreateStackTraceDb"}
+{"/rva":654112,"/size":0,"/vaddr":6443105056,"@id":"NtRemoveIoCompletionEx"}
 {"/rva":1478144,"/size":0,"/vaddr":6443929088,"@id":"RegistryInfoCritSect"}
 {"/rva":498560,"/size":272,"/vaddr":6442949504,"@id":"RtlFindExportedRoutineByName"}
 {"/rva":56160,"/size":992,"/vaddr":6442507104,"@id":"RtlIpv6StringToAddressW"}
@@ -14,11 +14,11 @@
 {"/procedure_size":33,"/rva":680504,"/size":33,"/vaddr":6443131448,"@id":"RtlSetEnvironmentStrings$fin$1"}
 {"/rva":384928,"/size":48,"/vaddr":6442835872,"@id":"RtlUpdateClonedCriticalSection"}
 {"/rva":381312,"/size":192,"/vaddr":6442832256,"@id":"RtlpCheckForSameCurdir"}
-{"/rva":663696,"/size":48,"/vaddr":6443114640,"@id":"RtlpExceptionHandler"}
+{"/rva":663648,"/size":48,"/vaddr":6443114592,"@id":"RtlpExceptionHandler"}
 {"/rva":1155776,"/size":164,"/vaddr":6443606720,"@id":"RtlpFcLowerBounds"}
 {"/rva":1484096,"/size":0,"/vaddr":6443935040,"@id":"RtlpUnloadEventTrace"}
 {"/procedure_size":110,"/rva":677016,"/size":110,"/vaddr":6443127960,"@id":"TppWorkerThread$fin$10"}
 {"/rva":61972,"/size":108,"/vaddr":6442512916,"@id":"TppWorkpValidateWork"}
-{"/rva":645328,"/size":32,"/vaddr":6443096272,"@id":"ZwSetInformationObject"}
+{"/rva":645280,"/size":32,"/vaddr":6443096224,"@id":"ZwSetInformationObject"}
 {"/rva":580704,"/size":96,"/vaddr":6443031648,"@id":"_wcsicmp"}
 {"/rva":1483928,"/size":0,"/vaddr":6443934872,"@id":"g_pShimEngineModule"}

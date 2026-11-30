@@ -14,9 +14,9 @@
 {"/rva":1090208,"/size":176,"/vaddr":6443541152,"@id":"RtlpLogHeapSubSegmentAlloc"}
 {"/rva":1460888,"/size":0,"/vaddr":6443911832,"@id":"TppCleanupGroupMemberpNoPoolList"}
 {"/rva":907944,"/size":56,"/vaddr":6443358888,"@id":"WerpThreadId"}
-{"/rva":648400,"/size":32,"/vaddr":6443099344,"@id":"ZwCreateRegistryTransaction"}
-{"/rva":643424,"/size":32,"/vaddr":6443094368,"@id":"ZwReleaseMutant"}
-{"/rva":657296,"/size":32,"/vaddr":6443108240,"@id":"ZwWaitForKeyedEvent"}
+{"/rva":648352,"/size":32,"/vaddr":6443099296,"@id":"ZwCreateRegistryTransaction"}
+{"/rva":643376,"/size":32,"/vaddr":6443094320,"@id":"ZwReleaseMutant"}
+{"/rva":657248,"/size":32,"/vaddr":6443108192,"@id":"ZwWaitForKeyedEvent"}
 {"/rva":1190224,"/size":0,"/vaddr":6443641168,"@id":"__xmm@80000000000000008000000000000000"}
 {"/procedure_size":101,"/rva":606196,"/size":101,"/vaddr":6443057140,"@id":"_call_matherr"}
 {"/rva":599932,"/size":16,"/vaddr":6443050876,"@id":"_guard_check_icall"}

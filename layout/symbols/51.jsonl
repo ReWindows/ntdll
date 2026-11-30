@@ -10,7 +10,7 @@
 {"/rva":309768,"/size":624,"/vaddr":6442760712,"@id":"LdrpMapResourceFile"}
 {"/rva":63916,"/size":496,"/vaddr":6442514860,"@id":"LdrpProcessMappedModule"}
 {"/rva":1569512,"/size":0,"/vaddr":6444020456,"@id":"LdrpUnalignedUserCallTargetBitMap"}
-{"/rva":651216,"/size":0,"/vaddr":6443102160,"@id":"NtMapViewOfSectionEx"}
+{"/rva":651168,"/size":0,"/vaddr":6443102112,"@id":"NtMapViewOfSectionEx"}
 {"/procedure_size":397,"/rva":1136416,"/size":397,"/vaddr":6443587360,"@id":"PsspQueryVmBulkMode"}
 {"/procedure_size":447,"/rva":611188,"/size":447,"/vaddr":6443062132,"@id":"ReadString#1"}
 {"/rva":942496,"/size":16,"/vaddr":6443393440,"@id":"RtlAreAnyAccessesGranted"}
@@ -25,9 +25,9 @@
 {"/rva":81680,"/size":228,"/vaddr":6442532624,"@id":"RtlpInsertInvertedFunctionTableEntry"}
 {"/rva":1002048,"/size":508,"/vaddr":6443452992,"@id":"RtlpUpdateTagEntry"}
 {"/rva":1472320,"/size":0,"/vaddr":6443923264,"@id":"SbDynamicContextDllCount"}
-{"/rva":648528,"/size":32,"/vaddr":6443099472,"@id":"ZwCreateSymbolicLinkObject"}
-{"/rva":648976,"/size":32,"/vaddr":6443099920,"@id":"ZwDebugContinue"}
-{"/rva":649936,"/size":32,"/vaddr":6443100880,"@id":"ZwFlushWriteBuffer"}
+{"/rva":648480,"/size":32,"/vaddr":6443099424,"@id":"ZwCreateSymbolicLinkObject"}
+{"/rva":648928,"/size":32,"/vaddr":6443099872,"@id":"ZwDebugContinue"}
+{"/rva":649888,"/size":32,"/vaddr":6443100832,"@id":"ZwFlushWriteBuffer"}
 {"/rva":1569248,"/size":0,"/vaddr":6444020192,"@id":"__guard_check_icall_fptr"}
-{"/rva":670240,"/size":256,"/vaddr":6443121184,"@id":"__longjmp_internal"}
+{"/rva":670192,"/size":256,"/vaddr":6443121136,"@id":"__longjmp_internal"}
 {"/rva":610872,"/size":56,"/vaddr":6443061816,"@id":"_mbstrlen"}

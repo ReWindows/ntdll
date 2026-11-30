@@ -10,8 +10,8 @@
 {"/rva":1232488,"/size":0,"/vaddr":6443683432,"@id":"LeapYearDaysPrecedingMonth"}
 {"/rva":1046644,"/size":120,"/vaddr":6443497588,"@id":"NormBuffer__ReplaceLastStartBase"}
 {"/rva":1048180,"/size":204,"/vaddr":6443499124,"@id":"Normalization__GetLastChar"}
-{"/rva":646352,"/size":0,"/vaddr":6443097296,"@id":"NtAlpcCreatePortSection"}
-{"/rva":642336,"/size":16,"/vaddr":6443093280,"@id":"NtdllStaticWndProcWorker"}
+{"/rva":646304,"/size":0,"/vaddr":6443097248,"@id":"NtAlpcCreatePortSection"}
+{"/rva":642288,"/size":16,"/vaddr":6443093232,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":423072,"/size":112,"/vaddr":6442874016,"@id":"RtlClearThreadWorkOnBehalfTicket"}
 {"/rva":544672,"/size":100,"/vaddr":6442995616,"@id":"RtlDestroyMemoryZone"}
 {"/rva":993136,"/size":112,"/vaddr":6443444080,"@id":"RtlMultipleFreeHeap"}
@@ -22,4 +22,4 @@
 {"/rva":336908,"/size":244,"/vaddr":6442787852,"@id":"RtlpCopyXStateChunk"}
 {"/rva":1085696,"/size":504,"/vaddr":6443536640,"@id":"RtlpHpStackTraceHeapSerialize"}
 {"/rva":413256,"/size":108,"/vaddr":6442864200,"@id":"RtlpHpVsFreeChunkRemove"}
-{"/rva":643840,"/size":32,"/vaddr":6443094784,"@id":"ZwSetEventBoostPriority"}
+{"/rva":643792,"/size":32,"/vaddr":6443094736,"@id":"ZwSetEventBoostPriority"}

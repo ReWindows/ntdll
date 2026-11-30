@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":675393,"/size":39,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93772,"/size":152,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850416,"/size":276,"@id":"LdrpLogNewDllLoadInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647248,"/size":32,"@id":"NtCommitRegistryTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651184,"/size":32,"@id":"NtMapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661360,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647200,"/size":32,"@id":"NtCommitRegistryTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651136,"/size":32,"@id":"NtMapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661312,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111664,"/size":2656,"@id":"RtlGetFullPathName_Ustr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284848,"/size":32,"@id":"RtlGetTokenNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319760,"/size":2444,"@id":"RtlSetEnvironmentVar"}

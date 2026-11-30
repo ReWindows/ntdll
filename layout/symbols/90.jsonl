@@ -9,12 +9,12 @@
 {"/rva":841296,"/size":168,"/vaddr":6443292240,"@id":"LdrpIssueEnclaveCall"}
 {"/rva":394360,"/size":240,"/vaddr":6442845304,"@id":"LdrpMapDllRetry"}
 {"/rva":257916,"/size":184,"/vaddr":6442708860,"@id":"LdrpMultiSZCchLength"}
-{"/rva":651568,"/size":0,"/vaddr":6443102512,"@id":"NtOpenJobObject"}
-{"/rva":652944,"/size":0,"/vaddr":6443103888,"@id":"NtQueryInformationJobObject"}
-{"/rva":652976,"/size":0,"/vaddr":6443103920,"@id":"NtQueryInformationPort"}
-{"/rva":653072,"/size":0,"/vaddr":6443104016,"@id":"NtQueryInformationTransactionManager"}
+{"/rva":651520,"/size":0,"/vaddr":6443102464,"@id":"NtOpenJobObject"}
+{"/rva":652896,"/size":0,"/vaddr":6443103840,"@id":"NtQueryInformationJobObject"}
+{"/rva":652928,"/size":0,"/vaddr":6443103872,"@id":"NtQueryInformationPort"}
+{"/rva":653024,"/size":0,"/vaddr":6443103968,"@id":"NtQueryInformationTransactionManager"}
 {"/rva":412368,"/size":320,"/vaddr":6442863312,"@id":"RtlAcquireResourceExclusive"}
-{"/rva":657648,"/size":0,"/vaddr":6443108592,"@id":"RtlInterlockedPopEntrySList"}
+{"/rva":657600,"/size":0,"/vaddr":6443108544,"@id":"RtlInterlockedPopEntrySList"}
 {"/rva":123608,"/size":1640,"/vaddr":6442574552,"@id":"RtlpDeCommitFreeBlock"}
 {"/rva":1093460,"/size":76,"/vaddr":6443544404,"@id":"RtlpDestroyExecutionRequiredRequest"}
 {"/rva":489652,"/size":428,"/vaddr":6442940596,"@id":"RtlpDetermineDosPathNameType4"}
@@ -23,7 +23,7 @@
 {"/rva":1483856,"/size":0,"/vaddr":6443934800,"@id":"RtlpUnhandledExceptionFilter"}
 {"/rva":461664,"/size":224,"/vaddr":6442912608,"@id":"TppSimplepExecuteCallback"}
 {"/procedure_size":283,"/rva":676663,"/size":283,"/vaddr":6443127607,"@id":"TppWorkerThread$fin$8"}
-{"/rva":645248,"/size":32,"/vaddr":6443096192,"@id":"ZwAccessCheckByTypeAndAuditAlarm"}
-{"/rva":651664,"/size":32,"/vaddr":6443102608,"@id":"ZwOpenKeyTransactedEx"}
+{"/rva":645200,"/size":32,"/vaddr":6443096144,"@id":"ZwAccessCheckByTypeAndAuditAlarm"}
+{"/rva":651616,"/size":32,"/vaddr":6443102560,"@id":"ZwOpenKeyTransactedEx"}
 {"/rva":1190120,"/size":0,"/vaddr":6443641064,"@id":"__real@3fddac670561bb4f"}
 {"/rva":622224,"/size":276,"/vaddr":6443073168,"@id":"wcstok_s"}

@@ -4,7 +4,7 @@
 {"/rva":1248592,"/size":0,"/vaddr":6443699536,"@id":"??_C@_0BE@IGAAOGAO@LdrUnlockLoaderLock@"}
 {"/rva":1296328,"/size":0,"/vaddr":6443747272,"@id":"??_C@_0BG@GBCAKBDD@ProcessHeapsListIndex@"}
 {"/rva":1230760,"/size":0,"/vaddr":6443681704,"@id":"??_C@_1CE@KKJIIBMF@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs@"}
-{"/rva":657776,"/size":0,"/vaddr":6443108720,"@id":"ExpInterlockedFlushSList"}
+{"/rva":657728,"/size":0,"/vaddr":6443108672,"@id":"ExpInterlockedFlushSList"}
 {"/rva":838160,"/size":16,"/vaddr":6443289104,"@id":"LdrCallEnclave"}
 {"/rva":932224,"/size":12,"/vaddr":6443383168,"@id":"LdrProcessRelocationBlockEx"}
 {"/rva":390304,"/size":96,"/vaddr":6442841248,"@id":"LdrpIsSecurityEtwLoggingEnabled"}
@@ -22,11 +22,11 @@
 {"/rva":543660,"/size":168,"/vaddr":6442994604,"@id":"RtlpHpLargeAllocSetExtraPresent"}
 {"/rva":1107456,"/size":124,"/vaddr":6443558400,"@id":"RtlpHpLargeAllocationProtect"}
 {"/rva":572344,"/size":344,"/vaddr":6443023288,"@id":"RtlpLoadInstallLanguageFallback"}
-{"/rva":1489768,"/size":0,"/vaddr":6443940712,"@id":"RtlpPreviousStartAddress"}
+{"/rva":1489784,"/size":0,"/vaddr":6443940728,"@id":"RtlpPreviousStartAddress"}
 {"/rva":262972,"/size":296,"/vaddr":6442713916,"@id":"SHA256Final"}
 {"/rva":544064,"/size":88,"/vaddr":6442995008,"@id":"TpWaitForIoCompletion"}
 {"/rva":496112,"/size":80,"/vaddr":6442947056,"@id":"TppCallbackCheckThreadBeforeCallback"}
 {"/rva":548064,"/size":0,"/vaddr":6442999008,"@id":"WinSqmCommonDatapointDelete"}
-{"/rva":653712,"/size":32,"/vaddr":6443104656,"@id":"ZwQueryTimerResolution"}
+{"/rva":653664,"/size":32,"/vaddr":6443104608,"@id":"ZwQueryTimerResolution"}
 {"/rva":1079148,"/size":316,"/vaddr":6443530092,"@id":"_RtlpMuiRegValidatePartialLanguage"}
 {"/rva":580896,"/size":128,"/vaddr":6443031840,"@id":"_wcslwr_s"}

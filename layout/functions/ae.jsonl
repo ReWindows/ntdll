@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129556,"/size":620,"@id":"LdrpLoadDllInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1048704,"/size":40,"@id":"Normalization__GuessCharCountBySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1020156,"/size":679,"@id":"RtlDebugFreeHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639648,"/size":124,"@id":"RtlLookupFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639600,"/size":124,"@id":"RtlLookupFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006500,"/size":492,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1055536,"/size":64,"@id":"RtlpFcChangeRegistrationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449000,"/size":104,"@id":"RtlpHeapListCompare"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130808,"/size":472,"@id":"TppWorkCallbackPrologRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676564,"/size":33,"@id":"TppWorkerThread$filt$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906784,"/size":172,"@id":"WerReportExceptionWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670496,"/size":32,"@id":"_get_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670448,"/size":80,"@id":"_get_fpsr"}

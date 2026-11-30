@@ -6,8 +6,8 @@
 {"/rva":1184880,"/size":0,"/vaddr":6443635824,"@id":"??_C@_1EE@NILCEPIN@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu@"}
 {"/rva":1181248,"/size":0,"/vaddr":6443632192,"@id":"??_C@_1O@PILNADBK@?$AAL?$AAa?$AAt?$AAe?$AAs?$AAt@"}
 {"/rva":1486032,"/size":0,"/vaddr":6443936976,"@id":"HotPatchSpareGlobal16"}
-{"/rva":651632,"/size":0,"/vaddr":6443102576,"@id":"NtOpenKeyTransacted"}
-{"/rva":652688,"/size":0,"/vaddr":6443103632,"@id":"NtQueryDirectoryFileEx"}
+{"/rva":651584,"/size":0,"/vaddr":6443102528,"@id":"NtOpenKeyTransacted"}
+{"/rva":652640,"/size":0,"/vaddr":6443103584,"@id":"NtQueryDirectoryFileEx"}
 {"/rva":93664,"/size":0,"/vaddr":6442544608,"@id":"RtlAnsiStringToUnicodeSize"}
 {"/rva":835504,"/size":592,"/vaddr":6443286448,"@id":"RtlAppendPathElement"}
 {"/rva":937872,"/size":352,"/vaddr":6443388816,"@id":"RtlCustomCPToUnicodeN"}
@@ -24,6 +24,6 @@
 {"/rva":1124260,"/size":124,"/vaddr":6443575204,"@id":"TppETWTimerCancelNtTimer"}
 {"/rva":1163688,"/size":0,"/vaddr":6443614632,"@id":"TppIopCleanupGroupMemberVFuncs"}
 {"/rva":1488440,"/size":0,"/vaddr":6443939384,"@id":"TppPoolpDefaultPoolCpuSetLock"}
-{"/rva":649008,"/size":32,"/vaddr":6443099952,"@id":"ZwDeleteAtom"}
+{"/rva":648960,"/size":32,"/vaddr":6443099904,"@id":"ZwDeleteAtom"}
 {"/rva":1198052,"/size":0,"/vaddr":6443648996,"@id":"__lconv_static_W_decimal"}
 {"/rva":581024,"/size":112,"/vaddr":6443031968,"@id":"_wcsnicmp"}

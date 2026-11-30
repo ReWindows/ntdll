@@ -2,13 +2,13 @@
 {"/procedure_size":43,"/rva":673655,"/size":43,"/vaddr":6443124599,"@id":"LdrShutdownThread$fin$2"}
 {"/rva":874788,"/size":124,"/vaddr":6443325732,"@id":"LdrpLocateMrdata"}
 {"/rva":1305416,"/size":0,"/vaddr":6443756360,"@id":"LoadMUIDllGuid"}
-{"/rva":654288,"/size":0,"/vaddr":6443105232,"@id":"NtReplaceKey"}
+{"/rva":654240,"/size":0,"/vaddr":6443105184,"@id":"NtReplaceKey"}
 {"/procedure_size":39,"/rva":680049,"/size":39,"/vaddr":6443130993,"@id":"RtlCreateTagHeap$fin$0"}
 {"/rva":40272,"/size":628,"/vaddr":6442491216,"@id":"RtlCreateTimer"}
 {"/rva":1023940,"/size":312,"/vaddr":6443474884,"@id":"RtlDebugSizeHeap"}
 {"/rva":313696,"/size":64,"/vaddr":6442764640,"@id":"RtlIsValidIndexHandle"}
 {"/rva":979568,"/size":224,"/vaddr":6443430512,"@id":"RtlRestoreThreadPreferredUILanguages"}
-{"/rva":1489660,"/size":0,"/vaddr":6443940604,"@id":"RtlpCaptureActivationContextActivationStacks"}
+{"/rva":1489676,"/size":0,"/vaddr":6443940620,"@id":"RtlpCaptureActivationContextActivationStacks"}
 {"/rva":1105808,"/size":116,"/vaddr":6443556752,"@id":"RtlpHpLfhOwnerListLockUnlock"}
 {"/rva":11584,"/size":736,"/vaddr":6442462528,"@id":"RtlpHpLfhSubsegmentWalk"}
 {"/rva":144756,"/size":44,"/vaddr":6442595700,"@id":"RtlpIsSubSegmentReuseable"}
@@ -18,8 +18,8 @@
 {"/rva":500216,"/size":32,"/vaddr":6442951160,"@id":"RtlpVerGetConditionMask"}
 {"/rva":510420,"/size":156,"/vaddr":6442961364,"@id":"RtlpWnfRegisterTpNotification"}
 {"/procedure_size":56,"/rva":672504,"/size":56,"/vaddr":6443123448,"@id":"TppWorkpFree$fin$0"}
-{"/rva":650768,"/size":32,"/vaddr":6443101712,"@id":"ZwLoadEnclaveData"}
-{"/rva":643264,"/size":32,"/vaddr":6443094208,"@id":"ZwWriteFileGather"}
+{"/rva":650720,"/size":32,"/vaddr":6443101664,"@id":"ZwLoadEnclaveData"}
+{"/rva":643216,"/size":32,"/vaddr":6443094160,"@id":"ZwWriteFileGather"}
 {"/rva":1198080,"/size":0,"/vaddr":6443649024,"@id":"__lookuptable_s"}
 {"/rva":1197856,"/size":0,"/vaddr":6443648800,"@id":"__real@3e5110b460000000"}
 {"/rva":632744,"/size":124,"/vaddr":6443083688,"@id":"_swinput_s"}

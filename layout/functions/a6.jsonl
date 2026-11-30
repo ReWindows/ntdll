@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451364,"/size":52,"@id":"LdrpCondenseGraph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679604,"/size":29,"@id":"LdrpQuerySxSMUIFile$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1045972,"/size":168,"@id":"NormBuffer__IsBlocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646224,"/size":32,"@id":"NtAlpcCancelMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648112,"/size":32,"@id":"NtCreateMutant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650256,"/size":32,"@id":"NtGetMUIRegistryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644960,"/size":32,"@id":"NtProtectVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645296,"/size":32,"@id":"NtWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646176,"/size":32,"@id":"NtAlpcCancelMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648064,"/size":32,"@id":"NtCreateMutant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650208,"/size":32,"@id":"NtGetMUIRegistryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644912,"/size":32,"@id":"NtProtectVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645248,"/size":32,"@id":"NtWaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376116,"/size":88,"@id":"PromoteNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530032,"/size":16,"@id":"RtlAddVectoredExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243792,"/size":348,"@id":"RtlCultureNameToLCID"}
@@ -26,4 +26,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":34848,"/size":48,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401904,"/size":368,"@id":"TpCallbackIndependent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1124980,"/size":132,"@id":"TppETWTimerSetNtTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667216,"/size":3024,"@id":"pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667168,"/size":3024,"@id":"pow"}

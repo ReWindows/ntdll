@@ -4,7 +4,7 @@
 {"/rva":79100,"/size":116,"/vaddr":6442530044,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":839604,"/size":232,"/vaddr":6443290548,"@id":"LdrpCreatePendingEnclaveModule"}
 {"/rva":1483712,"/size":0,"/vaddr":6443934656,"@id":"LdrpWorkQueueLock"}
-{"/rva":654704,"/size":0,"/vaddr":6443105648,"@id":"NtRollforwardTransactionManager"}
+{"/rva":654656,"/size":0,"/vaddr":6443105600,"@id":"NtRollforwardTransactionManager"}
 {"/rva":288992,"/size":1648,"/vaddr":6442739936,"@id":"RtlGetFileMUIPath"}
 {"/rva":120976,"/size":656,"/vaddr":6442571920,"@id":"RtlGetFullPathName_UstrEx"}
 {"/rva":319008,"/size":112,"/vaddr":6442769952,"@id":"RtlQueryEnvironmentVariable_U"}
@@ -14,7 +14,7 @@
 {"/rva":912788,"/size":152,"/vaddr":6443363732,"@id":"RtlpEnsureTailingSlashAndAddToList"}
 {"/rva":1107056,"/size":160,"/vaddr":6443558000,"@id":"RtlpHpLargeAllocReport"}
 {"/rva":51104,"/size":376,"/vaddr":6442502048,"@id":"RtlpIdnToUnicodeWorker"}
-{"/rva":657776,"/size":48,"/vaddr":6443108720,"@id":"RtlpInterlockedFlushSList"}
+{"/rva":657728,"/size":48,"/vaddr":6443108672,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":1001472,"/size":212,"/vaddr":6443452416,"@id":"RtlpSetHeapDebuggingInformation"}
 {"/rva":1488424,"/size":0,"/vaddr":6443939368,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1194168,"/size":0,"/vaddr":6443645112,"@id":"__real@3fc99999999643a3"}

@@ -7,8 +7,8 @@
 {"/procedure_size":136,"/rva":671472,"/size":136,"/vaddr":6443122416,"@id":"LdrpProtectedCopyMemory$filt$0"}
 {"/rva":1483680,"/size":0,"/vaddr":6443934624,"@id":"LdrpRetryQueue"}
 {"/rva":562248,"/size":136,"/vaddr":6443013192,"@id":"LdrpSetModuleSigningLevel"}
-{"/rva":648336,"/size":0,"/vaddr":6443099280,"@id":"NtCreateProfile"}
-{"/rva":654544,"/size":0,"/vaddr":6443105488,"@id":"NtRevertContainerImpersonation"}
+{"/rva":648288,"/size":0,"/vaddr":6443099232,"@id":"NtCreateProfile"}
+{"/rva":654496,"/size":0,"/vaddr":6443105440,"@id":"NtRevertContainerImpersonation"}
 {"/rva":878560,"/size":16,"/vaddr":6443329504,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/rva":460720,"/size":64,"/vaddr":6442911664,"@id":"RtlFreeThreadActivationContextStack"}
 {"/rva":402800,"/size":108,"/vaddr":6442853744,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
@@ -17,11 +17,11 @@
 {"/rva":8720,"/size":180,"/vaddr":6442459664,"@id":"RtlpHpSizeHeapInternal"}
 {"/rva":1082720,"/size":48,"/vaddr":6443533664,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/rva":524704,"/size":136,"/vaddr":6442975648,"@id":"RtlpNormalizeStringWorker"}
-{"/rva":662982,"/size":0,"/vaddr":6443113926,"@id":"RtlpUmsExecuteYieldThreadEnd"}
+{"/rva":662934,"/size":0,"/vaddr":6443113878,"@id":"RtlpUmsExecuteYieldThreadEnd"}
 {"/rva":908896,"/size":48,"/vaddr":6443359840,"@id":"ShipAssertGetBufferInfo"}
-{"/rva":647984,"/size":32,"/vaddr":6443098928,"@id":"ZwCreateKeyTransacted"}
-{"/rva":652752,"/size":32,"/vaddr":6443103696,"@id":"ZwQueryDriverEntryOrder"}
-{"/rva":644416,"/size":32,"/vaddr":6443095360,"@id":"ZwReadVirtualMemory"}
+{"/rva":647936,"/size":32,"/vaddr":6443098880,"@id":"ZwCreateKeyTransacted"}
+{"/rva":652704,"/size":32,"/vaddr":6443103648,"@id":"ZwQueryDriverEntryOrder"}
+{"/rva":644368,"/size":32,"/vaddr":6443095312,"@id":"ZwReadVirtualMemory"}
 {"/rva":1200128,"/size":0,"/vaddr":6443651072,"@id":"__imp_NtOpenKey"}
 {"/rva":616576,"/size":336,"/vaddr":6443067520,"@id":"_makepath_s"}
 {"/rva":580800,"/size":96,"/vaddr":6443031744,"@id":"_wcslwr"}

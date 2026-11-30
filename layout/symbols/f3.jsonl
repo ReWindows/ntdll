@@ -5,10 +5,10 @@
 {"/rva":1184496,"/size":0,"/vaddr":6443635440,"@id":"??_C@_1CC@GOIMJBIF@?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt@"}
 {"/rva":1306264,"/size":0,"/vaddr":6443757208,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd@"}
 {"/rva":34896,"/size":92,"/vaddr":6442485840,"@id":"CsrCaptureMessageBuffer"}
-{"/rva":658304,"/size":0,"/vaddr":6443109248,"@id":"KiUserCallbackDispatch"}
+{"/rva":658256,"/size":0,"/vaddr":6443109200,"@id":"KiUserCallbackDispatch"}
 {"/rva":136448,"/size":408,"/vaddr":6442587392,"@id":"LdrpAccessResourceData"}
-{"/rva":653520,"/size":0,"/vaddr":6443104464,"@id":"NtQuerySecurityPolicy"}
-{"/rva":655568,"/size":0,"/vaddr":6443106512,"@id":"NtSetInformationTransaction"}
+{"/rva":653472,"/size":0,"/vaddr":6443104416,"@id":"NtQuerySecurityPolicy"}
+{"/rva":655520,"/size":0,"/vaddr":6443106464,"@id":"NtSetInformationTransaction"}
 {"/rva":1130832,"/size":400,"/vaddr":6443581776,"@id":"PssNtFreeSnapshot"}
 {"/rva":1159568,"/size":105,"/vaddr":6443610512,"@id":"RtlFreeMemoryBlockLookaside"}
 {"/rva":962624,"/size":96,"/vaddr":6443413568,"@id":"RtlResetMemoryZone"}
@@ -18,9 +18,9 @@
 {"/rva":142252,"/size":588,"/vaddr":6442593196,"@id":"RtlpHpAllocVA"}
 {"/rva":27856,"/size":232,"/vaddr":6442478800,"@id":"RtlpHpSegFreeRangeInsert"}
 {"/procedure_size":65,"/rva":680262,"/size":65,"/vaddr":6443131206,"@id":"TpAllocCleanupGroup$fin$0"}
-{"/rva":651152,"/size":32,"/vaddr":6443102096,"@id":"ZwMapCMFModule"}
-{"/rva":654736,"/size":32,"/vaddr":6443105680,"@id":"ZwSaveKey"}
-{"/rva":656176,"/size":32,"/vaddr":6443107120,"@id":"ZwSetTimerEx"}
+{"/rva":651104,"/size":32,"/vaddr":6443102048,"@id":"ZwMapCMFModule"}
+{"/rva":654688,"/size":32,"/vaddr":6443105632,"@id":"ZwSaveKey"}
+{"/rva":656128,"/size":32,"/vaddr":6443107072,"@id":"ZwSetTimerEx"}
 {"/procedure_size":56,"/rva":990280,"/size":56,"/vaddr":6443441224,"@id":"_MuiRegAllocArray"}
 {"/rva":456384,"/size":320,"/vaddr":6442907328,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}
 {"/rva":1458176,"/size":0,"/vaddr":6443909120,"@id":"_pctype"}

@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274480,"/size":304,"@id":"EtwNotificationRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855404,"/size":192,"@id":"LdrpInitializeCriticalSectionExceptionGlobalMitigation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574928,"/size":80,"@id":"LdrpValidateUserCallTargetES"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643168,"/size":32,"@id":"NtAllocateVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652304,"/size":32,"@id":"NtPrepareEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653840,"/size":32,"@id":"NtRaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642240,"/size":16,"@id":"NtdllComboBoxWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643120,"/size":32,"@id":"NtAllocateVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652256,"/size":32,"@id":"NtPrepareEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653792,"/size":32,"@id":"NtRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642192,"/size":16,"@id":"NtdllComboBoxWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79040,"/size":60,"@id":"RtlAddRefActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545472,"/size":48,"@id":"RtlConvertSRWLockExclusiveToShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446176,"/size":192,"@id":"RtlCopySecurityDescriptor"}

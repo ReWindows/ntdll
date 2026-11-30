@@ -6,9 +6,9 @@
 {"/rva":837808,"/size":32,"/vaddr":6443288752,"@id":"DbgUiGetThreadDebugObject"}
 {"/rva":277380,"/size":268,"/vaddr":6442728324,"@id":"EtwpCreateRegGuidsContext"}
 {"/rva":82840,"/size":296,"/vaddr":6442533784,"@id":"LdrpLoadKnownDll"}
-{"/rva":1488632,"/size":0,"/vaddr":6443939576,"@id":"NlsOemToUnicodeData"}
-{"/rva":648592,"/size":0,"/vaddr":6443099536,"@id":"NtCreateTimer"}
-{"/rva":650608,"/size":0,"/vaddr":6443101552,"@id":"NtInitiatePowerAction"}
+{"/rva":1488648,"/size":0,"/vaddr":6443939592,"@id":"NlsOemToUnicodeData"}
+{"/rva":648544,"/size":0,"/vaddr":6443099488,"@id":"NtCreateTimer"}
+{"/rva":650560,"/size":0,"/vaddr":6443101504,"@id":"NtInitiatePowerAction"}
 {"/rva":1031232,"/size":112,"/vaddr":6443482176,"@id":"RtlEthernetAddressToStringW"}
 {"/rva":1045056,"/size":17,"/vaddr":6443496000,"@id":"RtlReportFatalFailure"}
 {"/rva":556224,"/size":48,"/vaddr":6443007168,"@id":"RtlSecondsSince1970ToTime"}
@@ -18,6 +18,6 @@
 {"/rva":1476256,"/size":0,"/vaddr":6443927200,"@id":"RtlpHpEnvEnableSimulatedLargePageCommit"}
 {"/rva":976416,"/size":136,"/vaddr":6443427360,"@id":"RtlpQueryTimeZoneKeyNameRoutine"}
 {"/rva":1163656,"/size":0,"/vaddr":6443614600,"@id":"TppWaitpCleanupGroupMemberVFuncs"}
-{"/rva":650000,"/size":32,"/vaddr":6443100944,"@id":"ZwFreezeRegistry"}
-{"/rva":650384,"/size":32,"/vaddr":6443101328,"@id":"ZwGetNotificationResourceManager"}
+{"/rva":649952,"/size":32,"/vaddr":6443100896,"@id":"ZwFreezeRegistry"}
+{"/rva":650336,"/size":32,"/vaddr":6443101280,"@id":"ZwGetNotificationResourceManager"}
 {"/rva":478076,"/size":1112,"/vaddr":6442929020,"@id":"_LdrpInitialize"}

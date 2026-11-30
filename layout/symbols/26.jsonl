@@ -11,12 +11,12 @@
 {"/rva":509328,"/size":276,"/vaddr":6442960272,"@id":"RtlWow64IsWowGuestMachineSupported"}
 {"/rva":1061280,"/size":139,"/vaddr":6443512224,"@id":"RtlWow64PushCrossProcessWorkOntoFreeList"}
 {"/rva":314656,"/size":128,"/vaddr":6442765600,"@id":"RtlpFreeAllAtom"}
-{"/rva":1489712,"/size":0,"/vaddr":6443940656,"@id":"RtlpHeapKey"}
+{"/rva":1489728,"/size":0,"/vaddr":6443940672,"@id":"RtlpHeapKey"}
 {"/rva":1089612,"/size":124,"/vaddr":6443540556,"@id":"RtlpLogHeapLockEvent"}
 {"/rva":1104132,"/size":76,"/vaddr":6443555076,"@id":"RtlpMakeXpressCallback"}
 {"/rva":460096,"/size":64,"/vaddr":6442911040,"@id":"VerSetConditionMask"}
-{"/rva":652400,"/size":32,"/vaddr":6443103344,"@id":"ZwPrivilegedServiceAuditAlarm"}
-{"/rva":657040,"/size":32,"/vaddr":6443107984,"@id":"ZwUnlockFile"}
+{"/rva":652352,"/size":32,"/vaddr":6443103296,"@id":"ZwPrivilegedServiceAuditAlarm"}
+{"/rva":656992,"/size":32,"/vaddr":6443107936,"@id":"ZwUnlockFile"}
 {"/rva":1585152,"/size":0,"/vaddr":6444036096,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":582400,"/size":16,"/vaddr":6443033344,"@id":"labs"}
 {"/rva":51480,"/size":1348,"/vaddr":6442502424,"@id":"punycode_decode"}

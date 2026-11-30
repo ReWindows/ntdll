@@ -5,9 +5,9 @@
 {"/rva":1254112,"/size":0,"/vaddr":6443705056,"@id":"??_C@_0FJ@LONDICCE@Running?5the?5init?5routines?5of?5th@"}
 {"/rva":1208160,"/size":0,"/vaddr":6443659104,"@id":"??_C@_1BG@LNIDPFMN@?$AAc?$AAs?$AAr?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":328592,"/size":264,"/vaddr":6442779536,"@id":"EtwNotificationUnregister"}
-{"/rva":648144,"/size":0,"/vaddr":6443099088,"@id":"NtCreateNamedPipeFile"}
-{"/rva":656080,"/size":0,"/vaddr":6443107024,"@id":"NtSetSystemTime"}
-{"/rva":642112,"/size":16,"/vaddr":6443093056,"@id":"NtdllDispatchDefWindowProc_W"}
+{"/rva":648096,"/size":0,"/vaddr":6443099040,"@id":"NtCreateNamedPipeFile"}
+{"/rva":656032,"/size":0,"/vaddr":6443106976,"@id":"NtSetSystemTime"}
+{"/rva":642064,"/size":16,"/vaddr":6443093008,"@id":"NtdllDispatchDefWindowProc_W"}
 {"/rva":1006208,"/size":32,"/vaddr":6443457152,"@id":"RtlCopyExtendedContext"}
 {"/rva":538912,"/size":80,"/vaddr":6442989856,"@id":"RtlGetSearchPath"}
 {"/rva":903312,"/size":208,"/vaddr":6443354256,"@id":"RtlReportException"}
@@ -18,6 +18,6 @@
 {"/rva":89536,"/size":416,"/vaddr":6442540480,"@id":"RtlpQueryEnvironmentCache"}
 {"/rva":1104308,"/size":176,"/vaddr":6443555252,"@id":"RtlpSaveUmsDebugRegisterState"}
 {"/rva":1122780,"/size":99,"/vaddr":6443573724,"@id":"TppRaiseInvalidParameter"}
-{"/rva":656112,"/size":32,"/vaddr":6443107056,"@id":"ZwSetThreadExecutionState"}
-{"/rva":641408,"/size":48,"/vaddr":6443092352,"@id":"_frnd"}
+{"/rva":656064,"/size":32,"/vaddr":6443107008,"@id":"ZwSetThreadExecutionState"}
+{"/rva":641360,"/size":48,"/vaddr":6443092304,"@id":"_frnd"}
 {"/rva":1569272,"/size":0,"/vaddr":6444020216,"@id":"g_pfnSE_DllUnloaded"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":897108,"/size":200,"@id":"AVrfpQueryProcessVerifierOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266400,"/size":208,"@id":"A_SHAUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274108,"/size":372,"@id":"EtwpRegisterProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639772,"/size":276,"@id":"LdrpCompareResourceNamesWithValidation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639724,"/size":276,"@id":"LdrpCompareResourceNamesWithValidation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63816,"/size":100,"@id":"LdrpPinModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292768,"/size":304,"@id":"LdrpWriteBackProtectedDelayLoad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647184,"/size":32,"@id":"NtCommitComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641696,"/size":16,"@id":"NtdllButtonWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647136,"/size":32,"@id":"NtCommitComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641648,"/size":16,"@id":"NtdllButtonWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1035344,"/size":64,"@id":"RtlGetConsoleSessionForegroundProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":216,"@id":"RtlLargeIntegerToChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":880320,"/size":784,"@id":"RtlQuerySecurityObject"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516820,"/size":44,"@id":"RtlpValidateSidBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458440,"/size":260,"@id":"TppCallbackMayRunLongProlog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588512,"/size":16,"@id":"iswalpha"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637852,"/size":348,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637804,"/size":348,"@id":"wil_details_GetCurrentFeatureEnabledState"}

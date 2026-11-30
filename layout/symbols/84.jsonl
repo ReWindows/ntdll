@@ -4,8 +4,8 @@
 {"/rva":1244064,"/size":0,"/vaddr":6443695008,"@id":"??_C@_1BI@JCJLLHAP@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAI?$AAP?$AAT@"}
 {"/rva":1485952,"/size":0,"/vaddr":6443936896,"@id":"HotPatchSpareGlobal12"}
 {"/rva":1485760,"/size":0,"/vaddr":6443936704,"@id":"LdrpLoaderLockAcquisitionCount"}
-{"/rva":643680,"/size":0,"/vaddr":6443094624,"@id":"NtMapViewOfSection"}
-{"/rva":653328,"/size":0,"/vaddr":6443104272,"@id":"NtQueryOpenSubKeys"}
+{"/rva":643632,"/size":0,"/vaddr":6443094576,"@id":"NtMapViewOfSection"}
+{"/rva":653280,"/size":0,"/vaddr":6443104224,"@id":"NtQueryOpenSubKeys"}
 {"/rva":1141888,"/size":392,"/vaddr":6443592832,"@id":"PsspWalkInfoClass_PSS_WALK_THREADS"}
 {"/rva":168096,"/size":480,"/vaddr":6442619040,"@id":"RtlAcquireSRWLockExclusive"}
 {"/rva":521776,"/size":288,"/vaddr":6442972720,"@id":"RtlAddSIDToBoundaryDescriptorEx"}
@@ -19,8 +19,8 @@
 {"/rva":1488184,"/size":0,"/vaddr":6443939128,"@id":"RtlpProtectedPoliciesSRWLock"}
 {"/rva":406948,"/size":256,"/vaddr":6442857892,"@id":"RtlpWaitOnAddress"}
 {"/rva":1128236,"/size":260,"/vaddr":6443579180,"@id":"SbpLookup"}
-{"/rva":645552,"/size":32,"/vaddr":6443096496,"@id":"ZwAccessCheckByType"}
-{"/rva":644384,"/size":32,"/vaddr":6443095328,"@id":"ZwClearEvent"}
-{"/rva":653104,"/size":32,"/vaddr":6443104048,"@id":"ZwQueryInformationWorkerFactory"}
-{"/rva":655888,"/size":32,"/vaddr":6443106832,"@id":"ZwSetQuotaInformationFile"}
+{"/rva":645504,"/size":32,"/vaddr":6443096448,"@id":"ZwAccessCheckByType"}
+{"/rva":644336,"/size":32,"/vaddr":6443095280,"@id":"ZwClearEvent"}
+{"/rva":653056,"/size":32,"/vaddr":6443104000,"@id":"ZwQueryInformationWorkerFactory"}
+{"/rva":655840,"/size":32,"/vaddr":6443106784,"@id":"ZwSetQuotaInformationFile"}
 {"/rva":1472440,"/size":0,"/vaddr":6443923384,"@id":"g_sqmSessionHandle"}

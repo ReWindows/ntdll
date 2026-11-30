@@ -4,10 +4,10 @@
 {"/rva":555500,"/size":240,"/vaddr":6443006444,"@id":"LdrpHandleUnprotectedDelayLoad"}
 {"/rva":868736,"/size":476,"/vaddr":6443319680,"@id":"LdrpIsVerifierActivationFilterMatched"}
 {"/rva":850692,"/size":332,"/vaddr":6443301636,"@id":"LdrpLogVerifyAlternateResourceModuleWithServiceChecksumFailure"}
-{"/rva":647376,"/size":0,"/vaddr":6443098320,"@id":"NtCompareSigningLevels"}
-{"/rva":643008,"/size":0,"/vaddr":6443093952,"@id":"NtEnumerateValueKey"}
-{"/rva":652528,"/size":0,"/vaddr":6443103472,"@id":"NtPulseEvent"}
-{"/rva":656816,"/size":0,"/vaddr":6443107760,"@id":"NtTraceControl"}
+{"/rva":647328,"/size":0,"/vaddr":6443098272,"@id":"NtCompareSigningLevels"}
+{"/rva":642960,"/size":0,"/vaddr":6443093904,"@id":"NtEnumerateValueKey"}
+{"/rva":652480,"/size":0,"/vaddr":6443103424,"@id":"NtPulseEvent"}
+{"/rva":656768,"/size":0,"/vaddr":6443107712,"@id":"NtTraceControl"}
 {"/rva":870424,"/size":40,"/vaddr":6443321368,"@id":"NtdllpReallocateStringRoutine"}
 {"/rva":513360,"/size":48,"/vaddr":6442964304,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":675471,"/size":43,"/vaddr":6443126415,"@id":"RtlCreateUnicodeString$fin$0"}
@@ -20,7 +20,7 @@
 {"/rva":30572,"/size":272,"/vaddr":6442481516,"@id":"RtlpHpAllocateHeap"}
 {"/rva":1487328,"/size":0,"/vaddr":6443938272,"@id":"RtlpNumberOfProtectedHeaps"}
 {"/rva":1122144,"/size":64,"/vaddr":6443573088,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
-{"/rva":645680,"/size":32,"/vaddr":6443096624,"@id":"ZwAcquireCrossVmMutant"}
-{"/rva":647120,"/size":32,"/vaddr":6443098064,"@id":"ZwCancelTimer2"}
-{"/rva":650896,"/size":32,"/vaddr":6443101840,"@id":"ZwLockFile"}
-{"/rva":644608,"/size":32,"/vaddr":6443095552,"@id":"ZwQueueApcThread"}
+{"/rva":645632,"/size":32,"/vaddr":6443096576,"@id":"ZwAcquireCrossVmMutant"}
+{"/rva":647072,"/size":32,"/vaddr":6443098016,"@id":"ZwCancelTimer2"}
+{"/rva":650848,"/size":32,"/vaddr":6443101792,"@id":"ZwLockFile"}
+{"/rva":644560,"/size":32,"/vaddr":6443095504,"@id":"ZwQueueApcThread"}

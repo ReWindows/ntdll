@@ -6,16 +6,16 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":575088,"/size":96,"@id":"LdrpDispatchUserCallTargetES"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855596,"/size":3572,"@id":"LdrpInitializeExecutionOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484460,"/size":500,"@id":"LdrpQuerySxSMUIFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647600,"/size":32,"@id":"NtCreateCrossVmEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655088,"/size":32,"@id":"NtSetDefaultHardErrorPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641584,"/size":16,"@id":"NtdllDefWindowProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647552,"/size":32,"@id":"NtCreateCrossVmEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655040,"/size":32,"@id":"NtSetDefaultHardErrorPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641536,"/size":16,"@id":"NtdllDefWindowProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549312,"/size":1696,"@id":"RtlCompressBufferXpressLzStandard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008112,"/size":32,"@id":"RtlCrc64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292156,"/size":108,"@id":"RtlGuardGrantSuppressedCallAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50928,"/size":176,"@id":"RtlIdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571808,"/size":120,"@id":"RtlSetProcessIsCritical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":995005,"/size":30,"@id":"RtlSetUserFlagsHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640384,"/size":32,"@id":"RtlTestBitEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640336,"/size":32,"@id":"RtlTestBitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480448,"/size":368,"@id":"RtlUnicodeStringToInteger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331200,"/size":256,"@id":"RtlUnwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963253,"/size":55,"@id":"RtlUpcaseUnicodeStringToAnsiString$fin$0"}
@@ -28,4 +28,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":676345,"/size":50,"@id":"TpReleaseCleanupGroupMembers$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1122964,"/size":168,"@id":"TppETWCallbackCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400416,"/size":116,"@id":"TppInitializeTimerQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639168,"/size":436,"@id":"wil_details_StagingConfig_QueryFeatureState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639120,"/size":436,"@id":"wil_details_StagingConfig_QueryFeatureState"}

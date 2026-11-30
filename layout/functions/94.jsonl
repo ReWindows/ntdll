@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92272,"/size":48,"@id":"LdrGetDllHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223260,"/size":528,"@id":"LdrpConvertLangFallbackListToMultiSz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536468,"/size":112,"@id":"LdrpLogDllRelocationEtwEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646640,"/size":32,"@id":"NtAlpcImpersonateClientContainerOfPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644352,"/size":32,"@id":"NtQueryAttributesFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657392,"/size":32,"@id":"NtWaitLowEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646592,"/size":32,"@id":"NtAlpcImpersonateClientContainerOfPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644304,"/size":32,"@id":"NtQueryAttributesFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657344,"/size":32,"@id":"NtWaitLowEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845216,"/size":16,"@id":"RtlGetUnloadEventTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1055248,"/size":256,"@id":"RtlSetFeatureConfigurations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963856,"/size":96,"@id":"RtlUpperString"}

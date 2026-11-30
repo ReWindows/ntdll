@@ -11,8 +11,8 @@
 {"/rva":1485768,"/size":0,"/vaddr":6443936712,"@id":"LdrpCurrentDllInitializer"}
 {"/rva":846116,"/size":152,"/vaddr":6443297060,"@id":"LdrpFindDelayloadedMethodInDescriptor"}
 {"/rva":1487992,"/size":0,"/vaddr":6443938936,"@id":"LdrpMappingInfoIndex"}
-{"/rva":649712,"/size":0,"/vaddr":6443100656,"@id":"NtFilterTokenEx"}
-{"/rva":650448,"/size":0,"/vaddr":6443101392,"@id":"NtImpersonateAnonymousToken"}
+{"/rva":649664,"/size":0,"/vaddr":6443100608,"@id":"NtFilterTokenEx"}
+{"/rva":650400,"/size":0,"/vaddr":6443101344,"@id":"NtImpersonateAnonymousToken"}
 {"/rva":487536,"/size":540,"/vaddr":6442938480,"@id":"RtlAcquirePrivilege"}
 {"/rva":422000,"/size":144,"/vaddr":6442872944,"@id":"RtlSidDominatesForTrust"}
 {"/rva":1148712,"/size":1496,"/vaddr":6443599656,"@id":"RtlStackDbStackAdd"}
@@ -20,8 +20,8 @@
 {"/procedure_size":332,"/rva":1040152,"/size":332,"/vaddr":6443491096,"@id":"RtlpHeapTrkDumpStacks"}
 {"/rva":488496,"/size":24,"/vaddr":6442939440,"@id":"RtlpHpSegVsAllocate"}
 {"/rva":532608,"/size":480,"/vaddr":6442983552,"@id":"RtlpRemoveVectoredHandler"}
-{"/rva":1488664,"/size":0,"/vaddr":6443939608,"@id":"RtlpShutdownProcessFlags"}
+{"/rva":1488680,"/size":0,"/vaddr":6443939624,"@id":"RtlpShutdownProcessFlags"}
 {"/rva":49696,"/size":80,"/vaddr":6442500640,"@id":"TppFreeWait"}
-{"/rva":654576,"/size":32,"/vaddr":6443105520,"@id":"ZwRollbackComplete"}
-{"/rva":654896,"/size":32,"/vaddr":6443105840,"@id":"ZwSetBootEntryOrder"}
+{"/rva":654528,"/size":32,"/vaddr":6443105472,"@id":"ZwRollbackComplete"}
+{"/rva":654848,"/size":32,"/vaddr":6443105792,"@id":"ZwSetBootEntryOrder"}
 {"/rva":1194336,"/size":0,"/vaddr":6443645280,"@id":"__real@3ec71de3796cde01"}

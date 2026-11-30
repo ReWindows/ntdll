@@ -5,11 +5,11 @@
 {"/rva":547616,"/size":80,"/vaddr":6442998560,"@id":"AlpcRegisterCompletionList"}
 {"/rva":371816,"/size":488,"/vaddr":6442822760,"@id":"CountUnicodeToUTF8"}
 {"/rva":523216,"/size":64,"/vaddr":6442974160,"@id":"LdrSetDefaultDllDirectories"}
-{"/rva":645904,"/size":0,"/vaddr":6443096848,"@id":"NtAlertResumeThread"}
-{"/rva":642624,"/size":0,"/vaddr":6443093568,"@id":"NtDeviceIoControlFile"}
-{"/rva":650768,"/size":0,"/vaddr":6443101712,"@id":"NtLoadEnclaveData"}
-{"/rva":643904,"/size":0,"/vaddr":6443094848,"@id":"NtOpenThreadTokenEx"}
-{"/rva":642528,"/size":0,"/vaddr":6443093472,"@id":"NtWaitForSingleObject"}
+{"/rva":645856,"/size":0,"/vaddr":6443096800,"@id":"NtAlertResumeThread"}
+{"/rva":642576,"/size":0,"/vaddr":6443093520,"@id":"NtDeviceIoControlFile"}
+{"/rva":650720,"/size":0,"/vaddr":6443101664,"@id":"NtLoadEnclaveData"}
+{"/rva":643856,"/size":0,"/vaddr":6443094800,"@id":"NtOpenThreadTokenEx"}
+{"/rva":642480,"/size":0,"/vaddr":6443093424,"@id":"NtWaitForSingleObject"}
 {"/rva":970704,"/size":640,"/vaddr":6443421648,"@id":"RtlNumberOfSetBitsInRange"}
 {"/rva":1061440,"/size":505,"/vaddr":6443512384,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList"}
 {"/rva":1082768,"/size":40,"/vaddr":6443533712,"@id":"RtlpHpStackDbFreeRoutine"}
@@ -19,6 +19,6 @@
 {"/rva":407520,"/size":80,"/vaddr":6442858464,"@id":"RtlpWaitCouldDeadlock"}
 {"/rva":528304,"/size":80,"/vaddr":6442979248,"@id":"TpSetPoolMaxThreadsSoftLimit"}
 {"/rva":548064,"/size":0,"/vaddr":6442999008,"@id":"WinSqmCommonDatapointSetDWORD"}
-{"/rva":653808,"/size":32,"/vaddr":6443104752,"@id":"ZwQueueApcThreadEx"}
+{"/rva":653760,"/size":32,"/vaddr":6443104704,"@id":"ZwQueueApcThreadEx"}
 {"/rva":1200064,"/size":0,"/vaddr":6443651008,"@id":"__imp_NtDeviceIoControlFile"}
 {"/rva":1458184,"/size":0,"/vaddr":6443909128,"@id":"_pwctype"}

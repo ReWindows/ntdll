@@ -4,8 +4,8 @@
 {"/rva":541820,"/size":252,"/vaddr":6442992764,"@id":"LdrRelocateImageWithBias"}
 {"/rva":441288,"/size":840,"/vaddr":6442892232,"@id":"LdrpGetShimEngineInterface"}
 {"/rva":1483872,"/size":0,"/vaddr":6443934816,"@id":"LdrpSuppressedExportOverrideListPtr"}
-{"/rva":646128,"/size":0,"/vaddr":6443097072,"@id":"NtAllocateUuids"}
-{"/rva":657040,"/size":0,"/vaddr":6443107984,"@id":"NtUnlockFile"}
+{"/rva":646080,"/size":0,"/vaddr":6443097024,"@id":"NtAllocateUuids"}
+{"/rva":656992,"/size":0,"/vaddr":6443107936,"@id":"NtUnlockFile"}
 {"/rva":66288,"/size":144,"/vaddr":6442517232,"@id":"RtlCopyUnicodeString"}
 {"/rva":923392,"/size":128,"/vaddr":6443374336,"@id":"RtlCreateUserFiberShadowStack"}
 {"/procedure_size":211,"/rva":546328,"/size":211,"/vaddr":6442997272,"@id":"RtlpBase64Encode"}
