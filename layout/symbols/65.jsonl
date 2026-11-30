@@ -7,7 +7,7 @@
 {"/rva":900684,"/size":116,"/vaddr":6443351628,"@id":"AVrfpEnableHandleVerifier"}
 {"/procedure_size":24,"/rva":694453,"/size":24,"/vaddr":6443145397,"@id":"EtwpTraceUmMessage$fin$0"}
 {"/rva":529904,"/size":572,"/vaddr":6442980848,"@id":"LdrLoadAlternateResourceModule"}
-{"/rva":673920,"/size":0,"/vaddr":6443124864,"@id":"RcConsolidateFrames"}
+{"/rva":673936,"/size":0,"/vaddr":6443124880,"@id":"RcConsolidateFrames"}
 {"/rva":436704,"/size":64,"/vaddr":6442887648,"@id":"RtlUnicodeToMultiByteSize"}
 {"/rva":407724,"/size":92,"/vaddr":6442858668,"@id":"RtlpHpVaMgrAllocAligned"}
 {"/rva":1071804,"/size":136,"/vaddr":6443522748,"@id":"RtlpLogHeapAllocateEvent"}
@@ -17,6 +17,6 @@
 {"/rva":195680,"/size":100,"/vaddr":6442646624,"@id":"TpUnreserveTaskPost"}
 {"/rva":201472,"/size":92,"/vaddr":6442652416,"@id":"TppIopFree"}
 {"/rva":912988,"/size":68,"/vaddr":6443363932,"@id":"WerpFreeSid"}
-{"/rva":667456,"/size":32,"/vaddr":6443118400,"@id":"ZwRecoverResourceManager"}
+{"/rva":667472,"/size":32,"/vaddr":6443118416,"@id":"ZwRecoverResourceManager"}
 {"/rva":1540696,"/size":0,"/vaddr":6443991640,"@id":"g_LdrpWow64PrepareForDebuggerAttach"}
 {"/rva":609536,"/size":208,"/vaddr":6443060480,"@id":"strncmp"}

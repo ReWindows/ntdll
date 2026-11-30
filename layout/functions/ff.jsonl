@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":692806,"/size":27,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237920,"/size":1136,"@id":"LdrResGetRCConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530476,"/size":116,"@id":"LdrpCompareServiceChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660672,"/size":32,"@id":"NtCallEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662624,"/size":32,"@id":"NtDeleteDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664544,"/size":32,"@id":"NtMakePermanentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657488,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668096,"/size":32,"@id":"NtRollbackEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660688,"/size":32,"@id":"NtCallEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662640,"/size":32,"@id":"NtDeleteDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664560,"/size":32,"@id":"NtMakePermanentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657504,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668112,"/size":32,"@id":"NtRollbackEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520240,"/size":128,"@id":"RtlAreBitsSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355200,"/size":128,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272480,"/size":96,"@id":"RtlSetDaclSecurityDescriptor"}

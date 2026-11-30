@@ -2,8 +2,8 @@
 {"/rva":1458968,"/size":0,"/vaddr":6443909912,"@id":"AlternateResourceModules"}
 {"/rva":856632,"/size":400,"/vaddr":6443307576,"@id":"LdrpLogEtwEvent"}
 {"/rva":462632,"/size":320,"/vaddr":6442913576,"@id":"LdrpMapDllFullPath"}
-{"/rva":660704,"/size":0,"/vaddr":6443111648,"@id":"NtCancelIoFileEx"}
-{"/procedure_size":395,"/rva":1141896,"/size":395,"/vaddr":6443592840,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
+{"/rva":660720,"/size":0,"/vaddr":6443111664,"@id":"NtCancelIoFileEx"}
+{"/procedure_size":395,"/rva":1141796,"/size":395,"/vaddr":6443592740,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/rva":454416,"/size":928,"/vaddr":6442905360,"@id":"RtlAvlRemoveNode"}
 {"/rva":850656,"/size":24,"/vaddr":6443301600,"@id":"RtlGetFrame"}
 {"/rva":570240,"/size":88,"/vaddr":6443021184,"@id":"RtlNewSecurityObjectWithMultipleInheritance"}
@@ -17,6 +17,6 @@
 {"/rva":560196,"/size":124,"/vaddr":6443011140,"@id":"RtlpUpdateHeapWatermarks"}
 {"/procedure_size":88,"/rva":689875,"/size":88,"/vaddr":6443140819,"@id":"TppAllocAlpcCompletion$fin$1"}
 {"/rva":1216504,"/size":0,"/vaddr":6443667448,"@id":"WNF_SEB_DEV_MNF_CUSTOM_NOTIFICATION_RECEIVED"}
-{"/rva":663424,"/size":32,"/vaddr":6443114368,"@id":"ZwFlushVirtualMemory"}
-{"/rva":669824,"/size":32,"/vaddr":6443120768,"@id":"ZwShutdownSystem"}
+{"/rva":663440,"/size":32,"/vaddr":6443114384,"@id":"ZwFlushVirtualMemory"}
+{"/rva":669840,"/size":32,"/vaddr":6443120784,"@id":"ZwShutdownSystem"}
 {"/rva":1176088,"/size":0,"/vaddr":6443627032,"@id":"__real@3f89999999bac6d4"}

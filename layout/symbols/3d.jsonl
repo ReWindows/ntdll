@@ -5,8 +5,8 @@
 {"/rva":141472,"/size":280,"/vaddr":6442592416,"@id":"LdrGetDllHandleEx"}
 {"/rva":461624,"/size":296,"/vaddr":6442912568,"@id":"LdrpInsertDataTableEntry"}
 {"/rva":1032640,"/size":380,"/vaddr":6443483584,"@id":"NormBuffer__RecheckStartCombinations"}
-{"/rva":663712,"/size":0,"/vaddr":6443114656,"@id":"NtGetCurrentProcessorNumberEx"}
-{"/rva":669376,"/size":0,"/vaddr":6443120320,"@id":"NtSetQuotaInformationFile"}
+{"/rva":663728,"/size":0,"/vaddr":6443114672,"@id":"NtGetCurrentProcessorNumberEx"}
+{"/rva":669392,"/size":0,"/vaddr":6443120336,"@id":"NtSetQuotaInformationFile"}
 {"/rva":975888,"/size":48,"/vaddr":6443426832,"@id":"RtlQueryRegistryValues"}
 {"/procedure_size":33,"/rva":693630,"/size":33,"/vaddr":6443144574,"@id":"RtlSetEnvironmentStrings$fin$0"}
 {"/rva":122000,"/size":500,"/vaddr":6442572944,"@id":"RtlpHpSegPageRangeAllocate"}
@@ -15,7 +15,6 @@
 {"/rva":1076876,"/size":12,"/vaddr":6443527820,"@id":"RtlpProtectReadOnlyHeap"}
 {"/rva":181904,"/size":64,"/vaddr":6442632848,"@id":"TpWaitForWork"}
 {"/rva":552848,"/size":96,"/vaddr":6443003792,"@id":"TppExecuteWaitTimerCallback"}
-{"/rva":658160,"/size":32,"/vaddr":6443109104,"@id":"ZwOpenEvent"}
+{"/rva":658176,"/size":32,"/vaddr":6443109120,"@id":"ZwOpenEvent"}
 {"/rva":1176032,"/size":0,"/vaddr":6443626976,"@id":"__real@03d0000000000000"}
-{"/rva":1451928,"/size":0,"/vaddr":6443902872,"@id":"g_Feature_3481474360_cachedvariant"}
 {"/rva":1540608,"/size":0,"/vaddr":6443991552,"@id":"g_pfnSE_ProcessDying"}

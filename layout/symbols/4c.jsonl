@@ -12,9 +12,9 @@
 {"/rva":397820,"/size":196,"/vaddr":6442848764,"@id":"RtlpHpFreeVA"}
 {"/rva":202464,"/size":48,"/vaddr":6442653408,"@id":"TpAllocAlpcCompletionEx"}
 {"/rva":200360,"/size":136,"/vaddr":6442651304,"@id":"TpBindFileToDirect"}
-{"/rva":664640,"/size":32,"/vaddr":6443115584,"@id":"ZwManagePartition"}
-{"/rva":668448,"/size":32,"/vaddr":6443119392,"@id":"ZwSetCachedSigningLevel"}
-{"/rva":657968,"/size":32,"/vaddr":6443108912,"@id":"ZwWriteVirtualMemory"}
+{"/rva":664656,"/size":32,"/vaddr":6443115600,"@id":"ZwManagePartition"}
+{"/rva":668464,"/size":32,"/vaddr":6443119408,"@id":"ZwSetCachedSigningLevel"}
+{"/rva":657984,"/size":32,"/vaddr":6443108928,"@id":"ZwWriteVirtualMemory"}
 {"/rva":315880,"/size":168,"/vaddr":6442766824,"@id":"_TlgWrite"}
 {"/rva":1170640,"/size":0,"/vaddr":6443621584,"@id":"__real@3fd12bcb0a9169f3"}
 {"/rva":589600,"/size":336,"/vaddr":6443040544,"@id":"__report_gsfailure"}

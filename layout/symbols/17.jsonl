@@ -4,7 +4,7 @@
 {"/rva":1280236,"/size":0,"/vaddr":6443731180,"@id":"??_C@_13BBDEGPLJ@?$AA?$CK?$AA?$AA@"}
 {"/rva":1190848,"/size":0,"/vaddr":6443641792,"@id":"??_C@_1BM@KLJKCBDE@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAs?$AAe?$AAv?$AAe?$AAn?$AA?$AA@"}
 {"/rva":1167160,"/size":0,"/vaddr":6443618104,"@id":"??_C@_1CI@GMLPCOJB@?$AAT?$AAi?$AAm?$AAe?$AAZ?$AAo?$AAn?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":668800,"/size":0,"/vaddr":6443119744,"@id":"NtSetIRTimer"}
+{"/rva":668816,"/size":0,"/vaddr":6443119760,"@id":"NtSetIRTimer"}
 {"/rva":1084596,"/size":214,"/vaddr":6443535540,"@id":"RtlDebugZeroHeap"}
 {"/rva":955712,"/size":80,"/vaddr":6443406656,"@id":"RtlDumpResource"}
 {"/procedure_size":26,"/rva":694197,"/size":26,"/vaddr":6443145141,"@id":"RtlSetIoCompletionCallback$fin$1"}
@@ -13,9 +13,9 @@
 {"/rva":1104188,"/size":148,"/vaddr":6443555132,"@id":"RtlpHpSegMgrApplyLargePagePolicy"}
 {"/rva":1014120,"/size":392,"/vaddr":6443465064,"@id":"RtlpSetBlockInfo"}
 {"/rva":189952,"/size":432,"/vaddr":6442640896,"@id":"TppPoolpReferenceGlobalPool"}
-{"/rva":660000,"/size":32,"/vaddr":6443110944,"@id":"ZwAlpcCreatePortSection"}
-{"/rva":662496,"/size":32,"/vaddr":6443113440,"@id":"ZwDebugActiveProcess"}
-{"/rva":663392,"/size":32,"/vaddr":6443114336,"@id":"ZwFlushProcessWriteBuffers"}
-{"/rva":669152,"/size":32,"/vaddr":6443120096,"@id":"ZwSetInformationWorkerFactory"}
+{"/rva":660016,"/size":32,"/vaddr":6443110960,"@id":"ZwAlpcCreatePortSection"}
+{"/rva":662512,"/size":32,"/vaddr":6443113456,"@id":"ZwDebugActiveProcess"}
+{"/rva":663408,"/size":32,"/vaddr":6443114352,"@id":"ZwFlushProcessWriteBuffers"}
+{"/rva":669168,"/size":32,"/vaddr":6443120112,"@id":"ZwSetInformationWorkerFactory"}
 {"/rva":1174872,"/size":0,"/vaddr":6443625816,"@id":"__real@3e927e4fa17f65f6"}
 {"/rva":1467748,"/size":0,"/vaddr":6443918692,"@id":"g_disableEscalation"}

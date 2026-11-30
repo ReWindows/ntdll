@@ -3,8 +3,8 @@
 {"/rva":1252776,"/size":0,"/vaddr":6443703720,"@id":"??_C@_1CO@GNDGOBAE@?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAA?$AAu?$AAd?$AAi?$AAt?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":330352,"/size":308,"/vaddr":6442781296,"@id":"EtwpGetNextRegistration"}
 {"/rva":223644,"/size":332,"/vaddr":6442674588,"@id":"LdrpAllocateTlsEntry"}
-{"/rva":662080,"/size":0,"/vaddr":6443113024,"@id":"NtCreateSymbolicLinkObject"}
-{"/rva":663360,"/size":0,"/vaddr":6443114304,"@id":"NtFlushKey"}
+{"/rva":662096,"/size":0,"/vaddr":6443113040,"@id":"NtCreateSymbolicLinkObject"}
+{"/rva":663376,"/size":0,"/vaddr":6443114320,"@id":"NtFlushKey"}
 {"/rva":445392,"/size":192,"/vaddr":6442896336,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/procedure_size":55,"/rva":691970,"/size":55,"/vaddr":6443142914,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/rva":465616,"/size":96,"/vaddr":6442916560,"@id":"RtlQueryUnbiasedInterruptTime"}
@@ -18,11 +18,11 @@
 {"/rva":499940,"/size":44,"/vaddr":6442950884,"@id":"RtlpHpTagMappingComparison"}
 {"/rva":406048,"/size":488,"/vaddr":6442856992,"@id":"RtlpHpVaMgrAlloc"}
 {"/rva":14136,"/size":36,"/vaddr":6442465080,"@id":"RtlpPopUserShadowStack"}
-{"/rva":1139012,"/size":132,"/vaddr":6443589956,"@id":"RtlpStackDbEntryCleanup"}
+{"/rva":1138912,"/size":132,"/vaddr":6443589856,"@id":"RtlpStackDbEntryCleanup"}
 {"/rva":569468,"/size":100,"/vaddr":6443020412,"@id":"TppAreNodeWorkersSteadyState"}
-{"/rva":663712,"/size":32,"/vaddr":6443114656,"@id":"ZwGetCurrentProcessorNumberEx"}
-{"/rva":668800,"/size":32,"/vaddr":6443119744,"@id":"ZwSetIRTimer"}
-{"/rva":669632,"/size":32,"/vaddr":6443120576,"@id":"ZwSetTimer2"}
+{"/rva":663728,"/size":32,"/vaddr":6443114672,"@id":"ZwGetCurrentProcessorNumberEx"}
+{"/rva":668816,"/size":32,"/vaddr":6443119760,"@id":"ZwSetIRTimer"}
+{"/rva":669648,"/size":32,"/vaddr":6443120592,"@id":"ZwSetTimer2"}
 {"/rva":594544,"/size":32,"/vaddr":6443045488,"@id":"_stricmp"}
 {"/rva":633920,"/size":96,"/vaddr":6443084864,"@id":"_strset_s"}
 {"/rva":644436,"/size":288,"/vaddr":6443095380,"@id":"_swoutput_s"}

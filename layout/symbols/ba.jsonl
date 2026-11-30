@@ -4,8 +4,8 @@
 {"/rva":1246048,"/size":0,"/vaddr":6443696992,"@id":"??_C@_0EF@BKMLODDA@SXS?3?5String?5hash?5collision?5chain@"}
 {"/rva":1247520,"/size":0,"/vaddr":6443698464,"@id":"??_C@_0LC@EBKEJMEM@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5informa@"}
 {"/rva":1194056,"/size":0,"/vaddr":6443645000,"@id":"??_C@_1CK@OLLBFPKD@?$AAN?$AAU?$AAM?$AAB?$AAE?$AAR?$AA_?$AAO?$AAF?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AAO?$AAR?$AAS?$AA?$AA@"}
-{"/rva":665280,"/size":0,"/vaddr":6443116224,"@id":"NtOpenObjectAuditAlarm"}
-{"/rva":656064,"/size":16,"/vaddr":6443107008,"@id":"NtdllImeWndProcWorker"}
+{"/rva":665296,"/size":0,"/vaddr":6443116240,"@id":"NtOpenObjectAuditAlarm"}
+{"/rva":656080,"/size":16,"/vaddr":6443107024,"@id":"NtdllImeWndProcWorker"}
 {"/procedure_size":51,"/rva":1127376,"/size":51,"/vaddr":6443578320,"@id":"PsspDumpObject_Process"}
 {"/rva":564176,"/size":216,"/vaddr":6443015120,"@id":"PsspWalkInfoClass_PSS_WALK_AUXILIARY_PAGES"}
 {"/rva":1008288,"/size":59,"/vaddr":6443459232,"@id":"RtlDeleteUmsCompletionList"}
@@ -14,11 +14,11 @@
 {"/rva":991648,"/size":320,"/vaddr":6443442592,"@id":"RtlLockHeapManagerForCloning"}
 {"/rva":883456,"/size":0,"/vaddr":6443334400,"@id":"RtlReadMemoryStream"}
 {"/procedure_size":85,"/rva":1006380,"/size":85,"/vaddr":6443457324,"@id":"RtlZeroHeap$fin$1"}
-{"/rva":672416,"/size":128,"/vaddr":6443123360,"@id":"RtlpCaptureContext"}
+{"/rva":672432,"/size":128,"/vaddr":6443123376,"@id":"RtlpCaptureContext"}
 {"/rva":428368,"/size":28,"/vaddr":6442879312,"@id":"RtlpFlushHeapsCallback"}
 {"/rva":112220,"/size":464,"/vaddr":6442563164,"@id":"RtlpFreeUserBlock"}
 {"/rva":210180,"/size":716,"/vaddr":6442661124,"@id":"RtlpGetActivationContextDataStorageMapAndRosterHeader"}
 {"/rva":122500,"/size":152,"/vaddr":6442573444,"@id":"RtlpHpSegPageRangeSplit"}
 {"/rva":498080,"/size":96,"/vaddr":6442949024,"@id":"RtlpUnregisterLockedMemoryBlockLookaside"}
 {"/rva":1115856,"/size":64,"/vaddr":6443566800,"@id":"TpCallbackSendPendingAlpcMessage"}
-{"/rva":663552,"/size":32,"/vaddr":6443114496,"@id":"ZwFreezeTransactions"}
+{"/rva":663568,"/size":32,"/vaddr":6443114512,"@id":"ZwFreezeTransactions"}

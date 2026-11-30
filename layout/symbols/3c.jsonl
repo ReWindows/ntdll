@@ -12,7 +12,7 @@
 {"/rva":555936,"/size":48,"/vaddr":6443006880,"@id":"LdrFastFailInLoaderCallout"}
 {"/rva":505552,"/size":160,"/vaddr":6442956496,"@id":"LdrGetDllHandleByName"}
 {"/rva":462564,"/size":68,"/vaddr":6442913508,"@id":"LdrpUpdateStatistics"}
-{"/rva":659712,"/size":0,"/vaddr":6443110656,"@id":"NtAllocateReserveObject"}
+{"/rva":659728,"/size":0,"/vaddr":6443110672,"@id":"NtAllocateReserveObject"}
 {"/rva":970032,"/size":16,"/vaddr":6443420976,"@id":"RtlInitializeBitMapEx"}
 {"/rva":1019840,"/size":172,"/vaddr":6443470784,"@id":"RtlIsValidLocaleName"}
 {"/rva":371728,"/size":80,"/vaddr":6442822672,"@id":"RtlUnsubscribeWnfNotificationWithCompletionCallback"}
@@ -21,7 +21,7 @@
 {"/rva":518248,"/size":152,"/vaddr":6442969192,"@id":"RtlpMuiRegGetInstalledLangInfoIndex"}
 {"/rva":296536,"/size":328,"/vaddr":6442747480,"@id":"RtlpOwnerAcesPresent"}
 {"/rva":404072,"/size":244,"/vaddr":6442855016,"@id":"RtlpVerCompare"}
-{"/rva":659744,"/size":32,"/vaddr":6443110688,"@id":"ZwAllocateUserPhysicalPages"}
-{"/rva":670464,"/size":32,"/vaddr":6443121408,"@id":"ZwUnloadKey2"}
+{"/rva":659760,"/size":32,"/vaddr":6443110704,"@id":"ZwAllocateUserPhysicalPages"}
+{"/rva":670480,"/size":32,"/vaddr":6443121424,"@id":"ZwUnloadKey2"}
 {"/rva":594832,"/size":32,"/vaddr":6443045776,"@id":"_strnicmp"}
 {"/rva":592080,"/size":32,"/vaddr":6443043024,"@id":"_ui64toa"}

@@ -7,8 +7,8 @@
 {"/rva":322592,"/size":288,"/vaddr":6442773536,"@id":"EtwSendNotification"}
 {"/rva":350320,"/size":736,"/vaddr":6442801264,"@id":"LdrpUnloadNode"}
 {"/rva":1458248,"/size":0,"/vaddr":6443909192,"@id":"NlsOemCodePageIsUTF8"}
-{"/rva":666240,"/size":0,"/vaddr":6443117184,"@id":"NtQueryDriverEntryOrder"}
-{"/rva":666304,"/size":0,"/vaddr":6443117248,"@id":"NtQueryFullAttributesFile"}
+{"/rva":666256,"/size":0,"/vaddr":6443117200,"@id":"NtQueryDriverEntryOrder"}
+{"/rva":666320,"/size":0,"/vaddr":6443117264,"@id":"NtQueryFullAttributesFile"}
 {"/rva":948096,"/size":32,"/vaddr":6443399040,"@id":"RtlEqualLuid"}
 {"/rva":991172,"/size":476,"/vaddr":6443442116,"@id":"RtlInitializeHeapManager"}
 {"/rva":532728,"/size":1112,"/vaddr":6442983672,"@id":"RtlpComputeCrcInternal"}
@@ -19,7 +19,7 @@
 {"/rva":408628,"/size":308,"/vaddr":6442859572,"@id":"RtlpHpLfhContextInitialize"}
 {"/rva":447072,"/size":48,"/vaddr":6442898016,"@id":"RtlpLockUlockAllHeapsCallback"}
 {"/rva":561952,"/size":64,"/vaddr":6443012896,"@id":"TpAlpcUnregisterCompletionList"}
-{"/rva":661472,"/size":32,"/vaddr":6443112416,"@id":"ZwCreateJobObject"}
+{"/rva":661488,"/size":32,"/vaddr":6443112432,"@id":"ZwCreateJobObject"}
 {"/rva":634384,"/size":704,"/vaddr":6443085328,"@id":"_wsplitpath_s"}
 {"/rva":597824,"/size":32,"/vaddr":6443048768,"@id":"_wtoi64"}
 {"/rva":604208,"/size":16,"/vaddr":6443055152,"@id":"iswxdigit"}
