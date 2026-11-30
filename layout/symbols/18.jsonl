@@ -5,11 +5,11 @@
 {"/rva":1259584,"/size":0,"/vaddr":6443710528,"@id":"??_C@_1EA@FCPODFOD@?$AAB?$AAr?$AAe?$AAa?$AAk?$AAO?$AAn?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi@"}
 {"/rva":1303528,"/size":0,"/vaddr":6443754472,"@id":"??_C@_1M@BMHNFIME@?$AAe?$AAn?$AA?9?$AAU?$AAS@"}
 {"/rva":327372,"/size":348,"/vaddr":6442778316,"@id":"EtwpRelogEvent"}
-{"/rva":646624,"/size":0,"/vaddr":6443097568,"@id":"NtAllocateLocallyUniqueId"}
-{"/rva":655008,"/size":0,"/vaddr":6443105952,"@id":"NtReplacePartitionUnit"}
-{"/rva":656896,"/size":0,"/vaddr":6443107840,"@id":"NtSetTimerResolution"}
-{"/rva":973568,"/size":352,"/vaddr":6443424512,"@id":"RtlCheckBootStatusIntegrity"}
-{"/rva":1100980,"/size":1800,"/vaddr":6443551924,"@id":"RtlCompressBufferXpressHuffMax"}
+{"/rva":646832,"/size":0,"/vaddr":6443097776,"@id":"NtAllocateLocallyUniqueId"}
+{"/rva":655216,"/size":0,"/vaddr":6443106160,"@id":"NtReplacePartitionUnit"}
+{"/rva":657104,"/size":0,"/vaddr":6443108048,"@id":"NtSetTimerResolution"}
+{"/rva":973760,"/size":352,"/vaddr":6443424704,"@id":"RtlCheckBootStatusIntegrity"}
+{"/rva":1101172,"/size":1800,"/vaddr":6443552116,"@id":"RtlCompressBufferXpressHuffMax"}
 {"/rva":439952,"/size":128,"/vaddr":6442890896,"@id":"RtlGetThreadWorkOnBehalfTicket"}
 {"/rva":414064,"/size":112,"/vaddr":6442865008,"@id":"RtlInsertElementGenericTable"}
 {"/rva":313776,"/size":48,"/vaddr":6442764720,"@id":"RtlIsValidHandle"}
@@ -26,6 +26,6 @@
 {"/rva":492752,"/size":144,"/vaddr":6442943696,"@id":"RtlpMuiRegDupLanguageList"}
 {"/rva":458560,"/size":104,"/vaddr":6442909504,"@id":"TpCallbackMayRunLong"}
 {"/rva":1172680,"/size":0,"/vaddr":6443623624,"@id":"VerifierDllString"}
-{"/rva":647168,"/size":32,"/vaddr":6443098112,"@id":"ZwAlpcDeleteSectionView"}
-{"/rva":651648,"/size":32,"/vaddr":6443102592,"@id":"ZwLockVirtualMemory"}
-{"/rva":658048,"/size":32,"/vaddr":6443108992,"@id":"ZwWaitHighEventPair"}
+{"/rva":647376,"/size":32,"/vaddr":6443098320,"@id":"ZwAlpcDeleteSectionView"}
+{"/rva":651856,"/size":32,"/vaddr":6443102800,"@id":"ZwLockVirtualMemory"}
+{"/rva":658256,"/size":32,"/vaddr":6443109200,"@id":"ZwWaitHighEventPair"}
