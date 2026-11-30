@@ -8,6 +8,7 @@
 {"@id":"NtQueryAuxiliaryCounterFrequency","symbol_ids":["NtQueryAuxiliaryCounterFrequency","ZwQueryAuxiliaryCounterFrequency"]}
 {"@id":"NtRollbackComplete","symbol_ids":["NtRollbackComplete","ZwRollbackComplete"]}
 {"@id":"PssNtFreeRemoteSnapshot","symbol_ids":["PssNtFreeRemoteSnapshot"]}
+{"@id":"RtlGetImageEnclaveConfig","symbol_ids":["RtlGetImageEnclaveConfig"]}
 {"@id":"RtlHashUnicodeString","symbol_ids":["RtlHashUnicodeString"]}
 {"@id":"RtlMultiByteToUnicodeSize","symbol_ids":["RtlMultiByteToUnicodeSize"]}
 {"@id":"RtlStringCbLengthW","symbol_ids":["RtlStringCbLengthW"]}

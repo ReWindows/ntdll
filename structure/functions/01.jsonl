@@ -14,6 +14,8 @@
 {"@id":"RtlTryAcquireSRWLockShared","symbol_ids":["RtlTryAcquireSRWLockShared"]}
 {"@id":"RtlpFlsAlloc","symbol_ids":["RtlpFlsAlloc"]}
 {"@id":"RtlpGetChainHead","symbol_ids":["RtlpGetChainHead"]}
+{"@id":"RtlpHpVsSubsegmentComputeSize","symbol_ids":["RtlpHpVsSubsegmentComputeSize"]}
+{"@id":"RtlpHpVsSubsegmentCreate","symbol_ids":["RtlpHpVsSubsegmentCreate"]}
 {"@id":"RtlpQueueWaitBlockToSRWLock","symbol_ids":["RtlpQueueWaitBlockToSRWLock"]}
 {"@id":"RtlpValidRelativeAttribute","symbol_ids":["RtlpValidRelativeAttribute"]}
 {"@id":"TppETWCallbackDequeue","symbol_ids":["TppETWCallbackDequeue"]}
