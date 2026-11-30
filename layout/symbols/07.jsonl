@@ -8,7 +8,7 @@
 {"/rva":1337800,"/size":0,"/vaddr":6443788744,"@id":"CsrReadOnlySharedMemorySize"}
 {"/rva":830624,"/size":16,"/vaddr":6443281568,"@id":"DbgSetDebugFilterState"}
 {"/rva":231744,"/size":244,"/vaddr":6442682688,"@id":"EtwNotificationRegister"}
-{"/rva":610608,"/size":112,"/vaddr":6443061552,"@id":"KiUserApcDispatcher"}
+{"/rva":610624,"/size":112,"/vaddr":6443061568,"@id":"KiUserApcDispatcher"}
 {"/rva":603360,"/size":0,"/vaddr":6443054304,"@id":"NtAllocateVirtualMemory"}
 {"/rva":607600,"/size":0,"/vaddr":6443058544,"@id":"NtPrepareEnlistment"}
 {"/rva":608288,"/size":0,"/vaddr":6443059232,"@id":"NtRaiseException"}

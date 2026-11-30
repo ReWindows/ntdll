@@ -9,7 +9,7 @@
 {"/procedure_size":9,"/rva":530368,"/size":9,"/vaddr":6442981312,"@id":"LdrpQueryInformationCurrentProcess"}
 {"/rva":605472,"/size":0,"/vaddr":6443056416,"@id":"NtCreateDirectoryObjectEx"}
 {"/rva":609168,"/size":0,"/vaddr":6443060112,"@id":"NtSetInformationWorkerFactory"}
-{"/rva":612784,"/size":48,"/vaddr":6443063728,"@id":"RtlCompareMemoryUlong"}
+{"/rva":612800,"/size":48,"/vaddr":6443063744,"@id":"RtlCompareMemoryUlong"}
 {"/rva":858656,"/size":192,"/vaddr":6443309600,"@id":"RtlEmptyAtomTable"}
 {"/rva":413280,"/size":160,"/vaddr":6442864224,"@id":"RtlEqualString"}
 {"/rva":862784,"/size":64,"/vaddr":6443313728,"@id":"RtlFindLongestRunClear"}
