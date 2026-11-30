@@ -3,9 +3,9 @@
 {"/rva":856992,"/size":404,"/vaddr":6443307936,"@id":"LdrpLogFatalUserCallbackException"}
 {"/rva":351560,"/size":324,"/vaddr":6442802504,"@id":"LdrpProcessDetachNode"}
 {"/rva":160968,"/size":96,"/vaddr":6442611912,"@id":"LdrpSignalModuleMapped"}
-{"/rva":1216856,"/size":0,"/vaddr":6443667800,"@id":"LeapYearDaysPrecedingMonth"}
-{"/rva":1032700,"/size":120,"/vaddr":6443483644,"@id":"NormBuffer__ReplaceLastStartBase"}
-{"/rva":1034228,"/size":204,"/vaddr":6443485172,"@id":"Normalization__GetLastChar"}
+{"/rva":1216840,"/size":0,"/vaddr":6443667784,"@id":"LeapYearDaysPrecedingMonth"}
+{"/rva":1032768,"/size":120,"/vaddr":6443483712,"@id":"NormBuffer__ReplaceLastStartBase"}
+{"/rva":1034296,"/size":204,"/vaddr":6443485240,"@id":"Normalization__GetLastChar"}
 {"/rva":659648,"/size":0,"/vaddr":6443110592,"@id":"NtAlpcCreatePortSection"}
 {"/rva":655696,"/size":16,"/vaddr":6443106640,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":453360,"/size":112,"/vaddr":6442904304,"@id":"RtlClearThreadWorkOnBehalfTicket"}
@@ -16,7 +16,7 @@
 {"/procedure_size":79,"/rva":691407,"/size":79,"/vaddr":6443142351,"@id":"RtlSetUserValueHeap$fin$0"}
 {"/rva":920320,"/size":128,"/vaddr":6443371264,"@id":"RtlZombifyActivationContext"}
 {"/rva":567676,"/size":244,"/vaddr":6443018620,"@id":"RtlpCopyXStateChunk"}
-{"/rva":1068608,"/size":520,"/vaddr":6443519552,"@id":"RtlpHpStackTraceHeapSerialize"}
-{"/rva":654120,"/size":12,"/vaddr":6443105064,"@id":"RtlpHpVsDelayFreeContextFlush"}
+{"/rva":1068688,"/size":520,"/vaddr":6443519632,"@id":"RtlpHpStackTraceHeapSerialize"}
+{"/rva":654504,"/size":12,"/vaddr":6443105448,"@id":"RtlpHpVsDelayFreeContextFlush"}
 {"/rva":4104,"/size":108,"/vaddr":6442455048,"@id":"RtlpHpVsFreeChunkRemove"}
 {"/rva":657200,"/size":32,"/vaddr":6443108144,"@id":"ZwSetEventBoostPriority"}

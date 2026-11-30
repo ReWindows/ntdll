@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658224,"/size":32,"@id":"NtCreateProcessEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666560,"/size":32,"@id":"NtQueryQuotaInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655632,"/size":16,"@id":"NtdllDialogWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127120,"/size":95,"@id":"PsspDumpObject_Section"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1122476,"/size":96,"@id":"PsspSampleCounters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127200,"/size":95,"@id":"PsspDumpObject_Section"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1122556,"/size":96,"@id":"PsspSampleCounters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692299,"/size":18,"@id":"RtlCreateUserStack$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081040,"/size":30,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081120,"/size":30,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008080,"/size":64,"@id":"RtlDeleteUmsThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287696,"/size":80,"@id":"RtlIsCapabilitySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305760,"/size":48,"@id":"RtlIsMultiSessionSku"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":397656,"/size":84,"@id":"RtlpGetFreeBlockInsidePageBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344012,"/size":376,"@id":"RtlpGetRegistryHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472256,"/size":304,"@id":"RtlpHashStringToAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1073900,"/size":192,"@id":"RtlpLogHeapSubSegmentInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1073980,"/size":192,"@id":"RtlpLogHeapSubSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920600,"/size":259,"@id":"RtlpMoveActCtxToFreeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552380,"/size":100,"@id":"RtlpRunOnceWaitForInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343940,"/size":72,"@id":"RtlpValidateKeyTrust"}

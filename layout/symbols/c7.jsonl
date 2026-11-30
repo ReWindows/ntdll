@@ -1,5 +1,5 @@
-{"/rva":1109424,"/size":420,"/vaddr":6443560368,"@id":"EtwTraceEventInstance"}
-{"/rva":1455214,"/size":0,"/vaddr":6443906158,"@id":"EtwpReplySend"}
+{"/rva":1109504,"/size":420,"/vaddr":6443560448,"@id":"EtwTraceEventInstance"}
+{"/rva":1455218,"/size":0,"/vaddr":6443906162,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":694230,"/size":29,"/vaddr":6443145174,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1167400,"/size":0,"/vaddr":6443618344,"@id":"LdrpComPlusInstallRootName"}
 {"/rva":165844,"/size":220,"/vaddr":6442616788,"@id":"LdrpInitializeGraphRecurse"}
@@ -13,12 +13,12 @@
 {"/rva":972224,"/size":232,"/vaddr":6443423168,"@id":"RtlLargeIntegerToUnicode"}
 {"/rva":355728,"/size":520,"/vaddr":6442806672,"@id":"RtlQueryEnvironmentVariable"}
 {"/rva":414256,"/size":68,"/vaddr":6442865200,"@id":"RtlpHpMetadataHeapCreate"}
-{"/rva":1104176,"/size":368,"/vaddr":6443555120,"@id":"RtlpHpSegMgrCommitInitiate"}
-{"/rva":1116612,"/size":0,"/vaddr":6443567556,"@id":"RtlpTpETWCallbackEnqueue"}
+{"/rva":1104256,"/size":368,"/vaddr":6443555200,"@id":"RtlpHpSegMgrCommitInitiate"}
+{"/rva":1116692,"/size":0,"/vaddr":6443567636,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/rva":1466552,"/size":0,"/vaddr":6443917496,"@id":"RtlpTpIoRegistered"}
 {"/rva":157472,"/size":0,"/vaddr":6442608416,"@id":"RtlxAnsiStringToUnicodeSize"}
-{"/rva":1186736,"/size":0,"/vaddr":6443637680,"@id":"SHA256Magic"}
-{"/rva":1120452,"/size":108,"/vaddr":6443571396,"@id":"StringCchCopyNW"}
+{"/rva":1186720,"/size":0,"/vaddr":6443637664,"@id":"SHA256Magic"}
+{"/rva":1120532,"/size":108,"/vaddr":6443571476,"@id":"StringCchCopyNW"}
 {"/rva":661504,"/size":32,"/vaddr":6443112448,"@id":"ZwCreateProcess"}
 {"/rva":663424,"/size":32,"/vaddr":6443114368,"@id":"ZwGetMUIRegistryInfo"}
 {"/rva":655792,"/size":32,"/vaddr":6443106736,"@id":"ZwWorkerFactoryWorkerReady"}

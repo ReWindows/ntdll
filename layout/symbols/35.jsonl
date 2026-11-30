@@ -1,12 +1,12 @@
-{"/rva":1277640,"/size":0,"/vaddr":6443728584,"@id":"??_C@_0BN@DNAIKFFE@Critical?5error?5detected?5?$CFlx?6?$AA@"}
-{"/rva":1240016,"/size":0,"/vaddr":6443690960,"@id":"??_C@_1BI@CPNGMKLH@?$AAv?$AAr?$AAf?$AAc?$AAo?$AAr?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":1236640,"/size":0,"/vaddr":6443687584,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":1109328,"/size":96,"/vaddr":6443560272,"@id":"EtwCreateTraceInstanceId"}
+{"/rva":1277624,"/size":0,"/vaddr":6443728568,"@id":"??_C@_0BN@DNAIKFFE@Critical?5error?5detected?5?$CFlx?6?$AA@"}
+{"/rva":1240000,"/size":0,"/vaddr":6443690944,"@id":"??_C@_1BI@CPNGMKLH@?$AAv?$AAr?$AAf?$AAc?$AAo?$AAr?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":1236624,"/size":0,"/vaddr":6443687568,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
+{"/rva":1109408,"/size":96,"/vaddr":6443560352,"@id":"EtwCreateTraceInstanceId"}
 {"/rva":245496,"/size":748,"/vaddr":6442696440,"@id":"InitializeTEBUserLangList"}
 {"/rva":658000,"/size":0,"/vaddr":6443108944,"@id":"NtYieldExecution"}
 {"/rva":655520,"/size":16,"/vaddr":6443106464,"@id":"NtdllMDIActivateDlgProc_A"}
 {"/rva":883152,"/size":0,"/vaddr":6443334096,"@id":"RtlCommitMemoryStream"}
-{"/rva":1081116,"/size":254,"/vaddr":6443532060,"@id":"RtlDebugQueryTagHeap"}
+{"/rva":1081196,"/size":254,"/vaddr":6443532140,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":364576,"/size":1300,"/vaddr":6442815520,"@id":"RtlDecompressBufferXpressHuff"}
 {"/rva":453472,"/size":496,"/vaddr":6442904416,"@id":"RtlDeleteFunctionTable"}
 {"/rva":486192,"/size":32,"/vaddr":6442937136,"@id":"RtlGetCurrentTransaction"}
@@ -15,7 +15,7 @@
 {"/rva":561328,"/size":0,"/vaddr":6443012272,"@id":"RtlWow64EnableFsRedirection"}
 {"/rva":379676,"/size":244,"/vaddr":6442830620,"@id":"RtlpAffinitizeSegmentInfoForBucket"}
 {"/rva":949624,"/size":320,"/vaddr":6443400568,"@id":"RtlpCompareKnownAces"}
-{"/rva":1063780,"/size":120,"/vaddr":6443514724,"@id":"RtlpGetModifiedProcessCookie"}
+{"/rva":1063860,"/size":120,"/vaddr":6443514804,"@id":"RtlpGetModifiedProcessCookie"}
 {"/rva":82116,"/size":252,"/vaddr":6442533060,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":684272,"/size":37,"/vaddr":6443135216,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/rva":14512,"/size":3696,"/vaddr":6442465456,"@id":"RtlpWalkFrameChain"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":902700,"/size":140,"@id":"AVrfpSnapAlreadyLoadedDlls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":938192,"/size":128,"@id":"LdrResFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255040,"/size":1296,"@id":"LdrpLoadResourceFromAlternativeModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033012,"/size":72,"@id":"NormBuffer__RewindOutputCharacter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033080,"/size":72,"@id":"NormBuffer__RewindOutputCharacter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659552,"/size":32,"@id":"NtAlpcConnectPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567984,"/size":96,"@id":"RtlCapabilityCheckForSingleSessionSku"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449952,"/size":96,"@id":"RtlConvertSharedToExclusive"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":323040,"/size":400,"@id":"RtlNtStatusToDosError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382464,"/size":164,"@id":"RtlpHpSegMgrAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308408,"/size":224,"@id":"RtlpLogCapabilityCheckLatency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051980,"/size":568,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1114592,"/size":244,"@id":"TpSetDefaultPoolMaxThreads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1052060,"/size":568,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114672,"/size":244,"@id":"TpSetDefaultPoolMaxThreads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557824,"/size":96,"@id":"TppTimerpStopCallbackGeneration"}

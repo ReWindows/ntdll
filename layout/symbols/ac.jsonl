@@ -1,9 +1,9 @@
 {"/rva":1182080,"/size":0,"/vaddr":6443633024,"@id":"??_C@_07MJGMMFLJ@API?5set?$AA@"}
-{"/rva":1241200,"/size":0,"/vaddr":6443692144,"@id":"??_C@_0CM@JIGKAILN@AVRF?3?5Found?5duplicate?5for?5?$CI?$CFws?3?5@"}
-{"/rva":1277928,"/size":0,"/vaddr":6443728872,"@id":"??_C@_0CM@NFELFFEH@The?5resource?5is?5owned?5shared?5by?5@"}
+{"/rva":1241184,"/size":0,"/vaddr":6443692128,"@id":"??_C@_0CM@JIGKAILN@AVRF?3?5Found?5duplicate?5for?5?$CI?$CFws?3?5@"}
+{"/rva":1277912,"/size":0,"/vaddr":6443728856,"@id":"??_C@_0CM@NFELFFEH@The?5resource?5is?5owned?5shared?5by?5@"}
 {"/rva":1179904,"/size":0,"/vaddr":6443630848,"@id":"??_C@_0EJ@NDHFJHMH@Querying?5the?5known?5DLL?5directory@"}
-{"/rva":1244752,"/size":0,"/vaddr":6443695696,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CFl@"}
-{"/rva":1233200,"/size":0,"/vaddr":6443684144,"@id":"??_C@_0II@BCPNIILB@LdrResolveDelayLoadedAPI?3Unable?5@"}
+{"/rva":1244736,"/size":0,"/vaddr":6443695680,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CFl@"}
+{"/rva":1233184,"/size":0,"/vaddr":6443684128,"@id":"??_C@_0II@BCPNIILB@LdrResolveDelayLoadedAPI?3Unable?5@"}
 {"/rva":254496,"/size":544,"/vaddr":6442705440,"@id":"LdrRscIsTypeExist"}
 {"/rva":160516,"/size":192,"/vaddr":6442611460,"@id":"LdrpFetchAddressOfSecurityCookie"}
 {"/rva":463860,"/size":52,"/vaddr":6442914804,"@id":"LdrpFreeUnicodeString"}
@@ -17,8 +17,8 @@
 {"/rva":1466436,"/size":0,"/vaddr":6443917380,"@id":"RtlpLockedMemoryZoneCount"}
 {"/procedure_size":32,"/rva":684670,"/size":32,"/vaddr":6443135614,"@id":"RtlpReAllocateHeap$filt$2"}
 {"/rva":1467472,"/size":0,"/vaddr":6443918416,"@id":"RtlpTestHookInit"}
-{"/rva":1091224,"/size":91,"/vaddr":6443542168,"@id":"RtlpValidateLFHBlock"}
-{"/rva":1115024,"/size":176,"/vaddr":6443565968,"@id":"TppDirectUnposted"}
+{"/rva":1091304,"/size":91,"/vaddr":6443542248,"@id":"RtlpValidateLFHBlock"}
+{"/rva":1115104,"/size":176,"/vaddr":6443566048,"@id":"TppDirectUnposted"}
 {"/procedure_size":36,"/rva":349040,"/size":36,"/vaddr":6442799984,"@id":"ValidateStringParameter"}
 {"/rva":424696,"/size":688,"/vaddr":6442875640,"@id":"XpressDoHuffmanPass"}
 {"/rva":663744,"/size":32,"/vaddr":6443114688,"@id":"ZwInitializeRegistry"}

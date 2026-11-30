@@ -1,5 +1,5 @@
-{"/rva":1249696,"/size":0,"/vaddr":6443700640,"@id":"??_C@_0CC@KAFENPMP@RtlpInsertAssemblyStorageMapEntr@"}
-{"/rva":1232088,"/size":0,"/vaddr":6443683032,"@id":"??_C@_1CA@JDAKIDNM@?$AAA?$AAp?$AAp?$AAx?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AA?$AA@"}
+{"/rva":1249680,"/size":0,"/vaddr":6443700624,"@id":"??_C@_0CC@KAFENPMP@RtlpInsertAssemblyStorageMapEntr@"}
+{"/rva":1232072,"/size":0,"/vaddr":6443683016,"@id":"??_C@_1CA@JDAKIDNM@?$AAA?$AAp?$AAp?$AAx?$AAS?$AAt?$AAa?$AAt?$AAe?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AA?$AA@"}
 {"/rva":318708,"/size":644,"/vaddr":6442769652,"@id":"EtwpEventWriteFull"}
 {"/rva":926800,"/size":32,"/vaddr":6443377744,"@id":"LdrFindResourceDirectory_U"}
 {"/rva":881976,"/size":108,"/vaddr":6443332920,"@id":"LdrpCompareRedirectedFunction"}
@@ -8,15 +8,15 @@
 {"/rva":368240,"/size":112,"/vaddr":6442819184,"@id":"RtlCreateTagHeap"}
 {"/rva":1014256,"/size":136,"/vaddr":6443465200,"@id":"RtlFlushNonVolatileMemory"}
 {"/rva":529232,"/size":176,"/vaddr":6442980176,"@id":"RtlRegisterThreadWithCsrss"}
-{"/rva":1043648,"/size":48,"/vaddr":6443494592,"@id":"RtlTraceDatabaseLock"}
+{"/rva":1043728,"/size":48,"/vaddr":6443494672,"@id":"RtlTraceDatabaseLock"}
 {"/rva":241648,"/size":236,"/vaddr":6442692592,"@id":"RtlUpcaseUnicodeString"}
-{"/rva":1104016,"/size":160,"/vaddr":6443554960,"@id":"RtlpHpSegMgrCommitComplete"}
+{"/rva":1104096,"/size":160,"/vaddr":6443555040,"@id":"RtlpHpSegMgrCommitComplete"}
 {"/rva":416624,"/size":192,"/vaddr":6442867568,"@id":"RtlpHpVaMgrRangeCleanup"}
 {"/rva":550720,"/size":192,"/vaddr":6443001664,"@id":"RtlpInitializeStaticCriticalSection"}
 {"/rva":474248,"/size":336,"/vaddr":6442925192,"@id":"TppBarrierAdjust"}
-{"/rva":1117204,"/size":124,"/vaddr":6443568148,"@id":"TppETWPoolCreate"}
+{"/rva":1117284,"/size":124,"/vaddr":6443568228,"@id":"TppETWPoolCreate"}
 {"/rva":916160,"/size":32,"/vaddr":6443367104,"@id":"WinSqmGetInstrumentationProperty"}
 {"/rva":658848,"/size":32,"/vaddr":6443109792,"@id":"ZwCancelTimer"}
 {"/rva":660992,"/size":32,"/vaddr":6443111936,"@id":"ZwCreateEnlistment"}
-{"/rva":1058216,"/size":832,"/vaddr":6443509160,"@id":"_RtlpMuiRegLoadInstalled"}
+{"/rva":1058296,"/size":832,"/vaddr":6443509240,"@id":"_RtlpMuiRegLoadInstalled"}
 {"/rva":636736,"/size":96,"/vaddr":6443087680,"@id":"vswprintf_s"}

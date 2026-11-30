@@ -1,7 +1,7 @@
-{"/rva":1214824,"/size":0,"/vaddr":6443665768,"@id":"??_C@_0BE@EKFOMHKK@BaseThreadInitThunk?$AA@"}
-{"/rva":1215728,"/size":0,"/vaddr":6443666672,"@id":"??_C@_1BG@JBJJDBBO@?$AAD?$AAe?$AAt?$AAa?$AAc?$AAh?$AAa?$AAb?$AAl?$AAe?$AA?$AA@"}
+{"/rva":1214808,"/size":0,"/vaddr":6443665752,"@id":"??_C@_0BE@EKFOMHKK@BaseThreadInitThunk?$AA@"}
+{"/rva":1215712,"/size":0,"/vaddr":6443666656,"@id":"??_C@_1BG@JBJJDBBO@?$AAD?$AAe?$AAt?$AAa?$AAc?$AAh?$AAa?$AAb?$AAl?$AAe?$AA?$AA@"}
 {"/rva":1163904,"/size":0,"/vaddr":6443614848,"@id":"??_C@_1BK@CFDJOJIA@?$AAA?$AAu?$AAt?$AAo?$AAD?$AAo?$AAw?$AAn?$AAl?$AAo?$AAa?$AAd?$AA?$AA@"}
-{"/rva":1239704,"/size":0,"/vaddr":6443690648,"@id":"??_C@_1BK@GAEMIDIL@?$AAA?$AAD?$AAV?$AAA?$AAP?$AAI?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
+{"/rva":1239688,"/size":0,"/vaddr":6443690632,"@id":"??_C@_1BK@GAEMIDIL@?$AAA?$AAD?$AAV?$AAA?$AAP?$AAI?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
 {"/procedure_size":26,"/rva":686146,"/size":26,"/vaddr":6443137090,"@id":"LdrShutdownThread$fin$0"}
 {"/rva":1462816,"/size":0,"/vaddr":6443913760,"@id":"LdrpActualBitmapSize"}
 {"/rva":239688,"/size":136,"/vaddr":6442690632,"@id":"LdrpFindMessageInAlternateModule"}
@@ -12,12 +12,12 @@
 {"/rva":669920,"/size":0,"/vaddr":6443120864,"@id":"NtThawTransactions"}
 {"/rva":1467080,"/size":0,"/vaddr":6443918024,"@id":"RtlCriticalSectionLock"}
 {"/rva":975232,"/size":352,"/vaddr":6443426176,"@id":"RtlQueryRegistryValueWithFallback"}
-{"/rva":652240,"/size":132,"/vaddr":6443103184,"@id":"RtlRaiseStatus"}
-{"/rva":1099684,"/size":436,"/vaddr":6443550628,"@id":"RtlpHpOptIntoSegmentHeap"}
-{"/rva":1067564,"/size":116,"/vaddr":6443518508,"@id":"RtlpHpStackTraceConfig"}
+{"/rva":652624,"/size":132,"/vaddr":6443103568,"@id":"RtlRaiseStatus"}
+{"/rva":1099764,"/size":436,"/vaddr":6443550708,"@id":"RtlpHpOptIntoSegmentHeap"}
+{"/rva":1067644,"/size":116,"/vaddr":6443518588,"@id":"RtlpHpStackTraceConfig"}
 {"/rva":884896,"/size":880,"/vaddr":6443335840,"@id":"RtlpProcessReflectionStartup"}
 {"/rva":1148192,"/size":0,"/vaddr":6443599136,"@id":"RtlpTpWorkTaskCallbacks"}
-{"/rva":1043888,"/size":56,"/vaddr":6443494832,"@id":"RtlpTraceDatabaseFree"}
+{"/rva":1043968,"/size":56,"/vaddr":6443494912,"@id":"RtlpTraceDatabaseFree"}
 {"/rva":659584,"/size":32,"/vaddr":6443110528,"@id":"ZwAlpcConnectPortEx"}
 {"/rva":665056,"/size":32,"/vaddr":6443116000,"@id":"ZwOpenRegistryTransaction"}
 {"/rva":665440,"/size":32,"/vaddr":6443116384,"@id":"ZwPrepareComplete"}

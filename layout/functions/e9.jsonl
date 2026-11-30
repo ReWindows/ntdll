@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":856992,"/size":404,"@id":"LdrpLogFatalUserCallbackException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351560,"/size":324,"@id":"LdrpProcessDetachNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160968,"/size":96,"@id":"LdrpSignalModuleMapped"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1032700,"/size":120,"@id":"NormBuffer__ReplaceLastStartBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1034228,"/size":204,"@id":"Normalization__GetLastChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1032768,"/size":120,"@id":"NormBuffer__ReplaceLastStartBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1034296,"/size":204,"@id":"Normalization__GetLastChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659648,"/size":32,"@id":"NtAlpcCreatePortSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655696,"/size":16,"@id":"NtdllStaticWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453360,"/size":112,"@id":"RtlClearThreadWorkOnBehalfTicket"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":691407,"/size":79,"@id":"RtlSetUserValueHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920320,"/size":128,"@id":"RtlZombifyActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567676,"/size":244,"@id":"RtlpCopyXStateChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068608,"/size":520,"@id":"RtlpHpStackTraceHeapSerialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654120,"/size":12,"@id":"RtlpHpVsDelayFreeContextFlush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068688,"/size":520,"@id":"RtlpHpStackTraceHeapSerialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654504,"/size":12,"@id":"RtlpHpVsDelayFreeContextFlush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":108,"@id":"RtlpHpVsFreeChunkRemove"}

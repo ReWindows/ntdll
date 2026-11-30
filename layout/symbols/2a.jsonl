@@ -1,12 +1,12 @@
-{"/rva":1281352,"/size":0,"/vaddr":6443732296,"@id":"??_C@_0BN@JKLCHGJG@Stack?5trace?5available?5at?5?$CFp?6?$AA@"}
-{"/rva":1283464,"/size":0,"/vaddr":6443734408,"@id":"??_C@_0M@GFKDEDGG@SegmentList?$AA@"}
+{"/rva":1281336,"/size":0,"/vaddr":6443732280,"@id":"??_C@_0BN@JKLCHGJG@Stack?5trace?5available?5at?5?$CFp?6?$AA@"}
+{"/rva":1283448,"/size":0,"/vaddr":6443734392,"@id":"??_C@_0M@GFKDEDGG@SegmentList?$AA@"}
 {"/rva":321904,"/size":16,"/vaddr":6442772848,"@id":"EtwEventUnregister"}
 {"/rva":487040,"/size":176,"/vaddr":6442937984,"@id":"LdrGetDllHandleByMapping"}
 {"/rva":849476,"/size":60,"/vaddr":6443300420,"@id":"LdrpInitializeEnclaves"}
 {"/rva":667008,"/size":0,"/vaddr":6443117952,"@id":"NtRaiseHardError"}
 {"/rva":668544,"/size":0,"/vaddr":6443119488,"@id":"NtSetInformationJobObject"}
 {"/rva":670304,"/size":0,"/vaddr":6443121248,"@id":"NtUpdateWnfStateData"}
-{"/rva":1123084,"/size":348,"/vaddr":6443574028,"@id":"PsspCaptureIptTrace"}
+{"/rva":1123164,"/size":348,"/vaddr":6443574108,"@id":"PsspCaptureIptTrace"}
 {"/rva":441512,"/size":188,"/vaddr":6442892456,"@id":"RebalanceNode"}
 {"/rva":957664,"/size":368,"/vaddr":6443408608,"@id":"RtlAddCompoundAce"}
 {"/rva":415940,"/size":576,"/vaddr":6442866884,"@id":"RtlCSparseBitmapFindBitSetCapped"}
@@ -14,7 +14,7 @@
 {"/rva":221200,"/size":472,"/vaddr":6442672144,"@id":"RtlFlsAlloc"}
 {"/rva":883152,"/size":0,"/vaddr":6443334096,"@id":"RtlReadOutOfProcessMemoryStream"}
 {"/rva":82880,"/size":484,"/vaddr":6442533824,"@id":"RtlpEnterCriticalSectionContended"}
-{"/rva":1064240,"/size":164,"/vaddr":6443515184,"@id":"RtlpHeapLogRangeRelease"}
+{"/rva":1064320,"/size":164,"/vaddr":6443515264,"@id":"RtlpHeapLogRangeRelease"}
 {"/rva":1148208,"/size":0,"/vaddr":6443599152,"@id":"RtlpLegacyApplicationCapabilityNames"}
 {"/procedure_size":27,"/rva":693815,"/size":27,"/vaddr":6443144759,"@id":"RtlpTpIoDllUnloaded$fin$0"}
 {"/procedure_size":28,"/rva":692634,"/size":28,"/vaddr":6443143578,"@id":"TppPoolAddWorker$fin$0"}

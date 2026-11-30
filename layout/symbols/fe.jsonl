@@ -1,11 +1,11 @@
-{"/rva":1232656,"/size":0,"/vaddr":6443683600,"@id":"??_C@_0BM@EOLMEMCK@LdrGetKnownDllSectionHandle?$AA@"}
-{"/rva":1235392,"/size":0,"/vaddr":6443686336,"@id":"??_C@_0BO@OEAOJJID@LdrpGetProcApphelpCheckModule?$AA@"}
-{"/rva":1256944,"/size":0,"/vaddr":6443707888,"@id":"??_C@_0CG@IEIDBOHE@Invalid?5heap?5signature?5for?5heap?5@"}
-{"/rva":1278960,"/size":0,"/vaddr":6443729904,"@id":"??_C@_0DD@LAOICNHE@?6?6?5?$CK?$CK?$CK?5A?5stack?5buffer?5overrun?5oc@"}
-{"/rva":1244256,"/size":0,"/vaddr":6443695200,"@id":"??_C@_0DE@MPACHFEL@SXS?3?5?$CFs?$CI?$CJ?5passed?5the?5empty?5activ@"}
+{"/rva":1232640,"/size":0,"/vaddr":6443683584,"@id":"??_C@_0BM@EOLMEMCK@LdrGetKnownDllSectionHandle?$AA@"}
+{"/rva":1235376,"/size":0,"/vaddr":6443686320,"@id":"??_C@_0BO@OEAOJJID@LdrpGetProcApphelpCheckModule?$AA@"}
+{"/rva":1256928,"/size":0,"/vaddr":6443707872,"@id":"??_C@_0CG@IEIDBOHE@Invalid?5heap?5signature?5for?5heap?5@"}
+{"/rva":1278944,"/size":0,"/vaddr":6443729888,"@id":"??_C@_0DD@LAOICNHE@?6?6?5?$CK?$CK?$CK?5A?5stack?5buffer?5overrun?5oc@"}
+{"/rva":1244240,"/size":0,"/vaddr":6443695184,"@id":"??_C@_0DE@MPACHFEL@SXS?3?5?$CFs?$CI?$CJ?5passed?5the?5empty?5activ@"}
 {"/rva":1180152,"/size":0,"/vaddr":6443631096,"@id":"??_C@_0DJ@HCAICHGM@Allocating?5a?5data?5table?5entry?5fo@"}
-{"/rva":1249408,"/size":0,"/vaddr":6443700352,"@id":"??_C@_0DN@KGPGHOIJ@SXS?3?5Assembly?5storage?5root?5locat@"}
-{"/rva":1280008,"/size":0,"/vaddr":6443730952,"@id":"??_C@_1CA@EOGMNDBN@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?$AA@"}
+{"/rva":1249392,"/size":0,"/vaddr":6443700336,"@id":"??_C@_0DN@KGPGHOIJ@SXS?3?5Assembly?5storage?5root?5locat@"}
+{"/rva":1279992,"/size":0,"/vaddr":6443730936,"@id":"??_C@_1CA@EOGMNDBN@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?$AA@"}
 {"/rva":1459664,"/size":0,"/vaddr":6443910608,"@id":"AVrfpVerifierProvidersList"}
 {"/rva":560704,"/size":128,"/vaddr":6443011648,"@id":"EtwCheckCoverage"}
 {"/rva":852848,"/size":176,"/vaddr":6443303792,"@id":"LdrUnregisterDllNotification"}
@@ -22,7 +22,7 @@
 {"/rva":1027696,"/size":304,"/vaddr":6443478640,"@id":"RtlInitializeContext"}
 {"/rva":576176,"/size":560,"/vaddr":6443027120,"@id":"RtlIpv6AddressToStringA"}
 {"/rva":935864,"/size":128,"/vaddr":6443386808,"@id":"RtlpDeleteEmptyImageFileOptionsKey"}
-{"/rva":1090188,"/size":216,"/vaddr":6443541132,"@id":"RtlpInitializeLowFragHeapManager"}
+{"/rva":1090268,"/size":216,"/vaddr":6443541212,"@id":"RtlpInitializeLowFragHeapManager"}
 {"/rva":893264,"/size":272,"/vaddr":6443344208,"@id":"RtlpQueryProcessEnumHeapsRoutine"}
 {"/rva":577748,"/size":496,"/vaddr":6443028692,"@id":"RtlpSysVolCheckOwnerAndSecurity"}
 {"/rva":659328,"/size":32,"/vaddr":6443110272,"@id":"ZwAllocateLocallyUniqueId"}

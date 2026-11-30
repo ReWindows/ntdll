@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":664928,"/size":32,"@id":"NtOpenObjectAuditAlarm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655712,"/size":16,"@id":"NtdllImeWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127056,"/size":51,"@id":"PsspDumpObject_Process"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127136,"/size":51,"@id":"PsspDumpObject_Process"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564112,"/size":216,"@id":"PsspWalkInfoClass_PSS_WALK_AUXILIARY_PAGES"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007984,"/size":59,"@id":"RtlDeleteUmsCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465488,"/size":112,"@id":"RtlGetThreadErrorMode"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":210180,"/size":716,"@id":"RtlpGetActivationContextDataStorageMapAndRosterHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122500,"/size":152,"@id":"RtlpHpSegPageRangeSplit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498016,"/size":96,"@id":"RtlpUnregisterLockedMemoryBlockLookaside"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1115536,"/size":64,"@id":"TpCallbackSendPendingAlpcMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115616,"/size":64,"@id":"TpCallbackSendPendingAlpcMessage"}
