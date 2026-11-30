@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":569376,"/size":64,"@id":"EtwRegisterSecurityProvider"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539540,"/size":104,"@id":"LdrpCorProcessImports"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569392,"/size":64,"@id":"EtwRegisterSecurityProvider"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539556,"/size":104,"@id":"LdrpCorProcessImports"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400412,"/size":216,"@id":"LdrpGetNtPathFromDosPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674234,"/size":29,"@id":"LdrpHandleTlsData$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477048,"/size":84,"@id":"LdrpInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643152,"/size":32,"@id":"NtCommitEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477064,"/size":84,"@id":"LdrpInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643168,"/size":32,"@id":"NtCommitEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990736,"/size":100,"@id":"RtlHpQuerySegmentHeapRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1053616,"/size":176,"@id":"RtlQueryAllFeatureConfigurations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1043296,"/size":48,"@id":"RtlSetProcessPlaceholderCompatibilityMode"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1041716,"/size":469,"@id":"RtlpHeapTrkTrackStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16004,"/size":108,"@id":"RtlpHpVaMgrRangeFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1069740,"/size":104,"@id":"RtlpMuiRegResizeLanguageList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478072,"/size":96,"@id":"RtlpOpenBaseImageFileOptionsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458072,"/size":192,"@id":"RtlxRemoveInvertedFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594080,"/size":48,"@id":"wcsnlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478088,"/size":96,"@id":"RtlpOpenBaseImageFileOptionsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458088,"/size":192,"@id":"RtlxRemoveInvertedFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594096,"/size":48,"@id":"wcsnlen"}

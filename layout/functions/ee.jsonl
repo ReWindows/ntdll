@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":850768,"/size":260,"@id":"LdrpLogVsmEnclaveLdrCreateEnclaveTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650352,"/size":32,"@id":"NtResetEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641264,"/size":32,"@id":"NtSetInformationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650368,"/size":32,"@id":"NtResetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641280,"/size":32,"@id":"NtSetInformationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211200,"/size":64,"@id":"RtlCreateUnicodeStringFromAsciiz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277904,"/size":336,"@id":"RtlDeleteTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244800,"/size":44,"@id":"RtlDosPathNameToNtPathName_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844976,"/size":40,"@id":"RtlGetUnloadEventTraceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390160,"/size":168,"@id":"RtlQueryFeatureConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470744,"/size":372,"@id":"RtlpCreateHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470760,"/size":372,"@id":"RtlpCreateHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888048,"/size":120,"@id":"RtlpSetProcessDebugInformationRemote"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516256,"/size":104,"@id":"TpReleaseJobNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595168,"/size":124,"@id":"wcstombs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516272,"/size":104,"@id":"TpReleaseJobNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595184,"/size":124,"@id":"wcstombs"}

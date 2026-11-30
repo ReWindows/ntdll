@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":640448,"/size":32,"@id":"NtDuplicateToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":637616,"/size":16,"@id":"NtdllButtonWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640464,"/size":32,"@id":"NtDuplicateToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637632,"/size":16,"@id":"NtdllButtonWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93312,"/size":128,"@id":"RtlAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990485,"/size":30,"@id":"RtlCompactHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":559968,"/size":800,"@id":"RtlFindSetBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":530848,"/size":60,"@id":"RtlGetNextEntryHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":559984,"/size":800,"@id":"RtlFindSetBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530864,"/size":60,"@id":"RtlGetNextEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340428,"/size":48,"@id":"RtlGuardIsExportSuppressedAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1059803,"/size":10,"@id":"RtlWow64PopAllCrossProcessWorkFromWorkList$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1156012,"/size":84,"@id":"RtlpFcQueryAllFeatureConfigurationsFromBuffers"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1078720,"/size":52,"@id":"RtlpNtSetValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269648,"/size":160,"@id":"TpReleaseTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":907744,"/size":228,"@id":"WerpWaitForCrashReporting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589248,"/size":192,"@id":"strcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589264,"/size":192,"@id":"strcmp"}

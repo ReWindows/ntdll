@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":80,"@id":"LdrpInsertModuleToIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519072,"/size":80,"@id":"LdrpInsertModuleToIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844944,"/size":9,"@id":"LdrpQueryInformationCurrentProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643664,"/size":32,"@id":"NtCreateDirectoryObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651600,"/size":32,"@id":"NtSetInformationWorkerFactory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657248,"/size":48,"@id":"RtlCompareMemoryUlong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563312,"/size":128,"@id":"RtlEmptyAtomTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643680,"/size":32,"@id":"NtCreateDirectoryObjectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651616,"/size":32,"@id":"NtSetInformationWorkerFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657264,"/size":48,"@id":"RtlCompareMemoryUlong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":563328,"/size":128,"@id":"RtlEmptyAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390896,"/size":160,"@id":"RtlEqualString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":965712,"/size":64,"@id":"RtlFindLongestRunClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244000,"/size":144,"@id":"RtlGetFullPathName_UEx"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1039308,"/size":110,"@id":"RtlpHeapTrkGenerateHashRandoms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418848,"/size":368,"@id":"SwapSplayLinks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251760,"/size":312,"@id":"TpSimpleTryPost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491456,"/size":244,"@id":"TppDirectExecuteCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491472,"/size":244,"@id":"TppDirectExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262392,"/size":308,"@id":"TppSetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574048,"/size":32,"@id":"_memicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610932,"/size":92,"@id":"mbtowc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574064,"/size":32,"@id":"_memicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610948,"/size":92,"@id":"mbtowc"}

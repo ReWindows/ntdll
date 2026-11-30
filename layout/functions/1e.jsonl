@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":932336,"/size":128,"@id":"LdrResFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158440,"/size":1288,"@id":"LdrpLoadResourceFromAlternativeModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1045644,"/size":72,"@id":"NormBuffer__RewindOutputCharacter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642192,"/size":32,"@id":"NtAlpcConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554688,"/size":96,"@id":"RtlCapabilityCheckForSingleSessionSku"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512480,"/size":80,"@id":"RtlConvertSharedToExclusive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642208,"/size":32,"@id":"NtAlpcConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554704,"/size":96,"@id":"RtlCapabilityCheckForSingleSessionSku"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512496,"/size":80,"@id":"RtlConvertSharedToExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239584,"/size":856,"@id":"RtlFindActivationContextSectionString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444912,"/size":16,"@id":"RtlInterlockedPushEntrySList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305344,"/size":368,"@id":"RtlNtStatusToDosError"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1067712,"/size":536,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446344,"/size":104,"@id":"RtlpSaveX87State"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1119552,"/size":336,"@id":"TpSetDefaultPoolMaxThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541392,"/size":96,"@id":"TppTimerpStopCallbackGeneration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633188,"/size":332,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541408,"/size":96,"@id":"TppTimerpStopCallbackGeneration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633204,"/size":332,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

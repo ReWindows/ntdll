@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":205880,"/size":52,"@id":"LdrpCondenseGraph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675472,"/size":29,"@id":"LdrpQuerySxSMUIFile$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1044660,"/size":168,"@id":"NormBuffer__IsBlocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642160,"/size":32,"@id":"NtAlpcCancelMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644048,"/size":32,"@id":"NtCreateMutant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646192,"/size":32,"@id":"NtGetMUIRegistryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640896,"/size":32,"@id":"NtProtectVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641232,"/size":32,"@id":"NtWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642176,"/size":32,"@id":"NtAlpcCancelMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644064,"/size":32,"@id":"NtCreateMutant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646208,"/size":32,"@id":"NtGetMUIRegistryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640912,"/size":32,"@id":"NtProtectVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641248,"/size":32,"@id":"NtWaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386516,"/size":88,"@id":"PromoteNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528608,"/size":16,"@id":"RtlAddVectoredExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528624,"/size":16,"@id":"RtlAddVectoredExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186784,"/size":348,"@id":"RtlCultureNameToLCID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1022583,"/size":39,"@id":"RtlDebugSetUserValueHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414176,"/size":360,"@id":"RtlSleepConditionVariableCS"}
@@ -26,4 +26,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288976,"/size":48,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408160,"/size":368,"@id":"TpCallbackIndependent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1123588,"/size":132,"@id":"TppETWTimerSetNtTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663152,"/size":3024,"@id":"pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663168,"/size":3024,"@id":"pow"}
