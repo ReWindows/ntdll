@@ -1,10 +1,10 @@
-{"/rva":1246296,"/size":0,"/vaddr":6443697240,"@id":"??_C@_1CE@OGDJKNMF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAs?$AAc?$AAa?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":1170384,"/size":0,"/vaddr":6443621328,"@id":"??_C@_1IA@GPBHBJN@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":671328,"/size":96,"/vaddr":6443122272,"@id":"KiRaiseUserExceptionDispatcher"}
+{"/rva":1242200,"/size":0,"/vaddr":6443693144,"@id":"??_C@_1CE@OGDJKNMF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAs?$AAc?$AAa?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":1166288,"/size":0,"/vaddr":6443617232,"@id":"??_C@_1IA@GPBHBJN@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":669776,"/size":96,"/vaddr":6443120720,"@id":"KiRaiseUserExceptionDispatcher"}
 {"/rva":491600,"/size":128,"/vaddr":6442942544,"@id":"LdrLogNewDataDllLoad"}
-{"/rva":1545168,"/size":0,"/vaddr":6443996112,"@id":"LdrpMrdataUnprotected"}
-{"/rva":663216,"/size":0,"/vaddr":6443114160,"@id":"NtGetNlsSectionPtr"}
-{"/procedure_size":562,"/rva":1128576,"/size":562,"/vaddr":6443579520,"@id":"PsspHandleDumper"}
+{"/rva":1541072,"/size":0,"/vaddr":6443992016,"@id":"LdrpMrdataUnprotected"}
+{"/rva":661664,"/size":0,"/vaddr":6443112608,"@id":"NtGetNlsSectionPtr"}
+{"/procedure_size":562,"/rva":1127040,"/size":562,"/vaddr":6443577984,"@id":"PsspHandleDumper"}
 {"/rva":568128,"/size":80,"/vaddr":6443019072,"@id":"RtlAddAccessDeniedObjectAce"}
 {"/rva":209492,"/size":288,"/vaddr":6442660436,"@id":"RtlGetAssemblyStorageRoot"}
 {"/rva":13344,"/size":160,"/vaddr":6442464288,"@id":"RtlGetExtendedContextLength2"}
@@ -15,6 +15,6 @@
 {"/rva":130656,"/size":436,"/vaddr":6442581600,"@id":"RtlpHpVsChunkDecommit"}
 {"/rva":369632,"/size":140,"/vaddr":6442820576,"@id":"TpCheckTerminateWorker"}
 {"/rva":191668,"/size":168,"/vaddr":6442642612,"@id":"TppCleanupGroupMemberCallbackProlog"}
-{"/rva":1117384,"/size":36,"/vaddr":6443568328,"@id":"TppReportExceptionFilter"}
-{"/rva":1179168,"/size":0,"/vaddr":6443630112,"@id":"__real@3ba3198a2e037073"}
+{"/rva":1115848,"/size":36,"/vaddr":6443566792,"@id":"TppReportExceptionFilter"}
+{"/rva":1175072,"/size":0,"/vaddr":6443626016,"@id":"__real@3ba3198a2e037073"}
 {"/rva":588064,"/size":36,"/vaddr":6443039008,"@id":"__security_check_cookie"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270740,"/size":156,"@id":"LdrpDecrementNodeLoadCountLockHeld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268436,"/size":140,"@id":"LdrpResolveDelayLoadDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161784,"/size":356,"@id":"LdrpSendPostSnapNotifications"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661520,"/size":32,"@id":"NtCreateTimer2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656416,"/size":32,"@id":"NtFreeVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663408,"/size":32,"@id":"NtInitializeNlsFiles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666544,"/size":32,"@id":"NtQueryTimerResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659968,"/size":32,"@id":"NtCreateTimer2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654864,"/size":32,"@id":"NtFreeVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661856,"/size":32,"@id":"NtInitializeNlsFiles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664992,"/size":32,"@id":"NtQueryTimerResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210496,"/size":80,"@id":"RtlActivateActivationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965744,"/size":16,"@id":"RtlExtendMemoryBlockLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964208,"/size":16,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480992,"/size":20,"@id":"RtlSubAuthoritySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176292,"/size":292,"@id":"RtlpGetTargetRvaFlag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536832,"/size":32,"@id":"RtlpInvalidatePathCache"}
