@@ -1,5 +1,5 @@
 {"@id":"EtwpGetMaxLogger","symbol_ids":["EtwpGetMaxLogger"]}
-{"@id":"Feature_Servicing_2206c_38427507__private_IsEnabledPreCheck","symbol_ids":["Feature_Servicing_2206c_38427507__private_IsEnabledPreCheck","SwitchedRtlGetVersion_Win8","WinSqmCommonDatapointDelete","WinSqmCommonDatapointSetDWORD","WinSqmCommonDatapointSetDWORD64","WinSqmCommonDatapointSetStreamEx","WinSqmCommonDatapointSetString","WinSqmIsSessionDisabled","WinSqmSetEscalationInfo"]}
+{"@id":"Feature_Servicing_2206c_38427507__private_IsEnabledPreCheck","symbol_ids":["Feature_Servicing_2206c_38427507__private_IsEnabledPreCheck","Feature_Servicing_2206c_38427507__private_areDependenciesEnabled","Feature_Servicing_Type1_Telemetry__private_areDependenciesEnabled","SwitchedRtlGetVersion_Win8","WinSqmCommonDatapointDelete","WinSqmCommonDatapointSetDWORD","WinSqmCommonDatapointSetDWORD64","WinSqmCommonDatapointSetStreamEx","WinSqmCommonDatapointSetString","WinSqmIsSessionDisabled","WinSqmSetEscalationInfo"]}
 {"@id":"FirstEntrySList","symbol_ids":["FirstEntrySList","RtlFirstEntrySList"]}
 {"@id":"LdrpFindLoadedDllByNameLockHeld","symbol_ids":["LdrpFindLoadedDllByNameLockHeld"]}
 {"@id":"NtTerminateEnclave","symbol_ids":["NtTerminateEnclave","ZwTerminateEnclave"]}
