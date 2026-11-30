@@ -1,14 +1,14 @@
 {"/rva":1164720,"/size":0,"/vaddr":6443615664,"@id":"??_C@_1CO@GMOLDGFF@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr?$AAe?$AAl@"}
 {"/procedure_size":43,"/rva":671903,"/size":43,"/vaddr":6443122847,"@id":"LdrShutdownThread$fin$2"}
-{"/rva":875984,"/size":128,"/vaddr":6443326928,"@id":"LdrpLocateMrdata"}
+{"/rva":875952,"/size":128,"/vaddr":6443326896,"@id":"LdrpLocateMrdata"}
 {"/rva":1287216,"/size":0,"/vaddr":6443738160,"@id":"LoadMUIDllGuid"}
 {"/rva":654128,"/size":0,"/vaddr":6443105072,"@id":"NtReplaceKey"}
 {"/procedure_size":39,"/rva":679464,"/size":39,"/vaddr":6443130408,"@id":"RtlCreateTagHeap$fin$0"}
 {"/rva":200304,"/size":628,"/vaddr":6442651248,"@id":"RtlCreateTimer"}
-{"/rva":1072788,"/size":311,"/vaddr":6443523732,"@id":"RtlDebugSizeHeap"}
+{"/rva":1072740,"/size":311,"/vaddr":6443523684,"@id":"RtlDebugSizeHeap"}
 {"/rva":375024,"/size":64,"/vaddr":6442825968,"@id":"RtlIsValidIndexHandle"}
 {"/rva":1468748,"/size":0,"/vaddr":6443919692,"@id":"RtlpCaptureActivationContextActivationStacks"}
-{"/rva":1092112,"/size":116,"/vaddr":6443543056,"@id":"RtlpHpLfhOwnerListLockUnlock"}
+{"/rva":1092064,"/size":116,"/vaddr":6443543008,"@id":"RtlpHpLfhOwnerListLockUnlock"}
 {"/rva":6600,"/size":628,"/vaddr":6442457544,"@id":"RtlpHpLfhSubsegmentWalk"}
 {"/rva":274708,"/size":44,"/vaddr":6442725652,"@id":"RtlpIsSubSegmentReuseable"}
 {"/rva":295944,"/size":160,"/vaddr":6442746888,"@id":"RtlpMoveHeapBetweenLists"}

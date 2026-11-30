@@ -2,7 +2,7 @@
 {"/rva":1256844,"/size":0,"/vaddr":6443707788,"@id":"??_C@_15EODNFOFM@?$AA?$AA?$AA?$AA@"}
 {"/rva":1240752,"/size":0,"/vaddr":6443691696,"@id":"??_C@_1CM@EGJJOBMC@?$AAW?$AAo?$AAw?$AA6?$AA4?$AA?5?$AAE?$AAm?$AAu?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":1163688,"/size":0,"/vaddr":6443614632,"@id":"??_C@_1CO@MMDGMHGB@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAy@"}
-{"/rva":910256,"/size":176,"/vaddr":6443361200,"@id":"?RtlpFlsClonePrepare@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z"}
+{"/rva":910224,"/size":176,"/vaddr":6443361168,"@id":"?RtlpFlsClonePrepare@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z"}
 {"/rva":1459088,"/size":0,"/vaddr":6443910032,"@id":"LdrpAppPackagesPath"}
 {"/rva":1465056,"/size":0,"/vaddr":6443916000,"@id":"LdrpEnclaveListLock"}
 {"/procedure_size":27,"/rva":676312,"/size":27,"/vaddr":6443127256,"@id":"LdrpGetLoadAsEntry$fin$0"}
@@ -12,7 +12,7 @@
 {"/rva":646576,"/size":0,"/vaddr":6443097520,"@id":"NtAlpcDisconnectPort"}
 {"/rva":651824,"/size":0,"/vaddr":6443102768,"@id":"NtOpenSemaphore"}
 {"/rva":653328,"/size":0,"/vaddr":6443104272,"@id":"NtQuerySecurityObject"}
-{"/rva":839008,"/size":40,"/vaddr":6443289952,"@id":"RtlDosLongPathNameToRelativeNtPathName_U_WithStatus"}
+{"/rva":838976,"/size":40,"/vaddr":6443289920,"@id":"RtlDosLongPathNameToRelativeNtPathName_U_WithStatus"}
 {"/rva":80720,"/size":1648,"/vaddr":6442531664,"@id":"RtlGetThreadPreferredUILanguages"}
 {"/rva":39320,"/size":260,"/vaddr":6442490264,"@id":"RtlpGetPolicyValueForSystemCapability"}
 {"/rva":1148824,"/size":0,"/vaddr":6443599768,"@id":"RtlpWin32NtUncRootSlash"}

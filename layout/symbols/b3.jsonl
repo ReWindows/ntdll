@@ -6,9 +6,9 @@
 {"/rva":1548960,"/size":0,"/vaddr":6443999904,"@id":"AvrfpAPILookupCallbackRoutine"}
 {"/rva":350348,"/size":68,"/vaddr":6442801292,"@id":"CfgAddressToBitState"}
 {"/rva":338096,"/size":108,"/vaddr":6442789040,"@id":"EvtIntReportEventAndSourceAsync"}
-{"/rva":842404,"/size":128,"/vaddr":6443293348,"@id":"LdrpDeleteEnclave"}
+{"/rva":842372,"/size":128,"/vaddr":6443293316,"@id":"LdrpDeleteEnclave"}
 {"/rva":112248,"/size":268,"/vaddr":6442563192,"@id":"LdrpDereferenceModule"}
-{"/rva":852324,"/size":352,"/vaddr":6443303268,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
+{"/rva":852292,"/size":352,"/vaddr":6443303236,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
 {"/rva":1467088,"/size":0,"/vaddr":6443918032,"@id":"LdrpPathLock"}
 {"/rva":645152,"/size":0,"/vaddr":6443096096,"@id":"NtCreateFile"}
 {"/rva":656432,"/size":0,"/vaddr":6443107376,"@id":"NtSuspendThread"}

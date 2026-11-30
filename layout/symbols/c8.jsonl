@@ -2,7 +2,7 @@
 {"/rva":1250512,"/size":0,"/vaddr":6443701456,"@id":"??_C@_0DN@KGPGHOIJ@SXS?3?5Assembly?5storage?5root?5loca@"}
 {"/rva":1172328,"/size":0,"/vaddr":6443623272,"@id":"??_C@_1BG@HCJAPODC@?$AA?2?$AAS?$AAm?$AAA?$AAp?$AAi?$AAP?$AAo?$AAr?$AAt@"}
 {"/rva":1164144,"/size":0,"/vaddr":6443615088,"@id":"??_C@_1DA@IFMDNCPF@?$AAP?$AAo?$AAr?$AAt?$AAa?$AAb?$AAl?$AAe?$AAO?$AAp?$AAe?$AAr?$AAa?$AAt?$AAi@"}
-{"/rva":840448,"/size":48,"/vaddr":6443291392,"@id":"DbgUiWaitStateChange"}
+{"/rva":840416,"/size":48,"/vaddr":6443291360,"@id":"DbgUiWaitStateChange"}
 {"/rva":564528,"/size":816,"/vaddr":6443015472,"@id":"LdrVerifyImageMatchesChecksumEx"}
 {"/rva":1462280,"/size":0,"/vaddr":6443913224,"@id":"LdrpAllocationGranularity"}
 {"/rva":1463320,"/size":0,"/vaddr":6443914264,"@id":"LdrpProcessInitialized"}
@@ -12,7 +12,7 @@
 {"/rva":83568,"/size":464,"/vaddr":6442534512,"@id":"RtlConvertSidToUnicodeString"}
 {"/rva":492592,"/size":224,"/vaddr":6442943536,"@id":"RtlIpv4AddressToStringExW"}
 {"/rva":397344,"/size":32,"/vaddr":6442848288,"@id":"RtlLengthSid"}
-{"/rva":1112880,"/size":16,"/vaddr":6443563824,"@id":"RtlSetTimer"}
+{"/rva":1112832,"/size":16,"/vaddr":6443563776,"@id":"RtlSetTimer"}
 {"/rva":190856,"/size":120,"/vaddr":6442641800,"@id":"RtlpTpWaitCheckReset"}
 {"/rva":651408,"/size":32,"/vaddr":6443102352,"@id":"ZwOpenIoCompletion"}
 {"/rva":602108,"/size":36,"/vaddr":6443053052,"@id":"__GSHandlerCheck"}

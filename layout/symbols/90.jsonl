@@ -6,7 +6,7 @@
 {"/rva":342360,"/size":60,"/vaddr":6442793304,"@id":"EtwpFreeRegistration"}
 {"/procedure_size":29,"/rva":671978,"/size":29,"/vaddr":6443122922,"@id":"LdrpInitializeThread$fin$1"}
 {"/rva":346720,"/size":316,"/vaddr":6442797664,"@id":"LdrpIsReparsePoint"}
-{"/rva":843680,"/size":168,"/vaddr":6443294624,"@id":"LdrpIssueEnclaveCall"}
+{"/rva":843648,"/size":168,"/vaddr":6443294592,"@id":"LdrpIssueEnclaveCall"}
 {"/rva":461224,"/size":240,"/vaddr":6442912168,"@id":"LdrpMapDllRetry"}
 {"/rva":61108,"/size":184,"/vaddr":6442512052,"@id":"LdrpMultiSZCchLength"}
 {"/rva":651440,"/size":0,"/vaddr":6443102384,"@id":"NtOpenJobObject"}
@@ -16,7 +16,7 @@
 {"/rva":392384,"/size":320,"/vaddr":6442843328,"@id":"RtlAcquireResourceExclusive"}
 {"/rva":657488,"/size":0,"/vaddr":6443108432,"@id":"RtlInterlockedPopEntrySList"}
 {"/rva":283016,"/size":1668,"/vaddr":6442733960,"@id":"RtlpDeCommitFreeBlock"}
-{"/rva":1065940,"/size":76,"/vaddr":6443516884,"@id":"RtlpDestroyExecutionRequiredRequest"}
+{"/rva":1065892,"/size":76,"/vaddr":6443516836,"@id":"RtlpDestroyExecutionRequiredRequest"}
 {"/rva":488724,"/size":428,"/vaddr":6442939668,"@id":"RtlpDetermineDosPathNameType4"}
 {"/rva":24288,"/size":48,"/vaddr":6442475232,"@id":"RtlpInitializeLangRegistryInfo"}
 {"/rva":200060,"/size":128,"/vaddr":6442651004,"@id":"RtlpTpRevertCapture"}

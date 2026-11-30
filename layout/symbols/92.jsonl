@@ -4,7 +4,7 @@
 {"/rva":1281400,"/size":0,"/vaddr":6443732344,"@id":"??_C@_1DO@NJNPPJHL@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":1287024,"/size":0,"/vaddr":6443737968,"@id":"??_C@_1KA@LCEEGHG@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":555772,"/size":156,"/vaddr":6443006716,"@id":"EtwpAddReloggedHeaderExtensionEvents"}
-{"/rva":869808,"/size":168,"/vaddr":6443320752,"@id":"LdrpInitializeProcessWrapperFilter"}
+{"/rva":869776,"/size":168,"/vaddr":6443320720,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/rva":461812,"/size":140,"/vaddr":6442912756,"@id":"LdrpQueueWork"}
 {"/rva":655344,"/size":0,"/vaddr":6443106288,"@id":"NtSetInformationSymbolicLink"}
 {"/rva":1455376,"/size":0,"/vaddr":6443906320,"@id":"PrivateLoggerNotificationEntry"}
@@ -12,11 +12,11 @@
 {"/rva":482336,"/size":56,"/vaddr":6442933280,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/rva":525408,"/size":0,"/vaddr":6442976352,"@id":"RtlInitMemoryStream"}
 {"/rva":492896,"/size":256,"/vaddr":6442943840,"@id":"RtlNumberOfSetBits"}
-{"/rva":993584,"/size":1179,"/vaddr":6443444528,"@id":"RtlZeroHeap"}
+{"/rva":993536,"/size":1179,"/vaddr":6443444480,"@id":"RtlZeroHeap"}
 {"/rva":99128,"/size":388,"/vaddr":6442550072,"@id":"RtlpAllocateUserBlock"}
 {"/rva":541920,"/size":48,"/vaddr":6442992864,"@id":"RtlpCapChkTelemetryRunOnce"}
 {"/rva":306220,"/size":156,"/vaddr":6442757164,"@id":"RtlpDestroyHeapSegment"}
-{"/procedure_size":237,"/rva":1016900,"/size":237,"/vaddr":6443467844,"@id":"RtlpHeapTrkReportResult"}
+{"/procedure_size":237,"/rva":1016852,"/size":237,"/vaddr":6443467796,"@id":"RtlpHeapTrkReportResult"}
 {"/rva":1457048,"/size":0,"/vaddr":6443907992,"@id":"RtlpLeakHeap"}
 {"/rva":475260,"/size":148,"/vaddr":6442926204,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
 {"/rva":1457004,"/size":0,"/vaddr":6443907948,"@id":"RtlpWaitOnAddressSpinCycleCount"}

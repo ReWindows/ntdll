@@ -6,10 +6,10 @@
 {"/rva":646096,"/size":0,"/vaddr":6443097040,"@id":"NtAllocateUuids"}
 {"/rva":656880,"/size":0,"/vaddr":6443107824,"@id":"NtUnlockFile"}
 {"/rva":86176,"/size":128,"/vaddr":6442537120,"@id":"RtlCopyUnicodeString"}
-{"/rva":919936,"/size":144,"/vaddr":6443370880,"@id":"RtlCreateUserFiberShadowStack"}
+{"/rva":919904,"/size":144,"/vaddr":6443370848,"@id":"RtlCreateUserFiberShadowStack"}
 {"/procedure_size":210,"/rva":543928,"/size":210,"/vaddr":6442994872,"@id":"RtlpBase64Encode"}
-{"/rva":1026204,"/size":460,"/vaddr":6443477148,"@id":"RtlpLogExceptionHandler"}
-{"/rva":1004900,"/size":137,"/vaddr":6443455844,"@id":"RtlpUpcaseUnicodeStringPrivate"}
+{"/rva":1026156,"/size":460,"/vaddr":6443477100,"@id":"RtlpLogExceptionHandler"}
+{"/rva":1004852,"/size":137,"/vaddr":6443455796,"@id":"RtlpUpcaseUnicodeStringPrivate"}
 {"/rva":405460,"/size":1260,"/vaddr":6442856404,"@id":"TpAllocPoolInternal"}
 {"/rva":1182720,"/size":0,"/vaddr":6443633664,"@id":"__imp_ZwQueryValueKey"}
 {"/rva":1178384,"/size":0,"/vaddr":6443629328,"@id":"__real@3f89999999865ede"}

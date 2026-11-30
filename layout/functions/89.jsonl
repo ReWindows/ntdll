@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":892792,"/size":56,"@id":"AVrfpIsVerifierProviderDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":892760,"/size":56,"@id":"AVrfpIsVerifierProviderDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17772,"/size":200,"@id":"EtwpGetPrivateLoggerContextByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23824,"/size":192,"@id":"EtwpSendSessionNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402816,"/size":276,"@id":"LdrQueryModuleInfoFromLdrEntry"}
@@ -6,14 +6,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644736,"/size":32,"@id":"NtCreateEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656464,"/size":32,"@id":"NtSystemDebugControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558960,"/size":96,"@id":"RtlAddAuditAccessObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":875808,"/size":12,"@id":"RtlCloneMemoryStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838960,"/size":48,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875776,"/size":12,"@id":"RtlCloneMemoryStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838928,"/size":48,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513840,"/size":160,"@id":"RtlpApplyLengthFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":991796,"/size":144,"@id":"RtlpCopyExtendedContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962384,"/size":88,"@id":"RtlpGetBootStatusPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":991748,"/size":144,"@id":"RtlpCopyExtendedContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962352,"/size":88,"@id":"RtlpGetBootStatusPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315296,"/size":252,"@id":"RtlpHpMetadataAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498672,"/size":65,"@id":"RtlpQueryReadVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":907192,"/size":176,"@id":"RtlpWnfETWEventCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907160,"/size":176,"@id":"RtlpWnfETWEventCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675021,"/size":37,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1111740,"/size":160,"@id":"TppETWTimerExpiration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1111692,"/size":160,"@id":"TppETWTimerExpiration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586096,"/size":1872,"@id":"atan2"}

@@ -11,11 +11,11 @@
 {"/rva":652496,"/size":0,"/vaddr":6443103440,"@id":"NtQueryDebugFilterState"}
 {"/rva":656112,"/size":0,"/vaddr":6443107056,"@id":"NtSetVolumeInformationFile"}
 {"/rva":643840,"/size":0,"/vaddr":6443094784,"@id":"NtTerminateProcess"}
-{"/rva":961568,"/size":352,"/vaddr":6443412512,"@id":"RtlGetSetBootStatusData"}
-{"/rva":916608,"/size":256,"/vaddr":6443367552,"@id":"RtlGrowFunctionTable"}
+{"/rva":961536,"/size":352,"/vaddr":6443412480,"@id":"RtlGetSetBootStatusData"}
+{"/rva":916576,"/size":256,"/vaddr":6443367520,"@id":"RtlGrowFunctionTable"}
 {"/rva":470752,"/size":832,"/vaddr":6442921696,"@id":"RtlSwitchedVVI"}
 {"/rva":661697,"/size":0,"/vaddr":6443112641,"@id":"RtlpExecuteUmsThread"}
-{"/rva":1057244,"/size":84,"/vaddr":6443508188,"@id":"RtlpHpStackTraceDisable"}
+{"/rva":1057196,"/size":84,"/vaddr":6443508140,"@id":"RtlpHpStackTraceDisable"}
 {"/procedure_size":29,"/rva":675215,"/size":29,"/vaddr":6443126159,"@id":"TppCleanupGroupMemberInitialize$fin$1"}
 {"/rva":449896,"/size":584,"/vaddr":6442900840,"@id":"WerEscalationReadImageVersionInfoForModuleBase"}
 {"/rva":1561864,"/size":0,"/vaddr":6444012808,"@id":"__security_cookie_complement"}

@@ -1,7 +1,7 @@
 {"/rva":1235200,"/size":0,"/vaddr":6443686144,"@id":"??_C@_0DJ@JGDKIEJC@Allocating?5a?5data?5table?5entry?5f@"}
 {"/rva":1233648,"/size":0,"/vaddr":6443684592,"@id":"??_C@_0FI@CLBHLNJA@Locating?5procedure?5?$CC?$CFZ?$CC?5in?5WOW6@"}
 {"/rva":546736,"/size":16,"/vaddr":6442997680,"@id":"?SbFilterProcedure_RTL@@YAPEAXPEAX@Z"}
-{"/rva":893656,"/size":404,"/vaddr":6443344600,"@id":"AVrfpParseVerifierDllsString"}
+{"/rva":893624,"/size":404,"/vaddr":6443344568,"@id":"AVrfpParseVerifierDllsString"}
 {"/rva":1152088,"/size":0,"/vaddr":6443603032,"@id":"AvrfpAPILookupCallbackName"}
 {"/rva":343616,"/size":72,"/vaddr":6442794560,"@id":"DbgPrint"}
 {"/procedure_size":24,"/rva":680439,"/size":24,"/vaddr":6443131383,"@id":"EtwpTraceUmEvent$fin$0"}
@@ -11,9 +11,9 @@
 {"/rva":651888,"/size":0,"/vaddr":6443102832,"@id":"NtOpenSymbolicLinkObject"}
 {"/rva":12896,"/size":60,"/vaddr":6442463840,"@id":"RtlCheckRegistryKey"}
 {"/rva":161328,"/size":120,"/vaddr":6442612272,"@id":"RtlDosPathNameToRelativeNtPathName_U_WithStatus"}
-{"/rva":875808,"/size":0,"/vaddr":6443326752,"@id":"RtlSeekMemoryStream"}
+{"/rva":875776,"/size":0,"/vaddr":6443326720,"@id":"RtlSeekMemoryStream"}
 {"/procedure_size":64,"/rva":676496,"/size":64,"/vaddr":6443127440,"@id":"RtlSetEnvironmentVar$fin$0"}
-{"/rva":1090148,"/size":244,"/vaddr":6443541092,"@id":"RtlSetLowFragHeapGlobalFlags"}
+{"/rva":1090100,"/size":244,"/vaddr":6443541044,"@id":"RtlSetLowFragHeapGlobalFlags"}
 {"/rva":93744,"/size":160,"/vaddr":6442544688,"@id":"RtlpNlsGetNameIndex"}
 {"/rva":1196848,"/size":0,"/vaddr":6443647792,"@id":"RtlpStatusTable"}
 {"/rva":1462016,"/size":0,"/vaddr":6443912960,"@id":"RtlpTimeout"}

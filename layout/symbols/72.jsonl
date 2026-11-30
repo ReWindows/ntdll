@@ -3,12 +3,12 @@
 {"/rva":1239056,"/size":0,"/vaddr":6443690000,"@id":"??_C@_0EA@OCPKFPKK@Init?5routine?5?$CFp?5for?5DLL?5?$CC?$CFwZ?$CC?5f@"}
 {"/rva":1190992,"/size":0,"/vaddr":6443641936,"@id":"??_C@_1BK@DBDEIDLH@?$AAK?$AAE?$AAR?$AAN?$AAE?$AAL?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":1256656,"/size":0,"/vaddr":6443707600,"@id":"??_C@_1DK@EOBOFKDB@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
-{"/rva":887444,"/size":196,"/vaddr":6443338388,"@id":"AVrfDllUnloadNotification"}
+{"/rva":887412,"/size":196,"/vaddr":6443338356,"@id":"AVrfDllUnloadNotification"}
 {"/rva":337952,"/size":64,"/vaddr":6442788896,"@id":"DbgPrintEx"}
 {"/rva":344728,"/size":88,"/vaddr":6442795672,"@id":"EtwpGetKmRegHandle"}
 {"/procedure_size":39,"/rva":671262,"/size":39,"/vaddr":6443122206,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/rva":139500,"/size":148,"/vaddr":6442590444,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
-{"/rva":852676,"/size":276,"/vaddr":6443303620,"@id":"LdrpLogNewDllLoadInternal"}
+{"/rva":852644,"/size":276,"/vaddr":6443303588,"@id":"LdrpLogNewDllLoadInternal"}
 {"/rva":647216,"/size":0,"/vaddr":6443098160,"@id":"NtCommitRegistryTransaction"}
 {"/rva":651056,"/size":0,"/vaddr":6443102000,"@id":"NtMapUserPhysicalPages"}
 {"/rva":660944,"/size":288,"/vaddr":6443111888,"@id":"RtlCopyMemoryNonTemporal"}
@@ -21,7 +21,7 @@
 {"/rva":1468864,"/size":0,"/vaddr":6443919808,"@id":"RtlpLDPreviousPage"}
 {"/rva":1456928,"/size":0,"/vaddr":6443907872,"@id":"RtlpRandomExAuxVarY"}
 {"/rva":1226448,"/size":0,"/vaddr":6443677392,"@id":"RtlpSmMessageInfo"}
-{"/procedure_size":30,"/rva":898752,"/size":30,"/vaddr":6443349696,"@id":"RtlpWow64SuspendThreadWorker"}
+{"/procedure_size":30,"/rva":898720,"/size":30,"/vaddr":6443349664,"@id":"RtlpWow64SuspendThreadWorker"}
 {"/rva":644704,"/size":32,"/vaddr":6443095648,"@id":"ZwAddAtom"}
 {"/procedure_size":111,"/rva":87772,"/size":111,"/vaddr":6442538716,"@id":"_SafeAllocBlob"}
 {"/rva":1182680,"/size":0,"/vaddr":6443633624,"@id":"__imp_NtCreateFile"}

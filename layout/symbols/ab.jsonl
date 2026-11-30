@@ -2,8 +2,8 @@
 {"/rva":1193496,"/size":0,"/vaddr":6443644440,"@id":"??_C@_17CLELIOII@?$AAN?$AAU?$AAL@"}
 {"/rva":1194480,"/size":0,"/vaddr":6443645424,"@id":"??_C@_1BI@LDOCLPCL@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAI?$AAo?$AAT@"}
 {"/rva":1193824,"/size":0,"/vaddr":6443644768,"@id":"??_C@_1BO@BOGEHPME@?$AAW?$AAI?$AAN?$AA?3?$AA?1?$AA?1?$AAS?$AAY?$AAS?$AAA?$AAP?$AAP?$AAI?$AAD@"}
-{"/rva":1102664,"/size":104,"/vaddr":6443553608,"@id":"EtwpFindAndLockBufferForFlushing"}
-{"/rva":1103420,"/size":212,"/vaddr":6443554364,"@id":"EtwpIncrementUmLoggerFile"}
+{"/rva":1102616,"/size":104,"/vaddr":6443553560,"@id":"EtwpFindAndLockBufferForFlushing"}
+{"/rva":1103372,"/size":212,"/vaddr":6443554316,"@id":"EtwpIncrementUmLoggerFile"}
 {"/rva":457124,"/size":112,"/vaddr":6442908068,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/rva":362112,"/size":352,"/vaddr":6442813056,"@id":"LdrpResCompareResourceNames"}
 {"/rva":646416,"/size":0,"/vaddr":6443097360,"@id":"NtAlpcCreateSecurityContext"}
@@ -19,10 +19,10 @@
 {"/rva":497744,"/size":124,"/vaddr":6442948688,"@id":"RtlWow64GetSharedInfoProcess"}
 {"/rva":1455776,"/size":0,"/vaddr":6443906720,"@id":"RtlpAffinityState"}
 {"/rva":560968,"/size":520,"/vaddr":6443011912,"@id":"RtlpComputeMergedAcl2"}
-{"/rva":1066080,"/size":12,"/vaddr":6443517024,"@id":"RtlpProtectInvertedFunctionTable"}
-{"/rva":1112896,"/size":332,"/vaddr":6443563840,"@id":"RtlpTpIoCallback"}
+{"/rva":1066032,"/size":12,"/vaddr":6443516976,"@id":"RtlpProtectInvertedFunctionTable"}
+{"/rva":1112848,"/size":332,"/vaddr":6443563792,"@id":"RtlpTpIoCallback"}
 {"/rva":494432,"/size":108,"/vaddr":6442945376,"@id":"TpReleaseAlpcCompletion"}
 {"/rva":1147744,"/size":0,"/vaddr":6443598688,"@id":"TppTimerpTaskVFuncs"}
 {"/rva":650032,"/size":32,"/vaddr":6443100976,"@id":"ZwGetCurrentProcessorNumber"}
 {"/rva":651344,"/size":32,"/vaddr":6443102288,"@id":"ZwOpenEnlistment"}
-{"/rva":854976,"/size":12,"/vaddr":6443305920,"@id":"_TlgDefineProvider_annotation__Tlgg_VsmEnclaveTraceProviderProv"}
+{"/rva":854944,"/size":12,"/vaddr":6443305888,"@id":"_TlgDefineProvider_annotation__Tlgg_VsmEnclaveTraceProviderProv"}

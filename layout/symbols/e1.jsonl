@@ -13,10 +13,10 @@
 {"/rva":652048,"/size":0,"/vaddr":6443102992,"@id":"NtPlugPlayControl"}
 {"/rva":642944,"/size":0,"/vaddr":6443093888,"@id":"NtQueryObject"}
 {"/rva":653200,"/size":0,"/vaddr":6443104144,"@id":"NtQueryOpenSubKeysEx"}
-{"/rva":1026816,"/size":48,"/vaddr":6443477760,"@id":"RtlReleaseStackTrace"}
+{"/rva":1026768,"/size":48,"/vaddr":6443477712,"@id":"RtlReleaseStackTrace"}
 {"/rva":330908,"/size":144,"/vaddr":6442781852,"@id":"RtlpHpLfhContextCleanup"}
 {"/rva":12068,"/size":180,"/vaddr":6442463012,"@id":"RtlpRegTziFormatToTzi"}
-{"/rva":1033516,"/size":180,"/vaddr":6443484460,"@id":"RtlpTraceDatabaseInternalFind"}
+{"/rva":1033468,"/size":180,"/vaddr":6443484412,"@id":"RtlpTraceDatabaseInternalFind"}
 {"/rva":648368,"/size":32,"/vaddr":6443099312,"@id":"ZwCreateSectionEx"}
 {"/rva":643072,"/size":32,"/vaddr":6443094016,"@id":"ZwFindAtom"}
 {"/rva":650000,"/size":32,"/vaddr":6443100944,"@id":"ZwGetContextThread"}

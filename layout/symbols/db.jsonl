@@ -5,9 +5,9 @@
 {"/rva":1243360,"/size":0,"/vaddr":6443694304,"@id":"??_C@_1HG@BODAIHDO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":21504,"/size":268,"/vaddr":6442472448,"@id":"EtwpAllocateTraceBufferPool"}
 {"/rva":657552,"/size":0,"/vaddr":6443108496,"@id":"ExpInterlockedPushEntrySList"}
-{"/rva":845376,"/size":16,"/vaddr":6443296320,"@id":"LdrGetFailureData"}
-{"/rva":851284,"/size":268,"/vaddr":6443302228,"@id":"LdrpLogImportRedirectionTelemetry"}
-{"/rva":870652,"/size":40,"/vaddr":6443321596,"@id":"LdrpOverrideExportSuppression"}
+{"/rva":845344,"/size":16,"/vaddr":6443296288,"@id":"LdrGetFailureData"}
+{"/rva":851252,"/size":268,"/vaddr":6443302196,"@id":"LdrpLogImportRedirectionTelemetry"}
+{"/rva":870620,"/size":40,"/vaddr":6443321564,"@id":"LdrpOverrideExportSuppression"}
 {"/rva":1149184,"/size":0,"/vaddr":6443600128,"@id":"NtDllUserStubs"}
 {"/rva":644480,"/size":0,"/vaddr":6443095424,"@id":"NtOpenEvent"}
 {"/rva":656816,"/size":0,"/vaddr":6443107760,"@id":"NtUnloadKey2"}
@@ -15,12 +15,12 @@
 {"/rva":641664,"/size":16,"/vaddr":6443092608,"@id":"NtdllMessageWindowProc_W"}
 {"/rva":511888,"/size":64,"/vaddr":6442962832,"@id":"RtlInitializeGenericTable"}
 {"/rva":75408,"/size":96,"/vaddr":6442526352,"@id":"RtlMapGenericMask"}
-{"/rva":944240,"/size":480,"/vaddr":6443395184,"@id":"RtlQueryCriticalSectionOwner"}
+{"/rva":944208,"/size":480,"/vaddr":6443395152,"@id":"RtlQueryCriticalSectionOwner"}
 {"/rva":229600,"/size":1072,"/vaddr":6442680544,"@id":"RtlRbInsertNodeEx"}
 {"/rva":1549000,"/size":0,"/vaddr":6443999944,"@id":"RtlpDynamicFunctionTableTreeMin"}
 {"/procedure_size":92,"/rva":675664,"/size":92,"/vaddr":6443126608,"@id":"RtlpFreeHeap$fin$0"}
 {"/rva":1182192,"/size":0,"/vaddr":6443633136,"@id":"RtlpHpDefaultBrowserPackageName"}
-{"/rva":1095736,"/size":152,"/vaddr":6443546680,"@id":"RtlpHpSegPageRangeComputeLargePageCost"}
+{"/rva":1095688,"/size":152,"/vaddr":6443546632,"@id":"RtlpHpSegPageRangeComputeLargePageCost"}
 {"/rva":24416,"/size":0,"/vaddr":6442475360,"@id":"RtlpMuiRegFreeLanguageConfigList"}
 {"/rva":183744,"/size":96,"/vaddr":6442634688,"@id":"SbGetContextDetailsByGuid"}
 {"/rva":1282512,"/size":0,"/vaddr":6443733456,"@id":"XpressHashFunction"}
