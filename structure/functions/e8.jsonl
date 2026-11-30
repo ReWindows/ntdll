@@ -1,3 +1,4 @@
+{"@id":"??$RtlpSkipEpilogDescriptorsV3@PEAU_UNWIND_INFO_V3@@@@YAPEBEPEAU_UNWIND_INFO_V3@@@Z","symbol_ids":["??$RtlpSkipEpilogDescriptorsV3@PEAU_UNWIND_INFO_V3@@@@YAPEBEPEAU_UNWIND_INFO_V3@@@Z","??$RtlpSkipEpilogDescriptorsV3@VCDirectUnwindInfo@@@@YAPEBEVCDirectUnwindInfo@@@Z"]}
 {"@id":"EtwpInsertRegistration","symbol_ids":["EtwpInsertRegistration"]}
 {"@id":"LdrpBuildImportRedirection","symbol_ids":["LdrpBuildImportRedirection"]}
 {"@id":"NtCreateCpuPartition","symbol_ids":["NtCreateCpuPartition","ZwCreateCpuPartition"]}
@@ -12,4 +13,6 @@
 {"@id":"RtlpHpPerHeapStackTraceCleanup","symbol_ids":["RtlpHpPerHeapStackTraceCleanup"]}
 {"@id":"RtlpHpTagReAllocateHeap","symbol_ids":["RtlpHpTagReAllocateHeap"]}
 {"@id":"RtlpLookupSafeCurDirList","symbol_ids":["RtlpLookupSafeCurDirList"]}
+{"@id":"RtlpQueryPackageIdentityAttributes","symbol_ids":["RtlpQueryPackageIdentityAttributes"]}
 {"@id":"ScRsa32Compat_Md4ExportAndWipe","symbol_ids":["ScRsa32Compat_Md4ExportAndWipe"]}
+{"@id":"TppETWCallbackStart","symbol_ids":["TppETWCallbackStart"]}

@@ -1,4 +1,3 @@
-{"@id":"AppModelPolicy_GetPolicy_Internal","symbol_ids":["AppModelPolicy_GetPolicy_Internal"]}
 {"@id":"GetTInputFnL","symbol_ids":["GetTInputFnL"]}
 {"@id":"LdrQueryProcessModuleInformationEx2$fin$0","symbol_ids":["LdrQueryProcessModuleInformationEx2$fin$0"]}
 {"@id":"LdrpDecrementModuleLoadCountEx","symbol_ids":["LdrpDecrementModuleLoadCountEx"]}
@@ -14,7 +13,6 @@
 {"@id":"RtlSetAttributesSecurityDescriptor","symbol_ids":["RtlSetAttributesSecurityDescriptor"]}
 {"@id":"RtlSetProxiedProcessId","symbol_ids":["RtlSetProxiedProcessId"]}
 {"@id":"RtlWow64GetThreadSelectorEntry","symbol_ids":["RtlWow64GetThreadSelectorEntry"]}
-{"@id":"RtlpGetLowFragHeapMetadataSize","symbol_ids":["RtlpGetLowFragHeapMetadataSize"]}
 {"@id":"RtlpHpLfhHeatMapDecayCounts","symbol_ids":["RtlpHpLfhHeatMapDecayCounts"]}
 {"@id":"RtlpLowFragHeapAllocateFromZone","symbol_ids":["RtlpLowFragHeapAllocateFromZone"]}
 {"@id":"RtlpWaitOnCriticalSection","symbol_ids":["RtlpWaitOnCriticalSection"]}
