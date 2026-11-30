@@ -4,14 +4,14 @@
 {"/rva":1216168,"/size":0,"/vaddr":6443667112,"@id":"??_C@_1M@IAHDLIKO@?$AAK?$AAi?$AAo?$AAs?$AAk?$AA?$AA@"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"LdrSetAppCompatDllRedirectionCallback"}
 {"/rva":566380,"/size":112,"/vaddr":6443017324,"@id":"LdrpProcessMachineMismatch"}
-{"/rva":655616,"/size":16,"/vaddr":6443106560,"@id":"NtdllStaticWndProc_W"}
+{"/rva":655632,"/size":16,"/vaddr":6443106576,"@id":"NtdllStaticWndProc_W"}
 {"/rva":287040,"/size":656,"/vaddr":6442737984,"@id":"RtlCheckTokenCapability"}
 {"/rva":588816,"/size":288,"/vaddr":6443039760,"@id":"RtlInitializeNtUserPfn"}
 {"/rva":1018704,"/size":432,"/vaddr":6443469648,"@id":"RtlIsNameLegalDOS8Dot3"}
 {"/rva":1009664,"/size":64,"/vaddr":6443460608,"@id":"RtlSetUmsThreadInformation"}
 {"/rva":1025632,"/size":512,"/vaddr":6443476576,"@id":"RtlpHeapTrkLeakCallback"}
 {"/procedure_size":116,"/rva":1026388,"/size":116,"/vaddr":6443477332,"@id":"RtlpHeapTrkSyncWithDiagnoser"}
-{"/rva":1040664,"/size":180,"/vaddr":6443491608,"@id":"RtlpStdGetSpaceForTrace"}
+{"/rva":1040600,"/size":180,"/vaddr":6443491544,"@id":"RtlpStdGetSpaceForTrace"}
 {"/procedure_size":28,"/rva":688650,"/size":28,"/vaddr":6443139594,"@id":"TppCleanupGroupAddMember$fin$0"}
-{"/rva":670736,"/size":32,"/vaddr":6443121680,"@id":"ZwWaitForDebugEvent"}
+{"/rva":670752,"/size":32,"/vaddr":6443121696,"@id":"ZwWaitForDebugEvent"}
 {"/rva":604008,"/size":40,"/vaddr":6443054952,"@id":"isleadbyte"}

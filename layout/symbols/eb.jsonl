@@ -1,7 +1,7 @@
 {"/rva":1195224,"/size":0,"/vaddr":6443646168,"@id":"??_C@_17CLELIOII@?$AAN?$AAU?$AAL?$AA?$AA@"}
-{"/rva":656096,"/size":0,"/vaddr":6443107040,"@id":"NtAccessCheck"}
-{"/rva":660336,"/size":0,"/vaddr":6443111280,"@id":"NtAlpcOpenSenderProcess"}
-{"/rva":662704,"/size":0,"/vaddr":6443113648,"@id":"NtDeleteObjectAuditAlarm"}
+{"/rva":656112,"/size":0,"/vaddr":6443107056,"@id":"NtAccessCheck"}
+{"/rva":660352,"/size":0,"/vaddr":6443111296,"@id":"NtAlpcOpenSenderProcess"}
+{"/rva":662720,"/size":0,"/vaddr":6443113664,"@id":"NtDeleteObjectAuditAlarm"}
 {"/rva":574416,"/size":32,"/vaddr":6443025360,"@id":"RtlNumberOfClearBits"}
 {"/rva":62240,"/size":2960,"/vaddr":6442513184,"@id":"RtlpAllocateHeapInternal"}
 {"/rva":377104,"/size":392,"/vaddr":6442828048,"@id":"RtlpCreateWnfNameSubscription"}
@@ -10,8 +10,8 @@
 {"/rva":187236,"/size":700,"/vaddr":6442638180,"@id":"TppCleanupGroupMemberInitialize"}
 {"/rva":1467456,"/size":0,"/vaddr":6443918400,"@id":"TppPoolpSerializedPool"}
 {"/rva":562400,"/size":0,"/vaddr":6443013344,"@id":"WinSqmCommonDatapointSetStreamEx"}
-{"/rva":662960,"/size":32,"/vaddr":6443113904,"@id":"ZwEnableLastKnownGood"}
-{"/rva":668496,"/size":32,"/vaddr":6443119440,"@id":"ZwSetContextThread"}
+{"/rva":662976,"/size":32,"/vaddr":6443113920,"@id":"ZwEnableLastKnownGood"}
+{"/rva":668512,"/size":32,"/vaddr":6443119456,"@id":"ZwSetContextThread"}
 {"/rva":1170624,"/size":0,"/vaddr":6443621568,"@id":"__real@3fa3f197f1e85ed9"}
 {"/rva":1440448,"/size":0,"/vaddr":6443891392,"@id":"_fltused"}
 {"/rva":1467224,"/size":0,"/vaddr":6443918168,"@id":"gBaseAddress"}

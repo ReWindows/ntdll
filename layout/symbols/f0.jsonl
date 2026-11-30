@@ -2,11 +2,11 @@
 {"/rva":1277540,"/size":0,"/vaddr":6443728484,"@id":"??_C@_15MNPNEAIF@?$AAe?$AAn?$AA?$AA@"}
 {"/rva":1463016,"/size":0,"/vaddr":6443913960,"@id":"LdrpAppHeaders"}
 {"/rva":542684,"/size":224,"/vaddr":6442993628,"@id":"LdrpRedirectDelayloadFailure"}
-{"/rva":663536,"/size":0,"/vaddr":6443114480,"@id":"NtFreezeTransactions"}
-{"/rva":665744,"/size":0,"/vaddr":6443116688,"@id":"NtPrePrepareEnlistment"}
-{"/rva":670672,"/size":0,"/vaddr":6443121616,"@id":"NtVdmControl"}
+{"/rva":663552,"/size":0,"/vaddr":6443114496,"@id":"NtFreezeTransactions"}
+{"/rva":665760,"/size":0,"/vaddr":6443116704,"@id":"NtPrePrepareEnlistment"}
+{"/rva":670688,"/size":0,"/vaddr":6443121632,"@id":"NtVdmControl"}
 {"/rva":843488,"/size":368,"/vaddr":6443294432,"@id":"RtlAppxIsFileOwnedByTrustedInstaller"}
-{"/rva":1093552,"/size":416,"/vaddr":6443544496,"@id":"RtlDecompressBufferLZNT1"}
+{"/rva":1093488,"/size":416,"/vaddr":6443544432,"@id":"RtlDecompressBufferLZNT1"}
 {"/rva":1151496,"/size":0,"/vaddr":6443602440,"@id":"RtlDecompressFragmentProcs"}
 {"/rva":215440,"/size":36,"/vaddr":6442666384,"@id":"RtlDosPathNameToNtPathName_U_WithStatus"}
 {"/rva":529712,"/size":64,"/vaddr":6442980656,"@id":"RtlFreeUserStack"}
@@ -16,7 +16,7 @@
 {"/procedure_size":32,"/rva":684928,"/size":32,"/vaddr":6443135872,"@id":"RtlpReAllocateHeap$filt$0"}
 {"/rva":93968,"/size":844,"/vaddr":6442544912,"@id":"TppCallbackEpilog"}
 {"/rva":185440,"/size":64,"/vaddr":6442636384,"@id":"TppSimplepFree"}
-{"/rva":659536,"/size":32,"/vaddr":6443110480,"@id":"ZwAdjustTokenClaimsAndDeviceGroups"}
-{"/rva":658848,"/size":32,"/vaddr":6443109792,"@id":"ZwQueryEvent"}
+{"/rva":659552,"/size":32,"/vaddr":6443110496,"@id":"ZwAdjustTokenClaimsAndDeviceGroups"}
+{"/rva":658864,"/size":32,"/vaddr":6443109808,"@id":"ZwQueryEvent"}
 {"/rva":1174824,"/size":0,"/vaddr":6443625768,"@id":"__real@3da907db46cc5e42"}
 {"/rva":1176184,"/size":0,"/vaddr":6443627128,"@id":"__real@3fe08046499eb90f"}

@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":551808,"/size":64,"@id":"LdrpResReportResourceAccessInternalInitOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228020,"/size":1804,"@id":"LdrpResSearchResourceMappedFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687531,"/size":27,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660784,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667280,"/size":32,"@id":"NtQueueApcThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655552,"/size":16,"@id":"NtdllListBoxWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660800,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667296,"/size":32,"@id":"NtQueueApcThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655568,"/size":16,"@id":"NtdllListBoxWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":959572,"/size":252,"@id":"RtlFindAceBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569552,"/size":16,"@id":"RtlOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543776,"/size":172,"@id":"RtlReleasePrivilege"}
@@ -23,5 +23,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373856,"/size":88,"@id":"RtlpHpVsChunkSetExtraPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201376,"/size":96,"@id":"TpReleaseIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687468,"/size":31,"@id":"TppCritSetThread$fin$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1114704,"/size":144,"@id":"TppIopCancelPendingCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114640,"/size":144,"@id":"TppIopCancelPendingCallbacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635712,"/size":144,"@id":"strcpy_s"}

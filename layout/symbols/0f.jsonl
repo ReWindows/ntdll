@@ -5,10 +5,10 @@
 {"/rva":497392,"/size":368,"/vaddr":6442948336,"@id":"LZNT1FindMatchStandard"}
 {"/rva":215956,"/size":204,"/vaddr":6442666900,"@id":"LdrpGetLoadAsEntry"}
 {"/rva":554112,"/size":252,"/vaddr":6443005056,"@id":"LdrpSetProtection"}
-{"/rva":659312,"/size":0,"/vaddr":6443110256,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
-{"/rva":658112,"/size":0,"/vaddr":6443109056,"@id":"NtReadVirtualMemory"}
-{"/rva":668912,"/size":0,"/vaddr":6443119856,"@id":"NtSetInformationKey"}
-{"/procedure_size":30,"/rva":1084874,"/size":30,"/vaddr":6443535818,"@id":"RtlDebugZeroHeap$filt$0"}
+{"/rva":659328,"/size":0,"/vaddr":6443110272,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
+{"/rva":658128,"/size":0,"/vaddr":6443109072,"@id":"NtReadVirtualMemory"}
+{"/rva":668928,"/size":0,"/vaddr":6443119872,"@id":"NtSetInformationKey"}
+{"/procedure_size":30,"/rva":1084810,"/size":30,"/vaddr":6443535754,"@id":"RtlDebugZeroHeap$filt$0"}
 {"/rva":305808,"/size":208,"/vaddr":6442756752,"@id":"RtlGetAppContainerParent"}
 {"/rva":60048,"/size":208,"/vaddr":6442510992,"@id":"RtlRunOnceBeginInitialize"}
 {"/rva":6200,"/size":136,"/vaddr":6442457144,"@id":"RtlStringCchCopyW"}
@@ -19,8 +19,8 @@
 {"/rva":186836,"/size":160,"/vaddr":6442637780,"@id":"TppInitializeTimer"}
 {"/rva":207208,"/size":248,"/vaddr":6442658152,"@id":"TppJobpRundownJob"}
 {"/rva":541920,"/size":0,"/vaddr":6442992864,"@id":"WinSqmSetIfMinDWORD"}
-{"/rva":659280,"/size":32,"/vaddr":6443110224,"@id":"ZwAccessCheckByTypeResultList"}
-{"/rva":669712,"/size":32,"/vaddr":6443120656,"@id":"ZwSetUuidSeed"}
-{"/rva":670128,"/size":32,"/vaddr":6443121072,"@id":"ZwTerminateEnclave"}
+{"/rva":659296,"/size":32,"/vaddr":6443110240,"@id":"ZwAccessCheckByTypeResultList"}
+{"/rva":669728,"/size":32,"/vaddr":6443120672,"@id":"ZwSetUuidSeed"}
+{"/rva":670144,"/size":32,"/vaddr":6443121088,"@id":"ZwTerminateEnclave"}
 {"/rva":600896,"/size":288,"/vaddr":6443051840,"@id":"ceil"}
 {"/rva":591312,"/size":48,"/vaddr":6443042256,"@id":"isalnum"}

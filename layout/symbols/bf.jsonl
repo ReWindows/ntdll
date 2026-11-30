@@ -4,10 +4,10 @@
 {"/rva":272132,"/size":156,"/vaddr":6442723076,"@id":"LdrpDecrementNodeLoadCountLockHeld"}
 {"/rva":269828,"/size":140,"/vaddr":6442720772,"@id":"LdrpResolveDelayLoadDescriptor"}
 {"/rva":161784,"/size":356,"/vaddr":6442612728,"@id":"LdrpSendPostSnapNotifications"}
-{"/rva":662160,"/size":0,"/vaddr":6443113104,"@id":"NtCreateTimer2"}
-{"/rva":657056,"/size":0,"/vaddr":6443108000,"@id":"NtFreeVirtualMemory"}
-{"/rva":664048,"/size":0,"/vaddr":6443114992,"@id":"NtInitializeNlsFiles"}
-{"/rva":667184,"/size":0,"/vaddr":6443118128,"@id":"NtQueryTimerResolution"}
+{"/rva":662176,"/size":0,"/vaddr":6443113120,"@id":"NtCreateTimer2"}
+{"/rva":657072,"/size":0,"/vaddr":6443108016,"@id":"NtFreeVirtualMemory"}
+{"/rva":664064,"/size":0,"/vaddr":6443115008,"@id":"NtInitializeNlsFiles"}
+{"/rva":667200,"/size":0,"/vaddr":6443118144,"@id":"NtQueryTimerResolution"}
 {"/rva":210896,"/size":80,"/vaddr":6442661840,"@id":"RtlActivateActivationContext"}
 {"/rva":964896,"/size":16,"/vaddr":6443415840,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/rva":482432,"/size":20,"/vaddr":6442933376,"@id":"RtlSubAuthoritySid"}
@@ -15,5 +15,5 @@
 {"/rva":538272,"/size":32,"/vaddr":6442989216,"@id":"RtlpInvalidatePathCache"}
 {"/rva":559904,"/size":48,"/vaddr":6443010848,"@id":"TpAllocAlpcCompletion"}
 {"/rva":574560,"/size":64,"/vaddr":6443025504,"@id":"TpCallbackReleaseMutexOnCompletion"}
-{"/rva":662032,"/size":32,"/vaddr":6443112976,"@id":"ZwCreateSemaphore"}
+{"/rva":662048,"/size":32,"/vaddr":6443112992,"@id":"ZwCreateSemaphore"}
 {"/rva":595344,"/size":128,"/vaddr":6443046288,"@id":"_vsprintf_l"}

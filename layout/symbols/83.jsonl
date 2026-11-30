@@ -5,7 +5,7 @@
 {"/rva":1215648,"/size":0,"/vaddr":6443666592,"@id":"??_C@_1M@ENKMPMBE@?$AAP?$AAh?$AAo?$AAn?$AAe?$AA?$AA@"}
 {"/rva":160708,"/size":160,"/vaddr":6442611652,"@id":"LdrImageDirectoryEntryToLoadConfig"}
 {"/rva":463136,"/size":724,"/vaddr":6442914080,"@id":"LdrpMapDllSearchPath"}
-{"/rva":668816,"/size":0,"/vaddr":6443119760,"@id":"NtSetInformationDebugObject"}
+{"/rva":668832,"/size":0,"/vaddr":6443119776,"@id":"NtSetInformationDebugObject"}
 {"/rva":955792,"/size":48,"/vaddr":6443406736,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
 {"/rva":1029040,"/size":48,"/vaddr":6443479984,"@id":"RtlIsCurrentThread"}
 {"/rva":589232,"/size":56,"/vaddr":6443040176,"@id":"RtlRetrieveNtUserPfn"}
@@ -22,7 +22,7 @@
 {"/rva":1231520,"/size":0,"/vaddr":6443682464,"@id":"SetLastWin32ErrorEvent"}
 {"/rva":527048,"/size":76,"/vaddr":6442977992,"@id":"TppFreeDirectParamsCache"}
 {"/rva":187092,"/size":144,"/vaddr":6442638036,"@id":"TppWorkInitialize"}
-{"/rva":660016,"/size":32,"/vaddr":6443110960,"@id":"ZwAlpcCreateResourceReserve"}
+{"/rva":660032,"/size":32,"/vaddr":6443110976,"@id":"ZwAlpcCreateResourceReserve"}
 {"/rva":638096,"/size":2120,"/vaddr":6443089040,"@id":"_output_s"}
 {"/rva":604304,"/size":736,"/vaddr":6443055248,"@id":"log"}
 {"/rva":636736,"/size":48,"/vaddr":6443087680,"@id":"swprintf_s"}

@@ -5,8 +5,8 @@
 {"/rva":476508,"/size":260,"/vaddr":6442927452,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/procedure_size":69,"/rva":852952,"/size":69,"/vaddr":6443303896,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/rva":271992,"/size":140,"/vaddr":6442722936,"@id":"LdrpDecrementModuleLoadCountEx"}
-{"/rva":1035008,"/size":116,"/vaddr":6443485952,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
-{"/rva":661552,"/size":0,"/vaddr":6443112496,"@id":"NtCreateKeyedEvent"}
+{"/rva":1034956,"/size":116,"/vaddr":6443485900,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/rva":661568,"/size":0,"/vaddr":6443112512,"@id":"NtCreateKeyedEvent"}
 {"/rva":219952,"/size":160,"/vaddr":6442670896,"@id":"RtlClearBits"}
 {"/rva":441008,"/size":92,"/vaddr":6442891952,"@id":"RtlDeleteElementGenericTableAvlEx"}
 {"/rva":173060,"/size":308,"/vaddr":6442624004,"@id":"RtlDoesFileExists_UstrEx"}
@@ -17,11 +17,11 @@
 {"/rva":949488,"/size":48,"/vaddr":6443400432,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/rva":560000,"/size":48,"/vaddr":6443010944,"@id":"RtlSetProxiedProcessId"}
 {"/rva":906688,"/size":416,"/vaddr":6443357632,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/rva":1090460,"/size":64,"/vaddr":6443541404,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/rva":1090396,"/size":64,"/vaddr":6443541340,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":482452,"/size":264,"/vaddr":6442933396,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/rva":387636,"/size":436,"/vaddr":6442838580,"@id":"RtlpWaitOnCriticalSection"}
 {"/rva":558304,"/size":64,"/vaddr":6443009248,"@id":"TpCallbackSetEventOnCompletion"}
 {"/rva":184944,"/size":156,"/vaddr":6442635888,"@id":"TppEnqueueTimer"}
 {"/rva":562016,"/size":16,"/vaddr":6443012960,"@id":"WinSqmStartSessionForPartner"}
-{"/rva":658560,"/size":32,"/vaddr":6443109504,"@id":"ZwCreateProcessEx"}
+{"/rva":658576,"/size":32,"/vaddr":6443109520,"@id":"ZwCreateProcessEx"}
 {"/procedure_size":145,"/rva":592544,"/size":145,"/vaddr":6443043488,"@id":"x64tow"}

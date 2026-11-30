@@ -5,8 +5,8 @@
 {"/rva":590496,"/size":80,"/vaddr":6443041440,"@id":"LdrpDispatchUserCallTarget"}
 {"/rva":1463128,"/size":0,"/vaddr":6443914072,"@id":"LdrpInitCompleteEvent"}
 {"/rva":941924,"/size":92,"/vaddr":6443392868,"@id":"LdrpResValidateFileHandle"}
-{"/rva":664976,"/size":0,"/vaddr":6443115920,"@id":"NtOpenEnlistment"}
-{"/rva":665328,"/size":0,"/vaddr":6443116272,"@id":"NtOpenPrivateNamespace"}
+{"/rva":664992,"/size":0,"/vaddr":6443115936,"@id":"NtOpenEnlistment"}
+{"/rva":665344,"/size":0,"/vaddr":6443116288,"@id":"NtOpenPrivateNamespace"}
 {"/rva":925952,"/size":16,"/vaddr":6443376896,"@id":"RtlGetFunctionTableListHead"}
 {"/rva":888544,"/size":304,"/vaddr":6443339488,"@id":"RtlNewInstanceSecurityObject"}
 {"/rva":964688,"/size":192,"/vaddr":6443415632,"@id":"RtlPinAtomInAtomTable"}
@@ -16,7 +16,7 @@
 {"/rva":1457697,"/size":0,"/vaddr":6443908641,"@id":"RtlpRaiseExceptionOnPossibleDeadlock"}
 {"/rva":1456160,"/size":0,"/vaddr":6443907104,"@id":"RtlpValidateHeapTagsEnable"}
 {"/rva":186996,"/size":96,"/vaddr":6442637940,"@id":"TpAdjustBindingCount"}
-{"/rva":665488,"/size":32,"/vaddr":6443116432,"@id":"ZwOpenSession"}
+{"/rva":665504,"/size":32,"/vaddr":6443116448,"@id":"ZwOpenSession"}
 {"/rva":594448,"/size":80,"/vaddr":6443045392,"@id":"__ascii_stricmp"}
 {"/rva":621076,"/size":708,"/vaddr":6443072020,"@id":"_control87"}
 {"/procedure_size":44,"/rva":694848,"/size":44,"/vaddr":6443145792,"@id":"_control87$filt$0"}
