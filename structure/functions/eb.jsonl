@@ -2,6 +2,7 @@
 {"@id":"NtAccessCheck","symbol_ids":["NtAccessCheck","ZwAccessCheck"]}
 {"@id":"NtAlpcOpenSenderProcess","symbol_ids":["NtAlpcOpenSenderProcess","ZwAlpcOpenSenderProcess"]}
 {"@id":"NtDeleteObjectAuditAlarm","symbol_ids":["NtDeleteObjectAuditAlarm","ZwDeleteObjectAuditAlarm"]}
+{"@id":"RtlEnableHeapGC","symbol_ids":["RtlEnableHeapGC"]}
 {"@id":"RtlNumberOfClearBits","symbol_ids":["RtlNumberOfClearBits"]}
 {"@id":"RtlpCreateWnfNameSubscription","symbol_ids":["RtlpCreateWnfNameSubscription"]}
 {"@id":"RtlpFcQueryFeatureConfigurationFromBuffers","symbol_ids":["RtlpFcQueryFeatureConfigurationFromBuffers"]}
