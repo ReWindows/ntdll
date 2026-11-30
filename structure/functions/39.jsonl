@@ -1,3 +1,4 @@
+{"@id":"??0RTLP_FLS_CALLBACK_ENTRY@@QEAA@XZ","symbol_ids":["??0RTLP_FLS_CALLBACK_ENTRY@@QEAA@XZ"]}
 {"@id":"LdrpValidateUserCallTarget","symbol_ids":["LdrpValidateUserCallTarget"]}
 {"@id":"NtCreateWorkerFactory","symbol_ids":["NtCreateWorkerFactory","ZwCreateWorkerFactory"]}
 {"@id":"NtLockFile","symbol_ids":["NtLockFile","ZwLockFile"]}
@@ -6,6 +7,7 @@
 {"@id":"NtSetContextThread","symbol_ids":["NtSetContextThread","ZwSetContextThread"]}
 {"@id":"NtdllMDIClientWndProc_W","symbol_ids":["NtdllMDIClientWndProc_W"]}
 {"@id":"RtlDosPathNameToRelativeNtPathName","symbol_ids":["RtlDosPathNameToRelativeNtPathName"]}
+{"@id":"RtlFlsGetValue","symbol_ids":["RtlFlsGetValue"]}
 {"@id":"RtlGetInterruptTimePrecise","symbol_ids":["RtlGetInterruptTimePrecise"]}
 {"@id":"RtlIsParentOfChildAppContainer","symbol_ids":["RtlIsParentOfChildAppContainer"]}
 {"@id":"RtlpGetDefaultsSubjectContext","symbol_ids":["RtlpGetDefaultsSubjectContext"]}

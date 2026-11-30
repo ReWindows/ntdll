@@ -7,6 +7,7 @@
 {"@id":"NtOpenThreadTokenEx","symbol_ids":["NtOpenThreadTokenEx","ZwOpenThreadTokenEx"]}
 {"@id":"NtWaitForSingleObject","symbol_ids":["NtWaitForSingleObject","ZwWaitForSingleObject"]}
 {"@id":"RtlNumberOfSetBitsInRange","symbol_ids":["RtlNumberOfSetBitsInRange"]}
+{"@id":"RtlWow64PushCrossProcessWorkOntoWorkList","symbol_ids":["RtlWow64PushCrossProcessWorkOntoWorkList"]}
 {"@id":"RtlpHpStackDbFreeRoutine","symbol_ids":["RtlpHpStackDbFreeRoutine"]}
 {"@id":"RtlpInitializeLeakDetection","symbol_ids":["RtlpInitializeLeakDetection"]}
 {"@id":"RtlpLocateRelatedBlocks","symbol_ids":["RtlpLocateRelatedBlocks"]}

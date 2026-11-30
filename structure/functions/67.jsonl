@@ -6,6 +6,7 @@
 {"@id":"LdrpDispatchUserCallTargetES","symbol_ids":["LdrpDispatchUserCallTargetES"]}
 {"@id":"LdrpInitializeExecutionOptions","symbol_ids":["LdrpInitializeExecutionOptions"]}
 {"@id":"LdrpQuerySxSMUIFile","symbol_ids":["LdrpQuerySxSMUIFile"]}
+{"@id":"NtCreateCrossVmEvent","symbol_ids":["NtCreateCrossVmEvent","ZwCreateCrossVmEvent"]}
 {"@id":"NtSetDefaultHardErrorPort","symbol_ids":["NtSetDefaultHardErrorPort","ZwSetDefaultHardErrorPort"]}
 {"@id":"NtdllDefWindowProc_A","symbol_ids":["NtdllDefWindowProc_A"]}
 {"@id":"RtlCompressBufferXpressLzStandard","symbol_ids":["RtlCompressBufferXpressLzStandard"]}

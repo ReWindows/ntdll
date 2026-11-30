@@ -1,5 +1,5 @@
 {
-  "forward_references": 492,
+  "forward_references": 487,
   "note": "layouts are PDB-derived; alignment is not inferred",
   "parse_errors": 0,
   "pdb_stream_coverage": {
@@ -10,7 +10,7 @@
     "data_symbols": 0,
     "inline_sites": 0,
     "locals": 0,
-    "procedures": 1402,
+    "procedures": 1431,
     "source_lines": 0,
     "thunks": 0,
     "tls_symbols": 0
@@ -20,11 +20,11 @@
   "pe_rtti_complete_object_locators": 0,
   "pe_rtti_discovered_vftables": 0,
   "pe_rtti_status": "unavailable-or-disabled",
-  "pe_this_dataflow_observations": 0,
+  "pe_this_dataflow_observations": 2,
   "pe_this_dataflow_observations_retained": false,
   "pe_vftable_status": "none-found",
   "pe_vftables": 0,
-  "records": 3635,
+  "records": 3616,
   "source": "pdb-tpi",
   "status": "recovered"
 }

@@ -1,5 +1,6 @@
 {"@id":"NormBuffer__LastStartBasePair","symbol_ids":["NormBuffer__LastStartBasePair"]}
 {"@id":"NtAccessCheckByTypeResultListAndAuditAlarmByHandle","symbol_ids":["NtAccessCheckByTypeResultListAndAuditAlarmByHandle","ZwAccessCheckByTypeResultListAndAuditAlarmByHandle"]}
+{"@id":"RtlCalculateUserShadowStackSizes","symbol_ids":["RtlCalculateUserShadowStackSizes"]}
 {"@id":"RtlCompressBufferXpressHuffStandard","symbol_ids":["RtlCompressBufferXpressHuffStandard"]}
 {"@id":"RtlGetCurrentDirectory_U","symbol_ids":["RtlGetCurrentDirectory_U"]}
 {"@id":"RtlIpv6StringToAddressExW","symbol_ids":["RtlIpv6StringToAddressExW"]}
@@ -7,6 +8,7 @@
 {"@id":"RtlSetCurrentTransaction","symbol_ids":["RtlSetCurrentTransaction"]}
 {"@id":"RtlUnicodeStringToOemString$fin$0","symbol_ids":["RtlUnicodeStringToOemString$fin$0"]}
 {"@id":"RtlUpcaseUnicodeStringToCountedOemString","symbol_ids":["RtlUpcaseUnicodeStringToCountedOemString"]}
+{"@id":"RtlWow64SuspendProcess","symbol_ids":["RtlWow64SuspendProcess"]}
 {"@id":"RtlpHeapGenerateRandomValue64","symbol_ids":["RtlpHeapGenerateRandomValue64"]}
 {"@id":"RtlpHeapPerformCrossProcessQuery","symbol_ids":["RtlpHeapPerformCrossProcessQuery"]}
 {"@id":"RtlpLangNameInMultiSzString","symbol_ids":["RtlpLangNameInMultiSzString"]}

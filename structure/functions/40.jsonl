@@ -10,6 +10,8 @@
 {"@id":"RtlGetSessionProperties","symbol_ids":["RtlGetSessionProperties"]}
 {"@id":"RtlStronglyEnumerateEntryHashTable","symbol_ids":["RtlStronglyEnumerateEntryHashTable"]}
 {"@id":"RtlValidSecurityDescriptor","symbol_ids":["RtlValidSecurityDescriptor"]}
+{"@id":"RtlWow64PopCrossProcessWorkFromFreeList$filt$0","symbol_ids":["RtlWow64PopCrossProcessWorkFromFreeList$filt$0"]}
+{"@id":"RtlWow64RequestCrossProcessHeavyFlush$filt$0","symbol_ids":["RtlWow64RequestCrossProcessHeavyFlush$filt$0"]}
 {"@id":"RtlpComputePath","symbol_ids":["RtlpComputePath"]}
 {"@id":"RtlpFlushHeap","symbol_ids":["RtlpFlushHeap"]}
 {"@id":"RtlpInheritAcl","symbol_ids":["RtlpInheritAcl"]}

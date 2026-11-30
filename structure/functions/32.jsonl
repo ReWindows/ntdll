@@ -3,6 +3,7 @@
 {"@id":"NtFlushWriteBuffer","symbol_ids":["NtFlushWriteBuffer","ZwFlushWriteBuffer"]}
 {"@id":"NtQueryEvent","symbol_ids":["NtQueryEvent","ZwQueryEvent"]}
 {"@id":"RtlCaptureContext","symbol_ids":["RtlCaptureContext"]}
+{"@id":"RtlConstructCrossVmEventPath","symbol_ids":["RtlConstructCrossVmEventPath"]}
 {"@id":"RtlWeaklyEnumerateEntryHashTable","symbol_ids":["RtlWeaklyEnumerateEntryHashTable"]}
 {"@id":"RtlpAddWaitBlockToWaitList","symbol_ids":["RtlpAddWaitBlockToWaitList"]}
 {"@id":"RtlpGetContextFlagsLocation","symbol_ids":["RtlpGetContextFlagsLocation"]}
