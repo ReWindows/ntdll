@@ -5,8 +5,10 @@
 {"@id":"RtlAddSIDToBoundaryDescriptorEx","symbol_ids":["RtlAddSIDToBoundaryDescriptorEx"]}
 {"@id":"RtlCompressBufferXpressLzMax","symbol_ids":["RtlCompressBufferXpressLzMax"]}
 {"@id":"RtlIpv6StringToAddressA","symbol_ids":["RtlIpv6StringToAddressA"]}
+{"@id":"RtlReleaseSwapReference","symbol_ids":["RtlReleaseSwapReference"]}
 {"@id":"RtlValidateHeap$filt$0","symbol_ids":["RtlValidateHeap$filt$0"]}
 {"@id":"RtlpHpLfhContextLockUnlock","symbol_ids":["RtlpHpLfhContextLockUnlock"]}
+{"@id":"RtlpHpVaMgrRangeCommit","symbol_ids":["RtlpHpVaMgrRangeCommit"]}
 {"@id":"RtlpLogHeapExtendEvent","symbol_ids":["RtlpLogHeapExtendEvent"]}
 {"@id":"RtlpWaitOnAddress","symbol_ids":["RtlpWaitOnAddress"]}
 {"@id":"SbpLookup","symbol_ids":["SbpLookup"]}

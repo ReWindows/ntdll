@@ -1,4 +1,3 @@
-{"@id":"ApiSetpSearchForSectionIndex_V7","symbol_ids":["ApiSetpSearchForSectionIndex_V7"]}
 {"@id":"EtwpFlushUmLogger","symbol_ids":["EtwpFlushUmLogger"]}
 {"@id":"LdrHotPatchNotify","symbol_ids":["LdrHotPatchNotify"]}
 {"@id":"NtSetSystemInformation","symbol_ids":["NtSetSystemInformation","ZwSetSystemInformation"]}
@@ -11,6 +10,7 @@
 {"@id":"RtlpCopyLegacyContextArm","symbol_ids":["RtlpCopyLegacyContextArm"]}
 {"@id":"RtlpCopyRemoteDebugInformation","symbol_ids":["RtlpCopyRemoteDebugInformation"]}
 {"@id":"RtlpHpExtrasGet","symbol_ids":["RtlpHpExtrasGet"]}
+{"@id":"RtlpHpLfhSlotActiveSubsegmentReset","symbol_ids":["RtlpHpLfhSlotActiveSubsegmentReset"]}
 {"@id":"RtlpHpSegReportSegment","symbol_ids":["RtlpHpSegReportSegment"]}
 {"@id":"TppAllocAlpcCompletion","symbol_ids":["TppAllocAlpcCompletion"]}
 {"@id":"_strupr","symbol_ids":["_strupr"]}

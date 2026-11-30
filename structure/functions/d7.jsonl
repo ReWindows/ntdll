@@ -1,5 +1,6 @@
 {"@id":"LdrQueryNextListEntry32","symbol_ids":["LdrQueryNextListEntry32"]}
 {"@id":"LdrpAcquireLoaderLock","symbol_ids":["LdrpAcquireLoaderLock"]}
+{"@id":"LdrpFindLoadedEnclaveModule","symbol_ids":["LdrpFindLoadedEnclaveModule"]}
 {"@id":"NtAlpcRevokeSecurityContext","symbol_ids":["NtAlpcRevokeSecurityContext","ZwAlpcRevokeSecurityContext"]}
 {"@id":"NtdllDefWindowProc_W","symbol_ids":["NtdllDefWindowProc_W"]}
 {"@id":"NtdllEditWndProc_A","symbol_ids":["NtdllEditWndProc_A"]}
@@ -12,3 +13,5 @@
 {"@id":"RtlpLogHeapFreeEvent","symbol_ids":["RtlpLogHeapFreeEvent"]}
 {"@id":"WerpBreakIntoDebuggerIfPresent","symbol_ids":["WerpBreakIntoDebuggerIfPresent"]}
 {"@id":"_ultow_s","symbol_ids":["_ultow_s"]}
+{"@id":"chunkcopy_core","symbol_ids":["chunkcopy_core"]}
+{"@id":"chunkset_core#1","symbol_ids":["chunkset_core"]}

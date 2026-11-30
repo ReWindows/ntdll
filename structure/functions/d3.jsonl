@@ -1,5 +1,4 @@
 {"@id":"DbgBreakPointWithStatus","symbol_ids":["DbgBreakPointWithStatus","RtlpBreakWithStatusInstruction"]}
-{"@id":"GetResourceDirectoryEntry","symbol_ids":["GetResourceDirectoryEntry"]}
 {"@id":"LdrpResSetFilePointer","symbol_ids":["LdrpResSetFilePointer"]}
 {"@id":"NtMapUserPhysicalPagesScatter","symbol_ids":["NtMapUserPhysicalPagesScatter","ZwMapUserPhysicalPagesScatter"]}
 {"@id":"NtRecoverTransactionManager","symbol_ids":["NtRecoverTransactionManager","ZwRecoverTransactionManager"]}
@@ -16,7 +15,8 @@
 {"@id":"RtlUpdateTimer$fin$1","symbol_ids":["RtlUpdateTimer$fin$1"]}
 {"@id":"RtlpAddKnownAce","symbol_ids":["RtlpAddKnownAce"]}
 {"@id":"RtlpCtContextInit","symbol_ids":["RtlpCtContextInit"]}
-{"@id":"RtlpHpUnlockHeapForCloning","symbol_ids":["RtlpHpUnlockHeapForCloning"]}
+{"@id":"RtlpGetCurrentProcessorNumberInitialize","symbol_ids":["RtlpGetCurrentProcessorNumberInitialize"]}
+{"@id":"RtlpHpVsContextCompactChunks","symbol_ids":["RtlpHpVsContextCompactChunks"]}
 {"@id":"RtlpPossibleDeadlock$filt$0","symbol_ids":["RtlpPossibleDeadlock$filt$0"]}
 {"@id":"TppCleanupGroupMemberDestroy$fin$1","symbol_ids":["TppCleanupGroupMemberDestroy$fin$1"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}

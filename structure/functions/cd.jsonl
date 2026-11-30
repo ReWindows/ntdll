@@ -1,4 +1,4 @@
-{"@id":"CsrIdentifyAlertableThread","symbol_ids":["CsrIdentifyAlertableThread","WinSqmStartSqmOptinListener"]}
+{"@id":"CsrIdentifyAlertableThread","symbol_ids":["CsrIdentifyAlertableThread","CsrpHeapCommitRoutine","LdrSetAppCompatDllRedirectionCallback","MatchAll","RtlAddRefMemoryStream","RtlInitializeAtomPackage","RtlReleaseMemoryStream","RtlReportSqmEscalation","RtlSetThreadPoolStartFunc","RtlpFcNoopCallback","SwitchedRtlGetVersion_Current","WinSqmCheckEscalationAddToStreamEx","WinSqmCheckEscalationSetDWORD","WinSqmCheckEscalationSetDWORD64","WinSqmCheckEscalationSetString","WinSqmEventEnabled","WinSqmEventWrite","WinSqmGetEscalationRuleStatus","WinSqmIsOptedIn","WinSqmIsOptedInEx","WinSqmStartSqmOptinListener","zRtlAvoidAlloccalloc"]}
 {"@id":"EtwpFindRegistration","symbol_ids":["EtwpFindRegistration"]}
 {"@id":"EtwpGetTimeZoneInformation","symbol_ids":["EtwpGetTimeZoneInformation"]}
 {"@id":"EtwpTrackRegBinaryInfo","symbol_ids":["EtwpTrackRegBinaryInfo"]}
@@ -8,9 +8,10 @@
 {"@id":"RtlInitializeHeapGC","symbol_ids":["RtlInitializeHeapGC"]}
 {"@id":"RtlpFreeActivationContextStackFrame","symbol_ids":["RtlpFreeActivationContextStackFrame"]}
 {"@id":"RtlpGetStackLimits","symbol_ids":["RtlpGetStackLimits"]}
+{"@id":"RtlpHpLfhContextFree","symbol_ids":["RtlpHpLfhContextFree"]}
 {"@id":"RtlpOpenImageFileOptionsKeyEx","symbol_ids":["RtlpOpenImageFileOptionsKeyEx"]}
-{"@id":"RtlpTpWorkCallbackXfgThunk","symbol_ids":["RtlpTpWorkCallbackXfgThunk"]}
 {"@id":"SbGetContextDetailsById","symbol_ids":["SbGetContextDetailsById"]}
 {"@id":"WerEscalationLazyInit","symbol_ids":["WerEscalationLazyInit"]}
 {"@id":"Xp10BuildAndWriteHuffmanEncodings","symbol_ids":["Xp10BuildAndWriteHuffmanEncodings"]}
+{"@id":"scan_tree","symbol_ids":["scan_tree"]}
 {"@id":"swscanf_s","symbol_ids":["swscanf_s"]}

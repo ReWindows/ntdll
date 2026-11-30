@@ -8,9 +8,9 @@
 {"@id":"RtlQueryWnfStateDataWithExplicitScope","symbol_ids":["RtlQueryWnfStateDataWithExplicitScope"]}
 {"@id":"RtlSetAllBitsEx","symbol_ids":["RtlSetAllBitsEx"]}
 {"@id":"RtlpFindActivationContextSection_FillOutReturnedData","symbol_ids":["RtlpFindActivationContextSection_FillOutReturnedData"]}
-{"@id":"RtlpHpScheduleCompaction","symbol_ids":["RtlpHpScheduleCompaction"]}
+{"@id":"RtlpHpFindImageNameInList","symbol_ids":["RtlpHpFindImageNameInList"]}
+{"@id":"RtlpIsProtectedHeap","symbol_ids":["RtlpIsProtectedHeap"]}
 {"@id":"RtlpMuiRegValidateConfigNode","symbol_ids":["RtlpMuiRegValidateConfigNode"]}
 {"@id":"RtlpTpIoDllLoaded$fin$0","symbol_ids":["RtlpTpIoDllLoaded$fin$0"]}
-{"@id":"TppAlpcpCallbackEpilog","symbol_ids":["TppAlpcpCallbackEpilog"]}
-{"@id":"WinSqmSetEscalationInfo","symbol_ids":["WinSqmSetEscalationInfo"]}
+{"@id":"TppAlpcpCallbackEpilog","symbol_ids":["TppAlpcpCallbackEpilog","TppIopCallbackEpilog","TppJobpCallbackEpilog","TppWorkCallbackEpilog"]}
 {"@id":"strtolX","symbol_ids":["strtolX"]}

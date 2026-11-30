@@ -1,7 +1,7 @@
-{"@id":"CsrpHeapCommitRoutine","symbol_ids":["CsrpHeapCommitRoutine"]}
 {"@id":"EtwpShutdownPrivateLoggers","symbol_ids":["EtwpShutdownPrivateLoggers"]}
 {"@id":"LdrpMapResourceFile","symbol_ids":["LdrpMapResourceFile"]}
 {"@id":"LdrpProcessMappedModule","symbol_ids":["LdrpProcessMappedModule"]}
+{"@id":"LdrpResCompareServiceChecksum","symbol_ids":["LdrpResCompareServiceChecksum"]}
 {"@id":"NtMapViewOfSectionEx","symbol_ids":["NtMapViewOfSectionEx","ZwMapViewOfSectionEx"]}
 {"@id":"PsspQueryVmBulkMode","symbol_ids":["PsspQueryVmBulkMode"]}
 {"@id":"ReadString#1","symbol_ids":["ReadString"]}
@@ -12,6 +12,7 @@
 {"@id":"RtlLookupFirstMatchingElementGenericTableAvl","symbol_ids":["RtlLookupFirstMatchingElementGenericTableAvl"]}
 {"@id":"RtlSetImageMitigationPolicy","symbol_ids":["RtlSetImageMitigationPolicy"]}
 {"@id":"RtlpFileIsWin32WithRCManifest","symbol_ids":["RtlpFileIsWin32WithRCManifest"]}
+{"@id":"RtlpHpSegFreeInternal","symbol_ids":["RtlpHpSegFreeInternal"]}
 {"@id":"RtlpInitializeLfhRandomDataArray","symbol_ids":["RtlpInitializeLfhRandomDataArray"]}
 {"@id":"RtlpInsertInvertedFunctionTableEntry","symbol_ids":["RtlpInsertInvertedFunctionTableEntry"]}
 {"@id":"RtlpUpdateTagEntry","symbol_ids":["RtlpUpdateTagEntry"]}

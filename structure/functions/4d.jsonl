@@ -1,5 +1,6 @@
 {"@id":"ApiSetpSearchForApiSet","symbol_ids":["ApiSetpSearchForApiSet"]}
 {"@id":"DbgUiConvertStateChangeStructureEx","symbol_ids":["DbgUiConvertStateChangeStructureEx"]}
+{"@id":"LZ4HC_init_internal","symbol_ids":["LZ4HC_init_internal"]}
 {"@id":"LdrpInitializeTls","symbol_ids":["LdrpInitializeTls"]}
 {"@id":"LdrpLogDbgPrint","symbol_ids":["LdrpLogDbgPrint"]}
 {"@id":"NtQueryInformationByName","symbol_ids":["NtQueryInformationByName","ZwQueryInformationByName"]}
@@ -17,5 +18,4 @@
 {"@id":"RtlpLoadLanguageConfigList","symbol_ids":["RtlpLoadLanguageConfigList"]}
 {"@id":"RtlpWalkHeap","symbol_ids":["RtlpWalkHeap"]}
 {"@id":"TpWaitForWait","symbol_ids":["TpWaitForWait"]}
-{"@id":"WinSqmCheckEscalationSetDWORD64","symbol_ids":["WinSqmCheckEscalationSetDWORD64"]}
 {"@id":"_flsbuf","symbol_ids":["_flsbuf"]}

@@ -4,12 +4,10 @@
 {"@id":"LdrUpdatePackageSearchPath","symbol_ids":["LdrUpdatePackageSearchPath"]}
 {"@id":"LdrpInitializeNode$fin$0","symbol_ids":["LdrpInitializeNode$fin$0"]}
 {"@id":"LdrpLogNewDllLoad","symbol_ids":["LdrpLogNewDllLoad"]}
-{"@id":"MatchAll","symbol_ids":["MatchAll"]}
-{"@id":"Normalization__CanCombineWithStartBase","symbol_ids":["Normalization__CanCombineWithStartBase"]}
 {"@id":"NtAccessCheckAndAuditAlarm","symbol_ids":["NtAccessCheckAndAuditAlarm","ZwAccessCheckAndAuditAlarm"]}
 {"@id":"NtSetBootEntryOrder","symbol_ids":["NtSetBootEntryOrder","ZwSetBootEntryOrder"]}
 {"@id":"PsspDumpObject_Thread","symbol_ids":["PsspDumpObject_Thread"]}
-{"@id":"RtlIsEcCode","symbol_ids":["RtlIsEcCode"]}
+{"@id":"RtlBeginReadTickLock","symbol_ids":["RtlBeginReadTickLock"]}
 {"@id":"RtlLogStackBackTrace","symbol_ids":["RtlLogStackBackTrace"]}
 {"@id":"RtlWakeAddressSingle","symbol_ids":["RtlWakeAddressSingle"]}
 {"@id":"RtlpHeapTrkInterceptor","symbol_ids":["RtlpHeapTrkInterceptor"]}
@@ -18,7 +16,7 @@
 {"@id":"RtlpNotOwnerCriticalSection$filt$0","symbol_ids":["RtlpNotOwnerCriticalSection$filt$0"]}
 {"@id":"TpTrimPools","symbol_ids":["TpTrimPools"]}
 {"@id":"TppExecuteWaitCallback","symbol_ids":["TppExecuteWaitCallback"]}
-{"@id":"WinSqmAddToStream","symbol_ids":["WinSqmAddToStream"]}
+{"@id":"_cpu_check_features_forwarder","symbol_ids":["_cpu_check_features_forwarder"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}
 {"@id":"strspn","symbol_ids":["strspn"]}
 {"@id":"vscan_fn","symbol_ids":["vscan_fn"]}

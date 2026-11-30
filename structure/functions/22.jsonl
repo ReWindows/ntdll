@@ -3,7 +3,6 @@
 {"@id":"KiUserCallForwarder","symbol_ids":["KiUserCallForwarder"]}
 {"@id":"LdrpInitializeThread$fin$0","symbol_ids":["LdrpInitializeThread$fin$0"]}
 {"@id":"LdrpMapDllWithSectionHandle","symbol_ids":["LdrpMapDllWithSectionHandle"]}
-{"@id":"LdrpXfgDispatchRoutineCallback","symbol_ids":["LdrpXfgDispatchRoutineCallback"]}
 {"@id":"NtSetDefaultLocale","symbol_ids":["NtSetDefaultLocale","ZwSetDefaultLocale"]}
 {"@id":"RtlCaptureContext2","symbol_ids":["RtlCaptureContext2"]}
 {"@id":"RtlFindMostSignificantBit","symbol_ids":["RtlFindMostSignificantBit"]}
@@ -12,11 +11,11 @@
 {"@id":"RtlIsNormalizedString","symbol_ids":["RtlIsNormalizedString"]}
 {"@id":"RtlSetOwnerSecurityDescriptor","symbol_ids":["RtlSetOwnerSecurityDescriptor"]}
 {"@id":"RtlWow64GetCurrentCpuArea","symbol_ids":["RtlWow64GetCurrentCpuArea"]}
+{"@id":"RtlpGetProcessRegistryInfo","symbol_ids":["RtlpGetProcessRegistryInfo"]}
 {"@id":"RtlpHpTagQueryTags","symbol_ids":["RtlpHpTagQueryTags"]}
 {"@id":"RtlpRegisterLockedMemoryZone","symbol_ids":["RtlpRegisterLockedMemoryZone"]}
 {"@id":"RtlpTpTimerCallback","symbol_ids":["RtlpTpTimerCallback"]}
 {"@id":"RtlpTpTimerQueueRundown","symbol_ids":["RtlpTpTimerQueueRundown"]}
-{"@id":"RtlpWaitForCriticalSection","symbol_ids":["RtlpWaitForCriticalSection"]}
 {"@id":"TpAllocTimer","symbol_ids":["TpAllocTimer"]}
 {"@id":"TpCallbackDetectedUnrecoverableError","symbol_ids":["TpCallbackDetectedUnrecoverableError"]}
 {"@id":"TpSimpleTryPost$fin$1","symbol_ids":["TpSimpleTryPost$fin$1"]}

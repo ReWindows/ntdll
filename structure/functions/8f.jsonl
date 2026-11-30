@@ -3,8 +3,7 @@
 {"@id":"Normalization__CanCombinableCharactersCombine","symbol_ids":["Normalization__CanCombinableCharactersCombine"]}
 {"@id":"RtlCmEncodeMemIoResource","symbol_ids":["RtlCmEncodeMemIoResource"]}
 {"@id":"RtlCommitDebugInfo","symbol_ids":["RtlCommitDebugInfo"]}
-{"@id":"RtlDebugCompactHeap$fin$1","symbol_ids":["RtlDebugCompactHeap$fin$1"]}
-{"@id":"RtlFinalReleaseOutOfProcessMemoryStream","symbol_ids":["RtlFinalReleaseOutOfProcessMemoryStream","RtlInitMemoryStream","RtlInitOutOfProcessMemoryStream"]}
+{"@id":"RtlDebugCompactHeap$fin$1","symbol_ids":["RtlDebugCompactHeap$fin$1","RtlDebugZeroHeap$fin$1"]}
 {"@id":"RtlIsTextUnicode","symbol_ids":["RtlIsTextUnicode"]}
 {"@id":"RtlLCIDToCultureName","symbol_ids":["RtlLCIDToCultureName"]}
 {"@id":"RtlNumberOfSetBitsEx","symbol_ids":["RtlNumberOfSetBitsEx"]}
@@ -12,7 +11,6 @@
 {"@id":"RtlSidDominates","symbol_ids":["RtlSidDominates"]}
 {"@id":"RtlWow64RequestCrossProcessHeavyFlush","symbol_ids":["RtlWow64RequestCrossProcessHeavyFlush"]}
 {"@id":"RtlpEnsureLiveDeadListsInitialized","symbol_ids":["RtlpEnsureLiveDeadListsInitialized"]}
-{"@id":"RtlpFtInitialize","symbol_ids":["RtlpFtInitialize"]}
 {"@id":"RtlpGetSetBootStatusData","symbol_ids":["RtlpGetSetBootStatusData"]}
 {"@id":"RtlpHpApplySegmentHeapConfigurations","symbol_ids":["RtlpHpApplySegmentHeapConfigurations"]}
 {"@id":"RtlpMatchUILanguage","symbol_ids":["RtlpMatchUILanguage"]}

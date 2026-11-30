@@ -1,4 +1,3 @@
-{"@id":"CompareVersions","symbol_ids":["CompareVersions"]}
 {"@id":"EtwpGetCpuSpeed","symbol_ids":["EtwpGetCpuSpeed"]}
 {"@id":"EtwpWriteToPrivateBuffers$filt$0","symbol_ids":["EtwpWriteToPrivateBuffers$filt$0"]}
 {"@id":"LdrpCallTlsInitializers$filt$0","symbol_ids":["LdrpCallTlsInitializers$filt$0"]}
@@ -12,12 +11,10 @@
 {"@id":"RtlDeregisterWaitEx","symbol_ids":["RtlDeregisterWaitEx"]}
 {"@id":"RtlInitUnicodeString","symbol_ids":["RtlInitUnicodeString"]}
 {"@id":"RtlpDidUnicodeToOemWork","symbol_ids":["RtlpDidUnicodeToOemWork"]}
-{"@id":"RtlpHpFreeWithExceptionProtection","symbol_ids":["RtlpHpFreeWithExceptionProtection"]}
 {"@id":"RtlpHpLargeReAlloc","symbol_ids":["RtlpHpLargeReAlloc"]}
 {"@id":"RtlpQueryPseudoEnvironmentVariable$fin$0","symbol_ids":["RtlpQueryPseudoEnvironmentVariable$fin$0"]}
 {"@id":"RtlpUnwindEpilogue","symbol_ids":["RtlpUnwindEpilogue"]}
-{"@id":"RtlpValidateSDOffsetAndSize","symbol_ids":["RtlpValidateSDOffsetAndSize"]}
 {"@id":"RtlpVirtualPopShadowStack","symbol_ids":["RtlpVirtualPopShadowStack"]}
-{"@id":"TppIopCallbackEpilog","symbol_ids":["TppIopCallbackEpilog","TppJobpCallbackEpilog","TppWorkCallbackEpilog"]}
 {"@id":"_handle_qnan1","symbol_ids":["_handle_qnan1"]}
+{"@id":"inflate","symbol_ids":["inflate"]}
 {"@id":"wcsncat_s","symbol_ids":["wcsncat_s"]}

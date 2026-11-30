@@ -3,6 +3,7 @@
 {"@id":"NtCreateDirectoryObjectEx","symbol_ids":["NtCreateDirectoryObjectEx","ZwCreateDirectoryObjectEx"]}
 {"@id":"NtSetInformationWorkerFactory","symbol_ids":["NtSetInformationWorkerFactory","ZwSetInformationWorkerFactory"]}
 {"@id":"RtlCompareMemoryUlong","symbol_ids":["RtlCompareMemoryUlong"]}
+{"@id":"RtlDecompressBufferDeflateZlib","symbol_ids":["RtlDecompressBufferDeflateZlib"]}
 {"@id":"RtlEmptyAtomTable","symbol_ids":["RtlEmptyAtomTable"]}
 {"@id":"RtlEqualString","symbol_ids":["RtlEqualString"]}
 {"@id":"RtlFindLongestRunClear","symbol_ids":["RtlFindLongestRunClear"]}
@@ -11,11 +12,10 @@
 {"@id":"RtlSetEnvironmentVariable","symbol_ids":["RtlSetEnvironmentVariable"]}
 {"@id":"RtlSidEqualLevel","symbol_ids":["RtlSidEqualLevel"]}
 {"@id":"RtlpFcAllocateChangeRegistration","symbol_ids":["RtlpFcAllocateChangeRegistration"]}
-{"@id":"RtlpFcQueryAllInternalFeatureConfigurationsFromBuffers","symbol_ids":["RtlpFcQueryAllInternalFeatureConfigurationsFromBuffers"]}
-{"@id":"RtlpHeapTrkGenerateHashRandoms","symbol_ids":["RtlpHeapTrkGenerateHashRandoms"]}
 {"@id":"SwapSplayLinks","symbol_ids":["SwapSplayLinks"]}
 {"@id":"TpSimpleTryPost","symbol_ids":["TpSimpleTryPost"]}
 {"@id":"TppDirectExecuteCallback","symbol_ids":["TppDirectExecuteCallback"]}
 {"@id":"TppSetTimer","symbol_ids":["TppSetTimer"]}
 {"@id":"_memicmp","symbol_ids":["_memicmp"]}
 {"@id":"mbtowc","symbol_ids":["mbtowc"]}
+{"@id":"send_tree","symbol_ids":["send_tree"]}

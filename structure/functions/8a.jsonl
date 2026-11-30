@@ -1,5 +1,4 @@
 {"@id":"LdrUnlockLoaderLock","symbol_ids":["LdrUnlockLoaderLock"]}
-{"@id":"LdrpCodeAuthzCheckDllAllowed","symbol_ids":["LdrpCodeAuthzCheckDllAllowed"]}
 {"@id":"LdrpGetFromMUIMemCache","symbol_ids":["LdrpGetFromMUIMemCache"]}
 {"@id":"LdrpInitializeApplicationVerifierPackage","symbol_ids":["LdrpInitializeApplicationVerifierPackage"]}
 {"@id":"LdrpPayloadRestrictionMitigationsEnabled","symbol_ids":["LdrpPayloadRestrictionMitigationsEnabled"]}
@@ -15,6 +14,6 @@
 {"@id":"RtlDecompressFragment","symbol_ids":["RtlDecompressFragment"]}
 {"@id":"RtlSetCurrentEnvironment","symbol_ids":["RtlSetCurrentEnvironment"]}
 {"@id":"RtlpHpStackTraceHeapDestroy","symbol_ids":["RtlpHpStackTraceHeapDestroy"]}
-{"@id":"RtlpPerformHeapMaintenance","symbol_ids":["RtlpPerformHeapMaintenance"]}
+{"@id":"RtlpSysVolAllocate","symbol_ids":["RtlpSysVolAllocate"]}
 {"@id":"RtlpTpInitializeData","symbol_ids":["RtlpTpInitializeData"]}
 {"@id":"TpAllocCleanupGroup","symbol_ids":["TpAllocCleanupGroup"]}

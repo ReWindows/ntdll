@@ -7,10 +7,11 @@
 {"@id":"PsspSampleCounters","symbol_ids":["PsspSampleCounters"]}
 {"@id":"RtlCreateUserStack$filt$1","symbol_ids":["RtlCreateUserStack$filt$1"]}
 {"@id":"RtlDebugGetUserInfoHeap$filt$0","symbol_ids":["RtlDebugGetUserInfoHeap$filt$0"]}
-{"@id":"RtlDeleteUmsThreadContext","symbol_ids":["RtlDeleteUmsThreadContext","RtlExecuteUmsThread"]}
+{"@id":"RtlFreeHeap$filt$0","symbol_ids":["RtlFreeHeap$filt$0"]}
 {"@id":"RtlIsCapabilitySid","symbol_ids":["RtlIsCapabilitySid"]}
 {"@id":"RtlIsMultiSessionSku","symbol_ids":["RtlIsMultiSessionSku"]}
 {"@id":"RtlLockModuleSection","symbol_ids":["RtlLockModuleSection"]}
+{"@id":"RtlLogUnexpectedCodepath","symbol_ids":["RtlLogUnexpectedCodepath"]}
 {"@id":"RtlQueryInformationAcl","symbol_ids":["RtlQueryInformationAcl"]}
 {"@id":"RtlQueryProcessDebugInformation","symbol_ids":["RtlQueryProcessDebugInformation"]}
 {"@id":"RtlUnsubscribeFromFeatureUsageNotifications","symbol_ids":["RtlUnsubscribeFromFeatureUsageNotifications"]}
@@ -19,9 +20,7 @@
 {"@id":"RtlpConvertToAutoInheritSecurityObject","symbol_ids":["RtlpConvertToAutoInheritSecurityObject"]}
 {"@id":"RtlpCreateSplitBlock","symbol_ids":["RtlpCreateSplitBlock"]}
 {"@id":"RtlpDeCommitQueryDebugInfo","symbol_ids":["RtlpDeCommitQueryDebugInfo"]}
-{"@id":"RtlpGetFreeBlockInsidePageBoundaries","symbol_ids":["RtlpGetFreeBlockInsidePageBoundaries"]}
 {"@id":"RtlpGetRegistryHandle","symbol_ids":["RtlpGetRegistryHandle"]}
-{"@id":"RtlpHashStringToAtom","symbol_ids":["RtlpHashStringToAtom"]}
 {"@id":"RtlpLogHeapSubSegmentInitialize","symbol_ids":["RtlpLogHeapSubSegmentInitialize"]}
 {"@id":"RtlpMoveActCtxToFreeList","symbol_ids":["RtlpMoveActCtxToFreeList"]}
 {"@id":"RtlpRunOnceWaitForInit","symbol_ids":["RtlpRunOnceWaitForInit"]}

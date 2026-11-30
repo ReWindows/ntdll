@@ -2,6 +2,7 @@
 {"@id":"LdrpAllocateTlsEntry","symbol_ids":["LdrpAllocateTlsEntry"]}
 {"@id":"NtCreateSymbolicLinkObject","symbol_ids":["NtCreateSymbolicLinkObject","ZwCreateSymbolicLinkObject"]}
 {"@id":"NtFlushKey","symbol_ids":["NtFlushKey","ZwFlushKey"]}
+{"@id":"RtlCompressBufferDeflateZlib","symbol_ids":["RtlCompressBufferDeflateZlib"]}
 {"@id":"RtlGetFeatureToggleConfiguration","symbol_ids":["RtlGetFeatureToggleConfiguration"]}
 {"@id":"RtlInitializeCriticalSectionAndSpinCount","symbol_ids":["RtlInitializeCriticalSectionAndSpinCount"]}
 {"@id":"RtlIsZeroMemory","symbol_ids":["RtlIsZeroMemory"]}
@@ -12,9 +13,8 @@
 {"@id":"RtlpCommitQueryDebugInfo","symbol_ids":["RtlpCommitQueryDebugInfo"]}
 {"@id":"RtlpCreateSerializationGroup","symbol_ids":["RtlpCreateSerializationGroup"]}
 {"@id":"RtlpFlsFree","symbol_ids":["RtlpFlsFree"]}
-{"@id":"RtlpFreeEnvironmentHashTable","symbol_ids":["RtlpFreeEnvironmentHashTable"]}
 {"@id":"RtlpHeapHandleError","symbol_ids":["RtlpHeapHandleError"]}
-{"@id":"RtlpHpTagMappingComparison","symbol_ids":["RtlpHpTagMappingComparison"]}
+{"@id":"RtlpHpLfhSubsegmentCommitBlock","symbol_ids":["RtlpHpLfhSubsegmentCommitBlock"]}
 {"@id":"RtlpHpVaMgrAlloc","symbol_ids":["RtlpHpVaMgrAlloc"]}
 {"@id":"RtlpStackDbEntryCleanup","symbol_ids":["RtlpStackDbEntryCleanup"]}
 {"@id":"TppAreNodeWorkersSteadyState","symbol_ids":["TppAreNodeWorkersSteadyState"]}

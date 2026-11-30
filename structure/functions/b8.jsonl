@@ -8,14 +8,14 @@
 {"@id":"NtReadFileScatter","symbol_ids":["NtReadFileScatter","ZwReadFileScatter"]}
 {"@id":"NtWaitHighEventPair","symbol_ids":["NtWaitHighEventPair","ZwWaitHighEventPair"]}
 {"@id":"NtdllEditWndProc_W","symbol_ids":["NtdllEditWndProc_W"]}
+{"@id":"RtlDecompressBufferDeflateRaw","symbol_ids":["RtlDecompressBufferDeflateRaw"]}
 {"@id":"RtlDeleteResource","symbol_ids":["RtlDeleteResource"]}
 {"@id":"RtlDeleteTimerQueueEx$fin$1","symbol_ids":["RtlDeleteTimerQueueEx$fin$1"]}
 {"@id":"RtlFindMessage","symbol_ids":["RtlFindMessage"]}
 {"@id":"RtlIntegerToUnicode","symbol_ids":["RtlIntegerToUnicode"]}
-{"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0","symbol_ids":["RtlUpcaseUnicodeStringToCountedOemString$fin$0"]}
 {"@id":"RtlWakeAddressAllNoFence","symbol_ids":["RtlWakeAddressAllNoFence"]}
 {"@id":"RtlpExtendedHeapInformationGenerator","symbol_ids":["RtlpExtendedHeapInformationGenerator"]}
+{"@id":"RtlpFlsHeapFree","symbol_ids":["RtlpFlsHeapFree"]}
 {"@id":"RtlpHpLargeAllocSizeInternal","symbol_ids":["RtlpHpLargeAllocSizeInternal"]}
 {"@id":"RtlpUpdateUCRIndexRemove","symbol_ids":["RtlpUpdateUCRIndexRemove"]}
-{"@id":"RtlpValidTrustSubjectContext","symbol_ids":["RtlpValidTrustSubjectContext"]}
 {"@id":"TpSetTimer","symbol_ids":["TpSetTimer"]}

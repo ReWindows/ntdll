@@ -1,3 +1,4 @@
+{"@id":"LdrpAcquireSchedulerSharedDataSlot","symbol_ids":["LdrpAcquireSchedulerSharedDataSlot"]}
 {"@id":"LdrpCreateSoftwareEnclave","symbol_ids":["LdrpCreateSoftwareEnclave"]}
 {"@id":"LdrpProtectedCopyMemory$filt$0","symbol_ids":["LdrpProtectedCopyMemory$filt$0"]}
 {"@id":"LdrpSetModuleSigningLevel","symbol_ids":["LdrpSetModuleSigningLevel"]}
@@ -7,7 +8,7 @@
 {"@id":"RtlConvertToAutoInheritSecurityObject","symbol_ids":["RtlConvertToAutoInheritSecurityObject"]}
 {"@id":"RtlFreeThreadActivationContextStack","symbol_ids":["RtlFreeThreadActivationContextStack"]}
 {"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion","symbol_ids":["RtlUnsubscribeWnfNotificationWaitForCompletion"]}
-{"@id":"RtlpHpCheckAllocationSizeLimit","symbol_ids":["RtlpHpCheckAllocationSizeLimit"]}
+{"@id":"RtlpHpLargeAllocGetMetadata","symbol_ids":["RtlpHpLargeAllocGetMetadata"]}
 {"@id":"RtlpHpSizeHeapInternal","symbol_ids":["RtlpHpSizeHeapInternal"]}
 {"@id":"RtlpHpStackDbAllocRoutine","symbol_ids":["RtlpHpStackDbAllocRoutine"]}
 {"@id":"RtlpNormalizeStringWorker","symbol_ids":["RtlpNormalizeStringWorker"]}
@@ -15,3 +16,4 @@
 {"@id":"TppCallbackPerformDeferredWork","symbol_ids":["TppCallbackPerformDeferredWork"]}
 {"@id":"_makepath_s","symbol_ids":["_makepath_s"]}
 {"@id":"_wcslwr","symbol_ids":["_wcslwr"]}
+{"@id":"gen_bitlen","symbol_ids":["gen_bitlen"]}

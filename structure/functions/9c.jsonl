@@ -1,13 +1,13 @@
 {"@id":"AVrfpChainDuplicateVerificationLayers","symbol_ids":["AVrfpChainDuplicateVerificationLayers"]}
 {"@id":"EtwSendNotification","symbol_ids":["EtwSendNotification"]}
-{"@id":"LdrpUndoPatchImage","symbol_ids":["LdrpUndoPatchImage"]}
+{"@id":"GetGlobalizationUserModelType","symbol_ids":["GetGlobalizationUserModelType"]}
 {"@id":"LdrpUnloadNode","symbol_ids":["LdrpUnloadNode"]}
+{"@id":"NtAlertMultipleThreadByThreadId","symbol_ids":["NtAlertMultipleThreadByThreadId","ZwAlertMultipleThreadByThreadId"]}
 {"@id":"NtQueryDriverEntryOrder","symbol_ids":["NtQueryDriverEntryOrder","ZwQueryDriverEntryOrder"]}
 {"@id":"NtQueryFullAttributesFile","symbol_ids":["NtQueryFullAttributesFile","ZwQueryFullAttributesFile"]}
 {"@id":"RtlEqualLuid","symbol_ids":["RtlEqualLuid"]}
 {"@id":"RtlInitializeHeapManager","symbol_ids":["RtlInitializeHeapManager"]}
 {"@id":"RtlpComputeCrcInternal","symbol_ids":["RtlpComputeCrcInternal"]}
-{"@id":"RtlpFtGetConfigurationFlags","symbol_ids":["RtlpFtGetConfigurationFlags"]}
 {"@id":"RtlpGrowBlockInPlace","symbol_ids":["RtlpGrowBlockInPlace"]}
 {"@id":"RtlpHeapTrkTrackAdd","symbol_ids":["RtlpHeapTrkTrackAdd"]}
 {"@id":"RtlpHpFreeHeap","symbol_ids":["RtlpHpFreeHeap"]}

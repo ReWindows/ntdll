@@ -1,5 +1,6 @@
 {"@id":"EtwDeliverDataBlock","symbol_ids":["EtwDeliverDataBlock"]}
 {"@id":"EtwpNotificationThread","symbol_ids":["EtwpNotificationThread"]}
+{"@id":"EtwpProcessInternalNotification","symbol_ids":["EtwpProcessInternalNotification"]}
 {"@id":"LdrQueryModuleInfoLocalLoaderUnlock","symbol_ids":["LdrQueryModuleInfoLocalLoaderUnlock"]}
 {"@id":"LdrpLoadWow64","symbol_ids":["LdrpLoadWow64"]}
 {"@id":"NtRequestWaitReplyPort","symbol_ids":["NtRequestWaitReplyPort","ZwRequestWaitReplyPort"]}
@@ -8,15 +9,14 @@
 {"@id":"NtdllGhostWndProc_A","symbol_ids":["NtdllGhostWndProc_A"]}
 {"@id":"RtlCopyMappedMemory","symbol_ids":["RtlCopyMappedMemory"]}
 {"@id":"RtlFcpCompareFeatureToFeature","symbol_ids":["RtlFcpCompareFeatureToFeature"]}
-{"@id":"RtlInitializeConditionVariable","symbol_ids":["RtlInitializeConditionVariable"]}
+{"@id":"RtlInitializeConditionVariable","symbol_ids":["RtlInitializeConditionVariable","RtlInitializeSRWLock","RtlRunOnceInitialize"]}
 {"@id":"RtlInstallFunctionTableCallback","symbol_ids":["RtlInstallFunctionTableCallback"]}
 {"@id":"RtlIsPartialPlaceholderFileHandle","symbol_ids":["RtlIsPartialPlaceholderFileHandle"]}
 {"@id":"RtlQueryImageMitigationPolicy","symbol_ids":["RtlQueryImageMitigationPolicy"]}
 {"@id":"RtlReleaseActivationContext","symbol_ids":["RtlReleaseActivationContext"]}
 {"@id":"RtlpFreeTebLanguageList","symbol_ids":["RtlpFreeTebLanguageList"]}
-{"@id":"RtlpHasMachineUILock","symbol_ids":["RtlpHasMachineUILock"]}
+{"@id":"RtlpHpVaMgrCtxCommit","symbol_ids":["RtlpHpVaMgrCtxCommit"]}
 {"@id":"RtlpMuiRegGetString","symbol_ids":["RtlpMuiRegGetString"]}
 {"@id":"RtlpTimeToTimeFieldsNoLeapSeconds","symbol_ids":["RtlpTimeToTimeFieldsNoLeapSeconds"]}
-{"@id":"XSaveSHelper","symbol_ids":["XSaveSHelper"]}
 {"@id":"__memset_spec_alt","symbol_ids":["__memset_spec_alt"]}
 {"@id":"tolower","symbol_ids":["tolower"]}

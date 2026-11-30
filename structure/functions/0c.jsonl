@@ -11,6 +11,8 @@
 {"@id":"RtlpGenerateInheritedAce","symbol_ids":["RtlpGenerateInheritedAce"]}
 {"@id":"RtlpGetDynamicTimeZoneInfoHandle","symbol_ids":["RtlpGetDynamicTimeZoneInfoHandle"]}
 {"@id":"RtlpGetVolumeHandle","symbol_ids":["RtlpGetVolumeHandle"]}
+{"@id":"RtlpHpEnvAcquireGlobalLockExclusive","symbol_ids":["RtlpHpEnvAcquireGlobalLockExclusive"]}
+{"@id":"RtlpHpLfhContextTlsCleanup","symbol_ids":["RtlpHpLfhContextTlsCleanup"]}
 {"@id":"RtlpHpSegPageRangeCoalesce","symbol_ids":["RtlpHpSegPageRangeCoalesce"]}
-{"@id":"SbAtomicCaptureContextGuid","symbol_ids":["SbAtomicCaptureContextGuid"]}
+{"@id":"ScpCfgICallHandler_ES","symbol_ids":["ScpCfgICallHandler_ES"]}
 {"@id":"_wtol","symbol_ids":["_wtol"]}

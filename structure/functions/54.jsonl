@@ -1,4 +1,3 @@
-{"@id":"DWORDToBigEndian","symbol_ids":["DWORDToBigEndian"]}
 {"@id":"NtFlushBuffersFileEx","symbol_ids":["NtFlushBuffersFileEx","ZwFlushBuffersFileEx"]}
 {"@id":"NtGetCurrentProcessorNumber","symbol_ids":["NtGetCurrentProcessorNumber","ZwGetCurrentProcessorNumber"]}
 {"@id":"NtOpenKeyTransactedEx","symbol_ids":["NtOpenKeyTransactedEx","ZwOpenKeyTransactedEx"]}
@@ -8,6 +7,7 @@
 {"@id":"RtlCompressWorkSpaceSizeXpressLz","symbol_ids":["RtlCompressWorkSpaceSizeXpressLz"]}
 {"@id":"RtlGenerate8dot3Name","symbol_ids":["RtlGenerate8dot3Name"]}
 {"@id":"RtlpApplyAclToObject","symbol_ids":["RtlpApplyAclToObject"]}
+{"@id":"RtlpHpFreeHeapInternal","symbol_ids":["RtlpHpFreeHeapInternal"]}
 {"@id":"RtlpHpVsContextGrowInPlace","symbol_ids":["RtlpHpVsContextGrowInPlace"]}
 {"@id":"RtlpPopulateContext","symbol_ids":["RtlpPopulateContext"]}
 {"@id":"TppPoolpFree$fin$0","symbol_ids":["TppPoolpFree$fin$0"]}

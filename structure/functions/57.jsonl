@@ -1,9 +1,7 @@
 {"@id":"A_SHAInit","symbol_ids":["A_SHAInit"]}
-{"@id":"FindDirectoryEntry","symbol_ids":["FindDirectoryEntry"]}
 {"@id":"LdrpObtainLockedEnclave","symbol_ids":["LdrpObtainLockedEnclave"]}
 {"@id":"NtCancelIoFile","symbol_ids":["NtCancelIoFile","ZwCancelIoFile"]}
 {"@id":"NtQueryDirectoryFile","symbol_ids":["NtQueryDirectoryFile","ZwQueryDirectoryFile"]}
-{"@id":"RXactpOpenTargetKey","symbol_ids":["RXactpOpenTargetKey"]}
 {"@id":"RtlInitUTF8String","symbol_ids":["RtlInitUTF8String"]}
 {"@id":"RtlpCoalesceFreeBlocks","symbol_ids":["RtlpCoalesceFreeBlocks"]}
 {"@id":"RtlpHeapLogRangeDestroy","symbol_ids":["RtlpHeapLogRangeDestroy"]}

@@ -5,9 +5,11 @@
 {"@id":"NtInitializeRegistry","symbol_ids":["NtInitializeRegistry","ZwInitializeRegistry"]}
 {"@id":"NtOpenKeyEx","symbol_ids":["NtOpenKeyEx","ZwOpenKeyEx"]}
 {"@id":"NtOpenProcessToken","symbol_ids":["NtOpenProcessToken","ZwOpenProcessToken"]}
+{"@id":"NtSetEventEx","symbol_ids":["NtSetEventEx","ZwSetEventEx"]}
 {"@id":"RtlRemoveVectoredContinueHandler","symbol_ids":["RtlRemoveVectoredContinueHandler"]}
 {"@id":"RtlpCapabilityCheckSystemCapability","symbol_ids":["RtlpCapabilityCheckSystemCapability"]}
 {"@id":"RtlpCreateUCREntry","symbol_ids":["RtlpCreateUCREntry"]}
+{"@id":"RtlpHeapTrkIsHeapValidCallback","symbol_ids":["RtlpHeapTrkIsHeapValidCallback"]}
 {"@id":"RtlpProtectHeap","symbol_ids":["RtlpProtectHeap"]}
 {"@id":"RtlpQueryRegistryDirect","symbol_ids":["RtlpQueryRegistryDirect"]}
 {"@id":"strnlen","symbol_ids":["strnlen"]}

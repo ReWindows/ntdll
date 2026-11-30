@@ -1,6 +1,4 @@
 {"@id":"EtwpProviderArrivalCallback","symbol_ids":["EtwpProviderArrivalCallback"]}
-{"@id":"Feature_2838281531__private_IsEnabledDeviceUsage","symbol_ids":["Feature_2838281531__private_IsEnabledDeviceUsage"]}
-{"@id":"LdrStandardizeSystemPath","symbol_ids":["LdrStandardizeSystemPath"]}
 {"@id":"NtQueryPerformanceCounter","symbol_ids":["NtQueryPerformanceCounter","ZwQueryPerformanceCounter"]}
 {"@id":"RtlCreateQueryDebugBuffer","symbol_ids":["RtlCreateQueryDebugBuffer"]}
 {"@id":"RtlSetBitEx","symbol_ids":["RtlSetBitEx"]}
@@ -10,9 +8,11 @@
 {"@id":"RtlpGetBlockSizeEx","symbol_ids":["RtlpGetBlockSizeEx"]}
 {"@id":"RtlpHpLfhSubsegmentFree","symbol_ids":["RtlpHpLfhSubsegmentFree"]}
 {"@id":"RtlpHpStackTraceHeapGetContext","symbol_ids":["RtlpHpStackTraceHeapGetContext"]}
+{"@id":"RtlpHpTagFreeHeap","symbol_ids":["RtlpHpTagFreeHeap"]}
 {"@id":"RtlpLogHeapCommit","symbol_ids":["RtlpLogHeapCommit"]}
 {"@id":"RtlpTimeFieldsToTimeNoLeapSeconds","symbol_ids":["RtlpTimeFieldsToTimeNoLeapSeconds"]}
-{"@id":"RtlpWow64CtxToAmd64","symbol_ids":["RtlpWow64CtxToAmd64"]}
 {"@id":"TpPoolReferenceExistingGlobalPool","symbol_ids":["TpPoolReferenceExistingGlobalPool"]}
 {"@id":"TppETWPoolClose","symbol_ids":["TppETWPoolClose"]}
 {"@id":"TppJobpExecuteCallback","symbol_ids":["TppJobpExecuteCallback"]}
+{"@id":"_guard_check_icall$thunk$15021643654165956172","symbol_ids":["_guard_check_icall$thunk$15021643654165956172"]}
+{"@id":"flush_pending","symbol_ids":["flush_pending"]}

@@ -3,7 +3,6 @@
 {"@id":"LdrpFreeLoadContextOfNode","symbol_ids":["LdrpFreeLoadContextOfNode"]}
 {"@id":"LdrpFreeReplacedModule","symbol_ids":["LdrpFreeReplacedModule"]}
 {"@id":"LdrpLoadDll","symbol_ids":["LdrpLoadDll"]}
-{"@id":"LdrpXfgCheckRoutineCallback","symbol_ids":["LdrpXfgCheckRoutineCallback"]}
 {"@id":"NtAddDriverEntry","symbol_ids":["NtAddDriverEntry","ZwAddDriverEntry"]}
 {"@id":"NtCreateToken","symbol_ids":["NtCreateToken","ZwCreateToken"]}
 {"@id":"NtDelayExecution","symbol_ids":["NtDelayExecution","ZwDelayExecution"]}
@@ -14,10 +13,11 @@
 {"@id":"RtlAllocateAndInitializeSid","symbol_ids":["RtlAllocateAndInitializeSid"]}
 {"@id":"RtlGuardCheckImageBase","symbol_ids":["RtlGuardCheckImageBase"]}
 {"@id":"RtlSetEnvironmentStrings","symbol_ids":["RtlSetEnvironmentStrings"]}
-{"@id":"RtlpFcBufferManagerReferenceBuffers","symbol_ids":["RtlpFcBufferManagerReferenceBuffers"]}
+{"@id":"RtlpHpEnvAccessByte","symbol_ids":["RtlpHpEnvAccessByte"]}
 {"@id":"RtlpHpReAllocWithExceptionProtection","symbol_ids":["RtlpHpReAllocWithExceptionProtection"]}
 {"@id":"RtlpQueryDiskSpeedPolicy","symbol_ids":["RtlpQueryDiskSpeedPolicy"]}
 {"@id":"RtlpWnfWalkUserSubscriptionList","symbol_ids":["RtlpWnfWalkUserSubscriptionList"]}
 {"@id":"TpAllocPoolInternal$fin$0","symbol_ids":["TpAllocPoolInternal$fin$0"]}
 {"@id":"TppPoolpFree","symbol_ids":["TppPoolpFree"]}
+{"@id":"inflateResetKeep","symbol_ids":["inflateResetKeep"]}
 {"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}

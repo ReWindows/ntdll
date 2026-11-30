@@ -1,7 +1,5 @@
 {"@id":"EtwpCheckForEnoughStackSpace$filt$0","symbol_ids":["EtwpCheckForEnoughStackSpace$filt$0"]}
 {"@id":"LdrpCaptureCriticalThunks","symbol_ids":["LdrpCaptureCriticalThunks"]}
-{"@id":"LdrpGetDelayloadAPIInfo","symbol_ids":["LdrpGetDelayloadAPIInfo"]}
-{"@id":"LdrpInitParallelLoadingSupport","symbol_ids":["LdrpInitParallelLoadingSupport"]}
 {"@id":"NtAlpcCreateSectionView","symbol_ids":["NtAlpcCreateSectionView","ZwAlpcCreateSectionView"]}
 {"@id":"RtlCleanUpTEBLangLists","symbol_ids":["RtlCleanUpTEBLangLists"]}
 {"@id":"RtlGetSystemGlobalData","symbol_ids":["RtlGetSystemGlobalData"]}
@@ -10,6 +8,5 @@
 {"@id":"RtlpAllocateActivationContextStackFrame","symbol_ids":["RtlpAllocateActivationContextStackFrame"]}
 {"@id":"RtlpHpStackTraceSerialize","symbol_ids":["RtlpHpStackTraceSerialize"]}
 {"@id":"RtlpValidFilterAclSubjectContext","symbol_ids":["RtlpValidFilterAclSubjectContext"]}
-{"@id":"WinSqmCommonDatapointSetString","symbol_ids":["WinSqmCommonDatapointSetString"]}
 {"@id":"_iswctype_l","symbol_ids":["_iswctype_l"]}
 {"@id":"_splitpath","symbol_ids":["_splitpath"]}

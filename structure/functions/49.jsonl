@@ -6,8 +6,6 @@
 {"@id":"NtRenameKey","symbol_ids":["NtRenameKey","ZwRenameKey"]}
 {"@id":"NtRequestPort","symbol_ids":["NtRequestPort","ZwRequestPort"]}
 {"@id":"NtStartProfile","symbol_ids":["NtStartProfile","ZwStartProfile"]}
-{"@id":"RtlDequeueUmsCompletionListItems","symbol_ids":["RtlDequeueUmsCompletionListItems"]}
-{"@id":"RtlEndStrongEnumerationHashTable","symbol_ids":["RtlEndStrongEnumerationHashTable"]}
 {"@id":"RtlSetThreadPreferredUILanguages2","symbol_ids":["RtlSetThreadPreferredUILanguages2"]}
 {"@id":"RtlpCreateUserThreadEx","symbol_ids":["RtlpCreateUserThreadEx"]}
 {"@id":"RtlpHpReallocMove","symbol_ids":["RtlpHpReallocMove"]}
@@ -15,6 +13,4 @@
 {"@id":"RtlpRegisterStackTrace","symbol_ids":["RtlpRegisterStackTrace"]}
 {"@id":"RtlpSetInstallLanguage","symbol_ids":["RtlpSetInstallLanguage"]}
 {"@id":"TppETWWorkerNodeSwitch","symbol_ids":["TppETWWorkerNodeSwitch"]}
-{"@id":"WinSqmSetString","symbol_ids":["WinSqmSetString"]}
-{"@id":"Xp10ComputeCrc32","symbol_ids":["Xp10ComputeCrc32"]}
 {"@id":"strtol","symbol_ids":["strtol"]}

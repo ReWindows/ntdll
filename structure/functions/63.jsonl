@@ -1,5 +1,4 @@
 {"@id":"EtwWriteUMSecurityEvent","symbol_ids":["EtwWriteUMSecurityEvent"]}
-{"@id":"HashStringToDwordCaseInsensitiveLen","symbol_ids":["HashStringToDwordCaseInsensitiveLen"]}
 {"@id":"NtAssignProcessToJobObject","symbol_ids":["NtAssignProcessToJobObject","ZwAssignProcessToJobObject"]}
 {"@id":"NtQueryInstallUILanguage","symbol_ids":["NtQueryInstallUILanguage","ZwQueryInstallUILanguage"]}
 {"@id":"NtSetInformationIoRing","symbol_ids":["NtSetInformationIoRing","ZwSetInformationIoRing"]}
@@ -10,8 +9,10 @@
 {"@id":"RtlSetProcessDebugInformation","symbol_ids":["RtlSetProcessDebugInformation"]}
 {"@id":"RtlSplay","symbol_ids":["RtlSplay"]}
 {"@id":"RtlpAllocateTags","symbol_ids":["RtlpAllocateTags"]}
+{"@id":"RtlpDereferenceWnfNameSubscription","symbol_ids":["RtlpDereferenceWnfNameSubscription"]}
 {"@id":"RtlpHpRegisterEnvironment","symbol_ids":["RtlpHpRegisterEnvironment"]}
 {"@id":"RtlpIsUtf8Process","symbol_ids":["RtlpIsUtf8Process"]}
+{"@id":"RtlpSizeHeapInternal","symbol_ids":["RtlpSizeHeapInternal"]}
 {"@id":"RtlpTpWaitRundown","symbol_ids":["RtlpTpWaitRundown"]}
 {"@id":"RtlpValidAttribute","symbol_ids":["RtlpValidAttribute"]}
 {"@id":"RtlpValidCompoundAce","symbol_ids":["RtlpValidCompoundAce"]}

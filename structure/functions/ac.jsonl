@@ -1,6 +1,5 @@
 {"@id":"LdrRscIsTypeExist","symbol_ids":["LdrRscIsTypeExist"]}
 {"@id":"LdrpCfgDispatchRoutineCallback","symbol_ids":["LdrpCfgDispatchRoutineCallback"]}
-{"@id":"LdrpFetchAddressOfSecurityCookie","symbol_ids":["LdrpFetchAddressOfSecurityCookie"]}
 {"@id":"LdrpFreeUnicodeString","symbol_ids":["LdrpFreeUnicodeString"]}
 {"@id":"LdrpLogRelativePathWithAlteredSearchError","symbol_ids":["LdrpLogRelativePathWithAlteredSearchError"]}
 {"@id":"NtGetNotificationResourceManager","symbol_ids":["NtGetNotificationResourceManager","ZwGetNotificationResourceManager"]}
@@ -9,9 +8,11 @@
 {"@id":"ReadUlongFromKey","symbol_ids":["ReadUlongFromKey"]}
 {"@id":"RtlCompareExchangePointerMapping","symbol_ids":["RtlCompareExchangePointerMapping"]}
 {"@id":"RtlRegisterWait$fin$1","symbol_ids":["RtlRegisterWait$fin$1"]}
+{"@id":"RtlpHpLfhSubsegmentReformatCheck","symbol_ids":["RtlpHpLfhSubsegmentReformatCheck"]}
 {"@id":"RtlpReAllocateHeap$filt$2","symbol_ids":["RtlpReAllocateHeap$filt$2"]}
 {"@id":"RtlpValidateLFHBlock","symbol_ids":["RtlpValidateLFHBlock"]}
 {"@id":"TppDirectUnposted","symbol_ids":["TppDirectUnposted"]}
 {"@id":"ValidateStringParameter","symbol_ids":["ValidateStringParameter"]}
 {"@id":"XpressDoHuffmanPass","symbol_ids":["XpressDoHuffmanPass"]}
+{"@id":"_guard_dispatch_icall","symbol_ids":["_guard_dispatch_icall"]}
 {"@id":"_woutput_s","symbol_ids":["_woutput_s"]}

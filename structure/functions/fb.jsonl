@@ -3,6 +3,7 @@
 {"@id":"EtwpRegisterProvider","symbol_ids":["EtwpRegisterProvider"]}
 {"@id":"LdrpCompareResourceNamesWithValidation","symbol_ids":["LdrpCompareResourceNamesWithValidation"]}
 {"@id":"LdrpPinModule","symbol_ids":["LdrpPinModule"]}
+{"@id":"LdrpSaveLocationsSearched","symbol_ids":["LdrpSaveLocationsSearched"]}
 {"@id":"LdrpWriteBackProtectedDelayLoad","symbol_ids":["LdrpWriteBackProtectedDelayLoad"]}
 {"@id":"NtCommitComplete","symbol_ids":["NtCommitComplete","ZwCommitComplete"]}
 {"@id":"NtReadVirtualMemoryEx","symbol_ids":["NtReadVirtualMemoryEx","ZwReadVirtualMemoryEx"]}
@@ -10,11 +11,11 @@
 {"@id":"RtlGetConsoleSessionForegroundProcessId","symbol_ids":["RtlGetConsoleSessionForegroundProcessId"]}
 {"@id":"RtlLargeIntegerToChar","symbol_ids":["RtlLargeIntegerToChar"]}
 {"@id":"RtlQuerySecurityObject","symbol_ids":["RtlQuerySecurityObject"]}
-{"@id":"RtlWow64CallFunction64","symbol_ids":["RtlWow64CallFunction64"]}
+{"@id":"RtlStringLengthWorkerW#1","symbol_ids":["RtlStringLengthWorkerW"]}
+{"@id":"RtlWow64CallFunction64","symbol_ids":["RtlWow64CallFunction64","RtlWow64EnableFsRedirection","RtlWow64EnableFsRedirectionEx","RtlpWow64GetContextOnAmd64","RtlpWow64SetContextOnAmd64"]}
 {"@id":"RtlpAddKnownObjectAce","symbol_ids":["RtlpAddKnownObjectAce"]}
 {"@id":"RtlpGetNextWnfNameSubscription","symbol_ids":["RtlpGetNextWnfNameSubscription"]}
 {"@id":"RtlpModuleEnumeratorCallback","symbol_ids":["RtlpModuleEnumeratorCallback"]}
 {"@id":"RtlpValidateSidBuffer","symbol_ids":["RtlpValidateSidBuffer"]}
-{"@id":"TppCallbackMayRunLongProlog","symbol_ids":["TppCallbackMayRunLongProlog"]}
 {"@id":"iswalpha","symbol_ids":["iswalpha"]}
 {"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

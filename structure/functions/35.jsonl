@@ -3,7 +3,6 @@
 {"@id":"NtAllocateUserPhysicalPagesEx","symbol_ids":["NtAllocateUserPhysicalPagesEx","ZwAllocateUserPhysicalPagesEx"]}
 {"@id":"NtYieldExecution","symbol_ids":["NtYieldExecution","ZwYieldExecution"]}
 {"@id":"NtdllMDIActivateDlgProc_A","symbol_ids":["NtdllMDIActivateDlgProc_A"]}
-{"@id":"RtlCommitMemoryStream","symbol_ids":["RtlCommitMemoryStream"]}
 {"@id":"RtlDebugQueryTagHeap","symbol_ids":["RtlDebugQueryTagHeap"]}
 {"@id":"RtlDecompressBufferXpressHuff","symbol_ids":["RtlDecompressBufferXpressHuff"]}
 {"@id":"RtlDeleteFunctionTable","symbol_ids":["RtlDeleteFunctionTable"]}
@@ -11,13 +10,13 @@
 {"@id":"RtlGetCurrentTransaction","symbol_ids":["RtlGetCurrentTransaction"]}
 {"@id":"RtlInsertElementGenericTableFull","symbol_ids":["RtlInsertElementGenericTableFull"]}
 {"@id":"RtlLookupAtomInAtomTable","symbol_ids":["RtlLookupAtomInAtomTable"]}
-{"@id":"RtlWow64EnableFsRedirection","symbol_ids":["RtlWow64EnableFsRedirection"]}
 {"@id":"RtlpAffinitizeSegmentInfoForBucket","symbol_ids":["RtlpAffinitizeSegmentInfoForBucket"]}
-{"@id":"RtlpCompareKnownAces","symbol_ids":["RtlpCompareKnownAces"]}
+{"@id":"RtlpArchContextFlagFromMachine","symbol_ids":["RtlpArchContextFlagFromMachine"]}
 {"@id":"RtlpGetModifiedProcessCookie","symbol_ids":["RtlpGetModifiedProcessCookie"]}
 {"@id":"RtlpHpLfhOwnerMoveSubsegment","symbol_ids":["RtlpHpLfhOwnerMoveSubsegment"]}
+{"@id":"RtlpHpLfhPrivateSlotListCompact","symbol_ids":["RtlpHpLfhPrivateSlotListCompact"]}
 {"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0","symbol_ids":["RtlpLookupFunctionEntryForStackWalks$filt$0"]}
 {"@id":"RtlpWalkFrameChain","symbol_ids":["RtlpWalkFrameChain"]}
-{"@id":"TppWorkerThread$filt$0","symbol_ids":["TppWorkerThread$filt$0"]}
 {"@id":"_controlfp","symbol_ids":["_controlfp"]}
 {"@id":"_ui64tow_s","symbol_ids":["_ui64tow_s"]}
+{"@id":"cos_piby4","symbol_ids":["cos_piby4"]}

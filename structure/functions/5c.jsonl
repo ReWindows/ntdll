@@ -1,3 +1,5 @@
+{"@id":"Feature_Servicing_LoaderSnapsBuffer__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_LoaderSnapsBuffer__private_IsEnabledDeviceUsage"]}
+{"@id":"LdrpEnableUMGLTracingStateSync","symbol_ids":["LdrpEnableUMGLTracingStateSync"]}
 {"@id":"LdrpInitializeThread","symbol_ids":["LdrpInitializeThread"]}
 {"@id":"NtIsProcessInJob","symbol_ids":["NtIsProcessInJob","ZwIsProcessInJob"]}
 {"@id":"NtOpenProcessTokenEx","symbol_ids":["NtOpenProcessTokenEx","ZwOpenProcessTokenEx"]}
@@ -10,9 +12,7 @@
 {"@id":"RtlIntegerToChar","symbol_ids":["RtlIntegerToChar"]}
 {"@id":"RtlInterlockedPushListSListEx","symbol_ids":["RtlInterlockedPushListSListEx"]}
 {"@id":"RtlWow64LogMessageInEventLogger","symbol_ids":["RtlWow64LogMessageInEventLogger"]}
-{"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid","symbol_ids":["RtlpCompareActivationContextGuidSectionEntryByGuid","RtlpSearchProtectedPolicyEntry"]}
+{"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid","symbol_ids":["RtlpCompareActivationContextGuidSectionEntryByGuid","RtlpComparePropertyEntry","RtlpCompareProtectedPolicyEntry","RtlpSearchPropertyEntry","RtlpSearchProtectedPolicyEntry"]}
 {"@id":"RtlpHpHeapExtendContext","symbol_ids":["RtlpHpHeapExtendContext"]}
-{"@id":"RtlpMuiRegResizeLanguages","symbol_ids":["RtlpMuiRegResizeLanguages"]}
-{"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList","symbol_ids":["RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"]}
 {"@id":"isspace","symbol_ids":["isspace"]}
 {"@id":"memchr","symbol_ids":["memchr"]}

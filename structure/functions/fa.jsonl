@@ -14,9 +14,10 @@
 {"@id":"RtlWalkFrameChain","symbol_ids":["RtlWalkFrameChain"]}
 {"@id":"RtlpFilterandReplaceConsoleLanguages","symbol_ids":["RtlpFilterandReplaceConsoleLanguages"]}
 {"@id":"RtlpGetFileSize","symbol_ids":["RtlpGetFileSize"]}
+{"@id":"RtlpGetPreviousProcessHeapDescriptor","symbol_ids":["RtlpGetPreviousProcessHeapDescriptor"]}
+{"@id":"RtlpIsHeapAccessibleInClone","symbol_ids":["RtlpIsHeapAccessibleInClone"]}
 {"@id":"RtlpQueryExtendedHeapInformation","symbol_ids":["RtlpQueryExtendedHeapInformation"]}
 {"@id":"RtlpSignalSystemDirsModification","symbol_ids":["RtlpSignalSystemDirsModification"]}
 {"@id":"RtlpWnfCalculateRetryTime","symbol_ids":["RtlpWnfCalculateRetryTime"]}
 {"@id":"TppWorkerThread$filt$4","symbol_ids":["TppWorkerThread$filt$4"]}
-{"@id":"ValidatePointer","symbol_ids":["ValidatePointer"]}
 {"@id":"write_string#2","symbol_ids":["write_string"]}

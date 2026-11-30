@@ -2,8 +2,8 @@
 {"@id":"LdrQueryNextListEntry","symbol_ids":["LdrQueryNextListEntry"]}
 {"@id":"LdrpWaitForInitializationComplete","symbol_ids":["LdrpWaitForInitializationComplete"]}
 {"@id":"RtlFlushNonVolatileMemoryRanges","symbol_ids":["RtlFlushNonVolatileMemoryRanges"]}
-{"@id":"RtlFreeUnicodeString","symbol_ids":["RtlFreeUnicodeString"]}
 {"@id":"RtlGetCurrentServiceSessionId","symbol_ids":["RtlGetCurrentServiceSessionId"]}
+{"@id":"RtlGetCurrentThreadPrimaryGroup","symbol_ids":["RtlGetCurrentThreadPrimaryGroup"]}
 {"@id":"RtlInitBarrier","symbol_ids":["RtlInitBarrier"]}
 {"@id":"RtlUniform","symbol_ids":["RtlUniform"]}
 {"@id":"RtlUpdateTimer$fin$0","symbol_ids":["RtlUpdateTimer$fin$0"]}

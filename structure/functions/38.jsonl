@@ -1,5 +1,4 @@
 {"@id":"AVrfpFindClosestThunkDuplicate","symbol_ids":["AVrfpFindClosestThunkDuplicate"]}
-{"@id":"ApiSetResolveToHost_V7","symbol_ids":["ApiSetResolveToHost_V7"]}
 {"@id":"EtwTraceMessage","symbol_ids":["EtwTraceMessage"]}
 {"@id":"GetLCIDFromLangListNode","symbol_ids":["GetLCIDFromLangListNode"]}
 {"@id":"NpUnmapViewOfSection","symbol_ids":["NpUnmapViewOfSection"]}
@@ -7,7 +6,6 @@
 {"@id":"NtPrivilegeCheck","symbol_ids":["NtPrivilegeCheck","ZwPrivilegeCheck"]}
 {"@id":"PsspCaptureImageInformation","symbol_ids":["PsspCaptureImageInformation"]}
 {"@id":"RtlDestroyHeap","symbol_ids":["RtlDestroyHeap"]}
-{"@id":"RtlDisableXfgOnTarget","symbol_ids":["RtlDisableXfgOnTarget"]}
 {"@id":"RtlNumberOfClearBitsInRange","symbol_ids":["RtlNumberOfClearBitsInRange"]}
 {"@id":"RtlStartRXact","symbol_ids":["RtlStartRXact"]}
 {"@id":"RtlStringCbPrintfA","symbol_ids":["RtlStringCbPrintfA"]}
@@ -15,5 +13,6 @@
 {"@id":"RtlpHpStackTraceSerializeRemote","symbol_ids":["RtlpHpStackTraceSerializeRemote"]}
 {"@id":"RtlpLogHeapReallocateEvent","symbol_ids":["RtlpLogHeapReallocateEvent"]}
 {"@id":"RtlpMuiRegCreateRegistryInfo","symbol_ids":["RtlpMuiRegCreateRegistryInfo"]}
-{"@id":"RtlpQueryDebugInfoRemainingSize","symbol_ids":["RtlpQueryDebugInfoRemainingSize"]}
 {"@id":"RtlpSetPreferredUILanguages","symbol_ids":["RtlpSetPreferredUILanguages","RtlpSetUserPreferredUILanguages"]}
+{"@id":"TppWorkerThread$fin$0","symbol_ids":["TppWorkerThread$fin$0"]}
+{"@id":"inflate_table","symbol_ids":["inflate_table"]}

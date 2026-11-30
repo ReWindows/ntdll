@@ -6,10 +6,11 @@
 {"@id":"RtlDestroyQueryDebugBuffer","symbol_ids":["RtlDestroyQueryDebugBuffer"]}
 {"@id":"RtlNumberOfSetBits","symbol_ids":["RtlNumberOfSetBits"]}
 {"@id":"RtlZeroHeap","symbol_ids":["RtlZeroHeap"]}
-{"@id":"RtlpAllocateUserBlock","symbol_ids":["RtlpAllocateUserBlock"]}
 {"@id":"RtlpCapChkTelemetryRunOnce","symbol_ids":["RtlpCapChkTelemetryRunOnce"]}
 {"@id":"RtlpDestroyHeapSegment","symbol_ids":["RtlpDestroyHeapSegment"]}
 {"@id":"RtlpHeapTrkReportResult","symbol_ids":["RtlpHeapTrkReportResult"]}
+{"@id":"RtlpHpEnvCompactionSchedule","symbol_ids":["RtlpHpEnvCompactionSchedule"]}
+{"@id":"RtlpOpenSystemSessionKey","symbol_ids":["RtlpOpenSystemSessionKey"]}
 {"@id":"RtlpQueryCriticalSectionOwner32","symbol_ids":["RtlpQueryCriticalSectionOwner32"]}
 {"@id":"RtlpRegisterLockedMemoryBlockLookaside","symbol_ids":["RtlpRegisterLockedMemoryBlockLookaside"]}
 {"@id":"TpAllocPoolInternal$fin$2","symbol_ids":["TpAllocPoolInternal$fin$2"]}

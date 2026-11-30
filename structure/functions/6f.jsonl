@@ -1,8 +1,10 @@
 {"@id":"RtlpGetUserLocaleName","symbol_ids":["RtlpGetUserLocaleName"]}
+{"@id":"RtlpHpLfhSubsegmentPrefetchRange","symbol_ids":["RtlpHpLfhSubsegmentPrefetchRange"]}
 {"@id":"RtlpLogExceptionDispatch","symbol_ids":["RtlpLogExceptionDispatch"]}
+{"@id":"RtlpLogSetLastWin32ErrorEvent","symbol_ids":["RtlpLogSetLastWin32ErrorEvent"]}
 {"@id":"RtlpNotOwnerCriticalSection","symbol_ids":["RtlpNotOwnerCriticalSection"]}
 {"@id":"RtlpQueryPseudoEnvironmentVariable","symbol_ids":["RtlpQueryPseudoEnvironmentVariable"]}
 {"@id":"RtlpSubSegmentDebugInitialize","symbol_ids":["RtlpSubSegmentDebugInitialize"]}
-{"@id":"TppWaitpValidateWait","symbol_ids":["TppWaitpValidateWait"]}
 {"@id":"WerpEscalationIsWMRSendStringSet","symbol_ids":["WerpEscalationIsWMRSendStringSet"]}
+{"@id":"WerpIsProcessNative","symbol_ids":["WerpIsProcessNative"]}
 {"@id":"_wchartodigit","symbol_ids":["_wchartodigit"]}

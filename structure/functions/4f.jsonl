@@ -1,4 +1,5 @@
 {"@id":"LdrpCalcAllocSize","symbol_ids":["LdrpCalcAllocSize"]}
+{"@id":"LdrpGenerateSnapsUnicodeStrings","symbol_ids":["LdrpGenerateSnapsUnicodeStrings"]}
 {"@id":"LdrpIsExecutableRelocatedImage","symbol_ids":["LdrpIsExecutableRelocatedImage"]}
 {"@id":"LdrpProcessWork$fin$0","symbol_ids":["LdrpProcessWork$fin$0"]}
 {"@id":"RtlAddAuditAccessAce","symbol_ids":["RtlAddAuditAccessAce"]}
@@ -10,12 +11,15 @@
 {"@id":"RtlUpcaseUnicodeString$fin$0","symbol_ids":["RtlUpcaseUnicodeString$fin$0"]}
 {"@id":"RtlValidateCorrelationVector","symbol_ids":["RtlValidateCorrelationVector"]}
 {"@id":"RtlpFreeHandleForAtom","symbol_ids":["RtlpFreeHandleForAtom"]}
+{"@id":"RtlpIsEnterpriseTemporaryControl","symbol_ids":["RtlpIsEnterpriseTemporaryControl"]}
 {"@id":"RtlpNormalizeAcl","symbol_ids":["RtlpNormalizeAcl"]}
 {"@id":"RtlpSameFunction","symbol_ids":["RtlpSameFunction"]}
 {"@id":"RtlpStackTraceDatabaseHeapEnum","symbol_ids":["RtlpStackTraceDatabaseHeapEnum"]}
 {"@id":"RtlpUnsuppressForwardReferencingCallTarget","symbol_ids":["RtlpUnsuppressForwardReferencingCallTarget"]}
 {"@id":"SwitchedRtlGetVersion","symbol_ids":["SwitchedRtlGetVersion"]}
+{"@id":"TppWorkerThread$filt$6","symbol_ids":["TppWorkerThread$filt$6"]}
 {"@id":"WerpIsDebugPortPresent","symbol_ids":["WerpIsDebugPortPresent"]}
 {"@id":"__report_securityfailure","symbol_ids":["__report_securityfailure"]}
 {"@id":"_vswprintf","symbol_ids":["_vswprintf"]}
+{"@id":"deflateStateCheck","symbol_ids":["deflateStateCheck"]}
 {"@id":"memset#1","symbol_ids":["memset"]}

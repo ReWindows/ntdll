@@ -1,6 +1,5 @@
 {"@id":"AVrfpSnapDllImports","symbol_ids":["AVrfpSnapDllImports"]}
 {"@id":"DeleteNodeFromTree","symbol_ids":["DeleteNodeFromTree"]}
-{"@id":"EtwpQueryPartitionRegistryInformationUm","symbol_ids":["EtwpQueryPartitionRegistryInformationUm"]}
 {"@id":"NtListenPort","symbol_ids":["NtListenPort","ZwListenPort"]}
 {"@id":"RtlAddAccessAllowedAceEx","symbol_ids":["RtlAddAccessAllowedAceEx"]}
 {"@id":"RtlAllocateActivationContextStack","symbol_ids":["RtlAllocateActivationContextStack"]}
@@ -8,12 +7,14 @@
 {"@id":"RtlIoEncodeMemIoResource","symbol_ids":["RtlIoEncodeMemIoResource"]}
 {"@id":"RtlLengthCurrentClearRunForwardEx","symbol_ids":["RtlLengthCurrentClearRunForwardEx"]}
 {"@id":"RtlNormalizeString","symbol_ids":["RtlNormalizeString"]}
-{"@id":"RtlStringVPrintfWorkerW","symbol_ids":["RtlStringVPrintfWorkerW"]}
 {"@id":"RtlpDebugPageHeapDestroy","symbol_ids":["RtlpDebugPageHeapDestroy"]}
 {"@id":"RtlpHpHeapAllocate","symbol_ids":["RtlpHpHeapAllocate"]}
-{"@id":"RtlpHpHeapHandleError$filt$0","symbol_ids":["RtlpHpHeapHandleError$filt$0"]}
+{"@id":"RtlpHpHeapHandleError$filt$0","symbol_ids":["RtlpHpHeapHandleError$filt$0","RtlpHpSegGetDescriptorValidateSafe$filt$0"]}
+{"@id":"RtlpHpLfhOwnerGetSubsegment","symbol_ids":["RtlpHpLfhOwnerGetSubsegment"]}
 {"@id":"RtlpHpTlLogMemStats","symbol_ids":["RtlpHpTlLogMemStats"]}
+{"@id":"RtlpHpVaMgrRangeDecommit","symbol_ids":["RtlpHpVaMgrRangeDecommit"]}
 {"@id":"RtlpMuiRegGetOrAddLangInfo","symbol_ids":["RtlpMuiRegGetOrAddLangInfo"]}
+{"@id":"RtlpMuiRegGrowLanguages","symbol_ids":["RtlpMuiRegGrowLanguages"]}
 {"@id":"TppFreeThreadData","symbol_ids":["TppFreeThreadData"]}
 {"@id":"__ft_marker_array_set_flags","symbol_ids":["__ft_marker_array_set_flags"]}
 {"@id":"_snscanf_s","symbol_ids":["_snscanf_s"]}

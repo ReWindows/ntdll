@@ -1,3 +1,4 @@
+{"@id":"EtwpGetFreeBuffer","symbol_ids":["EtwpGetFreeBuffer"]}
 {"@id":"LdrpFindOrPrepareLoadingModule","symbol_ids":["LdrpFindOrPrepareLoadingModule"]}
 {"@id":"LdrpIncrementModuleLoadCount","symbol_ids":["LdrpIncrementModuleLoadCount"]}
 {"@id":"LdrpMergeNodes","symbol_ids":["LdrpMergeNodes"]}
@@ -8,9 +9,9 @@
 {"@id":"NtdllTitleWndProc_W","symbol_ids":["NtdllTitleWndProc_W"]}
 {"@id":"RtlAdjustPrivilege","symbol_ids":["RtlAdjustPrivilege"]}
 {"@id":"RtlSidHashInitialize","symbol_ids":["RtlSidHashInitialize"]}
+{"@id":"RtlpAllocateNTHeapInternal","symbol_ids":["RtlpAllocateNTHeapInternal"]}
 {"@id":"RtlpCreateUserProcess","symbol_ids":["RtlpCreateUserProcess"]}
 {"@id":"RtlpGetAssemblyStorageMapRootLocation","symbol_ids":["RtlpGetAssemblyStorageMapRootLocation"]}
-{"@id":"RtlpHpMetadataHeapStart","symbol_ids":["RtlpHpMetadataHeapStart"]}
 {"@id":"RtlpLookupDynamicFunctionEntry","symbol_ids":["RtlpLookupDynamicFunctionEntry"]}
 {"@id":"RtlpPageHeapStop","symbol_ids":["RtlpPageHeapStop"]}
 {"@id":"TppAllocThreadData","symbol_ids":["TppAllocThreadData"]}

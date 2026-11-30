@@ -7,8 +7,9 @@
 {"@id":"RtlpCompareKnownObjectAces","symbol_ids":["RtlpCompareKnownObjectAces"]}
 {"@id":"RtlpEnumProcessHeaps$fin$0","symbol_ids":["RtlpEnumProcessHeaps$fin$0"]}
 {"@id":"RtlpFcEnsureSubscriptionManagerStarted","symbol_ids":["RtlpFcEnsureSubscriptionManagerStarted"]}
-{"@id":"RtlpGetImageBaseViaQueryVirtualMemory","symbol_ids":["RtlpGetImageBaseViaQueryVirtualMemory"]}
 {"@id":"RtlpGetProcessCodepagesForLocale","symbol_ids":["RtlpGetProcessCodepagesForLocale"]}
+{"@id":"RtlpHpHeapLoggingStateSync","symbol_ids":["RtlpHpHeapLoggingStateSync"]}
+{"@id":"ScpCfgDispatchUserCallTarget_ES","symbol_ids":["ScpCfgDispatchUserCallTarget_ES"]}
 {"@id":"TppCallbackSendAndDestroyAlpcMessage","symbol_ids":["TppCallbackSendAndDestroyAlpcMessage"]}
 {"@id":"_set_fpsr","symbol_ids":["_set_fpsr"]}
 {"@id":"_setjmp","symbol_ids":["_setjmp"]}

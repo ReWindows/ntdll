@@ -10,7 +10,6 @@
 {"@id":"RtlGetSystemPreferredUILanguages","symbol_ids":["RtlGetSystemPreferredUILanguages"]}
 {"@id":"RtlLockCurrentThread","symbol_ids":["RtlLockCurrentThread"]}
 {"@id":"RtlQueryFeatureUsageNotificationSubscriptions","symbol_ids":["RtlQueryFeatureUsageNotificationSubscriptions"]}
-{"@id":"RtlRunOnceInitialize","symbol_ids":["RtlRunOnceInitialize"]}
 {"@id":"RtlStringExHandleOtherFlagsW","symbol_ids":["RtlStringExHandleOtherFlagsW"]}
 {"@id":"RtlpHpOverrideGCInterval","symbol_ids":["RtlpHpOverrideGCInterval"]}
 {"@id":"RtlpHpSegLfhAllocate","symbol_ids":["RtlpHpSegLfhAllocate"]}
@@ -18,3 +17,4 @@
 {"@id":"TppJobpValidateJob","symbol_ids":["TppJobpValidateJob"]}
 {"@id":"Xp10ExecuteHuffmanEncode","symbol_ids":["Xp10ExecuteHuffmanEncode"]}
 {"@id":"atoi","symbol_ids":["atoi"]}
+{"@id":"read_buf","symbol_ids":["read_buf"]}

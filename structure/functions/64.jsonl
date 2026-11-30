@@ -1,3 +1,4 @@
+{"@id":"LdrpResolvePatchDllName","symbol_ids":["LdrpResolvePatchDllName"]}
 {"@id":"NtDuplicateToken","symbol_ids":["NtDuplicateToken","ZwDuplicateToken"]}
 {"@id":"NtdllButtonWndProc_A","symbol_ids":["NtdllButtonWndProc_A"]}
 {"@id":"RtlAllocateHeap","symbol_ids":["RtlAllocateHeap"]}
@@ -6,6 +7,7 @@
 {"@id":"RtlGetNextEntryHashTable","symbol_ids":["RtlGetNextEntryHashTable"]}
 {"@id":"RtlGuardIsExportSuppressedAddress","symbol_ids":["RtlGuardIsExportSuppressedAddress"]}
 {"@id":"RtlpEtcGetDwordFromPersistedState","symbol_ids":["RtlpEtcGetDwordFromPersistedState"]}
+{"@id":"RtlpFcQueryAllFeatureConfigurationsFromBuffers","symbol_ids":["RtlpFcQueryAllFeatureConfigurationsFromBuffers"]}
 {"@id":"RtlpHpStackTraceHeapDisable","symbol_ids":["RtlpHpStackTraceHeapDisable"]}
 {"@id":"RtlpMuiRegFreeRegistryInfo","symbol_ids":["RtlpMuiRegFreeRegistryInfo"]}
 {"@id":"RtlpNtSetValueKey","symbol_ids":["RtlpNtSetValueKey"]}
