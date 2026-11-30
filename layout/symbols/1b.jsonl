@@ -12,12 +12,12 @@
 {"/rva":656688,"/size":0,"/vaddr":6443107632,"@id":"RtlGetNativeSystemInformation"}
 {"/rva":479024,"/size":0,"/vaddr":6442929968,"@id":"RtlInitializeConditionVariable"}
 {"/rva":475728,"/size":672,"/vaddr":6442926672,"@id":"RtlInstallFunctionTableCallback"}
-{"/rva":1017488,"/size":80,"/vaddr":6443468432,"@id":"RtlIsPartialPlaceholderFileHandle"}
+{"/rva":1017408,"/size":80,"/vaddr":6443468352,"@id":"RtlIsPartialPlaceholderFileHandle"}
 {"/rva":922448,"/size":2096,"/vaddr":6443373392,"@id":"RtlQueryImageMitigationPolicy"}
 {"/rva":98544,"/size":136,"/vaddr":6442549488,"@id":"RtlReleaseActivationContext"}
 {"/rva":477916,"/size":36,"/vaddr":6442928860,"@id":"RtlpDynamicFunctionTableTreeFindRoutine"}
-{"/rva":1031216,"/size":148,"/vaddr":6443482160,"@id":"RtlpHasMachineUILock"}
-{"/rva":1036644,"/size":108,"/vaddr":6443487588,"@id":"RtlpMuiRegGetString"}
+{"/rva":1031136,"/size":148,"/vaddr":6443482080,"@id":"RtlpHasMachineUILock"}
+{"/rva":1036564,"/size":108,"/vaddr":6443487508,"@id":"RtlpMuiRegGetString"}
 {"/rva":1205488,"/size":0,"/vaddr":6443656432,"@id":"UserDiagnosticGuid"}
 {"/rva":674784,"/size":32,"/vaddr":6443125728,"@id":"XSaveSHelper"}
 {"/rva":657328,"/size":32,"/vaddr":6443108272,"@id":"ZwCreateSection"}

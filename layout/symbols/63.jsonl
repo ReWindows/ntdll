@@ -12,12 +12,12 @@
 {"/rva":526864,"/size":96,"/vaddr":6442977808,"@id":"RtlSetAllBits"}
 {"/rva":888896,"/size":420,"/vaddr":6443339840,"@id":"RtlSetProcessDebugInformation"}
 {"/rva":445200,"/size":520,"/vaddr":6442896144,"@id":"RtlSplay"}
-{"/rva":983096,"/size":428,"/vaddr":6443434040,"@id":"RtlpAllocateTags"}
+{"/rva":983016,"/size":428,"/vaddr":6443433960,"@id":"RtlpAllocateTags"}
 {"/rva":1144248,"/size":0,"/vaddr":6443595192,"@id":"RtlpCheckTokenMembershipGenericMapping"}
 {"/rva":1431136,"/size":0,"/vaddr":6443882080,"@id":"RtlpHeapStopOn"}
 {"/rva":416956,"/size":84,"/vaddr":6442867900,"@id":"RtlpTpWaitRundown"}
-{"/rva":952148,"/size":368,"/vaddr":6443403092,"@id":"RtlpValidAttribute"}
-{"/rva":952748,"/size":124,"/vaddr":6443403692,"@id":"RtlpValidCompoundAce"}
+{"/rva":952068,"/size":368,"/vaddr":6443403012,"@id":"RtlpValidAttribute"}
+{"/rva":952668,"/size":124,"/vaddr":6443403612,"@id":"RtlpValidCompoundAce"}
 {"/procedure_size":46,"/rva":690467,"/size":46,"/vaddr":6443141411,"@id":"TppAllocAlpcCompletion$fin$0"}
 {"/rva":660128,"/size":32,"/vaddr":6443111072,"@id":"ZwCreateEnclave"}
 {"/rva":662624,"/size":32,"/vaddr":6443113568,"@id":"ZwGetNextThread"}

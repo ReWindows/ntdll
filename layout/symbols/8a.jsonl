@@ -15,13 +15,13 @@
 {"/rva":547552,"/size":376,"/vaddr":6442998496,"@id":"RtlAddAttributeActionToRXact"}
 {"/rva":477264,"/size":652,"/vaddr":6442928208,"@id":"RtlAddGrowableFunctionTable"}
 {"/rva":884064,"/size":112,"/vaddr":6443335008,"@id":"RtlCreateProcessParameters"}
-{"/rva":991152,"/size":144,"/vaddr":6443442096,"@id":"RtlDecompressFragment"}
+{"/rva":991072,"/size":144,"/vaddr":6443442016,"@id":"RtlDecompressFragment"}
 {"/rva":573376,"/size":208,"/vaddr":6443024320,"@id":"RtlSetCurrentEnvironment"}
 {"/rva":307684,"/size":60,"/vaddr":6442758628,"@id":"RtlpHpStackTraceHeapDestroy"}
 {"/rva":333108,"/size":76,"/vaddr":6442784052,"@id":"RtlpPerformHeapMaintenance"}
 {"/rva":416128,"/size":108,"/vaddr":6442867072,"@id":"RtlpTpInitializeData"}
 {"/rva":529536,"/size":188,"/vaddr":6442980480,"@id":"TpAllocCleanupGroup"}
 {"/rva":664960,"/size":32,"/vaddr":6443115904,"@id":"ZwQueryDirectoryObject"}
-{"/rva":1114980,"/size":518,"/vaddr":6443565924,"@id":"_ResFindNextFileW"}
+{"/rva":1114900,"/size":518,"/vaddr":6443565844,"@id":"_ResFindNextFileW"}
 {"/rva":1161448,"/size":0,"/vaddr":6443612392,"@id":"__imp_ZwClose"}
 {"/rva":1161464,"/size":0,"/vaddr":6443612408,"@id":"__imp_ZwCreateKey"}

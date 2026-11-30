@@ -2,7 +2,7 @@
 {"/rva":1215920,"/size":0,"/vaddr":6443666864,"@id":"??_C@_0BG@LPHFFLAA@DeregisterEventSource?$AA@"}
 {"/rva":1260720,"/size":0,"/vaddr":6443711664,"@id":"??_C@_0EH@FLBJEHCL@Heap?5entry?5?$CFp?5has?5incorrect?5Prev@"}
 {"/rva":1169208,"/size":0,"/vaddr":6443620152,"@id":"??_C@_19EJGOEFGP@?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
-{"/rva":1089520,"/size":144,"/vaddr":6443540464,"@id":"EtwpGetStackExtendedHeaderItem"}
+{"/rva":1089440,"/size":144,"/vaddr":6443540384,"@id":"EtwpGetStackExtendedHeaderItem"}
 {"/rva":132432,"/size":1048,"/vaddr":6442583376,"@id":"LdrGetProcedureAddressForCaller"}
 {"/rva":1442972,"/size":0,"/vaddr":6443893916,"@id":"LdrInitState"}
 {"/rva":103872,"/size":2016,"/vaddr":6442554816,"@id":"LdrLoadAlternateResourceModuleEx"}
@@ -11,13 +11,13 @@
 {"/rva":660896,"/size":0,"/vaddr":6443111840,"@id":"NtCreateThreadEx"}
 {"/rva":664832,"/size":0,"/vaddr":6443115776,"@id":"NtQueryBootEntryOrder"}
 {"/rva":654384,"/size":16,"/vaddr":6443105328,"@id":"NtdllDialogWndProc_W"}
-{"/rva":1100236,"/size":292,"/vaddr":6443551180,"@id":"ResCDirectoryFree"}
-{"/procedure_size":30,"/rva":1063202,"/size":30,"/vaddr":6443514146,"@id":"RtlDebugCompactHeap$filt$0"}
-{"/procedure_size":30,"/rva":1067763,"/size":30,"/vaddr":6443518707,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
+{"/rva":1100156,"/size":292,"/vaddr":6443551100,"@id":"ResCDirectoryFree"}
+{"/procedure_size":30,"/rva":1063122,"/size":30,"/vaddr":6443514066,"@id":"RtlDebugCompactHeap$filt$0"}
+{"/procedure_size":30,"/rva":1067683,"/size":30,"/vaddr":6443518627,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
 {"/rva":911104,"/size":164,"/vaddr":6443362048,"@id":"RtlUnicodeStringCatString"}
-{"/procedure_size":58,"/rva":954883,"/size":58,"/vaddr":6443405827,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
+{"/procedure_size":58,"/rva":954803,"/size":58,"/vaddr":6443405747,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
 {"/rva":288900,"/size":144,"/vaddr":6442739844,"@id":"RtlpAllocDeallocQueryBuffer"}
-{"/rva":1073104,"/size":740,"/vaddr":6443524048,"@id":"RtlpCSparseBitmapPageDecommit"}
+{"/rva":1073024,"/size":740,"/vaddr":6443523968,"@id":"RtlpCSparseBitmapPageDecommit"}
 {"/procedure_size":30,"/rva":689739,"/size":30,"/vaddr":6443140683,"@id":"RtlpProbeUserBufferSafe$filt$0"}
 {"/rva":658912,"/size":32,"/vaddr":6443109856,"@id":"ZwAlpcCreateSecurityContext"}
 {"/rva":662368,"/size":32,"/vaddr":6443113312,"@id":"ZwGetCachedSigningLevel"}

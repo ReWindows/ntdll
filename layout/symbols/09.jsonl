@@ -13,12 +13,12 @@
 {"/rva":496128,"/size":80,"/vaddr":6442947072,"@id":"LdrpInitialize"}
 {"/rva":659680,"/size":0,"/vaddr":6443110624,"@id":"NtCommitEnlistment"}
 {"/rva":1442112,"/size":0,"/vaddr":6443893056,"@id":"RtlCriticalSectionDebugSList"}
-{"/rva":979624,"/size":184,"/vaddr":6443430568,"@id":"RtlHpQuerySegmentHeapRoutine"}
+{"/rva":979544,"/size":184,"/vaddr":6443430488,"@id":"RtlHpQuerySegmentHeapRoutine"}
 {"/rva":60112,"/size":128,"/vaddr":6442511056,"@id":"RtlUnicodeToMultiByteN"}
 {"/rva":1440592,"/size":0,"/vaddr":6443891536,"@id":"RtlpCurDirRef"}
-{"/rva":1011072,"/size":96,"/vaddr":6443462016,"@id":"RtlpHandleInvalidUserCallTarget"}
-{"/procedure_size":469,"/rva":1016140,"/size":469,"/vaddr":6443467084,"@id":"RtlpHeapTrkTrackStack"}
-{"/rva":1038964,"/size":104,"/vaddr":6443489908,"@id":"RtlpMuiRegResizeLanguageList"}
+{"/rva":1010992,"/size":96,"/vaddr":6443461936,"@id":"RtlpHandleInvalidUserCallTarget"}
+{"/procedure_size":469,"/rva":1016060,"/size":469,"/vaddr":6443467004,"@id":"RtlpHeapTrkTrackStack"}
+{"/rva":1038884,"/size":104,"/vaddr":6443489828,"@id":"RtlpMuiRegResizeLanguageList"}
 {"/rva":498516,"/size":88,"/vaddr":6442949460,"@id":"RtlpOpenBaseImageFileOptionsKey"}
 {"/rva":488176,"/size":188,"/vaddr":6442939120,"@id":"RtlxRemoveInvertedFunctionTable"}
 {"/rva":667840,"/size":32,"/vaddr":6443118784,"@id":"ZwSetInformationTransactionManager"}

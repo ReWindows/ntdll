@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659616,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666048,"/size":32,"@id":"NtQueueApcThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654448,"/size":16,"@id":"NtdllListBoxWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":948436,"/size":252,"@id":"RtlFindAceBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":948356,"/size":252,"@id":"RtlFindAceBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580016,"/size":12,"@id":"RtlOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545200,"/size":176,"@id":"RtlReleasePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463200,"/size":352,"@id":"RtlSelfRelativeToAbsoluteSD2"}
@@ -22,5 +22,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527296,"/size":48,"@id":"RtlpHpLfhSubsegmentSetOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524544,"/size":96,"@id":"TpReleaseIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690929,"/size":31,"@id":"TppCritSetThread$fin$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1092592,"/size":144,"@id":"TppIopCancelPendingCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1092512,"/size":144,"@id":"TppIopCancelPendingCallbacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638192,"/size":144,"@id":"strcpy_s"}

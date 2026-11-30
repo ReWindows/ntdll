@@ -13,12 +13,12 @@
 {"/rva":370688,"/size":192,"/vaddr":6442821632,"@id":"RtlEqualPrefixSid"}
 {"/rva":408000,"/size":240,"/vaddr":6442858944,"@id":"RtlFindUnicodeSubstring"}
 {"/rva":523680,"/size":52,"/vaddr":6442974624,"@id":"RtlGetGroupSecurityDescriptor"}
-{"/rva":979008,"/size":160,"/vaddr":6443429952,"@id":"RtlIoDecodeMemIoResource"}
-{"/rva":1054216,"/size":156,"/vaddr":6443505160,"@id":"RtlpLogHeapAffinityManagerEnable"}
+{"/rva":978928,"/size":160,"/vaddr":6443429872,"@id":"RtlIoDecodeMemIoResource"}
+{"/rva":1054136,"/size":156,"/vaddr":6443505080,"@id":"RtlpLogHeapAffinityManagerEnable"}
 {"/rva":1427152,"/size":0,"/vaddr":6443878096,"@id":"RtlpUnloadEventTraceExSize"}
 {"/rva":1127440,"/size":0,"/vaddr":6443578384,"@id":"TppSimplepTaskVFuncs"}
 {"/rva":213696,"/size":5168,"/vaddr":6442664640,"@id":"TppWorkerThread"}
-{"/rva":1040100,"/size":80,"/vaddr":6443491044,"@id":"ValidateRegistrLangType"}
+{"/rva":1040020,"/size":80,"/vaddr":6443490964,"@id":"ValidateRegistrLangType"}
 {"/rva":658464,"/size":32,"/vaddr":6443109408,"@id":"ZwAlertThread"}
 {"/rva":662848,"/size":32,"/vaddr":6443113792,"@id":"ZwInitializeNlsFiles"}
 {"/rva":1336752,"/size":0,"/vaddr":6443787696,"@id":"_setjmpexused"}

@@ -6,7 +6,7 @@
 {"/procedure_size":29,"/rva":688427,"/size":29,"/vaddr":6443139371,"@id":"LdrpCorInitialize$fin$0"}
 {"/rva":410612,"/size":136,"/vaddr":6442861556,"@id":"LdrpSendShimEngineInitialNotifications"}
 {"/rva":1434112,"/size":0,"/vaddr":6443885056,"@id":"NlsAnsiCodePage"}
-{"/rva":1021732,"/size":268,"/vaddr":6443472676,"@id":"Normalization__AppendDecomposedChar"}
+{"/rva":1021652,"/size":268,"/vaddr":6443472596,"@id":"Normalization__AppendDecomposedChar"}
 {"/rva":657648,"/size":0,"/vaddr":6443108592,"@id":"NtReadRequestData"}
 {"/rva":668800,"/size":0,"/vaddr":6443119744,"@id":"NtSuspendProcess"}
 {"/rva":654688,"/size":16,"/vaddr":6443105632,"@id":"NtdllDispatchDefWindowProc_A"}
@@ -14,7 +14,7 @@
 {"/rva":1122320,"/size":240,"/vaddr":6443573264,"@id":"RtlAllocateMemoryBlockLookaside"}
 {"/rva":529324,"/size":128,"/vaddr":6442980268,"@id":"RtlCheckHeldCriticalSections"}
 {"/rva":455360,"/size":96,"/vaddr":6442906304,"@id":"RtlDecodePointer"}
-{"/rva":1005312,"/size":128,"/vaddr":6443456256,"@id":"RtlInitializeCorrelationVector"}
+{"/rva":1005232,"/size":128,"/vaddr":6443456176,"@id":"RtlInitializeCorrelationVector"}
 {"/rva":284736,"/size":12,"/vaddr":6442735680,"@id":"RtlQueryTimeZoneInformation"}
 {"/rva":535632,"/size":160,"/vaddr":6442986576,"@id":"RtlUnlockModuleSection"}
 {"/rva":672688,"/size":32,"/vaddr":6443123632,"@id":"RtlpGuardSynchronizeRestorePc"}

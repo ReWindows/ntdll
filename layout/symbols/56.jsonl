@@ -14,12 +14,12 @@
 {"/rva":663968,"/size":0,"/vaddr":6443114912,"@id":"NtOpenKeyedEvent"}
 {"/rva":581596,"/size":96,"/vaddr":6443032540,"@id":"ResCKeSegmentOpenMapping"}
 {"/rva":324016,"/size":32,"/vaddr":6442774960,"@id":"RtlAcquireReleaseSRWLockExclusive"}
-{"/rva":962384,"/size":48,"/vaddr":6443413328,"@id":"RtlGetSystemBootStatus"}
+{"/rva":962304,"/size":48,"/vaddr":6443413248,"@id":"RtlGetSystemBootStatus"}
 {"/rva":519264,"/size":16,"/vaddr":6442970208,"@id":"RtlInitializeBitMap"}
 {"/rva":555040,"/size":32,"/vaddr":6443005984,"@id":"RtlIsStateSeparationEnabled"}
 {"/rva":259208,"/size":40,"/vaddr":6442710152,"@id":"RtlpAllocateEnvBlock"}
 {"/rva":325768,"/size":232,"/vaddr":6442776712,"@id":"RtlpCreateWnfUserSubscription"}
-{"/rva":995720,"/size":272,"/vaddr":6443446664,"@id":"RtlpHeapExceptionFilter"}
+{"/rva":995640,"/size":272,"/vaddr":6443446584,"@id":"RtlpHeapExceptionFilter"}
 {"/rva":197936,"/size":1584,"/vaddr":6442648880,"@id":"RtlpInsertFreeBlock"}
 {"/rva":48704,"/size":140,"/vaddr":6442499648,"@id":"RtlpMuiRegCreateLanguageList"}
 {"/rva":658656,"/size":32,"/vaddr":6443109600,"@id":"ZwAlpcAcceptConnectPort"}

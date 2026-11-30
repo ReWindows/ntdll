@@ -9,13 +9,13 @@
 {"/rva":134480,"/size":48,"/vaddr":6442585424,"@id":"LdrControlFlowGuardEnforcedWithExportSuppression"}
 {"/rva":861336,"/size":768,"/vaddr":6443312280,"@id":"LdrpLogIntegrityContinuityTelemetry"}
 {"/rva":497840,"/size":96,"/vaddr":6442948784,"@id":"LdrpMakePermanentImageCommit"}
-{"/rva":991552,"/size":16,"/vaddr":6443442496,"@id":"RtlEndWeakEnumerationHashTable"}
+{"/rva":991472,"/size":16,"/vaddr":6443442416,"@id":"RtlEndWeakEnumerationHashTable"}
 {"/rva":233968,"/size":196,"/vaddr":6442684912,"@id":"RtlGetActiveActivationContext"}
 {"/rva":144912,"/size":2084,"/vaddr":6442595856,"@id":"RtlRbRemoveNode"}
 {"/rva":470832,"/size":244,"/vaddr":6442921776,"@id":"RtlStringFromGUIDEx"}
 {"/rva":1162832,"/size":0,"/vaddr":6443613776,"@id":"RtlpBitsClearLow"}
 {"/procedure_size":48,"/rva":691531,"/size":48,"/vaddr":6443142475,"@id":"RtlpCopyMappedMemoryEx$filt$0"}
-{"/rva":1030940,"/size":276,"/vaddr":6443481884,"@id":"RtlpGetWindowsPolicy"}
+{"/rva":1030860,"/size":276,"/vaddr":6443481804,"@id":"RtlpGetWindowsPolicy"}
 {"/rva":1427168,"/size":0,"/vaddr":6443878112,"@id":"RtlpHeapFailureInfo"}
 {"/rva":9820,"/size":216,"/vaddr":6442460764,"@id":"WerpAllocateAndInitializeSid"}
 {"/rva":658368,"/size":32,"/vaddr":6443109312,"@id":"ZwAdjustGroupsToken"}
