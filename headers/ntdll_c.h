@@ -1055,6 +1055,7 @@ extern "C" {
 // Export: RtlIsCurrentThreadAttachExempt (ABI unverified)
 // Export: RtlPrepareForProcessCloning (ABI unverified)
 // Export: RtlLookupFunctionTable (ABI unverified)
+// Export: RtlGetSystemTimeAndBias (ABI unverified)
 // Export: RtlUpdateClonedSRWLock (ABI unverified)
 // Export: RtlClearBit (ABI unverified)
 // Export: RtlInitializeBitMapEx (ABI unverified)

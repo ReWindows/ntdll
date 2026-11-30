@@ -3,9 +3,9 @@
 {"/rva":1198320,"/size":0,"/vaddr":6443649264,"@id":"??_C@_0BK@IHEKJBGG@minkernel?2ntdll?2ldrinit?4c@"}
 {"/rva":1262336,"/size":0,"/vaddr":6443713280,"@id":"??_C@_0EA@OEHGPMAN@?$FL?$CFx?4?$CFx?$FN?5SXS?3?5?$CFs?5?9?5Relative?5redi@"}
 {"/rva":1207792,"/size":0,"/vaddr":6443658736,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt@"}
-{"/rva":1116112,"/size":372,"/vaddr":6443567056,"@id":"EtwpBufferingModeFlush"}
+{"/rva":1116336,"/size":372,"/vaddr":6443567280,"@id":"EtwpBufferingModeFlush"}
 {"/rva":1475884,"/size":0,"/vaddr":6443926828,"@id":"EtwpMaxLoggers"}
-{"/rva":1098592,"/size":128,"/vaddr":6443549536,"@id":"LZNT1FindMatchMaximum"}
+{"/rva":1098816,"/size":128,"/vaddr":6443549760,"@id":"LZNT1FindMatchMaximum"}
 {"/rva":435920,"/size":500,"/vaddr":6442886864,"@id":"LdrUnloadAlternateResourceModuleEx"}
 {"/rva":82556,"/size":96,"/vaddr":6442533500,"@id":"LdrpShouldModuleImportBeRedirected"}
 {"/rva":547056,"/size":48,"/vaddr":6442998000,"@id":"LibLoaderTelemetryInitOnce"}
@@ -14,8 +14,8 @@
 {"/rva":415824,"/size":80,"/vaddr":6442866768,"@id":"RtlRealSuccessor"}
 {"/rva":1460648,"/size":0,"/vaddr":6443911592,"@id":"RtlpProtectedHeapsList"}
 {"/rva":49448,"/size":120,"/vaddr":6442500392,"@id":"RtlpRemoveHeapFromProtectedList"}
-{"/rva":907816,"/size":64,"/vaddr":6443358760,"@id":"WerpSetProcessFaultInformation"}
-{"/rva":654336,"/size":32,"/vaddr":6443105280,"@id":"ZwResetEvent"}
+{"/rva":908072,"/size":64,"/vaddr":6443359016,"@id":"WerpSetProcessFaultInformation"}
+{"/rva":654592,"/size":32,"/vaddr":6443105536,"@id":"ZwResetEvent"}
 {"/rva":1190168,"/size":0,"/vaddr":6443641112,"@id":"__real@3ff8000000000000"}
 {"/rva":1190208,"/size":0,"/vaddr":6443641152,"@id":"__real@bff0000000000000"}
 {"/rva":615792,"/size":48,"/vaddr":6443066736,"@id":"_i64tow_s"}
