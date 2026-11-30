@@ -1,6 +1,7 @@
 {"@id":"LdrpChangeMrdataProtection","symbol_ids":["LdrpChangeMrdataProtection"]}
 {"@id":"LdrpCreatePendingEnclaveModule","symbol_ids":["LdrpCreatePendingEnclaveModule"]}
 {"@id":"LdrpLoadDependentModuleW","symbol_ids":["LdrpLoadDependentModuleW"]}
+{"@id":"LdrpResetAppPackagesPath","symbol_ids":["LdrpResetAppPackagesPath"]}
 {"@id":"NtRollforwardTransactionManager","symbol_ids":["NtRollforwardTransactionManager","ZwRollforwardTransactionManager"]}
 {"@id":"RtlGetFileMUIPath","symbol_ids":["RtlGetFileMUIPath"]}
 {"@id":"RtlGetFullPathName_UstrEx","symbol_ids":["RtlGetFullPathName_UstrEx"]}

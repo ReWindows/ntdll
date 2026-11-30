@@ -2,6 +2,7 @@
 {"@id":"GetProcessIptTraceSize","symbol_ids":["GetProcessIptTraceSize"]}
 {"@id":"LdrpDoPostSnapWork","symbol_ids":["LdrpDoPostSnapWork"]}
 {"@id":"LdrpFindTlsEntry","symbol_ids":["LdrpFindTlsEntry"]}
+{"@id":"LdrpGenericProcessRelocation","symbol_ids":["LdrpGenericProcessRelocation"]}
 {"@id":"LdrpInitializeDllPath","symbol_ids":["LdrpInitializeDllPath"]}
 {"@id":"NtMakeTemporaryObject","symbol_ids":["NtMakeTemporaryObject","ZwMakeTemporaryObject"]}
 {"@id":"NtOpenRegistryTransaction","symbol_ids":["NtOpenRegistryTransaction","ZwOpenRegistryTransaction"]}

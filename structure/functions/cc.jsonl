@@ -1,5 +1,6 @@
 {"@id":"LdrQueryProcessModuleInformation","symbol_ids":["LdrQueryProcessModuleInformation"]}
 {"@id":"LdrVerifyImageMatchesChecksum","symbol_ids":["LdrVerifyImageMatchesChecksum"]}
+{"@id":"LdrpMapViewOfSection","symbol_ids":["LdrpMapViewOfSection"]}
 {"@id":"NtCreateJobSet","symbol_ids":["NtCreateJobSet","ZwCreateJobSet"]}
 {"@id":"NtQueryInformationAtom","symbol_ids":["NtQueryInformationAtom","ZwQueryInformationAtom"]}
 {"@id":"NtSignalAndWaitForSingleObject","symbol_ids":["NtSignalAndWaitForSingleObject","ZwSignalAndWaitForSingleObject"]}
@@ -13,6 +14,7 @@
 {"@id":"RtlpHpStackTraceEtwCallback","symbol_ids":["RtlpHpStackTraceEtwCallback"]}
 {"@id":"RtlpMuiRegCreateStringPool","symbol_ids":["RtlpMuiRegCreateStringPool"]}
 {"@id":"RtlpPlaceActivationContextOnLiveList","symbol_ids":["RtlpPlaceActivationContextOnLiveList"]}
+{"@id":"SaferpIsDllAllowed","symbol_ids":["SaferpIsDllAllowed"]}
 {"@id":"WinSqmCheckEscalationSetDWORD","symbol_ids":["WinSqmCheckEscalationSetDWORD"]}
 {"@id":"Xp10BuildHuffmanDecodeTable","symbol_ids":["Xp10BuildHuffmanDecodeTable"]}
 {"@id":"sin","symbol_ids":["sin"]}

@@ -12,4 +12,5 @@
 {"@id":"RtlpProcessReflectionStartup","symbol_ids":["RtlpProcessReflectionStartup"]}
 {"@id":"RtlpTraceDatabaseFree","symbol_ids":["RtlpTraceDatabaseFree"]}
 {"@id":"_MuiRegAllocArray#1","symbol_ids":["_MuiRegAllocArray"]}
-{"@id":"memset","symbol_ids":["memset"]}
+{"@id":"__memset_spec_plain","symbol_ids":["__memset_spec_plain"]}
+{"@id":"memset","symbol_ids":["memset","memset$thunk$772440563353939046"]}

@@ -11,6 +11,7 @@
 {"@id":"NtCreateMutant","symbol_ids":["NtCreateMutant","ZwCreateMutant"]}
 {"@id":"NtGetMUIRegistryInfo","symbol_ids":["NtGetMUIRegistryInfo","ZwGetMUIRegistryInfo"]}
 {"@id":"NtProtectVirtualMemory","symbol_ids":["NtProtectVirtualMemory","ZwProtectVirtualMemory"]}
+{"@id":"NtQueryInformationCpuPartition","symbol_ids":["NtQueryInformationCpuPartition","ZwQueryInformationCpuPartition"]}
 {"@id":"NtWaitForMultipleObjects","symbol_ids":["NtWaitForMultipleObjects","ZwWaitForMultipleObjects"]}
 {"@id":"PromoteNode","symbol_ids":["PromoteNode"]}
 {"@id":"RtlAddVectoredExceptionHandler","symbol_ids":["RtlAddVectoredExceptionHandler"]}

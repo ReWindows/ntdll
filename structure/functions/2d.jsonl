@@ -6,7 +6,8 @@
 {"@id":"NtCreateSectionEx","symbol_ids":["NtCreateSectionEx","ZwCreateSectionEx"]}
 {"@id":"NtImpersonateThread","symbol_ids":["NtImpersonateThread","ZwImpersonateThread"]}
 {"@id":"NtReadFile","symbol_ids":["NtReadFile","ZwReadFile"]}
-{"@id":"RtlFreeAnsiString","symbol_ids":["RtlFreeAnsiString","RtlFreeUTF8String"]}
+{"@id":"RtlFreeAnsiString","symbol_ids":["RtlFreeAnsiString"]}
+{"@id":"RtlInterlockedClearBitRunEx","symbol_ids":["RtlInterlockedClearBitRunEx"]}
 {"@id":"RtlpCaptureContext2","symbol_ids":["RtlpCaptureContext2"]}
 {"@id":"RtlpFcWnfCallback","symbol_ids":["RtlpFcWnfCallback"]}
 {"@id":"RtlpHeapGenerateRandomValue32","symbol_ids":["RtlpHeapGenerateRandomValue32"]}
@@ -15,3 +16,4 @@
 {"@id":"RtlpStackDbStackComparitor","symbol_ids":["RtlpStackDbStackComparitor"]}
 {"@id":"TppWaitCompletion","symbol_ids":["TppWaitCompletion"]}
 {"@id":"TppWorkpFree","symbol_ids":["TppWorkpFree"]}
+{"@id":"__memset_spec_ermsb_repmovsb","symbol_ids":["__memset_spec_ermsb_repmovsb"]}

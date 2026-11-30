@@ -2,6 +2,7 @@
 {"@id":"LdrGetProcedureAddressForCaller","symbol_ids":["LdrGetProcedureAddressForCaller"]}
 {"@id":"LdrLoadAlternateResourceModuleEx","symbol_ids":["LdrLoadAlternateResourceModuleEx"]}
 {"@id":"LdrpHandleReplacedModule","symbol_ids":["LdrpHandleReplacedModule"]}
+{"@id":"LdrpInitMuiCritsRtlInitOnce","symbol_ids":["LdrpInitMuiCritsRtlInitOnce"]}
 {"@id":"LdrpSnapModule$filt$0","symbol_ids":["LdrpSnapModule$filt$0"]}
 {"@id":"NtCreateThreadEx","symbol_ids":["NtCreateThreadEx","ZwCreateThreadEx"]}
 {"@id":"NtQueryBootEntryOrder","symbol_ids":["NtQueryBootEntryOrder","ZwQueryBootEntryOrder"]}
