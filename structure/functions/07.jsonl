@@ -4,6 +4,7 @@
 {"@id":"EtwNotificationRegister","symbol_ids":["EtwNotificationRegister"]}
 {"@id":"LdrpInitializeCriticalSectionExceptionGlobalMitigation","symbol_ids":["LdrpInitializeCriticalSectionExceptionGlobalMitigation"]}
 {"@id":"LdrpValidateUserCallTargetES","symbol_ids":["LdrpValidateUserCallTargetES"]}
+{"@id":"NpChangeThreadState","symbol_ids":["NpChangeThreadState"]}
 {"@id":"NtAllocateVirtualMemory","symbol_ids":["NtAllocateVirtualMemory","ZwAllocateVirtualMemory"]}
 {"@id":"NtPrepareEnlistment","symbol_ids":["NtPrepareEnlistment","ZwPrepareEnlistment"]}
 {"@id":"NtRaiseException","symbol_ids":["NtRaiseException","ZwRaiseException"]}
