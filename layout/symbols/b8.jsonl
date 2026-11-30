@@ -1,5 +1,5 @@
 {"/rva":1554080,"/size":0,"/vaddr":6444005024,"@id":"??_C@_0BM@KDCOCPEB@minkernel?2ldr?2ldrredirect?4c@"}
-{"/rva":1673088,"/size":0,"/vaddr":6444124032,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
+{"/rva":1673144,"/size":0,"/vaddr":6444124088,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
 {"/rva":1655792,"/size":0,"/vaddr":6444106736,"@id":"??_C@_0FE@NGCGCHAC@Number?5of?5free?5blocks?5in?5arena?5@"}
 {"/rva":1647328,"/size":0,"/vaddr":6444098272,"@id":"??_C@_1CA@NGLLFDHA@?$AAD?$AAi?$AAg?$AAi?$AAt?$AAa?$AAl?$AA?5?$AAS?$AAi?$AAg?$AAn?$AAa?$AAg?$AAe@"}
 {"/rva":1573176,"/size":0,"/vaddr":6444024120,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
@@ -12,7 +12,7 @@
 {"/rva":580576,"/size":2656,"/vaddr":6443031520,"@id":"LdrpFindLoadedDllByName"}
 {"/rva":696048,"/size":560,"/vaddr":6443146992,"@id":"LdrpInitShimEngine"}
 {"/rva":702748,"/size":152,"/vaddr":6443153692,"@id":"LdrpInitializationFailure"}
-{"/rva":1913896,"/size":0,"/vaddr":6444364840,"@id":"LdrpReleaseActCtxW"}
+{"/rva":1913912,"/size":0,"/vaddr":6444364856,"@id":"LdrpReleaseActCtxW"}
 {"/rva":1451296,"/size":0,"/vaddr":6443902240,"@id":"NtReadFileScatter"}
 {"/rva":1465392,"/size":0,"/vaddr":6443916336,"@id":"NtWaitHighEventPair"}
 {"/rva":1449232,"/size":16,"/vaddr":6443900176,"@id":"NtdllEditWndProc_W"}
@@ -33,4 +33,4 @@
 {"/rva":1461328,"/size":32,"/vaddr":6443912272,"@id":"ZwQuerySecurityObject"}
 {"/rva":1644024,"/size":0,"/vaddr":6444094968,"@id":"__real@3ff921fb50000000"}
 {"/rva":1642608,"/size":0,"/vaddr":6444093552,"@id":"_wctype"}
-{"/rva":1913712,"/size":0,"/vaddr":6444364656,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
+{"/rva":1913728,"/size":0,"/vaddr":6444364672,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}

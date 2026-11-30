@@ -4,7 +4,7 @@
 {"/rva":1574064,"/size":0,"/vaddr":6444025008,"@id":"??_C@_1CC@CLPLLKPB@?$AA?3?$AA?3?$AA?$CF?$AAh?$AAs?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF@"}
 {"/rva":453296,"/size":208,"/vaddr":6442904240,"@id":"CsrpClientConnectToServer"}
 {"/rva":601680,"/size":400,"/vaddr":6443052624,"@id":"EtwpProcessNotification"}
-{"/rva":1914080,"/size":0,"/vaddr":6444365024,"@id":"LdrpDelayedTlsReclaimTable"}
+{"/rva":1914096,"/size":0,"/vaddr":6444365040,"@id":"LdrpDelayedTlsReclaimTable"}
 {"/rva":436180,"/size":196,"/vaddr":6442887124,"@id":"LdrpTouchThreadStack"}
 {"/rva":1450080,"/size":0,"/vaddr":6443901024,"@id":"NtWriteFile"}
 {"/rva":1378804,"/size":268,"/vaddr":6443829748,"@id":"RtlCompressBufferDeflateInternal"}
@@ -27,5 +27,5 @@
 {"/rva":1888624,"/size":0,"/vaddr":6444339568,"@id":"__lconv_c"}
 {"/rva":1892176,"/size":0,"/vaddr":6444343120,"@id":"__mb_cur_max"}
 {"/rva":1641792,"/size":0,"/vaddr":6444092736,"@id":"__real@3fd5555555555555"}
-{"/rva":1995552,"/size":0,"/vaddr":6444446496,"@id":"g_pfnSE_LdrEntryRemoved"}
+{"/rva":1995544,"/size":0,"/vaddr":6444446488,"@id":"g_pfnSE_LdrEntryRemoved"}
 {"/rva":1221952,"/size":16,"/vaddr":6443672896,"@id":"iswspace"}
