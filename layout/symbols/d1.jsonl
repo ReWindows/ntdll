@@ -1,10 +1,10 @@
 {"/rva":1073408,"/size":0,"/vaddr":6443524352,"@id":"??_C@_0BK@PLPGIOHA@minkernel?2ntdll?2ldrsnap?4c?$AA@"}
-{"/rva":1163976,"/size":0,"/vaddr":6443614920,"@id":"??_C@_0BO@GHBLPFMO@?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?$AA@"}
-{"/rva":1131104,"/size":0,"/vaddr":6443582048,"@id":"??_C@_0CB@OMNEILAK@AVRF?3?5Chaining?5?$CI?$CFws?3?5?$CFs?$CJ?5to?5?$CFws?6@"}
-{"/rva":1168064,"/size":0,"/vaddr":6443619008,"@id":"??_C@_0CE@LICJEAIN@Invalid?5CommitSize?5parameter?5?9?5?$CF@"}
+{"/rva":1163992,"/size":0,"/vaddr":6443614936,"@id":"??_C@_0BO@GHBLPFMO@?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?$AA@"}
+{"/rva":1131120,"/size":0,"/vaddr":6443582064,"@id":"??_C@_0CB@OMNEILAK@AVRF?3?5Chaining?5?$CI?$CFws?3?5?$CFs?$CJ?5to?5?$CFws?6@"}
+{"/rva":1168080,"/size":0,"/vaddr":6443619024,"@id":"??_C@_0CE@LICJEAIN@Invalid?5CommitSize?5parameter?5?9?5?$CF@"}
 {"/rva":1071360,"/size":0,"/vaddr":6443522304,"@id":"??_C@_0CI@GODKKFBD@Failed?5to?5open?5?$CFwZ?5with?5status?50@"}
-{"/rva":1127376,"/size":0,"/vaddr":6443578320,"@id":"??_C@_0CN@LPCLKPOG@Calling?5TLS?5callback?5?$CFp?5for?5DLL?5@"}
-{"/rva":1123632,"/size":0,"/vaddr":6443574576,"@id":"??_C@_1CM@IOKBEILG@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAx?$AAi?$AAt?$AA?$AA@"}
+{"/rva":1127392,"/size":0,"/vaddr":6443578336,"@id":"??_C@_0CN@LPCLKPOG@Calling?5TLS?5callback?5?$CFp?5for?5DLL?5@"}
+{"/rva":1123648,"/size":0,"/vaddr":6443574592,"@id":"??_C@_1CM@IOKBEILG@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAx?$AAi?$AAt?$AA?$AA@"}
 {"/rva":1074640,"/size":0,"/vaddr":6443525584,"@id":"CheckHeapFillPattern"}
 {"/rva":345412,"/size":260,"/vaddr":6442796356,"@id":"EtwpAllocateRegistration"}
 {"/procedure_size":22,"/rva":712148,"/size":22,"/vaddr":6443163092,"@id":"LdrGetDllHandleByMapping$filt$0"}
@@ -16,7 +16,7 @@
 {"/rva":223600,"/size":1872,"/vaddr":6442674544,"@id":"RtlRaiseException"}
 {"/procedure_size":142,"/rva":855791,"/size":142,"/vaddr":6443306735,"@id":"RtlReportExceptionEx$fin$0"}
 {"/rva":1335848,"/size":0,"/vaddr":6443786792,"@id":"RtlpFreezeTimeBias"}
-{"/rva":1117280,"/size":0,"/vaddr":6443568224,"@id":"RtlpHeapHeaderFieldOffsets"}
+{"/rva":1117296,"/size":0,"/vaddr":6443568240,"@id":"RtlpHeapHeaderFieldOffsets"}
 {"/rva":324096,"/size":160,"/vaddr":6442775040,"@id":"RtlpHpLfhSubsegmentSizeBlockInternal"}
 {"/rva":609456,"/size":220,"/vaddr":6443060400,"@id":"RtlpInitRandomExVector"}
 {"/rva":133888,"/size":1296,"/vaddr":6442584832,"@id":"RtlpLowFragHeapFree"}
