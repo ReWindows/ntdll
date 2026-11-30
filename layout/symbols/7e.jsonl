@@ -2,12 +2,12 @@
 {"/rva":1234512,"/size":0,"/vaddr":6443685456,"@id":"??_C@_0EH@EKJPBJHH@Allocating?5a?5data?5table?5entry?5fo@"}
 {"/rva":1241680,"/size":0,"/vaddr":6443692624,"@id":"??_C@_1JI@IDAENJPE@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC@"}
 {"/rva":381424,"/size":468,"/vaddr":6442832368,"@id":"CsrClientConnectToServer"}
-{"/rva":920872,"/size":0,"/vaddr":6443371816,"@id":"ImportTablepInsertFunctionSorted"}
-{"/rva":846444,"/size":164,"/vaddr":6443297388,"@id":"LdrIsEnclaveAddress"}
-{"/rva":654688,"/size":0,"/vaddr":6443105632,"@id":"NtOpenThreadToken"}
-{"/rva":667920,"/size":0,"/vaddr":6443118864,"@id":"NtUnloadKeyEx"}
-{"/rva":653152,"/size":16,"/vaddr":6443104096,"@id":"NtdllHkINLPCWPSTRUCT_W"}
-{"/procedure_size":26,"/rva":687471,"/size":26,"/vaddr":6443138415,"@id":"RtlCreateTimerQueue$fin$0"}
+{"/rva":921128,"/size":0,"/vaddr":6443372072,"@id":"ImportTablepInsertFunctionSorted"}
+{"/rva":846700,"/size":164,"/vaddr":6443297644,"@id":"LdrIsEnclaveAddress"}
+{"/rva":654944,"/size":0,"/vaddr":6443105888,"@id":"NtOpenThreadToken"}
+{"/rva":668176,"/size":0,"/vaddr":6443119120,"@id":"NtUnloadKeyEx"}
+{"/rva":653408,"/size":16,"/vaddr":6443104352,"@id":"NtdllHkINLPCWPSTRUCT_W"}
+{"/procedure_size":26,"/rva":687727,"/size":26,"/vaddr":6443138671,"@id":"RtlCreateTimerQueue$fin$0"}
 {"/rva":483280,"/size":16,"/vaddr":6442934224,"@id":"RtlInterlockedFlushSList"}
 {"/rva":475552,"/size":112,"/vaddr":6442926496,"@id":"RtlQueryPackageIdentityEx"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"RtlReleaseMemoryStream"}
@@ -15,7 +15,7 @@
 {"/rva":431728,"/size":16,"/vaddr":6442882672,"@id":"RtlTimeToTimeFields"}
 {"/rva":351872,"/size":224,"/vaddr":6442802816,"@id":"RtlpComputeDllPath"}
 {"/rva":400056,"/size":640,"/vaddr":6442851000,"@id":"RtlpHpLfhSubsegmentCreate"}
-{"/rva":652228,"/size":132,"/vaddr":6443103172,"@id":"RtlpHpVsContextFreeList"}
+{"/rva":652484,"/size":132,"/vaddr":6443103428,"@id":"RtlpHpVsContextFreeList"}
 {"/rva":212216,"/size":296,"/vaddr":6442663160,"@id":"RtlpInsertAssemblyStorageMapEntry"}
 {"/rva":366576,"/size":176,"/vaddr":6442817520,"@id":"TpInitializePackage"}
 {"/rva":95280,"/size":1152,"/vaddr":6442546224,"@id":"TppPrepareDirectParams"}

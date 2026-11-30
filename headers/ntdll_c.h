@@ -1060,6 +1060,7 @@ extern "C" {
 // Export: wcsncat_s (ABI unverified)
 // Export: wcsncpy_s (ABI unverified)
 // Export: wcstok_s (ABI unverified)
+// Export: RtlGetSystemTimeAndBias (ABI unverified)
 // Export: RtlRaiseStatus (ABI unverified)
 // Export: NtdllDefWindowProc_A (ABI unverified)
 // Export: NtdllDefWindowProc_W (ABI unverified)
