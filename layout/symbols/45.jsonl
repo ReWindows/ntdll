@@ -9,8 +9,8 @@
 {"/rva":1194456,"/size":0,"/vaddr":6443645400,"@id":"??_C@_1DO@MFJFCHAG@?$AAT?$AAr?$AAa?$AAc?$AAk?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AAR?$AAe?$AAl?$AAe?$AAa?$AAs?$AAe?$AAs?$AA?$AA@"}
 {"/rva":526500,"/size":92,"/vaddr":6442977444,"@id":"LdrpPinNodeRecurse"}
 {"/rva":873492,"/size":460,"/vaddr":6443324436,"@id":"LdrpTryAcquireLoaderLock"}
-{"/rva":689056,"/size":0,"/vaddr":6443140000,"@id":"NtSetHighEventPair"}
-{"/rva":689088,"/size":0,"/vaddr":6443140032,"@id":"NtSetHighWaitLowEventPair"}
+{"/rva":689072,"/size":0,"/vaddr":6443140016,"@id":"NtSetHighEventPair"}
+{"/rva":689104,"/size":0,"/vaddr":6443140048,"@id":"NtSetHighWaitLowEventPair"}
 {"/rva":546400,"/size":80,"/vaddr":6442997344,"@id":"RtlEndEnumerationHashTable"}
 {"/rva":22336,"/size":304,"/vaddr":6442473280,"@id":"RtlQueryHeapInformation"}
 {"/procedure_size":33,"/rva":712213,"/size":33,"/vaddr":6443163157,"@id":"RtlQueryWnfStateData$filt$0"}
@@ -20,6 +20,6 @@
 {"/rva":1427404,"/size":0,"/vaddr":6443878348,"@id":"RtlpValidateHeapHdrsEnable"}
 {"/rva":1057552,"/size":1948,"/vaddr":6443508496,"@id":"RtlpValidateHeapSegment"}
 {"/rva":520832,"/size":112,"/vaddr":6442971776,"@id":"TpWaitForAlpcCompletion"}
-{"/rva":679904,"/size":32,"/vaddr":6443130848,"@id":"ZwAcquireProcessActivityReference"}
-{"/rva":689312,"/size":32,"/vaddr":6443140256,"@id":"ZwSetInformationSymbolicLink"}
-{"/rva":621920,"/size":48,"/vaddr":6443072864,"@id":"_wtoi"}
+{"/rva":679920,"/size":32,"/vaddr":6443130864,"@id":"ZwAcquireProcessActivityReference"}
+{"/rva":689328,"/size":32,"/vaddr":6443140272,"@id":"ZwSetInformationSymbolicLink"}
+{"/rva":621728,"/size":48,"/vaddr":6443072672,"@id":"_wtoi"}

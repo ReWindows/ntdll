@@ -2,8 +2,8 @@
 {"/rva":1417824,"/size":0,"/vaddr":6443868768,"@id":"AlternateResourceModules"}
 {"/rva":877472,"/size":400,"/vaddr":6443328416,"@id":"LdrpLogEtwEvent"}
 {"/rva":104296,"/size":312,"/vaddr":6442555240,"@id":"LdrpMapDllFullPath"}
-{"/rva":681152,"/size":0,"/vaddr":6443132096,"@id":"NtCancelIoFileEx"}
-{"/procedure_size":395,"/rva":1095112,"/size":395,"/vaddr":6443546056,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
+{"/rva":681168,"/size":0,"/vaddr":6443132112,"@id":"NtCancelIoFileEx"}
+{"/procedure_size":395,"/rva":1094916,"/size":395,"/vaddr":6443545860,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/rva":383464,"/size":368,"/vaddr":6442834408,"@id":"ResCKeOpenRuntimeView"}
 {"/rva":475600,"/size":912,"/vaddr":6442926544,"@id":"RtlAvlRemoveNode"}
 {"/rva":873232,"/size":20,"/vaddr":6443324176,"@id":"RtlGetFrame"}
@@ -17,6 +17,6 @@
 {"/rva":508764,"/size":192,"/vaddr":6442959708,"@id":"RtlpOpenImageFileOptionsKey"}
 {"/rva":573188,"/size":116,"/vaddr":6443024132,"@id":"RtlpUpdateHeapWatermarks"}
 {"/procedure_size":88,"/rva":712096,"/size":88,"/vaddr":6443163040,"@id":"TppAllocAlpcCompletion$fin$1"}
-{"/rva":683840,"/size":32,"/vaddr":6443134784,"@id":"ZwFlushVirtualMemory"}
-{"/rva":690144,"/size":32,"/vaddr":6443141088,"@id":"ZwShutdownSystem"}
+{"/rva":683856,"/size":32,"/vaddr":6443134800,"@id":"ZwFlushVirtualMemory"}
+{"/rva":690160,"/size":32,"/vaddr":6443141104,"@id":"ZwShutdownSystem"}
 {"/rva":1148696,"/size":0,"/vaddr":6443599640,"@id":"__real@3f89999999bac6d4"}

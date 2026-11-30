@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":691824,"/size":48,"@id":"KiUserApcHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691840,"/size":48,"@id":"KiUserApcHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":988268,"/size":212,"@id":"LdrVerifyMappedImageMatchesChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704605,"/size":60,"@id":"LdrpProcessDetachNode$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1063872,"/size":36,"@id":"MD4Init"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441572,"/size":40,"@id":"NormalizationList__Lookup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679024,"/size":32,"@id":"NtFlushBuffersFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684448,"/size":32,"@id":"NtInitializeEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686528,"/size":32,"@id":"NtQueryDirectoryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687040,"/size":32,"@id":"NtQueryLicenseValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679040,"/size":32,"@id":"NtFlushBuffersFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684464,"/size":32,"@id":"NtInitializeEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686544,"/size":32,"@id":"NtQueryDirectoryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687056,"/size":32,"@id":"NtQueryLicenseValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1080572,"/size":122,"@id":"PsspFreeLinkedHandleList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478624,"/size":428,"@id":"RtlAvlInsertNodeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243104,"/size":64,"@id":"RtlCompareUnicodeString"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":964208,"/size":16,"@id":"RtlQueryDynamicTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58900,"/size":168,"@id":"RtlpHeapAddListEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041072,"/size":116,"@id":"RtlpHpStackDbLogStackDbEnd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694736,"/size":944,"@id":"RtlpUmsSwitchSequence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694752,"/size":944,"@id":"RtlpUmsSwitchSequence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96888,"/size":188,"@id":"TppGetCurrentThreadNumaNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646728,"/size":1368,"@id":"__remainder_piby2"}

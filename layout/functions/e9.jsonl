@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1095952,"/size":532,"@id":"BaseGetNamedObjectDirectory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1095756,"/size":532,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496064,"/size":848,"@id":"LdrRemoveLoadAsDataTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":877872,"/size":328,"@id":"LdrpLogFatalUserCallbackException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66960,"/size":308,"@id":"LdrpProcessDetachNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236660,"/size":88,"@id":"LdrpSignalModuleMapped"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014780,"/size":112,"@id":"NormBuffer__ReplaceLastStartBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1016212,"/size":208,"@id":"Normalization__GetLastChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680480,"/size":32,"@id":"NtAlpcCreatePortSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676560,"/size":16,"@id":"NtdllStaticWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680496,"/size":32,"@id":"NtAlpcCreatePortSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676576,"/size":16,"@id":"NtdllStaticWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486672,"/size":112,"@id":"RtlClearThreadWorkOnBehalfTicket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561360,"/size":112,"@id":"RtlDestroyMemoryZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980304,"/size":112,"@id":"RtlMultipleFreeHeap"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430088,"/size":216,"@id":"RtlpCopyXStateChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1043648,"/size":472,"@id":"RtlpHpStackTraceHeapSerialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40184,"/size":100,"@id":"RtlpHpVsFreeChunkRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098460,"/size":148,"@id":"_ResCOpenMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098264,"/size":148,"@id":"_ResCOpenMapping"}

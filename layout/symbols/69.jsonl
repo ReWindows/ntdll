@@ -9,8 +9,8 @@
 {"/rva":1136096,"/size":0,"/vaddr":6443587040,"@id":"GuidFormat"}
 {"/rva":882688,"/size":204,"/vaddr":6443333632,"@id":"LdrpIsSubstringFound"}
 {"/rva":542532,"/size":92,"/vaddr":6442993476,"@id":"LdrpLogError"}
-{"/rva":685600,"/size":0,"/vaddr":6443136544,"@id":"NtOpenMutant"}
-{"/rva":690848,"/size":0,"/vaddr":6443141792,"@id":"NtUnlockVirtualMemory"}
+{"/rva":685616,"/size":0,"/vaddr":6443136560,"@id":"NtOpenMutant"}
+{"/rva":690864,"/size":0,"/vaddr":6443141808,"@id":"NtUnlockVirtualMemory"}
 {"/rva":428288,"/size":352,"/vaddr":6442879232,"@id":"RtlCopyContext"}
 {"/rva":51776,"/size":3168,"/vaddr":6442502720,"@id":"RtlCreateHeap"}
 {"/rva":574832,"/size":448,"/vaddr":6443025776,"@id":"RtlExpandHashTable"}
@@ -25,9 +25,9 @@
 {"/rva":520608,"/size":80,"/vaddr":6442971552,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":81280,"/size":112,"/vaddr":6442532224,"@id":"TpCancelAsyncIoOperation"}
 {"/procedure_size":149,"/rva":704691,"/size":149,"/vaddr":6443155635,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
-{"/rva":679024,"/size":32,"/vaddr":6443129968,"@id":"ZwFlushBuffersFile"}
-{"/rva":686304,"/size":32,"/vaddr":6443137248,"@id":"ZwPropagationComplete"}
-{"/rva":1099284,"/size":292,"/vaddr":6443550228,"@id":"_ResCreateFileMapping"}
-{"/rva":1103196,"/size":184,"/vaddr":6443554140,"@id":"_ResReadFile"}
+{"/rva":679040,"/size":32,"/vaddr":6443129984,"@id":"ZwFlushBuffersFile"}
+{"/rva":686320,"/size":32,"/vaddr":6443137264,"@id":"ZwPropagationComplete"}
+{"/rva":1099088,"/size":292,"/vaddr":6443550032,"@id":"_ResCreateFileMapping"}
+{"/rva":1103000,"/size":184,"/vaddr":6443553944,"@id":"_ResReadFile"}
 {"/rva":667968,"/size":96,"/vaddr":6443118912,"@id":"_sinput_s"}
 {"/procedure_size":306,"/rva":20680,"/size":306,"/vaddr":6442471624,"@id":"sxsisol_RespectDotLocal"}

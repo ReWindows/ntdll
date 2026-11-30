@@ -7,8 +7,8 @@
 {"/rva":1426264,"/size":0,"/vaddr":6443877208,"@id":"EtwpRegisterTpInitOnce"}
 {"/rva":449368,"/size":132,"/vaddr":6442900312,"@id":"GetLCIDFromLangListNode"}
 {"/rva":1425928,"/size":0,"/vaddr":6443876872,"@id":"LdrpModuleBaseAddressIndex"}
-{"/rva":678384,"/size":0,"/vaddr":6443129328,"@id":"NtOpenSection"}
-{"/rva":686208,"/size":0,"/vaddr":6443137152,"@id":"NtPrivilegeCheck"}
+{"/rva":678400,"/size":0,"/vaddr":6443129344,"@id":"NtOpenSection"}
+{"/rva":686224,"/size":0,"/vaddr":6443137168,"@id":"NtPrivilegeCheck"}
 {"/rva":9164,"/size":248,"/vaddr":6442460108,"@id":"PsspCaptureImageInformation"}
 {"/procedure_size":16,"/rva":993088,"/size":16,"/vaddr":6443444032,"@id":"RtlDeleteUmsThreadContext$fin$0"}
 {"/rva":44016,"/size":624,"/vaddr":6442494960,"@id":"RtlDestroyHeap"}
@@ -23,5 +23,5 @@
 {"/rva":1026480,"/size":52,"/vaddr":6443477424,"@id":"RtlpMuiRegCreateRegistryInfo"}
 {"/rva":974896,"/size":0,"/vaddr":6443425840,"@id":"RtlpSetPreferredUILanguages"}
 {"/procedure_size":33,"/rva":706400,"/size":33,"/vaddr":6443157344,"@id":"TppWorkerThread$fin$0"}
-{"/rva":683904,"/size":32,"/vaddr":6443134848,"@id":"ZwFreeUserPhysicalPages"}
+{"/rva":683920,"/size":32,"/vaddr":6443134864,"@id":"ZwFreeUserPhysicalPages"}
 {"/rva":1487328,"/size":0,"/vaddr":6443938272,"@id":"g_pfnSE_GetProcAddressForCaller"}

@@ -1,6 +1,6 @@
 {"/rva":1202808,"/size":0,"/vaddr":6443653752,"@id":"??_C@_0DF@JIECDPGP@Could?5not?5validate?5the?5crypto?5si@"}
 {"/rva":1159296,"/size":0,"/vaddr":6443610240,"@id":"??_C@_1GG@KMAKALDL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":685504,"/size":0,"/vaddr":6443136448,"@id":"NtOpenKeyTransacted"}
+{"/rva":685520,"/size":0,"/vaddr":6443136464,"@id":"NtOpenKeyTransacted"}
 {"/rva":562960,"/size":0,"/vaddr":6443013904,"@id":"RtlAnsiStringToUnicodeSize"}
 {"/rva":870320,"/size":608,"/vaddr":6443321264,"@id":"RtlAppendPathElement"}
 {"/rva":933216,"/size":624,"/vaddr":6443384160,"@id":"RtlCustomCPToUnicodeN"}
@@ -15,6 +15,6 @@
 {"/procedure_size":28,"/rva":706129,"/size":28,"/vaddr":6443157073,"@id":"RtlpTpWaitCheckReset$fin$0"}
 {"/rva":1071704,"/size":116,"/vaddr":6443522648,"@id":"TppETWTimerCancelNtTimer"}
 {"/rva":1114640,"/size":0,"/vaddr":6443565584,"@id":"TppIopCleanupGroupMemberVFuncs"}
-{"/rva":682976,"/size":32,"/vaddr":6443133920,"@id":"ZwDeleteAtom"}
+{"/rva":682992,"/size":32,"/vaddr":6443133936,"@id":"ZwDeleteAtom"}
 {"/rva":1151204,"/size":0,"/vaddr":6443602148,"@id":"__lconv_static_W_decimal"}
-{"/rva":620688,"/size":96,"/vaddr":6443071632,"@id":"_wcsnicmp"}
+{"/rva":620496,"/size":96,"/vaddr":6443071440,"@id":"_wcsnicmp"}

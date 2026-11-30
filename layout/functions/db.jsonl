@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":339692,"/size":368,"@id":"EtwpAllocateTraceBufferPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691632,"/size":64,"@id":"ExpInterlockedPushEntrySList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691648,"/size":64,"@id":"ExpInterlockedPushEntrySList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874080,"/size":16,"@id":"LdrGetFailureData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678672,"/size":32,"@id":"NtOpenEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690752,"/size":32,"@id":"NtUnloadKey2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676288,"/size":16,"@id":"NtdllHkINLPCWPRETSTRUCT_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675888,"/size":16,"@id":"NtdllMessageWindowProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678688,"/size":32,"@id":"NtOpenEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690768,"/size":32,"@id":"NtUnloadKey2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676304,"/size":16,"@id":"NtdllHkINLPCWPRETSTRUCT_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675904,"/size":16,"@id":"NtdllMessageWindowProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530576,"/size":48,"@id":"RtlInitializeGenericTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303216,"/size":64,"@id":"RtlMapGenericMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946816,"/size":326,"@id":"RtlQueryCriticalSectionOwner"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":453636,"/size":40,"@id":"RtlpMuiRegFreeLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234052,"/size":92,"@id":"SbGetContextDetailsByGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665780,"/size":2188,"@id":"_input_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624816,"/size":288,"@id":"bsearch_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624624,"/size":288,"@id":"bsearch_s"}

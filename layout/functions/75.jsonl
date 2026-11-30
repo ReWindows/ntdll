@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391288,"/size":984,"@id":"EvtIntReportEventWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":107916,"/size":284,"@id":"LdrpPrepareModuleForExecution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687424,"/size":32,"@id":"NtQuerySystemEnvironmentValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1106024,"/size":132,"@id":"ResCCultureMapPopulate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687440,"/size":32,"@id":"NtQuerySystemEnvironmentValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1105828,"/size":132,"@id":"ResCCultureMapPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402560,"/size":32,"@id":"RtlCreateEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236304,"/size":136,"@id":"RtlInsertInvertedFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556112,"/size":32,"@id":"RtlIsThreadWithinLoaderCallout"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30344,"/size":72,"@id":"RtlpHpExtrasMove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1031712,"/size":228,"@id":"RtlpRefreshCachedUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1020452,"/size":216,"@id":"RtlpStdExtendUpperWatermark"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098608,"/size":72,"@id":"_ResCloseHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628272,"/size":32,"@id":"iswascii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098412,"/size":72,"@id":"_ResCloseHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628080,"/size":32,"@id":"iswascii"}

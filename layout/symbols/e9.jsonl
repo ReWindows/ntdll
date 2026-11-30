@@ -1,5 +1,5 @@
 {"/rva":1248248,"/size":0,"/vaddr":6443699192,"@id":"??_C@_0DD@EJFKALFE@?$CK?$CK?$CK?5?9?9?9?9?9?9?9?9?$DO?5Follow?9up?3?5avgarci@"}
-{"/rva":1095952,"/size":532,"/vaddr":6443546896,"@id":"BaseGetNamedObjectDirectory"}
+{"/rva":1095756,"/size":532,"/vaddr":6443546700,"@id":"BaseGetNamedObjectDirectory"}
 {"/rva":496064,"/size":848,"/vaddr":6442947008,"@id":"LdrRemoveLoadAsDataTable"}
 {"/rva":877872,"/size":328,"/vaddr":6443328816,"@id":"LdrpLogFatalUserCallbackException"}
 {"/rva":66960,"/size":308,"/vaddr":6442517904,"@id":"LdrpProcessDetachNode"}
@@ -7,8 +7,8 @@
 {"/rva":1182792,"/size":0,"/vaddr":6443633736,"@id":"LeapYearDaysPrecedingMonth"}
 {"/rva":1014780,"/size":112,"/vaddr":6443465724,"@id":"NormBuffer__ReplaceLastStartBase"}
 {"/rva":1016212,"/size":208,"/vaddr":6443467156,"@id":"Normalization__GetLastChar"}
-{"/rva":680480,"/size":0,"/vaddr":6443131424,"@id":"NtAlpcCreatePortSection"}
-{"/rva":676560,"/size":16,"/vaddr":6443127504,"@id":"NtdllStaticWndProcWorker"}
+{"/rva":680496,"/size":0,"/vaddr":6443131440,"@id":"NtAlpcCreatePortSection"}
+{"/rva":676576,"/size":16,"/vaddr":6443127520,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":486672,"/size":112,"/vaddr":6442937616,"@id":"RtlClearThreadWorkOnBehalfTicket"}
 {"/rva":561360,"/size":112,"/vaddr":6443012304,"@id":"RtlDestroyMemoryZone"}
 {"/rva":980304,"/size":112,"/vaddr":6443431248,"@id":"RtlMultipleFreeHeap"}
@@ -19,5 +19,5 @@
 {"/rva":430088,"/size":216,"/vaddr":6442881032,"@id":"RtlpCopyXStateChunk"}
 {"/rva":1043648,"/size":472,"/vaddr":6443494592,"@id":"RtlpHpStackTraceHeapSerialize"}
 {"/rva":40184,"/size":100,"/vaddr":6442491128,"@id":"RtlpHpVsFreeChunkRemove"}
-{"/rva":678064,"/size":32,"/vaddr":6443129008,"@id":"ZwSetEventBoostPriority"}
-{"/rva":1098460,"/size":148,"/vaddr":6443549404,"@id":"_ResCOpenMapping"}
+{"/rva":678080,"/size":32,"/vaddr":6443129024,"@id":"ZwSetEventBoostPriority"}
+{"/rva":1098264,"/size":148,"/vaddr":6443549208,"@id":"_ResCOpenMapping"}

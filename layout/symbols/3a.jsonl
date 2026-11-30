@@ -5,8 +5,8 @@
 {"/rva":1142560,"/size":0,"/vaddr":6443593504,"@id":"??_C@_1BE@JAMMENFH@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$CF?$AA0?$AA4?$AAd?$AA?$AA@"}
 {"/rva":1137280,"/size":0,"/vaddr":6443588224,"@id":"??_C@_1BI@BLOGEHMP@?$AAa?$AAp?$AAp?$AAh?$AAe?$AAl?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1157368,"/size":0,"/vaddr":6443608312,"@id":"??_C@_1DG@GJHPOFBG@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAR?$AAt?$AAl?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AA8?$AA?$AA@"}
-{"/rva":688576,"/size":0,"/vaddr":6443139520,"@id":"NtSaveKeyEx"}
-{"/rva":675984,"/size":16,"/vaddr":6443126928,"@id":"NtdllComboBoxWndProc_W"}
+{"/rva":688592,"/size":0,"/vaddr":6443139536,"@id":"NtSaveKeyEx"}
+{"/rva":676000,"/size":16,"/vaddr":6443126944,"@id":"NtdllComboBoxWndProc_W"}
 {"/rva":1079180,"/size":832,"/vaddr":6443530124,"@id":"PsspCaptureThreadInformation"}
 {"/rva":468128,"/size":8,"/vaddr":6442919072,"@id":"RtlAddAtomToAtomTable"}
 {"/procedure_size":39,"/rva":979835,"/size":39,"/vaddr":6443430779,"@id":"RtlCompactHeap$fin$1"}
@@ -19,5 +19,5 @@
 {"/procedure_size":118,"/rva":1008808,"/size":118,"/vaddr":6443459752,"@id":"RtlpHeapTrkFindStack"}
 {"/rva":449692,"/size":344,"/vaddr":6442900636,"@id":"RtlpSetProcUserMachineLangList"}
 {"/rva":485564,"/size":352,"/vaddr":6442936508,"@id":"SbpUpdateCache"}
-{"/rva":685600,"/size":32,"/vaddr":6443136544,"@id":"ZwOpenMutant"}
-{"/rva":689824,"/size":32,"/vaddr":6443140768,"@id":"ZwSetSystemInformation"}
+{"/rva":685616,"/size":32,"/vaddr":6443136560,"@id":"ZwOpenMutant"}
+{"/rva":689840,"/size":32,"/vaddr":6443140784,"@id":"ZwSetSystemInformation"}

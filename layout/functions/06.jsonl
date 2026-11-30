@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":108980,"/size":168,"@id":"LdrpDetectDetour"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680672,"/size":32,"@id":"NtAlpcDeleteSectionView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682688,"/size":32,"@id":"NtCreateTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684032,"/size":32,"@id":"NtGetCompleteWnfStateSubscription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685376,"/size":32,"@id":"NtOpenEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686016,"/size":32,"@id":"NtOpenTransactionManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689024,"/size":32,"@id":"NtSetEaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689952,"/size":32,"@id":"NtSetTimer2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680688,"/size":32,"@id":"NtAlpcDeleteSectionView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682704,"/size":32,"@id":"NtCreateTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684048,"/size":32,"@id":"NtGetCompleteWnfStateSubscription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685392,"/size":32,"@id":"NtOpenEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686032,"/size":32,"@id":"NtOpenTransactionManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689040,"/size":32,"@id":"NtSetEaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689968,"/size":32,"@id":"NtSetTimer2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587680,"/size":128,"@id":"RtlDecompressBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962656,"/size":48,"@id":"RtlDeleteBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195008,"/size":80,"@id":"RtlEnterCriticalSection"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33812,"/size":296,"@id":"RtlpWalkHeapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070848,"/size":176,"@id":"TpDbgDumpHeapUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331476,"/size":264,"@id":"TppIsWorkerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1097308,"/size":236,"@id":"_CreateSecureFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1097112,"/size":236,"@id":"_CreateSecureFileMapping"}

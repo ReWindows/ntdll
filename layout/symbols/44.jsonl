@@ -5,8 +5,8 @@
 {"/procedure_size":136,"/rva":710600,"/size":136,"/vaddr":6443161544,"@id":"LdrpProtectedCopyMemory$filt$0"}
 {"/rva":1421808,"/size":0,"/vaddr":6443872752,"@id":"LdrpRetryQueue"}
 {"/rva":573304,"/size":152,"/vaddr":6443024248,"@id":"LdrpSetModuleSigningLevel"}
-{"/rva":682336,"/size":0,"/vaddr":6443133280,"@id":"NtCreateProfile"}
-{"/rva":688352,"/size":0,"/vaddr":6443139296,"@id":"NtRevertContainerImpersonation"}
+{"/rva":682352,"/size":0,"/vaddr":6443133296,"@id":"NtCreateProfile"}
+{"/rva":688368,"/size":0,"/vaddr":6443139312,"@id":"NtRevertContainerImpersonation"}
 {"/rva":888912,"/size":16,"/vaddr":6443339856,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/rva":492144,"/size":48,"/vaddr":6442943088,"@id":"RtlFreeThreadActivationContextStack"}
 {"/rva":46240,"/size":112,"/vaddr":6442497184,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
@@ -14,10 +14,10 @@
 {"/rva":29380,"/size":112,"/vaddr":6442480324,"@id":"RtlpHpSizeHeapInternal"}
 {"/rva":1040896,"/size":8,"/vaddr":6443491840,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/rva":438536,"/size":128,"/vaddr":6442889480,"@id":"RtlpNormalizeStringWorker"}
-{"/rva":695542,"/size":0,"/vaddr":6443146486,"@id":"RtlpUmsExecuteYieldThreadEnd"}
+{"/rva":695558,"/size":0,"/vaddr":6443146502,"@id":"RtlpUmsExecuteYieldThreadEnd"}
 {"/rva":911872,"/size":48,"/vaddr":6443362816,"@id":"ShipAssertGetBufferInfo"}
-{"/rva":681984,"/size":32,"/vaddr":6443132928,"@id":"ZwCreateKeyTransacted"}
-{"/rva":686560,"/size":32,"/vaddr":6443137504,"@id":"ZwQueryDriverEntryOrder"}
-{"/rva":678640,"/size":32,"/vaddr":6443129584,"@id":"ZwReadVirtualMemory"}
+{"/rva":682000,"/size":32,"/vaddr":6443132944,"@id":"ZwCreateKeyTransacted"}
+{"/rva":686576,"/size":32,"/vaddr":6443137520,"@id":"ZwQueryDriverEntryOrder"}
+{"/rva":678656,"/size":32,"/vaddr":6443129600,"@id":"ZwReadVirtualMemory"}
 {"/rva":656320,"/size":320,"/vaddr":6443107264,"@id":"_makepath_s"}
-{"/rva":620480,"/size":80,"/vaddr":6443071424,"@id":"_wcslwr"}
+{"/rva":620288,"/size":80,"/vaddr":6443071232,"@id":"_wcslwr"}

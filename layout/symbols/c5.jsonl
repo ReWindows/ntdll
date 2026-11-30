@@ -3,7 +3,7 @@
 {"/rva":1202480,"/size":0,"/vaddr":6443653424,"@id":"??_C@_1DC@IJLHIGKN@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1399160,"/size":0,"/vaddr":6443850104,"@id":"LdrpDllNotificationLock_DEBUG"}
 {"/rva":1014324,"/size":72,"/vaddr":6443465268,"@id":"NormBuffer__LastStartBasePair"}
-{"/rva":679872,"/size":0,"/vaddr":6443130816,"@id":"NtAccessCheckByTypeResultListAndAuditAlarmByHandle"}
+{"/rva":679888,"/size":0,"/vaddr":6443130832,"@id":"NtAccessCheckByTypeResultListAndAuditAlarmByHandle"}
 {"/rva":407968,"/size":2080,"/vaddr":6442858912,"@id":"RtlCompressBufferXpressHuffStandard"}
 {"/rva":503872,"/size":216,"/vaddr":6442954816,"@id":"RtlGetCurrentDirectory_U"}
 {"/rva":435136,"/size":368,"/vaddr":6442886080,"@id":"RtlIpv6StringToAddressExW"}
@@ -17,6 +17,6 @@
 {"/rva":964432,"/size":752,"/vaddr":6443415376,"@id":"RtlpSetTimeZoneInformationWorker"}
 {"/procedure_size":143,"/rva":705440,"/size":143,"/vaddr":6443156384,"@id":"RtlpTpWorkCallback$fin$0"}
 {"/rva":915732,"/size":156,"/vaddr":6443366676,"@id":"RtlpWnfSetRetryTimer"}
-{"/rva":686080,"/size":32,"/vaddr":6443137024,"@id":"ZwPrePrepareComplete"}
-{"/rva":688032,"/size":32,"/vaddr":6443138976,"@id":"ZwRenameKey"}
+{"/rva":686096,"/size":32,"/vaddr":6443137040,"@id":"ZwPrePrepareComplete"}
+{"/rva":688048,"/size":32,"/vaddr":6443138992,"@id":"ZwRenameKey"}
 {"/rva":619056,"/size":100,"/vaddr":6443070000,"@id":"_strlwr_s"}

@@ -37,25 +37,9 @@ pub unsafe fn RecurseValidate_struct__RESCDIRECTORY(p0: *mut ::core::ffi::c_void
     f(p0, p1, p2)
 }
 
-/// CFunc | PDB Internal | ABI __cdecl | ??$StackPush@H@@YAHHPEAX@Z
-pub unsafe fn StackPush_int(p0: i32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x109720);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(p0, p1)
-}
-
-/// CFunc | PDB Internal | ABI __cdecl | ??$StackPush@I@@YAHIPEAX@Z
-pub unsafe fn StackPush_unsigned_int(p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x109720);
-    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
-    let f: unsafe extern "C" fn(u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
-    f(p0, p1)
-}
-
 /// CFunc | PDB Internal | ABI __cdecl | ??$Validate@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@@@YAHPEAU_RESCDIRECTORY@@@Z
 pub unsafe fn Validate_struct__RESCDIRECTORY____struct__RESCDENTRY(p0: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x1097e4);
+    let address = crate::resolve(0x109720);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(p0)
@@ -63,7 +47,7 @@ pub unsafe fn Validate_struct__RESCDIRECTORY____struct__RESCDENTRY(p0: *mut ::co
 
 /// CFunc | PDB Internal | ABI __cdecl | ??$InitStack@H@@YAHPEAPEAXI@Z
 pub unsafe fn InitStack_int(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x10e3b0);
+    let address = crate::resolve(0x10e2ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -71,7 +55,7 @@ pub unsafe fn InitStack_int(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
 
 /// CFunc | PDB Internal | ABI __cdecl | ??$InitStack@I@@YAHPEAPEAXI@Z
 pub unsafe fn InitStack_unsigned_int(p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let address = crate::resolve(0x10e3b0);
+    let address = crate::resolve(0x10e2ec);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> i32 = ::core::mem::transmute(address);
     f(p0, p1)
@@ -79,9 +63,25 @@ pub unsafe fn InitStack_unsigned_int(p0: *mut ::core::ffi::c_void, p1: u32) -> i
 
 /// CFunc | PDB Internal | ABI __cdecl | ??$ReleaseStack@I@@YAXPEAX@Z
 pub unsafe fn ReleaseStack_unsigned_int(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0x10e440);
+    let address = crate::resolve(0x10e37c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)
+}
+
+/// CFunc | PDB Internal | ABI __cdecl | ??$StackPush@H@@YAHHPEAX@Z
+pub unsafe fn StackPush_int(p0: i32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x10e3c4);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(i32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(p0, p1)
+}
+
+/// CFunc | PDB Internal | ABI __cdecl | ??$StackPush@I@@YAHIPEAX@Z
+pub unsafe fn StackPush_unsigned_int(p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let address = crate::resolve(0x10e3c4);
+    assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
+    let f: unsafe extern "C" fn(u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
+    f(p0, p1)
 }
 

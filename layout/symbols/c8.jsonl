@@ -8,13 +8,13 @@
 {"/rva":577776,"/size":800,"/vaddr":6443028720,"@id":"LdrVerifyImageMatchesChecksumEx"}
 {"/rva":1421160,"/size":0,"/vaddr":6443872104,"@id":"LdrpAllocationGranularity"}
 {"/rva":1422232,"/size":0,"/vaddr":6443873176,"@id":"LdrpProcessInitialized"}
-{"/rva":687456,"/size":0,"/vaddr":6443138400,"@id":"NtQuerySystemEnvironmentValueEx"}
-{"/rva":676320,"/size":16,"/vaddr":6443127264,"@id":"NtdllDispatchHook_A"}
-{"/rva":676544,"/size":16,"/vaddr":6443127488,"@id":"NtdllMDIClientWndProcWorker"}
+{"/rva":687472,"/size":0,"/vaddr":6443138416,"@id":"NtQuerySystemEnvironmentValueEx"}
+{"/rva":676336,"/size":16,"/vaddr":6443127280,"@id":"NtdllDispatchHook_A"}
+{"/rva":676560,"/size":16,"/vaddr":6443127504,"@id":"NtdllMDIClientWndProcWorker"}
 {"/rva":279440,"/size":512,"/vaddr":6442730384,"@id":"RtlConvertSidToUnicodeString"}
 {"/rva":535600,"/size":208,"/vaddr":6442986544,"@id":"RtlIpv4AddressToStringExW"}
 {"/rva":485552,"/size":12,"/vaddr":6442936496,"@id":"RtlLengthSid"}
 {"/rva":1072240,"/size":16,"/vaddr":6443523184,"@id":"RtlSetTimer"}
 {"/rva":78460,"/size":100,"/vaddr":6442529404,"@id":"RtlpTpWaitCheckReset"}
-{"/rva":685408,"/size":32,"/vaddr":6443136352,"@id":"ZwOpenIoCompletion"}
+{"/rva":685424,"/size":32,"/vaddr":6443136368,"@id":"ZwOpenIoCompletion"}
 {"/rva":639120,"/size":32,"/vaddr":6443090064,"@id":"__GSHandlerCheck"}

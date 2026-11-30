@@ -10,13 +10,13 @@
 {"/rva":370992,"/size":1044,"/vaddr":6442821936,"@id":"LdrpResGetResourceDirectory"}
 {"/rva":1065344,"/size":304,"/vaddr":6443516288,"@id":"MD4Update"}
 {"/rva":1013916,"/size":204,"/vaddr":6443464860,"@id":"NormBuffer__Insert"}
-{"/rva":688288,"/size":0,"/vaddr":6443139232,"@id":"NtRestoreKey"}
+{"/rva":688304,"/size":0,"/vaddr":6443139248,"@id":"NtRestoreKey"}
 {"/rva":506736,"/size":8,"/vaddr":6442957680,"@id":"RtlCopyLuid"}
 {"/rva":938464,"/size":48,"/vaddr":6443389408,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/procedure_size":18,"/rva":712742,"/size":18,"/vaddr":6443163686,"@id":"RtlCreateUserStack$filt$0"}
 {"/rva":1055868,"/size":383,"/vaddr":6443506812,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/rva":252560,"/size":1216,"/vaddr":6442703504,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
-{"/rva":691744,"/size":80,"/vaddr":6443142688,"@id":"RtlInterlockedPushListSList"}
+{"/rva":691760,"/size":80,"/vaddr":6443142704,"@id":"RtlInterlockedPushListSList"}
 {"/rva":918896,"/size":40,"/vaddr":6443369840,"@id":"RtlIsActivationContextActive"}
 {"/rva":1019040,"/size":64,"/vaddr":6443469984,"@id":"RtlStdDeleteStackDatabase"}
 {"/rva":996420,"/size":140,"/vaddr":6443447364,"@id":"RtlpGetHeapBlock"}
@@ -25,8 +25,8 @@
 {"/rva":1047624,"/size":160,"/vaddr":6443498568,"@id":"RtlpLogHeapSubSegmentActivate"}
 {"/rva":397528,"/size":452,"/vaddr":6442848472,"@id":"RtlpValidateHeapHeaders"}
 {"/rva":15032,"/size":156,"/vaddr":6442465976,"@id":"TppETWTimerSet"}
-{"/rva":677136,"/size":32,"/vaddr":6443128080,"@id":"ZwQueryObject"}
-{"/rva":677072,"/size":32,"/vaddr":6443128016,"@id":"ZwSetEvent"}
-{"/rva":690912,"/size":32,"/vaddr":6443141856,"@id":"ZwUnsubscribeWnfStateChange"}
+{"/rva":677152,"/size":32,"/vaddr":6443128096,"@id":"ZwQueryObject"}
+{"/rva":677088,"/size":32,"/vaddr":6443128032,"@id":"ZwSetEvent"}
+{"/rva":690928,"/size":32,"/vaddr":6443141872,"@id":"ZwUnsubscribeWnfStateChange"}
 {"/rva":1143304,"/size":0,"/vaddr":6443594248,"@id":"__real@3ff0000000000000"}
 {"/rva":1425352,"/size":0,"/vaddr":6443876296,"@id":"gDefaultCasingTableSize"}

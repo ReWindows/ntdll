@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112400,"/size":352,"@id":"EtwpCheckForPrivatePreEnable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868712,"/size":344,"@id":"LdrpAppxGetRemediationRegistryKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379588,"/size":140,"@id":"LdrpSectionTableFromVirtualAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683456,"/size":32,"@id":"NtEnumerateDriverEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676240,"/size":16,"@id":"NtdllGhostWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683472,"/size":32,"@id":"NtEnumerateDriverEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676256,"/size":16,"@id":"NtdllGhostWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578704,"/size":160,"@id":"RtlCreateUserProcessEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20544,"/size":20,"@id":"RtlKnownExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465788,"/size":252,"@id":"RtlpGetLengthWithoutLastPathElement"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1042464,"/size":320,"@id":"RtlpHpStackTraceAllocRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011372,"/size":1312,"@id":"RtlpIsNameInExpressionPrivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469440,"/size":40,"@id":"RtlpLockAtomTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675501,"/size":30,"@id":"RtlpLogHeapFailure$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675517,"/size":30,"@id":"RtlpLogHeapFailure$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479052,"/size":372,"@id":"RtlpTreeDoubleRotateNodes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79280,"/size":180,"@id":"TpReleaseWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639264,"/size":32,"@id":"_NLG_Notify"}

@@ -11,7 +11,7 @@
 {"/rva":306000,"/size":228,"/vaddr":6442756944,"@id":"LdrpGetNtPathFromDosPath"}
 {"/procedure_size":29,"/rva":709949,"/size":29,"/vaddr":6443160893,"@id":"LdrpHandleTlsData$filt$0"}
 {"/rva":498992,"/size":80,"/vaddr":6442949936,"@id":"LdrpInitialize"}
-{"/rva":681312,"/size":0,"/vaddr":6443132256,"@id":"NtCommitEnlistment"}
+{"/rva":681328,"/size":0,"/vaddr":6443132272,"@id":"NtCommitEnlistment"}
 {"/rva":1425584,"/size":0,"/vaddr":6443876528,"@id":"RtlCriticalSectionDebugSList"}
 {"/rva":568700,"/size":180,"/vaddr":6443019644,"@id":"RtlHpQuerySegmentHeapRoutine"}
 {"/rva":278112,"/size":432,"/vaddr":6442729056,"@id":"RtlUnicodeToMultiByteN"}
@@ -21,6 +21,6 @@
 {"/rva":1031244,"/size":104,"/vaddr":6443482188,"@id":"RtlpMuiRegResizeLanguageList"}
 {"/rva":508956,"/size":136,"/vaddr":6442959900,"@id":"RtlpOpenBaseImageFileOptionsKey"}
 {"/rva":495864,"/size":200,"/vaddr":6442946808,"@id":"RtlxRemoveInvertedFunctionTable"}
-{"/rva":689408,"/size":32,"/vaddr":6443140352,"@id":"ZwSetInformationTransactionManager"}
+{"/rva":689424,"/size":32,"/vaddr":6443140368,"@id":"ZwSetInformationTransactionManager"}
 {"/rva":1147544,"/size":0,"/vaddr":6443598488,"@id":"__real@3fe45f306dc9c883"}
 {"/rva":637920,"/size":48,"/vaddr":6443088864,"@id":"wcsnlen"}

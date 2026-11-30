@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":710907,"/size":60,"@id":"LdrpCallTlsInitializers$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381656,"/size":664,"@id":"LdrpGetMUIFromCMFSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376592,"/size":480,"@id":"LdrpResGetMappingSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683104,"/size":32,"@id":"NtDeleteKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687008,"/size":32,"@id":"NtQueryIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688736,"/size":32,"@id":"NtSetBootOptions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676208,"/size":16,"@id":"NtdllImeWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683120,"/size":32,"@id":"NtDeleteKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687024,"/size":32,"@id":"NtQueryIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688752,"/size":32,"@id":"NtSetBootOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676224,"/size":16,"@id":"NtdllImeWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15320,"/size":292,"@id":"ReportExceptionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931808,"/size":1408,"@id":"RtlConsoleMultiByteToUnicodeN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75920,"/size":332,"@id":"RtlDeregisterWaitEx"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":150224,"/size":3248,"@id":"RtlpHpFreeWithExceptionProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29884,"/size":460,"@id":"RtlpHpLargeReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713298,"/size":41,"@id":"RtlpQueryPseudoEnvironmentVariable$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674832,"/size":508,"@id":"RtlpUnwindEpilogue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674848,"/size":508,"@id":"RtlpUnwindEpilogue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505916,"/size":52,"@id":"RtlpValidateSDOffsetAndSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92144,"/size":32,"@id":"TppIopCallbackEpilog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649160,"/size":96,"@id":"_handle_qnan1"}

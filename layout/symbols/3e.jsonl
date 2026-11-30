@@ -10,7 +10,7 @@
 {"/rva":114188,"/size":140,"/vaddr":6442565132,"@id":"LdrpBuildForwarderLink"}
 {"/rva":314940,"/size":88,"/vaddr":6442765884,"@id":"LdrpLogDllStateEx2"}
 {"/rva":12080,"/size":24,"/vaddr":6442463024,"@id":"LdrpTargetCompare"}
-{"/rva":676976,"/size":0,"/vaddr":6443127920,"@id":"NtReplyWaitReceivePort"}
+{"/rva":676992,"/size":0,"/vaddr":6443127936,"@id":"NtReplyWaitReceivePort"}
 {"/procedure_size":121,"/rva":1077376,"/size":121,"/vaddr":6443528320,"@id":"PsspDumpObject_Mutant"}
 {"/procedure_size":334,"/rva":665404,"/size":334,"/vaddr":6443116348,"@id":"ReadStringDelimited#2"}
 {"/rva":938272,"/size":176,"/vaddr":6443389216,"@id":"RtlApplyRXact"}
@@ -26,5 +26,5 @@
 {"/rva":347728,"/size":736,"/vaddr":6442798672,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}
 {"/rva":69424,"/size":80,"/vaddr":6442520368,"@id":"TpTimerOutstandingCallbackCount"}
 {"/rva":528992,"/size":88,"/vaddr":6442979936,"@id":"TppJobpFree"}
-{"/rva":678512,"/size":32,"/vaddr":6443129456,"@id":"ZwCloseObjectAuditAlarm"}
-{"/rva":685184,"/size":32,"/vaddr":6443136128,"@id":"ZwModifyDriverEntry"}
+{"/rva":678528,"/size":32,"/vaddr":6443129472,"@id":"ZwCloseObjectAuditAlarm"}
+{"/rva":685200,"/size":32,"/vaddr":6443136144,"@id":"ZwModifyDriverEntry"}

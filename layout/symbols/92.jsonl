@@ -3,7 +3,7 @@
 {"/rva":1132264,"/size":0,"/vaddr":6443583208,"@id":"??_C@_0O@BAFDFOCI@RtlUnlockHeap?$AA@"}
 {"/rva":882528,"/size":160,"/vaddr":6443333472,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/rva":82388,"/size":136,"/vaddr":6442533332,"@id":"LdrpQueueWork"}
-{"/rva":689312,"/size":0,"/vaddr":6443140256,"@id":"NtSetInformationSymbolicLink"}
+{"/rva":689328,"/size":0,"/vaddr":6443140272,"@id":"NtSetInformationSymbolicLink"}
 {"/rva":1414064,"/size":0,"/vaddr":6443865008,"@id":"PrivateLoggerNotificationEntry"}
 {"/rva":427728,"/size":52,"/vaddr":6442878672,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/rva":540704,"/size":0,"/vaddr":6442991648,"@id":"RtlInitMemoryStream"}
@@ -15,7 +15,7 @@
 {"/rva":1415720,"/size":0,"/vaddr":6443866664,"@id":"RtlpLeakHeap"}
 {"/rva":539524,"/size":140,"/vaddr":6442990468,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
 {"/procedure_size":241,"/rva":705199,"/size":241,"/vaddr":6443156143,"@id":"TpAllocPoolInternal$fin$2"}
-{"/rva":682080,"/size":32,"/vaddr":6443133024,"@id":"ZwCreateMailslotFile"}
-{"/rva":687264,"/size":32,"/vaddr":6443138208,"@id":"ZwQuerySecurityAttributesToken"}
-{"/rva":691008,"/size":32,"/vaddr":6443141952,"@id":"ZwWaitForAlertByThreadId"}
+{"/rva":682096,"/size":32,"/vaddr":6443133040,"@id":"ZwCreateMailslotFile"}
+{"/rva":687280,"/size":32,"/vaddr":6443138224,"@id":"ZwQuerySecurityAttributesToken"}
+{"/rva":691024,"/size":32,"/vaddr":6443141968,"@id":"ZwWaitForAlertByThreadId"}
 {"/rva":656688,"/size":160,"/vaddr":6443107632,"@id":"_vsnprintf_s"}

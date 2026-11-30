@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237136,"/size":280,"@id":"LdrpAllocatePlaceHolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245108,"/size":332,"@id":"LdrpFindLoadedDllInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425884,"/size":110,"@id":"LdrpReadMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678256,"/size":32,"@id":"NtOpenFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686400,"/size":32,"@id":"NtQueryAuxiliaryCounterFrequency"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688384,"/size":32,"@id":"NtRollbackComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678272,"/size":32,"@id":"NtOpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686416,"/size":32,"@id":"NtQueryAuxiliaryCounterFrequency"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688400,"/size":32,"@id":"NtRollbackComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1075184,"/size":528,"@id":"PssNtFreeRemoteSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262304,"/size":256,"@id":"RtlHashUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563008,"/size":48,"@id":"RtlMultiByteToUnicodeSize"}
@@ -21,5 +21,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429396,"/size":108,"@id":"RtlpValidateContextFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605920,"/size":300,"@id":"RtlpWalkLFHBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521200,"/size":96,"@id":"TppAlpcpValidateAlpc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1103028,"/size":168,"@id":"_ResOpenFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102832,"/size":168,"@id":"_ResOpenFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253776,"/size":310,"@id":"sxsisol_CanonicalizeFullPathFileName"}

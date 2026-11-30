@@ -4,8 +4,8 @@
 {"/rva":321280,"/size":64,"/vaddr":6442772224,"@id":"A_SHAInit"}
 {"/rva":68608,"/size":112,"/vaddr":6442519552,"@id":"FindDirectoryEntry"}
 {"/rva":1422080,"/size":0,"/vaddr":6443873024,"@id":"FlsBitMap"}
-{"/rva":679584,"/size":0,"/vaddr":6443130528,"@id":"NtCancelIoFile"}
-{"/rva":678320,"/size":0,"/vaddr":6443129264,"@id":"NtQueryDirectoryFile"}
+{"/rva":679600,"/size":0,"/vaddr":6443130544,"@id":"NtCancelIoFile"}
+{"/rva":678336,"/size":0,"/vaddr":6443129280,"@id":"NtQueryDirectoryFile"}
 {"/rva":19900,"/size":116,"/vaddr":6442470844,"@id":"RXactpOpenTargetKey"}
 {"/rva":1420936,"/size":0,"/vaddr":6443871880,"@id":"RtlFailedCriticalDebugAllocations"}
 {"/rva":121188,"/size":1248,"/vaddr":6442572132,"@id":"RtlpCoalesceFreeBlocks"}
@@ -15,6 +15,6 @@
 {"/rva":1132396,"/size":0,"/vaddr":6443583340,"@id":"RtlpNtAuthority"}
 {"/rva":918992,"/size":648,"/vaddr":6443369936,"@id":"RtlpQueryAssemblyInformationActivationContextDetailedInformation"}
 {"/rva":77880,"/size":136,"/vaddr":6442528824,"@id":"TppPoolAddWorker"}
-{"/rva":690528,"/size":32,"/vaddr":6443141472,"@id":"ZwThawRegistry"}
+{"/rva":690544,"/size":32,"/vaddr":6443141488,"@id":"ZwThawRegistry"}
 {"/rva":1148808,"/size":0,"/vaddr":6443599752,"@id":"__real@3ff1dfcb8caa40b8"}
 {"/rva":657872,"/size":144,"/vaddr":6443108816,"@id":"_strnset_s"}

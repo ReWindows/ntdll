@@ -11,8 +11,8 @@
 {"/rva":594672,"/size":2004,"/vaddr":6443045616,"@id":"LdrpInitializeExecutionOptions"}
 {"/rva":505016,"/size":520,"/vaddr":6442955960,"@id":"LdrpQuerySxSMUIFile"}
 {"/rva":1416560,"/size":0,"/vaddr":6443867504,"@id":"NlsUnicodeToMbAnsiData"}
-{"/rva":688896,"/size":0,"/vaddr":6443139840,"@id":"NtSetDefaultHardErrorPort"}
-{"/rva":675840,"/size":16,"/vaddr":6443126784,"@id":"NtdllDefWindowProc_A"}
+{"/rva":688912,"/size":0,"/vaddr":6443139856,"@id":"NtSetDefaultHardErrorPort"}
+{"/rva":675856,"/size":16,"/vaddr":6443126800,"@id":"NtdllDefWindowProc_A"}
 {"/rva":499844,"/size":1756,"/vaddr":6442950788,"@id":"RtlCompressBufferXpressLzStandard"}
 {"/rva":990608,"/size":32,"/vaddr":6443441552,"@id":"RtlCrc64"}
 {"/rva":5532,"/size":100,"/vaddr":6442456476,"@id":"RtlGuardGrantSuppressedCallAccess"}
@@ -32,6 +32,6 @@
 {"/procedure_size":53,"/rva":711052,"/size":53,"/vaddr":6443161996,"@id":"TpReleaseCleanupGroupMembers$fin$1"}
 {"/rva":1071424,"/size":160,"/vaddr":6443522368,"@id":"TppETWCallbackCancel"}
 {"/rva":78904,"/size":108,"/vaddr":6442529848,"@id":"TppInitializeTimerQueue"}
-{"/rva":676816,"/size":32,"/vaddr":6443127760,"@id":"ZwReadFile"}
-{"/rva":676944,"/size":32,"/vaddr":6443127888,"@id":"ZwReleaseSemaphore"}
+{"/rva":676832,"/size":32,"/vaddr":6443127776,"@id":"ZwReadFile"}
+{"/rva":676960,"/size":32,"/vaddr":6443127904,"@id":"ZwReleaseSemaphore"}
 {"/rva":1245088,"/size":0,"/vaddr":6443696032,"@id":"ulInvalidTypes"}

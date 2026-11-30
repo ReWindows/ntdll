@@ -6,7 +6,7 @@
 {"/rva":1425896,"/size":0,"/vaddr":6443876840,"@id":"LdrpForkActiveLock"}
 {"/rva":531860,"/size":172,"/vaddr":6442982804,"@id":"LdrpResReportResourceAccessInternal"}
 {"/rva":926052,"/size":60,"/vaddr":6443376996,"@id":"LdrpUnmapCMFSegment"}
-{"/rva":675744,"/size":16,"/vaddr":6443126688,"@id":"NtdllTitleWndProc_A"}
+{"/rva":675760,"/size":16,"/vaddr":6443126704,"@id":"NtdllTitleWndProc_A"}
 {"/rva":549632,"/size":64,"/vaddr":6443000576,"@id":"RtlContractHashTable"}
 {"/rva":958336,"/size":512,"/vaddr":6443409280,"@id":"RtlCopyBitMap"}
 {"/rva":999664,"/size":192,"/vaddr":6443450608,"@id":"RtlIpv4AddressToStringExA"}
@@ -15,8 +15,8 @@
 {"/rva":1023292,"/size":420,"/vaddr":6443474236,"@id":"RtlpTraceDatabaseInternalAdd"}
 {"/rva":954764,"/size":124,"/vaddr":6443405708,"@id":"RtlpValidAttributeInfo"}
 {"/procedure_size":40,"/rva":707195,"/size":40,"/vaddr":6443158139,"@id":"TppCleanupGroupMemberInitialize$fin$0"}
-{"/rva":680928,"/size":32,"/vaddr":6443131872,"@id":"ZwAlpcQueryInformationMessage"}
-{"/rva":677744,"/size":32,"/vaddr":6443128688,"@id":"ZwQueryVirtualMemory"}
+{"/rva":680944,"/size":32,"/vaddr":6443131888,"@id":"ZwAlpcQueryInformationMessage"}
+{"/rva":677760,"/size":32,"/vaddr":6443128704,"@id":"ZwQueryVirtualMemory"}
 {"/rva":1150128,"/size":0,"/vaddr":6443601072,"@id":"__newclmap"}
 {"/rva":1147536,"/size":0,"/vaddr":6443598480,"@id":"__real@3fc5555555555555"}
 {"/rva":648236,"/size":68,"/vaddr":6443099180,"@id":"_errcode"}

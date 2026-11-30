@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":537884,"/size":64,"@id":"LdrpInsertModuleToIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428208,"/size":9,"@id":"LdrpQueryInformationCurrentProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681728,"/size":32,"@id":"NtCreateDirectoryObjectEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689472,"/size":32,"@id":"NtSetInformationWorkerFactory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694224,"/size":48,"@id":"RtlCompareMemoryUlong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681744,"/size":32,"@id":"NtCreateDirectoryObjectEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689488,"/size":32,"@id":"NtSetInformationWorkerFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694240,"/size":48,"@id":"RtlCompareMemoryUlong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":955952,"/size":192,"@id":"RtlEmptyAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537328,"/size":160,"@id":"RtlEqualString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":960016,"/size":64,"@id":"RtlFindLongestRunClear"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":516000,"/size":320,"@id":"TpSimpleTryPost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527392,"/size":240,"@id":"TppDirectExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101848,"/size":316,"@id":"TppSetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1102532,"/size":200,"@id":"_ResGetFileAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102336,"/size":200,"@id":"_ResGetFileAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617728,"/size":32,"@id":"_memicmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654476,"/size":84,"@id":"mbtowc"}

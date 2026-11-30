@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":882688,"/size":204,"@id":"LdrpIsSubstringFound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542532,"/size":92,"@id":"LdrpLogError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685600,"/size":32,"@id":"NtOpenMutant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690848,"/size":32,"@id":"NtUnlockVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685616,"/size":32,"@id":"NtOpenMutant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690864,"/size":32,"@id":"NtUnlockVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428288,"/size":352,"@id":"RtlCopyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51776,"/size":3168,"@id":"RtlCreateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574832,"/size":448,"@id":"RtlExpandHashTable"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":520608,"/size":80,"@id":"TpAlpcRegisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81280,"/size":112,"@id":"TpCancelAsyncIoOperation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704691,"/size":149,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1099284,"/size":292,"@id":"_ResCreateFileMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1103196,"/size":184,"@id":"_ResReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1099088,"/size":292,"@id":"_ResCreateFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1103000,"/size":184,"@id":"_ResReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667968,"/size":96,"@id":"_sinput_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20680,"/size":306,"@id":"sxsisol_RespectDotLocal"}

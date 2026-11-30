@@ -10,8 +10,8 @@
 {"/rva":335948,"/size":188,"/vaddr":6442786892,"@id":"EtwpSendSessionNotification"}
 {"/rva":426000,"/size":352,"/vaddr":6442876944,"@id":"LdrQueryModuleInfoFromLdrEntry"}
 {"/rva":441612,"/size":368,"/vaddr":6442892556,"@id":"Normalization__LoadTables"}
-{"/rva":678928,"/size":0,"/vaddr":6443129872,"@id":"NtCreateEvent"}
-{"/rva":690432,"/size":0,"/vaddr":6443141376,"@id":"NtSystemDebugControl"}
+{"/rva":678944,"/size":0,"/vaddr":6443129888,"@id":"NtCreateEvent"}
+{"/rva":690448,"/size":0,"/vaddr":6443141392,"@id":"NtSystemDebugControl"}
 {"/rva":948640,"/size":112,"/vaddr":6443399584,"@id":"RtlAddAuditAccessObjectAce"}
 {"/rva":884176,"/size":0,"/vaddr":6443335120,"@id":"RtlCloneMemoryStream"}
 {"/rva":465616,"/size":160,"/vaddr":6442916560,"@id":"RtlpApplyLengthFunction"}
@@ -23,8 +23,8 @@
 {"/procedure_size":37,"/rva":707573,"/size":37,"/vaddr":6443158517,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
 {"/rva":16996,"/size":132,"/vaddr":6442467940,"@id":"TppETWTimerExpiration"}
 {"/rva":1426288,"/size":0,"/vaddr":6443877232,"@id":"TppPoolpSerializedPoolLock"}
-{"/rva":679184,"/size":32,"/vaddr":6443130128,"@id":"ZwProtectVirtualMemory"}
-{"/rva":687200,"/size":32,"/vaddr":6443138144,"@id":"ZwQueryPortInformationProcess"}
-{"/rva":687584,"/size":32,"/vaddr":6443138528,"@id":"ZwQueryWnfStateNameInformation"}
-{"/rva":622640,"/size":1904,"/vaddr":6443073584,"@id":"atan2"}
+{"/rva":679200,"/size":32,"/vaddr":6443130144,"@id":"ZwProtectVirtualMemory"}
+{"/rva":687216,"/size":32,"/vaddr":6443138160,"@id":"ZwQueryPortInformationProcess"}
+{"/rva":687600,"/size":32,"/vaddr":6443138544,"@id":"ZwQueryWnfStateNameInformation"}
+{"/rva":622448,"/size":1904,"/vaddr":6443073392,"@id":"atan2"}
 {"/rva":1426508,"/size":0,"/vaddr":6443877452,"@id":"g_SxsTrackReleaseStacks"}

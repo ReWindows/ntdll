@@ -17,7 +17,7 @@
 {"/procedure_size":64,"/rva":1012925,"/size":64,"/vaddr":6443463869,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/rva":230996,"/size":364,"/vaddr":6442681940,"@id":"SbpDetermineDllContext"}
 {"/rva":550392,"/size":152,"/vaddr":6443001336,"@id":"TppCritResetThread"}
-{"/rva":680960,"/size":32,"/vaddr":6443131904,"@id":"ZwAlpcRevokeSecurityContext"}
-{"/rva":677616,"/size":32,"/vaddr":6443128560,"@id":"ZwImpersonateClientOfPort"}
+{"/rva":680976,"/size":32,"/vaddr":6443131920,"@id":"ZwAlpcRevokeSecurityContext"}
+{"/rva":677632,"/size":32,"/vaddr":6443128576,"@id":"ZwImpersonateClientOfPort"}
 {"/rva":1503240,"/size":0,"/vaddr":6443954184,"@id":"__guard_ss_verify_failure_fptr"}
-{"/rva":629312,"/size":208,"/vaddr":6443080256,"@id":"mbstowcs"}
+{"/rva":629120,"/size":208,"/vaddr":6443080064,"@id":"mbstowcs"}

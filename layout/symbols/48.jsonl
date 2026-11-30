@@ -8,7 +8,7 @@
 {"/rva":1425632,"/size":0,"/vaddr":6443876576,"@id":"LdrpDelayedTlsReclaimTable"}
 {"/rva":552188,"/size":164,"/vaddr":6443003132,"@id":"LdrpTouchThreadStack"}
 {"/rva":1417704,"/size":0,"/vaddr":6443868648,"@id":"Nls844UnicodeLowercaseTable"}
-{"/rva":676880,"/size":0,"/vaddr":6443127824,"@id":"NtWriteFile"}
+{"/rva":676896,"/size":0,"/vaddr":6443127840,"@id":"NtWriteFile"}
 {"/rva":244384,"/size":48,"/vaddr":6442695328,"@id":"RtlGetNtSystemRoot"}
 {"/rva":434272,"/size":320,"/vaddr":6442885216,"@id":"RtlIpv4StringToAddressExW"}
 {"/rva":214800,"/size":816,"/vaddr":6442665744,"@id":"RtlLookupFunctionEntry"}
@@ -18,11 +18,11 @@
 {"/rva":61132,"/size":76,"/vaddr":6442512076,"@id":"RtlpInitializeLfhBitmapData"}
 {"/rva":1024948,"/size":452,"/vaddr":6443475892,"@id":"RtlpLoadPolicyLanguageSpec"}
 {"/rva":96532,"/size":216,"/vaddr":6442547476,"@id":"TppSetupNextWait"}
-{"/rva":682720,"/size":32,"/vaddr":6443133664,"@id":"ZwCreateTransactionManager"}
-{"/rva":686880,"/size":32,"/vaddr":6443137824,"@id":"ZwQueryInformationTransactionManager"}
-{"/rva":688096,"/size":32,"/vaddr":6443139040,"@id":"ZwReplaceKey"}
+{"/rva":682736,"/size":32,"/vaddr":6443133680,"@id":"ZwCreateTransactionManager"}
+{"/rva":686896,"/size":32,"/vaddr":6443137840,"@id":"ZwQueryInformationTransactionManager"}
+{"/rva":688112,"/size":32,"/vaddr":6443139056,"@id":"ZwReplaceKey"}
 {"/rva":1397568,"/size":0,"/vaddr":6443848512,"@id":"__lconv_c"}
 {"/rva":1400468,"/size":0,"/vaddr":6443851412,"@id":"__mb_cur_max"}
 {"/rva":1148776,"/size":0,"/vaddr":6443599720,"@id":"__real@3fd5555555555555"}
 {"/rva":1487424,"/size":0,"/vaddr":6443938368,"@id":"g_pfnSE_LdrEntryRemoved"}
-{"/rva":628368,"/size":16,"/vaddr":6443079312,"@id":"iswspace"}
+{"/rva":628176,"/size":16,"/vaddr":6443079120,"@id":"iswspace"}

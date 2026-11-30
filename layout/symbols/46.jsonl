@@ -8,7 +8,7 @@
 {"/rva":1421768,"/size":0,"/vaddr":6443872712,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":102768,"/size":488,"/vaddr":6442553712,"@id":"LdrpProcessWork"}
 {"/rva":925848,"/size":204,"/vaddr":6443376792,"@id":"LdrpTraceLoadMUIDll"}
-{"/rva":687200,"/size":0,"/vaddr":6443138144,"@id":"NtQueryPortInformationProcess"}
+{"/rva":687216,"/size":0,"/vaddr":6443138160,"@id":"NtQueryPortInformationProcess"}
 {"/rva":430464,"/size":64,"/vaddr":6442881408,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/rva":280640,"/size":400,"/vaddr":6442731584,"@id":"RtlValidAcl"}
 {"/rva":183296,"/size":9360,"/vaddr":6442634240,"@id":"RtlpAllocateHeap"}
@@ -17,7 +17,7 @@
 {"/rva":1152752,"/size":0,"/vaddr":6443603696,"@id":"RtlpLfhBucketIndexMap"}
 {"/rva":25940,"/size":1208,"/vaddr":6442476884,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/rva":74032,"/size":708,"/vaddr":6442524976,"@id":"RtlpTpWorkCallback"}
-{"/rva":677552,"/size":32,"/vaddr":6443128496,"@id":"ZwCreateKey"}
-{"/rva":678288,"/size":32,"/vaddr":6443129232,"@id":"ZwDelayExecution"}
-{"/rva":689056,"/size":32,"/vaddr":6443140000,"@id":"ZwSetHighEventPair"}
+{"/rva":677568,"/size":32,"/vaddr":6443128512,"@id":"ZwCreateKey"}
+{"/rva":678304,"/size":32,"/vaddr":6443129248,"@id":"ZwDelayExecution"}
+{"/rva":689072,"/size":32,"/vaddr":6443140016,"@id":"ZwSetHighEventPair"}
 {"/rva":1422072,"/size":0,"/vaddr":6443873016,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}

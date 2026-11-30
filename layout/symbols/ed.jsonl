@@ -2,9 +2,9 @@
 {"/rva":1199120,"/size":0,"/vaddr":6443650064,"@id":"??_C@_0DM@OGNHJPFC@Failed?5to?5find?5export?5?$CFs?$CB?$CFs?5?$CIOrd@"}
 {"/rva":1210288,"/size":0,"/vaddr":6443661232,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return_@"}
 {"/rva":1421176,"/size":0,"/vaddr":6443872120,"@id":"LdrpPageSize"}
-{"/rva":680992,"/size":0,"/vaddr":6443131936,"@id":"NtAlpcSendWaitReceivePort"}
-{"/rva":678544,"/size":0,"/vaddr":6443129488,"@id":"NtDuplicateObject"}
-{"/rva":683712,"/size":0,"/vaddr":6443134656,"@id":"NtFlushInstallUILanguage"}
+{"/rva":681008,"/size":0,"/vaddr":6443131952,"@id":"NtAlpcSendWaitReceivePort"}
+{"/rva":678560,"/size":0,"/vaddr":6443129504,"@id":"NtDuplicateObject"}
+{"/rva":683728,"/size":0,"/vaddr":6443134672,"@id":"NtFlushInstallUILanguage"}
 {"/rva":1075712,"/size":48,"/vaddr":6443526656,"@id":"PssNtFreeWalkMarker"}
 {"/procedure_size":410,"/rva":671448,"/size":410,"/vaddr":6443122392,"@id":"ReadStringDelimited#1"}
 {"/rva":559568,"/size":312,"/vaddr":6443010512,"@id":"RtlAddProcessTrustLabelAce"}
@@ -17,5 +17,5 @@
 {"/rva":326124,"/size":148,"/vaddr":6442777068,"@id":"RtlpGetDirPath"}
 {"/rva":134896,"/size":232,"/vaddr":6442585840,"@id":"RtlpHpSegDescriptorValidate"}
 {"/procedure_size":66,"/rva":705041,"/size":66,"/vaddr":6443155985,"@id":"RtlpTpTimerCallback$fin$0"}
-{"/rva":678128,"/size":32,"/vaddr":6443129072,"@id":"ZwOpenThreadTokenEx"}
+{"/rva":678144,"/size":32,"/vaddr":6443129088,"@id":"ZwOpenThreadTokenEx"}
 {"/rva":654168,"/size":24,"/vaddr":6443105112,"@id":"_get_printf_count_output"}

@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":713368,"/size":29,"@id":"LdrpInitializeProcess$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680896,"/size":32,"@id":"NtAlpcQueryInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682848,"/size":32,"@id":"NtCreateWnfStateName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687904,"/size":32,"@id":"NtReleaseKeyedEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688480,"/size":32,"@id":"NtRollbackTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690048,"/size":32,"@id":"NtSetUuidSeed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676656,"/size":32,"@id":"NtWorkerFactoryWorkerReady"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680912,"/size":32,"@id":"NtAlpcQueryInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682864,"/size":32,"@id":"NtCreateWnfStateName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687920,"/size":32,"@id":"NtReleaseKeyedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688496,"/size":32,"@id":"NtRollbackTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690064,"/size":32,"@id":"NtSetUuidSeed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676672,"/size":32,"@id":"NtWorkerFactoryWorkerReady"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556256,"/size":252,"@id":"RXactpCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888928,"/size":160,"@id":"RtlCreateUserSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1003040,"/size":304,"@id":"RtlIsValidOemCharacter"}

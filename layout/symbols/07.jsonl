@@ -8,13 +8,13 @@
 {"/rva":1423992,"/size":0,"/vaddr":6443874936,"@id":"CsrReadOnlySharedMemorySize"}
 {"/rva":922656,"/size":16,"/vaddr":6443373600,"@id":"DbgSetDebugFilterState"}
 {"/rva":111584,"/size":304,"/vaddr":6442562528,"@id":"EtwNotificationRegister"}
-{"/rva":691952,"/size":128,"/vaddr":6443142896,"@id":"KiUserApcDispatcher"}
+{"/rva":691968,"/size":128,"/vaddr":6443142912,"@id":"KiUserApcDispatcher"}
 {"/rva":1421952,"/size":0,"/vaddr":6443872896,"@id":"LdrpEnforceIntegrityContinuity"}
 {"/rva":614928,"/size":80,"/vaddr":6443065872,"@id":"LdrpValidateUserCallTargetES"}
-{"/rva":677392,"/size":0,"/vaddr":6443128336,"@id":"NtAllocateVirtualMemory"}
-{"/rva":686176,"/size":0,"/vaddr":6443137120,"@id":"NtPrepareEnlistment"}
-{"/rva":687648,"/size":0,"/vaddr":6443138592,"@id":"NtRaiseException"}
-{"/rva":676464,"/size":16,"/vaddr":6443127408,"@id":"NtdllComboBoxWndProcWorker"}
+{"/rva":677408,"/size":0,"/vaddr":6443128352,"@id":"NtAllocateVirtualMemory"}
+{"/rva":686192,"/size":0,"/vaddr":6443137136,"@id":"NtPrepareEnlistment"}
+{"/rva":687664,"/size":0,"/vaddr":6443138608,"@id":"NtRaiseException"}
+{"/rva":676480,"/size":16,"/vaddr":6443127424,"@id":"NtdllComboBoxWndProcWorker"}
 {"/rva":1086576,"/size":216,"/vaddr":6443537520,"@id":"ResCRuntimeViewLoadCultureMap"}
 {"/rva":99536,"/size":56,"/vaddr":6442550480,"@id":"RtlAddRefActivationContext"}
 {"/rva":946384,"/size":80,"/vaddr":6443397328,"@id":"RtlConvertSRWLockExclusiveToShared"}
@@ -26,5 +26,5 @@
 {"/rva":1427408,"/size":0,"/vaddr":6443878352,"@id":"TppCleanupGroupMemberpNoPoolListLock"}
 {"/rva":1072116,"/size":92,"/vaddr":6443523060,"@id":"TppWorkerpOuterExceptionFilter"}
 {"/rva":1148704,"/size":0,"/vaddr":6443599648,"@id":"__real@3fb55555555554e6"}
-{"/rva":628304,"/size":16,"/vaddr":6443079248,"@id":"iswdigit"}
+{"/rva":628112,"/size":16,"/vaddr":6443079056,"@id":"iswdigit"}
 {"/rva":638112,"/size":80,"/vaddr":6443089056,"@id":"wcsspn"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":926600,"/size":200,"@id":"LdrpArmProcessRelocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923956,"/size":564,"@id":"LdrpCnvrtShortToLongFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458008,"/size":628,"@id":"LdrpInitializeNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683200,"/size":32,"@id":"NtDeleteValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683216,"/size":32,"@id":"NtDeleteValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926112,"/size":192,"@id":"RtlCreateUserProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887984,"/size":64,"@id":"RtlIsCurrentThreadAttachExempt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376196,"/size":28,"@id":"RtlULongLongAdd"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265696,"/size":120,"@id":"RtlpCreateProcessRegistryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28392,"/size":152,"@id":"RtlpIsSubSegmentReuseThresholdExceeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30976,"/size":156,"@id":"RtlpSparseBitmapCommitRangeArrayPage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1103380,"/size":104,"@id":"_ResUnmapViewOfFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1103184,"/size":104,"@id":"_ResUnmapViewOfFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1033344,"/size":200,"@id":"_RtlpMuiRegInitAnyLanguage"}

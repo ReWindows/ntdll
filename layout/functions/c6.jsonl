@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":110032,"/size":68,"@id":"EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713155,"/size":30,"@id":"LdrVerifyImageMatchesChecksumEx$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495760,"/size":56,"@id":"LdrpUnmapModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686336,"/size":32,"@id":"NtPropagationFailed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677872,"/size":32,"@id":"NtSetInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686352,"/size":32,"@id":"NtPropagationFailed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677888,"/size":32,"@id":"NtSetInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6104,"/size":116,"@id":"ResCDirectoryGetEntryIndexEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131712,"/size":388,"@id":"RtlAcquireSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547120,"/size":624,"@id":"RtlCreateUserStack"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":452124,"/size":96,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363056,"/size":36,"@id":"RtlpSparseBitmapCheckRangeArrayPage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78180,"/size":140,"@id":"TppCritSetThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632720,"/size":192,"@id":"strcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632528,"/size":192,"@id":"strcpy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637360,"/size":64,"@id":"wcscat"}

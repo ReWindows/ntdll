@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":387648,"/size":192,"@id":"EtwTraceMessageVa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691952,"/size":128,"@id":"KiUserApcDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685664,"/size":32,"@id":"NtOpenPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691968,"/size":128,"@id":"KiUserApcDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685680,"/size":32,"@id":"NtOpenPartition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292464,"/size":624,"@id":"RtlCapabilityCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470800,"/size":88,"@id":"RtlEnumerateGenericTableWithoutSplayingAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31132,"/size":212,"@id":"RtlSparseBitmapCtxAllocateArray"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1047008,"/size":168,"@id":"RtlpLogHeapDecommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140640,"/size":4392,"@id":"RtlpReAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67800,"/size":116,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098760,"/size":524,"@id":"_ResCreateFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098564,"/size":524,"@id":"_ResCreateFile"}

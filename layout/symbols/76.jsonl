@@ -8,12 +8,12 @@
 {"/rva":236748,"/size":388,"/vaddr":6442687692,"@id":"LdrpAllocateModuleEntry"}
 {"/rva":20184,"/size":196,"/vaddr":6442471128,"@id":"LdrpHandleUnprotectedDelayLoad"}
 {"/rva":882892,"/size":468,"/vaddr":6443333836,"@id":"LdrpIsVerifierActivationFilterMatched"}
-{"/rva":681472,"/size":0,"/vaddr":6443132416,"@id":"NtCompareSigningLevels"}
-{"/rva":677232,"/size":0,"/vaddr":6443128176,"@id":"NtEnumerateValueKey"}
-{"/rva":686368,"/size":0,"/vaddr":6443137312,"@id":"NtPulseEvent"}
-{"/rva":690592,"/size":0,"/vaddr":6443141536,"@id":"NtTraceControl"}
+{"/rva":681488,"/size":0,"/vaddr":6443132432,"@id":"NtCompareSigningLevels"}
+{"/rva":677248,"/size":0,"/vaddr":6443128192,"@id":"NtEnumerateValueKey"}
+{"/rva":686384,"/size":0,"/vaddr":6443137328,"@id":"NtPulseEvent"}
+{"/rva":690608,"/size":0,"/vaddr":6443141552,"@id":"NtTraceControl"}
 {"/rva":883644,"/size":28,"/vaddr":6443334588,"@id":"NtdllpReallocateStringRoutine"}
-{"/rva":1097048,"/size":164,"/vaddr":6443547992,"@id":"ResCRequestInitMutex"}
+{"/rva":1096852,"/size":164,"/vaddr":6443547796,"@id":"ResCRequestInitMutex"}
 {"/rva":534352,"/size":28,"/vaddr":6442985296,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":709744,"/size":43,"/vaddr":6443160688,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/procedure_size":39,"/rva":710416,"/size":39,"/vaddr":6443161360,"@id":"RtlDebugFreeHeap$fin$1"}
@@ -25,6 +25,6 @@
 {"/rva":37992,"/size":576,"/vaddr":6442488936,"@id":"RtlpHpAllocateHeap"}
 {"/rva":1425312,"/size":0,"/vaddr":6443876256,"@id":"RtlpNumberOfProtectedHeaps"}
 {"/rva":1070784,"/size":64,"/vaddr":6443521728,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
-{"/rva":681216,"/size":32,"/vaddr":6443132160,"@id":"ZwCancelTimer2"}
-{"/rva":684864,"/size":32,"/vaddr":6443135808,"@id":"ZwLockFile"}
-{"/rva":678832,"/size":32,"/vaddr":6443129776,"@id":"ZwQueueApcThread"}
+{"/rva":681232,"/size":32,"/vaddr":6443132176,"@id":"ZwCancelTimer2"}
+{"/rva":684880,"/size":32,"/vaddr":6443135824,"@id":"ZwLockFile"}
+{"/rva":678848,"/size":32,"/vaddr":6443129792,"@id":"ZwQueueApcThread"}
