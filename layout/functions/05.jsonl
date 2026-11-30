@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":408800,"/size":256,"@id":"EtwProcessPrivateLoggerRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75584,"/size":208,"@id":"EtwRegisterTraceGuidsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409132,"/size":812,"@id":"EtwpStartUmLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691952,"/size":32,"@id":"NtSecureConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046144,"/size":16,"@id":"RtlCancelTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970944,"/size":112,"@id":"RtlpAllocateHeapRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691968,"/size":32,"@id":"NtSecureConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046352,"/size":16,"@id":"RtlCancelTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971200,"/size":112,"@id":"RtlpAllocateHeapRaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101840,"/size":100,"@id":"RtlpHpSegReportBusyBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573284,"/size":352,"@id":"RtlpSysVolCreateSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044032,"/size":112,"@id":"TpQueryPoolStackInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717520,"/size":51,"@id":"TppCritSetThread$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660832,"/size":368,"@id":"_wmakepath_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044240,"/size":112,"@id":"TpQueryPoolStackInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717584,"/size":51,"@id":"TppCritSetThread$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660864,"/size":368,"@id":"_wmakepath_s"}

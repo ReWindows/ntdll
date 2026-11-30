@@ -1,10 +1,10 @@
 {"/rva":1127512,"/size":0,"/vaddr":6443578456,"@id":"??_C@_0L@PPENPPKI@TagEntries?$AA@"}
 {"/rva":471968,"/size":96,"/vaddr":6442922912,"@id":"AlpcUnregisterCompletionListWorkerThread"}
 {"/rva":1164352,"/size":0,"/vaddr":6443615296,"@id":"CurDirDllLoadFailureWarning"}
-{"/rva":695008,"/size":80,"/vaddr":6443145952,"@id":"KiUserCallForwarder"}
-{"/procedure_size":26,"/rva":710576,"/size":26,"/vaddr":6443161520,"@id":"LdrpInitializeThread$fin$0"}
+{"/rva":695024,"/size":80,"/vaddr":6443145968,"@id":"KiUserCallForwarder"}
+{"/procedure_size":26,"/rva":710640,"/size":26,"/vaddr":6443161584,"@id":"LdrpInitializeThread$fin$0"}
 {"/rva":55544,"/size":232,"/vaddr":6442506488,"@id":"LdrpMapDllWithSectionHandle"}
-{"/rva":692240,"/size":0,"/vaddr":6443143184,"@id":"NtSetDefaultLocale"}
+{"/rva":692256,"/size":0,"/vaddr":6443143200,"@id":"NtSetDefaultLocale"}
 {"/rva":1207344,"/size":0,"/vaddr":6443658288,"@id":"RtlFatIllegalTable"}
 {"/rva":559248,"/size":32,"/vaddr":6443010192,"@id":"RtlFindMostSignificantBit"}
 {"/rva":585568,"/size":800,"/vaddr":6443036512,"@id":"RtlHeapTrkInitialize"}
@@ -18,9 +18,9 @@
 {"/rva":346444,"/size":84,"/vaddr":6442797388,"@id":"RtlpTpTimerQueueRundown"}
 {"/rva":544400,"/size":0,"/vaddr":6442995344,"@id":"RtlpWaitForCriticalSection"}
 {"/rva":324032,"/size":256,"/vaddr":6442774976,"@id":"TpAllocTimer"}
-{"/rva":1044896,"/size":48,"/vaddr":6443495840,"@id":"TpCallbackDetectedUnrecoverableError"}
-{"/procedure_size":76,"/rva":714722,"/size":76,"/vaddr":6443165666,"@id":"TpSimpleTryPost$fin$1"}
-{"/rva":686768,"/size":32,"/vaddr":6443137712,"@id":"ZwDrawText"}
+{"/rva":1045104,"/size":48,"/vaddr":6443496048,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/procedure_size":76,"/rva":714786,"/size":76,"/vaddr":6443165730,"@id":"TpSimpleTryPost$fin$1"}
+{"/rva":686784,"/size":32,"/vaddr":6443137728,"@id":"ZwDrawText"}
 {"/rva":1163847,"/size":0,"/vaddr":6443614791,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":1393740,"/size":0,"/vaddr":6443844684,"@id":"__@@_PchSym_@00@nrmpvimvoUnfrUivhxzxsvUifmgrnvUigoUlyquivUznwGEUhgwzucOlyq@muicrun"}
 {"/rva":1117488,"/size":0,"/vaddr":6443568432,"@id":"__newcumap"}

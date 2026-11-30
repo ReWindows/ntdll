@@ -2226,6 +2226,7 @@ extern "C" {
 // Export: RtlLookupElementGenericTableFull (ABI unverified)
 // Export: RtlEnumerateGenericTableLikeADirectory (ABI unverified)
 // Export: RtlGetElementGenericTableAvl (ABI unverified)
+// Export: RtlLookupFirstMatchingElementGenericTableAvl (ABI unverified)
 // Export: RtlDeregisterSecureMemoryCacheCallback (ABI unverified)
 // Export: RtlFlushSecureMemoryCache (ABI unverified)
 // Export: RtlRegisterSecureMemoryCacheCallback (ABI unverified)

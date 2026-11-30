@@ -3,13 +3,13 @@
 {"/rva":1164384,"/size":0,"/vaddr":6443615328,"@id":"??_C@_1CE@NPBNEBGN@?$AA?2?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
 {"/rva":1125536,"/size":0,"/vaddr":6443576480,"@id":"??_C@_1OA@PIKOLIIF@?$AAF?$AAo?$AAr?$AAc?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAs?$AAe?$AAg?$AAm?$AAe?$AAn?$AAt?$AA?5?$AAh?$AAe?$AAa?$AAp?$AA?5?$AAt?$AAo?$AA?5?$AAa?$AAp?$AAp?$AAl?$AAy?$AA?5@"}
 {"/rva":411636,"/size":1460,"/vaddr":6442862580,"@id":"EtwpAddLogHeaderToLogFile"}
-{"/procedure_size":29,"/rva":718263,"/size":29,"/vaddr":6443169207,"@id":"LdrVerifyImageMatchesChecksumEx$filt$1"}
+{"/procedure_size":29,"/rva":718327,"/size":29,"/vaddr":6443169271,"@id":"LdrVerifyImageMatchesChecksumEx$filt$1"}
 {"/rva":35724,"/size":372,"/vaddr":6442486668,"@id":"LdrpFindLoadedDllByMappingFile"}
 {"/rva":149712,"/size":1332,"/vaddr":6442600656,"@id":"LdrpMergeLangFallbackLists"}
-{"/rva":681312,"/size":0,"/vaddr":6443132256,"@id":"NtQueryInformationThread"}
-{"/rva":681568,"/size":0,"/vaddr":6443132512,"@id":"NtSetEventBoostPriority"}
-{"/procedure_size":39,"/rva":1030292,"/size":39,"/vaddr":6443481236,"@id":"RtlDebugQueryTagHeap$fin$1"}
-{"/procedure_size":30,"/rva":714288,"/size":30,"/vaddr":6443165232,"@id":"RtlDeregisterWaitEx$fin$0"}
+{"/rva":681328,"/size":0,"/vaddr":6443132272,"@id":"NtQueryInformationThread"}
+{"/rva":681584,"/size":0,"/vaddr":6443132528,"@id":"NtSetEventBoostPriority"}
+{"/procedure_size":39,"/rva":1030500,"/size":39,"/vaddr":6443481444,"@id":"RtlDebugQueryTagHeap$fin$1"}
+{"/procedure_size":30,"/rva":714352,"/size":30,"/vaddr":6443165296,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/rva":116816,"/size":44,"/vaddr":6442567760,"@id":"RtlGetFullPathName_U"}
 {"/rva":64016,"/size":288,"/vaddr":6442514960,"@id":"RtlGetVersion"}
 {"/rva":570256,"/size":176,"/vaddr":6443021200,"@id":"RtlQueryVolumeDiskSpeedPolicy"}
@@ -18,7 +18,7 @@
 {"/rva":109264,"/size":48,"/vaddr":6442560208,"@id":"RtlpHpMetadataFree"}
 {"/rva":615744,"/size":48,"/vaddr":6443066688,"@id":"UninitUser32Proc"}
 {"/rva":1160608,"/size":0,"/vaddr":6443611552,"@id":"XpressHighBitIndexTable"}
-{"/rva":686032,"/size":32,"/vaddr":6443136976,"@id":"ZwCreateToken"}
+{"/rva":686048,"/size":32,"/vaddr":6443136992,"@id":"ZwCreateToken"}
 {"/rva":622784,"/size":144,"/vaddr":6443073728,"@id":"_wcsnset_s"}
 {"/rva":629552,"/size":240,"/vaddr":6443080496,"@id":"fabs"}
 {"/rva":403224,"/size":632,"/vaddr":6442854168,"@id":"vDbgPrintExWithPrefixInternal"}

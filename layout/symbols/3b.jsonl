@@ -2,7 +2,7 @@
 {"/rva":1167752,"/size":0,"/vaddr":6443618696,"@id":"??_C@_0DK@PGGGOCMM@Finding?5the?5shim?5engine?5entry?5fa@"}
 {"/rva":1128400,"/size":0,"/vaddr":6443579344,"@id":"??_C@_1CC@NKOFCMFO@?$AAD?$AAO?$AAC?$AAU?$AAM?$AAE?$AAN?$AAT?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
 {"/rva":158520,"/size":180,"/vaddr":6442609464,"@id":"ApiSetpSearchForApiSetHost"}
-{"/procedure_size":35,"/rva":1040298,"/size":35,"/vaddr":6443491242,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/procedure_size":35,"/rva":1040506,"/size":35,"/vaddr":6443491450,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/rva":421804,"/size":64,"/vaddr":6442872748,"@id":"EtwpFreeStreamIndexMap"}
 {"/rva":540920,"/size":320,"/vaddr":6442991864,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/rva":121600,"/size":200,"/vaddr":6442572544,"@id":"LdrpFindLoadedDllByAddress"}
@@ -18,12 +18,12 @@
 {"/rva":447224,"/size":96,"/vaddr":6442898168,"@id":"RtlpOptimizeConditionVariableWaitList"}
 {"/rva":193776,"/size":80,"/vaddr":6442644720,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":70800,"/size":92,"/vaddr":6442521744,"@id":"RtlpUpdateUCRIndexInsert"}
-{"/rva":893540,"/size":124,"/vaddr":6443344484,"@id":"SetAssertBufferPtrinPeb"}
-{"/rva":1045252,"/size":80,"/vaddr":6443496196,"@id":"TppCheckForTransactions"}
+{"/rva":893796,"/size":124,"/vaddr":6443344740,"@id":"SetAssertBufferPtrinPeb"}
+{"/rva":1045460,"/size":80,"/vaddr":6443496404,"@id":"TppCheckForTransactions"}
 {"/rva":327440,"/size":88,"/vaddr":6442778384,"@id":"TppIopValidateIo"}
-{"/rva":691184,"/size":32,"/vaddr":6443142128,"@id":"ZwRegisterThreadTerminatePort"}
-{"/rva":692816,"/size":32,"/vaddr":6443143760,"@id":"ZwSetIntervalProfile"}
-{"/rva":694416,"/size":32,"/vaddr":6443145360,"@id":"ZwWaitForWorkViaWorkerFactory"}
+{"/rva":691200,"/size":32,"/vaddr":6443142144,"@id":"ZwRegisterThreadTerminatePort"}
+{"/rva":692832,"/size":32,"/vaddr":6443143776,"@id":"ZwSetIntervalProfile"}
+{"/rva":694432,"/size":32,"/vaddr":6443145376,"@id":"ZwWaitForWorkViaWorkerFactory"}
 {"/rva":1115728,"/size":0,"/vaddr":6443566672,"@id":"__real@3f2e7517ef6d98f8"}
 {"/rva":1378936,"/size":0,"/vaddr":6443829880,"@id":"gSystemLocale"}
 {"/rva":1103584,"/size":0,"/vaddr":6443554528,"@id":"szSlashDynamicDst"}
