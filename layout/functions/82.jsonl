@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1259332,"/size":288,"@id":"ApiSetpSearchForApiSetA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1259284,"/size":288,"@id":"ApiSetpSearchForApiSetA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":935680,"/size":57,"@id":"ImageTlsCallbackCaller"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1451456,"/size":32,"@id":"NtOpenKeyTransacted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452512,"/size":32,"@id":"NtQueryDirectoryFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452256,"/size":32,"@id":"NtOpenKeyTransacted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1453312,"/size":32,"@id":"NtQueryDirectoryFileEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866752,"/size":160,"@id":"RtlAnsiStringToUnicodeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685728,"/size":676,"@id":"RtlAppendPathElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232576,"/size":368,"@id":"RtlCustomCPToUnicodeN"}
@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":980256,"/size":144,"@id":"RtlQueryProtectedPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443280,"/size":464,"@id":"RtlReleaseSRWLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":934880,"/size":96,"@id":"RtlTimeToSecondsSince1970"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1311968,"/size":288,"@id":"RtlpExtendedHeapInformationWorkerCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1312832,"/size":288,"@id":"RtlpExtendedHeapInformationWorkerCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":877648,"/size":244,"@id":"RtlpHpLfhOwnerLockUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608392,"/size":152,"@id":"RtlpInitCurrentDir"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1470080,"/size":20,"@id":"RtlpMoveActCtxToFreeList$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1481056,"/size":28,"@id":"RtlpTpWaitCheckReset$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1470848,"/size":20,"@id":"RtlpMoveActCtxToFreeList$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1481824,"/size":28,"@id":"RtlpTpWaitCheckReset$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1128032,"/size":136,"@id":"TppETWTimerCancelNtTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1183712,"/size":112,"@id":"_wcsnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1183664,"/size":112,"@id":"_wcsnicmp"}

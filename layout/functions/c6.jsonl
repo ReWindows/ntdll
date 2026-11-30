@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1262140,"/size":748,"@id":"ApiSetpGetContractKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1263072,"/size":812,"@id":"ApiSetpGetContractKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302592,"/size":80,"@id":"EtwEventRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1482292,"/size":30,"@id":"LdrVerifyImageMatchesChecksumEx$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1483060,"/size":30,"@id":"LdrVerifyImageMatchesChecksumEx$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209352,"/size":84,"@id":"LdrpUnmapModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452288,"/size":32,"@id":"NtPropagationFailed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1443120,"/size":32,"@id":"NtSetInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1453088,"/size":32,"@id":"NtPropagationFailed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1443920,"/size":32,"@id":"NtSetInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248864,"/size":96,"@id":"RtlAcquireSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982240,"/size":736,"@id":"RtlCreateUserStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964960,"/size":288,"@id":"RtlIpv6AddressToStringExA"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":992592,"/size":32,"@id":"RtlTryAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504392,"/size":88,"@id":"RtlpDereferenceAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135088,"/size":80,"@id":"RtlpGetBlockInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1301988,"/size":356,"@id":"RtlpGetCompleteLanguageFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1302852,"/size":356,"@id":"RtlpGetCompleteLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85996,"/size":132,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958640,"/size":608,"@id":"TppCritSetThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1242752,"/size":16,"@id":"_flsbuf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1466096,"/size":224,"@id":"strcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202256,"/size":64,"@id":"wcscat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1242704,"/size":16,"@id":"_flsbuf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1466864,"/size":224,"@id":"strcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1202208,"/size":64,"@id":"wcscat"}
