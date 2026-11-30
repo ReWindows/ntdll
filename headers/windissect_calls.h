@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2219951596U || rva >= image_size) return nullptr;
+if (live_timestamp != 1853586995U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,26 +34,26 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "754ea23f697ee39be4a5deb21ddaf3857afc9162d905b315b93fb65b14706c5b"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "cbf226f5baf3f89658feb405cf88a9d0964b8590f969286305e6f6fe03ed584a"; }
 
-// RVA 0x888A0; ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z; PDB internal.
+// RVA 0x88EE0; ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_SbFilterProcedure_RTL(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x888A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x88EE0U)));
     return target(p0);
 }
 
-// RVA 0xE0ABC; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0xE097C; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA32__unsigned_long__-2147483648(void* p0, void* p1, void* p2, const void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xE0ABCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xE097CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0xE0B7C; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0xE0A3C; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA64__uint64_t__0(void* p0, void* p1, void* p2, const void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xE0B7CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xE0A3CU)));
     return target(p0, p1, p2, p3);
 }
 
