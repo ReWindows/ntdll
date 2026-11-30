@@ -1,8 +1,8 @@
-{"/rva":1199368,"/size":0,"/vaddr":6443650312,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine?$AA@"}
-{"/rva":1200352,"/size":0,"/vaddr":6443651296,"@id":"??_C@_0BF@FNBJIACI@LdrpTouchThreadStack?$AA@"}
-{"/rva":1247520,"/size":0,"/vaddr":6443698464,"@id":"??_C@_0L@PMBPJEGA@AlignRound?$AA@"}
-{"/rva":1217456,"/size":0,"/vaddr":6443668400,"@id":"??_C@_0P@ODEPNAEE@Resource?5?$EA?5?$CFp?6?$AA@"}
-{"/rva":1195896,"/size":0,"/vaddr":6443646840,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
+{"/rva":1199624,"/size":0,"/vaddr":6443650568,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine?$AA@"}
+{"/rva":1200608,"/size":0,"/vaddr":6443651552,"@id":"??_C@_0BF@FNBJIACI@LdrpTouchThreadStack?$AA@"}
+{"/rva":1247776,"/size":0,"/vaddr":6443698720,"@id":"??_C@_0L@PMBPJEGA@AlignRound?$AA@"}
+{"/rva":1217712,"/size":0,"/vaddr":6443668656,"@id":"??_C@_0P@ODEPNAEE@Resource?5?$EA?5?$CFp?6?$AA@"}
+{"/rva":1196152,"/size":0,"/vaddr":6443647096,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
 {"/rva":1430660,"/size":0,"/vaddr":6443881604,"@id":"LdrpCODScenarioTriggered"}
 {"/rva":644992,"/size":0,"/vaddr":6443095936,"@id":"NtResetEvent"}
 {"/rva":636160,"/size":0,"/vaddr":6443087104,"@id":"NtSetInformationObject"}
@@ -10,10 +10,10 @@
 {"/rva":360096,"/size":336,"/vaddr":6442811040,"@id":"RtlDeleteTimer"}
 {"/rva":260864,"/size":36,"/vaddr":6442711808,"@id":"RtlDosPathNameToNtPathName_U"}
 {"/rva":549536,"/size":48,"/vaddr":6443000480,"@id":"RtlGetUnloadEventTraceEx"}
-{"/rva":1219376,"/size":0,"/vaddr":6443670320,"@id":"RtlpBootStatusFields"}
+{"/rva":1219632,"/size":0,"/vaddr":6443670576,"@id":"RtlpBootStatusFields"}
 {"/rva":492496,"/size":364,"/vaddr":6442943440,"@id":"RtlpCreateHashTable"}
-{"/rva":648256,"/size":64,"/vaddr":6443099200,"@id":"RtlpInterlockedPushEntrySList"}
-{"/rva":864912,"/size":112,"/vaddr":6443315856,"@id":"RtlpSetProcessDebugInformationRemote"}
+{"/rva":648288,"/size":64,"/vaddr":6443099232,"@id":"RtlpInterlockedPushEntrySList"}
+{"/rva":864976,"/size":112,"/vaddr":6443315920,"@id":"RtlpSetProcessDebugInformationRemote"}
 {"/rva":352560,"/size":96,"/vaddr":6442803504,"@id":"TpReleaseJobNotification"}
 {"/rva":637088,"/size":32,"/vaddr":6443088032,"@id":"ZwAlpcCreatePort"}
 {"/rva":594496,"/size":116,"/vaddr":6443045440,"@id":"wcstombs"}

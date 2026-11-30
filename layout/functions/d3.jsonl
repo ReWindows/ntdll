@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":648080,"/size":16,"@id":"DbgBreakPointWithStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648112,"/size":16,"@id":"DbgBreakPointWithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292784,"/size":60,"@id":"GetResourceDirectoryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":911024,"/size":60,"@id":"LdrpResSetFilePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":911088,"/size":60,"@id":"LdrpResSetFilePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633328,"/size":32,"@id":"NtMapUserPhysicalPagesScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644576,"/size":32,"@id":"NtRecoverTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646400,"/size":32,"@id":"NtSetLowEventPair"}
@@ -10,11 +10,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":502592,"/size":144,"@id":"RtlIpv4StringToAddressExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509280,"/size":20,"@id":"RtlLengthRequiredSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553552,"/size":32,"@id":"RtlNormalizeProcessParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667247,"/size":30,"@id":"RtlRegisterWait$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":879800,"/size":997,"@id":"RtlReportExceptionHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666093,"/size":26,"@id":"RtlUpdateTimer$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667311,"/size":30,"@id":"RtlRegisterWait$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":879864,"/size":997,"@id":"RtlReportExceptionHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666157,"/size":26,"@id":"RtlUpdateTimer$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226312,"/size":328,"@id":"RtlpAddKnownAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1012868,"/size":252,"@id":"RtlpCtContextInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925910,"/size":27,"@id":"RtlpPossibleDeadlock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662353,"/size":29,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1012932,"/size":252,"@id":"RtlpCtContextInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925974,"/size":27,"@id":"RtlpPossibleDeadlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662417,"/size":29,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594644,"/size":108,"@id":"__GSHandlerCheckCommon"}
