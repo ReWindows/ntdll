@@ -1,9 +1,9 @@
 {"/rva":1255184,"/size":0,"/vaddr":6443706128,"@id":"??_C@_0BJ@IBPGLFND@minkernel?2ntdll?2ldrapi?4c@"}
-{"/rva":1307496,"/size":0,"/vaddr":6443758440,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
+{"/rva":1307456,"/size":0,"/vaddr":6443758400,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
 {"/rva":1262096,"/size":0,"/vaddr":6443713040,"@id":"??_C@_0FK@DNJHCCOK@Function?5?$CFs?5raised?5exception?50x@"}
 {"/rva":1269600,"/size":0,"/vaddr":6443720544,"@id":"??_C@_0FO@OFLDABFF@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
 {"/rva":1263120,"/size":0,"/vaddr":6443714064,"@id":"??_C@_0N@OGEMJOHI@ReportEventW@"}
-{"/rva":1305592,"/size":0,"/vaddr":6443756536,"@id":"??_C@_1DO@PGOAJPNE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1305600,"/size":0,"/vaddr":6443756544,"@id":"??_C@_1DO@PGOAJPNE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":216160,"/size":576,"/vaddr":6442667104,"@id":"LdrRscIsTypeExist"}
 {"/rva":67436,"/size":192,"/vaddr":6442518380,"@id":"LdrpFetchAddressOfSecurityCookie"}
 {"/rva":396720,"/size":56,"/vaddr":6442847664,"@id":"LdrpFreeUnicodeString"}
@@ -13,10 +13,10 @@
 {"/rva":942752,"/size":208,"/vaddr":6443393696,"@id":"PfxRemovePrefix"}
 {"/procedure_size":150,"/rva":260020,"/size":150,"/vaddr":6442710964,"@id":"ReadUlongFromKey"}
 {"/procedure_size":84,"/rva":674684,"/size":84,"/vaddr":6443125628,"@id":"RtlRegisterWait$fin$1"}
-{"/rva":1485608,"/size":0,"/vaddr":6443936552,"@id":"RtlpDphInitFailureFlags"}
-{"/rva":1495528,"/size":0,"/vaddr":6443946472,"@id":"RtlpLockedMemoryZoneCount"}
+{"/rva":1485640,"/size":0,"/vaddr":6443936584,"@id":"RtlpDphInitFailureFlags"}
+{"/rva":1495560,"/size":0,"/vaddr":6443946504,"@id":"RtlpLockedMemoryZoneCount"}
 {"/procedure_size":32,"/rva":676842,"/size":32,"/vaddr":6443127786,"@id":"RtlpReAllocateHeap$filt$2"}
-{"/rva":1496664,"/size":0,"/vaddr":6443947608,"@id":"RtlpTestHookInit"}
+{"/rva":1496696,"/size":0,"/vaddr":6443947640,"@id":"RtlpTestHookInit"}
 {"/rva":1097176,"/size":90,"/vaddr":6443548120,"@id":"RtlpValidateLFHBlock"}
 {"/rva":1122352,"/size":176,"/vaddr":6443573296,"@id":"TppDirectUnposted"}
 {"/procedure_size":38,"/rva":307084,"/size":38,"/vaddr":6442758028,"@id":"ValidateStringParameter"}

@@ -10,12 +10,12 @@
 {"/rva":1305664,"/size":0,"/vaddr":6443756608,"@id":"??_C@_1IO@MNHMIIKM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1266224,"/size":0,"/vaddr":6443717168,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":1116816,"/size":416,"/vaddr":6443567760,"@id":"EtwTraceEventInstance"}
-{"/rva":1484076,"/size":0,"/vaddr":6443935020,"@id":"EtwpReplySend"}
+{"/rva":1484108,"/size":0,"/vaddr":6443935052,"@id":"EtwpReplySend"}
 {"/rva":638064,"/size":40,"/vaddr":6443089008,"@id":"Feature_SearchPackagePaths__private_IsEnabledDeviceUsage"}
 {"/procedure_size":29,"/rva":683329,"/size":29,"/vaddr":6443134273,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1192632,"/size":0,"/vaddr":6443643576,"@id":"LdrpComPlusInstallRootName"}
 {"/rva":446552,"/size":220,"/vaddr":6442897496,"@id":"LdrpInitializeGraphRecurse"}
-{"/rva":1487848,"/size":0,"/vaddr":6443938792,"@id":"LoadAsDataTableBlockCount"}
+{"/rva":1487880,"/size":0,"/vaddr":6443938824,"@id":"LoadAsDataTableBlockCount"}
 {"/rva":649840,"/size":0,"/vaddr":6443100784,"@id":"NtCreateCrossVmMutant"}
 {"/rva":654320,"/size":0,"/vaddr":6443105264,"@id":"NtOpenTransaction"}
 {"/rva":645248,"/size":0,"/vaddr":6443096192,"@id":"NtQueryDefaultLocale"}
@@ -28,7 +28,7 @@
 {"/rva":22048,"/size":68,"/vaddr":6442472992,"@id":"RtlpHpMetadataHeapCreate"}
 {"/rva":1110212,"/size":368,"/vaddr":6443561156,"@id":"RtlpHpSegMgrCommitInitiate"}
 {"/rva":1124008,"/size":0,"/vaddr":6443574952,"@id":"RtlpTpETWCallbackEnqueue"}
-{"/rva":1512736,"/size":0,"/vaddr":6443963680,"@id":"RtlpTpIoRegistered"}
+{"/rva":1512752,"/size":0,"/vaddr":6443963696,"@id":"RtlpTpIoRegistered"}
 {"/rva":93664,"/size":0,"/vaddr":6442544608,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1208656,"/size":0,"/vaddr":6443659600,"@id":"SHA256Magic"}
 {"/rva":1129556,"/size":108,"/vaddr":6443580500,"@id":"StringCchCopyNW"}

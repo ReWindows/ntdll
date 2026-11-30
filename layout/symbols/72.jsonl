@@ -7,7 +7,7 @@
 {"/rva":332880,"/size":64,"/vaddr":6442783824,"@id":"DbgPrintEx"}
 {"/rva":335192,"/size":88,"/vaddr":6442786136,"@id":"EtwpGetKmRegHandle"}
 {"/procedure_size":39,"/rva":677697,"/size":39,"/vaddr":6443128641,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
-{"/rva":1496784,"/size":0,"/vaddr":6443947728,"@id":"LdrpAppPackagesPathVersion"}
+{"/rva":1496816,"/size":0,"/vaddr":6443947760,"@id":"LdrpAppPackagesPathVersion"}
 {"/rva":93772,"/size":152,"/vaddr":6442544716,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
 {"/rva":850912,"/size":276,"/vaddr":6443301856,"@id":"LdrpLogNewDllLoadInternal"}
 {"/rva":649424,"/size":0,"/vaddr":6443100368,"@id":"NtCommitRegistryTransaction"}
@@ -20,8 +20,8 @@
 {"/rva":506808,"/size":68,"/vaddr":6442957752,"@id":"RtlpEstimateAllocatedSize"}
 {"/rva":542656,"/size":0,"/vaddr":6442993600,"@id":"RtlpFcNoopCallback"}
 {"/rva":340644,"/size":36,"/vaddr":6442791588,"@id":"RtlpGetEntireXStateAreaLength"}
-{"/rva":1498024,"/size":0,"/vaddr":6443948968,"@id":"RtlpLDPreviousPage"}
-{"/rva":1485536,"/size":0,"/vaddr":6443936480,"@id":"RtlpRandomExAuxVarY"}
+{"/rva":1498056,"/size":0,"/vaddr":6443949000,"@id":"RtlpLDPreviousPage"}
+{"/rva":1485568,"/size":0,"/vaddr":6443936512,"@id":"RtlpRandomExAuxVarY"}
 {"/rva":1251200,"/size":0,"/vaddr":6443702144,"@id":"RtlpSmMessageInfo"}
 {"/procedure_size":33,"/rva":903152,"/size":33,"/vaddr":6443354096,"@id":"RtlpWow64SuspendThreadWorker"}
 {"/rva":646848,"/size":32,"/vaddr":6443097792,"@id":"ZwAddAtom"}

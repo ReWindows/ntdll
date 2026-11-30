@@ -3,7 +3,7 @@
 {"/rva":1271792,"/size":0,"/vaddr":6443722736,"@id":"??_C@_0EJ@LKKLPFHJ@SXS?3?5?$CFs?$CI?$CJ?5?9?5caller?5asked?5to?5use@"}
 {"/rva":1254288,"/size":0,"/vaddr":6443705232,"@id":"??_C@_1BC@PBPPGPAN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
 {"/rva":896256,"/size":56,"/vaddr":6443347200,"@id":"AVrfpIsVerifierProviderDll"}
-{"/rva":1488672,"/size":0,"/vaddr":6443939616,"@id":"AvrfpLoaderEntry"}
+{"/rva":1488704,"/size":0,"/vaddr":6443939648,"@id":"AvrfpLoaderEntry"}
 {"/rva":301604,"/size":204,"/vaddr":6442752548,"@id":"EtwpGetPrivateLoggerContextByName"}
 {"/rva":295404,"/size":180,"/vaddr":6442746348,"@id":"EtwpSendSessionNotification"}
 {"/rva":4640,"/size":288,"/vaddr":6442455584,"@id":"LdrQueryModuleInfoFromLdrEntry"}
@@ -23,10 +23,10 @@
 {"/rva":911608,"/size":176,"/vaddr":6443362552,"@id":"RtlpWnfETWEventCallback"}
 {"/procedure_size":37,"/rva":675249,"/size":37,"/vaddr":6443126193,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
 {"/rva":1125232,"/size":160,"/vaddr":6443576176,"@id":"TppETWTimerExpiration"}
-{"/rva":1496632,"/size":0,"/vaddr":6443947576,"@id":"TppPoolpSerializedPoolLock"}
+{"/rva":1496648,"/size":0,"/vaddr":6443947592,"@id":"TppPoolpSerializedPoolLock"}
 {"/rva":647136,"/size":32,"/vaddr":6443098080,"@id":"ZwProtectVirtualMemory"}
 {"/rva":655600,"/size":32,"/vaddr":6443106544,"@id":"ZwQueryPortInformationProcess"}
 {"/rva":655984,"/size":32,"/vaddr":6443106928,"@id":"ZwQueryWnfStateNameInformation"}
 {"/rva":1208960,"/size":0,"/vaddr":6443659904,"@id":"__xmm@abababababababababababababababab"}
 {"/rva":584800,"/size":1856,"/vaddr":6443035744,"@id":"atan2"}
-{"/rva":1496800,"/size":0,"/vaddr":6443947744,"@id":"g_SxsTrackReleaseStacks"}
+{"/rva":1496832,"/size":0,"/vaddr":6443947776,"@id":"g_SxsTrackReleaseStacks"}

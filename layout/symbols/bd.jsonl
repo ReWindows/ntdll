@@ -10,10 +10,10 @@
 {"/rva":1061552,"/size":251,"/vaddr":6443512496,"@id":"RtlWow64PopAllCrossProcessWorkFromWorkList"}
 {"/rva":532624,"/size":576,"/vaddr":6442983568,"@id":"RtlpAddVectoredHandler"}
 {"/rva":340712,"/size":548,"/vaddr":6442791656,"@id":"RtlpCopyLegacyContextX86"}
-{"/rva":1498000,"/size":0,"/vaddr":6443948944,"@id":"RtlpCrtHeapAddress"}
-{"/rva":1496900,"/size":0,"/vaddr":6443947844,"@id":"RtlpDisableHeapLookaside"}
+{"/rva":1498032,"/size":0,"/vaddr":6443948976,"@id":"RtlpCrtHeapAddress"}
+{"/rva":1496932,"/size":0,"/vaddr":6443947876,"@id":"RtlpDisableHeapLookaside"}
 {"/rva":1167424,"/size":0,"/vaddr":6443618368,"@id":"RtlpDosAUXDevice"}
-{"/rva":1484384,"/size":0,"/vaddr":6443935328,"@id":"RtlpHpHeapGlobals"}
+{"/rva":1484416,"/size":0,"/vaddr":6443935360,"@id":"RtlpHpHeapGlobals"}
 {"/rva":1083136,"/size":92,"/vaddr":6443534080,"@id":"RtlpHpPerHeapStackTraceInitialize"}
 {"/rva":26156,"/size":276,"/vaddr":6442477100,"@id":"RtlpHpSegMgrReserve"}
 {"/rva":304804,"/size":160,"/vaddr":6442755748,"@id":"RtlpResetDriveEnvironment"}
