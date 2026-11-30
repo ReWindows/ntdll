@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":562208,"/size":32,"@id":"AlpcGetOutstandingCompletionListMessageCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495032,"/size":268,"@id":"LdrpCheckPagesForTampering"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562224,"/size":32,"@id":"AlpcGetOutstandingCompletionListMessageCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495048,"/size":268,"@id":"LdrpCheckPagesForTampering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41684,"/size":216,"@id":"LdrpGetImageSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032004,"/size":148,"@id":"NormBuffer__GetLastChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660112,"/size":32,"@id":"NtAlpcDeletePortSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660144,"/size":32,"@id":"NtAlpcDeleteResourceReserve"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668208,"/size":32,"@id":"NtSaveKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655248,"/size":16,"@id":"NtdllDesktopWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660128,"/size":32,"@id":"NtAlpcDeletePortSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660160,"/size":32,"@id":"NtAlpcDeleteResourceReserve"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668224,"/size":32,"@id":"NtSaveKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655264,"/size":16,"@id":"NtdllDesktopWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":945856,"/size":496,"@id":"RtlGetMultiTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":948128,"/size":176,"@id":"RtlGetSessionProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459168,"/size":112,"@id":"RtlStronglyEnumerateEntryHashTable"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428396,"/size":100,"@id":"RtlpFlushHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277672,"/size":500,"@id":"RtlpInheritAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1074044,"/size":176,"@id":"RtlpLogHeapSubSegmentFreeCached"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630600,"/size":40,"@id":"_getbuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635376,"/size":80,"@id":"vsprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630616,"/size":40,"@id":"_getbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635392,"/size":80,"@id":"vsprintf_s"}

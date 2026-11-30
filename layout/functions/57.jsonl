@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":300896,"/size":64,"@id":"A_SHAInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353256,"/size":104,"@id":"FindDirectoryEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82664,"/size":136,"@id":"LdrpObtainLockedEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659056,"/size":32,"@id":"NtCancelIoFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657792,"/size":32,"@id":"NtQueryDirectoryFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570492,"/size":164,"@id":"RXactpOpenTargetKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659072,"/size":32,"@id":"NtCancelIoFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657808,"/size":32,"@id":"NtQueryDirectoryFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570508,"/size":164,"@id":"RXactpOpenTargetKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112684,"/size":1260,"@id":"RtlpCoalesceFreeBlocks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1064416,"/size":144,"@id":"RtlpHeapLogRangeDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413916,"/size":340,"@id":"RtlpHpTagContextFindMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":921472,"/size":656,"@id":"RtlpQueryAssemblyInformationActivationContextDetailedInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512048,"/size":128,"@id":"TppPoolAddWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633760,"/size":144,"@id":"_strnset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512064,"/size":128,"@id":"TppPoolAddWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633776,"/size":144,"@id":"_strnset_s"}

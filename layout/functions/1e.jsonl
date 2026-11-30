@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":938496,"/size":128,"@id":"LdrResFindResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255040,"/size":1296,"@id":"LdrpLoadResourceFromAlternativeModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1033332,"/size":72,"@id":"NormBuffer__RewindOutputCharacter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659888,"/size":32,"@id":"NtAlpcConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568032,"/size":96,"@id":"RtlCapabilityCheckForSingleSessionSku"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659904,"/size":32,"@id":"NtAlpcConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568048,"/size":96,"@id":"RtlCapabilityCheckForSingleSessionSku"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449952,"/size":96,"@id":"RtlConvertSharedToExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47504,"/size":868,"@id":"RtlFindActivationContextSectionString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465600,"/size":16,"@id":"RtlInterlockedPushEntrySList"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":308408,"/size":224,"@id":"RtlpLogCapabilityCheckLatency"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1052300,"/size":568,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1114912,"/size":244,"@id":"TpSetDefaultPoolMaxThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557872,"/size":96,"@id":"TppTimerpStopCallbackGeneration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557888,"/size":96,"@id":"TppTimerpStopCallbackGeneration"}

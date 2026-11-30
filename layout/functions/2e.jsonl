@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":484416,"/size":64,"@id":"AlpcGetMessageAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484432,"/size":64,"@id":"AlpcGetMessageAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1112480,"/size":348,"@id":"EtwpAddBinaryInfoEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321304,"/size":356,"@id":"EtwpSwitchBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918288,"/size":248,"@id":"LdrUpdatePackageSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687162,"/size":29,"@id":"LdrpInitializeNode$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138400,"/size":124,"@id":"LdrpLogNewDllLoad"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1034228,"/size":76,"@id":"Normalization__CanCombineWithStartBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657408,"/size":32,"@id":"NtAccessCheckAndAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668368,"/size":32,"@id":"NtSetBootEntryOrder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657424,"/size":32,"@id":"NtAccessCheckAndAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668384,"/size":32,"@id":"NtSetBootEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1127616,"/size":121,"@id":"PsspDumpObject_Thread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1038608,"/size":16,"@id":"RtlLogStackBackTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378432,"/size":32,"@id":"RtlWakeAddressSingle"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":956921,"/size":32,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362144,"/size":800,"@id":"TpTrimPools"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179704,"/size":280,"@id":"TppExecuteWaitCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605360,"/size":224,"@id":"memcmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610368,"/size":208,"@id":"strspn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607964,"/size":131,"@id":"vscan_fn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605376,"/size":224,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610384,"/size":208,"@id":"strspn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607980,"/size":131,"@id":"vscan_fn"}

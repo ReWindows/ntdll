@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":10784,"/size":48,"@id":"LdrQueryProcessModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853328,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661488,"/size":32,"@id":"NtCreateJobSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666320,"/size":32,"@id":"NtQueryInformationAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669872,"/size":32,"@id":"NtSignalAndWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661504,"/size":32,"@id":"NtCreateJobSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666336,"/size":32,"@id":"NtQueryInformationAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669888,"/size":32,"@id":"NtSignalAndWaitForSingleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265616,"/size":64,"@id":"RtlCopySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519600,"/size":464,"@id":"RtlCreateMemoryBlockLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519616,"/size":464,"@id":"RtlCreateMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130560,"/size":96,"@id":"RtlNumberOfSetBitsUlongPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1043184,"/size":320,"@id":"RtlTraceDatabaseCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435552,"/size":192,"@id":"RtlUnicodeStringToOemString"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1068256,"/size":224,"@id":"RtlpHpStackTraceEtwCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049224,"/size":156,"@id":"RtlpMuiRegCreateStringPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":921204,"/size":111,"@id":"RtlpPlaceActivationContextOnLiveList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602240,"/size":1096,"@id":"sin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602256,"/size":1096,"@id":"sin"}

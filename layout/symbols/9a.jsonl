@@ -1,12 +1,12 @@
 {"/rva":1195232,"/size":0,"/vaddr":6443646176,"@id":"??_C@_17LIAKHCCP@?$AAC?$AAO?$AAN?$AA?$AA@"}
 {"/rva":1167552,"/size":0,"/vaddr":6443618496,"@id":"??_C@_1BI@PJKNEKEP@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAp?$AAo?$AAo?$AAl?$AA?$CB?$AA?$AA@"}
-{"/rva":1236336,"/size":0,"/vaddr":6443687280,"@id":"??_C@_1CC@JMFODPIB@?$AA?2?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
+{"/rva":1236480,"/size":0,"/vaddr":6443687424,"@id":"??_C@_1CC@JMFODPIB@?$AA?2?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":318496,"/size":64,"/vaddr":6442769440,"@id":"EtwEventWrite"}
 {"/rva":319436,"/size":1592,"/vaddr":6442770380,"@id":"EtwpWriteToPrivateBuffers"}
-{"/rva":671856,"/size":112,"/vaddr":6443122800,"@id":"KiUserExceptionDispatcher"}
+{"/rva":671872,"/size":112,"/vaddr":6443122816,"@id":"KiUserExceptionDispatcher"}
 {"/rva":236152,"/size":988,"/vaddr":6442687096,"@id":"LdrResFallbackLangList"}
-{"/rva":662896,"/size":0,"/vaddr":6443113840,"@id":"NtDisplayString"}
-{"/rva":664336,"/size":0,"/vaddr":6443115280,"@id":"NtLoadKey2"}
+{"/rva":662912,"/size":0,"/vaddr":6443113856,"@id":"NtDisplayString"}
+{"/rva":664352,"/size":0,"/vaddr":6443115296,"@id":"NtLoadKey2"}
 {"/rva":466880,"/size":832,"/vaddr":6442917824,"@id":"RtlCheckSandboxedToken"}
 {"/rva":218416,"/size":576,"/vaddr":6442669360,"@id":"RtlpGetMUIRedirectedFilePathInternal"}
 {"/rva":419196,"/size":1028,"/vaddr":6442870140,"@id":"RtlpHpLargeAlloc"}
@@ -15,7 +15,7 @@
 {"/rva":1013756,"/size":364,"/vaddr":6443464700,"@id":"RtlpScanProcessVirtualMemory"}
 {"/rva":451324,"/size":452,"/vaddr":6442902268,"@id":"RtlpValidOwnerSubjectContext"}
 {"/rva":201104,"/size":96,"/vaddr":6442652048,"@id":"TpStartAsyncIoOperation"}
-{"/rva":656096,"/size":32,"/vaddr":6443107040,"@id":"ZwAccessCheck"}
-{"/rva":663952,"/size":32,"/vaddr":6443114896,"@id":"ZwImpersonateAnonymousToken"}
-{"/rva":667152,"/size":32,"/vaddr":6443118096,"@id":"ZwQuerySystemInformationEx"}
+{"/rva":656112,"/size":32,"/vaddr":6443107056,"@id":"ZwAccessCheck"}
+{"/rva":663968,"/size":32,"/vaddr":6443114912,"@id":"ZwImpersonateAnonymousToken"}
+{"/rva":667168,"/size":32,"/vaddr":6443118112,"@id":"ZwQuerySystemInformationEx"}
 {"/rva":861392,"/size":0,"/vaddr":6443312336,"@id":"_TlgDefineProvider_annotation__TlgLdrpMuiResourceLoaderTraceLoggingProviderProv"}
