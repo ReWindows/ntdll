@@ -1393,6 +1393,8 @@ extern "C" {
 // Export: ZwContinueEx (ABI unverified)
 // Export: NtConvertBetweenAuxiliaryCounterAndPerformanceCounter (ABI unverified)
 // Export: ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter (ABI unverified)
+// Export: NtCopyFileChunk (ABI unverified)
+// Export: ZwCopyFileChunk (ABI unverified)
 // Export: NtCreateCrossVmEvent (ABI unverified)
 // Export: ZwCreateCrossVmEvent (ABI unverified)
 // Export: NtCreateCrossVmMutant (ABI unverified)
