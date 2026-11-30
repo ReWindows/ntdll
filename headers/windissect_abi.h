@@ -2311,6 +2311,7 @@ inline constexpr FieldLayout fields[] = {
     {"_EPROCESS", "NetworkCounters", 5273U, 2032ULL, false},
     {"_EPROCESS", "Execution", 5274U, 2040ULL, false},
     {"_EPROCESS", "ThreadIndexTable", 1539U, 2048ULL, false},
+    {"_EPROCESS", "FreezeWorkLinks", 4294U, 2056ULL, false},
     {"_EPROCESS_VALUES", "KernelTime", 35U, 0ULL, false},
     {"_EPROCESS_VALUES", "UserTime", 35U, 8ULL, false},
     {"_EPROCESS_VALUES", "ReadyTime", 35U, 16ULL, false},
