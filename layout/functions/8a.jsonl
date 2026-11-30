@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461376,"/size":144,"@id":"LdrUnlockLoaderLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94724,"/size":396,"@id":"LdrpGetFromMUIMemCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778380,"/size":528,"@id":"LdrpInitializeApplicationVerifierPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778572,"/size":528,"@id":"LdrpInitializeApplicationVerifierPackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605936,"/size":16,"@id":"NtAlpcConnectPortEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606400,"/size":16,"@id":"NtCommitTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609088,"/size":16,"@id":"NtQueryMultipleValueKey"}
@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":603344,"/size":16,"@id":"NtdllSwitchWindowProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483296,"/size":384,"@id":"RtlAddAttributeActionToRXact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406176,"/size":544,"@id":"RtlAddGrowableFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796272,"/size":112,"@id":"RtlCreateProcessParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":899248,"/size":168,"@id":"RtlDecompressFragment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796464,"/size":112,"@id":"RtlCreateProcessParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899440,"/size":168,"@id":"RtlDecompressFragment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494528,"/size":208,"@id":"RtlSetCurrentEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":228800,"/size":124,"@id":"RtlpHpComputeSizeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19208,"/size":84,"@id":"RtlpPerformHeapMaintenance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510684,"/size":116,"@id":"RtlpTpInitializeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473328,"/size":208,"@id":"TpAllocCleanupGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1024608,"/size":506,"@id":"_ResFindNextFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1024760,"/size":506,"@id":"_ResFindNextFileW"}

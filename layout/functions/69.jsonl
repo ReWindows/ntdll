@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":788504,"/size":212,"@id":"LdrpIsSubstringFound"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788696,"/size":212,"@id":"LdrpIsSubstringFound"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482176,"/size":48,"@id":"LdrpLogError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608400,"/size":16,"@id":"NtOpenMutant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610928,"/size":16,"@id":"NtUnlockVirtualMemory"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":414656,"/size":464,"@id":"RtlExpandHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":784,"@id":"RtlFindClearBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493152,"/size":32,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823824,"/size":100,"@id":"RtlWideCharArrayCopyStringWorker#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824016,"/size":100,"@id":"RtlWideCharArrayCopyStringWorker#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35324,"/size":148,"@id":"RtlpHpLfhCacheEmpty"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227260,"/size":204,"@id":"RtlpHpLfhSubsegmentSizeBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520064,"/size":64,"@id":"RtlpNtCreateKey"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497024,"/size":84,"@id":"TpAlpcRegisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456480,"/size":112,"@id":"TpCancelAsyncIoOperation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629724,"/size":149,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1022176,"/size":300,"@id":"_ResCreateFileMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026140,"/size":188,"@id":"_ResReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1022328,"/size":300,"@id":"_ResCreateFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026292,"/size":188,"@id":"_ResReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594696,"/size":100,"@id":"_sinput_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825628,"/size":349,"@id":"sxsisol_RespectDotLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825820,"/size":349,"@id":"sxsisol_RespectDotLocal"}

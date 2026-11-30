@@ -7,9 +7,9 @@
 {"/rva":301828,"/size":40,"/vaddr":6442752772,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/rva":610256,"/size":0,"/vaddr":6443061200,"@id":"NtSetIntervalProfile"}
 {"/rva":613744,"/size":128,"/vaddr":6443064688,"@id":"RtlCompareMemory"}
-{"/rva":799824,"/size":16,"/vaddr":6443250768,"@id":"RtlDeCommitDebugInfo"}
+{"/rva":800016,"/size":16,"/vaddr":6443250960,"@id":"RtlDeCommitDebugInfo"}
 {"/rva":66352,"/size":1472,"/vaddr":6442517296,"@id":"RtlFormatMessageEx"}
-{"/rva":799840,"/size":357,"/vaddr":6443250784,"@id":"RtlQueryProcessBackTraceInformation"}
+{"/rva":800032,"/size":357,"/vaddr":6443250976,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/rva":445340,"/size":212,"/vaddr":6442896284,"@id":"RtlRemoveInvertedFunctionTable"}
 {"/rva":391980,"/size":156,"/vaddr":6442842924,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":517760,"/size":332,"/vaddr":6442968704,"@id":"RtlpTpIoLookup"}

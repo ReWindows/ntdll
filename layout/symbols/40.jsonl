@@ -11,12 +11,12 @@
 {"/rva":606048,"/size":0,"/vaddr":6443056992,"@id":"NtAlpcDeleteResourceReserve"}
 {"/rva":609792,"/size":0,"/vaddr":6443060736,"@id":"NtSaveKey"}
 {"/rva":603232,"/size":16,"/vaddr":6443054176,"@id":"NtdllDesktopWndProc_A"}
-{"/rva":899776,"/size":96,"/vaddr":6443350720,"@id":"RtlStronglyEnumerateEntryHashTable"}
+{"/rva":899968,"/size":96,"/vaddr":6443350912,"@id":"RtlStronglyEnumerateEntryHashTable"}
 {"/rva":131616,"/size":256,"/vaddr":6442582560,"@id":"RtlValidSecurityDescriptor"}
 {"/rva":425304,"/size":1296,"/vaddr":6442876248,"@id":"RtlpComputePath"}
 {"/rva":34360,"/size":104,"/vaddr":6442485304,"@id":"RtlpFlushHeap"}
 {"/rva":312876,"/size":484,"/vaddr":6442763820,"@id":"RtlpInheritAcl"}
-{"/rva":982124,"/size":144,"/vaddr":6443433068,"@id":"RtlpLogHeapSubSegmentFreeCached"}
+{"/rva":982148,"/size":144,"/vaddr":6443433092,"@id":"RtlpLogHeapSubSegmentFreeCached"}
 {"/rva":1341048,"/size":0,"/vaddr":6443791992,"@id":"RtlpTpIoTreeLock"}
 {"/rva":604288,"/size":16,"/vaddr":6443055232,"@id":"ZwClose"}
 {"/rva":607520,"/size":16,"/vaddr":6443058464,"@id":"ZwFlushInstructionCache"}

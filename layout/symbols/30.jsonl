@@ -13,7 +13,7 @@
 {"/rva":418720,"/size":0,"/vaddr":6442869664,"@id":"InitializeSListHead"}
 {"/rva":511136,"/size":112,"/vaddr":6442962080,"@id":"LdrAddRefDll"}
 {"/rva":275696,"/size":16,"/vaddr":6442726640,"@id":"LdrUnloadAlternateResourceModule"}
-{"/rva":777392,"/size":224,"/vaddr":6443228336,"@id":"LdrpConstructModernAppKeyName"}
+{"/rva":777584,"/size":224,"/vaddr":6443228528,"@id":"LdrpConstructModernAppKeyName"}
 {"/rva":13016,"/size":416,"/vaddr":6442463960,"@id":"LdrpCorInitialize"}
 {"/rva":1334892,"/size":0,"/vaddr":6443785836,"@id":"LdrpFatalHardErrorCount"}
 {"/procedure_size":60,"/rva":629969,"/size":60,"/vaddr":6443080913,"@id":"LdrpInitializeNode$filt$1"}
@@ -23,11 +23,11 @@
 {"/rva":450480,"/size":188,"/vaddr":6442901424,"@id":"RtlNtStatusToDosErrorNoTeb"}
 {"/rva":490144,"/size":16,"/vaddr":6442941088,"@id":"RtlNumberGenericTableElements"}
 {"/rva":413840,"/size":16,"/vaddr":6442864784,"@id":"RtlQueryDepthSList"}
-{"/rva":814400,"/size":32,"/vaddr":6443265344,"@id":"RtlQueueApcWow64Thread"}
+{"/rva":814592,"/size":32,"/vaddr":6443265536,"@id":"RtlQueueApcWow64Thread"}
 {"/rva":455744,"/size":96,"/vaddr":6442906688,"@id":"RtlpDeleteData"}
 {"/rva":234236,"/size":32,"/vaddr":6442685180,"@id":"RtlpHpSegLockAcquire"}
 {"/rva":503504,"/size":212,"/vaddr":6442954448,"@id":"RtlpInitializeWnf"}
 {"/rva":1057184,"/size":0,"/vaddr":6443508128,"@id":"RtlpTheEmptyActivationContextWrapped"}
-{"/rva":852292,"/size":352,"/vaddr":6443303236,"@id":"RtlpValidLabelSubjectContext"}
+{"/rva":852484,"/size":352,"/vaddr":6443303428,"@id":"RtlpValidLabelSubjectContext"}
 {"/rva":610224,"/size":16,"/vaddr":6443061168,"@id":"ZwSetInformationVirtualMemory"}
-{"/rva":555136,"/size":48,"/vaddr":6443006080,"@id":"longjmp"}
+{"/rva":554944,"/size":48,"/vaddr":6443005888,"@id":"longjmp"}

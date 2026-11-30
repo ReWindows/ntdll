@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492048,"/size":88,"@id":"AVrfDllLoadNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807048,"/size":264,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807240,"/size":264,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57820,"/size":308,"@id":"EtwpSetProviderTraits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831232,"/size":720,"@id":"LdrEnumResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831424,"/size":720,"@id":"LdrEnumResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434120,"/size":56,"@id":"LdrpCompareModuleBaseAddressRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527536,"/size":416,"@id":"LdrpGetModuleInfoFromVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606160,"/size":16,"@id":"NtAlpcOpenSenderThread"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":402064,"/size":20,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467776,"/size":32,"@id":"RtlIsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767328,"/size":128,"@id":"RtlStringCbPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889072,"/size":260,"@id":"RtlpGetTagName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889264,"/size":260,"@id":"RtlpGetTagName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166880,"/size":416,"@id":"RtlpHpVsFreeChunkInsert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":947752,"/size":308,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20640,"/size":100,"@id":"RtlpQueryPhysicalMemoryPolicy"}

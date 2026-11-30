@@ -1,7 +1,7 @@
 {"/rva":1169544,"/size":0,"/vaddr":6443620488,"@id":"??_C@_0DD@EJFKALFE@?$CK?$CK?$CK?5?9?9?9?9?9?9?9?9?$DO?5Follow?9up?3?5avgarci@"}
-{"/rva":1018280,"/size":536,"/vaddr":6443469224,"@id":"BaseGetNamedObjectDirectory"}
+{"/rva":1018432,"/size":536,"/vaddr":6443469376,"@id":"BaseGetNamedObjectDirectory"}
 {"/rva":440128,"/size":844,"/vaddr":6442891072,"@id":"LdrRemoveLoadAsDataTable"}
-{"/rva":775440,"/size":344,"/vaddr":6443226384,"@id":"LdrpLogFatalUserCallbackException"}
+{"/rva":775632,"/size":344,"/vaddr":6443226576,"@id":"LdrpLogFatalUserCallbackException"}
 {"/rva":276264,"/size":324,"/vaddr":6442727208,"@id":"LdrpProcessDetachNode"}
 {"/rva":267116,"/size":96,"/vaddr":6442718060,"@id":"LdrpSignalModuleMapped"}
 {"/rva":1083448,"/size":0,"/vaddr":6443534392,"@id":"LeapYearDaysPrecedingMonth"}
@@ -10,12 +10,12 @@
 {"/rva":605968,"/size":0,"/vaddr":6443056912,"@id":"NtAlpcCreatePortSection"}
 {"/rva":603984,"/size":16,"/vaddr":6443054928,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":494832,"/size":112,"/vaddr":6442945776,"@id":"RtlDestroyMemoryZone"}
-{"/rva":885296,"/size":112,"/vaddr":6443336240,"@id":"RtlMultipleFreeHeap"}
-{"/rva":816544,"/size":1375,"/vaddr":6443267488,"@id":"RtlReportExceptionEx"}
+{"/rva":885488,"/size":112,"/vaddr":6443336432,"@id":"RtlMultipleFreeHeap"}
+{"/rva":816736,"/size":1375,"/vaddr":6443267680,"@id":"RtlReportExceptionEx"}
 {"/rva":527008,"/size":208,"/vaddr":6442977952,"@id":"RtlSendMsgToSm"}
-{"/rva":825984,"/size":136,"/vaddr":6443276928,"@id":"RtlZombifyActivationContext"}
+{"/rva":826176,"/size":136,"/vaddr":6443277120,"@id":"RtlZombifyActivationContext"}
 {"/rva":423732,"/size":228,"/vaddr":6442874676,"@id":"RtlpCopyXStateChunk"}
 {"/rva":418792,"/size":108,"/vaddr":6442869736,"@id":"RtlpHpVsFreeChunkRemove"}
 {"/rva":176384,"/size":112,"/vaddr":6442627328,"@id":"RtlpTryAcquireSubSegmentLock"}
 {"/rva":604768,"/size":16,"/vaddr":6443055712,"@id":"ZwSetEventBoostPriority"}
-{"/rva":1021324,"/size":168,"/vaddr":6443472268,"@id":"_ResCOpenMapping"}
+{"/rva":1021476,"/size":168,"/vaddr":6443472420,"@id":"_ResCOpenMapping"}

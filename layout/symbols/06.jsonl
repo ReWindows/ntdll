@@ -13,13 +13,13 @@
 {"/rva":610016,"/size":0,"/vaddr":6443060960,"@id":"NtSetEaFile"}
 {"/rva":610480,"/size":0,"/vaddr":6443061424,"@id":"NtSetTimer2"}
 {"/rva":370912,"/size":160,"/vaddr":6442821856,"@id":"RtlDecompressBuffer"}
-{"/rva":866944,"/size":80,"/vaddr":6443317888,"@id":"RtlDeleteBarrier"}
+{"/rva":867136,"/size":80,"/vaddr":6443318080,"@id":"RtlDeleteBarrier"}
 {"/rva":217536,"/size":80,"/vaddr":6442668480,"@id":"RtlEnterCriticalSection"}
 {"/rva":926420,"/size":28,"/vaddr":6443377364,"@id":"RtlImageNtHeaderEx_ExceptionFilter"}
 {"/rva":365904,"/size":80,"/vaddr":6442816848,"@id":"RtlQueryPerformanceCounter"}
 {"/rva":951116,"/size":104,"/vaddr":6443402060,"@id":"RtlpMuiRegResizeLanguageConfigList"}
-{"/rva":898440,"/size":296,"/vaddr":6443349384,"@id":"RtlpWalkHeapInternal"}
+{"/rva":898632,"/size":296,"/vaddr":6443349576,"@id":"RtlpWalkHeapInternal"}
 {"/rva":1006112,"/size":196,"/vaddr":6443457056,"@id":"TpDbgDumpHeapUsage"}
 {"/rva":41036,"/size":276,"/vaddr":6442491980,"@id":"TppIsWorkerThread"}
-{"/rva":1019864,"/size":244,"/vaddr":6443470808,"@id":"_CreateSecureFileMapping"}
+{"/rva":1020016,"/size":244,"/vaddr":6443470960,"@id":"_CreateSecureFileMapping"}
 {"/rva":1345152,"/size":0,"/vaddr":6443796096,"@id":"gLocaleDataRegKey"}

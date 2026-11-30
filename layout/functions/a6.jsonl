@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456336,"/size":84,"@id":"LdrDisableThreadCalloutsForDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776800,"/size":260,"@id":"LdrInitShimEngineDynamic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776992,"/size":260,"@id":"LdrInitShimEngineDynamic"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280096,"/size":624,"@id":"LdrShutdownProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136548,"/size":128,"@id":"LdrpAppendUnicodeStringToFilenameBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278516,"/size":52,"@id":"LdrpCondenseGraph"}
@@ -13,13 +13,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396864,"/size":88,"@id":"PromoteNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422096,"/size":16,"@id":"RtlAddVectoredExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127344,"/size":352,"@id":"RtlCultureNameToLCID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972416,"/size":39,"@id":"RtlDebugSetUserValueHeap$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972440,"/size":39,"@id":"RtlDebugSetUserValueHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418000,"/size":332,"@id":"RtlSleepConditionVariableCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874544,"/size":176,"@id":"RtlpCompareConfigNodeWithSpec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874736,"/size":176,"@id":"RtlpCompareConfigNodeWithSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458232,"/size":472,"@id":"RtlpCreateNewDirectoryReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922020,"/size":343,"@id":"RtlpHeapTrkAllocCacheAligned"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946184,"/size":368,"@id":"RtlpMuiRegGetFallbackInstalledLanguageInfoByLangId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828148,"/size":188,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828340,"/size":188,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505776,"/size":48,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497232,"/size":336,"@id":"TpCallbackIndependent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6588,"/size":96,"@id":"TppETWTimerSetNtTimer"}

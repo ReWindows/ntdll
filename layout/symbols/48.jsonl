@@ -12,7 +12,7 @@
 {"/rva":604176,"/size":0,"/vaddr":6443055120,"@id":"NtWriteFile"}
 {"/rva":386464,"/size":320,"/vaddr":6442837408,"@id":"RtlIpv4StringToAddressExW"}
 {"/rva":85568,"/size":832,"/vaddr":6442536512,"@id":"RtlLookupFunctionEntry"}
-{"/rva":791408,"/size":0,"/vaddr":6443242352,"@id":"RtlRevertMemoryStream"}
+{"/rva":791600,"/size":0,"/vaddr":6443242544,"@id":"RtlRevertMemoryStream"}
 {"/rva":1075952,"/size":0,"/vaddr":6443526896,"@id":"RtlWorkSpaceProcs"}
 {"/rva":1050648,"/size":0,"/vaddr":6443501592,"@id":"RtlpDosDevicesUncPrefix"}
 {"/rva":959716,"/size":84,"/vaddr":6443410660,"@id":"RtlpInitializeLfhBitmapData"}
@@ -25,4 +25,4 @@
 {"/rva":1312868,"/size":0,"/vaddr":6443763812,"@id":"__mb_cur_max"}
 {"/rva":1066856,"/size":0,"/vaddr":6443517800,"@id":"__real@3fd5555555555555"}
 {"/rva":1405440,"/size":0,"/vaddr":6443856384,"@id":"g_pfnSE_LdrEntryRemoved"}
-{"/rva":554240,"/size":16,"/vaddr":6443005184,"@id":"iswspace"}
+{"/rva":554048,"/size":16,"/vaddr":6443004992,"@id":"iswspace"}

@@ -9,9 +9,9 @@
 {"/rva":608544,"/size":0,"/vaddr":6443059488,"@id":"NtOpenThread"}
 {"/rva":605136,"/size":0,"/vaddr":6443056080,"@id":"NtQueryDefaultUILanguage"}
 {"/rva":611040,"/size":0,"/vaddr":6443061984,"@id":"NtWaitForKeyedEvent"}
-{"/rva":867232,"/size":96,"/vaddr":6443318176,"@id":"RtlGetCallersAddress"}
+{"/rva":867424,"/size":96,"/vaddr":6443318368,"@id":"RtlGetCallersAddress"}
 {"/procedure_size":55,"/rva":631500,"/size":55,"/vaddr":6443082444,"@id":"RtlUpcaseUnicodeStringToOemString$fin$0"}
-{"/rva":847336,"/size":72,"/vaddr":6443298280,"@id":"RtlpCompareAces"}
+{"/rva":847528,"/size":72,"/vaddr":6443298472,"@id":"RtlpCompareAces"}
 {"/rva":127696,"/size":256,"/vaddr":6442578640,"@id":"RtlpMuiRegGetOrAddStringToPool"}
 {"/rva":46192,"/size":280,"/vaddr":6442497136,"@id":"RtlpWnfNotificationThread"}
 {"/rva":607040,"/size":16,"/vaddr":6443057984,"@id":"ZwCreateWaitCompletionPacket"}

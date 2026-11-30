@@ -7,7 +7,7 @@
 {"/rva":1158620,"/size":0,"/vaddr":6443609564,"@id":"??_C@_15IDAJILIG@?$AAh?$AAc?$AA?$AA@"}
 {"/rva":1056600,"/size":0,"/vaddr":6443507544,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1058352,"/size":0,"/vaddr":6443509296,"@id":"GuidFormat"}
-{"/rva":788504,"/size":212,"/vaddr":6443239448,"@id":"LdrpIsSubstringFound"}
+{"/rva":788696,"/size":212,"/vaddr":6443239640,"@id":"LdrpIsSubstringFound"}
 {"/rva":482176,"/size":48,"/vaddr":6442933120,"@id":"LdrpLogError"}
 {"/rva":608400,"/size":0,"/vaddr":6443059344,"@id":"NtOpenMutant"}
 {"/rva":610928,"/size":0,"/vaddr":6443061872,"@id":"NtUnlockVirtualMemory"}
@@ -27,7 +27,7 @@
 {"/procedure_size":149,"/rva":629724,"/size":149,"/vaddr":6443080668,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
 {"/rva":605248,"/size":16,"/vaddr":6443056192,"@id":"ZwFlushBuffersFile"}
 {"/rva":608736,"/size":16,"/vaddr":6443059680,"@id":"ZwPropagationComplete"}
-{"/rva":1022176,"/size":300,"/vaddr":6443473120,"@id":"_ResCreateFileMapping"}
-{"/rva":1026140,"/size":188,"/vaddr":6443477084,"@id":"_ResReadFile"}
+{"/rva":1022328,"/size":300,"/vaddr":6443473272,"@id":"_ResCreateFileMapping"}
+{"/rva":1026292,"/size":188,"/vaddr":6443477236,"@id":"_ResReadFile"}
 {"/rva":594696,"/size":100,"/vaddr":6443045640,"@id":"_sinput_s"}
-{"/procedure_size":349,"/rva":825628,"/size":349,"/vaddr":6443276572,"@id":"sxsisol_RespectDotLocal"}
+{"/procedure_size":349,"/rva":825820,"/size":349,"/vaddr":6443276764,"@id":"sxsisol_RespectDotLocal"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":765264,"/size":32,"@id":"CsrGetProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39604,"/size":400,"@id":"EtwpFlushBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505244,"/size":244,"@id":"LdrpEnableParallelLoading"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774104,"/size":668,"@id":"LdrpLogEtwDllSearchResults"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774296,"/size":668,"@id":"LdrpLogEtwDllSearchResults"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610144,"/size":16,"@id":"NtSetInformationResourceManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603136,"/size":16,"@id":"NtdllScrollBarWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767456,"/size":112,"@id":"RtlDisableThreadProfiling"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":425008,"/size":296,"@id":"RtlpComputeDllPathWithOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951436,"/size":252,"@id":"RtlpMuiRegResizeStringPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454704,"/size":196,"@id":"RtlpQueryInformationActivationContextCompatibilityInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820880,"/size":172,"@id":"WerReportSQMEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557760,"/size":160,"@id":"sprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821072,"/size":172,"@id":"WerReportSQMEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557568,"/size":160,"@id":"sprintf"}

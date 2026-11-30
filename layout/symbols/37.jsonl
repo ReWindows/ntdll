@@ -10,12 +10,12 @@
 {"/rva":607056,"/size":0,"/vaddr":6443058000,"@id":"NtCreateWaitablePort"}
 {"/rva":396952,"/size":72,"/vaddr":6442847896,"@id":"RealPredecessor"}
 {"/rva":474064,"/size":64,"/vaddr":6442925008,"@id":"RtlCompressWorkSpaceSizeXpressHuff"}
-{"/rva":868176,"/size":32,"/vaddr":6443319120,"@id":"RtlGetNtGlobalFlags"}
+{"/rva":868368,"/size":32,"/vaddr":6443319312,"@id":"RtlGetNtGlobalFlags"}
 {"/rva":34944,"/size":60,"/vaddr":6442485888,"@id":"RtlTryEnterCriticalSection"}
 {"/rva":363120,"/size":32,"/vaddr":6442814064,"@id":"RtlpHpLargeLockAcquireShared"}
 {"/rva":961368,"/size":176,"/vaddr":6443412312,"@id":"RtlpHpVirtFindHeapByAlloc"}
 {"/rva":961544,"/size":148,"/vaddr":6443412488,"@id":"RtlpHpVirtFreeHeap"}
-{"/rva":980324,"/size":136,"/vaddr":6443431268,"@id":"RtlpLogHeapAffinitySlotAssign"}
+{"/rva":980348,"/size":136,"/vaddr":6443431292,"@id":"RtlpLogHeapAffinitySlotAssign"}
 {"/rva":410684,"/size":360,"/vaddr":6442861628,"@id":"RtlpQuerySecurityDescriptor"}
 {"/rva":523376,"/size":272,"/vaddr":6442974320,"@id":"RtlpSysVolTakeOwnership"}
 {"/rva":418332,"/size":200,"/vaddr":6442869276,"@id":"RtlpWakeSingle"}

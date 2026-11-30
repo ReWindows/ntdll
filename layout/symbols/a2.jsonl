@@ -12,7 +12,7 @@
 {"/rva":24708,"/size":244,"/vaddr":6442475652,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/rva":222888,"/size":28,"/vaddr":6442673832,"@id":"RtlpHpSegFreeRangeCompare"}
 {"/rva":450020,"/size":92,"/vaddr":6442900964,"@id":"RtlpIsALicensedLIPLanguage"}
-{"/rva":981420,"/size":136,"/vaddr":6443432364,"@id":"RtlpLogHeapReuseThresholdActivate"}
+{"/rva":981444,"/size":136,"/vaddr":6443432388,"@id":"RtlpLogHeapReuseThresholdActivate"}
 {"/rva":615856,"/size":96,"/vaddr":6443066800,"@id":"RtlpUnwindHandler"}
 {"/rva":391748,"/size":232,"/vaddr":6442842692,"@id":"RtlpWakeSRWLock"}
 {"/rva":279792,"/size":96,"/vaddr":6442730736,"@id":"SbCleanupTrace"}
@@ -22,4 +22,4 @@
 {"/rva":482064,"/size":0,"/vaddr":6442933008,"@id":"__except_validate_context_record"}
 {"/rva":543680,"/size":176,"/vaddr":6442994624,"@id":"_snprintf"}
 {"/rva":542960,"/size":32,"/vaddr":6442993904,"@id":"_ui64tow"}
-{"/rva":558784,"/size":48,"/vaddr":6443009728,"@id":"strchr"}
+{"/rva":558592,"/size":48,"/vaddr":6443009536,"@id":"strchr"}

@@ -5,11 +5,11 @@
 {"/rva":263240,"/size":272,"/vaddr":6442714184,"@id":"LdrpFindLoadedDllByNameLockHeld"}
 {"/rva":603728,"/size":16,"/vaddr":6443054672,"@id":"NtdllHkINLPCWPRETSTRUCT_W"}
 {"/procedure_size":442,"/rva":577396,"/size":442,"/vaddr":6443028340,"@id":"ReadString#2"}
-{"/rva":1019504,"/size":88,"/vaddr":6443470448,"@id":"ResCReleaseInitMutex"}
+{"/rva":1019656,"/size":88,"/vaddr":6443470600,"@id":"ResCReleaseInitMutex"}
 {"/rva":494736,"/size":96,"/vaddr":6442945680,"@id":"RtlDestroyMemoryBlockLookaside"}
 {"/rva":459952,"/size":36,"/vaddr":6442910896,"@id":"RtlGetControlSecurityDescriptor"}
 {"/procedure_size":33,"/rva":632462,"/size":33,"/vaddr":6443083406,"@id":"RtlQueryWnfStateDataWithExplicitScope$filt$0"}
-{"/rva":791408,"/size":0,"/vaddr":6443242352,"@id":"RtlUnlockMemoryStreamRegion"}
+{"/rva":791600,"/size":0,"/vaddr":6443242544,"@id":"RtlUnlockMemoryStreamRegion"}
 {"/rva":414512,"/size":144,"/vaddr":6442865456,"@id":"RtlUpperChar"}
 {"/rva":1328664,"/size":0,"/vaddr":6443779608,"@id":"RtlpHeapInvalidBadAddress"}
 {"/rva":228924,"/size":56,"/vaddr":6442679868,"@id":"RtlpHpCalculateAllocSize"}
