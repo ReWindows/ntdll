@@ -5,12 +5,12 @@
 {"/rva":656272,"/size":0,"/vaddr":6443107216,"@id":"NtReplaceKey"}
 {"/procedure_size":39,"/rva":682105,"/size":39,"/vaddr":6443133049,"@id":"RtlCreateTagHeap$fin$0"}
 {"/rva":40272,"/size":628,"/vaddr":6442491216,"@id":"RtlCreateTimer"}
-{"/rva":1024308,"/size":312,"/vaddr":6443475252,"@id":"RtlDebugSizeHeap"}
+{"/rva":1024324,"/size":312,"/vaddr":6443475268,"@id":"RtlDebugSizeHeap"}
 {"/rva":366992,"/size":64,"/vaddr":6442817936,"@id":"RtlIsValidIndexHandle"}
-{"/rva":979936,"/size":224,"/vaddr":6443430880,"@id":"RtlRestoreThreadPreferredUILanguages"}
+{"/rva":979952,"/size":224,"/vaddr":6443430896,"@id":"RtlRestoreThreadPreferredUILanguages"}
 {"/rva":1497884,"/size":0,"/vaddr":6443948828,"@id":"RtlpCaptureActivationContextActivationStacks"}
 {"/procedure_size":70,"/rva":545444,"/size":70,"/vaddr":6442996388,"@id":"RtlpGetCorrelationVectorLastDotPosition"}
-{"/rva":1106176,"/size":116,"/vaddr":6443557120,"@id":"RtlpHpLfhOwnerListLockUnlock"}
+{"/rva":1106192,"/size":116,"/vaddr":6443557136,"@id":"RtlpHpLfhOwnerListLockUnlock"}
 {"/rva":11584,"/size":736,"/vaddr":6442462528,"@id":"RtlpHpLfhSubsegmentWalk"}
 {"/rva":144756,"/size":44,"/vaddr":6442595700,"@id":"RtlpIsSubSegmentReuseable"}
 {"/rva":58024,"/size":160,"/vaddr":6442508968,"@id":"RtlpMoveHeapBetweenLists"}

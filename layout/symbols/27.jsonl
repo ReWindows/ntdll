@@ -9,13 +9,13 @@
 {"/rva":464528,"/size":160,"/vaddr":6442915472,"@id":"LdrFindResource_U"}
 {"/rva":1495424,"/size":0,"/vaddr":6443946368,"@id":"LdrpManifestProberRoutine"}
 {"/rva":655952,"/size":0,"/vaddr":6443106896,"@id":"NtRecoverResourceManager"}
-{"/rva":972464,"/size":304,"/vaddr":6443423408,"@id":"RtlAssert"}
-{"/rva":1006160,"/size":12,"/vaddr":6443457104,"@id":"RtlConstructCrossVmMutexPath"}
+{"/rva":972480,"/size":304,"/vaddr":6443423424,"@id":"RtlAssert"}
+{"/rva":1006176,"/size":12,"/vaddr":6443457120,"@id":"RtlConstructCrossVmMutexPath"}
 {"/rva":504616,"/size":152,"/vaddr":6442955560,"@id":"RtlQueryApplicationKeyOption"}
 {"/rva":548224,"/size":52,"/vaddr":6442999168,"@id":"RtlSetSystemBootStatus"}
 {"/rva":1496536,"/size":0,"/vaddr":6443947480,"@id":"RtlpHpTagInitVar"}
-{"/rva":1068268,"/size":296,"/vaddr":6443519212,"@id":"RtlpMuiRegGetInstalledLanguageInfoByIndex"}
-{"/rva":1001600,"/size":240,"/vaddr":6443452544,"@id":"RtlpQueryMemoryUsageHeap"}
+{"/rva":1068284,"/size":296,"/vaddr":6443519228,"@id":"RtlpMuiRegGetInstalledLanguageInfoByIndex"}
+{"/rva":1001616,"/size":240,"/vaddr":6443452560,"@id":"RtlpQueryMemoryUsageHeap"}
 {"/rva":548276,"/size":76,"/vaddr":6442999220,"@id":"RtlpSystemBootStatusRequest"}
 {"/rva":647376,"/size":32,"/vaddr":6443098320,"@id":"ZwSetValueKey"}
 {"/rva":596320,"/size":176,"/vaddr":6443047264,"@id":"strpbrk"}

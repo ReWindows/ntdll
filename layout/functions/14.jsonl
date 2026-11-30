@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":436456,"/size":264,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844973,"/size":69,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64664,"/size":144,"@id":"LdrpDecrementModuleLoadCountEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048956,"/size":116,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048972,"/size":116,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649968,"/size":32,"@id":"NtCreateKeyedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361808,"/size":164,"@id":"RtlClearBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380208,"/size":92,"@id":"RtlDeleteElementGenericTableAvlEx"}
@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":546528,"/size":32,"@id":"RtlEncodeSystemPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519632,"/size":48,"@id":"RtlQueryInformationActiveActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883744,"/size":949,"@id":"RtlQueryProcessHeapInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946080,"/size":48,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946096,"/size":48,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549184,"/size":48,"@id":"RtlSetProxiedProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901184,"/size":416,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1095696,"/size":64,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1095712,"/size":64,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463540,"/size":268,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411968,"/size":564,"@id":"RtlpWaitOnCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547312,"/size":64,"@id":"TpCallbackSetEventOnCompletion"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":932544,"/size":48,"@id":"LdrProcessRelocationBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":932560,"/size":48,"@id":"LdrProcessRelocationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839640,"/size":204,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518928,"/size":84,"@id":"LdrpCreateLoaderEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846356,"/size":152,"@id":"LdrpFindDelayloadedMethodInDescriptor"}
@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":652400,"/size":32,"@id":"NtImpersonateAnonymousToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":540,"@id":"RtlAcquirePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427584,"/size":144,"@id":"RtlSidDominatesForTrust"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1149080,"/size":1496,"@id":"RtlStackDbStackAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1149096,"/size":1496,"@id":"RtlStackDbStackAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567424,"/size":444,"@id":"RtlpGetNtProductTypeFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040520,"/size":332,"@id":"RtlpHeapTrkDumpStacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040536,"/size":332,"@id":"RtlpHeapTrkDumpStacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492864,"/size":24,"@id":"RtlpHpSegVsAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534640,"/size":480,"@id":"RtlpRemoveVectoredHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49696,"/size":80,"@id":"TppFreeWait"}

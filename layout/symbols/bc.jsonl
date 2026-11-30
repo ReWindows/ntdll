@@ -10,12 +10,12 @@
 {"/rva":645216,"/size":0,"/vaddr":6443096160,"@id":"NtSetInformationProcess"}
 {"/rva":658832,"/size":0,"/vaddr":6443109776,"@id":"NtTranslateFilePath"}
 {"/rva":525136,"/size":32,"/vaddr":6442976080,"@id":"RtlDisownModuleHeapAllocation"}
-{"/rva":1013216,"/size":200,"/vaddr":6443464160,"@id":"RtlpAttachThreadToUmsCompletionList"}
+{"/rva":1013232,"/size":200,"/vaddr":6443464176,"@id":"RtlpAttachThreadToUmsCompletionList"}
 {"/rva":1167376,"/size":0,"/vaddr":6443618320,"@id":"RtlpDosCONOUTDevice"}
 {"/rva":142992,"/size":432,"/vaddr":6442593936,"@id":"RtlpHpSegMgrCommit"}
 {"/rva":14312,"/size":160,"/vaddr":6442465256,"@id":"RtlpHpVaMgrCtxQuery"}
 {"/rva":232316,"/size":4900,"/vaddr":6442683260,"@id":"RtlpNewSecurityObject"}
-{"/rva":1127116,"/size":232,"/vaddr":6443578060,"@id":"RtlpTpIoDllLoaded"}
+{"/rva":1127132,"/size":232,"/vaddr":6443578076,"@id":"RtlpTpIoDllLoaded"}
 {"/rva":909256,"/size":128,"/vaddr":6443360200,"@id":"StringCchPrintfW"}
 {"/rva":79352,"/size":104,"/vaddr":6442530296,"@id":"TppPHDelete"}
 {"/rva":1167808,"/size":0,"/vaddr":6443618752,"@id":"TppTimerpCleanupGroupMemberVFuncs"}

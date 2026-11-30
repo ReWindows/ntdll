@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1116464,"/size":416,"@id":"EtwTraceEventInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116480,"/size":416,"@id":"EtwTraceEventInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638048,"/size":40,"@id":"Feature_SearchPackagePaths__private_IsEnabledDeviceUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683073,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446536,"/size":220,"@id":"LdrpInitializeGraphRecurse"}
@@ -6,14 +6,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":654064,"/size":32,"@id":"NtOpenTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644992,"/size":32,"@id":"NtQueryDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372720,"/size":112,"@id":"RtlCompressBufferXpressHuff"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1011072,"/size":219,"@id":"RtlCreateUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011088,"/size":219,"@id":"RtlCreateUmsCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682397,"/size":38,"@id":"RtlDispatchAPC$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":903056,"/size":104,"@id":"RtlEncodeRemotePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":973376,"/size":236,"@id":"RtlLargeIntegerToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":973392,"/size":236,"@id":"RtlLargeIntegerToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88032,"/size":1344,"@id":"RtlQueryEnvironmentVariable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22048,"/size":68,"@id":"RtlpHpMetadataHeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1109860,"/size":368,"@id":"RtlpHpSegMgrCommitInitiate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1123656,"/size":156,"@id":"RtlpTpETWCallbackEnqueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1129204,"/size":108,"@id":"StringCchCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109876,"/size":368,"@id":"RtlpHpSegMgrCommitInitiate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1123672,"/size":156,"@id":"RtlpTpETWCallbackEnqueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1129220,"/size":108,"@id":"StringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578224,"/size":64,"@id":"_i64toa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578640,"/size":64,"@id":"_i64tow"}

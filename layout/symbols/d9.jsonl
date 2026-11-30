@@ -13,14 +13,14 @@
 {"/rva":656912,"/size":0,"/vaddr":6443107856,"@id":"NtSetBootOptions"}
 {"/rva":643872,"/size":16,"/vaddr":6443094816,"@id":"NtdllImeWndProc_W"}
 {"/rva":903160,"/size":312,"/vaddr":6443354104,"@id":"ReportExceptionInternal"}
-{"/rva":937872,"/size":368,"/vaddr":6443388816,"@id":"RtlConsoleMultiByteToUnicodeN"}
+{"/rva":937888,"/size":368,"/vaddr":6443388832,"@id":"RtlConsoleMultiByteToUnicodeN"}
 {"/rva":46512,"/size":332,"/vaddr":6442497456,"@id":"RtlDeregisterWaitEx"}
 {"/rva":244288,"/size":80,"/vaddr":6442695232,"@id":"RtlInitUnicodeString"}
 {"/rva":402468,"/size":172,"/vaddr":6442853412,"@id":"RtlpDidUnicodeToOemWork"}
 {"/rva":149632,"/size":160,"/vaddr":6442600576,"@id":"RtlpHpFreeWithExceptionProtection"}
-{"/rva":1107948,"/size":876,"/vaddr":6443558892,"@id":"RtlpHpLargeReAlloc"}
+{"/rva":1107964,"/size":876,"/vaddr":6443558908,"@id":"RtlpHpLargeReAlloc"}
 {"/procedure_size":73,"/rva":682932,"/size":73,"/vaddr":6443133876,"@id":"RtlpQueryPseudoEnvironmentVariable$fin$0"}
-{"/rva":1060660,"/size":540,"/vaddr":6443511604,"@id":"RtlpUnwindEpilogue"}
+{"/rva":1060676,"/size":540,"/vaddr":6443511620,"@id":"RtlpUnwindEpilogue"}
 {"/rva":478592,"/size":48,"/vaddr":6442929536,"@id":"RtlpValidateSDOffsetAndSize"}
 {"/rva":447536,"/size":0,"/vaddr":6442898480,"@id":"TppIopCallbackEpilog"}
 {"/rva":654288,"/size":32,"/vaddr":6443105232,"@id":"ZwPrivilegeCheck"}

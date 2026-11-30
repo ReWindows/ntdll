@@ -14,11 +14,11 @@
 {"/rva":644512,"/size":0,"/vaddr":6443095456,"@id":"NtReadFile"}
 {"/rva":92000,"/size":0,"/vaddr":6442542944,"@id":"RtlFreeAnsiString"}
 {"/rva":661248,"/size":128,"/vaddr":6443112192,"@id":"RtlpCaptureContext2"}
-{"/rva":1056416,"/size":128,"/vaddr":6443507360,"@id":"RtlpFcWnfCallback"}
+{"/rva":1056432,"/size":128,"/vaddr":6443507376,"@id":"RtlpFcWnfCallback"}
 {"/rva":42056,"/size":232,"/vaddr":6442493000,"@id":"RtlpHeapGenerateRandomValue32"}
-{"/rva":1109160,"/size":392,"/vaddr":6443560104,"@id":"RtlpHpSegLargeRangeAllocate"}
-{"/rva":1094024,"/size":376,"/vaddr":6443544968,"@id":"RtlpHpTagQueryHeapsRemote"}
-{"/rva":1153608,"/size":32,"/vaddr":6443604552,"@id":"RtlpStackDbStackComparitor"}
+{"/rva":1109176,"/size":392,"/vaddr":6443560120,"@id":"RtlpHpSegLargeRangeAllocate"}
+{"/rva":1094040,"/size":376,"/vaddr":6443544984,"@id":"RtlpHpTagQueryHeapsRemote"}
+{"/rva":1153624,"/size":32,"/vaddr":6443604568,"@id":"RtlpStackDbStackComparitor"}
 {"/rva":68896,"/size":248,"/vaddr":6442519840,"@id":"TppWaitCompletion"}
 {"/rva":61664,"/size":68,"/vaddr":6442512608,"@id":"TppWorkpFree"}
 {"/rva":649264,"/size":32,"/vaddr":6443100208,"@id":"ZwCompareObjects"}

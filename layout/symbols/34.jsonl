@@ -11,11 +11,11 @@
 {"/rva":1172016,"/size":0,"/vaddr":6443622960,"@id":"LdrpSuppressedExportOverrideList"}
 {"/rva":652080,"/size":0,"/vaddr":6443103024,"@id":"NtGetContextThread"}
 {"/rva":646976,"/size":0,"/vaddr":6443097920,"@id":"NtTerminateThread"}
-{"/rva":964320,"/size":192,"/vaddr":6443415264,"@id":"RtlAreBitsClear"}
-{"/rva":942880,"/size":32,"/vaddr":6443393824,"@id":"RtlCheckTokenMembership"}
-{"/rva":1018908,"/size":263,"/vaddr":6443469852,"@id":"RtlDebugCompactHeap"}
-{"/rva":945008,"/size":784,"/vaddr":6443395952,"@id":"RtlReplaceSidInSd"}
-{"/rva":981744,"/size":1108,"/vaddr":6443432688,"@id":"RtlpCleanupRegistryKeys"}
+{"/rva":964336,"/size":192,"/vaddr":6443415280,"@id":"RtlAreBitsClear"}
+{"/rva":942896,"/size":32,"/vaddr":6443393840,"@id":"RtlCheckTokenMembership"}
+{"/rva":1018924,"/size":263,"/vaddr":6443469868,"@id":"RtlDebugCompactHeap"}
+{"/rva":945024,"/size":784,"/vaddr":6443395968,"@id":"RtlReplaceSidInSd"}
+{"/rva":981760,"/size":1108,"/vaddr":6443432704,"@id":"RtlpCleanupRegistryKeys"}
 {"/rva":439064,"/size":104,"/vaddr":6442890008,"@id":"RtlpHpSegSetExtraPresent"}
 {"/rva":1497952,"/size":0,"/vaddr":6443948896,"@id":"RtlpLDNumBlocks"}
 {"/rva":499700,"/size":300,"/vaddr":6442950644,"@id":"RtlpSetSegmentInfo"}

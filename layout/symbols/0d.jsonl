@@ -10,7 +10,7 @@
 {"/rva":645312,"/size":0,"/vaddr":6443096256,"@id":"NtImpersonateClientOfPort"}
 {"/rva":536592,"/size":180,"/vaddr":6442987536,"@id":"RtlCreateTimerQueue"}
 {"/rva":279948,"/size":124,"/vaddr":6442730892,"@id":"RtlStringCchPrintfW"}
-{"/procedure_size":10,"/rva":1062313,"/size":10,"/vaddr":6443513257,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList$filt$0"}
+{"/procedure_size":10,"/rva":1062329,"/size":10,"/vaddr":6443513273,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList$filt$0"}
 {"/rva":571664,"/size":108,"/vaddr":6443022608,"@id":"RtlpDiskSpeedInitialize"}
 {"/procedure_size":72,"/rva":676774,"/size":72,"/vaddr":6443127718,"@id":"RtlpHpReAllocWithExceptionProtection$filt$0"}
 {"/rva":388480,"/size":64,"/vaddr":6442839424,"@id":"RtlpLocateModuleSectionInLockedSectionList"}

@@ -11,12 +11,12 @@
 {"/rva":649840,"/size":0,"/vaddr":6443100784,"@id":"NtCreateIoCompletion"}
 {"/rva":647136,"/size":0,"/vaddr":6443098080,"@id":"NtOpenDirectoryObject"}
 {"/rva":644000,"/size":16,"/vaddr":6443094944,"@id":"NtdllDispatchHook_W"}
-{"/rva":1045120,"/size":32,"/vaddr":6443496064,"@id":"RtlIsNonEmptyDirectoryReparsePointAllowed"}
+{"/rva":1045136,"/size":32,"/vaddr":6443496080,"@id":"RtlIsNonEmptyDirectoryReparsePointAllowed"}
 {"/rva":885408,"/size":256,"/vaddr":6443336352,"@id":"RtlQueryProcessModuleInformation"}
 {"/rva":50652,"/size":276,"/vaddr":6442501596,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/rva":249976,"/size":104,"/vaddr":6442700920,"@id":"RtlpIsALicensedLIPLanguage"}
-{"/rva":1090276,"/size":152,"/vaddr":6443541220,"@id":"RtlpLogHeapReuseThresholdActivate"}
-{"/rva":1058032,"/size":64,"/vaddr":6443508976,"@id":"RtlpRtlpCtWaitForWnfQuiescentWorker"}
+{"/rva":1090292,"/size":152,"/vaddr":6443541236,"@id":"RtlpLogHeapReuseThresholdActivate"}
+{"/rva":1058048,"/size":64,"/vaddr":6443508992,"@id":"RtlpRtlpCtWaitForWnfQuiescentWorker"}
 {"/rva":665808,"/size":96,"/vaddr":6443116752,"@id":"RtlpUnwindHandler"}
 {"/rva":86528,"/size":240,"/vaddr":6442537472,"@id":"RtlpWakeSRWLock"}
 {"/rva":399108,"/size":92,"/vaddr":6442850052,"@id":"SbCleanupTrace"}

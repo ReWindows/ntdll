@@ -9,8 +9,8 @@
 {"/rva":209640,"/size":512,"/vaddr":6442660584,"@id":"LdrpResolveForwarder"}
 {"/rva":486432,"/size":96,"/vaddr":6442937376,"@id":"RtlGetSaclSecurityDescriptor"}
 {"/rva":436720,"/size":80,"/vaddr":6442887664,"@id":"RtlQueryPackageIdentity"}
-{"/rva":1013520,"/size":48,"/vaddr":6443464464,"@id":"RtlSubtreeSuccessor"}
-{"/rva":946448,"/size":608,"/vaddr":6443397392,"@id":"RtlpCompareKnownObjectAces"}
+{"/rva":1013536,"/size":48,"/vaddr":6443464480,"@id":"RtlSubtreeSuccessor"}
+{"/rva":946464,"/size":608,"/vaddr":6443397408,"@id":"RtlpCompareKnownObjectAces"}
 {"/procedure_size":35,"/rva":681280,"/size":35,"/vaddr":6443132224,"@id":"RtlpEnumProcessHeaps$fin$0"}
 {"/rva":38168,"/size":92,"/vaddr":6442489112,"@id":"RtlpFcEnsureSubscriptionManagerStarted"}
 {"/rva":210244,"/size":116,"/vaddr":6442661188,"@id":"RtlpGetImageBaseViaQueryVirtualMemory"}

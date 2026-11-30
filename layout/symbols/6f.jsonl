@@ -7,12 +7,12 @@
 {"/rva":1185664,"/size":0,"/vaddr":6443636608,"@id":"??_C@_1FI@DIKMNOCP@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD@"}
 {"/rva":86768,"/size":60,"/vaddr":6442537712,"@id":"RtlInitString"}
 {"/rva":1497912,"/size":0,"/vaddr":6443948856,"@id":"RtlpCsVerifyDoNotBreak"}
-{"/rva":1037004,"/size":224,"/vaddr":6443487948,"@id":"RtlpGetUserLocaleName"}
+{"/rva":1037020,"/size":224,"/vaddr":6443487964,"@id":"RtlpGetUserLocaleName"}
 {"/rva":1480680,"/size":0,"/vaddr":6443931624,"@id":"RtlpIsFlushRequired"}
-{"/rva":1051592,"/size":420,"/vaddr":6443502536,"@id":"RtlpLogExceptionDispatch"}
-{"/rva":954256,"/size":306,"/vaddr":6443405200,"@id":"RtlpNotOwnerCriticalSection"}
+{"/rva":1051608,"/size":420,"/vaddr":6443502552,"@id":"RtlpLogExceptionDispatch"}
+{"/rva":954272,"/size":306,"/vaddr":6443405216,"@id":"RtlpNotOwnerCriticalSection"}
 {"/rva":562972,"/size":772,"/vaddr":6443013916,"@id":"RtlpQueryPseudoEnvironmentVariable"}
-{"/rva":1096124,"/size":732,"/vaddr":6443547068,"@id":"RtlpSubSegmentDebugInitialize"}
+{"/rva":1096140,"/size":732,"/vaddr":6443547084,"@id":"RtlpSubSegmentDebugInitialize"}
 {"/rva":73784,"/size":80,"/vaddr":6442524728,"@id":"TppWaitpValidateWait"}
 {"/rva":910652,"/size":176,"/vaddr":6443361596,"@id":"WerpEscalationIsWMRSendStringSet"}
 {"/rva":1206696,"/size":0,"/vaddr":6443657640,"@id":"__imp_NtClose"}
