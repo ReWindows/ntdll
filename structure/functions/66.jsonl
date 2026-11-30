@@ -1,4 +1,3 @@
-{"@id":"LdrpAcquireModuleDatatableLock","symbol_ids":["LdrpAcquireModuleDatatableLock"]}
 {"@id":"NtEnumerateKey","symbol_ids":["NtEnumerateKey","ZwEnumerateKey"]}
 {"@id":"NtExtendSection","symbol_ids":["NtExtendSection","ZwExtendSection"]}
 {"@id":"NtRenameTransactionManager","symbol_ids":["NtRenameTransactionManager","ZwRenameTransactionManager"]}
@@ -7,5 +6,6 @@
 {"@id":"RtlLogStackTrace","symbol_ids":["RtlLogStackTrace"]}
 {"@id":"RtlUnsubscribeWnfStateChangeNotification","symbol_ids":["RtlUnsubscribeWnfStateChangeNotification"]}
 {"@id":"RtlpGetStackTraceAddressEx","symbol_ids":["RtlpGetStackTraceAddressEx"]}
+{"@id":"RtlpHpLfhSubsegmentComputeCommitUnit","symbol_ids":["RtlpHpLfhSubsegmentComputeCommitUnit"]}
 {"@id":"WinSqmStartSession","symbol_ids":["WinSqmStartSession","WinSqmStartSessionForPartner"]}
 {"@id":"wcslen","symbol_ids":["wcslen"]}

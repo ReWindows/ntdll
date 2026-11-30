@@ -1,12 +1,12 @@
 {"@id":"LdrShutdownThread","symbol_ids":["LdrShutdownThread"]}
 {"@id":"LdrpApplyFileNameRedirection","symbol_ids":["LdrpApplyFileNameRedirection"]}
+{"@id":"NtConvertBetweenAuxiliaryCounterAndPerformanceCounter","symbol_ids":["NtConvertBetweenAuxiliaryCounterAndPerformanceCounter","ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter"]}
 {"@id":"RtlAddAccessAllowedAce","symbol_ids":["RtlAddAccessAllowedAce"]}
 {"@id":"RtlCreateMemoryZone","symbol_ids":["RtlCreateMemoryZone"]}
 {"@id":"RtlDeleteTimerQueueEx$fin$0","symbol_ids":["RtlDeleteTimerQueueEx$fin$0"]}
 {"@id":"RtlFindAceByType","symbol_ids":["RtlFindAceByType"]}
 {"@id":"RtlGuardRestoreContext","symbol_ids":["RtlGuardRestoreContext","RtlRestoreContext"]}
 {"@id":"RtlUnicodeStringToLcid","symbol_ids":["RtlUnicodeStringToLcid"]}
-{"@id":"RtlpImageDirectoryEntryToData64","symbol_ids":["RtlpImageDirectoryEntryToData64"]}
 {"@id":"RtlpLookupFunctionEntryForStackWalks","symbol_ids":["RtlpLookupFunctionEntryForStackWalks"]}
 {"@id":"RtlpPlaceActivationContextOnLiveList$fin$0","symbol_ids":["RtlpPlaceActivationContextOnLiveList$fin$0"]}
 {"@id":"SwitchedRtlGetVersion_WinBLUE","symbol_ids":["SwitchedRtlGetVersion_WinBLUE"]}

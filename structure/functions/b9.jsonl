@@ -5,6 +5,7 @@
 {"@id":"LdrpFindLoadedDllInternal","symbol_ids":["LdrpFindLoadedDllInternal"]}
 {"@id":"LdrpReadMemory","symbol_ids":["LdrpReadMemory"]}
 {"@id":"NtOpenFile","symbol_ids":["NtOpenFile","ZwOpenFile"]}
+{"@id":"NtQueryAuxiliaryCounterFrequency","symbol_ids":["NtQueryAuxiliaryCounterFrequency","ZwQueryAuxiliaryCounterFrequency"]}
 {"@id":"NtRollbackComplete","symbol_ids":["NtRollbackComplete","ZwRollbackComplete"]}
 {"@id":"PssNtFreeRemoteSnapshot","symbol_ids":["PssNtFreeRemoteSnapshot"]}
 {"@id":"RtlHashUnicodeString","symbol_ids":["RtlHashUnicodeString"]}

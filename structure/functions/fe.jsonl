@@ -3,12 +3,13 @@
 {"@id":"LdrpCompleteProcessCloning","symbol_ids":["LdrpCompleteProcessCloning"]}
 {"@id":"LdrpGetModuleName","symbol_ids":["LdrpGetModuleName"]}
 {"@id":"LdrpResFileSize","symbol_ids":["LdrpResFileSize"]}
+{"@id":"RtlAddAccessFilterAce","symbol_ids":["RtlAddAccessFilterAce"]}
+{"@id":"RtlGetNonVolatileToken","symbol_ids":["RtlGetNonVolatileToken"]}
 {"@id":"RtlInitStringEx","symbol_ids":["RtlInitStringEx"]}
 {"@id":"RtlInitializeContext","symbol_ids":["RtlInitializeContext"]}
 {"@id":"RtlIpv6AddressToStringA","symbol_ids":["RtlIpv6AddressToStringA"]}
 {"@id":"RtlpInitializeLowFragHeapManager","symbol_ids":["RtlpInitializeLowFragHeapManager"]}
 {"@id":"RtlpQueryProcessEnumHeapsRoutine","symbol_ids":["RtlpQueryProcessEnumHeapsRoutine"]}
-{"@id":"RtlpSparseBitmapCtxFindNextBitInternal","symbol_ids":["RtlpSparseBitmapCtxFindNextBitInternal"]}
 {"@id":"RtlpSysVolCheckOwnerAndSecurity","symbol_ids":["RtlpSysVolCheckOwnerAndSecurity"]}
 {"@id":"_ungetc_nolock","symbol_ids":["_ungetc_nolock"]}
 {"@id":"iswalnum","symbol_ids":["iswalnum"]}

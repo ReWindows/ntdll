@@ -1,6 +1,7 @@
 {"@id":"EtwpFlushActiveBuffers","symbol_ids":["EtwpFlushActiveBuffers"]}
 {"@id":"LdrAccessResource","symbol_ids":["LdrAccessResource"]}
 {"@id":"LdrpAllocateTlsEntry$filt$0","symbol_ids":["LdrpAllocateTlsEntry$filt$0"]}
+{"@id":"NtAcquireProcessActivityReference","symbol_ids":["NtAcquireProcessActivityReference","ZwAcquireProcessActivityReference"]}
 {"@id":"NtDeleteAtom","symbol_ids":["NtDeleteAtom","ZwDeleteAtom"]}
 {"@id":"OpenOrCreateKeyWithFlags","symbol_ids":["OpenOrCreateKeyWithFlags"]}
 {"@id":"RtlAddAccessDeniedAceEx","symbol_ids":["RtlAddAccessDeniedAceEx"]}

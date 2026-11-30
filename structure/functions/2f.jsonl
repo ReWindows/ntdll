@@ -1,4 +1,5 @@
 {"@id":"AlpcGetCompletionListMessageAttributes","symbol_ids":["AlpcGetCompletionListMessageAttributes"]}
+{"@id":"EtwpAcquireGuidEntryExclusive","symbol_ids":["EtwpAcquireGuidEntryExclusive"]}
 {"@id":"LdrpVerifyAlternateResourceModule","symbol_ids":["LdrpVerifyAlternateResourceModule"]}
 {"@id":"MD4Transform","symbol_ids":["MD4Transform"]}
 {"@id":"Normalization__GetFirstDecomposedCharPlane0","symbol_ids":["Normalization__GetFirstDecomposedCharPlane0"]}
@@ -8,6 +9,7 @@
 {"@id":"RtlEnumProcessHeaps","symbol_ids":["RtlEnumProcessHeaps"]}
 {"@id":"RtlIntegerToUnicodeString","symbol_ids":["RtlIntegerToUnicodeString"]}
 {"@id":"RtlIsGenericTableEmptyAvl","symbol_ids":["RtlIsGenericTableEmptyAvl"]}
+{"@id":"RtlIsPlaceholderFileInfo","symbol_ids":["RtlIsPlaceholderFileInfo"]}
 {"@id":"RtlProtectHeap","symbol_ids":["RtlProtectHeap"]}
 {"@id":"RtlSetDynamicTimeZoneInformation","symbol_ids":["RtlSetDynamicTimeZoneInformation"]}
 {"@id":"RtlUTF8ToUnicodeN","symbol_ids":["RtlUTF8ToUnicodeN"]}
@@ -16,3 +18,5 @@
 {"@id":"RtlpMuiRegAddAlternateCodePage","symbol_ids":["RtlpMuiRegAddAlternateCodePage"]}
 {"@id":"RtlpSetRequestedFrontEndHeap$fin$0","symbol_ids":["RtlpSetRequestedFrontEndHeap$fin$0"]}
 {"@id":"ShipAssert$filt$0","symbol_ids":["ShipAssert$filt$0"]}
+{"@id":"StringCbLengthW","symbol_ids":["StringCbLengthW"]}
+{"@id":"TraceLoggingRegisterEx","symbol_ids":["TraceLoggingRegisterEx"]}

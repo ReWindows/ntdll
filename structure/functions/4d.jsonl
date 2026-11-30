@@ -2,6 +2,7 @@
 {"@id":"DbgUiConvertStateChangeStructureEx","symbol_ids":["DbgUiConvertStateChangeStructureEx"]}
 {"@id":"LdrpInitializeTls","symbol_ids":["LdrpInitializeTls"]}
 {"@id":"LdrpLogDbgPrint","symbol_ids":["LdrpLogDbgPrint"]}
+{"@id":"NtQueryInformationByName","symbol_ids":["NtQueryInformationByName","ZwQueryInformationByName"]}
 {"@id":"RtlCompareUnicodeStrings","symbol_ids":["RtlCompareUnicodeStrings"]}
 {"@id":"RtlDebugSetUserValueHeap$filt$0","symbol_ids":["RtlDebugSetUserValueHeap$filt$0"]}
 {"@id":"RtlGetAce","symbol_ids":["RtlGetAce"]}

@@ -1,4 +1,3 @@
-{"@id":"AppModelPolicy_GetPolicy","symbol_ids":["AppModelPolicy_GetPolicy"]}
 {"@id":"EtwpStopUmLogger","symbol_ids":["EtwpStopUmLogger"]}
 {"@id":"LdrpLoadShimEngine","symbol_ids":["LdrpLoadShimEngine"]}
 {"@id":"NtQueryIntervalProfile","symbol_ids":["NtQueryIntervalProfile","ZwQueryIntervalProfile"]}
@@ -8,6 +7,7 @@
 {"@id":"RtlQueryProcessLockInformation$fin$0","symbol_ids":["RtlQueryProcessLockInformation$fin$0"]}
 {"@id":"RtlUnicodeToUTF8N","symbol_ids":["RtlUnicodeToUTF8N"]}
 {"@id":"RtlUpcaseUnicodeToMultiByteN","symbol_ids":["RtlUpcaseUnicodeToMultiByteN"]}
+{"@id":"RtlWriteNonVolatileMemory","symbol_ids":["RtlWriteNonVolatileMemory"]}
 {"@id":"RtlpLocateActivationContextSection","symbol_ids":["RtlpLocateActivationContextSection"]}
 {"@id":"RtlpMuiRegConfigNodePopulate","symbol_ids":["RtlpMuiRegConfigNodePopulate"]}
 {"@id":"RtlpPopulateLanguageConfigList","symbol_ids":["RtlpPopulateLanguageConfigList"]}

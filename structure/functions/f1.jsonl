@@ -1,4 +1,3 @@
-{"@id":"EtwpGetNextAvaliableLoggerId","symbol_ids":["EtwpGetNextAvaliableLoggerId"]}
 {"@id":"LdrForkMrdata","symbol_ids":["LdrForkMrdata"]}
 {"@id":"LdrpFindLoadedDllByHandle","symbol_ids":["LdrpFindLoadedDllByHandle"]}
 {"@id":"LdrpGetFullPath","symbol_ids":["LdrpGetFullPath"]}
@@ -14,6 +13,7 @@
 {"@id":"RtlpDebugPageHeapCreate","symbol_ids":["RtlpDebugPageHeapCreate"]}
 {"@id":"RtlpHpGetUserInfo","symbol_ids":["RtlpHpGetUserInfo"]}
 {"@id":"RtlpHpSegPageRangeCountCommittedPages","symbol_ids":["RtlpHpSegPageRangeCountCommittedPages"]}
+{"@id":"RtlpHpStackTraceEventWriter","symbol_ids":["RtlpHpStackTraceEventWriter"]}
 {"@id":"RtlpNameprepAsciiWorker","symbol_ids":["RtlpNameprepAsciiWorker"]}
 {"@id":"TppStartThreadData","symbol_ids":["TppStartThreadData"]}
 {"@id":"_decomp","symbol_ids":["_decomp"]}

@@ -2,6 +2,7 @@
 {"@id":"LdrpAllocateModuleEntry","symbol_ids":["LdrpAllocateModuleEntry"]}
 {"@id":"LdrpHandleUnprotectedDelayLoad","symbol_ids":["LdrpHandleUnprotectedDelayLoad"]}
 {"@id":"LdrpIsVerifierActivationFilterMatched","symbol_ids":["LdrpIsVerifierActivationFilterMatched"]}
+{"@id":"NtCompareSigningLevels","symbol_ids":["NtCompareSigningLevels","ZwCompareSigningLevels"]}
 {"@id":"NtEnumerateValueKey","symbol_ids":["NtEnumerateValueKey","ZwEnumerateValueKey"]}
 {"@id":"NtPulseEvent","symbol_ids":["NtPulseEvent","ZwPulseEvent"]}
 {"@id":"NtTraceControl","symbol_ids":["NtTraceControl","ZwTraceControl"]}
@@ -16,5 +17,4 @@
 {"@id":"RtlUnwindEx","symbol_ids":["RtlUnwindEx"]}
 {"@id":"RtlpExtendFrontEndUsageArray","symbol_ids":["RtlpExtendFrontEndUsageArray"]}
 {"@id":"RtlpHpAllocateHeap","symbol_ids":["RtlpHpAllocateHeap"]}
-{"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun","symbol_ids":["RtlpSparseBitmapCtxAppendNextRangeToRun"]}
 {"@id":"TpCallbackReleaseSemaphoreOnCompletion","symbol_ids":["TpCallbackReleaseSemaphoreOnCompletion"]}

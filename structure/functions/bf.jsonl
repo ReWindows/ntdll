@@ -1,5 +1,3 @@
-{"@id":"LdrpDecrementNodeLoadCountLockHeld","symbol_ids":["LdrpDecrementNodeLoadCountLockHeld"]}
-{"@id":"LdrpMapImage","symbol_ids":["LdrpMapImage"]}
 {"@id":"LdrpResolveDelayLoadDescriptor","symbol_ids":["LdrpResolveDelayLoadDescriptor"]}
 {"@id":"LdrpSendPostSnapNotifications","symbol_ids":["LdrpSendPostSnapNotifications"]}
 {"@id":"NtCreateTimer2","symbol_ids":["NtCreateTimer2","ZwCreateTimer2"]}
@@ -9,6 +7,7 @@
 {"@id":"RtlActivateActivationContext","symbol_ids":["RtlActivateActivationContext"]}
 {"@id":"RtlExtendMemoryBlockLookaside","symbol_ids":["RtlExtendMemoryBlockLookaside"]}
 {"@id":"RtlSubAuthoritySid","symbol_ids":["RtlSubAuthoritySid"]}
+{"@id":"RtlpGetTargetRvaFlag","symbol_ids":["RtlpGetTargetRvaFlag"]}
 {"@id":"RtlpInvalidatePathCache","symbol_ids":["RtlpInvalidatePathCache"]}
 {"@id":"RtlpSparseBitmapCtxLockExclusive","symbol_ids":["RtlpSparseBitmapCtxLockExclusive"]}
 {"@id":"TpAllocAlpcCompletion","symbol_ids":["TpAllocAlpcCompletion"]}

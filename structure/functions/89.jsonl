@@ -9,7 +9,6 @@
 {"@id":"RtlCloneMemoryStream","symbol_ids":["RtlCloneMemoryStream","RtlCommitMemoryStream","RtlCopyMemoryStreamTo","RtlCopyOutOfProcessMemoryStreamTo","RtlLockMemoryStreamRegion","RtlQueryInterfaceMemoryStream","RtlReadMemoryStream","RtlReadOutOfProcessMemoryStream","RtlRevertMemoryStream","RtlSeekMemoryStream","RtlSetMemoryStreamSize","RtlStatMemoryStream","RtlUnlockMemoryStreamRegion","RtlWriteMemoryStream"]}
 {"@id":"RtlpApplyLengthFunction","symbol_ids":["RtlpApplyLengthFunction"]}
 {"@id":"RtlpCopyExtendedContext","symbol_ids":["RtlpCopyExtendedContext"]}
-{"@id":"RtlpGetHeapWalkEntryOverheadBytes","symbol_ids":["RtlpGetHeapWalkEntryOverheadBytes"]}
 {"@id":"RtlpHpMetadataAlloc","symbol_ids":["RtlpHpMetadataAlloc"]}
 {"@id":"RtlpQueryReadVirtualMemory","symbol_ids":["RtlpQueryReadVirtualMemory"]}
 {"@id":"RtlpWnfETWEventCallback","symbol_ids":["RtlpWnfETWEventCallback"]}

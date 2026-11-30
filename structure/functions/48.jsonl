@@ -2,6 +2,7 @@
 {"@id":"EtwpProcessNotification","symbol_ids":["EtwpProcessNotification"]}
 {"@id":"LdrpTouchThreadStack","symbol_ids":["LdrpTouchThreadStack"]}
 {"@id":"NtWriteFile","symbol_ids":["NtWriteFile","ZwWriteFile"]}
+{"@id":"RtlGetNtSystemRoot","symbol_ids":["RtlGetNtSystemRoot"]}
 {"@id":"RtlIpv4StringToAddressExW","symbol_ids":["RtlIpv4StringToAddressExW"]}
 {"@id":"RtlLookupFunctionEntry","symbol_ids":["RtlLookupFunctionEntry"]}
 {"@id":"RtlpInitializeLfhBitmapData","symbol_ids":["RtlpInitializeLfhBitmapData"]}

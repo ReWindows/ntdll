@@ -4,6 +4,7 @@
 {"@id":"NtUnsubscribeWnfStateChange","symbol_ids":["NtUnsubscribeWnfStateChange","ZwUnsubscribeWnfStateChange"]}
 {"@id":"RtlCreateTagHeap","symbol_ids":["RtlCreateTagHeap"]}
 {"@id":"RtlFindMessageInTable","symbol_ids":["RtlFindMessageInTable"]}
+{"@id":"RtlFlushNonVolatileMemory","symbol_ids":["RtlFlushNonVolatileMemory"]}
 {"@id":"RtlRegisterThreadWithCsrss","symbol_ids":["RtlRegisterThreadWithCsrss"]}
 {"@id":"RtlTraceDatabaseLock","symbol_ids":["RtlTraceDatabaseLock"]}
 {"@id":"RtlUpcaseUnicodeString","symbol_ids":["RtlUpcaseUnicodeString"]}
@@ -13,4 +14,5 @@
 {"@id":"TppETWPoolCreate","symbol_ids":["TppETWPoolCreate"]}
 {"@id":"WinSqmGetInstrumentationProperty","symbol_ids":["WinSqmGetInstrumentationProperty"]}
 {"@id":"_RtlpMuiRegLoadInstalled","symbol_ids":["_RtlpMuiRegLoadInstalled"]}
+{"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}
 {"@id":"vswprintf_s","symbol_ids":["vswprintf_s"]}
