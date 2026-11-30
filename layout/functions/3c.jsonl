@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":771568,"/size":48,"@id":"LdrFastFailInLoaderCallout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446272,"/size":160,"@id":"LdrGetDllHandleByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245644,"/size":68,"@id":"LdrpUpdateStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605840,"/size":16,"@id":"NtAllocateReserveObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1013072,"/size":704,"@id":"ResCRuntimeGetSegmentDataEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606208,"/size":16,"@id":"NtAllocateReserveObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1013584,"/size":704,"@id":"ResCRuntimeGetSegmentDataEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918768,"/size":172,"@id":"RtlIsValidLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44768,"/size":48,"@id":"RtlUnsubscribeWnfNotificationWithCompletionCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826420,"/size":33,"@id":"RtlpEnsureLiveDeadListsInitialized$fin$0"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":453408,"/size":160,"@id":"RtlpMuiRegGetInstalledLangInfoIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321928,"/size":344,"@id":"RtlpOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271828,"/size":264,"@id":"RtlpVerCompare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545184,"/size":16,"@id":"_strnicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542480,"/size":96,"@id":"_ui64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545552,"/size":16,"@id":"_strnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542848,"/size":96,"@id":"_ui64toa"}

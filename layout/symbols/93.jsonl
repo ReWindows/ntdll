@@ -1,6 +1,6 @@
-{"/rva":1113176,"/size":0,"/vaddr":6443564120,"@id":"??_C@_0DA@MHMBOCBK@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5invali@"}
-{"/rva":1166880,"/size":0,"/vaddr":6443617824,"@id":"??_C@_0EJ@PPLJAKMP@Heap?5Segment?5at?5?$CFp?5contains?5inva@"}
-{"/rva":1097472,"/size":0,"/vaddr":6443548416,"@id":"??_C@_1BG@MHCCONHN@?$AA?2?$AAK?$AAn?$AAo?$AAw?$AAn?$AAD?$AAl?$AAl?$AAs?$AA?$AA@"}
+{"/rva":1113368,"/size":0,"/vaddr":6443564312,"@id":"??_C@_0DA@MHMBOCBK@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5invali@"}
+{"/rva":1167072,"/size":0,"/vaddr":6443618016,"@id":"??_C@_0EJ@PPLJAKMP@Heap?5Segment?5at?5?$CFp?5contains?5inva@"}
+{"/rva":1097664,"/size":0,"/vaddr":6443548608,"@id":"??_C@_1BG@MHCCONHN@?$AA?2?$AAK?$AAn?$AAo?$AAw?$AAn?$AAD?$AAl?$AAl?$AAs?$AA?$AA@"}
 {"/rva":1327928,"/size":0,"/vaddr":6443778872,"@id":"EtwpGlobalSequence"}
 {"/rva":930640,"/size":192,"/vaddr":6443381584,"@id":"NormBuffer__ReplaceLastStartBasePair"}
 {"/rva":364416,"/size":1192,"/vaddr":6442815360,"@id":"PssNtCaptureSnapshot"}
@@ -12,8 +12,8 @@
 {"/rva":889160,"/size":80,"/vaddr":6443340104,"@id":"RtlpGetExtraStuffPointerUnsafe"}
 {"/rva":981716,"/size":144,"/vaddr":6443432660,"@id":"RtlpLogHeapSubSegmentAlloc"}
 {"/rva":1326480,"/size":0,"/vaddr":6443777424,"@id":"TppCleanupGroupMemberpNoPoolList"}
-{"/rva":604560,"/size":16,"/vaddr":6443055504,"@id":"ZwReleaseMutant"}
-{"/rva":611040,"/size":16,"/vaddr":6443061984,"@id":"ZwWaitForKeyedEvent"}
+{"/rva":604928,"/size":16,"/vaddr":6443055872,"@id":"ZwReleaseMutant"}
+{"/rva":611408,"/size":16,"/vaddr":6443062352,"@id":"ZwWaitForKeyedEvent"}
 {"/rva":1061456,"/size":0,"/vaddr":6443512400,"@id":"__xmm@80000000000000008000000000000000"}
-{"/procedure_size":101,"/rva":572388,"/size":101,"/vaddr":6443023332,"@id":"_call_matherr"}
-{"/rva":566184,"/size":16,"/vaddr":6443017128,"@id":"_guard_check_icall"}
+{"/procedure_size":101,"/rva":572772,"/size":101,"/vaddr":6443023716,"@id":"_call_matherr"}
+{"/rva":566552,"/size":16,"/vaddr":6443017496,"@id":"_guard_check_icall"}

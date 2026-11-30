@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280096,"/size":624,"@id":"LdrShutdownProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136548,"/size":128,"@id":"LdrpAppendUnicodeStringToFilenameBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278516,"/size":52,"@id":"LdrpCondenseGraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631695,"/size":29,"@id":"LdrpQuerySxSMUIFile$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632079,"/size":29,"@id":"LdrpQuerySxSMUIFile$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929844,"/size":168,"@id":"NormBuffer__IsBlocked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605904,"/size":16,"@id":"NtAlpcCancelMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606720,"/size":16,"@id":"NtCreateMutant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607744,"/size":16,"@id":"NtGetMUIRegistryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605328,"/size":16,"@id":"NtProtectVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605504,"/size":16,"@id":"NtWaitForMultipleObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606272,"/size":16,"@id":"NtAlpcCancelMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607088,"/size":16,"@id":"NtCreateMutant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608112,"/size":16,"@id":"NtGetMUIRegistryInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605696,"/size":16,"@id":"NtProtectVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605872,"/size":16,"@id":"NtWaitForMultipleObjects"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396864,"/size":88,"@id":"PromoteNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422096,"/size":16,"@id":"RtlAddVectoredExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127344,"/size":352,"@id":"RtlCultureNameToLCID"}
@@ -23,4 +23,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505776,"/size":48,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497232,"/size":336,"@id":"TpCallbackIndependent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6588,"/size":96,"@id":"TppETWTimerSetNtTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619328,"/size":3024,"@id":"pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619696,"/size":3024,"@id":"pow"}

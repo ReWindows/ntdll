@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492136,"/size":104,"@id":"EtwpIsPrivateLoggerOn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606752,"/size":16,"@id":"NtCreatePagingFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607552,"/size":16,"@id":"NtFlushProcessWriteBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605360,"/size":16,"@id":"NtResumeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610000,"/size":16,"@id":"NtSetDriverEntryOrder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607120,"/size":16,"@id":"NtCreatePagingFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607920,"/size":16,"@id":"NtFlushProcessWriteBuffers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605728,"/size":16,"@id":"NtResumeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610368,"/size":16,"@id":"NtSetDriverEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866800,"/size":336,"@id":"RtlBarrierForDelete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972842,"/size":39,"@id":"RtlDebugSizeHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":915680,"/size":336,"@id":"RtlEthernetStringToAddressA"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437696,"/size":272,"@id":"RtlSidHashLookup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303344,"/size":160,"@id":"RtlpMuiRegGetLanguageSpec"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348684,"/size":32,"@id":"RtlpSparseBitmapCtxUnlockShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560768,"/size":564,"@id":"strtoxlX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561328,"/size":564,"@id":"strtoxlX"}

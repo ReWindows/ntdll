@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":832420,"/size":104,"@id":"LdrpCMFRemoveFromStandbyQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100108,"/size":224,"@id":"LdrpFindLoadedDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102348,"/size":1820,"@id":"LdrpResSearchResourceMappedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630352,"/size":27,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606352,"/size":16,"@id":"NtCancelWaitCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609344,"/size":16,"@id":"NtQueueApcThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603536,"/size":16,"@id":"NtdllListBoxWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630736,"/size":27,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606720,"/size":16,"@id":"NtCancelWaitCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609712,"/size":16,"@id":"NtQueueApcThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603904,"/size":16,"@id":"NtdllListBoxWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854736,"/size":256,"@id":"RtlFindAceBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520576,"/size":16,"@id":"RtlOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488656,"/size":164,"@id":"RtlReleasePrivilege"}
@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129328,"/size":188,"@id":"RtlpGetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467420,"/size":36,"@id":"RtlpHpLfhSubsegmentSetOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469472,"/size":112,"@id":"TpReleaseIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632002,"/size":31,"@id":"TppCritSetThread$fin$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632386,"/size":31,"@id":"TppCritSetThread$fin$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1004944,"/size":112,"@id":"TppIopCancelPendingCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586336,"/size":144,"@id":"strcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586720,"/size":144,"@id":"strcpy_s"}

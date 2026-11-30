@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":809560,"/size":812,"@id":"AVrfpLoadAndInitializeProvider"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134452,"/size":172,"@id":"LdrpFastpthReloadedDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610272,"/size":16,"@id":"NtSetIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610304,"/size":16,"@id":"NtSetLdtEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631437,"/size":29,"@id":"RtlCheckHeldCriticalSections$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610640,"/size":16,"@id":"NtSetIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610672,"/size":16,"@id":"NtSetLdtEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631821,"/size":29,"@id":"RtlCheckHeldCriticalSections$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790736,"/size":864,"@id":"RtlComputePrivatizedDllName_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486992,"/size":208,"@id":"RtlCreateBoundaryDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479136,"/size":40,"@id":"RtlGetNtVersionNumbers"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347140,"/size":528,"@id":"RtlpGetMUIRedirectedFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822696,"/size":136,"@id":"RtlpWnfETWEventSubscribe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520384,"/size":100,"@id":"TppQueueRemoveHead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587504,"/size":176,"@id":"wcscat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587888,"/size":176,"@id":"wcscat_s"}

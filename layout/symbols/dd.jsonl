@@ -1,10 +1,11 @@
-{"/rva":1101152,"/size":0,"/vaddr":6443552096,"@id":"??_C@_0DP@NKFMMBCI@Unable?5to?5load?5DLL?3?5?$CC?$CFwZ?$CC?0?5Paren@"}
-{"/rva":1118716,"/size":0,"/vaddr":6443569660,"@id":"??_C@_15EODNFOFM@?$AA?$AA?$AA?$AA?$AA?$AA@"}
-{"/rva":1170472,"/size":0,"/vaddr":6443621416,"@id":"??_C@_1O@FMNJGJLP@?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":1101344,"/size":0,"/vaddr":6443552288,"@id":"??_C@_0DP@NKFMMBCI@Unable?5to?5load?5DLL?3?5?$CC?$CFwZ?$CC?0?5Paren@"}
+{"/rva":1118908,"/size":0,"/vaddr":6443569852,"@id":"??_C@_15EODNFOFM@?$AA?$AA?$AA?$AA?$AA?$AA@"}
+{"/rva":1170664,"/size":0,"/vaddr":6443621608,"@id":"??_C@_1O@FMNJGJLP@?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":1337744,"/size":0,"/vaddr":6443788688,"@id":"CsrPortMemoryRemoteDelta"}
+{"/rva":1009620,"/size":140,"/vaddr":6443460564,"@id":"EvaluateCurrentStateFromRegistry"}
 {"/rva":267068,"/size":48,"/vaddr":6442718012,"@id":"LdrpGenRandom"}
-{"/procedure_size":29,"/rva":626832,"/size":29,"/vaddr":6443077776,"@id":"LdrpLoadDependentModule$fin$0"}
-{"/rva":603296,"/size":16,"/vaddr":6443054240,"@id":"NtdllMessageWindowProc_A"}
+{"/procedure_size":29,"/rva":627216,"/size":29,"/vaddr":6443078160,"@id":"LdrpLoadDependentModule$fin$0"}
+{"/rva":603664,"/size":16,"/vaddr":6443054608,"@id":"NtdllMessageWindowProc_A"}
 {"/rva":909088,"/size":154,"/vaddr":6443360032,"@id":"RtlEnterUmsSchedulingMode"}
 {"/rva":343136,"/size":912,"/vaddr":6442794080,"@id":"RtlpAssemblyStorageMapResolutionDefaultCallback"}
 {"/rva":464372,"/size":44,"/vaddr":6442915316,"@id":"RtlpComputeBackupIndex"}
@@ -13,6 +14,6 @@
 {"/rva":454096,"/size":608,"/vaddr":6442905040,"@id":"RtlpQueryInformationActivationContextDetailedInformation"}
 {"/rva":294584,"/size":2152,"/vaddr":6442745528,"@id":"RtlpSetSecurityObject"}
 {"/rva":451084,"/size":68,"/vaddr":6442902028,"@id":"RtlpWaitOnAddressWakeEntireList"}
-{"/rva":1083424,"/size":0,"/vaddr":6443534368,"@id":"SecondsToStartOf1980"}
-{"/rva":607536,"/size":16,"/vaddr":6443058480,"@id":"ZwFlushKey"}
-{"/rva":608528,"/size":16,"/vaddr":6443059472,"@id":"ZwOpenSymbolicLinkObject"}
+{"/rva":1083616,"/size":0,"/vaddr":6443534560,"@id":"SecondsToStartOf1980"}
+{"/rva":607904,"/size":16,"/vaddr":6443058848,"@id":"ZwFlushKey"}
+{"/rva":608896,"/size":16,"/vaddr":6443059840,"@id":"ZwOpenSymbolicLinkObject"}

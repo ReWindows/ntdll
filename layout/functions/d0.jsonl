@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1018148,"/size":132,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018508,"/size":132,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108556,"/size":148,"@id":"LdrIsResItemExist"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490736,"/size":48,"@id":"LdrProcessInitializationComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134892,"/size":416,"@id":"LdrpPreprocessDllName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929212,"/size":132,"@id":"NormBuffer__AppendAndSortDecomposed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604960,"/size":16,"@id":"NtFsControlFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610368,"/size":16,"@id":"NtSetSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605328,"/size":16,"@id":"NtFsControlFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610736,"/size":16,"@id":"NtSetSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354352,"/size":360,"@id":"RtlCreateActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491792,"/size":16,"@id":"RtlGetLongestNtPathLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442992,"/size":528,"@id":"RtlGetSystemPreferredUILanguages"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":770964,"/size":184,"@id":"RtlStringExHandleOtherFlagsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227632,"/size":44,"@id":"RtlpHpSegLfhAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514592,"/size":96,"@id":"TppJobpValidateJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542240,"/size":48,"@id":"atoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542608,"/size":48,"@id":"atoi"}

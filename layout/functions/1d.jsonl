@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92960,"/size":720,"@id":"LdrpHandleProtectedDelayload"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775132,"/size":264,"@id":"LdrpLogEtwEventEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357240,"/size":1428,"@id":"LdrpSetAlternateResourceModuleHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632599,"/size":29,"@id":"LdrpTouchThreadStack$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604192,"/size":16,"@id":"NtRemoveIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632983,"/size":29,"@id":"LdrpTouchThreadStack$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604560,"/size":16,"@id":"NtRemoveIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382448,"/size":76,"@id":"RtlComputeCrc32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":969839,"/size":39,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392368,"/size":1424,"@id":"RtlDosSearchPath_Ustr"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":16,"@id":"RtlpHpSegLfhVsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":949728,"/size":1388,"@id":"RtlpMuiRegLoadLicInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513936,"/size":72,"@id":"TpDereferenceGlobalPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541040,"/size":448,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541408,"/size":448,"@id":"__C_specific_handler"}

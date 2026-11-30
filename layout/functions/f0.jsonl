@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488820,"/size":216,"@id":"LdrpRedirectDelayloadFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607632,"/size":16,"@id":"NtFreezeTransactions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608640,"/size":16,"@id":"NtPrePrepareEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610992,"/size":16,"@id":"NtVdmControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608000,"/size":16,"@id":"NtFreezeTransactions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609008,"/size":16,"@id":"NtPrePrepareEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611360,"/size":16,"@id":"NtVdmControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766960,"/size":368,"@id":"RtlAppxIsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373552,"/size":320,"@id":"RtlDecompressBufferLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115328,"/size":48,"@id":"RtlDosPathNameToNtPathName_U_WithStatus"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50672,"/size":12,"@id":"RtlWnfDllUnloadCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901308,"/size":536,"@id":"RtlpCopyLegacyContextArm64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852104,"/size":380,"@id":"RtlpFilterSacl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627440,"/size":32,"@id":"RtlpReAllocateHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627824,"/size":32,"@id":"RtlpReAllocateHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239760,"/size":960,"@id":"TppCallbackEpilog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478496,"/size":64,"@id":"TppSimplepFree"}

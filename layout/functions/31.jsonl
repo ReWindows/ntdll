@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265088,"/size":48,"@id":"LdrpHashUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607776,"/size":16,"@id":"NtGetNextThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609280,"/size":16,"@id":"NtQuerySystemInformationEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608144,"/size":16,"@id":"NtGetNextThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609648,"/size":16,"@id":"NtQuerySystemInformationEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":829744,"/size":696,"@id":"RtlComputeImportTableHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502352,"/size":368,"@id":"RtlDeleteTimerQueueEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496864,"/size":16,"@id":"RtlEqualWnfChangeStamps"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437388,"/size":84,"@id":"RtlpInitializeSegmentInfoForBucket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118352,"/size":328,"@id":"RtlpMUIRegPatchLicenseInfortmation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456800,"/size":172,"@id":"RtlpSetRequestedFrontEndHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632837,"/size":76,"@id":"RtlpTpIoAlloc$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541488,"/size":32,"@id":"__isascii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633221,"/size":76,"@id":"RtlpTpIoAlloc$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541856,"/size":32,"@id":"__isascii"}

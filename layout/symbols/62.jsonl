@@ -1,9 +1,9 @@
-{"/rva":1113712,"/size":0,"/vaddr":6443564656,"@id":"??_C@_0EO@HNPDHLBL@SXS?3?5Assembly?5storage?5root?5locat@"}
+{"/rva":1113904,"/size":0,"/vaddr":6443564848,"@id":"??_C@_0EO@HNPDHLBL@SXS?3?5Assembly?5storage?5root?5locat@"}
 {"/rva":1331200,"/size":0,"/vaddr":6443782144,"@id":"AlternateResourceModules"}
 {"/rva":774964,"/size":168,"/vaddr":6443225908,"@id":"LdrpLogEtwEvent"}
 {"/rva":273588,"/size":300,"/vaddr":6442724532,"@id":"LdrpMapDllFullPath"}
-{"/rva":606304,"/size":0,"/vaddr":6443057248,"@id":"NtCancelIoFileEx"}
-{"/procedure_size":395,"/rva":1017564,"/size":395,"/vaddr":6443468508,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
+{"/rva":606672,"/size":0,"/vaddr":6443057616,"@id":"NtCancelIoFileEx"}
+{"/procedure_size":395,"/rva":1017924,"/size":395,"/vaddr":6443468868,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/rva":60724,"/size":260,"/vaddr":6442511668,"@id":"ResCKeOpenRuntimeView"}
 {"/rva":476720,"/size":928,"/vaddr":6442927664,"@id":"RtlAvlRemoveNode"}
 {"/rva":771168,"/size":24,"/vaddr":6443222112,"@id":"RtlGetFrame"}
@@ -16,7 +16,7 @@
 {"/rva":1328512,"/size":0,"/vaddr":6443779456,"@id":"RtlpHpLargeAllocationBitmap"}
 {"/rva":463432,"/size":192,"/vaddr":6442914376,"@id":"RtlpOpenImageFileOptionsKey"}
 {"/rva":907988,"/size":204,"/vaddr":6443358932,"@id":"RtlpUpdateHeapWatermarks"}
-{"/procedure_size":88,"/rva":633378,"/size":88,"/vaddr":6443084322,"@id":"TppAllocAlpcCompletion$fin$1"}
-{"/rva":607568,"/size":16,"/vaddr":6443058512,"@id":"ZwFlushVirtualMemory"}
-{"/rva":610576,"/size":16,"/vaddr":6443061520,"@id":"ZwShutdownSystem"}
+{"/procedure_size":88,"/rva":633762,"/size":88,"/vaddr":6443084706,"@id":"TppAllocAlpcCompletion$fin$1"}
+{"/rva":607936,"/size":16,"/vaddr":6443058880,"@id":"ZwFlushVirtualMemory"}
+{"/rva":610944,"/size":16,"/vaddr":6443061888,"@id":"ZwShutdownSystem"}
 {"/rva":1066776,"/size":0,"/vaddr":6443517720,"@id":"__real@3f89999999bac6d4"}

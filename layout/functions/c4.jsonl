@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1014648,"/size":480,"@id":"??$RecurseValidate@PEAU_RESCDIRECTORY@@@@YAHPEAU_RESCDIRECTORY@@HPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031140,"/size":80,"@id":"??$ReleaseStack@I@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015008,"/size":480,"@id":"??$RecurseValidate@PEAU_RESCDIRECTORY@@@@YAHPEAU_RESCDIRECTORY@@HPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031644,"/size":80,"@id":"??$ReleaseStack@I@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438128,"/size":96,"@id":"AlpcGetHeaderSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1001752,"/size":500,"@id":"EtwpUpdateUmLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835056,"/size":12,"@id":"LdrOpenImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833757,"/size":27,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930012,"/size":48,"@id":"NormBuffer__LastStartBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609696,"/size":16,"@id":"NtResumeProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610560,"/size":16,"@id":"NtSetWnfProcessNotificationEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610064,"/size":16,"@id":"NtResumeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610928,"/size":16,"@id":"NtSetWnfProcessNotificationEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301868,"/size":100,"@id":"OpenGlobalizationUserSettingsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230400,"/size":32,"@id":"RtlAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972992,"/size":30,"@id":"RtlDebugWalkHeap$filt$0"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50512,"/size":160,"@id":"RtlpDecrementWnfSerializationGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320920,"/size":360,"@id":"RtlpGetDefaultTrustSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":148,"@id":"RtlpHpVsSubsegmentCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541776,"/size":48,"@id":"iscntrl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570984,"/size":73,"@id":"write_char#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542144,"/size":48,"@id":"iscntrl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571368,"/size":73,"@id":"write_char#1"}

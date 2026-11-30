@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":378132,"/size":732,"@id":"LZNT1CompressChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631263,"/size":27,"@id":"LdrAddLoadAsDataTable$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607888,"/size":16,"@id":"NtInitializeRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608336,"/size":16,"@id":"NtOpenKeyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608464,"/size":16,"@id":"NtOpenProcessToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631647,"/size":27,"@id":"LdrAddLoadAsDataTable$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608256,"/size":16,"@id":"NtInitializeRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608704,"/size":16,"@id":"NtOpenKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608832,"/size":16,"@id":"NtOpenProcessToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805584,"/size":16,"@id":"RtlRemoveVectoredContinueHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29544,"/size":348,"@id":"RtlpCreateUCREntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24316,"/size":232,"@id":"RtlpProtectHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57128,"/size":176,"@id":"RtlpQueryRegistryDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560208,"/size":32,"@id":"strnlen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542704,"/size":82,"@id":"xtoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560768,"/size":32,"@id":"strnlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543072,"/size":82,"@id":"xtoa"}

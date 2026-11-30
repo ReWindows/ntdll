@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":770640,"/size":112,"@id":"DbgUiIssueRemoteBreakin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611248,"/size":48,"@id":"DebugPrompt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611616,"/size":48,"@id":"DebugPrompt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1004100,"/size":92,"@id":"EtwpShutdownCompression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1004752,"/size":192,"@id":"EtwpWriteRemainingCompressedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629905,"/size":29,"@id":"LdrShutdownProcess$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630289,"/size":29,"@id":"LdrShutdownProcess$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931508,"/size":120,"@id":"Normalization__CanCombineWithStartFirstPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844944,"/size":32,"@id":"PfxInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845744,"/size":192,"@id":"RtlCopySidAndAttributesArray"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":459988,"/size":224,"@id":"RtlpHpSegPageRangeCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15172,"/size":88,"@id":"RtlpHpSegSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":944260,"/size":216,"@id":"RtlpMuiRegAddLanguageByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021172,"/size":304,"@id":"_ResCLoadFixedSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577136,"/size":260,"@id":"_pow_special"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585952,"/size":48,"@id":"sprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021532,"/size":304,"@id":"_ResCLoadFixedSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577520,"/size":260,"@id":"_pow_special"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586336,"/size":48,"@id":"sprintf_s"}

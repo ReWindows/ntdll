@@ -1,12 +1,12 @@
-{"/rva":1080280,"/size":0,"/vaddr":6443531224,"@id":"??_C@_17CNBAFMOM@?$AAA?$AAU?$AAX?$AA?$AA@"}
+{"/rva":1080472,"/size":0,"/vaddr":6443531416,"@id":"??_C@_17CNBAFMOM@?$AAA?$AAU?$AAX?$AA?$AA@"}
 {"/rva":1053208,"/size":0,"/vaddr":6443504152,"@id":"??_C@_19KBOEDNGH@?$AA?$HO?$AAM?$AAH?$AAz?$AA?$AA@"}
-{"/rva":1076048,"/size":0,"/vaddr":6443526992,"@id":"??_C@_1CE@IHKHGEAG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAt?$AAh?$AAr?$AAe?$AAs?$AAh?$AAo?$AAl?$AAd?$AA?$AA@"}
+{"/rva":1076240,"/size":0,"/vaddr":6443527184,"@id":"??_C@_1CE@IHKHGEAG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAt?$AAh?$AAr?$AAe?$AAs?$AAh?$AAo?$AAl?$AAd?$AA?$AA@"}
 {"/rva":1056880,"/size":0,"/vaddr":6443507824,"@id":"??_C@_1DI@CNCPGFIN@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":58224,"/size":216,"/vaddr":6442509168,"@id":"EtwNotificationUnregister"}
-{"/rva":606736,"/size":0,"/vaddr":6443057680,"@id":"NtCreateNamedPipeFile"}
-{"/rva":610448,"/size":0,"/vaddr":6443061392,"@id":"NtSetSystemTime"}
-{"/rva":603792,"/size":16,"/vaddr":6443054736,"@id":"NtdllDispatchDefWindowProc_W"}
-{"/rva":1027308,"/size":1092,"/vaddr":6443478252,"@id":"ResCGetIndexedName"}
+{"/rva":607104,"/size":0,"/vaddr":6443058048,"@id":"NtCreateNamedPipeFile"}
+{"/rva":610816,"/size":0,"/vaddr":6443061760,"@id":"NtSetSystemTime"}
+{"/rva":604160,"/size":16,"/vaddr":6443055104,"@id":"NtdllDispatchDefWindowProc_W"}
+{"/rva":1027668,"/size":1092,"/vaddr":6443478612,"@id":"ResCGetIndexedName"}
 {"/rva":900080,"/size":32,"/vaddr":6443351024,"@id":"RtlCopyExtendedContext"}
 {"/rva":481936,"/size":64,"/vaddr":6442932880,"@id":"RtlGetSearchPath"}
 {"/rva":816464,"/size":272,"/vaddr":6443267408,"@id":"RtlReportException"}
@@ -16,6 +16,6 @@
 {"/rva":218760,"/size":344,"/vaddr":6442669704,"@id":"RtlpQueryEnvironmentCache"}
 {"/rva":995300,"/size":176,"/vaddr":6443446244,"@id":"RtlpSaveUmsDebugRegisterState"}
 {"/rva":1006680,"/size":98,"/vaddr":6443457624,"@id":"TppRaiseInvalidParameter"}
-{"/rva":610464,"/size":16,"/vaddr":6443061408,"@id":"ZwSetThreadExecutionState"}
-{"/rva":602960,"/size":48,"/vaddr":6443053904,"@id":"_frnd"}
+{"/rva":610832,"/size":16,"/vaddr":6443061776,"@id":"ZwSetThreadExecutionState"}
+{"/rva":603328,"/size":48,"/vaddr":6443054272,"@id":"_frnd"}
 {"/rva":1405424,"/size":0,"/vaddr":6443856368,"@id":"g_pfnSE_DllUnloaded"}

@@ -1,7 +1,7 @@
-{"/rva":1076212,"/size":0,"/vaddr":6443527156,"@id":"??_C@_06LJMOENAO@RETURN?$AA@"}
+{"/rva":1076404,"/size":0,"/vaddr":6443527348,"@id":"??_C@_06LJMOENAO@RETURN?$AA@"}
 {"/rva":1070112,"/size":0,"/vaddr":6443521056,"@id":"??_C@_0BB@MGOBPNHN@RTL?3?5Re?9Waiting?6?$AA@"}
-{"/rva":1080160,"/size":0,"/vaddr":6443531104,"@id":"??_C@_17ELFAOGGE@?$AA?2?$AA?2?$AA?$DP?$AA?$AA@"}
-{"/rva":1080264,"/size":0,"/vaddr":6443531208,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM?$AA?$AA@"}
+{"/rva":1080352,"/size":0,"/vaddr":6443531296,"@id":"??_C@_17ELFAOGGE@?$AA?2?$AA?2?$AA?$DP?$AA?$AA@"}
+{"/rva":1080456,"/size":0,"/vaddr":6443531400,"@id":"??_C@_17KKLPNNMB@?$AAC?$AAO?$AAM?$AA?$AA@"}
 {"/rva":1054080,"/size":0,"/vaddr":6443505024,"@id":"??_C@_19PBHPHAE@?$AA?$CF?$AA?$CF?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":69868,"/size":240,"/vaddr":6442520812,"@id":"EtwpReserveTraceBuffer"}
 {"/rva":125088,"/size":168,"/vaddr":6442576032,"@id":"GetNameFromLangListNode"}
@@ -9,8 +9,8 @@
 {"/rva":262552,"/size":284,"/vaddr":6442713496,"@id":"LdrpAllocatePlaceHolder"}
 {"/rva":100332,"/size":356,"/vaddr":6442551276,"@id":"LdrpFindLoadedDllInternal"}
 {"/procedure_size":139,"/rva":430964,"/size":139,"/vaddr":6442881908,"@id":"LdrpReadMemory"}
-{"/rva":604864,"/size":0,"/vaddr":6443055808,"@id":"NtOpenFile"}
-{"/rva":609728,"/size":0,"/vaddr":6443060672,"@id":"NtRollbackComplete"}
+{"/rva":605232,"/size":0,"/vaddr":6443056176,"@id":"NtOpenFile"}
+{"/rva":610096,"/size":0,"/vaddr":6443061040,"@id":"NtRollbackComplete"}
 {"/rva":1009056,"/size":520,"/vaddr":6443460000,"@id":"PssNtFreeRemoteSnapshot"}
 {"/rva":159536,"/size":256,"/vaddr":6442610480,"@id":"RtlHashUnicodeString"}
 {"/rva":489264,"/size":48,"/vaddr":6442940208,"@id":"RtlMultiByteToUnicodeSize"}
@@ -26,5 +26,5 @@
 {"/rva":986096,"/size":1500,"/vaddr":6443437040,"@id":"RtlpWalkLFHBlock"}
 {"/rva":1058280,"/size":0,"/vaddr":6443509224,"@id":"RtlpWin32NtUncRoot"}
 {"/rva":502924,"/size":100,"/vaddr":6442953868,"@id":"TppAlpcpValidateAlpc"}
-{"/rva":1026120,"/size":172,"/vaddr":6443477064,"@id":"_ResOpenFileMapping"}
+{"/rva":1026480,"/size":172,"/vaddr":6443477424,"@id":"_ResOpenFileMapping"}
 {"/procedure_size":247,"/rva":154104,"/size":247,"/vaddr":6442605048,"@id":"sxsisol_CanonicalizeFullPathFileName"}

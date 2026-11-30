@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31760,"/size":384,"@id":"CsrClientCallServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438928,"/size":556,"@id":"LdrAddLoadAsDataTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283348,"/size":352,"@id":"LdrpLoadContextReplaceModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604720,"/size":16,"@id":"NtUnmapViewOfSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603552,"/size":16,"@id":"NtdllMDIClientWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605088,"/size":16,"@id":"NtUnmapViewOfSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603920,"/size":16,"@id":"NtdllMDIClientWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366004,"/size":384,"@id":"PsspCaptureProcessInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322316,"/size":1408,"@id":"PsspCaptureVaSpaceInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403208,"/size":88,"@id":"RealSuccessor"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":348964,"/size":32,"@id":"RtlpSparseBitmapCtxUnlockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503920,"/size":500,"@id":"TpAllocIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244208,"/size":928,"@id":"TppAlpcpExecuteCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026592,"/size":80,"@id":"_ResWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026952,"/size":80,"@id":"_ResWaitForSingleObject"}

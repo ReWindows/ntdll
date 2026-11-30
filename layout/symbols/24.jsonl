@@ -1,5 +1,5 @@
 {"/rva":1069544,"/size":0,"/vaddr":6443520488,"@id":"??_C@_0BL@BEKOOPEF@minkernel?2ntdll?2ldrdload?4c?$AA@"}
-{"/rva":1117376,"/size":0,"/vaddr":6443568320,"@id":"??_C@_1CI@GPCKFCKC@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAM?$AAa?$AAp?$AAF?$AAi?$AAl?$AAe?$AA?5?$AAE?$AAx?$AAi?$AAt?$AA?$AA@"}
+{"/rva":1117568,"/size":0,"/vaddr":6443568512,"@id":"??_C@_1CI@GPCKFCKC@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAM?$AAa?$AAp?$AAF?$AAi?$AAl?$AAe?$AA?5?$AAE?$AAx?$AAi?$AAt?$AA?$AA@"}
 {"/rva":437968,"/size":96,"/vaddr":6442888912,"@id":"AlpcInitializeMessageAttribute"}
 {"/rva":1323096,"/size":0,"/vaddr":6443774040,"@id":"LdrpUserDllDirectories"}
 {"/rva":1331228,"/size":0,"/vaddr":6443782172,"@id":"LoadAsDataTableCount"}
@@ -7,10 +7,10 @@
 {"/rva":306832,"/size":112,"/vaddr":6442757776,"@id":"RtlNewSecurityObjectEx"}
 {"/rva":449616,"/size":208,"/vaddr":6442900560,"@id":"RtlQueryWnfStateData"}
 {"/rva":54648,"/size":440,"/vaddr":6442505592,"@id":"RtlpFindRegTziForCurrentYear"}
-{"/rva":615232,"/size":32,"/vaddr":6443066176,"@id":"RtlpLoadPrimaryDbgRegWrap"}
-{"/rva":1017528,"/size":36,"/vaddr":6443468472,"@id":"RtlpSparseBitmapCtxCountRangeBits"}
+{"/rva":615600,"/size":32,"/vaddr":6443066544,"@id":"RtlpLoadPrimaryDbgRegWrap"}
+{"/rva":1017888,"/size":36,"/vaddr":6443468832,"@id":"RtlpSparseBitmapCtxCountRangeBits"}
 {"/rva":500832,"/size":288,"/vaddr":6442951776,"@id":"TpSetDefaultPoolStackInformation"}
-{"/rva":606080,"/size":16,"/vaddr":6443057024,"@id":"ZwAlpcDeleteSecurityContext"}
-{"/rva":608896,"/size":16,"/vaddr":6443059840,"@id":"ZwQueryInformationAtom"}
-{"/rva":580986,"/size":26,"/vaddr":6443031930,"@id":"_fclrf"}
+{"/rva":606448,"/size":16,"/vaddr":6443057392,"@id":"ZwAlpcDeleteSecurityContext"}
+{"/rva":609264,"/size":16,"/vaddr":6443060208,"@id":"ZwQueryInformationAtom"}
+{"/rva":581370,"/size":26,"/vaddr":6443032314,"@id":"_fclrf"}
 {"/rva":1053624,"/size":0,"/vaddr":6443504568,"@id":"szBias"}

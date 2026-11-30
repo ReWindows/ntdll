@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":472536,"/size":216,"@id":"LdrRelocateImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790312,"/size":328,"@id":"LdrpGenericExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777872,"/size":532,"@id":"LdrpGetProcApphelpCheckModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539344,"/size":16,"@id":"LdrpICallHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603904,"/size":16,"@id":"NtdllComboListBoxProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539712,"/size":16,"@id":"LdrpICallHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604272,"/size":16,"@id":"NtdllComboListBoxProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526608,"/size":400,"@id":"RtlConnectToSm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":867520,"/size":160,"@id":"RtlInt64ToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294512,"/size":72,"@id":"RtlNewSecurityObject"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":318164,"/size":1100,"@id":"RtlpCopyAces"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288328,"/size":160,"@id":"RtlpCopyProcString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403840,"/size":2032,"@id":"TransformMD5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575436,"/size":48,"@id":"_raise_exc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575820,"/size":48,"@id":"_raise_exc"}

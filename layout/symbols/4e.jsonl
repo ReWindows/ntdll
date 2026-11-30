@@ -1,8 +1,8 @@
 {"/rva":1059592,"/size":0,"/vaddr":6443510536,"@id":"??_C@_0BB@PFKJEAC@SE_ShimDllLoaded?$AA@"}
 {"/rva":1059568,"/size":0,"/vaddr":6443510512,"@id":"??_C@_0BF@OFJMAJLA@SE_InstallBeforeInit?$AA@"}
-{"/rva":1161888,"/size":0,"/vaddr":6443612832,"@id":"??_C@_0EC@DNEJJGPP@Trace?5database?3?5failing?5attempt?5@"}
-{"/rva":1080184,"/size":0,"/vaddr":6443531128,"@id":"??_C@_1BA@BFGBFLGI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?$AA@"}
-{"/rva":1079168,"/size":0,"/vaddr":6443530112,"@id":"??_C@_1GI@HGIHOLK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1162080,"/size":0,"/vaddr":6443613024,"@id":"??_C@_0EC@DNEJJGPP@Trace?5database?3?5failing?5attempt?5@"}
+{"/rva":1080376,"/size":0,"/vaddr":6443531320,"@id":"??_C@_1BA@BFGBFLGI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?$AA@"}
+{"/rva":1079360,"/size":0,"/vaddr":6443530304,"@id":"??_C@_1GI@HGIHOLK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":770512,"/size":96,"/vaddr":6443221456,"@id":"DbgUiDebugActiveProcess"}
 {"/rva":485448,"/size":364,"/vaddr":6442936392,"@id":"EtwpAllocateFreeBuffers"}
 {"/rva":401604,"/size":160,"/vaddr":6442852548,"@id":"LdrpFreeLoadContext"}
@@ -11,7 +11,7 @@
 {"/rva":836924,"/size":728,"/vaddr":6443287868,"@id":"LdrpResMapFile"}
 {"/rva":837840,"/size":1592,"/vaddr":6443288784,"@id":"LdrpResSearchResourceHandle"}
 {"/rva":1331176,"/size":0,"/vaddr":6443782120,"@id":"LoadAsDataTable"}
-{"/rva":607392,"/size":0,"/vaddr":6443058336,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
+{"/rva":607760,"/size":0,"/vaddr":6443058704,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
 {"/rva":129632,"/size":176,"/vaddr":6442580576,"@id":"RtlAppendUnicodeToString"}
 {"/rva":397184,"/size":132,"/vaddr":6442848128,"@id":"RtlLookupElementGenericTableAvl"}
 {"/rva":43120,"/size":76,"/vaddr":6442494064,"@id":"RtlSubscribeWnfStateChangeNotification"}
@@ -22,6 +22,6 @@
 {"/rva":965252,"/size":220,"/vaddr":6443416196,"@id":"RtlpHpVirtReAllocateHeap"}
 {"/rva":192912,"/size":3888,"/vaddr":6442643856,"@id":"RtlpLowFragHeapAllocFromContext"}
 {"/rva":62112,"/size":268,"/vaddr":6442513056,"@id":"_ResGetSystemWindowsDirectory"}
-{"/rva":622720,"/size":832,"/vaddr":6443073664,"@id":"memmove"}
+{"/rva":623104,"/size":832,"/vaddr":6443074048,"@id":"memmove"}
 {"/procedure_size":124,"/rva":159396,"/size":124,"/vaddr":6442610340,"@id":"sxsisol_FreeUnicodeStringBufferAroundUnicodeStrings_Failure"}
-{"/procedure_size":88,"/rva":542608,"/size":88,"/vaddr":6442993552,"@id":"x64toa"}
+{"/procedure_size":88,"/rva":542976,"/size":88,"/vaddr":6442993920,"@id":"x64toa"}

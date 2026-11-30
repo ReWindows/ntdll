@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89876,"/size":268,"@id":"LdrpFindLoadedDllByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261168,"/size":260,"@id":"LdrpGetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473560,"/size":136,"@id":"LdrpLogDeprecatedDllEtwEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609216,"/size":16,"@id":"NtQuerySemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609584,"/size":16,"@id":"NtQuerySemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":973280,"/size":39,"@id":"RtlDebugZeroHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428576,"/size":32,"@id":"RtlGetCriticalSectionRecursionCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128032,"/size":308,"@id":"RtlLcidToLocaleName"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":223064,"/size":40,"@id":"RtlpHpSegPageRangeCountCommittedPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385424,"/size":652,"@id":"RtlpNameprepAsciiWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246240,"/size":148,"@id":"TppStartThreadData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576392,"/size":316,"@id":"_decomp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543264,"/size":192,"@id":"_lfind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576776,"/size":316,"@id":"_decomp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543632,"/size":192,"@id":"_lfind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11180,"/size":100,"@id":"adapt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591384,"/size":81,"@id":"write_multi_char#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591768,"/size":81,"@id":"write_multi_char#2"}

@@ -1,14 +1,14 @@
-{"/rva":1169560,"/size":0,"/vaddr":6443620504,"@id":"??_C@_0DD@EJFKALFE@?$CK?$CK?$CK?5?9?9?9?9?9?9?9?9?$DO?5Follow?9up?3?5avgarci@"}
-{"/rva":1018432,"/size":536,"/vaddr":6443469376,"@id":"BaseGetNamedObjectDirectory"}
+{"/rva":1169752,"/size":0,"/vaddr":6443620696,"@id":"??_C@_0DD@EJFKALFE@?$CK?$CK?$CK?5?9?9?9?9?9?9?9?9?$DO?5Follow?9up?3?5avgarci@"}
+{"/rva":1018792,"/size":536,"/vaddr":6443469736,"@id":"BaseGetNamedObjectDirectory"}
 {"/rva":440128,"/size":844,"/vaddr":6442891072,"@id":"LdrRemoveLoadAsDataTable"}
 {"/rva":775632,"/size":344,"/vaddr":6443226576,"@id":"LdrpLogFatalUserCallbackException"}
 {"/rva":276264,"/size":324,"/vaddr":6442727208,"@id":"LdrpProcessDetachNode"}
 {"/rva":267116,"/size":96,"/vaddr":6442718060,"@id":"LdrpSignalModuleMapped"}
-{"/rva":1083448,"/size":0,"/vaddr":6443534392,"@id":"LeapYearDaysPrecedingMonth"}
+{"/rva":1083640,"/size":0,"/vaddr":6443534584,"@id":"LeapYearDaysPrecedingMonth"}
 {"/rva":930520,"/size":120,"/vaddr":6443381464,"@id":"NormBuffer__ReplaceLastStartBase"}
 {"/rva":931736,"/size":212,"/vaddr":6443382680,"@id":"Normalization__GetLastChar"}
-{"/rva":605968,"/size":0,"/vaddr":6443056912,"@id":"NtAlpcCreatePortSection"}
-{"/rva":603984,"/size":16,"/vaddr":6443054928,"@id":"NtdllStaticWndProcWorker"}
+{"/rva":606336,"/size":0,"/vaddr":6443057280,"@id":"NtAlpcCreatePortSection"}
+{"/rva":604352,"/size":16,"/vaddr":6443055296,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":494832,"/size":112,"/vaddr":6442945776,"@id":"RtlDestroyMemoryZone"}
 {"/rva":885488,"/size":112,"/vaddr":6443336432,"@id":"RtlMultipleFreeHeap"}
 {"/rva":816736,"/size":1375,"/vaddr":6443267680,"@id":"RtlReportExceptionEx"}
@@ -17,5 +17,5 @@
 {"/rva":423732,"/size":228,"/vaddr":6442874676,"@id":"RtlpCopyXStateChunk"}
 {"/rva":418792,"/size":108,"/vaddr":6442869736,"@id":"RtlpHpVsFreeChunkRemove"}
 {"/rva":176384,"/size":112,"/vaddr":6442627328,"@id":"RtlpTryAcquireSubSegmentLock"}
-{"/rva":604768,"/size":16,"/vaddr":6443055712,"@id":"ZwSetEventBoostPriority"}
-{"/rva":1021476,"/size":168,"/vaddr":6443472420,"@id":"_ResCOpenMapping"}
+{"/rva":605136,"/size":16,"/vaddr":6443056080,"@id":"ZwSetEventBoostPriority"}
+{"/rva":1021836,"/size":168,"/vaddr":6443472780,"@id":"_ResCOpenMapping"}

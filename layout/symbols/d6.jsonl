@@ -3,7 +3,7 @@
 {"/rva":773168,"/size":224,"/vaddr":6443224112,"@id":"LdrQueryOptionalDelayLoadedAPI"}
 {"/rva":109216,"/size":1360,"/vaddr":6442560160,"@id":"LdrResSearchResource"}
 {"/rva":1330000,"/size":0,"/vaddr":6443780944,"@id":"NlsOemCodePage"}
-{"/procedure_size":34,"/rva":634282,"/size":34,"/vaddr":6443085226,"@id":"RtlDeleteTimer$fin$0"}
+{"/procedure_size":34,"/rva":634666,"/size":34,"/vaddr":6443085610,"@id":"RtlDeleteTimer$fin$0"}
 {"/rva":910112,"/size":128,"/vaddr":6443361056,"@id":"RtlUmsThreadYield"}
 {"/rva":215644,"/size":88,"/vaddr":6442666588,"@id":"RtlpGetSubSegmentBlockCount"}
 {"/rva":354712,"/size":132,"/vaddr":6442805656,"@id":"RtlpInitializeAssemblyStorageMap"}
@@ -12,4 +12,4 @@
 {"/rva":497108,"/size":124,"/vaddr":6442948052,"@id":"TppFastAlpcAdjustConcurrencyCount"}
 {"/rva":1006844,"/size":20,"/vaddr":6443457788,"@id":"TppTerminateProcess"}
 {"/rva":482800,"/size":0,"/vaddr":6442933744,"@id":"WinSqmEventWrite"}
-{"/rva":545420,"/size":148,"/vaddr":6442996364,"@id":"_vscwprintf_helper"}
+{"/rva":545980,"/size":148,"/vaddr":6442996924,"@id":"_vscwprintf_helper"}

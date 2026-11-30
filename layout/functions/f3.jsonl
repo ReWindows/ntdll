@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":96,"@id":"CsrCaptureMessageBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611952,"/size":80,"@id":"KiUserCallbackDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612320,"/size":80,"@id":"KiUserCallbackDispatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101056,"/size":336,"@id":"LdrpAccessResourceData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610192,"/size":16,"@id":"NtSetInformationTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610560,"/size":16,"@id":"NtSetInformationTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366560,"/size":368,"@id":"PssNtFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1036624,"/size":149,"@id":"RtlFreeMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860016,"/size":80,"@id":"RtlResetMemoryZone"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":361744,"/size":16,"@id":"RtlpHpLargeSparseBmpAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348224,"/size":140,"@id":"RtlpSparseBitmapCtxCheckRangeArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816080,"/size":96,"@id":"RtlpWow64SuspendWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632200,"/size":65,"@id":"TpAllocCleanupGroup$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632584,"/size":65,"@id":"TpAllocCleanupGroup$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126668,"/size":54,"@id":"_MuiRegAllocArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303780,"/size":348,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}

@@ -1,7 +1,7 @@
-{"/rva":1165832,"/size":0,"/vaddr":6443616776,"@id":"??_C@_0BA@HKDEHBAO@RtlAllocateHeap?$AA@"}
-{"/rva":1094912,"/size":0,"/vaddr":6443545856,"@id":"??_C@_0BJ@IBPGLFND@minkernel?2ntdll?2ldrapi?4c?$AA@"}
-{"/rva":1167040,"/size":0,"/vaddr":6443617984,"@id":"??_C@_0DH@HHAFOCAN@dedicated?5?$CI?$CF04Ix?$CJ?5free?5list?5elem@"}
-{"/rva":1096392,"/size":0,"/vaddr":6443547336,"@id":"??_C@_0DH@JLKAGLIO@Loading?5the?5shim?5DLL?5?$CC?$CFwZ?$CC?5faile@"}
+{"/rva":1166024,"/size":0,"/vaddr":6443616968,"@id":"??_C@_0BA@HKDEHBAO@RtlAllocateHeap?$AA@"}
+{"/rva":1095104,"/size":0,"/vaddr":6443546048,"@id":"??_C@_0BJ@IBPGLFND@minkernel?2ntdll?2ldrapi?4c?$AA@"}
+{"/rva":1167232,"/size":0,"/vaddr":6443618176,"@id":"??_C@_0DH@HHAFOCAN@dedicated?5?$CI?$CF04Ix?$CJ?5free?5list?5elem@"}
+{"/rva":1096584,"/size":0,"/vaddr":6443547528,"@id":"??_C@_0DH@JLKAGLIO@Loading?5the?5shim?5DLL?5?$CC?$CFwZ?$CC?5faile@"}
 {"/rva":1337776,"/size":0,"/vaddr":6443788720,"@id":"CsrHeap"}
 {"/rva":1050864,"/size":0,"/vaddr":6443501808,"@id":"LdrpCorExeMainName"}
 {"/rva":834000,"/size":420,"/vaddr":6443284944,"@id":"LdrpMUIEtwOutput"}
@@ -16,6 +16,6 @@
 {"/rva":795380,"/size":76,"/vaddr":6443246324,"@id":"RtlpUnWaitCriticalSectionEx"}
 {"/procedure_size":30,"/rva":986059,"/size":30,"/vaddr":6443437003,"@id":"RtlpValidateLFHBlock$filt$0"}
 {"/rva":332352,"/size":260,"/vaddr":6442783296,"@id":"SHA256Update"}
-{"/rva":604096,"/size":16,"/vaddr":6443055040,"@id":"ZwMapUserPhysicalPagesScatter"}
+{"/rva":604464,"/size":16,"/vaddr":6443055408,"@id":"ZwMapUserPhysicalPagesScatter"}
 {"/rva":1066848,"/size":0,"/vaddr":6443517792,"@id":"__real@3f9ab0f4f80a0acf"}
-{"/rva":622720,"/size":0,"/vaddr":6443073664,"@id":"memcpy"}
+{"/rva":623104,"/size":0,"/vaddr":6443074048,"@id":"memcpy"}
