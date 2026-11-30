@@ -13,10 +13,10 @@
 {"/rva":90824,"/size":336,"/vaddr":6442541768,"@id":"LdrpLangFallbackListFindNode"}
 {"/rva":159936,"/size":5912,"/vaddr":6442610880,"@id":"LdrpSearchResourceSection_U"}
 {"/rva":649872,"/size":32,"/vaddr":6443100816,"@id":"NtdllRunOnceInitMuiCrits"}
-{"/procedure_size":139,"/rva":1214505,"/size":139,"/vaddr":6443665449,"@id":"PssNtValidateDescriptor$filt$0"}
+{"/procedure_size":139,"/rva":1214521,"/size":139,"/vaddr":6443665465,"@id":"PssNtValidateDescriptor$filt$0"}
 {"/rva":212336,"/size":144,"/vaddr":6442663280,"@id":"RtlBackoff"}
 {"/rva":405840,"/size":96,"/vaddr":6442856784,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/rva":1056480,"/size":16,"/vaddr":6443507424,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/rva":1056496,"/size":16,"/vaddr":6443507440,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/rva":446528,"/size":96,"/vaddr":6442897472,"@id":"RtlLookupEntryHashTable"}
 {"/rva":83632,"/size":88,"/vaddr":6442534576,"@id":"RtlSetGroupSecurityDescriptor"}
 {"/rva":922304,"/size":16,"/vaddr":6443373248,"@id":"RtlSetMemoryStreamSize"}
@@ -26,7 +26,7 @@
 {"/rva":420040,"/size":224,"/vaddr":6442870984,"@id":"RtlpHpVsContextInitialize"}
 {"/rva":1575392,"/size":0,"/vaddr":6444026336,"@id":"RtlpSecMemListHead"}
 {"/rva":134528,"/size":1696,"/vaddr":6442585472,"@id":"RtlpxVirtualUnwind"}
-{"/rva":1210740,"/size":168,"/vaddr":6443661684,"@id":"SbpParseFuncName"}
+{"/rva":1210756,"/size":168,"/vaddr":6443661700,"@id":"SbpParseFuncName"}
 {"/procedure_size":82,"/rva":694340,"/size":82,"/vaddr":6443145284,"@id":"TpAllocWork$fin$0"}
 {"/rva":216004,"/size":44,"/vaddr":6442666948,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":899440,"/size":40,"/vaddr":6443350384,"@id":"VsmEnclaveTelemetryInitOnce"}

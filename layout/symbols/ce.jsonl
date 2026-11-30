@@ -10,9 +10,9 @@
 {"/rva":575872,"/size":80,"/vaddr":6443026816,"@id":"RtlInitStrongEnumerationHashTable"}
 {"/rva":546864,"/size":20,"/vaddr":6442997808,"@id":"RtlIsPartialPlaceholder"}
 {"/rva":364384,"/size":68,"/vaddr":6442815328,"@id":"RtlMultiByteToUnicodeN"}
-{"/rva":1111536,"/size":600,"/vaddr":6443562480,"@id":"RtlRaiseCustomSystemEventTrigger"}
+{"/rva":1111552,"/size":600,"/vaddr":6443562496,"@id":"RtlRaiseCustomSystemEventTrigger"}
 {"/rva":166832,"/size":68,"/vaddr":6442617776,"@id":"RtlSectionTableFromVirtualAddress"}
-{"/rva":1041628,"/size":420,"/vaddr":6443492572,"@id":"RtlSetHeapDebuggingInformation"}
+{"/rva":1041644,"/size":420,"/vaddr":6443492588,"@id":"RtlSetHeapDebuggingInformation"}
 {"/rva":333444,"/size":412,"/vaddr":6442784388,"@id":"RtlpFlsDataCleanup"}
 {"/rva":234960,"/size":5072,"/vaddr":6442685904,"@id":"RtlpFreeHeap"}
 {"/rva":117616,"/size":784,"/vaddr":6442568560,"@id":"RtlpIsDosDeviceName_Ustr"}
@@ -20,6 +20,6 @@
 {"/rva":318060,"/size":68,"/vaddr":6442769004,"@id":"RtlpTpResumeImpersonation"}
 {"/procedure_size":33,"/rva":946032,"/size":33,"/vaddr":6443396976,"@id":"RtlpWow64SuspendLocalProcess"}
 {"/rva":949788,"/size":524,"/vaddr":6443400732,"@id":"SendMessageToWERService"}
-{"/procedure_size":81,"/rva":986988,"/size":81,"/vaddr":6443437932,"@id":"TimeToDaysAndFraction"}
+{"/procedure_size":81,"/rva":987004,"/size":81,"/vaddr":6443437948,"@id":"TimeToDaysAndFraction"}
 {"/rva":513072,"/size":96,"/vaddr":6442964016,"@id":"TppPoolRemoveWorker"}
 {"/rva":669200,"/size":32,"/vaddr":6443120144,"@id":"ZwSetInformationTransaction"}

@@ -8,12 +8,12 @@
 {"/procedure_size":27,"/rva":687857,"/size":27,"/vaddr":6443138801,"@id":"LdrpGetFromMUIMemCache$fin$0"}
 {"/rva":500064,"/size":96,"/vaddr":6442951008,"@id":"RtlGetSaclSecurityDescriptor"}
 {"/rva":451264,"/size":96,"/vaddr":6442902208,"@id":"RtlQueryPackageIdentity"}
-{"/rva":1062048,"/size":48,"/vaddr":6443512992,"@id":"RtlSubtreeSuccessor"}
-{"/rva":992192,"/size":592,"/vaddr":6443443136,"@id":"RtlpCompareKnownObjectAces"}
+{"/rva":1062064,"/size":48,"/vaddr":6443513008,"@id":"RtlSubtreeSuccessor"}
+{"/rva":992208,"/size":592,"/vaddr":6443443152,"@id":"RtlpCompareKnownObjectAces"}
 {"/procedure_size":239,"/rva":695898,"/size":239,"/vaddr":6443146842,"@id":"RtlpEnumProcessHeaps$fin$0"}
 {"/rva":396672,"/size":96,"/vaddr":6442847616,"@id":"RtlpFcEnsureSubscriptionManagerStarted"}
 {"/rva":472044,"/size":116,"/vaddr":6442922988,"@id":"RtlpGetImageBaseViaQueryVirtualMemory"}
-{"/rva":1090512,"/size":228,"/vaddr":6443541456,"@id":"RtlpGetProcessCodepagesForLocale"}
+{"/rva":1090528,"/size":228,"/vaddr":6443541472,"@id":"RtlpGetProcessCodepagesForLocale"}
 {"/rva":1255536,"/size":0,"/vaddr":6443706480,"@id":"RtlpWin32NtRoot"}
 {"/rva":535308,"/size":112,"/vaddr":6442986252,"@id":"TppCallbackSendAndDestroyAlpcMessage"}
 {"/rva":658960,"/size":32,"/vaddr":6443109904,"@id":"ZwAddDriverEntry"}

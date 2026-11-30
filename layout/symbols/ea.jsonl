@@ -5,7 +5,7 @@
 {"/rva":1413016,"/size":0,"/vaddr":6443863960,"@id":"??_C@_0L@PMBPJEGA@AlignRound@"}
 {"/rva":1276640,"/size":0,"/vaddr":6443727584,"@id":"??_C@_1BA@NOKOJJED@?$AAA?$AAp?$AAi?$AAP?$AAo?$AAr?$AAt@"}
 {"/rva":1374600,"/size":0,"/vaddr":6443825544,"@id":"??_C@_1BM@IADMEPHN@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs@"}
-{"/procedure_size":38,"/rva":1200758,"/size":38,"/vaddr":6443651702,"@id":"EtwpTraceUmEvent$fin$1"}
+{"/procedure_size":38,"/rva":1200774,"/size":38,"/vaddr":6443651718,"@id":"EtwpTraceUmEvent$fin$1"}
 {"/rva":900528,"/size":320,"/vaddr":6443351472,"@id":"LdrpCheckAppDirType"}
 {"/rva":538916,"/size":124,"/vaddr":6442989860,"@id":"LdrpInitializePatchData"}
 {"/rva":893636,"/size":152,"/vaddr":6443344580,"@id":"LdrpIsCODServiceEnabled"}
@@ -15,11 +15,11 @@
 {"/rva":656128,"/size":0,"/vaddr":6443107072,"@id":"NtOpenKey"}
 {"/rva":485936,"/size":96,"/vaddr":6442936880,"@id":"RtlLocateExtendedFeature2"}
 {"/rva":452228,"/size":260,"/vaddr":6442903172,"@id":"RtlStringCbPrintfExW"}
-{"/procedure_size":311,"/rva":1097932,"/size":311,"/vaddr":6443548876,"@id":"RtlpHeapTrkTrackRemoveHeap"}
-{"/rva":1192300,"/size":224,"/vaddr":6443643244,"@id":"RtlpHpSegProtect"}
-{"/rva":1192728,"/size":244,"/vaddr":6443643672,"@id":"RtlpHpVsChunkAlignSplit"}
-{"/rva":1187104,"/size":84,"/vaddr":6443638048,"@id":"RtlpLogHeapFailure"}
-{"/rva":1122216,"/size":340,"/vaddr":6443573160,"@id":"RtlpMuiRegGetFallbackLanguageInfoByIndex"}
+{"/procedure_size":311,"/rva":1097948,"/size":311,"/vaddr":6443548892,"@id":"RtlpHeapTrkTrackRemoveHeap"}
+{"/rva":1192316,"/size":224,"/vaddr":6443643260,"@id":"RtlpHpSegProtect"}
+{"/rva":1192744,"/size":244,"/vaddr":6443643688,"@id":"RtlpHpVsChunkAlignSplit"}
+{"/rva":1187120,"/size":84,"/vaddr":6443638064,"@id":"RtlpLogHeapFailure"}
+{"/rva":1122232,"/size":340,"/vaddr":6443573176,"@id":"RtlpMuiRegGetFallbackLanguageInfoByIndex"}
 {"/rva":459904,"/size":320,"/vaddr":6442910848,"@id":"RtlpQueryDefaultUILanguage"}
 {"/rva":432668,"/size":316,"/vaddr":6442883612,"@id":"RtlpWakeConditionVariable"}
 {"/rva":199452,"/size":92,"/vaddr":6442650396,"@id":"TppPHInsert"}

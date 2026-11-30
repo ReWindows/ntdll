@@ -8,7 +8,7 @@
 {"/procedure_size":24,"/rva":688842,"/size":24,"/vaddr":6443139786,"@id":"LdrResolveDelayLoadedAPI$fin$0"}
 {"/procedure_size":27,"/rva":694625,"/size":27,"/vaddr":6443145569,"@id":"LdrUnloadAlternateResourceModuleEx$fin$0"}
 {"/rva":899556,"/size":80,"/vaddr":6443350500,"@id":"LdrpIsILOnlyImage"}
-{"/rva":982000,"/size":180,"/vaddr":6443432944,"@id":"LdrpResReadFile"}
+{"/rva":982016,"/size":180,"/vaddr":6443432960,"@id":"LdrpResReadFile"}
 {"/rva":1684488,"/size":0,"/vaddr":6444135432,"@id":"LdrpVectorHandlerList"}
 {"/rva":1331504,"/size":0,"/vaddr":6443782448,"@id":"NormalYearDayToMonth"}
 {"/rva":662800,"/size":0,"/vaddr":6443113744,"@id":"NtDrawText"}
@@ -17,13 +17,13 @@
 {"/rva":406592,"/size":32,"/vaddr":6442857536,"@id":"RtlEnumerateGenericTableAvl"}
 {"/rva":651680,"/size":80,"/vaddr":6443102624,"@id":"RtlIsFeatureEnabledForEnterprise"}
 {"/rva":442400,"/size":112,"/vaddr":6442893344,"@id":"RtlOpenCrossProcessEmulatorWorkConnection"}
-{"/rva":1191984,"/size":160,"/vaddr":6443642928,"@id":"RtlpHpSegMgrVaCtxInsert"}
+{"/rva":1192000,"/size":160,"/vaddr":6443642944,"@id":"RtlpHpSegMgrVaCtxInsert"}
 {"/rva":523304,"/size":200,"/vaddr":6442974248,"@id":"RtlpLoadNlsData"}
-{"/rva":1120712,"/size":728,"/vaddr":6443571656,"@id":"RtlpMuiRegConfigMatchesInstalled"}
+{"/rva":1120728,"/size":728,"/vaddr":6443571672,"@id":"RtlpMuiRegConfigMatchesInstalled"}
 {"/rva":961416,"/size":652,"/vaddr":6443412360,"@id":"RtlpQueryFilesInAssemblyInformationActivationContextDetailedInformation"}
-{"/rva":1077664,"/size":1508,"/vaddr":6443528608,"@id":"RtlpValidateHeap"}
+{"/rva":1077680,"/size":1508,"/vaddr":6443528624,"@id":"RtlpValidateHeap"}
 {"/rva":1303296,"/size":0,"/vaddr":6443754240,"@id":"SidHashByteToIndexLookupTable"}
-{"/rva":1176752,"/size":88,"/vaddr":6443627696,"@id":"Xp10ScatteredCopyFromPrevious"}
+{"/rva":1176768,"/size":88,"/vaddr":6443627712,"@id":"Xp10ScatteredCopyFromPrevious"}
 {"/rva":662640,"/size":32,"/vaddr":6443113584,"@id":"ZwDeleteWnfStateData"}
 {"/rva":656288,"/size":32,"/vaddr":6443107232,"@id":"ZwQueryValueKey"}
 {"/rva":669552,"/size":32,"/vaddr":6443120496,"@id":"ZwSetSecurityObject"}

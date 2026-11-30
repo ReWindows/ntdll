@@ -11,10 +11,10 @@
 {"/procedure_size":24,"/rva":919792,"/size":24,"/vaddr":6443370736,"@id":"LdrpTargetCompare"}
 {"/rva":664752,"/size":0,"/vaddr":6443115696,"@id":"NtNotifyChangeDirectoryFileEx"}
 {"/rva":655904,"/size":0,"/vaddr":6443106848,"@id":"NtReplyWaitReceivePort"}
-{"/procedure_size":122,"/rva":1219936,"/size":122,"/vaddr":6443670880,"@id":"PsspDumpObject_Mutant"}
+{"/procedure_size":122,"/rva":1219952,"/size":122,"/vaddr":6443670896,"@id":"PsspDumpObject_Mutant"}
 {"/procedure_size":419,"/rva":645216,"/size":419,"/vaddr":6443096160,"@id":"ReadStringDelimited#2"}
-{"/rva":988416,"/size":176,"/vaddr":6443439360,"@id":"RtlApplyRXact"}
-{"/rva":1008848,"/size":16,"/vaddr":6443459792,"@id":"RtlEqualComputerName"}
+{"/rva":988432,"/size":176,"/vaddr":6443439376,"@id":"RtlApplyRXact"}
+{"/rva":1008864,"/size":16,"/vaddr":6443459808,"@id":"RtlEqualComputerName"}
 {"/rva":683072,"/size":0,"/vaddr":6443134016,"@id":"RtlMoveMemory"}
 {"/rva":333408,"/size":36,"/vaddr":6442784352,"@id":"RtlProcessFlsData"}
 {"/rva":316784,"/size":592,"/vaddr":6442767728,"@id":"RtlRegisterWait"}

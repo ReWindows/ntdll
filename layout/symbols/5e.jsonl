@@ -15,13 +15,13 @@
 {"/rva":109664,"/size":96,"/vaddr":6442560608,"@id":"RtlLengthSidAsUnicodeString"}
 {"/rva":59408,"/size":224,"/vaddr":6442510352,"@id":"RtlOpenCurrentUser"}
 {"/rva":576672,"/size":64,"/vaddr":6443027616,"@id":"RtlSetSecurityObjectEx"}
-{"/procedure_size":225,"/rva":1097700,"/size":225,"/vaddr":6443548644,"@id":"RtlpHeapTrkTrackRemove"}
+{"/procedure_size":225,"/rva":1097716,"/size":225,"/vaddr":6443548660,"@id":"RtlpHeapTrkTrackRemove"}
 {"/rva":652964,"/size":44,"/vaddr":6443103908,"@id":"RtlpIsContinuationContextMachineFrameEntry"}
 {"/rva":556672,"/size":208,"/vaddr":6443007616,"@id":"RtlpLoadMachineUIByPolicy"}
 {"/rva":1600784,"/size":0,"/vaddr":6444051728,"@id":"RtlpSystem32Dirs"}
 {"/rva":956136,"/size":144,"/vaddr":6443407080,"@id":"RtlpWnfETWEventPublish"}
 {"/rva":544848,"/size":128,"/vaddr":6442995792,"@id":"TpDisassociateCallback"}
-{"/rva":1204208,"/size":176,"/vaddr":6443655152,"@id":"TpSetPoolThreadCpuSets"}
+{"/rva":1204224,"/size":176,"/vaddr":6443655168,"@id":"TpSetPoolThreadCpuSets"}
 {"/rva":323200,"/size":64,"/vaddr":6442774144,"@id":"TppCompleteThreadData"}
 {"/rva":627816,"/size":12,"/vaddr":6443078760,"@id":"_filbuf"}
 {"/rva":1602472,"/size":0,"/vaddr":6444053416,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}

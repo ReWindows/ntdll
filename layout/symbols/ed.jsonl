@@ -11,12 +11,12 @@
 {"/rva":660016,"/size":0,"/vaddr":6443110960,"@id":"NtAlpcSendWaitReceivePort"}
 {"/rva":657472,"/size":0,"/vaddr":6443108416,"@id":"NtDuplicateObject"}
 {"/rva":663152,"/size":0,"/vaddr":6443114096,"@id":"NtFlushInstallUILanguage"}
-{"/rva":1213504,"/size":64,"/vaddr":6443664448,"@id":"PssNtFreeWalkMarker"}
+{"/rva":1213520,"/size":64,"/vaddr":6443664464,"@id":"PssNtFreeWalkMarker"}
 {"/procedure_size":346,"/rva":639044,"/size":346,"/vaddr":6443089988,"@id":"ReadStringDelimited#1"}
 {"/rva":427040,"/size":328,"/vaddr":6442877984,"@id":"RtlAddProcessTrustLabelAce"}
-{"/rva":1061856,"/size":16,"/vaddr":6443512800,"@id":"RtlCreateUmsThreadContext"}
-{"/rva":1208544,"/size":16,"/vaddr":6443659488,"@id":"RtlDeleteTimerQueue"}
-{"/rva":1061936,"/size":32,"/vaddr":6443512880,"@id":"RtlGetCurrentUmsThread"}
+{"/rva":1061872,"/size":16,"/vaddr":6443512816,"@id":"RtlCreateUmsThreadContext"}
+{"/rva":1208560,"/size":16,"/vaddr":6443659504,"@id":"RtlDeleteTimerQueue"}
+{"/rva":1061952,"/size":32,"/vaddr":6443512896,"@id":"RtlGetCurrentUmsThread"}
 {"/rva":559264,"/size":96,"/vaddr":6443010208,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
 {"/rva":649312,"/size":224,"/vaddr":6443100256,"@id":"RtlPrepareForProcessCloning"}
 {"/procedure_size":115,"/rva":344968,"/size":115,"/vaddr":6442795912,"@id":"RtlStringCopyWorkerW#1"}

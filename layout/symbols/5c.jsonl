@@ -6,7 +6,7 @@
 {"/rva":1573728,"/size":0,"/vaddr":6444024672,"@id":"LdrpLoaderLock"}
 {"/rva":658080,"/size":0,"/vaddr":6443109024,"@id":"NtIsProcessInJob"}
 {"/rva":657088,"/size":0,"/vaddr":6443108032,"@id":"NtOpenProcessTokenEx"}
-{"/procedure_size":107,"/rva":1220976,"/size":107,"/vaddr":6443671920,"@id":"PsspHandleStreamSizeCalculator"}
+{"/procedure_size":107,"/rva":1220992,"/size":107,"/vaddr":6443671936,"@id":"PsspHandleStreamSizeCalculator"}
 {"/rva":409000,"/size":128,"/vaddr":6442859944,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/rva":492560,"/size":224,"/vaddr":6442943504,"@id":"RtlConvertDeviceFamilyInfoToString"}
 {"/rva":925632,"/size":224,"/vaddr":6443376576,"@id":"RtlDeNormalizeProcessParams"}
@@ -18,7 +18,7 @@
 {"/rva":1388784,"/size":0,"/vaddr":6443839728,"@id":"RtlpBitsClearHigh"}
 {"/rva":11616,"/size":0,"/vaddr":6442462560,"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid"}
 {"/rva":409392,"/size":292,"/vaddr":6442860336,"@id":"RtlpHpHeapExtendContext"}
-{"/rva":1127632,"/size":100,"/vaddr":6443578576,"@id":"RtlpMuiRegResizeLanguages"}
+{"/rva":1127648,"/size":100,"/vaddr":6443578592,"@id":"RtlpMuiRegResizeLanguages"}
 {"/rva":74924,"/size":192,"/vaddr":6442525868,"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"}
 {"/rva":1586896,"/size":0,"/vaddr":6444037840,"@id":"RtlpUnloadEventTraceExNumber"}
 {"/rva":543024,"/size":0,"/vaddr":6442993968,"@id":"WinSqmSetDWORD"}

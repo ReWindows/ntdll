@@ -11,11 +11,11 @@
 {"/rva":666096,"/size":0,"/vaddr":6443117040,"@id":"NtQueryDebugFilterState"}
 {"/rva":669904,"/size":0,"/vaddr":6443120848,"@id":"NtSetVolumeInformationFile"}
 {"/rva":656960,"/size":0,"/vaddr":6443107904,"@id":"NtTerminateProcess"}
-{"/rva":1023280,"/size":368,"/vaddr":6443474224,"@id":"RtlGetSetBootStatusData"}
+{"/rva":1023296,"/size":368,"/vaddr":6443474240,"@id":"RtlGetSetBootStatusData"}
 {"/rva":965568,"/size":256,"/vaddr":6443416512,"@id":"RtlGrowFunctionTable"}
 {"/rva":302352,"/size":832,"/vaddr":6442753296,"@id":"RtlSwitchedVVI"}
 {"/rva":463760,"/size":168,"/vaddr":6442914704,"@id":"RtlpFcMapSingleBuffer"}
-{"/rva":1140812,"/size":84,"/vaddr":6443591756,"@id":"RtlpHpStackTraceDisable"}
+{"/rva":1140828,"/size":84,"/vaddr":6443591772,"@id":"RtlpHpStackTraceDisable"}
 {"/procedure_size":29,"/rva":689364,"/size":29,"/vaddr":6443140308,"@id":"TppCleanupGroupMemberInitialize$fin$1"}
 {"/rva":441400,"/size":636,"/vaddr":6442892344,"@id":"WerEscalationReadImageVersionInfoForModuleBase"}
 {"/rva":684864,"/size":128,"/vaddr":6443135808,"@id":"__memset_spec_avx_ermsb_repmovsb"}

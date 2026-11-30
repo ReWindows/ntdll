@@ -11,12 +11,12 @@
 {"/rva":1601920,"/size":0,"/vaddr":6444052864,"@id":"LdrpInitOnceLoadAsDataCrits"}
 {"/rva":674240,"/size":0,"/vaddr":6443125184,"@id":"RcConsolidateFrames"}
 {"/rva":101424,"/size":112,"/vaddr":6442552368,"@id":"RtlUnicodeToMultiByteSize"}
-{"/rva":1187188,"/size":132,"/vaddr":6443638132,"@id":"RtlpHpLfhBucketAllocate"}
+{"/rva":1187204,"/size":132,"/vaddr":6443638148,"@id":"RtlpHpLfhBucketAllocate"}
 {"/rva":531116,"/size":132,"/vaddr":6442982060,"@id":"RtlpHpVaMgrAllocAligned"}
 {"/rva":125328,"/size":28,"/vaddr":6442576272,"@id":"RtlpIsFrameInBounds"}
-{"/rva":1144600,"/size":136,"/vaddr":6443595544,"@id":"RtlpLogHeapAllocateEvent"}
+{"/rva":1144616,"/size":136,"/vaddr":6443595560,"@id":"RtlpLogHeapAllocateEvent"}
 {"/procedure_size":43,"/rva":691072,"/size":43,"/vaddr":6443142016,"@id":"RtlpReAllocateHeap$filt$1"}
-{"/rva":1156232,"/size":84,"/vaddr":6443607176,"@id":"RtlpWalkLowFragHeapSegment"}
+{"/rva":1156248,"/size":84,"/vaddr":6443607192,"@id":"RtlpWalkLowFragHeapSegment"}
 {"/rva":559472,"/size":64,"/vaddr":6443010416,"@id":"RtlpWnfMetaCallbackProc"}
 {"/rva":326016,"/size":104,"/vaddr":6442776960,"@id":"TpUnreserveTaskPost"}
 {"/rva":531840,"/size":92,"/vaddr":6442982784,"@id":"TppIopFree"}

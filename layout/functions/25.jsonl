@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":518000,"/size":240,"@id":"AlpcFreeCompletionListMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105280,"/size":288,"@id":"ApiSetResolveToHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1100488,"/size":48,"@id":"ComposeHangulLV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1100504,"/size":48,"@id":"ComposeHangulLV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477536,"/size":256,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554448,"/size":176,"@id":"EtwEventWriteNoRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887704,"/size":975,"@id":"LdrQueryProcessModuleInformationEx2"}
@@ -8,14 +8,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174020,"/size":532,"@id":"LdrpResolveDllName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564988,"/size":100,"@id":"NormBuffer__AppendEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661360,"/size":32,"@id":"NtCreateLowBoxToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1223576,"/size":180,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1157488,"/size":272,"@id":"RtlCompressBufferLZNT1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1223592,"/size":180,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1157504,"/size":272,"@id":"RtlCompressBufferLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67504,"/size":64,"@id":"RtlEqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49600,"/size":64,"@id":"RtlInitAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922336,"/size":16,"@id":"RtlWriteMemoryStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120480,"/size":880,"@id":"RtlpFindUnicodeStringInSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719872,"/size":48,"@id":"RtlpLocateXStateChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932828,"/size":272,"@id":"RtlpQueryProcessMachine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1206336,"/size":156,"@id":"RtlpTpETWCallbackStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1176924,"/size":132,"@id":"Xp10ScatteredReadBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1206352,"/size":156,"@id":"RtlpTpETWCallbackStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1176940,"/size":132,"@id":"Xp10ScatteredReadBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629340,"/size":325,"@id":"xtow_s"}

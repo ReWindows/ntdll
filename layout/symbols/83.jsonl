@@ -4,14 +4,14 @@
 {"/rva":178088,"/size":140,"/vaddr":6442629032,"@id":"LdrImageDirectoryEntryToLoadConfig"}
 {"/rva":69096,"/size":720,"/vaddr":6442520040,"@id":"LdrpMapDllSearchPath"}
 {"/rva":668944,"/size":0,"/vaddr":6443119888,"@id":"NtSetInformationDebugObject"}
-{"/rva":998992,"/size":48,"/vaddr":6443449936,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
+{"/rva":999008,"/size":48,"/vaddr":6443449952,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
 {"/rva":8144,"/size":48,"/vaddr":6442459088,"@id":"RtlIsCurrentThread"}
 {"/rva":584832,"/size":56,"/vaddr":6443035776,"@id":"RtlRetrieveNtUserPfn"}
 {"/rva":506080,"/size":416,"/vaddr":6442957024,"@id":"RtlSetCurrentDirectory_U"}
 {"/rva":562496,"/size":48,"/vaddr":6443013440,"@id":"RtlTestBit"}
 {"/rva":507132,"/size":40,"/vaddr":6442958076,"@id":"RtlULongToUShort"}
 {"/rva":574532,"/size":252,"/vaddr":6443025476,"@id":"RtlpComputeMergedAcl"}
-{"/rva":1058360,"/size":136,"/vaddr":6443509304,"@id":"RtlpCopyMappedMemoryEx_ExceptionFilter"}
+{"/rva":1058376,"/size":136,"/vaddr":6443509320,"@id":"RtlpCopyMappedMemoryEx_ExceptionFilter"}
 {"/rva":1602280,"/size":0,"/vaddr":6444053224,"@id":"RtlpDiskSpeedInit"}
 {"/rva":1600864,"/size":0,"/vaddr":6444051808,"@id":"RtlpHpGCTimer"}
 {"/rva":1604192,"/size":0,"/vaddr":6444055136,"@id":"RtlpHpStackTraceLogInstance"}
@@ -19,8 +19,8 @@
 {"/rva":1367320,"/size":0,"/vaddr":6443818264,"@id":"SetLastWin32ErrorEvent"}
 {"/rva":518636,"/size":76,"/vaddr":6442969580,"@id":"TppFreeDirectParamsCache"}
 {"/rva":209220,"/size":144,"/vaddr":6442660164,"@id":"TppWorkInitialize"}
-{"/rva":1167032,"/size":92,"/vaddr":6443617976,"@id":"Xp10ComputeCrc64"}
-{"/rva":1175248,"/size":204,"/vaddr":6443626192,"@id":"Xp10ReadAndValidateCrc"}
+{"/rva":1167048,"/size":92,"/vaddr":6443617992,"@id":"Xp10ComputeCrc64"}
+{"/rva":1175264,"/size":204,"/vaddr":6443626208,"@id":"Xp10ReadAndValidateCrc"}
 {"/rva":659536,"/size":32,"/vaddr":6443110480,"@id":"ZwAlpcCreateResourceReserve"}
 {"/rva":666352,"/size":32,"/vaddr":6443117296,"@id":"ZwQueryInformationCpuPartition"}
 {"/rva":635604,"/size":2160,"/vaddr":6443086548,"@id":"_output_s"}

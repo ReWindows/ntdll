@@ -9,13 +9,13 @@
 {"/rva":1331488,"/size":0,"/vaddr":6443782432,"@id":"Magic86400000"}
 {"/rva":664048,"/size":0,"/vaddr":6443114992,"@id":"NtIsUILanguageComitted"}
 {"/rva":922528,"/size":1440,"/vaddr":6443373472,"@id":"RtlCreateProcessReflection"}
-{"/rva":1086048,"/size":176,"/vaddr":6443536992,"@id":"RtlFillNonVolatileMemory"}
+{"/rva":1086064,"/size":176,"/vaddr":6443537008,"@id":"RtlFillNonVolatileMemory"}
 {"/rva":537712,"/size":1148,"/vaddr":6442988656,"@id":"RtlGetImageFileMachines"}
 {"/procedure_size":147,"/rva":692590,"/size":147,"/vaddr":6443143534,"@id":"RtlQueueWorkItem$fin$0"}
 {"/procedure_size":116,"/rva":716614,"/size":116,"/vaddr":6443167558,"@id":"RtlStringCopyWorkerW"}
-{"/rva":992152,"/size":40,"/vaddr":6443443096,"@id":"RtlUShortAdd"}
+{"/rva":992168,"/size":40,"/vaddr":6443443112,"@id":"RtlUShortAdd"}
 {"/rva":949776,"/size":12,"/vaddr":6443400720,"@id":"RtlWerpReportException"}
-{"/rva":1031360,"/size":160,"/vaddr":6443482304,"@id":"RtlpGetInstalledLanguageType"}
+{"/rva":1031376,"/size":160,"/vaddr":6443482320,"@id":"RtlpGetInstalledLanguageType"}
 {"/rva":487120,"/size":752,"/vaddr":6442938064,"@id":"RtlpProcessIFEOKeyFilter"}
 {"/rva":1257376,"/size":0,"/vaddr":6443708320,"@id":"RtlpRegistryPaths"}
 {"/rva":403264,"/size":480,"/vaddr":6442854208,"@id":"TppWorkpExecuteCallback"}

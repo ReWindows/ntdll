@@ -5,10 +5,10 @@
 {"/rva":880864,"/size":112,"/vaddr":6443331808,"@id":"DbgUiDebugActiveProcess"}
 {"/rva":380556,"/size":360,"/vaddr":6442831500,"@id":"EtwpAllocateFreeBuffers"}
 {"/rva":424496,"/size":160,"/vaddr":6442875440,"@id":"LdrpFreeLoadContext"}
-{"/rva":967904,"/size":216,"/vaddr":6443418848,"@id":"LdrpGetMappingFromCacheEntry"}
+{"/rva":967912,"/size":216,"/vaddr":6443418856,"@id":"LdrpGetMappingFromCacheEntry"}
 {"/rva":176576,"/size":340,"/vaddr":6442627520,"@id":"LdrpPrepareImportAddressTableForSnap"}
-{"/rva":981116,"/size":884,"/vaddr":6443432060,"@id":"LdrpResMapFile"}
-{"/rva":982180,"/size":1796,"/vaddr":6443433124,"@id":"LdrpResSearchResourceHandle"}
+{"/rva":981132,"/size":884,"/vaddr":6443432076,"@id":"LdrpResMapFile"}
+{"/rva":982196,"/size":1796,"/vaddr":6443433140,"@id":"LdrpResSearchResourceHandle"}
 {"/rva":1594248,"/size":0,"/vaddr":6444045192,"@id":"LoadAsDataTable"}
 {"/rva":662928,"/size":0,"/vaddr":6443113872,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
 {"/rva":45920,"/size":176,"/vaddr":6442496864,"@id":"RtlAppendUnicodeToString"}
@@ -16,8 +16,8 @@
 {"/rva":398080,"/size":76,"/vaddr":6442849024,"@id":"RtlSubscribeWnfStateChangeNotification"}
 {"/rva":9996,"/size":372,"/vaddr":6442460940,"@id":"RtlpChangeQueryDebugBufferTarget"}
 {"/rva":1593104,"/size":0,"/vaddr":6444044048,"@id":"RtlpExceptionLogSize"}
-{"/rva":1110576,"/size":160,"/vaddr":6443561520,"@id":"RtlpFcQueryFeatureConfigurationFromKernel"}
-{"/procedure_size":30,"/rva":1190453,"/size":30,"/vaddr":6443641397,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
+{"/rva":1110592,"/size":160,"/vaddr":6443561536,"@id":"RtlpFcQueryFeatureConfigurationFromKernel"}
+{"/procedure_size":30,"/rva":1190469,"/size":30,"/vaddr":6443641413,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
 {"/rva":251056,"/size":3248,"/vaddr":6442702000,"@id":"RtlpLowFragHeapAllocFromContext"}
 {"/rva":683072,"/size":768,"/vaddr":6443134016,"@id":"memmove"}
 {"/procedure_size":132,"/rva":588768,"/size":132,"/vaddr":6443039712,"@id":"x64toa"}

@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":663856,"/size":32,"@id":"NtImpersonateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655744,"/size":32,"@id":"NtReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525920,"/size":48,"@id":"RtlFreeAnsiString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1018080,"/size":192,"@id":"RtlInterlockedClearBitRunEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018096,"/size":192,"@id":"RtlInterlockedClearBitRunEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":672928,"/size":128,"@id":"RtlpCaptureContext2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721008,"/size":128,"@id":"RtlpFcWnfCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269280,"/size":220,"@id":"RtlpHeapGenerateRandomValue32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1190492,"/size":376,"@id":"RtlpHpSegLargeRangeAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1150132,"/size":376,"@id":"RtlpHpTagQueryHeapsRemote"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1235956,"/size":32,"@id":"RtlpStackDbStackComparitor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190508,"/size":376,"@id":"RtlpHpSegLargeRangeAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1150148,"/size":376,"@id":"RtlpHpTagQueryHeapsRemote"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1235972,"/size":32,"@id":"RtlpStackDbStackComparitor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320992,"/size":212,"@id":"TppWaitCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508224,"/size":80,"@id":"TppWorkpFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685696,"/size":128,"@id":"__memset_spec_ermsb_repmovsb"}

@@ -5,12 +5,12 @@
 {"/rva":1330216,"/size":0,"/vaddr":6443781160,"@id":"??_C@_1M@IAHDLIKO@?$AAK?$AAi?$AAo?$AAs?$AAk@"}
 {"/rva":671200,"/size":0,"/vaddr":6443122144,"@id":"DbgBreakPointWithStatus"}
 {"/rva":442096,"/size":68,"/vaddr":6442893040,"@id":"GetResourceDirectoryEntry"}
-{"/rva":983976,"/size":68,"/vaddr":6443434920,"@id":"LdrpResSetFilePointer"}
+{"/rva":983992,"/size":68,"/vaddr":6443434936,"@id":"LdrpResSetFilePointer"}
 {"/rva":655648,"/size":0,"/vaddr":6443106592,"@id":"NtMapUserPhysicalPagesScatter"}
 {"/rva":667568,"/size":0,"/vaddr":6443118512,"@id":"NtRecoverTransactionManager"}
 {"/rva":669456,"/size":0,"/vaddr":6443120400,"@id":"NtSetLowEventPair"}
 {"/rva":670128,"/size":0,"/vaddr":6443121072,"@id":"NtStopProfile"}
-{"/rva":1159024,"/size":544,"/vaddr":6443609968,"@id":"RtlDecompressBuffer2Xp10"}
+{"/rva":1159040,"/size":544,"/vaddr":6443609984,"@id":"RtlDecompressBuffer2Xp10"}
 {"/rva":672321,"/size":0,"/vaddr":6443123265,"@id":"RtlEnclaveCallDispatchReturn"}
 {"/rva":508640,"/size":64,"/vaddr":6442959584,"@id":"RtlExtendedMagicDivide"}
 {"/rva":43376,"/size":280,"/vaddr":6442494320,"@id":"RtlGetAppContainerNamedObjectPath"}
@@ -21,9 +21,9 @@
 {"/rva":948624,"/size":998,"/vaddr":6443399568,"@id":"RtlReportExceptionHelper"}
 {"/procedure_size":26,"/rva":693469,"/size":26,"/vaddr":6443144413,"@id":"RtlUpdateTimer$fin$1"}
 {"/rva":108884,"/size":332,"/vaddr":6442559828,"@id":"RtlpAddKnownAce"}
-{"/rva":1112228,"/size":252,"/vaddr":6443563172,"@id":"RtlpCtContextInit"}
-{"/rva":1189684,"/size":152,"/vaddr":6443640628,"@id":"RtlpHpUnlockHeapForCloning"}
-{"/procedure_size":37,"/rva":1000442,"/size":37,"/vaddr":6443451386,"@id":"RtlpPossibleDeadlock$filt$0"}
+{"/rva":1112244,"/size":252,"/vaddr":6443563188,"@id":"RtlpCtContextInit"}
+{"/rva":1189700,"/size":152,"/vaddr":6443640644,"@id":"RtlpHpUnlockHeapForCloning"}
+{"/procedure_size":37,"/rva":1000458,"/size":37,"/vaddr":6443451402,"@id":"RtlpPossibleDeadlock$filt$0"}
 {"/rva":1593536,"/size":0,"/vaddr":6444044480,"@id":"RtlpProcessHeapsListBuffer"}
 {"/procedure_size":29,"/rva":689244,"/size":29,"/vaddr":6443140188,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
 {"/rva":657984,"/size":32,"/vaddr":6443108928,"@id":"ZwApphelpCacheControl"}
