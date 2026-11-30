@@ -1,7 +1,7 @@
 {"/rva":1193568,"/size":0,"/vaddr":6443644512,"@id":"??_C@_0BH@IDCMGDMD@User32?5init?5not?5called@"}
 {"/rva":1266792,"/size":0,"/vaddr":6443717736,"@id":"??_C@_0BL@JBLJBBML@Status?5?$CB?$DN?5STATUS_NOT_FOUND@"}
 {"/rva":1257608,"/size":0,"/vaddr":6443708552,"@id":"??_C@_0CC@KEOGGFBA@LdrpInitializeShimDllDependenci@"}
-{"/rva":1306144,"/size":0,"/vaddr":6443757088,"@id":"??_C@_1KC@FOBDNNHK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1306160,"/size":0,"/vaddr":6443757104,"@id":"??_C@_1KC@FOBDNNHK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":894832,"/size":220,"/vaddr":6443345776,"@id":"AVrfpDllLoadNotificationInternal"}
 {"/rva":1006040,"/size":52,"/vaddr":6443456984,"@id":"ChkSum"}
 {"/rva":1237308,"/size":0,"/vaddr":6443688252,"@id":"Feature_SearchPackagePaths_logged_traits"}
@@ -9,7 +9,7 @@
 {"/rva":1254472,"/size":0,"/vaddr":6443705416,"@id":"HeapSnapshotSnap"}
 {"/rva":70736,"/size":44,"/vaddr":6442521680,"@id":"LdrGetDllPath"}
 {"/rva":921940,"/size":361,"/vaddr":6443372884,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
-{"/rva":1496864,"/size":0,"/vaddr":6443947808,"@id":"NlsMbAnsiCodePageTables"}
+{"/rva":1496840,"/size":0,"/vaddr":6443947784,"@id":"NlsMbAnsiCodePageTables"}
 {"/rva":648352,"/size":0,"/vaddr":6443099296,"@id":"NtAlpcCreatePort"}
 {"/rva":655168,"/size":0,"/vaddr":6443106112,"@id":"NtQueryInformationWorkerFactory"}
 {"/procedure_size":555,"/rva":1140824,"/size":555,"/vaddr":6443591768,"@id":"PsspDumpThread"}
@@ -24,5 +24,5 @@
 {"/rva":653376,"/size":32,"/vaddr":6443104320,"@id":"ZwNotifyChangeDirectoryFile"}
 {"/rva":656768,"/size":32,"/vaddr":6443107712,"@id":"ZwRollbackTransaction"}
 {"/rva":579728,"/size":224,"/vaddr":6443030672,"@id":"_snwprintf"}
-{"/rva":1497056,"/size":0,"/vaddr":6443948000,"@id":"g_SxsCurrentDeadActivationContexts"}
-{"/rva":1497064,"/size":0,"/vaddr":6443948008,"@id":"g_SxsFreeActivationContexts"}
+{"/rva":1497072,"/size":0,"/vaddr":6443948016,"@id":"g_SxsCurrentDeadActivationContexts"}
+{"/rva":1497080,"/size":0,"/vaddr":6443948024,"@id":"g_SxsFreeActivationContexts"}
