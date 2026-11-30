@@ -1,7 +1,7 @@
 {"/rva":1285552,"/size":0,"/vaddr":6443736496,"@id":"??_C@_0EM@FJLCOGDC@RtlpGetBitState?$CILookupTable?0?5?$CIUL@"}
-{"/rva":1244704,"/size":0,"/vaddr":6443695648,"@id":"??_C@_0HE@FMALJPDA@SXS?1RTL?3?5Extended?5TOC?5section?5TO@"}
-{"/rva":1242584,"/size":0,"/vaddr":6443693528,"@id":"??_C@_1DA@BIDALBLD@?$AAD?$AAo?$AAn?$AAt?$AAI?$AAn?$AAc?$AAl?$AAu?$AAd?$AAe?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
-{"/rva":1228656,"/size":0,"/vaddr":6443679600,"@id":"AppModelLibraryLoadFailureSystemBinary"}
+{"/rva":1244592,"/size":0,"/vaddr":6443695536,"@id":"??_C@_0HE@FMALJPDA@SXS?1RTL?3?5Extended?5TOC?5section?5TO@"}
+{"/rva":1242472,"/size":0,"/vaddr":6443693416,"@id":"??_C@_1DA@BIDALBLD@?$AAD?$AAo?$AAn?$AAt?$AAI?$AAn?$AAc?$AAl?$AAu?$AAd?$AAe?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
+{"/rva":1228544,"/size":0,"/vaddr":6443679488,"@id":"AppModelLibraryLoadFailureSystemBinary"}
 {"/rva":1465064,"/size":0,"/vaddr":6443916008,"@id":"CsrServerApiRoutine"}
 {"/rva":852352,"/size":112,"/vaddr":6443303296,"@id":"LdrSetImplicitPathOptions"}
 {"/rva":155108,"/size":232,"/vaddr":6442606052,"@id":"LdrpCallTlsInitializers"}
@@ -9,10 +9,10 @@
 {"/rva":859468,"/size":224,"/vaddr":6443310412,"@id":"LdrpLogVsmEnclaveLdrInitializeEnclaveTelemetry"}
 {"/rva":658256,"/size":0,"/vaddr":6443109200,"@id":"NtAreMappedFilesTheSame"}
 {"/rva":658992,"/size":0,"/vaddr":6443109936,"@id":"NtCreateEnclave"}
-{"/rva":1025760,"/size":400,"/vaddr":6443476704,"@id":"RtlRemoteCall"}
+{"/rva":1025408,"/size":400,"/vaddr":6443476352,"@id":"RtlRemoteCall"}
 {"/rva":242896,"/size":828,"/vaddr":6442693840,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/rva":555008,"/size":16,"/vaddr":6443005952,"@id":"RtlTryAcquireSRWLockExclusive"}
-{"/rva":1017632,"/size":120,"/vaddr":6443468576,"@id":"RtlpGetCustomCultureData"}
+{"/rva":1017280,"/size":120,"/vaddr":6443468224,"@id":"RtlpGetCustomCultureData"}
 {"/rva":13808,"/size":80,"/vaddr":6442464752,"@id":"RtlpGetLegacyContextLength"}
 {"/rva":97732,"/size":124,"/vaddr":6442548676,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/rva":1168736,"/size":0,"/vaddr":6443619680,"@id":"RtlpRestrictedMapping"}

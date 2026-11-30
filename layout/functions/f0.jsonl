@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":663440,"/size":32,"@id":"NtPrePrepareEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668368,"/size":32,"@id":"NtVdmControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842800,"/size":368,"@id":"RtlAppxIsFileOwnedByTrustedInstaller"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090928,"/size":416,"@id":"RtlDecompressBufferLZNT1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090576,"/size":416,"@id":"RtlDecompressBufferLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214944,"/size":36,"@id":"RtlDosPathNameToNtPathName_U_WithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528416,"/size":64,"@id":"RtlFreeUserStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559856,"/size":16,"@id":"RtlWnfDllUnloadCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1001812,"/size":596,"@id":"RtlpCopyLegacyContextArm64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":951864,"/size":452,"@id":"RtlpFilterSacl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1001460,"/size":596,"@id":"RtlpCopyLegacyContextArm64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951512,"/size":452,"@id":"RtlpFilterSacl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682624,"/size":32,"@id":"RtlpReAllocateHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93968,"/size":844,"@id":"TppCallbackEpilog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185344,"/size":64,"@id":"TppSimplepFree"}

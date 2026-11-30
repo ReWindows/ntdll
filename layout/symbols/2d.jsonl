@@ -1,8 +1,8 @@
-{"/rva":1230700,"/size":0,"/vaddr":6443681644,"@id":"??_C@_01NBENCBCI@?$CK?$AA@"}
+{"/rva":1230588,"/size":0,"/vaddr":6443681532,"@id":"??_C@_01NBENCBCI@?$CK?$AA@"}
 {"/rva":1179800,"/size":0,"/vaddr":6443630744,"@id":"??_C@_0BI@BLNBHLCM@LdrpGetProcedureAddress?$AA@"}
-{"/rva":1229664,"/size":0,"/vaddr":6443680608,"@id":"??_C@_0L@HOFGLFDL@LdrLoadDll?$AA@"}
+{"/rva":1229552,"/size":0,"/vaddr":6443680496,"@id":"??_C@_0L@HOFGLFDL@LdrLoadDll?$AA@"}
 {"/rva":1166232,"/size":0,"/vaddr":6443617176,"@id":"??_C@_1DE@ECFPHGNH@?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
-{"/rva":879540,"/size":204,"/vaddr":6443330484,"@id":"LdrpMapCleanModuleView"}
+{"/rva":879492,"/size":204,"/vaddr":6443330436,"@id":"LdrpMapCleanModuleView"}
 {"/rva":1540736,"/size":0,"/vaddr":6443991680,"@id":"LdrpMrdataHeapUnprotected"}
 {"/rva":552372,"/size":224,"/vaddr":6443003316,"@id":"LdrpRelocateImage"}
 {"/rva":220068,"/size":436,"/vaddr":6442671012,"@id":"LdrpUnsuppressAddressTakenIat"}
@@ -14,9 +14,9 @@
 {"/rva":173456,"/size":0,"/vaddr":6442624400,"@id":"RtlFreeAnsiString"}
 {"/rva":670416,"/size":128,"/vaddr":6443121360,"@id":"RtlpCaptureContext2"}
 {"/rva":59812,"/size":236,"/vaddr":6442510756,"@id":"RtlpHeapGenerateRandomValue32"}
-{"/rva":1101240,"/size":388,"/vaddr":6443552184,"@id":"RtlpHpSegLargeRangeAllocate"}
-{"/rva":1074728,"/size":376,"/vaddr":6443525672,"@id":"RtlpHpTagQueryHeapsRemote"}
-{"/rva":1139148,"/size":32,"/vaddr":6443590092,"@id":"RtlpStackDbStackComparitor"}
+{"/rva":1100888,"/size":388,"/vaddr":6443551832,"@id":"RtlpHpSegLargeRangeAllocate"}
+{"/rva":1074376,"/size":376,"/vaddr":6443525320,"@id":"RtlpHpTagQueryHeapsRemote"}
+{"/rva":1138796,"/size":32,"/vaddr":6443589740,"@id":"RtlpStackDbStackComparitor"}
 {"/rva":179360,"/size":248,"/vaddr":6442630304,"@id":"TppWaitCompletion"}
 {"/rva":181376,"/size":64,"/vaddr":6442632320,"@id":"TppWorkpFree"}
 {"/rva":658672,"/size":32,"/vaddr":6443109616,"@id":"ZwCompareObjects"}

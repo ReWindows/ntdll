@@ -1,10 +1,10 @@
 {"/rva":1282888,"/size":0,"/vaddr":6443733832,"@id":"??_C@_09GDNFOKKF@Signature?$AA@"}
-{"/rva":1247848,"/size":0,"/vaddr":6443698792,"@id":"??_C@_0CF@GAIJJEPM@RtlQueryInformationActivationCon@"}
-{"/rva":1237920,"/size":0,"/vaddr":6443688864,"@id":"??_C@_0CG@BKCGPJOG@Failed?5to?5load?5for?5appcompat?5rea@"}
+{"/rva":1247736,"/size":0,"/vaddr":6443698680,"@id":"??_C@_0CF@GAIJJEPM@RtlQueryInformationActivationCon@"}
+{"/rva":1237808,"/size":0,"/vaddr":6443688752,"@id":"??_C@_0CG@BKCGPJOG@Failed?5to?5load?5for?5appcompat?5rea@"}
 {"/rva":1281192,"/size":0,"/vaddr":6443732136,"@id":"??_C@_1DM@IGILJILI@?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAD?$AAe?$AAb?$AAu?$AAg?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAr?$AAe?$AAq?$AAu?$AAe?$AAs?$AAt?$AA?$AA@"}
 {"/rva":314240,"/size":152,"/vaddr":6442765184,"@id":"EtwpGetPrivateLoggerContext"}
 {"/rva":560816,"/size":16,"/vaddr":6443011760,"@id":"LdrQueryModuleInfoLocalLoaderLock"}
-{"/rva":1228896,"/size":0,"/vaddr":6443679840,"@id":"LoaderFatalErrorProc"}
+{"/rva":1228784,"/size":0,"/vaddr":6443679728,"@id":"LoaderFatalErrorProc"}
 {"/rva":663632,"/size":0,"/vaddr":6443114576,"@id":"NtPropagationComplete"}
 {"/rva":666032,"/size":0,"/vaddr":6443116976,"@id":"NtSerializeBoot"}
 {"/rva":12064,"/size":252,"/vaddr":6442463008,"@id":"RtlGuardCheckLongJumpTarget"}
@@ -12,10 +12,10 @@
 {"/rva":258208,"/size":88,"/vaddr":6442709152,"@id":"RtlLengthSidAsUnicodeString"}
 {"/rva":169856,"/size":212,"/vaddr":6442620800,"@id":"RtlOpenCurrentUser"}
 {"/rva":572896,"/size":64,"/vaddr":6443023840,"@id":"RtlSetSecurityObjectEx"}
-{"/procedure_size":228,"/rva":1024184,"/size":228,"/vaddr":6443475128,"@id":"RtlpHeapTrkTrackRemove"}
+{"/procedure_size":228,"/rva":1023832,"/size":228,"/vaddr":6443474776,"@id":"RtlpHeapTrkTrackRemove"}
 {"/rva":312544,"/size":196,"/vaddr":6442763488,"@id":"RtlpLoadMachineUIByPolicy"}
 {"/rva":1467072,"/size":0,"/vaddr":6443918016,"@id":"RtlpSystem32Dirs"}
-{"/rva":914168,"/size":144,"/vaddr":6443365112,"@id":"RtlpWnfETWEventPublish"}
+{"/rva":914120,"/size":144,"/vaddr":6443365064,"@id":"RtlpWnfETWEventPublish"}
 {"/rva":541808,"/size":128,"/vaddr":6442992752,"@id":"TpDisassociateCallback"}
 {"/rva":191368,"/size":60,"/vaddr":6442642312,"@id":"TppCompleteThreadData"}
 {"/rva":628852,"/size":0,"/vaddr":6443079796,"@id":"_filbuf"}

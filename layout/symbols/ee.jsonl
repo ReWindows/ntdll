@@ -1,8 +1,8 @@
-{"/rva":1232264,"/size":0,"/vaddr":6443683208,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine?$AA@"}
-{"/rva":1235712,"/size":0,"/vaddr":6443686656,"@id":"??_C@_0BF@FNBJIACI@LdrpTouchThreadStack?$AA@"}
+{"/rva":1232152,"/size":0,"/vaddr":6443683096,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine?$AA@"}
+{"/rva":1235600,"/size":0,"/vaddr":6443686544,"@id":"??_C@_0BF@FNBJIACI@LdrpTouchThreadStack?$AA@"}
 {"/rva":1283216,"/size":0,"/vaddr":6443734160,"@id":"??_C@_0L@PMBPJEGA@AlignRound?$AA@"}
 {"/rva":1253136,"/size":0,"/vaddr":6443704080,"@id":"??_C@_0P@ODEPNAEE@Resource?5?$EA?5?$CFp?6?$AA@"}
-{"/rva":1229064,"/size":0,"/vaddr":6443680008,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
+{"/rva":1228952,"/size":0,"/vaddr":6443679896,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
 {"/rva":1467684,"/size":0,"/vaddr":6443918628,"@id":"LdrpCODScenarioTriggered"}
 {"/rva":858984,"/size":260,"/vaddr":6443309928,"@id":"LdrpLogVsmEnclaveLdrCreateEnclaveTelemetry"}
 {"/rva":665584,"/size":0,"/vaddr":6443116528,"@id":"NtResetEvent"}
@@ -15,7 +15,7 @@
 {"/rva":1467328,"/size":0,"/vaddr":6443918272,"@id":"RtlpCapChkTelemetryRunOnceCtx"}
 {"/rva":488536,"/size":368,"/vaddr":6442939480,"@id":"RtlpCreateHashTable"}
 {"/rva":668880,"/size":64,"/vaddr":6443119824,"@id":"RtlpInterlockedPushEntrySList"}
-{"/rva":890992,"/size":120,"/vaddr":6443341936,"@id":"RtlpSetProcessDebugInformationRemote"}
+{"/rva":890944,"/size":120,"/vaddr":6443341888,"@id":"RtlpSetProcessDebugInformationRemote"}
 {"/rva":207008,"/size":104,"/vaddr":6442657952,"@id":"TpReleaseJobNotification"}
 {"/rva":657648,"/size":32,"/vaddr":6443108592,"@id":"ZwAlpcCreatePort"}
 {"/rva":612912,"/size":124,"/vaddr":6443063856,"@id":"wcstombs"}

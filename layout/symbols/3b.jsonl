@@ -1,8 +1,8 @@
 {"/rva":1178684,"/size":0,"/vaddr":6443629628,"@id":"??_C@_03JGHBODFD@pow?$AA@"}
-{"/rva":1232408,"/size":0,"/vaddr":6443683352,"@id":"??_C@_0DK@PGGGOCMM@Finding?5the?5shim?5engine?5entry?5fa@"}
-{"/rva":1192408,"/size":0,"/vaddr":6443643352,"@id":"??_C@_1CC@NKOFCMFO@?$AAD?$AAO?$AAC?$AAU?$AAM?$AAE?$AAN?$AAT?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
+{"/rva":1232296,"/size":0,"/vaddr":6443683240,"@id":"??_C@_0DK@PGGGOCMM@Finding?5the?5shim?5engine?5entry?5fa@"}
+{"/rva":1192296,"/size":0,"/vaddr":6443643240,"@id":"??_C@_1CC@NKOFCMFO@?$AAD?$AAO?$AAC?$AAU?$AAM?$AAE?$AAN?$AAT?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
 {"/rva":155380,"/size":180,"/vaddr":6442606324,"@id":"ApiSetpSearchForApiSetHost"}
-{"/procedure_size":35,"/rva":1106234,"/size":35,"/vaddr":6443557178,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/procedure_size":35,"/rva":1105882,"/size":35,"/vaddr":6443556826,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/rva":370164,"/size":76,"/vaddr":6442821108,"@id":"EtwpFreeStreamIndexMap"}
 {"/rva":553424,"/size":224,"/vaddr":6443004368,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/rva":215744,"/size":256,"/vaddr":6442666688,"@id":"LdrpFindLoadedDllByAddress"}
@@ -18,9 +18,9 @@
 {"/rva":1468504,"/size":0,"/vaddr":6443919448,"@id":"RtlpIsDrainRequired"}
 {"/rva":262124,"/size":148,"/vaddr":6442713068,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/rva":362404,"/size":76,"/vaddr":6442813348,"@id":"RtlpOptimizeConditionVariableWaitList"}
-{"/rva":954784,"/size":96,"/vaddr":6443405728,"@id":"RtlpUnWaitCriticalSection"}
+{"/rva":954432,"/size":96,"/vaddr":6443405376,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":548748,"/size":92,"/vaddr":6442999692,"@id":"RtlpUpdateUCRIndexInsert"}
-{"/rva":910888,"/size":120,"/vaddr":6443361832,"@id":"SetAssertBufferPtrinPeb"}
+{"/rva":910840,"/size":120,"/vaddr":6443361784,"@id":"SetAssertBufferPtrinPeb"}
 {"/rva":88996,"/size":80,"/vaddr":6442539940,"@id":"TppCheckForTransactions"}
 {"/rva":201104,"/size":96,"/vaddr":6442652048,"@id":"TppIopValidateIo"}
 {"/rva":665232,"/size":32,"/vaddr":6443116176,"@id":"ZwRegisterThreadTerminatePort"}

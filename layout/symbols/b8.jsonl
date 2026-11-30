@@ -1,4 +1,4 @@
-{"/rva":1180348,"/size":0,"/vaddr":6443631292,"@id":"??_C@_06FIAELKPP@HEAP?3?5?$AA@"}
+{"/rva":1180236,"/size":0,"/vaddr":6443631180,"@id":"??_C@_06FIAELKPP@HEAP?3?5?$AA@"}
 {"/rva":1166496,"/size":0,"/vaddr":6443617440,"@id":"??_C@_1CC@CLPLLKPB@?$AA?3?$AA?3?$AA?$CF?$AAh?$AAs?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":543968,"/size":76,"/vaddr":6442994912,"@id":"EtwpPopulatePrivateEnableInfoFromGuidEntry"}
 {"/rva":313680,"/size":128,"/vaddr":6442764624,"@id":"EtwpStopLoggerInstance"}
@@ -16,10 +16,10 @@
 {"/procedure_size":29,"/rva":691529,"/size":29,"/vaddr":6443142473,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/rva":238336,"/size":188,"/vaddr":6442689280,"@id":"RtlFindMessage"}
 {"/rva":263488,"/size":308,"/vaddr":6442714432,"@id":"RtlIntegerToUnicode"}
-{"/procedure_size":58,"/rva":964252,"/size":58,"/vaddr":6443415196,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
-{"/rva":1042304,"/size":16,"/vaddr":6443493248,"@id":"RtlWakeAddressAllNoFence"}
+{"/procedure_size":58,"/rva":963900,"/size":58,"/vaddr":6443414844,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
+{"/rva":1041952,"/size":16,"/vaddr":6443492896,"@id":"RtlWakeAddressAllNoFence"}
 {"/rva":1146912,"/size":0,"/vaddr":6443597856,"@id":"RtlpDosPRNDevice"}
-{"/rva":992480,"/size":816,"/vaddr":6443443424,"@id":"RtlpExtendedHeapInformationGenerator"}
+{"/rva":992128,"/size":816,"/vaddr":6443443072,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/rva":419004,"/size":48,"/vaddr":6442869948,"@id":"RtlpHpLargeAllocSizeInternal"}
 {"/rva":1467336,"/size":0,"/vaddr":6443918280,"@id":"RtlpHpNullGUID"}
 {"/rva":531008,"/size":96,"/vaddr":6442981952,"@id":"RtlpUpdateUCRIndexRemove"}

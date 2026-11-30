@@ -12,9 +12,9 @@
 {"/rva":44224,"/size":404,"/vaddr":6442495168,"@id":"RtlpFindNextActivationContextSection"}
 {"/rva":413808,"/size":72,"/vaddr":6442864752,"@id":"RtlpHpVsSubsegmentFree"}
 {"/rva":505240,"/size":228,"/vaddr":6442956184,"@id":"RtlpReferenceCurrentDirectory"}
-{"/rva":908808,"/size":176,"/vaddr":6443359752,"@id":"SignalStartWerSvc"}
+{"/rva":908760,"/size":176,"/vaddr":6443359704,"@id":"SignalStartWerSvc"}
 {"/rva":1147120,"/size":0,"/vaddr":6443598064,"@id":"TppWorkpCleanupGroupMemberVFuncs"}
-{"/rva":1182512,"/size":0,"/vaddr":6443633456,"@id":"__imp_NtQueryValueKey"}
+{"/rva":1182400,"/size":0,"/vaddr":6443633344,"@id":"__imp_NtQueryValueKey"}
 {"/rva":1170832,"/size":0,"/vaddr":6443621776,"@id":"__real@3c7007887af0cbbc"}
 {"/rva":1175208,"/size":0,"/vaddr":6443626152,"@id":"__real@411e848000000000"}
 {"/procedure_size":81,"/rva":616232,"/size":81,"/vaddr":6443067176,"@id":"write_multi_char"}

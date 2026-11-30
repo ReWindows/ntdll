@@ -1,6 +1,6 @@
 {"/rva":1280840,"/size":0,"/vaddr":6443731784,"@id":"??_C@_0BO@JAFJPGLC@heap_failure_usage_after_free?$AA@"}
 {"/rva":1180072,"/size":0,"/vaddr":6443631016,"@id":"??_C@_0CF@EKBLGBJB@DLL?5?$CFwZ?5was?5redirected?5to?5?$CFwZ?5by@"}
-{"/rva":1240264,"/size":0,"/vaddr":6443691208,"@id":"??_C@_0CP@DCGNIHIC@AVRF?3?5Cannot?5load?5?$CFws?5from?5arbit@"}
+{"/rva":1240152,"/size":0,"/vaddr":6443691096,"@id":"??_C@_0CP@DCGNIHIC@AVRF?3?5Cannot?5load?5?$CFws?5from?5arbit@"}
 {"/rva":1253080,"/size":0,"/vaddr":6443704024,"@id":"??_C@_0DE@BCAMAILI@RTL?3?5Acquire?5Exclusive?5Sem?5Timeo@"}
 {"/rva":1285208,"/size":0,"/vaddr":6443736152,"@id":"??_C@_0DE@MMBFEMDH@Non?9Dedicated?5free?5list?5element?5@"}
 {"/rva":1163504,"/size":0,"/vaddr":6443614448,"@id":"??_C@_1BO@GEKCLFLB@?$AA?2?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AA?5?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
@@ -14,14 +14,14 @@
 {"/rva":492008,"/size":84,"/vaddr":6442942952,"@id":"LdrpInitialize"}
 {"/rva":658544,"/size":0,"/vaddr":6443109488,"@id":"NtCommitEnlistment"}
 {"/rva":1466656,"/size":0,"/vaddr":6443917600,"@id":"RtlCriticalSectionDebugSList"}
-{"/rva":988528,"/size":100,"/vaddr":6443439472,"@id":"RtlHpQuerySegmentHeapRoutine"}
-{"/rva":1026400,"/size":44,"/vaddr":6443477344,"@id":"RtlSetProcessPlaceholderCompatibilityMode"}
+{"/rva":988176,"/size":100,"/vaddr":6443439120,"@id":"RtlHpQuerySegmentHeapRoutine"}
+{"/rva":1026048,"/size":44,"/vaddr":6443476992,"@id":"RtlSetProcessPlaceholderCompatibilityMode"}
 {"/rva":449888,"/size":128,"/vaddr":6442900832,"@id":"RtlUnicodeToMultiByteN"}
 {"/rva":1465168,"/size":0,"/vaddr":6443916112,"@id":"RtlpCurDirRef"}
-{"/rva":1019616,"/size":100,"/vaddr":6443470560,"@id":"RtlpHandleInvalidUserCallTarget"}
-{"/procedure_size":471,"/rva":1024740,"/size":471,"/vaddr":6443475684,"@id":"RtlpHeapTrkTrackStack"}
+{"/rva":1019264,"/size":100,"/vaddr":6443470208,"@id":"RtlpHandleInvalidUserCallTarget"}
+{"/procedure_size":471,"/rva":1024388,"/size":471,"/vaddr":6443475332,"@id":"RtlpHeapTrkTrackStack"}
 {"/rva":415028,"/size":108,"/vaddr":6442865972,"@id":"RtlpHpVaMgrRangeFree"}
-{"/rva":1051796,"/size":104,"/vaddr":6443502740,"@id":"RtlpMuiRegResizeLanguageList"}
+{"/rva":1051444,"/size":104,"/vaddr":6443502388,"@id":"RtlpMuiRegResizeLanguageList"}
 {"/rva":495284,"/size":96,"/vaddr":6442946228,"@id":"RtlpOpenBaseImageFileOptionsKey"}
 {"/rva":485120,"/size":192,"/vaddr":6442936064,"@id":"RtlxRemoveInvertedFunctionTable"}
 {"/rva":666768,"/size":32,"/vaddr":6443117712,"@id":"ZwSetInformationTransactionManager"}

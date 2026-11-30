@@ -1,4 +1,4 @@
-{"/rva":1230952,"/size":0,"/vaddr":6443681896,"@id":"??_C@_1CM@KAPIJJGN@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAx?$AAi?$AAt?$AA?$AA@"}
+{"/rva":1230840,"/size":0,"/vaddr":6443681784,"@id":"??_C@_1CM@KAPIJJGN@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAx?$AAi?$AAt?$AA?$AA@"}
 {"/rva":252672,"/size":336,"/vaddr":6442703616,"@id":"LdrpGetRcConfig"}
 {"/procedure_size":57,"/rva":682416,"/size":57,"/vaddr":6443133360,"@id":"LdrpHandleProtectedDelayload$fin$0"}
 {"/rva":1459008,"/size":0,"/vaddr":6443909952,"@id":"LdrpOriginalAppPackagesPath"}
@@ -10,9 +10,9 @@
 {"/rva":380672,"/size":228,"/vaddr":6442831616,"@id":"RtlpCSparseBitmapPageCommit"}
 {"/rva":122652,"/size":100,"/vaddr":6442573596,"@id":"RtlpHpSegFreeRangeRemove"}
 {"/rva":374048,"/size":320,"/vaddr":6442824992,"@id":"RtlpHpVsSubsegmentWalk"}
-{"/rva":1047476,"/size":456,"/vaddr":6443498420,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
-{"/rva":1004740,"/size":444,"/vaddr":6443455684,"@id":"RtlpSetupExtendedBlock"}
-{"/rva":1017264,"/size":32,"/vaddr":6443468208,"@id":"UserDiagnosticProviderCallback"}
+{"/rva":1047124,"/size":456,"/vaddr":6443498068,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
+{"/rva":1004388,"/size":444,"/vaddr":6443455332,"@id":"RtlpSetupExtendedBlock"}
+{"/rva":1016912,"/size":32,"/vaddr":6443467856,"@id":"UserDiagnosticProviderCallback"}
 {"/rva":660720,"/size":32,"/vaddr":6443111664,"@id":"ZwEnumerateDriverEntries"}
 {"/rva":664496,"/size":32,"/vaddr":6443115440,"@id":"ZwQueryOpenSubKeys"}
-{"/rva":1059992,"/size":400,"/vaddr":6443510936,"@id":"_RtlpRemovePendingDeleteLanguages"}
+{"/rva":1059640,"/size":400,"/vaddr":6443510584,"@id":"_RtlpRemovePendingDeleteLanguages"}
