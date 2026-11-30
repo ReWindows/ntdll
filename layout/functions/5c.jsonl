@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165848,"/size":600,"@id":"LdrpInitializeThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658080,"/size":32,"@id":"NtIsProcessInJob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657088,"/size":32,"@id":"NtOpenProcessTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1220976,"/size":107,"@id":"PsspHandleStreamSizeCalculator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1220992,"/size":107,"@id":"PsspHandleStreamSizeCalculator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409000,"/size":128,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492560,"/size":224,"@id":"RtlConvertDeviceFamilyInfoToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":925632,"/size":224,"@id":"RtlDeNormalizeProcessParams"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":925856,"/size":384,"@id":"RtlWow64LogMessageInEventLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11616,"/size":32,"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409392,"/size":292,"@id":"RtlpHpHeapExtendContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127632,"/size":100,"@id":"RtlpMuiRegResizeLanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127648,"/size":100,"@id":"RtlpMuiRegResizeLanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74924,"/size":192,"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588272,"/size":48,"@id":"isspace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602320,"/size":64,"@id":"memchr"}

@@ -10,10 +10,10 @@
 {"/rva":889168,"/size":448,"/vaddr":6443340112,"@id":"LdrpLoadPatchImage"}
 {"/rva":667024,"/size":0,"/vaddr":6443117968,"@id":"NtQuerySecurityPolicy"}
 {"/rva":669200,"/size":0,"/vaddr":6443120144,"@id":"NtSetInformationTransaction"}
-{"/rva":1213104,"/size":400,"/vaddr":6443664048,"@id":"PssNtFreeSnapshot"}
+{"/rva":1213120,"/size":400,"/vaddr":6443664064,"@id":"PssNtFreeSnapshot"}
 {"/rva":1245520,"/size":127,"/vaddr":6443696464,"@id":"RtlFreeMemoryBlockLookaside"}
-{"/rva":1008752,"/size":96,"/vaddr":6443459696,"@id":"RtlResetMemoryZone"}
-{"/rva":1114880,"/size":112,"/vaddr":6443565824,"@id":"RtlUdiv128"}
+{"/rva":1008768,"/size":96,"/vaddr":6443459712,"@id":"RtlResetMemoryZone"}
+{"/rva":1114896,"/size":112,"/vaddr":6443565840,"@id":"RtlUdiv128"}
 {"/rva":336608,"/size":96,"/vaddr":6442787552,"@id":"RtlUnlockMemoryBlockLookaside"}
 {"/procedure_size":160,"/rva":720350,"/size":160,"/vaddr":6443171294,"@id":"RtlpHeapTrkHash"}
 {"/rva":291264,"/size":516,"/vaddr":6442742208,"@id":"RtlpHpAllocVA"}
@@ -23,6 +23,6 @@
 {"/rva":664560,"/size":32,"/vaddr":6443115504,"@id":"ZwMapCMFModule"}
 {"/rva":668304,"/size":32,"/vaddr":6443119248,"@id":"ZwSaveKey"}
 {"/rva":669808,"/size":32,"/vaddr":6443120752,"@id":"ZwSetTimerEx"}
-{"/procedure_size":56,"/rva":1037796,"/size":56,"/vaddr":6443488740,"@id":"_MuiRegAllocArray"}
+{"/procedure_size":56,"/rva":1037812,"/size":56,"/vaddr":6443488756,"@id":"_MuiRegAllocArray"}
 {"/rva":40424,"/size":320,"/vaddr":6442491368,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}
 {"/rva":1572864,"/size":0,"/vaddr":6444023808,"@id":"_pctype"}

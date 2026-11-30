@@ -15,13 +15,13 @@
 {"/rva":667600,"/size":0,"/vaddr":6443118544,"@id":"NtRegisterProtocolAddressInformation"}
 {"/rva":670768,"/size":0,"/vaddr":6443121712,"@id":"NtUnmapViewOfSectionEx"}
 {"/rva":654928,"/size":16,"/vaddr":6443105872,"@id":"NtdllDialogWndProc_A"}
-{"/rva":1071284,"/size":548,"/vaddr":6443522228,"@id":"RtlDebugGetUserInfoHeap"}
+{"/rva":1071300,"/size":548,"/vaddr":6443522244,"@id":"RtlDebugGetUserInfoHeap"}
 {"/rva":575296,"/size":244,"/vaddr":6443026240,"@id":"RtlDnsHostNameToComputerName"}
 {"/rva":562928,"/size":80,"/vaddr":6443013872,"@id":"RtlEraseUnicodeString"}
 {"/procedure_size":94,"/rva":697708,"/size":94,"/vaddr":6443148652,"@id":"RtlGetImageFileMachines$fin$1"}
-{"/procedure_size":29,"/rva":1208910,"/size":29,"/vaddr":6443659854,"@id":"RtlSetIoCompletionCallback$fin$0"}
+{"/procedure_size":29,"/rva":1208926,"/size":29,"/vaddr":6443659870,"@id":"RtlSetIoCompletionCallback$fin$0"}
 {"/rva":433312,"/size":32,"/vaddr":6442884256,"@id":"RtlpCompareActivationContextDataTOCEntryById"}
-{"/rva":1055456,"/size":0,"/vaddr":6443506400,"@id":"RtlpCompareProtectedPolicyEntry"}
+{"/rva":1055472,"/size":0,"/vaddr":6443506416,"@id":"RtlpCompareProtectedPolicyEntry"}
 {"/rva":285800,"/size":692,"/vaddr":6442736744,"@id":"RtlpExtendHeap"}
 {"/rva":105828,"/size":260,"/vaddr":6442556772,"@id":"RtlpFindGuidInSection"}
 {"/rva":718622,"/size":106,"/vaddr":6443169566,"@id":"RtlpMuiRegGetLanginfoTypeNSpec"}

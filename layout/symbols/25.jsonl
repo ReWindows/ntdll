@@ -4,7 +4,7 @@
 {"/rva":1575632,"/size":0,"/vaddr":6444026576,"@id":"?dazSupported@?1??_control87@@9@9"}
 {"/rva":518000,"/size":240,"/vaddr":6442968944,"@id":"AlpcFreeCompletionListMessage"}
 {"/rva":105280,"/size":288,"/vaddr":6442556224,"@id":"ApiSetResolveToHost"}
-{"/rva":1100488,"/size":48,"/vaddr":6443551432,"@id":"ComposeHangulLV"}
+{"/rva":1100504,"/size":48,"/vaddr":6443551448,"@id":"ComposeHangulLV"}
 {"/rva":477536,"/size":256,"/vaddr":6442928480,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
 {"/rva":554448,"/size":176,"/vaddr":6443005392,"@id":"EtwEventWriteNoRegistration"}
 {"/rva":887704,"/size":975,"/vaddr":6443338648,"@id":"LdrQueryProcessModuleInformationEx2"}
@@ -12,8 +12,8 @@
 {"/rva":174020,"/size":532,"/vaddr":6442624964,"@id":"LdrpResolveDllName"}
 {"/rva":564988,"/size":100,"/vaddr":6443015932,"@id":"NormBuffer__AppendEx"}
 {"/rva":661360,"/size":0,"/vaddr":6443112304,"@id":"NtCreateLowBoxToken"}
-{"/rva":1223576,"/size":180,"/vaddr":6443674520,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
-{"/rva":1157488,"/size":272,"/vaddr":6443608432,"@id":"RtlCompressBufferLZNT1"}
+{"/rva":1223592,"/size":180,"/vaddr":6443674536,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
+{"/rva":1157504,"/size":272,"/vaddr":6443608448,"@id":"RtlCompressBufferLZNT1"}
 {"/rva":67504,"/size":64,"/vaddr":6442518448,"@id":"RtlEqualSid"}
 {"/rva":49600,"/size":0,"/vaddr":6442500544,"@id":"RtlInitAnsiString"}
 {"/rva":922336,"/size":16,"/vaddr":6443373280,"@id":"RtlWriteMemoryStream"}
@@ -21,8 +21,8 @@
 {"/rva":719872,"/size":48,"/vaddr":6443170816,"@id":"RtlpLocateXStateChunk"}
 {"/rva":932828,"/size":272,"/vaddr":6443383772,"@id":"RtlpQueryProcessMachine"}
 {"/rva":1280896,"/size":0,"/vaddr":6443731840,"@id":"RtlpTheEmptyActivationContextData"}
-{"/rva":1206336,"/size":0,"/vaddr":6443657280,"@id":"RtlpTpETWCallbackStart"}
-{"/rva":1176924,"/size":132,"/vaddr":6443627868,"@id":"Xp10ScatteredReadBytes"}
+{"/rva":1206352,"/size":0,"/vaddr":6443657296,"@id":"RtlpTpETWCallbackStart"}
+{"/rva":1176940,"/size":132,"/vaddr":6443627884,"@id":"Xp10ScatteredReadBytes"}
 {"/rva":659120,"/size":32,"/vaddr":6443110064,"@id":"ZwAlertThreadByThreadId"}
 {"/rva":661488,"/size":32,"/vaddr":6443112432,"@id":"ZwCreatePagingFile"}
 {"/rva":1291746,"/size":0,"/vaddr":6443742690,"@id":"__lconv_static_null"}

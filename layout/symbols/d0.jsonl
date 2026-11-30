@@ -9,7 +9,7 @@
 {"/rva":33620,"/size":140,"/vaddr":6442484564,"@id":"LdrIsResItemExist"}
 {"/rva":475792,"/size":0,"/vaddr":6442926736,"@id":"LdrProcessInitializationComplete"}
 {"/rva":103984,"/size":548,"/vaddr":6442554928,"@id":"LdrpPreprocessDllName"}
-{"/rva":1100644,"/size":152,"/vaddr":6443551588,"@id":"NormBuffer__AppendAndSortDecomposed"}
+{"/rva":1100660,"/size":152,"/vaddr":6443551604,"@id":"NormBuffer__AppendAndSortDecomposed"}
 {"/rva":654544,"/size":32,"/vaddr":6443105488,"@id":"NpCreateSection"}
 {"/rva":657376,"/size":0,"/vaddr":6443108320,"@id":"NtFsControlFile"}
 {"/rva":669552,"/size":0,"/vaddr":6443120496,"@id":"NtSetSecurityObject"}
@@ -20,12 +20,12 @@
 {"/rva":462336,"/size":128,"/vaddr":6442913280,"@id":"RtlQueryFeatureUsageNotificationSubscriptions"}
 {"/rva":543216,"/size":16,"/vaddr":6442994160,"@id":"RtlRunOnceInitialize"}
 {"/procedure_size":185,"/rva":885380,"/size":185,"/vaddr":6443336324,"@id":"RtlStringExHandleOtherFlagsW"}
-{"/rva":1048536,"/size":360,"/vaddr":6443499480,"@id":"RtlpHpOverrideGCInterval"}
+{"/rva":1048552,"/size":360,"/vaddr":6443499496,"@id":"RtlpHpOverrideGCInterval"}
 {"/rva":216048,"/size":20,"/vaddr":6442666992,"@id":"RtlpHpSegLfhAllocate"}
-{"/rva":977296,"/size":480,"/vaddr":6443428240,"@id":"RtlpIsEmptyImageFileOptionsKey"}
+{"/rva":977312,"/size":480,"/vaddr":6443428256,"@id":"RtlpIsEmptyImageFileOptionsKey"}
 {"/rva":1600976,"/size":0,"/vaddr":6444051920,"@id":"RtlpLowFragHeapGlobalFlags"}
 {"/rva":330868,"/size":92,"/vaddr":6442781812,"@id":"TppJobpValidateJob"}
-{"/rva":1168764,"/size":1188,"/vaddr":6443619708,"@id":"Xp10ExecuteHuffmanEncode"}
+{"/rva":1168780,"/size":1188,"/vaddr":6443619724,"@id":"Xp10ExecuteHuffmanEncode"}
 {"/rva":663728,"/size":32,"/vaddr":6443114672,"@id":"ZwGetNlsSectionPtr"}
 {"/rva":664784,"/size":32,"/vaddr":6443115728,"@id":"ZwNotifyChangeKey"}
 {"/rva":665136,"/size":32,"/vaddr":6443116080,"@id":"ZwOpenKeyedEvent"}

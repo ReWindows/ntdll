@@ -14,11 +14,11 @@
 {"/rva":345184,"/size":368,"/vaddr":6442796128,"@id":"RtlCopyContext"}
 {"/rva":294688,"/size":3220,"/vaddr":6442745632,"@id":"RtlCreateHeap"}
 {"/rva":563376,"/size":480,"/vaddr":6443014320,"@id":"RtlExpandHashTable"}
-{"/rva":1011824,"/size":848,"/vaddr":6443462768,"@id":"RtlFindClearBits"}
+{"/rva":1011840,"/size":848,"/vaddr":6443462784,"@id":"RtlFindClearBits"}
 {"/rva":559360,"/size":48,"/vaddr":6443010304,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/rva":1114592,"/size":288,"/vaddr":6443565536,"@id":"RtlUnicodeStringToUTF8String"}
+{"/rva":1114608,"/size":288,"/vaddr":6443565552,"@id":"RtlUnicodeStringToUTF8String"}
 {"/procedure_size":101,"/rva":957572,"/size":101,"/vaddr":6443408516,"@id":"RtlWideCharArrayCopyStringWorker#1"}
-{"/rva":1136080,"/size":64,"/vaddr":6443587024,"@id":"RtlpNtCreateKey"}
+{"/rva":1136096,"/size":64,"/vaddr":6443587040,"@id":"RtlpNtCreateKey"}
 {"/rva":337072,"/size":96,"/vaddr":6442788016,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":309840,"/size":100,"/vaddr":6442760784,"@id":"TpCancelAsyncIoOperation"}
 {"/procedure_size":149,"/rva":694750,"/size":149,"/vaddr":6443145694,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}

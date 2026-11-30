@@ -6,7 +6,7 @@
 {"/rva":184524,"/size":196,"/vaddr":6442635468,"@id":"LdrpGenSecurityCookie"}
 {"/rva":1598168,"/size":0,"/vaddr":6444049112,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":70200,"/size":456,"/vaddr":6442521144,"@id":"LdrpProcessWork"}
-{"/rva":968612,"/size":216,"/vaddr":6443419556,"@id":"LdrpTraceLoadMUIDll"}
+{"/rva":968620,"/size":216,"/vaddr":6443419564,"@id":"LdrpTraceLoadMUIDll"}
 {"/rva":666896,"/size":0,"/vaddr":6443117840,"@id":"NtQueryPortInformationProcess"}
 {"/rva":424000,"/size":208,"/vaddr":6442874944,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/rva":110880,"/size":416,"/vaddr":6442561824,"@id":"RtlValidAcl"}
@@ -17,7 +17,7 @@
 {"/rva":419720,"/size":152,"/vaddr":6442870664,"@id":"RtlpHpVaMgrCtxAllocatorReference"}
 {"/rva":466332,"/size":68,"/vaddr":6442917276,"@id":"RtlpHpVsChunkSetUnusedBytes"}
 {"/rva":1297552,"/size":0,"/vaddr":6443748496,"@id":"RtlpLfhBucketIndexMap"}
-{"/rva":1153668,"/size":1828,"/vaddr":6443604612,"@id":"RtlpLowFragHeapFlushCaches"}
+{"/rva":1153684,"/size":1828,"/vaddr":6443604628,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/rva":931868,"/size":180,"/vaddr":6443382812,"@id":"RtlpQueryCriticalSectionOwner64"}
 {"/rva":314720,"/size":628,"/vaddr":6442765664,"@id":"RtlpTpWorkCallback"}
 {"/rva":492016,"/size":384,"/vaddr":6442942960,"@id":"RtlpWow64SetContextOnAmd64"}

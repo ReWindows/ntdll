@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84688,"/size":192,"@id":"ApiSetpSearchForApiSetHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1196427,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1196443,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372400,"/size":48,"@id":"EtwpFreeStreamIndexMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":978188,"/size":188,"@id":"LdrProcessRelocationBlockLongLong"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978204,"/size":188,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":272,"@id":"LdrpFindLoadedDllByAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400688,"/size":320,"@id":"MD5Update"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305684,"/size":172,"@id":"RtlCSparseBitmapBitmaskWrite"}
@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":364832,"/size":432,"@id":"RtlCutoverTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405328,"/size":160,"@id":"RtlDelete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649936,"/size":16,"@id":"RtlInitializeAtomPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989760,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989776,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556412,"/size":192,"@id":"RtlpHpLargeAllocSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717024,"/size":320,"@id":"RtlpInitCodePageTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91848,"/size":148,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431928,"/size":68,"@id":"RtlpOptimizeConditionVariableWaitList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1000496,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1000512,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287952,"/size":96,"@id":"RtlpUpdateUCRIndexInsert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":952368,"/size":128,"@id":"SetAssertBufferPtrinPeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218248,"/size":88,"@id":"TppCheckForTransactions"}

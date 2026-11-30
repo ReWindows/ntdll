@@ -19,7 +19,7 @@
 {"/rva":1253424,"/size":0,"/vaddr":6443704368,"@id":"LdrpLocalProcess"}
 {"/rva":1600720,"/size":0,"/vaddr":6444051664,"@id":"LdrpUnloadIndex"}
 {"/rva":480176,"/size":328,"/vaddr":6442931120,"@id":"RtlActivateActivationContextEx"}
-{"/rva":1086944,"/size":112,"/vaddr":6443537888,"@id":"RtlComputeLfnChecksum"}
+{"/rva":1086960,"/size":112,"/vaddr":6443537904,"@id":"RtlComputeLfnChecksum"}
 {"/rva":528912,"/size":80,"/vaddr":6442979856,"@id":"RtlContinueLongJump"}
 {"/rva":489216,"/size":240,"/vaddr":6442940160,"@id":"RtlNtStatusToDosErrorNoTeb"}
 {"/rva":547024,"/size":12,"/vaddr":6442997968,"@id":"RtlNumberGenericTableElements"}
@@ -28,7 +28,7 @@
 {"/rva":508832,"/size":96,"/vaddr":6442959776,"@id":"RtlpDeleteData"}
 {"/rva":327968,"/size":212,"/vaddr":6442778912,"@id":"RtlpInitializeWnf"}
 {"/rva":1254976,"/size":0,"/vaddr":6443705920,"@id":"RtlpTheEmptyActivationContextWrapped"}
-{"/rva":998412,"/size":356,"/vaddr":6443449356,"@id":"RtlpValidLabelSubjectContext"}
+{"/rva":998428,"/size":356,"/vaddr":6443449372,"@id":"RtlpValidLabelSubjectContext"}
 {"/rva":669264,"/size":32,"/vaddr":6443120208,"@id":"ZwSetInformationVirtualMemory"}
 {"/rva":602064,"/size":48,"/vaddr":6443053008,"@id":"longjmp"}
 {"/rva":877912,"/size":244,"/vaddr":6443328856,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

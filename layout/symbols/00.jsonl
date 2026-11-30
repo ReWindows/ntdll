@@ -4,7 +4,7 @@
 {"/rva":203452,"/size":612,"/vaddr":6442654396,"@id":"LdrpGetDllPath"}
 {"/rva":47696,"/size":296,"/vaddr":6442498640,"@id":"LdrpQueryValueKey"}
 {"/rva":177432,"/size":76,"/vaddr":6442628376,"@id":"LdrpValidateEntrySection"}
-{"/rva":1194240,"/size":208,"/vaddr":6443645184,"@id":"MD4Final"}
+{"/rva":1194256,"/size":208,"/vaddr":6443645200,"@id":"MD4Final"}
 {"/rva":664848,"/size":0,"/vaddr":6443115792,"@id":"NtNotifyChangeSession"}
 {"/rva":655456,"/size":16,"/vaddr":6443106400,"@id":"NtdllListBoxWndProcWorker"}
 {"/rva":964768,"/size":768,"/vaddr":6443415712,"@id":"RtlAddFunctionTable"}
@@ -13,14 +13,14 @@
 {"/procedure_size":35,"/rva":687742,"/size":35,"/vaddr":6443138686,"@id":"RtlQueryEnvironmentVariable$fin$0"}
 {"/rva":101136,"/size":288,"/vaddr":6442552080,"@id":"RtlUnicodeStringToAnsiString"}
 {"/rva":676208,"/size":32,"/vaddr":6443127152,"@id":"RtlpExecuteHandlerForException"}
-{"/rva":1149948,"/size":184,"/vaddr":6443600892,"@id":"RtlpFlsClonePrepare"}
+{"/rva":1149964,"/size":184,"/vaddr":6443600908,"@id":"RtlpFlsClonePrepare"}
 {"/rva":650592,"/size":48,"/vaddr":6443101536,"@id":"RtlpFtFeatureConfigChangeCallback"}
 {"/rva":421992,"/size":464,"/vaddr":6442872936,"@id":"RtlpHpLfhBucketActivate"}
 {"/rva":1602008,"/size":0,"/vaddr":6444052952,"@id":"RtlpHpStackTraceProviderHandle"}
-{"/rva":1229736,"/size":104,"/vaddr":6443680680,"@id":"RtlpQueryDiskWriteConstraintPolicy"}
-{"/rva":1034480,"/size":3316,"/vaddr":6443485424,"@id":"RtlpSetUserPreferredUILanguages"}
+{"/rva":1229752,"/size":104,"/vaddr":6443680696,"@id":"RtlpQueryDiskWriteConstraintPolicy"}
+{"/rva":1034496,"/size":3316,"/vaddr":6443485440,"@id":"RtlpSetUserPreferredUILanguages"}
 {"/rva":1254272,"/size":0,"/vaddr":6443705216,"@id":"SbSupportedOsList"}
-{"/rva":1205328,"/size":12,"/vaddr":6443656272,"@id":"TpDbgSetLogRoutine"}
+{"/rva":1205344,"/size":12,"/vaddr":6443656288,"@id":"TpDbgSetLogRoutine"}
 {"/rva":222332,"/size":432,"/vaddr":6442673276,"@id":"TppCallbackCheckThreadAfterCallback"}
 {"/rva":659056,"/size":32,"/vaddr":6443110000,"@id":"ZwAlertResumeThread"}
 {"/rva":623856,"/size":40,"/vaddr":6443074800,"@id":"_statfp"}

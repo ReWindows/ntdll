@@ -14,13 +14,13 @@
 {"/rva":665392,"/size":0,"/vaddr":6443116336,"@id":"NtOpenSemaphore"}
 {"/rva":666992,"/size":0,"/vaddr":6443117936,"@id":"NtQuerySecurityObject"}
 {"/rva":876848,"/size":48,"/vaddr":6443327792,"@id":"RtlDosLongPathNameToRelativeNtPathName_U_WithStatus"}
-{"/rva":1016320,"/size":912,"/vaddr":6443467264,"@id":"RtlFindSetBitsAndClearEx"}
+{"/rva":1016336,"/size":912,"/vaddr":6443467280,"@id":"RtlFindSetBitsAndClearEx"}
 {"/rva":72384,"/size":1676,"/vaddr":6442523328,"@id":"RtlGetThreadPreferredUILanguages"}
 {"/rva":50408,"/size":252,"/vaddr":6442501352,"@id":"RtlpGetPolicyValueForSystemCapability"}
 {"/rva":1255552,"/size":0,"/vaddr":6443706496,"@id":"RtlpWin32NtUncRootSlash"}
 {"/rva":203328,"/size":64,"/vaddr":6442654272,"@id":"TpIsTimerSet"}
 {"/rva":215304,"/size":120,"/vaddr":6442666248,"@id":"TppTimerpValidateTimer"}
-{"/rva":1175452,"/size":348,"/vaddr":6443626396,"@id":"Xp10ReadMtfHeader"}
+{"/rva":1175468,"/size":348,"/vaddr":6443626412,"@id":"Xp10ReadMtfHeader"}
 {"/rva":659408,"/size":32,"/vaddr":6443110352,"@id":"ZwAlpcConnectPort"}
 {"/rva":660112,"/size":32,"/vaddr":6443111056,"@id":"ZwAssignProcessToJobObject"}
 {"/rva":638068,"/size":244,"/vaddr":6443089012,"@id":"_soutput_s"}
