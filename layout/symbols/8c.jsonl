@@ -3,13 +3,13 @@
 {"/rva":1261520,"/size":0,"/vaddr":6443712464,"@id":"??_C@_1KA@BFMIEKLO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":848520,"/size":264,"/vaddr":6443299464,"@id":"LdrpLogFatalLdrEtwEvent"}
 {"/rva":393052,"/size":236,"/vaddr":6442843996,"@id":"LdrpLogLoadFailureEtwEvent"}
-{"/rva":955840,"/size":832,"/vaddr":6443406784,"@id":"RtlAddResourceAttributeAce"}
+{"/rva":956016,"/size":848,"/vaddr":6443406960,"@id":"RtlAddResourceAttributeAce"}
 {"/rva":670720,"/size":0,"/vaddr":6443121664,"@id":"RtlCopyMemory"}
 {"/rva":52880,"/size":128,"/vaddr":6442503824,"@id":"RtlEqualDomainName"}
-{"/rva":964944,"/size":416,"/vaddr":6443415888,"@id":"RtlExtractBitMap"}
+{"/rva":965136,"/size":416,"/vaddr":6443416080,"@id":"RtlExtractBitMap"}
 {"/rva":450272,"/size":316,"/vaddr":6442901216,"@id":"RtlGuardCheckExceptionHandler"}
 {"/rva":464160,"/size":80,"/vaddr":6442915104,"@id":"RtlSetCriticalSectionSpinCount"}
-{"/rva":975664,"/size":80,"/vaddr":6443426608,"@id":"RtlSetPortableOperatingSystem"}
+{"/rva":975856,"/size":80,"/vaddr":6443426800,"@id":"RtlSetPortableOperatingSystem"}
 {"/rva":25908,"/size":80,"/vaddr":6442476852,"@id":"RtlpCSparseBitmapLock"}
 {"/rva":405528,"/size":232,"/vaddr":6442856472,"@id":"RtlpDecRefWnfNameSubscription"}
 {"/procedure_size":28,"/rva":538844,"/size":28,"/vaddr":6442989788,"@id":"RtlpGetCorrelationVectorBufferLength"}

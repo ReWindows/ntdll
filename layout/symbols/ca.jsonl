@@ -1,7 +1,7 @@
 {"/rva":1251800,"/size":0,"/vaddr":6443702744,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW@"}
 {"/rva":1231408,"/size":0,"/vaddr":6443682352,"@id":"??_C@_1BC@GIBDEHH@?$AAN?$AAo?$AAt?$AAe?$AAb?$AAo?$AAo?$AAk@"}
 {"/rva":1305568,"/size":0,"/vaddr":6443756512,"@id":"??_C@_1BG@CLMGIAOK@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAL?$AAa?$AAb?$AAE?$AAx@"}
-{"/rva":1116708,"/size":69,"/vaddr":6443567652,"@id":"EtwpCheckForEnoughStackSpace"}
+{"/rva":1116900,"/size":69,"/vaddr":6443567844,"@id":"EtwpCheckForEnoughStackSpace"}
 {"/procedure_size":27,"/rva":675552,"/size":27,"/vaddr":6443126496,"@id":"LdrpGetFileSizeFromLoadAsDataTable$fin$0"}
 {"/rva":1482784,"/size":0,"/vaddr":6443933728,"@id":"LdrpLargePageDllKeyHandle"}
 {"/rva":1488616,"/size":0,"/vaddr":6443939560,"@id":"NlsMbOemCodePageTag"}
@@ -14,13 +14,13 @@
 {"/rva":72352,"/size":64,"/vaddr":6442523296,"@id":"RtlLogStackBackTraceEx"}
 {"/rva":431328,"/size":384,"/vaddr":6442882272,"@id":"RtlQueryPackageClaims"}
 {"/rva":107296,"/size":64,"/vaddr":6442558240,"@id":"RtlReleaseRelativeName"}
-{"/rva":1147692,"/size":844,"/vaddr":6443598636,"@id":"RtlStackDbContextSerialize"}
+{"/rva":1147884,"/size":844,"/vaddr":6443598828,"@id":"RtlStackDbContextSerialize"}
 {"/rva":1475904,"/size":0,"/vaddr":6443926848,"@id":"RtlpLowFragHeapRandomData"}
-{"/rva":975572,"/size":92,"/vaddr":6443426516,"@id":"RtlpRecordBootStatusData"}
+{"/rva":975764,"/size":92,"/vaddr":6443426708,"@id":"RtlpRecordBootStatusData"}
 {"/rva":482176,"/size":32,"/vaddr":6442933120,"@id":"RtlpSearchProtectedPolicyEntry"}
 {"/rva":1163264,"/size":0,"/vaddr":6443614208,"@id":"RtlpSlashSlashDot"}
 {"/rva":93664,"/size":48,"/vaddr":6442544608,"@id":"RtlxOemStringToUnicodeSize"}
 {"/procedure_size":28,"/rva":679648,"/size":28,"/vaddr":6443130592,"@id":"TppCleanupGroupRemoveMember$fin$0"}
-{"/rva":1123956,"/size":128,"/vaddr":6443574900,"@id":"TppETWPoolThreadMin"}
+{"/rva":1124148,"/size":128,"/vaddr":6443575092,"@id":"TppETWPoolThreadMin"}
 {"/rva":656640,"/size":32,"/vaddr":6443107584,"@id":"ZwStartProfile"}
 {"/rva":852872,"/size":0,"/vaddr":6443303816,"@id":"_tlgDefineProvider_annotation__TlgRtlpCapChkTraceLoggingProviderProv"}

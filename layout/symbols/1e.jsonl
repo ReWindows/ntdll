@@ -6,7 +6,7 @@
 {"/rva":897588,"/size":140,"/vaddr":6443348532,"@id":"AVrfpSnapAlreadyLoadedDlls"}
 {"/rva":933488,"/size":128,"/vaddr":6443384432,"@id":"LdrResFindResource"}
 {"/rva":218816,"/size":1296,"/vaddr":6442669760,"@id":"LdrpLoadResourceFromAlternativeModule"}
-{"/rva":1046780,"/size":72,"/vaddr":6443497724,"@id":"NormBuffer__RewindOutputCharacter"}
+{"/rva":1046972,"/size":72,"/vaddr":6443497916,"@id":"NormBuffer__RewindOutputCharacter"}
 {"/rva":646432,"/size":0,"/vaddr":6443097376,"@id":"NtAlpcConnectPort"}
 {"/rva":558400,"/size":96,"/vaddr":6443009344,"@id":"RtlCapabilityCheckForSingleSessionSku"}
 {"/rva":516880,"/size":80,"/vaddr":6442967824,"@id":"RtlConvertSharedToExclusive"}
@@ -15,9 +15,9 @@
 {"/rva":329712,"/size":368,"/vaddr":6442780656,"@id":"RtlNtStatusToDosError"}
 {"/rva":25988,"/size":168,"/vaddr":6442476932,"@id":"RtlpHpSegMgrAllocate"}
 {"/rva":271188,"/size":252,"/vaddr":6442722132,"@id":"RtlpLogCapabilityCheckLatency"}
-{"/rva":1068848,"/size":536,"/vaddr":6443519792,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
+{"/rva":1069040,"/size":536,"/vaddr":6443519984,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
 {"/procedure_size":104,"/rva":438448,"/size":104,"/vaddr":6442889392,"@id":"RtlpSaveX87State"}
-{"/rva":1120768,"/size":336,"/vaddr":6443571712,"@id":"TpSetDefaultPoolMaxThreads"}
+{"/rva":1120960,"/size":336,"/vaddr":6443571904,"@id":"TpSetDefaultPoolMaxThreads"}
 {"/rva":545216,"/size":96,"/vaddr":6442996160,"@id":"TppTimerpStopCallbackGeneration"}
 {"/rva":647808,"/size":32,"/vaddr":6443098752,"@id":"ZwCreateCrossVmMutant"}
 {"/rva":1488684,"/size":0,"/vaddr":6443939628,"@id":"g_isErrorOriginProviderEnabled"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460336,"/size":272,"@id":"AlpcFreeCompletionListMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108328,"/size":272,"@id":"ApiSetResolveToHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1045048,"/size":48,"@id":"ComposeHangulLV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1045240,"/size":48,"@id":"ComposeHangulLV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":272,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395472,"/size":176,"@id":"EtwEventWriteNoRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844056,"/size":869,"@id":"LdrQueryProcessModuleInformationEx2"}
@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":389220,"/size":424,"@id":"LdrpResolveDllName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525472,"/size":76,"@id":"NormBuffer__AppendEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648224,"/size":32,"@id":"NtCreateLowBoxToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1140848,"/size":180,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1099264,"/size":272,"@id":"RtlCompressBufferLZNT1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1141040,"/size":180,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1099456,"/size":272,"@id":"RtlCompressBufferLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230160,"/size":52,"@id":"RtlEqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86768,"/size":60,"@id":"RtlInitAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117272,"/size":664,"@id":"RtlpFindUnicodeStringInSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007752,"/size":44,"@id":"RtlpLocateXStateChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1123268,"/size":156,"@id":"RtlpTpETWCallbackStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007944,"/size":44,"@id":"RtlpLocateXStateChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1123460,"/size":156,"@id":"RtlpTpETWCallbackStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616272,"/size":312,"@id":"xtow_s"}

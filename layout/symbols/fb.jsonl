@@ -12,11 +12,11 @@
 {"/rva":647360,"/size":0,"/vaddr":6443098304,"@id":"NtCommitComplete"}
 {"/rva":641872,"/size":16,"/vaddr":6443092816,"@id":"NtdllButtonWndProc_W"}
 {"/rva":1472404,"/size":0,"/vaddr":6443923348,"@id":"OemDefaultChar"}
-{"/rva":1035168,"/size":64,"/vaddr":6443486112,"@id":"RtlGetConsoleSessionForegroundProcessId"}
+{"/rva":1035360,"/size":64,"/vaddr":6443486304,"@id":"RtlGetConsoleSessionForegroundProcessId"}
 {"/rva":4112,"/size":216,"/vaddr":6442455056,"@id":"RtlLargeIntegerToChar"}
 {"/rva":880512,"/size":784,"/vaddr":6443331456,"@id":"RtlQuerySecurityObject"}
 {"/rva":547152,"/size":0,"/vaddr":6442998096,"@id":"RtlWow64CallFunction64"}
-{"/rva":957376,"/size":400,"/vaddr":6443408320,"@id":"RtlpAddKnownObjectAce"}
+{"/rva":957568,"/size":400,"/vaddr":6443408512,"@id":"RtlpAddKnownObjectAce"}
 {"/rva":1478592,"/size":0,"/vaddr":6443929536,"@id":"RtlpForceCSDebugInfoCreation"}
 {"/rva":520224,"/size":256,"/vaddr":6442971168,"@id":"RtlpModuleEnumeratorCallback"}
 {"/rva":516836,"/size":44,"/vaddr":6442967780,"@id":"RtlpValidateSidBuffer"}
