@@ -3,10 +3,10 @@
 {"/rva":1463344,"/size":0,"/vaddr":6443914288,"@id":"LdrpIsSecureProcess"}
 {"/rva":1457728,"/size":0,"/vaddr":6443908672,"@id":"NlsLeadByteInfoTable"}
 {"/rva":1187024,"/size":0,"/vaddr":6443637968,"@id":"NullGuid"}
-{"/rva":541120,"/size":0,"/vaddr":6442992064,"@id":"RtlDestroyEnvironment"}
-{"/rva":557760,"/size":32,"/vaddr":6443008704,"@id":"RtlFindLeastSignificantBit"}
+{"/rva":541136,"/size":0,"/vaddr":6442992080,"@id":"RtlDestroyEnvironment"}
+{"/rva":557776,"/size":32,"/vaddr":6443008720,"@id":"RtlFindLeastSignificantBit"}
 {"/rva":458528,"/size":64,"/vaddr":6442909472,"@id":"RtlInitStrongEnumerationHashTable"}
-{"/rva":531376,"/size":16,"/vaddr":6442982320,"@id":"RtlIsPartialPlaceholder"}
+{"/rva":531392,"/size":16,"/vaddr":6442982336,"@id":"RtlIsPartialPlaceholder"}
 {"/rva":360736,"/size":156,"/vaddr":6442811680,"@id":"RtlMultiByteToUnicodeN"}
 {"/rva":1041696,"/size":616,"/vaddr":6443492640,"@id":"RtlRaiseCustomSystemEventTrigger"}
 {"/rva":40000,"/size":68,"/vaddr":6442490944,"@id":"RtlSectionTableFromVirtualAddress"}
@@ -17,6 +17,6 @@
 {"/rva":1466464,"/size":0,"/vaddr":6443917408,"@id":"RtlpLockedMemoryBlockLookasideCount"}
 {"/rva":179384,"/size":72,"/vaddr":6442630328,"@id":"RtlpTpResumeImpersonation"}
 {"/rva":911132,"/size":524,"/vaddr":6443362076,"@id":"SendMessageToWERService"}
-{"/procedure_size":72,"/rva":520792,"/size":72,"/vaddr":6442971736,"@id":"TimeToDaysAndFraction"}
-{"/rva":520352,"/size":96,"/vaddr":6442971296,"@id":"TppPoolRemoveWorker"}
-{"/rva":669040,"/size":32,"/vaddr":6443119984,"@id":"ZwSetInformationTransaction"}
+{"/procedure_size":72,"/rva":520808,"/size":72,"/vaddr":6442971752,"@id":"TimeToDaysAndFraction"}
+{"/rva":520368,"/size":96,"/vaddr":6442971312,"@id":"TppPoolRemoveWorker"}
+{"/rva":669056,"/size":32,"/vaddr":6443120000,"@id":"ZwSetInformationTransaction"}

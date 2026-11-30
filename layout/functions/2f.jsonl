@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331156,"/size":48,"@id":"EtwpAcquireGuidEntryExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1106844,"/size":1428,"@id":"MD4Transform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1034440,"/size":108,"@id":"Normalization__GetFirstDecomposedCharPlane0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656800,"/size":32,"@id":"NtQueryKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670224,"/size":32,"@id":"NtThawRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535520,"/size":16,"@id":"RtlAddSIDToBoundaryDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656816,"/size":32,"@id":"NtQueryKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670240,"/size":32,"@id":"NtThawRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535536,"/size":16,"@id":"RtlAddSIDToBoundaryDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":990896,"/size":16,"@id":"RtlEnumProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140832,"/size":144,"@id":"RtlIntegerToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10336,"/size":16,"@id":"RtlIsGenericTableEmptyAvl"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":693110,"/size":50,"@id":"RtlpSetRequestedFrontEndHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":914105,"/size":32,"@id":"ShipAssert$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357848,"/size":104,"@id":"StringCbLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483324,"/size":148,"@id":"TraceLoggingRegisterEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483340,"/size":148,"@id":"TraceLoggingRegisterEx"}

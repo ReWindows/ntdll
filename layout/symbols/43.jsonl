@@ -1,11 +1,11 @@
-{"/rva":1279568,"/size":0,"/vaddr":6443730512,"@id":"??_C@_0EA@FDEEKDFG@?5?$CK?$CK?$CK?5Restarting?5wait?5on?5critsec?5@"}
-{"/rva":660016,"/size":0,"/vaddr":6443110960,"@id":"NtAlpcCreateResourceReserve"}
-{"/rva":662992,"/size":0,"/vaddr":6443113936,"@id":"NtEnumerateBootEntries"}
-{"/rva":669456,"/size":0,"/vaddr":6443120400,"@id":"NtSetSystemEnvironmentValueEx"}
+{"/rva":1279712,"/size":0,"/vaddr":6443730656,"@id":"??_C@_0EA@FDEEKDFG@?5?$CK?$CK?$CK?5Restarting?5wait?5on?5critsec?5@"}
+{"/rva":660032,"/size":0,"/vaddr":6443110976,"@id":"NtAlpcCreateResourceReserve"}
+{"/rva":663008,"/size":0,"/vaddr":6443113952,"@id":"NtEnumerateBootEntries"}
+{"/rva":669472,"/size":0,"/vaddr":6443120416,"@id":"NtSetSystemEnvironmentValueEx"}
 {"/rva":96432,"/size":0,"/vaddr":6442547376,"@id":"NtdllpFreeStringRoutine"}
-{"/rva":672176,"/size":224,"/vaddr":6443123120,"@id":"RtlCallEnclave"}
+{"/rva":672192,"/size":224,"/vaddr":6443123136,"@id":"RtlCallEnclave"}
 {"/procedure_size":70,"/rva":691615,"/size":70,"/vaddr":6443142559,"@id":"RtlGetUserInfoHeap$fin$1"}
-{"/rva":565408,"/size":140,"/vaddr":6443016352,"@id":"RtlUnlockCurrentThread"}
+{"/rva":565424,"/size":140,"/vaddr":6443016368,"@id":"RtlUnlockCurrentThread"}
 {"/rva":84704,"/size":476,"/vaddr":6442535648,"@id":"RtlpHpSegFree"}
 {"/rva":1066000,"/size":140,"/vaddr":6443516944,"@id":"RtlpHpStackDbLogStackDbSnapshot"}
 {"/rva":1089228,"/size":92,"/vaddr":6443540172,"@id":"RtlpHpTlLogGCScheduled"}
@@ -14,6 +14,6 @@
 {"/rva":1117244,"/size":0,"/vaddr":6443568188,"@id":"RtlpTpETWCallbackStop"}
 {"/rva":1463040,"/size":0,"/vaddr":6443913984,"@id":"TlsExpansionBitMap"}
 {"/rva":84128,"/size":84,"/vaddr":6442535072,"@id":"TpPostWork"}
-{"/rva":630404,"/size":12,"/vaddr":6443081348,"@id":"_filbuf_s"}
-{"/rva":626112,"/size":124,"/vaddr":6443077056,"@id":"_sptype"}
-{"/rva":629988,"/size":184,"/vaddr":6443080932,"@id":"_wctomb_s_l"}
+{"/rva":630420,"/size":12,"/vaddr":6443081364,"@id":"_filbuf_s"}
+{"/rva":626128,"/size":124,"/vaddr":6443077072,"@id":"_sptype"}
+{"/rva":630004,"/size":184,"/vaddr":6443080948,"@id":"_wctomb_s_l"}

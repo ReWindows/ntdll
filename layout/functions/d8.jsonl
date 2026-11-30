@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":489616,"/size":192,"@id":"CompatCachepLookupCdb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489632,"/size":192,"@id":"CompatCachepLookupCdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690603,"/size":53,"@id":"EvtIntReportEventWorker$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1027816,"/size":56,"@id":"GetUTF32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146112,"/size":7824,"@id":"LdrpLoadDependentModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":928880,"/size":248,"@id":"LdrpSpecialCacheTypeHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540180,"/size":48,"@id":"NormBuffer__Append"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663504,"/size":32,"@id":"NtFreezeRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586624,"/size":48,"@id":"RtlAddAccessDeniedAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492048,"/size":240,"@id":"RtlDowncaseUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540196,"/size":48,"@id":"NormBuffer__Append"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663520,"/size":32,"@id":"NtFreezeRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586640,"/size":48,"@id":"RtlAddAccessDeniedAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492064,"/size":240,"@id":"RtlDowncaseUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404896,"/size":36,"@id":"RtlGetSuiteMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":955872,"/size":32,"@id":"RtlIsCriticalSectionLocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447120,"/size":468,"@id":"RtlValidateHeap"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401428,"/size":116,"@id":"RtlpHpLfhBucketInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":893084,"/size":84,"@id":"RtlpQueryCriticalSectionOwnerInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685052,"/size":32,"@id":"RtlpReAllocateHeap$filt$4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544112,"/size":112,"@id":"TpReleaseCleanupGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":544128,"/size":112,"@id":"TpReleaseCleanupGroup"}
