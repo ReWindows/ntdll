@@ -8,13 +8,13 @@
 {"/rva":666464,"/size":0,"/vaddr":6443117408,"@id":"NtPrePrepareEnlistment"}
 {"/rva":671648,"/size":0,"/vaddr":6443122592,"@id":"NtVdmControl"}
 {"/rva":875456,"/size":384,"/vaddr":6443326400,"@id":"RtlAppxIsFileOwnedByTrustedInstaller"}
-{"/rva":1158208,"/size":416,"/vaddr":6443609152,"@id":"RtlDecompressBufferLZNT1"}
+{"/rva":1158224,"/size":416,"/vaddr":6443609168,"@id":"RtlDecompressBufferLZNT1"}
 {"/rva":1258680,"/size":0,"/vaddr":6443709624,"@id":"RtlDecompressFragmentProcs"}
 {"/rva":491920,"/size":48,"/vaddr":6442942864,"@id":"RtlDosPathNameToNtPathName_U_WithStatus"}
 {"/rva":555776,"/size":64,"/vaddr":6443006720,"@id":"RtlFreeUserStack"}
 {"/rva":562400,"/size":16,"/vaddr":6443013344,"@id":"RtlWnfDllUnloadCallback"}
-{"/rva":1058148,"/size":596,"/vaddr":6443509092,"@id":"RtlpCopyLegacyContextArm64"}
-{"/rva":997320,"/size":440,"/vaddr":6443448264,"@id":"RtlpFilterSacl"}
+{"/rva":1058164,"/size":596,"/vaddr":6443509108,"@id":"RtlpCopyLegacyContextArm64"}
+{"/rva":997336,"/size":440,"/vaddr":6443448280,"@id":"RtlpFilterSacl"}
 {"/rva":718112,"/size":148,"/vaddr":6443169056,"@id":"RtlpInitUppercaseTables"}
 {"/procedure_size":45,"/rva":691883,"/size":45,"/vaddr":6443142827,"@id":"RtlpReAllocateHeap$filt$0"}
 {"/rva":221580,"/size":800,"/vaddr":6442672524,"@id":"TppCallbackEpilog"}

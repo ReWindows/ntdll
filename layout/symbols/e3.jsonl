@@ -7,10 +7,10 @@
 {"/rva":1598368,"/size":0,"/vaddr":6444049312,"@id":"LdrpSystem32"}
 {"/rva":518624,"/size":320,"/vaddr":6442969568,"@id":"RtlDuplicateUnicodeString"}
 {"/rva":67616,"/size":192,"/vaddr":6442518560,"@id":"RtlGetSystemTimePrecise"}
-{"/rva":985456,"/size":16,"/vaddr":6443436400,"@id":"RtlResetRtlTranslations"}
-{"/rva":955080,"/size":312,"/vaddr":6443406024,"@id":"RtlResetStackOverflow"}
+{"/rva":985472,"/size":16,"/vaddr":6443436416,"@id":"RtlResetRtlTranslations"}
+{"/rva":955096,"/size":312,"/vaddr":6443406040,"@id":"RtlResetStackOverflow"}
 {"/rva":545360,"/size":496,"/vaddr":6442996304,"@id":"RtlVerifyVersionInfo"}
-{"/procedure_size":101,"/rva":957940,"/size":101,"/vaddr":6443408884,"@id":"RtlWideCharArrayCopyStringWorker"}
+{"/procedure_size":101,"/rva":957956,"/size":101,"/vaddr":6443408900,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/rva":77340,"/size":1608,"/vaddr":6442528284,"@id":"RtlpCombineAcls"}
 {"/rva":463284,"/size":192,"/vaddr":6442914228,"@id":"RtlpFcReferenceFeatureConfigurationBuffers"}
 {"/rva":407852,"/size":88,"/vaddr":6442858796,"@id":"RtlpHpLargeWalkHeap"}

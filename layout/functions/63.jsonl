@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":505984,"/size":168,"@id":"EtwWriteUMSecurityEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":953260,"/size":100,"@id":"HashStringToDwordCaseInsensitiveLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953276,"/size":100,"@id":"HashStringToDwordCaseInsensitiveLen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660896,"/size":32,"@id":"NtAssignProcessToJobObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667392,"/size":32,"@id":"NtQueryInstallUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669792,"/size":32,"@id":"NtSetInformationIoRing"}
@@ -7,14 +7,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562800,"/size":80,"@id":"RtlIsEnclaveFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206928,"/size":272,"@id":"RtlRunOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512288,"/size":96,"@id":"RtlSetAllBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930768,"/size":376,"@id":"RtlSetProcessDebugInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930784,"/size":376,"@id":"RtlSetProcessDebugInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404864,"/size":512,"@id":"RtlSplay"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044168,"/size":452,"@id":"RtlpAllocateTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044184,"/size":452,"@id":"RtlpAllocateTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419740,"/size":304,"@id":"RtlpHpRegisterEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101748,"/size":44,"@id":"RtlpIsUtf8Process"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326380,"/size":84,"@id":"RtlpTpWaitRundown"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1006960,"/size":376,"@id":"RtlpValidAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007580,"/size":112,"@id":"RtlpValidCompoundAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006976,"/size":376,"@id":"RtlpValidAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007596,"/size":112,"@id":"RtlpValidCompoundAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692575,"/size":46,"@id":"TppAllocAlpcCompletion$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676688,"/size":96,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638232,"/size":220,"@id":"_safecrt_wctomb_s"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":880560,"/size":672,"@id":"DbgUiConvertStateChangeStructureWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881584,"/size":32,"@id":"DbgUiSetThreadDebugObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":880576,"/size":672,"@id":"DbgUiConvertStateChangeStructureWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881600,"/size":32,"@id":"DbgUiSetThreadDebugObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204536,"/size":704,"@id":"EtwpUpdateEnableInfoAndCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145600,"/size":1376,"@id":"LdrpAccessResourceDataNoMultipleLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174600,"/size":236,"@id":"LdrpRecordModuleDependency"}
@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":391216,"/size":108,"@id":"RtlpDiskSpeedInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692252,"/size":72,"@id":"RtlpHpReAllocWithExceptionProtection$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335904,"/size":64,"@id":"RtlpLocateModuleSectionInLockedSectionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":955832,"/size":220,"@id":"RtlpWnfCalculateAndSetNextTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955848,"/size":220,"@id":"RtlpWnfCalculateAndSetNextTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499952,"/size":336,"@id":"RtlpWow64GetContextOnAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195064,"/size":136,"@id":"TppWorkWait"}
-{"/cfg_edges":[],"/instructions":[],"/rva":955488,"/size":16,"@id":"WinSqmCommonDatapointSetDWORD64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1161416,"/size":2576,"@id":"Xp10BuildAndWriteHuffmanTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955504,"/size":16,"@id":"WinSqmCommonDatapointSetDWORD64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1161432,"/size":2576,"@id":"Xp10BuildAndWriteHuffmanTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601488,"/size":32,"@id":"iswlower"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565904,"/size":196,"@id":"punycode_encode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611264,"/size":96,"@id":"wcsstr"}

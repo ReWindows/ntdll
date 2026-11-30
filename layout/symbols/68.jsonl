@@ -9,11 +9,11 @@
 {"/rva":1593728,"/size":0,"/vaddr":6444044672,"@id":"RegistryInfoCritSect"}
 {"/rva":505584,"/size":272,"/vaddr":6442956528,"@id":"RtlFindExportedRoutineByName"}
 {"/rva":57120,"/size":1088,"/vaddr":6442508064,"@id":"RtlIpv6StringToAddressW"}
-{"/rva":1082224,"/size":163,"/vaddr":6443533168,"@id":"RtlIsNameInUnUpcasedExpression"}
+{"/rva":1082240,"/size":163,"/vaddr":6443533184,"@id":"RtlIsNameInUnUpcasedExpression"}
 {"/procedure_size":32,"/rva":688545,"/size":32,"/vaddr":6443139489,"@id":"RtlQueryEnvironmentVariable$filt$1"}
 {"/rva":513616,"/size":192,"/vaddr":6442964560,"@id":"RtlRandomEx"}
-{"/procedure_size":75,"/rva":1100721,"/size":75,"/vaddr":6443551665,"@id":"RtlReportFatalFailure$filt$0"}
-{"/procedure_size":33,"/rva":885674,"/size":33,"/vaddr":6443336618,"@id":"RtlSetEnvironmentStrings$fin$1"}
+{"/procedure_size":75,"/rva":1100737,"/size":75,"/vaddr":6443551681,"@id":"RtlReportFatalFailure$filt$0"}
+{"/procedure_size":33,"/rva":885690,"/size":33,"/vaddr":6443336634,"@id":"RtlSetEnvironmentStrings$fin$1"}
 {"/rva":332656,"/size":48,"/vaddr":6442783600,"@id":"RtlUpdateClonedCriticalSection"}
 {"/rva":506880,"/size":176,"/vaddr":6442957824,"@id":"RtlpCheckForSameCurdir"}
 {"/rva":676928,"/size":48,"/vaddr":6443127872,"@id":"RtlpExceptionHandler"}
@@ -21,6 +21,6 @@
 {"/procedure_size":110,"/rva":690971,"/size":110,"/vaddr":6443141915,"@id":"TppWorkerThread$fin$10"}
 {"/rva":320928,"/size":112,"/vaddr":6442771872,"@id":"TppWorkpValidateWork"}
 {"/rva":659264,"/size":32,"/vaddr":6443110208,"@id":"ZwSetInformationObject"}
-{"/rva":1238028,"/size":324,"/vaddr":6443688972,"@id":"_BuildCumulativeOverlayFilePath"}
+{"/rva":1238044,"/size":324,"/vaddr":6443688988,"@id":"_BuildCumulativeOverlayFilePath"}
 {"/rva":593456,"/size":96,"/vaddr":6443044400,"@id":"_wcsicmp"}
 {"/rva":1598496,"/size":0,"/vaddr":6444049440,"@id":"g_pShimEngineModule"}

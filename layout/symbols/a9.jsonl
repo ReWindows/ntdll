@@ -1,4 +1,4 @@
-{"/rva":1419536,"/size":0,"/vaddr":6443870480,"@id":"??_C@_0BO@JAFJPGLC@heap_failure_usage_after_free@"}
+{"/rva":1419456,"/size":0,"/vaddr":6443870400,"@id":"??_C@_0BO@JAFJPGLC@heap_failure_usage_after_free@"}
 {"/rva":1413208,"/size":0,"/vaddr":6443864152,"@id":"??_C@_0N@KPBPFGKB@FrontEndHeap@"}
 {"/rva":380964,"/size":1452,"/vaddr":6442831908,"@id":"EtwpAddLogHeaderToLogFile"}
 {"/procedure_size":29,"/rva":699203,"/size":29,"/vaddr":6443150147,"@id":"LdrVerifyImageMatchesChecksumEx$filt$1"}
@@ -8,7 +8,7 @@
 {"/rva":87176,"/size":56,"/vaddr":6442538120,"@id":"NLS_UPCASE"}
 {"/rva":657520,"/size":0,"/vaddr":6443108464,"@id":"NtQueryInformationThread"}
 {"/rva":657776,"/size":0,"/vaddr":6443108720,"@id":"NtSetEventBoostPriority"}
-{"/procedure_size":215,"/rva":1072951,"/size":215,"/vaddr":6443523895,"@id":"RtlDebugQueryTagHeap$fin$1"}
+{"/procedure_size":215,"/rva":1072967,"/size":215,"/vaddr":6443523911,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/procedure_size":30,"/rva":693296,"/size":30,"/vaddr":6443144240,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/rva":540656,"/size":48,"/vaddr":6442991600,"@id":"RtlGetFullPathName_U"}
 {"/rva":193952,"/size":728,"/vaddr":6442644896,"@id":"RtlGetVersion"}
@@ -24,4 +24,4 @@
 {"/rva":593888,"/size":160,"/vaddr":6443044832,"@id":"_wcsnset_s"}
 {"/rva":600784,"/size":240,"/vaddr":6443051728,"@id":"fabs"}
 {"/rva":342232,"/size":616,"/vaddr":6442793176,"@id":"vDbgPrintExWithPrefixInternal"}
-{"/rva":879212,"/size":144,"/vaddr":6443330156,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/rva":879228,"/size":144,"/vaddr":6443330172,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

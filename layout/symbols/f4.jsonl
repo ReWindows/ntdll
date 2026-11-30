@@ -17,10 +17,10 @@
 {"/rva":670048,"/size":0,"/vaddr":6443120992,"@id":"NtSetInformationVirtualMemory"}
 {"/rva":671392,"/size":0,"/vaddr":6443122336,"@id":"NtUnloadKey"}
 {"/rva":671712,"/size":0,"/vaddr":6443122656,"@id":"NtWaitForDebugEvent"}
-{"/rva":988304,"/size":288,"/vaddr":6443439248,"@id":"PfxInsertPrefix"}
+{"/rva":988320,"/size":288,"/vaddr":6443439264,"@id":"PfxInsertPrefix"}
 {"/rva":450208,"/size":288,"/vaddr":6442901152,"@id":"RtlAllocateAndInitializeSid"}
 {"/rva":476056,"/size":120,"/vaddr":6442927000,"@id":"RtlGuardCheckImageBase"}
-{"/rva":885312,"/size":362,"/vaddr":6443336256,"@id":"RtlSetEnvironmentStrings"}
+{"/rva":885328,"/size":362,"/vaddr":6443336272,"@id":"RtlSetEnvironmentStrings"}
 {"/rva":463476,"/size":116,"/vaddr":6442914420,"@id":"RtlpFcBufferManagerReferenceBuffers"}
 {"/rva":276216,"/size":80,"/vaddr":6442727160,"@id":"RtlpHpReAllocWithExceptionProtection"}
 {"/rva":1593504,"/size":0,"/vaddr":6444044448,"@id":"RtlpProtectedHeapsListBuffer"}

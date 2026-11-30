@@ -3,7 +3,7 @@
 {"/rva":1373296,"/size":0,"/vaddr":6443824240,"@id":"??_C@_0EA@OCPKFPKK@Init?5routine?5?$CFp?5for?5DLL?5?$CC?$CFwZ?$CC?5f@"}
 {"/rva":1304888,"/size":0,"/vaddr":6443755832,"@id":"??_C@_1BK@DBDEIDLH@?$AAK?$AAE?$AAR?$AAN?$AAE?$AAL?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":1390128,"/size":0,"/vaddr":6443841072,"@id":"??_C@_1DK@EOBOFKDB@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
-{"/rva":935232,"/size":212,"/vaddr":6443386176,"@id":"AVrfDllUnloadNotification"}
+{"/rva":935248,"/size":212,"/vaddr":6443386192,"@id":"AVrfDllUnloadNotification"}
 {"/rva":342096,"/size":64,"/vaddr":6442793040,"@id":"DbgPrintEx"}
 {"/rva":337864,"/size":88,"/vaddr":6442788808,"@id":"EtwpGetKmRegHandle"}
 {"/procedure_size":36,"/rva":688583,"/size":36,"/vaddr":6443139527,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
@@ -23,8 +23,8 @@
 {"/rva":1604056,"/size":0,"/vaddr":6444055000,"@id":"RtlpLDPreviousPage"}
 {"/rva":1592768,"/size":0,"/vaddr":6444043712,"@id":"RtlpRandomExAuxVarY"}
 {"/rva":1303840,"/size":0,"/vaddr":6443754784,"@id":"RtlpSmMessageInfo"}
-{"/procedure_size":33,"/rva":946944,"/size":33,"/vaddr":6443397888,"@id":"RtlpWow64SuspendThreadWorker"}
+{"/procedure_size":33,"/rva":946960,"/size":33,"/vaddr":6443397904,"@id":"RtlpWow64SuspendThreadWorker"}
 {"/rva":658608,"/size":32,"/vaddr":6443109552,"@id":"ZwAddAtom"}
 {"/procedure_size":113,"/rva":74324,"/size":113,"/vaddr":6442525268,"@id":"_SafeAllocBlob"}
-{"/rva":1297240,"/size":0,"/vaddr":6443748184,"@id":"__imp_NtCreateFile"}
+{"/rva":1297232,"/size":0,"/vaddr":6443748176,"@id":"__imp_NtCreateFile"}
 {"/rva":628560,"/size":28,"/vaddr":6443079504,"@id":"_ultoa_s"}

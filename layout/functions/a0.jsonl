@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":563392,"/size":32,"@id":"AlpcUnregisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384732,"/size":420,"@id":"EtwpCreateFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376488,"/size":856,"@id":"EtwpInitLoggerContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1200276,"/size":842,"@id":"EtwpTraceUmEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1200292,"/size":842,"@id":"EtwpTraceUmEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689424,"/size":29,"@id":"LdrShutdownThread$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476752,"/size":96,"@id":"LdrpInitializationComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560288,"/size":112,"@id":"LdrpValidateIntegrityContinuity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1213952,"/size":688,"@id":"PssNtQuerySnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1213968,"/size":688,"@id":"PssNtQuerySnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393504,"/size":288,"@id":"RtlAcquireResourceShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471088,"/size":164,"@id":"RtlCharToInteger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404080,"/size":160,"@id":"RtlDeleteElementGenericTable"}
@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":550384,"/size":64,"@id":"RtlLocateLegacyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547856,"/size":16,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538048,"/size":48,"@id":"RtlSetBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060744,"/size":568,"@id":"RtlpCheckBusyBlockTail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060760,"/size":568,"@id":"RtlpCheckBusyBlockTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358200,"/size":392,"@id":"RtlpCheckRelativeDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1137608,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1137624,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553456,"/size":16,"@id":"SwitchedRtlGetVersion_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695269,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1177568,"/size":312,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1177584,"/size":312,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
