@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":274048,"/size":76,"@id":"EtwEventRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683102,"/size":30,"@id":"LdrVerifyImageMatchesChecksumEx$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683358,"/size":30,"@id":"LdrVerifyImageMatchesChecksumEx$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466352,"/size":68,"@id":"LdrpUnmapModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654416,"/size":32,"@id":"NtPropagationFailed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645568,"/size":32,"@id":"NtSetInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654656,"/size":32,"@id":"NtPropagationFailed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645808,"/size":32,"@id":"NtSetInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137056,"/size":448,"@id":"RtlAcquireSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488208,"/size":620,"@id":"RtlCreateUserStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493056,"/size":240,"@id":"RtlIpv6AddressToStringExA"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":524928,"/size":80,"@id":"RtlSetControlSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509328,"/size":32,"@id":"RtlTryAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365048,"/size":88,"@id":"RtlpDereferenceAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015180,"/size":76,"@id":"RtlpGetBlockInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":984204,"/size":340,"@id":"RtlpGetCompleteLanguageFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015452,"/size":76,"@id":"RtlpGetBlockInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984476,"/size":340,"@id":"RtlpGetCompleteLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518580,"/size":108,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322148,"/size":156,"@id":"TppCritSetThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637232,"/size":16,"@id":"_flsbuf_s"}
