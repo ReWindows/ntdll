@@ -7,5 +7,7 @@
 {"@id":"RtlValidAcl","symbol_ids":["RtlValidAcl"]}
 {"@id":"RtlpAllocateHeap","symbol_ids":["RtlpAllocateHeap"]}
 {"@id":"RtlpHpAllocWithExceptionProtection","symbol_ids":["RtlpHpAllocWithExceptionProtection"]}
+{"@id":"RtlpHpTagContextFindFreeTag","symbol_ids":["RtlpHpTagContextFindFreeTag"]}
+{"@id":"RtlpHpVaMgrCtxAllocatorReference","symbol_ids":["RtlpHpVaMgrCtxAllocatorReference"]}
 {"@id":"RtlpLowFragHeapFlushCaches","symbol_ids":["RtlpLowFragHeapFlushCaches"]}
 {"@id":"RtlpTpWorkCallback","symbol_ids":["RtlpTpWorkCallback"]}

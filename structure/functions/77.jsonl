@@ -1,3 +1,4 @@
+{"@id":"GetOverlayRootFolder","symbol_ids":["GetOverlayRootFolder"]}
 {"@id":"LdrpFindOrPrepareLoadingModule","symbol_ids":["LdrpFindOrPrepareLoadingModule"]}
 {"@id":"LdrpIncrementModuleLoadCount","symbol_ids":["LdrpIncrementModuleLoadCount"]}
 {"@id":"LdrpMergeNodes","symbol_ids":["LdrpMergeNodes"]}
@@ -10,6 +11,7 @@
 {"@id":"RtlSidHashInitialize","symbol_ids":["RtlSidHashInitialize"]}
 {"@id":"RtlpCreateUserProcess","symbol_ids":["RtlpCreateUserProcess"]}
 {"@id":"RtlpGetAssemblyStorageMapRootLocation","symbol_ids":["RtlpGetAssemblyStorageMapRootLocation"]}
+{"@id":"RtlpHpMetadataHeapStart","symbol_ids":["RtlpHpMetadataHeapStart"]}
 {"@id":"RtlpLookupDynamicFunctionEntry","symbol_ids":["RtlpLookupDynamicFunctionEntry"]}
 {"@id":"RtlpPageHeapStop","symbol_ids":["RtlpPageHeapStop"]}
 {"@id":"TppAllocThreadData","symbol_ids":["TppAllocThreadData"]}

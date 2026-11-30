@@ -9,8 +9,10 @@
 {"@id":"RtlComputeCrc32","symbol_ids":["RtlComputeCrc32"]}
 {"@id":"RtlDebugGetUserInfoHeap$fin$1","symbol_ids":["RtlDebugGetUserInfoHeap$fin$1"]}
 {"@id":"RtlDosSearchPath_Ustr","symbol_ids":["RtlDosSearchPath_Ustr"]}
+{"@id":"RtlHpInitializeHeapManager","symbol_ids":["RtlHpInitializeHeapManager"]}
 {"@id":"RtlpHpSegGetDescriptorValidateSafe","symbol_ids":["RtlpHpSegGetDescriptorValidateSafe"]}
 {"@id":"RtlpHpSegLfhVsFree","symbol_ids":["RtlpHpSegLfhVsFree"]}
+{"@id":"RtlpHpStackLoggingEnabled","symbol_ids":["RtlpHpStackLoggingEnabled"]}
 {"@id":"RtlpMuiRegLoadLicInformation","symbol_ids":["RtlpMuiRegLoadLicInformation"]}
 {"@id":"TpDereferenceGlobalPool","symbol_ids":["TpDereferenceGlobalPool"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}

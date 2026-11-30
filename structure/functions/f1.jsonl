@@ -2,6 +2,7 @@
 {"@id":"LdrpFindLoadedDllByHandle","symbol_ids":["LdrpFindLoadedDllByHandle"]}
 {"@id":"LdrpGetFullPath","symbol_ids":["LdrpGetFullPath"]}
 {"@id":"LdrpLogDeprecatedDllEtwEvent","symbol_ids":["LdrpLogDeprecatedDllEtwEvent"]}
+{"@id":"NtAllocateVirtualMemoryEx","symbol_ids":["NtAllocateVirtualMemoryEx","ZwAllocateVirtualMemoryEx"]}
 {"@id":"NtQuerySemaphore","symbol_ids":["NtQuerySemaphore","ZwQuerySemaphore"]}
 {"@id":"RtlDebugZeroHeap$fin$1","symbol_ids":["RtlDebugZeroHeap$fin$1"]}
 {"@id":"RtlGetCriticalSectionRecursionCount","symbol_ids":["RtlGetCriticalSectionRecursionCount"]}

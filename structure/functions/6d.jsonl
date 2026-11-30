@@ -8,8 +8,8 @@
 {"@id":"NtQueueApcThread","symbol_ids":["NtQueueApcThread","ZwQueueApcThread"]}
 {"@id":"NtUnloadDriver","symbol_ids":["NtUnloadDriver","ZwUnloadDriver"]}
 {"@id":"NtWriteVirtualMemory","symbol_ids":["NtWriteVirtualMemory","ZwWriteVirtualMemory"]}
-{"@id":"ResCCloseRuntimeView","symbol_ids":["ResCCloseRuntimeView"]}
 {"@id":"RtlLeaveCriticalSection","symbol_ids":["RtlLeaveCriticalSection"]}
+{"@id":"RtlQueryProcessPlaceholderCompatibilityMode","symbol_ids":["RtlQueryProcessPlaceholderCompatibilityMode"]}
 {"@id":"RtlReportSilentProcessExit","symbol_ids":["RtlReportSilentProcessExit"]}
 {"@id":"RtlpMuiRegTryToAppendLanguageName","symbol_ids":["RtlpMuiRegTryToAppendLanguageName"]}
 {"@id":"RtlpNtQueryValueKey","symbol_ids":["RtlpNtQueryValueKey"]}

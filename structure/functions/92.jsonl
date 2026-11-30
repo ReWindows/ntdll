@@ -1,6 +1,7 @@
 {"@id":"LdrpInitializeProcessWrapperFilter","symbol_ids":["LdrpInitializeProcessWrapperFilter"]}
 {"@id":"LdrpQueueWork","symbol_ids":["LdrpQueueWork"]}
 {"@id":"NtSetInformationSymbolicLink","symbol_ids":["NtSetInformationSymbolicLink","ZwSetInformationSymbolicLink"]}
+{"@id":"QueryRegistryValue","symbol_ids":["QueryRegistryValue"]}
 {"@id":"RtlDestroyQueryDebugBuffer","symbol_ids":["RtlDestroyQueryDebugBuffer"]}
 {"@id":"RtlNumberOfSetBits","symbol_ids":["RtlNumberOfSetBits"]}
 {"@id":"RtlZeroHeap","symbol_ids":["RtlZeroHeap"]}

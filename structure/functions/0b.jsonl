@@ -4,6 +4,7 @@
 {"@id":"NtDisableLastKnownGood","symbol_ids":["NtDisableLastKnownGood","ZwDisableLastKnownGood"]}
 {"@id":"NtQueryInformationResourceManager","symbol_ids":["NtQueryInformationResourceManager","ZwQueryInformationResourceManager"]}
 {"@id":"NtThawTransactions","symbol_ids":["NtThawTransactions","ZwThawTransactions"]}
+{"@id":"RtlQueryRegistryValueWithFallback","symbol_ids":["RtlQueryRegistryValueWithFallback"]}
 {"@id":"RtlRaiseStatus","symbol_ids":["RtlRaiseStatus"]}
 {"@id":"RtlpHpOptIntoSegmentHeap","symbol_ids":["RtlpHpOptIntoSegmentHeap"]}
 {"@id":"RtlpHpStackTraceConfig","symbol_ids":["RtlpHpStackTraceConfig"]}

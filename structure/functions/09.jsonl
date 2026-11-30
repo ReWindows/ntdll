@@ -5,9 +5,11 @@
 {"@id":"LdrpInitialize","symbol_ids":["LdrpInitialize"]}
 {"@id":"NtCommitEnlistment","symbol_ids":["NtCommitEnlistment","ZwCommitEnlistment"]}
 {"@id":"RtlHpQuerySegmentHeapRoutine","symbol_ids":["RtlHpQuerySegmentHeapRoutine"]}
+{"@id":"RtlSetProcessPlaceholderCompatibilityMode","symbol_ids":["RtlSetProcessPlaceholderCompatibilityMode"]}
 {"@id":"RtlUnicodeToMultiByteN","symbol_ids":["RtlUnicodeToMultiByteN"]}
 {"@id":"RtlpHandleInvalidUserCallTarget","symbol_ids":["RtlpHandleInvalidUserCallTarget"]}
 {"@id":"RtlpHeapTrkTrackStack","symbol_ids":["RtlpHeapTrkTrackStack"]}
+{"@id":"RtlpHpVaMgrRangeFree","symbol_ids":["RtlpHpVaMgrRangeFree"]}
 {"@id":"RtlpMuiRegResizeLanguageList","symbol_ids":["RtlpMuiRegResizeLanguageList"]}
 {"@id":"RtlpOpenBaseImageFileOptionsKey","symbol_ids":["RtlpOpenBaseImageFileOptionsKey"]}
 {"@id":"RtlxRemoveInvertedFunctionTable","symbol_ids":["RtlxRemoveInvertedFunctionTable"]}

@@ -4,6 +4,7 @@
 {"@id":"LdrpLoadWow64","symbol_ids":["LdrpLoadWow64"]}
 {"@id":"NtRequestWaitReplyPort","symbol_ids":["NtRequestWaitReplyPort","ZwRequestWaitReplyPort"]}
 {"@id":"NtSetEvent","symbol_ids":["NtSetEvent","ZwSetEvent"]}
+{"@id":"NtdllFilteredProcessRedirectingWndProc_W","symbol_ids":["NtdllFilteredProcessRedirectingWndProc_W"]}
 {"@id":"NtdllGhostWndProc_A","symbol_ids":["NtdllGhostWndProc_A"]}
 {"@id":"RtlCopyMappedMemory","symbol_ids":["RtlCopyMappedMemory"]}
 {"@id":"RtlInitializeConditionVariable","symbol_ids":["RtlInitializeConditionVariable","RtlInitializeSRWLock","RtlRunOnceInitialize"]}

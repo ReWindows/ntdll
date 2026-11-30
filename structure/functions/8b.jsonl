@@ -2,7 +2,6 @@
 {"@id":"LdrEnumerateLoadedModules","symbol_ids":["LdrEnumerateLoadedModules"]}
 {"@id":"LdrSetDllDirectory","symbol_ids":["LdrSetDllDirectory"]}
 {"@id":"LdrpAllocateUnicodeString","symbol_ids":["LdrpAllocateUnicodeString"]}
-{"@id":"LdrpCMFRemoveFromStandbyQueue","symbol_ids":["LdrpCMFRemoveFromStandbyQueue"]}
 {"@id":"LdrpFindLoadedDll","symbol_ids":["LdrpFindLoadedDll"]}
 {"@id":"LdrpResReportResourceAccessInternalInitOnce","symbol_ids":["LdrpResReportResourceAccessInternalInitOnce"]}
 {"@id":"LdrpResSearchResourceMappedFile","symbol_ids":["LdrpResSearchResourceMappedFile"]}
@@ -17,9 +16,11 @@
 {"@id":"RtlSetThreadWorkOnBehalfTicket","symbol_ids":["RtlSetThreadWorkOnBehalfTicket"]}
 {"@id":"RtlValidateUnicodeString","symbol_ids":["RtlValidateUnicodeString"]}
 {"@id":"RtlpExtendLowFragHeapSegment","symbol_ids":["RtlpExtendLowFragHeapSegment"]}
+{"@id":"RtlpGetBootStatusPathFromRegistry","symbol_ids":["RtlpGetBootStatusPathFromRegistry"]}
 {"@id":"RtlpGetSystemDefaultUILanguage","symbol_ids":["RtlpGetSystemDefaultUILanguage"]}
 {"@id":"RtlpHpHeapDestroy","symbol_ids":["RtlpHpHeapDestroy"]}
 {"@id":"RtlpHpLfhSubsegmentSetOwner","symbol_ids":["RtlpHpLfhSubsegmentSetOwner"]}
+{"@id":"RtlpHpVsChunkSetExtraPresent","symbol_ids":["RtlpHpVsChunkSetExtraPresent"]}
 {"@id":"TpReleaseIoCompletion","symbol_ids":["TpReleaseIoCompletion"]}
 {"@id":"TppCritSetThread$fin$3","symbol_ids":["TppCritSetThread$fin$3"]}
 {"@id":"TppIopCancelPendingCallbacks","symbol_ids":["TppIopCancelPendingCallbacks"]}

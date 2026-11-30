@@ -1,4 +1,3 @@
-{"@id":"??$GetFirstEntryIndex@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@$0A@@@YAHPEAU_RESCDIRECTORY@@U_RESCACHEID@@@Z","symbol_ids":["??$GetFirstEntryIndex@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@$0A@@@YAHPEAU_RESCDIRECTORY@@U_RESCACHEID@@@Z","GetFirstEntryIndex<_RESCDIRECTORY * __ptr64,_RESCDENTRY * __ptr64,0>"]}
 {"@id":"AlpcMaxAllowedMessageLength","symbol_ids":["AlpcMaxAllowedMessageLength","_filwbuf_s"]}
 {"@id":"EtwpRegisterTpNotificationOnce","symbol_ids":["EtwpRegisterTpNotificationOnce"]}
 {"@id":"NtSetInformationThread","symbol_ids":["NtSetInformationThread","ZwSetInformationThread"]}
@@ -8,6 +7,7 @@
 {"@id":"RtlFindUnicodeSubstring","symbol_ids":["RtlFindUnicodeSubstring"]}
 {"@id":"RtlGetGroupSecurityDescriptor","symbol_ids":["RtlGetGroupSecurityDescriptor"]}
 {"@id":"RtlIoDecodeMemIoResource","symbol_ids":["RtlIoDecodeMemIoResource"]}
+{"@id":"RtlpHpVaMgrRangeCoalesce","symbol_ids":["RtlpHpVaMgrRangeCoalesce"]}
 {"@id":"RtlpLogHeapAffinityManagerEnable","symbol_ids":["RtlpLogHeapAffinityManagerEnable"]}
 {"@id":"TppWorkerThread","symbol_ids":["TppWorkerThread"]}
 {"@id":"ValidateRegistrLangType","symbol_ids":["ValidateRegistrLangType"]}

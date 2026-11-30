@@ -1,10 +1,8 @@
-{"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z"]}
 {"@id":"LdrpEnclaveAddForwarderModules","symbol_ids":["LdrpEnclaveAddForwarderModules"]}
 {"@id":"LdrpReportError","symbol_ids":["LdrpReportError"]}
 {"@id":"NtAccessCheckByTypeAndAuditAlarm","symbol_ids":["NtAccessCheckByTypeAndAuditAlarm","ZwAccessCheckByTypeAndAuditAlarm"]}
 {"@id":"NtDeleteBootEntry","symbol_ids":["NtDeleteBootEntry","ZwDeleteBootEntry"]}
 {"@id":"NtOpenKeyedEvent","symbol_ids":["NtOpenKeyedEvent","ZwOpenKeyedEvent"]}
-{"@id":"ResCKeSegmentOpenMapping","symbol_ids":["ResCKeSegmentOpenMapping"]}
 {"@id":"RtlAcquireReleaseSRWLockExclusive","symbol_ids":["RtlAcquireReleaseSRWLockExclusive"]}
 {"@id":"RtlGetSystemBootStatus","symbol_ids":["RtlGetSystemBootStatus"]}
 {"@id":"RtlInitializeBitMap","symbol_ids":["RtlInitializeBitMap"]}
@@ -12,6 +10,7 @@
 {"@id":"RtlpAllocateEnvBlock","symbol_ids":["RtlpAllocateEnvBlock"]}
 {"@id":"RtlpCreateWnfUserSubscription","symbol_ids":["RtlpCreateWnfUserSubscription"]}
 {"@id":"RtlpHeapExceptionFilter","symbol_ids":["RtlpHeapExceptionFilter"]}
+{"@id":"RtlpHpEnvAllocVA","symbol_ids":["RtlpHpEnvAllocVA"]}
 {"@id":"RtlpInsertFreeBlock","symbol_ids":["RtlpInsertFreeBlock"]}
 {"@id":"RtlpMuiRegCreateLanguageList","symbol_ids":["RtlpMuiRegCreateLanguageList"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

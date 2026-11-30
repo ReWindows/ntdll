@@ -8,6 +8,8 @@
 {"@id":"RtlResetMemoryZone","symbol_ids":["RtlResetMemoryZone"]}
 {"@id":"RtlUnlockMemoryBlockLookaside","symbol_ids":["RtlUnlockMemoryBlockLookaside"]}
 {"@id":"RtlpHeapTrkHash","symbol_ids":["RtlpHeapTrkHash"]}
+{"@id":"RtlpHpAllocVA","symbol_ids":["RtlpHpAllocVA"]}
+{"@id":"RtlpHpSegFreeRangeInsert","symbol_ids":["RtlpHpSegFreeRangeInsert"]}
 {"@id":"RtlpWow64SuspendWorker","symbol_ids":["RtlpWow64SuspendWorker"]}
 {"@id":"TpAllocCleanupGroup$fin$0","symbol_ids":["TpAllocCleanupGroup$fin$0"]}
 {"@id":"_MuiRegAllocArray","symbol_ids":["_MuiRegAllocArray"]}

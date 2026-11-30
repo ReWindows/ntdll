@@ -1,5 +1,6 @@
 {"@id":"LdrFindEntryForAddress","symbol_ids":["LdrFindEntryForAddress"]}
 {"@id":"LdrResolveDelayLoadsFromDll","symbol_ids":["LdrResolveDelayLoadsFromDll"]}
+{"@id":"LdrpComputeTlsSizeAndAlignment","symbol_ids":["LdrpComputeTlsSizeAndAlignment"]}
 {"@id":"LdrpFindLoadedDllByMapping","symbol_ids":["LdrpFindLoadedDllByMapping"]}
 {"@id":"NtCreateProcess","symbol_ids":["NtCreateProcess","ZwCreateProcess"]}
 {"@id":"NtDebugContinue","symbol_ids":["NtDebugContinue","ZwDebugContinue"]}
