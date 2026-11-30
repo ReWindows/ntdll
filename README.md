@@ -3,7 +3,7 @@
 What `ntdll` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-80 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+81 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -123,3 +123,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `1783742080-B84BFDE23194433BB9B5450961B0FCD1-1` | Windows 10.0.14393.9339 | 3 |
 | `1786204500-32F3EF4C8A0F456EB550857D075F8385-1` | Windows 10.0.14393.9418 | 3 |
 | `1788318579-5359318048F4487984023A567D4D5172-1` | Windows 10.0.14393.9514 | 3 |
+| `1791546318-61E266B296394EA2919F4B6EA46FC461-1` | Windows 10.0.14393.9612 | 3 |
