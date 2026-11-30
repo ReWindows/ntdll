@@ -2,7 +2,7 @@
 {"/rva":1186168,"/size":0,"/vaddr":6443637112,"@id":"??_C@_0BI@BLNBHLCM@LdrpGetProcedureAddress?$AA@"}
 {"/rva":1236056,"/size":0,"/vaddr":6443687000,"@id":"??_C@_0L@HOFGLFDL@LdrLoadDll?$AA@"}
 {"/rva":1170328,"/size":0,"/vaddr":6443621272,"@id":"??_C@_1DE@ECFPHGNH@?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
-{"/rva":883220,"/size":204,"/vaddr":6443334164,"@id":"LdrpMapCleanModuleView"}
+{"/rva":883236,"/size":204,"/vaddr":6443334180,"@id":"LdrpMapCleanModuleView"}
 {"/rva":1544832,"/size":0,"/vaddr":6443995776,"@id":"LdrpMrdataHeapUnprotected"}
 {"/rva":552468,"/size":224,"/vaddr":6443003412,"@id":"LdrpRelocateImage"}
 {"/rva":220164,"/size":436,"/vaddr":6442671108,"@id":"LdrpUnsuppressAddressTakenIat"}
@@ -14,9 +14,9 @@
 {"/rva":173552,"/size":0,"/vaddr":6442624496,"@id":"RtlFreeAnsiString"}
 {"/rva":672064,"/size":128,"/vaddr":6443123008,"@id":"RtlpCaptureContext2"}
 {"/rva":59812,"/size":236,"/vaddr":6442510756,"@id":"RtlpHeapGenerateRandomValue32"}
-{"/rva":1104616,"/size":388,"/vaddr":6443555560,"@id":"RtlpHpSegLargeRangeAllocate"}
-{"/rva":1078104,"/size":376,"/vaddr":6443529048,"@id":"RtlpHpTagQueryHeapsRemote"}
-{"/rva":1142524,"/size":32,"/vaddr":6443593468,"@id":"RtlpStackDbStackComparitor"}
+{"/rva":1104632,"/size":388,"/vaddr":6443555576,"@id":"RtlpHpSegLargeRangeAllocate"}
+{"/rva":1078120,"/size":376,"/vaddr":6443529064,"@id":"RtlpHpTagQueryHeapsRemote"}
+{"/rva":1142540,"/size":32,"/vaddr":6443593484,"@id":"RtlpStackDbStackComparitor"}
 {"/rva":179456,"/size":248,"/vaddr":6442630400,"@id":"TppWaitCompletion"}
 {"/rva":181472,"/size":64,"/vaddr":6442632416,"@id":"TppWorkpFree"}
 {"/rva":660320,"/size":32,"/vaddr":6443111264,"@id":"ZwCompareObjects"}

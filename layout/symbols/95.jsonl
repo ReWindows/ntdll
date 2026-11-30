@@ -9,13 +9,13 @@
 {"/rva":661568,"/size":0,"/vaddr":6443112512,"@id":"NtCreateTokenEx"}
 {"/rva":667008,"/size":0,"/vaddr":6443117952,"@id":"NtRemoveProcessDebug"}
 {"/rva":466896,"/size":848,"/vaddr":6442917840,"@id":"RtlCreateAndSetSD"}
-{"/procedure_size":54,"/rva":1008778,"/size":54,"/vaddr":6443459722,"@id":"RtlCreateUmsCompletionList$fin$0"}
+{"/procedure_size":54,"/rva":1008794,"/size":54,"/vaddr":6443459738,"@id":"RtlCreateUmsCompletionList$fin$0"}
 {"/rva":219248,"/size":304,"/vaddr":6442670192,"@id":"RtlFlsFree"}
 {"/rva":475008,"/size":32,"/vaddr":6442925952,"@id":"RtlPopFrame"}
 {"/rva":485072,"/size":24,"/vaddr":6442936016,"@id":"RtlQueryPerformanceFrequency"}
 {"/rva":369456,"/size":80,"/vaddr":6442820400,"@id":"RtlUserThreadStart"}
 {"/rva":85180,"/size":676,"/vaddr":6442536124,"@id":"RtlpHpSegReAlloc"}
-{"/rva":1073112,"/size":120,"/vaddr":6443524056,"@id":"RtlpLogHeapCreateEvent"}
+{"/rva":1073128,"/size":120,"/vaddr":6443524072,"@id":"RtlpLogHeapCreateEvent"}
 {"/rva":564180,"/size":744,"/vaddr":6443015124,"@id":"RtlpMUIEnumerateFolder"}
 {"/rva":181536,"/size":112,"/vaddr":6442632480,"@id":"TpReleaseWork"}
 {"/rva":556912,"/size":64,"/vaddr":6443007856,"@id":"TppWorkCancelPendingCallbacks"}

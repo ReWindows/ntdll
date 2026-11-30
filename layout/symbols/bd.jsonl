@@ -5,7 +5,7 @@
 {"/rva":657808,"/size":0,"/vaddr":6443108752,"@id":"NtCreateSection"}
 {"/rva":666752,"/size":0,"/vaddr":6443117696,"@id":"NtRecoverEnlistment"}
 {"/rva":491968,"/size":96,"/vaddr":6442942912,"@id":"RtlGetDaclSecurityDescriptor"}
-{"/rva":1028704,"/size":36,"/vaddr":6443479648,"@id":"RtlIdnToNameprepUnicode"}
+{"/rva":1028720,"/size":36,"/vaddr":6443479664,"@id":"RtlIdnToNameprepUnicode"}
 {"/rva":295056,"/size":88,"/vaddr":6442746000,"@id":"RtlInitializeSidEx"}
 {"/rva":539984,"/size":560,"/vaddr":6442990928,"@id":"RtlpAddVectoredHandler"}
 {"/rva":565720,"/size":548,"/vaddr":6443016664,"@id":"RtlpCopyLegacyContextX86"}
@@ -13,13 +13,13 @@
 {"/rva":1471692,"/size":0,"/vaddr":6443922636,"@id":"RtlpDisableHeapLookaside"}
 {"/rva":1151040,"/size":0,"/vaddr":6443601984,"@id":"RtlpDosAUXDevice"}
 {"/rva":1459328,"/size":0,"/vaddr":6443910272,"@id":"RtlpHpHeapGlobals"}
-{"/rva":1066304,"/size":128,"/vaddr":6443517248,"@id":"RtlpHpPerHeapStackTraceInitialize"}
+{"/rva":1066320,"/size":128,"/vaddr":6443517264,"@id":"RtlpHpPerHeapStackTraceInitialize"}
 {"/rva":381236,"/size":284,"/vaddr":6442832180,"@id":"RtlpHpSegMgrReserve"}
 {"/rva":359612,"/size":160,"/vaddr":6442810556,"@id":"RtlpResetDriveEnvironment"}
-{"/rva":894792,"/size":268,"/vaddr":6443345736,"@id":"RtlpValidateRange"}
+{"/rva":894808,"/size":268,"/vaddr":6443345752,"@id":"RtlpValidateRange"}
 {"/rva":185812,"/size":44,"/vaddr":6442636756,"@id":"TppDestroyTimer"}
-{"/rva":945808,"/size":332,"/vaddr":6443396752,"@id":"UpcaseUnicodeToMultiByteNHelper"}
-{"/rva":912664,"/size":184,"/vaddr":6443363608,"@id":"WaitForWerSvc"}
+{"/rva":945824,"/size":332,"/vaddr":6443396768,"@id":"UpcaseUnicodeToMultiByteNHelper"}
+{"/rva":912680,"/size":184,"/vaddr":6443363624,"@id":"WaitForWerSvc"}
 {"/rva":660288,"/size":32,"/vaddr":6443111232,"@id":"ZwCompactKeys"}
 {"/rva":656240,"/size":32,"/vaddr":6443107184,"@id":"ZwQueryInformationProcess"}
 {"/rva":1544712,"/size":0,"/vaddr":6443995656,"@id":"g_pfnApphelpCheckModuleProc"}

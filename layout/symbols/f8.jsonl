@@ -1,7 +1,7 @@
 {"/rva":1288024,"/size":0,"/vaddr":6443738968,"@id":"??_C@_0CO@DOLLCJPN@Invalid?5allocation?5size?5?9?5?$CFIx?5?$CIe@"}
 {"/rva":1284408,"/size":0,"/vaddr":6443735352,"@id":"??_C@_0DH@CLALMMLF@?$CK?$CK?$CK?5RtlpMuiRegLoadLicInformation@"}
 {"/rva":1183392,"/size":0,"/vaddr":6443634336,"@id":"??_C@_0DP@NBPADFJL@LDR?3MRDATA?3?5Process?5initializati@"}
-{"/rva":904680,"/size":2232,"/vaddr":6443355624,"@id":"AvrfMiniLoadDll"}
+{"/rva":904696,"/size":2232,"/vaddr":6443355640,"@id":"AvrfMiniLoadDll"}
 {"/rva":557844,"/size":252,"/vaddr":6443008788,"@id":"EtwpGenerateFileName"}
 {"/rva":862252,"/size":132,"/vaddr":6443313196,"@id":"InitSecurityCookie"}
 {"/rva":670976,"/size":144,"/vaddr":6443121920,"@id":"KiUserCallbackDispatcherHandler"}
@@ -12,15 +12,15 @@
 {"/procedure_size":139,"/rva":693317,"/size":139,"/vaddr":6443144261,"@id":"PssNtValidateDescriptor$filt$0"}
 {"/rva":436512,"/size":144,"/vaddr":6442887456,"@id":"RtlBackoff"}
 {"/rva":449856,"/size":128,"/vaddr":6442900800,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/rva":1004032,"/size":16,"/vaddr":6443454976,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/rva":1004048,"/size":16,"/vaddr":6443454992,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/rva":457584,"/size":76,"/vaddr":6442908528,"@id":"RtlLookupEntryHashTable"}
 {"/rva":281088,"/size":96,"/vaddr":6442732032,"@id":"RtlSetGroupSecurityDescriptor"}
-{"/rva":884288,"/size":0,"/vaddr":6443335232,"@id":"RtlSetMemoryStreamSize"}
+{"/rva":884304,"/size":0,"/vaddr":6443335248,"@id":"RtlSetMemoryStreamSize"}
 {"/rva":414460,"/size":88,"/vaddr":6442865404,"@id":"RtlSparseArrayElementAllocated"}
 {"/rva":443792,"/size":48,"/vaddr":6442894736,"@id":"RtlSubtreePredecessor"}
 {"/rva":409012,"/size":244,"/vaddr":6442859956,"@id":"RtlpHpVsContextInitialize"}
 {"/rva":1444480,"/size":0,"/vaddr":6443895424,"@id":"RtlpSecMemListHead"}
-{"/rva":1121248,"/size":152,"/vaddr":6443572192,"@id":"SbpParseFuncName"}
+{"/rva":1121264,"/size":152,"/vaddr":6443572208,"@id":"SbpParseFuncName"}
 {"/procedure_size":82,"/rva":687388,"/size":82,"/vaddr":6443138332,"@id":"TpAllocWork$fin$0"}
 {"/rva":84212,"/size":40,"/vaddr":6442535156,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":862080,"/size":40,"/vaddr":6443313024,"@id":"VsmEnclaveTelemetryInitOnce"}

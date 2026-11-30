@@ -9,10 +9,10 @@
 {"/rva":861004,"/size":224,"/vaddr":6443311948,"@id":"LdrpLogVsmEnclaveLdrInitializeEnclaveTelemetry"}
 {"/rva":659904,"/size":0,"/vaddr":6443110848,"@id":"NtAreMappedFilesTheSame"}
 {"/rva":660640,"/size":0,"/vaddr":6443111584,"@id":"NtCreateEnclave"}
-{"/rva":1029136,"/size":400,"/vaddr":6443480080,"@id":"RtlRemoteCall"}
+{"/rva":1029152,"/size":400,"/vaddr":6443480096,"@id":"RtlRemoteCall"}
 {"/rva":242992,"/size":828,"/vaddr":6442693936,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/rva":555104,"/size":16,"/vaddr":6443006048,"@id":"RtlTryAcquireSRWLockExclusive"}
-{"/rva":1021008,"/size":120,"/vaddr":6443471952,"@id":"RtlpGetCustomCultureData"}
+{"/rva":1021024,"/size":120,"/vaddr":6443471968,"@id":"RtlpGetCustomCultureData"}
 {"/rva":13808,"/size":80,"/vaddr":6442464752,"@id":"RtlpGetLegacyContextLength"}
 {"/rva":97732,"/size":124,"/vaddr":6442548676,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/rva":1172832,"/size":0,"/vaddr":6443623776,"@id":"RtlpRestrictedMapping"}

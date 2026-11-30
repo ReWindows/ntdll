@@ -2,7 +2,7 @@
 {"/rva":1246832,"/size":0,"/vaddr":6443697776,"@id":"??_C@_0BM@JBCICHJG@minkernel?2ntdll?2sxsisol?4cpp?$AA@"}
 {"/rva":1280544,"/size":0,"/vaddr":6443731488,"@id":"??_C@_0BM@OHMMGEEE@Conflicting?5descriptors?5?$CFp?6?$AA@"}
 {"/rva":1258768,"/size":0,"/vaddr":6443709712,"@id":"??_C@_0DO@CDJIIIPD@?6?$CK?$CK?$CK?5Assertion?5failed?3?5?$CFs?$CFs?6?$CK?$CK?$CK?5@"}
-{"/rva":926320,"/size":80,"/vaddr":6443377264,"@id":"DbgPrintReturnControlC"}
+{"/rva":926336,"/size":80,"/vaddr":6443377280,"@id":"DbgPrintReturnControlC"}
 {"/rva":329964,"/size":216,"/vaddr":6442780908,"@id":"EtwpInsertGuidEntry"}
 {"/rva":586048,"/size":272,"/vaddr":6443036992,"@id":"LdrResRelease"}
 {"/rva":585392,"/size":112,"/vaddr":6443036336,"@id":"LdrSetMUICacheType"}
@@ -11,13 +11,13 @@
 {"/procedure_size":29,"/rva":692955,"/size":29,"/vaddr":6443143899,"@id":"LdrpTouchThreadStack$filt$0"}
 {"/rva":655728,"/size":0,"/vaddr":6443106672,"@id":"NtRemoveIoCompletion"}
 {"/rva":363104,"/size":80,"/vaddr":6442814048,"@id":"RtlComputeCrc32"}
-{"/procedure_size":39,"/rva":1082206,"/size":39,"/vaddr":6443533150,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
+{"/procedure_size":39,"/rva":1082222,"/size":39,"/vaddr":6443533166,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
 {"/rva":171616,"/size":1444,"/vaddr":6442622560,"@id":"RtlDosSearchPath_Ustr"}
-{"/rva":1089708,"/size":156,"/vaddr":6443540652,"@id":"RtlHpInitializeHeapManager"}
-{"/rva":1104508,"/size":72,"/vaddr":6443555452,"@id":"RtlpHpSegGetDescriptorValidateSafe"}
+{"/rva":1089724,"/size":156,"/vaddr":6443540668,"@id":"RtlHpInitializeHeapManager"}
+{"/rva":1104524,"/size":72,"/vaddr":6443555468,"@id":"RtlpHpSegGetDescriptorValidateSafe"}
 {"/rva":495792,"/size":32,"/vaddr":6442946736,"@id":"RtlpHpSegLfhVsFree"}
 {"/rva":99344,"/size":48,"/vaddr":6442550288,"@id":"RtlpHpStackLoggingEnabled"}
-{"/rva":1053684,"/size":1388,"/vaddr":6443504628,"@id":"RtlpMuiRegLoadLicInformation"}
+{"/rva":1053700,"/size":1388,"/vaddr":6443504644,"@id":"RtlpMuiRegLoadLicInformation"}
 {"/rva":1283488,"/size":0,"/vaddr":6443734432,"@id":"RtlpUnwindOpSlotTable"}
 {"/rva":201564,"/size":72,"/vaddr":6442652508,"@id":"TpDereferenceGlobalPool"}
 {"/rva":665216,"/size":32,"/vaddr":6443116160,"@id":"ZwPrivilegeObjectAuditAlarm"}

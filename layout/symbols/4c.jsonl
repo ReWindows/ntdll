@@ -1,14 +1,14 @@
 {"/rva":1241728,"/size":0,"/vaddr":6443692672,"@id":"??_C@_0BD@PNOCAGJO@LdrpInitializeNode?$AA@"}
 {"/procedure_size":22,"/rva":692286,"/size":22,"/vaddr":6443143230,"@id":"LdrGetDllHandleByName$filt$0"}
 {"/rva":435616,"/size":32,"/vaddr":6442886560,"@id":"LdrQueryNextListEntry"}
-{"/rva":1017552,"/size":144,"/vaddr":6443468496,"@id":"RtlFlushNonVolatileMemoryRanges"}
+{"/rva":1017568,"/size":144,"/vaddr":6443468512,"@id":"RtlFlushNonVolatileMemoryRanges"}
 {"/rva":173552,"/size":44,"/vaddr":6442624496,"@id":"RtlFreeUnicodeString"}
 {"/rva":99392,"/size":32,"/vaddr":6442550336,"@id":"RtlGetCurrentServiceSessionId"}
-{"/rva":972832,"/size":36,"/vaddr":6443423776,"@id":"RtlInitBarrier"}
+{"/rva":972848,"/size":36,"/vaddr":6443423792,"@id":"RtlInitBarrier"}
 {"/rva":490768,"/size":80,"/vaddr":6442941712,"@id":"RtlUniform"}
 {"/procedure_size":30,"/rva":689329,"/size":30,"/vaddr":6443140273,"@id":"RtlUpdateTimer$fin$0"}
 {"/procedure_size":537,"/rva":269876,"/size":537,"/vaddr":6442720820,"@id":"RtlpAddNeutralsToMergedList"}
-{"/procedure_size":361,"/rva":1024868,"/size":361,"/vaddr":6443475812,"@id":"RtlpHeapTrkDumpOutstandingAllocs"}
+{"/procedure_size":361,"/rva":1024884,"/size":361,"/vaddr":6443475828,"@id":"RtlpHeapTrkDumpOutstandingAllocs"}
 {"/rva":396428,"/size":196,"/vaddr":6442847372,"@id":"RtlpHpFreeVA"}
 {"/rva":202464,"/size":48,"/vaddr":6442653408,"@id":"TpAllocAlpcCompletionEx"}
 {"/rva":200360,"/size":136,"/vaddr":6442651304,"@id":"TpBindFileToDirect"}

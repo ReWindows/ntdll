@@ -9,13 +9,13 @@
 {"/rva":1471592,"/size":0,"/vaddr":6443922536,"@id":"LdrpDllDirectoryLock"}
 {"/rva":854996,"/size":172,"/vaddr":6443305940,"@id":"LdrpFindDelayloadedMethod"}
 {"/rva":667648,"/size":0,"/vaddr":6443118592,"@id":"NtSecureConnectPort"}
-{"/rva":1119968,"/size":16,"/vaddr":6443570912,"@id":"RtlCancelTimer"}
-{"/rva":1007304,"/size":112,"/vaddr":6443458248,"@id":"RtlpAllocateHeapRaiseException"}
+{"/rva":1119984,"/size":16,"/vaddr":6443570928,"@id":"RtlCancelTimer"}
+{"/rva":1007320,"/size":112,"/vaddr":6443458264,"@id":"RtlpAllocateHeapRaiseException"}
 {"/rva":427440,"/size":172,"/vaddr":6442878384,"@id":"RtlpHpHeapCompact"}
 {"/rva":374464,"/size":172,"/vaddr":6442825408,"@id":"RtlpHpSegReportBusyBlock"}
-{"/rva":1015528,"/size":152,"/vaddr":6443466472,"@id":"RtlpInitializeNonVolatileFlush"}
+{"/rva":1015544,"/size":152,"/vaddr":6443466488,"@id":"RtlpInitializeNonVolatileFlush"}
 {"/rva":575992,"/size":348,"/vaddr":6443026936,"@id":"RtlpSysVolCreateSecurityDescriptor"}
-{"/rva":1115616,"/size":112,"/vaddr":6443566560,"@id":"TpQueryPoolStackInformation"}
+{"/rva":1115632,"/size":112,"/vaddr":6443566576,"@id":"TpQueryPoolStackInformation"}
 {"/procedure_size":51,"/rva":686681,"/size":51,"/vaddr":6443137625,"@id":"TppCritSetThread$fin$0"}
 {"/rva":632544,"/size":368,"/vaddr":6443083488,"@id":"_wmakepath_s"}
 {"/rva":1277776,"/size":0,"/vaddr":6443728720,"@id":"crc64Map1_"}

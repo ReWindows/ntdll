@@ -2,7 +2,7 @@
 {"/rva":1243408,"/size":0,"/vaddr":6443694352,"@id":"??_C@_0BG@LPHFFLAA@DeregisterEventSource?$AA@"}
 {"/rva":1288752,"/size":0,"/vaddr":6443739696,"@id":"??_C@_0EH@FLBJEHCL@Heap?5entry?5?$CFp?5has?5incorrect?5Prev@"}
 {"/rva":1196792,"/size":0,"/vaddr":6443647736,"@id":"??_C@_19EJGOEFGP@?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
-{"/rva":1112124,"/size":148,"/vaddr":6443563068,"@id":"EtwpGetStackExtendedHeaderItem"}
+{"/rva":1112140,"/size":148,"/vaddr":6443563084,"@id":"EtwpGetStackExtendedHeaderItem"}
 {"/rva":38096,"/size":1320,"/vaddr":6442489040,"@id":"LdrGetProcedureAddressForCaller"}
 {"/rva":1470456,"/size":0,"/vaddr":6443921400,"@id":"LdrInitState"}
 {"/rva":254944,"/size":1984,"/vaddr":6442705888,"@id":"LdrLoadAlternateResourceModuleEx"}
@@ -11,10 +11,10 @@
 {"/rva":661440,"/size":0,"/vaddr":6443112384,"@id":"NtCreateThreadEx"}
 {"/rva":665408,"/size":0,"/vaddr":6443116352,"@id":"NtQueryBootEntryOrder"}
 {"/rva":654832,"/size":16,"/vaddr":6443105776,"@id":"NtdllDialogWndProc_W"}
-{"/procedure_size":30,"/rva":1079710,"/size":30,"/vaddr":6443530654,"@id":"RtlDebugCompactHeap$filt$0"}
-{"/procedure_size":30,"/rva":1084403,"/size":30,"/vaddr":6443535347,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
-{"/rva":919368,"/size":172,"/vaddr":6443370312,"@id":"RtlUnicodeStringCatString"}
-{"/procedure_size":58,"/rva":967052,"/size":58,"/vaddr":6443417996,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
+{"/procedure_size":30,"/rva":1079726,"/size":30,"/vaddr":6443530670,"@id":"RtlDebugCompactHeap$filt$0"}
+{"/procedure_size":30,"/rva":1084419,"/size":30,"/vaddr":6443535363,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
+{"/rva":919384,"/size":172,"/vaddr":6443370328,"@id":"RtlUnicodeStringCatString"}
+{"/procedure_size":58,"/rva":967068,"/size":58,"/vaddr":6443418012,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
 {"/rva":342208,"/size":152,"/vaddr":6442793152,"@id":"RtlpAllocDeallocQueryBuffer"}
 {"/rva":416144,"/size":720,"/vaddr":6442867088,"@id":"RtlpCSparseBitmapPageDecommit"}
 {"/rva":417024,"/size":116,"/vaddr":6442867968,"@id":"RtlpHpSegMgrRelease"}

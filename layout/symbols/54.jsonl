@@ -16,7 +16,7 @@
 {"/rva":665440,"/size":0,"/vaddr":6443116384,"@id":"NtQueryBootOptions"}
 {"/rva":668864,"/size":0,"/vaddr":6443119808,"@id":"NtSetSystemPowerState"}
 {"/rva":560336,"/size":32,"/vaddr":6443011280,"@id":"RtlCompressWorkSpaceSizeXpressLz"}
-{"/rva":1018368,"/size":1168,"/vaddr":6443469312,"@id":"RtlGenerate8dot3Name"}
+{"/rva":1018384,"/size":1168,"/vaddr":6443469328,"@id":"RtlGenerate8dot3Name"}
 {"/rva":510368,"/size":176,"/vaddr":6442961312,"@id":"RtlpApplyAclToObject"}
 {"/rva":1155120,"/size":0,"/vaddr":6443606064,"@id":"RtlpMemoryZoneCriticalRoutines"}
 {"/rva":457660,"/size":164,"/vaddr":6442908604,"@id":"RtlpPopulateContext"}
@@ -26,4 +26,4 @@
 {"/rva":669312,"/size":32,"/vaddr":6443120256,"@id":"ZwStopProfile"}
 {"/rva":669696,"/size":32,"/vaddr":6443120640,"@id":"ZwUmsThreadYield"}
 {"/rva":669888,"/size":32,"/vaddr":6443120832,"@id":"ZwUnlockVirtualMemory"}
-{"/rva":1557744,"/size":0,"/vaddr":6444008688,"@id":"__security_cookie"}
+{"/rva":1557760,"/size":0,"/vaddr":6444008704,"@id":"__security_cookie"}

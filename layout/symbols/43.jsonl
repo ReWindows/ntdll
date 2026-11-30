@@ -7,11 +7,11 @@
 {"/procedure_size":70,"/rva":690975,"/size":70,"/vaddr":6443141919,"@id":"RtlGetUserInfoHeap$fin$1"}
 {"/rva":563952,"/size":140,"/vaddr":6443014896,"@id":"RtlUnlockCurrentThread"}
 {"/rva":84704,"/size":476,"/vaddr":6442535648,"@id":"RtlpHpSegFree"}
-{"/rva":1066816,"/size":140,"/vaddr":6443517760,"@id":"RtlpHpStackDbLogStackDbSnapshot"}
-{"/rva":1090044,"/size":92,"/vaddr":6443540988,"@id":"RtlpHpTlLogGCScheduled"}
+{"/rva":1066832,"/size":140,"/vaddr":6443517776,"@id":"RtlpHpStackDbLogStackDbSnapshot"}
+{"/rva":1090060,"/size":92,"/vaddr":6443541004,"@id":"RtlpHpTlLogGCScheduled"}
 {"/rva":1471456,"/size":0,"/vaddr":6443922400,"@id":"RtlpRandomExInit"}
-{"/rva":1076960,"/size":112,"/vaddr":6443527904,"@id":"RtlpReportHeapFailure"}
-{"/rva":1118060,"/size":0,"/vaddr":6443569004,"@id":"RtlpTpETWCallbackStop"}
+{"/rva":1076976,"/size":112,"/vaddr":6443527920,"@id":"RtlpReportHeapFailure"}
+{"/rva":1118076,"/size":0,"/vaddr":6443569020,"@id":"RtlpTpETWCallbackStop"}
 {"/rva":1467104,"/size":0,"/vaddr":6443918048,"@id":"TlsExpansionBitMap"}
 {"/rva":84128,"/size":84,"/vaddr":6442535072,"@id":"TpPostWork"}
 {"/rva":628948,"/size":12,"/vaddr":6443079892,"@id":"_filbuf_s"}
