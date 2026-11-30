@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":892620,"/size":260,"@id":"GetShipAssertBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":892668,"/size":260,"@id":"GetShipAssertBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481728,"/size":208,"@id":"LdrpGenSecurityCookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1113584,"/size":32,"@id":"LdrpGetSectionSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113632,"/size":32,"@id":"LdrpGetSectionSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284460,"/size":476,"@id":"LdrpProcessWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554188,"/size":244,"@id":"LdrpTraceLoadMUIDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461232,"/size":32,"@id":"NtQueryPortInformationProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825904,"/size":208,"@id":"RtlLookupElementGenericTableFullAvl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1461680,"/size":32,"@id":"NtQueryPortInformationProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825952,"/size":208,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154400,"/size":464,"@id":"RtlValidAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126012,"/size":4236,"@id":"RtlpAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705712,"/size":72,"@id":"RtlpHpTagContextFindFreeTag"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":292924,"/size":1936,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630360,"/size":200,"@id":"RtlpQueryCriticalSectionOwner64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42896,"/size":848,"@id":"RtlpTpWorkCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1358528,"/size":92,"@id":"__ft_process_marker_get_handle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1358608,"/size":92,"@id":"__ft_process_marker_get_handle"}
