@@ -7,7 +7,7 @@
 {"/rva":690576,"/size":0,"/vaddr":6443141520,"@id":"NtRevertContainerImpersonation"}
 {"/rva":870688,"/size":16,"/vaddr":6443321632,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/rva":487552,"/size":64,"/vaddr":6442938496,"@id":"RtlFreeThreadActivationContextStack"}
-{"/rva":1050112,"/size":128,"/vaddr":6443501056,"@id":"RtlSparseBitmapCtxPrepareBits"}
+{"/rva":1049952,"/size":128,"/vaddr":6443500896,"@id":"RtlSparseBitmapCtxPrepareBits"}
 {"/rva":414848,"/size":96,"/vaddr":6442865792,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/rva":324476,"/size":56,"/vaddr":6442775420,"@id":"RtlpHpLargeAllocGetMetadata"}
 {"/rva":332812,"/size":100,"/vaddr":6442783756,"@id":"RtlpHpSizeHeapInternal"}
@@ -20,4 +20,4 @@
 {"/rva":688816,"/size":32,"/vaddr":6443139760,"@id":"ZwQueryDriverEntryOrder"}
 {"/rva":681056,"/size":32,"/vaddr":6443132000,"@id":"ZwReadVirtualMemory"}
 {"/rva":657968,"/size":320,"/vaddr":6443108912,"@id":"_makepath_s"}
-{"/rva":621568,"/size":80,"/vaddr":6443072512,"@id":"_wcslwr"}
+{"/rva":621376,"/size":80,"/vaddr":6443072320,"@id":"_wcslwr"}

@@ -15,14 +15,14 @@
 {"/rva":691568,"/size":0,"/vaddr":6443142512,"@id":"NtSetInformationToken"}
 {"/rva":551280,"/size":48,"/vaddr":6443002224,"@id":"RtlConvertExclusiveToShared"}
 {"/rva":1353232,"/size":0,"/vaddr":6443804176,"@id":"RtlCriticalSectionList"}
-{"/procedure_size":39,"/rva":1027398,"/size":39,"/vaddr":6443478342,"@id":"RtlDebugReAllocateHeap$fin$1"}
+{"/procedure_size":39,"/rva":1027382,"/size":39,"/vaddr":6443478326,"@id":"RtlDebugReAllocateHeap$fin$1"}
 {"/rva":175344,"/size":240,"/vaddr":6442626288,"@id":"RtlInitializeResource"}
-{"/rva":1048976,"/size":112,"/vaddr":6443499920,"@id":"RtlSparseBitmapCtxCleanup"}
+{"/rva":1048816,"/size":112,"/vaddr":6443499760,"@id":"RtlSparseBitmapCtxCleanup"}
 {"/rva":356780,"/size":140,"/vaddr":6442807724,"@id":"RtlStringCbCatW"}
 {"/rva":9440,"/size":120,"/vaddr":6442460384,"@id":"RtlTpETWCallbackDequeue"}
 {"/procedure_size":82,"/rva":710412,"/size":82,"/vaddr":6443161356,"@id":"RtlpReAllocateHeap$fin$5"}
 {"/rva":890764,"/size":172,"/vaddr":6443341708,"@id":"WerpEscalationReadUlongFromKey"}
 {"/rva":684656,"/size":32,"/vaddr":6443135600,"@id":"ZwCreateProfile"}
 {"/rva":1104040,"/size":0,"/vaddr":6443554984,"@id":"__real@3c91a62633145c06"}
-{"/procedure_size":188,"/rva":631536,"/size":188,"/vaddr":6443082480,"@id":"shortsort"}
+{"/procedure_size":188,"/rva":631344,"/size":188,"/vaddr":6443082288,"@id":"shortsort"}
 {"/procedure_size":267,"/rva":656620,"/size":267,"/vaddr":6443107564,"@id":"x64toa_s"}

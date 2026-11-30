@@ -19,7 +19,7 @@
 {"/procedure_size":75,"/rva":1012138,"/size":75,"/vaddr":6443463082,"@id":"RtlReportCriticalFailure$filt$0"}
 {"/rva":343792,"/size":352,"/vaddr":6442794736,"@id":"RtlpCreateUserThreadEx"}
 {"/rva":273104,"/size":280,"/vaddr":6442724048,"@id":"RtlpHpReallocMove"}
-{"/rva":1022180,"/size":452,"/vaddr":6443473124,"@id":"RtlpRegisterStackTrace"}
+{"/rva":1022164,"/size":452,"/vaddr":6443473108,"@id":"RtlpRegisterStackTrace"}
 {"/rva":947328,"/size":1372,"/vaddr":6443398272,"@id":"RtlpSetInstallLanguage"}
 {"/rva":1041732,"/size":140,"/vaddr":6443492676,"@id":"TppETWWorkerNodeSwitch"}
 {"/rva":546160,"/size":0,"/vaddr":6442997104,"@id":"WinSqmSetString"}
@@ -28,4 +28,4 @@
 {"/rva":687760,"/size":32,"/vaddr":6443138704,"@id":"ZwOpenKeyEx"}
 {"/rva":1082832,"/size":0,"/vaddr":6443533776,"@id":"__guard_fids_table"}
 {"/rva":1446448,"/size":0,"/vaddr":6443897392,"@id":"g_pfnSE_DllLoaded"}
-{"/rva":636560,"/size":48,"/vaddr":6443087504,"@id":"strtol"}
+{"/rva":636368,"/size":48,"/vaddr":6443087312,"@id":"strtol"}

@@ -18,7 +18,7 @@
 {"/rva":933872,"/size":880,"/vaddr":6443384816,"@id":"RtlFindSetBitsAndClear"}
 {"/rva":133664,"/size":80,"/vaddr":6442584608,"@id":"RtlReAllocateHeap"}
 {"/rva":502592,"/size":112,"/vaddr":6442953536,"@id":"RtlSetThreadErrorMode"}
-{"/rva":1048912,"/size":32,"/vaddr":6443499856,"@id":"RtlSparseBitmapCtxAreAllSet"}
+{"/rva":1048752,"/size":32,"/vaddr":6443499696,"@id":"RtlSparseBitmapCtxAreAllSet"}
 {"/rva":863920,"/size":0,"/vaddr":6443314864,"@id":"RtlStatMemoryStream"}
 {"/rva":1371072,"/size":0,"/vaddr":6443822016,"@id":"RtlpDefaultHeapDebuggingOptions"}
 {"/rva":262232,"/size":968,"/vaddr":6442713176,"@id":"RtlpInheritAcl2"}
@@ -27,5 +27,5 @@
 {"/rva":686736,"/size":32,"/vaddr":6443137680,"@id":"ZwImpersonateThread"}
 {"/rva":615984,"/size":28,"/vaddr":6443066928,"@id":"__report_rangecheckfailure"}
 {"/rva":656512,"/size":48,"/vaddr":6443107456,"@id":"_ltoa_s"}
-{"/rva":636656,"/size":64,"/vaddr":6443087600,"@id":"strtoul"}
+{"/rva":636464,"/size":64,"/vaddr":6443087408,"@id":"strtoul"}
 {"/rva":638432,"/size":48,"/vaddr":6443089376,"@id":"wcschr"}

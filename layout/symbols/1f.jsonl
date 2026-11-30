@@ -14,13 +14,13 @@
 {"/rva":546160,"/size":0,"/vaddr":6442997104,"@id":"LdrStandardizeSystemPath"}
 {"/rva":680608,"/size":0,"/vaddr":6443131552,"@id":"NtQueryPerformanceCounter"}
 {"/rva":425888,"/size":576,"/vaddr":6442876832,"@id":"RtlCreateQueryDebugBuffer"}
-{"/rva":1055864,"/size":376,"/vaddr":6443506808,"@id":"RtlStackDbStackRemove"}
+{"/rva":1055704,"/size":376,"/vaddr":6443506648,"@id":"RtlStackDbStackRemove"}
 {"/rva":554304,"/size":128,"/vaddr":6443005248,"@id":"RtlTestAndPublishWnfStateData"}
 {"/procedure_size":58,"/rva":709071,"/size":58,"/vaddr":6443160015,"@id":"RtlUnicodeStringToAnsiString$fin$0"}
 {"/rva":390852,"/size":92,"/vaddr":6442841796,"@id":"RtlpGetBlockSizeEx"}
 {"/rva":336612,"/size":108,"/vaddr":6442787556,"@id":"RtlpHpLfhSubsegmentFree"}
 {"/rva":167856,"/size":84,"/vaddr":6442618800,"@id":"RtlpHpSegAllocSize"}
-{"/rva":1019480,"/size":140,"/vaddr":6443470424,"@id":"RtlpLogHeapCommit"}
+{"/rva":1019464,"/size":140,"/vaddr":6443470408,"@id":"RtlpLogHeapCommit"}
 {"/rva":1381512,"/size":0,"/vaddr":6443832456,"@id":"RtlpTpIoRegisteredLock"}
 {"/rva":546620,"/size":84,"/vaddr":6442997564,"@id":"TpPoolReferenceExistingGlobalPool"}
 {"/rva":1041552,"/size":88,"/vaddr":6443492496,"@id":"TppETWPoolClose"}

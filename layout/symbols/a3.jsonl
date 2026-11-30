@@ -11,9 +11,9 @@
 {"/rva":684848,"/size":0,"/vaddr":6443135792,"@id":"NtCreateThreadEx"}
 {"/rva":688688,"/size":0,"/vaddr":6443139632,"@id":"NtQueryBootEntryOrder"}
 {"/rva":678464,"/size":16,"/vaddr":6443129408,"@id":"NtdllDialogWndProc_W"}
-{"/rva":1047396,"/size":296,"/vaddr":6443498340,"@id":"ResCDirectoryFree"}
-{"/procedure_size":30,"/rva":1023970,"/size":30,"/vaddr":6443474914,"@id":"RtlDebugCompactHeap$filt$0"}
-{"/procedure_size":30,"/rva":1027827,"/size":30,"/vaddr":6443478771,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
+{"/rva":1047244,"/size":296,"/vaddr":6443498188,"@id":"ResCDirectoryFree"}
+{"/procedure_size":30,"/rva":1023954,"/size":30,"/vaddr":6443474898,"@id":"RtlDebugCompactHeap$filt$0"}
+{"/procedure_size":30,"/rva":1027811,"/size":30,"/vaddr":6443478755,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
 {"/rva":893088,"/size":172,"/vaddr":6443344032,"@id":"RtlUnicodeStringCatString"}
 {"/procedure_size":58,"/rva":929927,"/size":58,"/vaddr":6443380871,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
 {"/rva":359228,"/size":152,"/vaddr":6442810172,"@id":"RtlpAllocDeallocQueryBuffer"}
@@ -26,7 +26,7 @@
 {"/rva":691024,"/size":32,"/vaddr":6443141968,"@id":"ZwSetCachedSigningLevel2"}
 {"/rva":1104072,"/size":0,"/vaddr":6443555016,"@id":"__real@3fcc3de43db425c0"}
 {"/rva":655968,"/size":88,"/vaddr":6443106912,"@id":"_fputwc_nolock"}
-{"/rva":628896,"/size":264,"/vaddr":6443079840,"@id":"floor"}
+{"/rva":628704,"/size":264,"/vaddr":6443079648,"@id":"floor"}
 {"/rva":1385496,"/size":0,"/vaddr":6443836440,"@id":"gCustomCultureRegKey"}
 {"/rva":1095432,"/size":0,"/vaddr":6443546376,"@id":"szStandardName"}
 {"/rva":638288,"/size":32,"/vaddr":6443089232,"@id":"vsprintf"}

@@ -15,9 +15,9 @@
 {"/rva":679168,"/size":0,"/vaddr":6443130112,"@id":"NtWaitForSingleObject"}
 {"/rva":935456,"/size":640,"/vaddr":6443386400,"@id":"RtlNumberOfSetBitsInRange"}
 {"/rva":330144,"/size":256,"/vaddr":6442781088,"@id":"RtlSparseBitmapCtxAllocateRange"}
-{"/rva":1015232,"/size":16,"/vaddr":6443466176,"@id":"RtlpHpStackDbFreeRoutine"}
+{"/rva":1031488,"/size":12,"/vaddr":6443482432,"@id":"RtlpHpStackDbFreeRoutine"}
 {"/rva":971496,"/size":164,"/vaddr":6443422440,"@id":"RtlpInitializeLeakDetection"}
-{"/rva":1018408,"/size":716,"/vaddr":6443469352,"@id":"RtlpLocateRelatedBlocks"}
+{"/rva":1018392,"/size":716,"/vaddr":6443469336,"@id":"RtlpLocateRelatedBlocks"}
 {"/rva":979904,"/size":480,"/vaddr":6443430848,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/rva":419064,"/size":76,"/vaddr":6442870008,"@id":"RtlpWaitCouldDeadlock"}
 {"/rva":534512,"/size":80,"/vaddr":6442985456,"@id":"TpSetPoolMaxThreadsSoftLimit"}

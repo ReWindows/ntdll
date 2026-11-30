@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204472,"/size":32,"@id":"LdrpCompareModuleBaseAddresses"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684816,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686096,"/size":32,"@id":"NtFlushKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071700,"/size":92,"@id":"ResCDirectoryPopulate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071692,"/size":92,"@id":"ResCDirectoryPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420080,"/size":192,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715993,"/size":55,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512176,"/size":96,"@id":"RtlQueryUnbiasedInterruptTime"}
@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1014544,"/size":32,"@id":"RtlpHeapHandleError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258544,"/size":252,"@id":"RtlpHpLfhSubsegmentCommitBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485352,"/size":32,"@id":"RtlpHpTagMappingComparison"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1056240,"/size":116,"@id":"RtlpStackDbEntryCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1056080,"/size":116,"@id":"RtlpStackDbEntryCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582872,"/size":84,"@id":"TppAreNodeWorkersSteadyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659664,"/size":96,"@id":"_strset_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669960,"/size":280,"@id":"_swoutput_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630736,"/size":800,"@id":"qsort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630544,"/size":800,"@id":"qsort"}
