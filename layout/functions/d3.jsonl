@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658224,"/size":16,"@id":"DbgBreakPointWithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437644,"/size":68,"@id":"GetResourceDirectoryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936856,"/size":68,"@id":"LdrpResSetFilePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937064,"/size":68,"@id":"LdrpResSetFilePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643120,"/size":32,"@id":"NtMapUserPhysicalPagesScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654688,"/size":32,"@id":"NtRecoverTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656512,"/size":32,"@id":"NtSetLowEventPair"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":904800,"/size":998,"@id":"RtlReportExceptionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681175,"/size":26,"@id":"RtlUpdateTimer$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226756,"/size":332,"@id":"RtlpAddKnownAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057428,"/size":252,"@id":"RtlpCtContextInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1106864,"/size":156,"@id":"RtlpHpUnlockHeapForCloning"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954718,"/size":27,"@id":"RtlpPossibleDeadlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057636,"/size":252,"@id":"RtlpCtContextInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1107072,"/size":156,"@id":"RtlpHpUnlockHeapForCloning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954926,"/size":27,"@id":"RtlpPossibleDeadlock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673750,"/size":29,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599696,"/size":112,"@id":"__GSHandlerCheckCommon"}

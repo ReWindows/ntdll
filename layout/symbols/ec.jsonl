@@ -1,9 +1,9 @@
-{"/rva":1303088,"/size":0,"/vaddr":6443754032,"@id":"??_C@_0CC@DPOECGOA@heap_failure_freelists_corrupti@"}
-{"/rva":1185752,"/size":0,"/vaddr":6443636696,"@id":"??_C@_1DA@KKODPNBO@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAC?$AAC?$AAo?$AAn?$AAf@"}
-{"/rva":1245872,"/size":0,"/vaddr":6443696816,"@id":"??_C@_1GM@FIELMNO@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAc?$AAu?$AAr@"}
+{"/rva":1307184,"/size":0,"/vaddr":6443758128,"@id":"??_C@_0CC@DPOECGOA@heap_failure_freelists_corrupti@"}
+{"/rva":1189848,"/size":0,"/vaddr":6443640792,"@id":"??_C@_1DA@KKODPNBO@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAC?$AAC?$AAo?$AAn?$AAf@"}
+{"/rva":1249968,"/size":0,"/vaddr":6443700912,"@id":"??_C@_1GM@FIELMNO@?$AAR?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?5?$AAf?$AAo?$AAr?$AA?5?$AAc?$AAu?$AAr@"}
 {"/rva":215696,"/size":324,"/vaddr":6442666640,"@id":"LdrpGetRcConfig"}
 {"/procedure_size":60,"/rva":675936,"/size":60,"/vaddr":6443126880,"@id":"LdrpHandleProtectedDelayload$fin$0"}
-{"/rva":1483904,"/size":0,"/vaddr":6443934848,"@id":"LdrpOriginalAppPackagesPath"}
+{"/rva":1488000,"/size":0,"/vaddr":6443938944,"@id":"LdrpOriginalAppPackagesPath"}
 {"/rva":654592,"/size":0,"/vaddr":6443105536,"@id":"NtReadOnlyEnlistment"}
 {"/rva":646144,"/size":0,"/vaddr":6443097088,"@id":"NtSetTimer"}
 {"/procedure_size":81,"/rva":672783,"/size":81,"/vaddr":6443123727,"@id":"RtlCreateTimer$fin$1"}
@@ -12,9 +12,9 @@
 {"/rva":25688,"/size":220,"/vaddr":6442476632,"@id":"RtlpCSparseBitmapPageCommit"}
 {"/rva":28088,"/size":100,"/vaddr":6442479032,"@id":"RtlpHpSegFreeRangeRemove"}
 {"/rva":10624,"/size":332,"/vaddr":6442461568,"@id":"RtlpHpVsSubsegmentWalk"}
-{"/rva":1066812,"/size":448,"/vaddr":6443517756,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
-{"/rva":1010312,"/size":440,"/vaddr":6443461256,"@id":"RtlpSetupExtendedBlock"}
-{"/rva":1035648,"/size":32,"/vaddr":6443486592,"@id":"UserDiagnosticProviderCallback"}
+{"/rva":1067020,"/size":448,"/vaddr":6443517964,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
+{"/rva":1010520,"/size":440,"/vaddr":6443461464,"@id":"RtlpSetupExtendedBlock"}
+{"/rva":1035856,"/size":32,"/vaddr":6443486800,"@id":"UserDiagnosticProviderCallback"}
 {"/rva":650176,"/size":32,"/vaddr":6443101120,"@id":"ZwEnumerateDriverEntries"}
 {"/rva":653984,"/size":32,"/vaddr":6443104928,"@id":"ZwQueryOpenSubKeys"}
-{"/rva":1079512,"/size":396,"/vaddr":6443530456,"@id":"_RtlpRemovePendingDeleteLanguages"}
+{"/rva":1079720,"/size":396,"/vaddr":6443530664,"@id":"_RtlpRemovePendingDeleteLanguages"}

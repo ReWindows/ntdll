@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1117296,"/size":104,"@id":"EtwpFindAndLockBufferForFlushing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1117552,"/size":212,"@id":"EtwpIncrementUmLoggerFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117504,"/size":104,"@id":"EtwpFindAndLockBufferForFlushing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1117760,"/size":212,"@id":"EtwpIncrementUmLoggerFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438560,"/size":112,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305824,"/size":352,"@id":"LdrpResCompareResourceNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647072,"/size":32,"@id":"NtAlpcCreateSecurityContext"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":660352,"/size":912,"@id":"RtlRestoreContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329600,"/size":128,"@id":"RtlRestoreLastWin32Error"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498448,"/size":124,"@id":"RtlWow64GetSharedInfoProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":947048,"/size":764,"@id":"RtlpComputeMergedAcl2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1093648,"/size":12,"@id":"RtlpProtectInvertedFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1126464,"/size":332,"@id":"RtlpTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":947256,"/size":764,"@id":"RtlpComputeMergedAcl2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1093856,"/size":12,"@id":"RtlpProtectInvertedFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1126672,"/size":332,"@id":"RtlpTpIoCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497328,"/size":108,"@id":"TpReleaseAlpcCompletion"}

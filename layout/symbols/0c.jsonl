@@ -1,9 +1,9 @@
-{"/rva":1256184,"/size":0,"/vaddr":6443707128,"@id":"??_C@_0BA@MMKPAIAM@LdrpProcessWork@"}
-{"/rva":1256312,"/size":0,"/vaddr":6443707256,"@id":"??_C@_0CP@HMJKNAEI@?$CB?$CB?$CB?5Detour?5detected?0?5disable?5pa@"}
-{"/rva":1254216,"/size":0,"/vaddr":6443705160,"@id":"??_C@_0O@LODIFGBP@LdrpLoadWow64@"}
-{"/rva":1232336,"/size":0,"/vaddr":6443683280,"@id":"??_C@_1BA@CBCBMBGJ@?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp@"}
-{"/rva":1211288,"/size":0,"/vaddr":6443662232,"@id":"??_C@_1CC@NKOFCMFO@?$AAD?$AAO?$AAC?$AAU?$AAM?$AAE?$AAN?$AAT?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR@"}
-{"/rva":1299352,"/size":0,"/vaddr":6443750296,"@id":"??_C@_1DG@IPEDDMBI@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAG?$AAl?$AAo@"}
+{"/rva":1260280,"/size":0,"/vaddr":6443711224,"@id":"??_C@_0BA@MMKPAIAM@LdrpProcessWork@"}
+{"/rva":1260408,"/size":0,"/vaddr":6443711352,"@id":"??_C@_0CP@HMJKNAEI@?$CB?$CB?$CB?5Detour?5detected?0?5disable?5pa@"}
+{"/rva":1258312,"/size":0,"/vaddr":6443709256,"@id":"??_C@_0O@LODIFGBP@LdrpLoadWow64@"}
+{"/rva":1236432,"/size":0,"/vaddr":6443687376,"@id":"??_C@_1BA@CBCBMBGJ@?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp@"}
+{"/rva":1215384,"/size":0,"/vaddr":6443666328,"@id":"??_C@_1CC@NKOFCMFO@?$AAD?$AAO?$AAC?$AAU?$AAM?$AAE?$AAN?$AAT?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR@"}
+{"/rva":1303448,"/size":0,"/vaddr":6443754392,"@id":"??_C@_1DG@IPEDDMBI@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAG?$AAl?$AAo@"}
 {"/procedure_size":86,"/rva":681836,"/size":86,"/vaddr":6443132780,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
 {"/rva":108236,"/size":92,"/vaddr":6442559180,"@id":"LdrpLogDllState"}
 {"/rva":517776,"/size":176,"/vaddr":6442968720,"@id":"LdrpReleaseTlsEntry"}
@@ -11,7 +11,7 @@
 {"/rva":648928,"/size":0,"/vaddr":6443099872,"@id":"NtCreatePrivateNamespace"}
 {"/rva":657920,"/size":0,"/vaddr":6443108864,"@id":"NtWaitForAlertByThreadId"}
 {"/rva":487712,"/size":48,"/vaddr":6442938656,"@id":"RtlIsDosDeviceName_U"}
-{"/rva":962576,"/size":96,"/vaddr":6443413520,"@id":"RtlResetMemoryBlockLookaside"}
+{"/rva":962784,"/size":96,"/vaddr":6443413728,"@id":"RtlResetMemoryBlockLookaside"}
 {"/rva":297376,"/size":164,"/vaddr":6442748320,"@id":"RtlSetBits"}
 {"/rva":443584,"/size":176,"/vaddr":6442894528,"@id":"RtlpComputeSearchPath"}
 {"/rva":225164,"/size":708,"/vaddr":6442676108,"@id":"RtlpGenerateInheritedAce"}
@@ -22,4 +22,4 @@
 {"/rva":648192,"/size":32,"/vaddr":6443099136,"@id":"ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
 {"/rva":649792,"/size":32,"/vaddr":6443100736,"@id":"ZwDeleteKey"}
 {"/rva":583040,"/size":32,"/vaddr":6443033984,"@id":"_wtol"}
-{"/rva":1573392,"/size":0,"/vaddr":6444024336,"@id":"g_pfnSE_ShimDllLoaded"}
+{"/rva":1577488,"/size":0,"/vaddr":6444028432,"@id":"g_pfnSE_ShimDllLoaded"}
