@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":685817,"/size":43,"@id":"LdrShutdownThread$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":882944,"/size":128,"@id":"LdrpLocateMrdata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667056,"/size":32,"@id":"NtReplaceKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690601,"/size":39,"@id":"RtlCreateTagHeap$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686457,"/size":43,"@id":"LdrShutdownThread$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883584,"/size":128,"@id":"LdrpLocateMrdata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667728,"/size":32,"@id":"NtReplaceKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691241,"/size":39,"@id":"RtlCreateTagHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193184,"/size":640,"@id":"RtlCreateTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1083380,"/size":311,"@id":"RtlDebugSizeHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1084036,"/size":311,"@id":"RtlDebugSizeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472736,"/size":64,"@id":"RtlIsValidIndexHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556724,"/size":69,"@id":"RtlpGetCorrelationVectorLastDotPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1100412,"/size":116,"@id":"RtlpHpLfhOwnerListLockUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101084,"/size":116,"@id":"RtlpHpLfhOwnerListLockUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9048,"/size":620,"@id":"RtlpHpLfhSubsegmentWalk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112008,"/size":212,"@id":"RtlpIsSubSegmentReuseable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395368,"/size":160,"@id":"RtlpMoveHeapBetweenLists"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":60704,"/size":1408,"@id":"RtlpSubSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404932,"/size":32,"@id":"RtlpVerGetConditionMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527940,"/size":156,"@id":"RtlpWnfRegisterTpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686980,"/size":56,"@id":"TppWorkpFree$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687620,"/size":56,"@id":"TppWorkpFree$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648148,"/size":104,"@id":"_swinput_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613472,"/size":64,"@id":"wcsrchr"}
