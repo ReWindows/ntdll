@@ -12,10 +12,10 @@
 {"/rva":855952,"/size":184,"/vaddr":6443306896,"@id":"LdrpEnclaveAddDelayloadModules"}
 {"/procedure_size":53,"/rva":855116,"/size":53,"/vaddr":6443306060,"@id":"LdrpHandlePendingModuleReplaced"}
 {"/rva":32956,"/size":164,"/vaddr":6442483900,"@id":"LdrpSendDllNotifications"}
-{"/rva":1447104,"/size":0,"/vaddr":6443898048,"@id":"NtFreeUserPhysicalPages"}
-{"/rva":1451360,"/size":0,"/vaddr":6443902304,"@id":"NtRegisterProtocolAddressInformation"}
-{"/rva":1454560,"/size":0,"/vaddr":6443905504,"@id":"NtUnmapViewOfSectionEx"}
-{"/rva":1438608,"/size":16,"/vaddr":6443889552,"@id":"NtdllDialogWndProc_A"}
+{"/rva":1447120,"/size":0,"/vaddr":6443898064,"@id":"NtFreeUserPhysicalPages"}
+{"/rva":1451376,"/size":0,"/vaddr":6443902320,"@id":"NtRegisterProtocolAddressInformation"}
+{"/rva":1454576,"/size":0,"/vaddr":6443905520,"@id":"NtUnmapViewOfSectionEx"}
+{"/rva":1438624,"/size":16,"/vaddr":6443889568,"@id":"NtdllDialogWndProc_A"}
 {"/rva":539128,"/size":348,"/vaddr":6442990072,"@id":"RtlDebugGetUserInfoHeap"}
 {"/rva":817984,"/size":592,"/vaddr":6443268928,"@id":"RtlDnsHostNameToComputerName"}
 {"/rva":1156944,"/size":64,"/vaddr":6443607888,"@id":"RtlEraseUnicodeString"}
@@ -27,8 +27,8 @@
 {"/rva":73376,"/size":1232,"/vaddr":6442524320,"@id":"RtlpExtendHeap"}
 {"/rva":987344,"/size":16,"/vaddr":6443438288,"@id":"RtlpTargetCompare"}
 {"/procedure_size":31,"/rva":1478484,"/size":31,"/vaddr":6443929428,"@id":"TpReleasePool$fin$0"}
-{"/rva":1445312,"/size":32,"/vaddr":6443896256,"@id":"ZwCreatePort"}
-{"/rva":1449440,"/size":32,"/vaddr":6443900384,"@id":"ZwPrePrepareEnlistment"}
+{"/rva":1445328,"/size":32,"/vaddr":6443896272,"@id":"ZwCreatePort"}
+{"/rva":1449456,"/size":32,"/vaddr":6443900400,"@id":"ZwPrePrepareEnlistment"}
 {"/rva":1598840,"/size":0,"/vaddr":6444049784,"@id":"__real@3f81111111110bb3"}
-{"/rva":1196704,"/size":32,"/vaddr":6443647648,"@id":"atol"}
+{"/rva":1196720,"/size":32,"/vaddr":6443647664,"@id":"atol"}
 {"/rva":1463904,"/size":208,"/vaddr":6443914848,"@id":"strlen"}

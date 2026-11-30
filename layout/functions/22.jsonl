@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":952880,"/size":96,"@id":"AlpcUnregisterCompletionListWorkerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1132248,"/size":232,"@id":"EtwpPreEnableEventApiCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1455280,"/size":80,"@id":"KiUserCallForwarder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1455296,"/size":80,"@id":"KiUserCallForwarder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1468352,"/size":26,"@id":"LdrpInitializeThread$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":976,"@id":"LdrpMapDllWithSectionHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452448,"/size":32,"@id":"NtSetDefaultLocale"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1193056,"/size":272,"@id":"RtlCaptureContext2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452464,"/size":32,"@id":"NtSetDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1193072,"/size":272,"@id":"RtlCaptureContext2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1134464,"/size":24,"@id":"RtlFindMostSignificantBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1188480,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1188496,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646944,"/size":1100,"@id":"RtlHeapTrkInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782976,"/size":140,"@id":"RtlIsNormalizedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532256,"/size":80,"@id":"RtlSetOwnerSecurityDescriptor"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240272,"/size":496,"@id":"RtlpTpTimerCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278160,"/size":80,"@id":"RtlpTpTimerQueueRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250320,"/size":400,"@id":"TpAllocTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1419056,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1419072,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1470977,"/size":76,"@id":"TpSimpleTryPost$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1222944,"/size":48,"@id":"wcstolX"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1222960,"/size":48,"@id":"wcstolX"}

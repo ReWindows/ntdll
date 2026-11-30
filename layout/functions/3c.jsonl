@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1049676,"/size":196,"@id":"EtwpUpdatePrivateEnableInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1135536,"/size":48,"@id":"LdrFastFailInLoaderCallout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297552,"/size":176,"@id":"LdrGetDllHandleByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1182316,"/size":48,"@id":"LdrpIncludeAlternateForwarders"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1182332,"/size":48,"@id":"LdrpIncludeAlternateForwarders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328848,"/size":80,"@id":"LdrpUpdateStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1442944,"/size":32,"@id":"NtAllocateReserveObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1442960,"/size":32,"@id":"NtAllocateReserveObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694592,"/size":192,"@id":"RtlAbPostRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920224,"/size":16,"@id":"RtlInitializeBitMapEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702224,"/size":176,"@id":"RtlIsValidLocaleName"}
@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1001772,"/size":328,"@id":"RtlpMuiRegGetInstalledLangInfoIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":978048,"/size":352,"@id":"RtlpOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92064,"/size":240,"@id":"RtlpVerCompare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1199584,"/size":16,"@id":"_strnicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1196832,"/size":32,"@id":"_ui64toa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1389452,"/size":52,"@id":"inflateReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1199600,"/size":16,"@id":"_strnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1196848,"/size":32,"@id":"_ui64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1389468,"/size":52,"@id":"inflateReset"}

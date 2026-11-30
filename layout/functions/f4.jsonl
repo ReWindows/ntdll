@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":854776,"/size":168,"@id":"LdrpFreeLoadContextOfNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325388,"/size":68,"@id":"LdrpFreeReplacedModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306128,"/size":624,"@id":"LdrpLoadDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1442656,"/size":32,"@id":"NtAddDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1445792,"/size":32,"@id":"NtCreateToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440912,"/size":32,"@id":"NtDelayExecution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1453056,"/size":32,"@id":"NtSetInformationVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1454400,"/size":32,"@id":"NtUnloadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1454720,"/size":32,"@id":"NtWaitForDebugEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1284848,"/size":288,"@id":"PfxInsertPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1442672,"/size":32,"@id":"NtAddDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1445808,"/size":32,"@id":"NtCreateToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440928,"/size":32,"@id":"NtDelayExecution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1453072,"/size":32,"@id":"NtSetInformationVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1454416,"/size":32,"@id":"NtUnloadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1454736,"/size":32,"@id":"NtWaitForDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1284864,"/size":288,"@id":"PfxInsertPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":960912,"/size":304,"@id":"RtlAllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130208,"/size":160,"@id":"RtlGuardCheckImageBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1151248,"/size":304,"@id":"RtlSetEnvironmentStrings"}
@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227136,"/size":2208,"@id":"RtlpWnfWalkUserSubscriptionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1471838,"/size":29,"@id":"TpAllocPoolInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257376,"/size":288,"@id":"TppPoolpFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1389660,"/size":144,"@id":"inflateResetKeep"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1389676,"/size":144,"@id":"inflateResetKeep"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695620,"/size":156,"@id":"wil_details_IsEnabledFallback"}

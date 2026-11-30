@@ -8,7 +8,7 @@
 {"/rva":993696,"/size":432,"/vaddr":6443444640,"@id":"RtlDuplicateUnicodeString"}
 {"/rva":681008,"/size":400,"/vaddr":6443131952,"@id":"RtlGetSystemTimePrecise"}
 {"/rva":1054576,"/size":0,"/vaddr":6443505520,"@id":"RtlResetRtlTranslations"}
-{"/rva":1273464,"/size":344,"/vaddr":6443724408,"@id":"RtlResetStackOverflow"}
+{"/rva":1273480,"/size":344,"/vaddr":6443724424,"@id":"RtlResetStackOverflow"}
 {"/rva":94048,"/size":960,"/vaddr":6442544992,"@id":"RtlVerifyVersionInfo"}
 {"/procedure_size":103,"/rva":6192,"/size":103,"/vaddr":6442457136,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/rva":519584,"/size":1808,"/vaddr":6442970528,"@id":"RtlpCombineAcls"}
@@ -17,9 +17,9 @@
 {"/rva":424160,"/size":592,"/vaddr":6442875104,"@id":"RtlpHpLfhSubsegmentDelayFreeListBatch"}
 {"/rva":400016,"/size":1520,"/vaddr":6442850960,"@id":"RtlpHpSegPageRangeShrink"}
 {"/rva":919616,"/size":240,"/vaddr":6443370560,"@id":"RtlpImageDirectoryEntryToData32"}
-{"/rva":1439312,"/size":32,"/vaddr":6443890256,"@id":"ZwAcceptConnectPort"}
-{"/rva":1447552,"/size":32,"/vaddr":6443898496,"@id":"ZwGetWriteWatch"}
-{"/rva":1452800,"/size":32,"/vaddr":6443903744,"@id":"ZwSetInformationIoRing"}
+{"/rva":1439328,"/size":32,"/vaddr":6443890272,"@id":"ZwAcceptConnectPort"}
+{"/rva":1447568,"/size":32,"/vaddr":6443898512,"@id":"ZwGetWriteWatch"}
+{"/rva":1452816,"/size":32,"/vaddr":6443903760,"@id":"ZwSetInformationIoRing"}
 {"/rva":1465216,"/size":384,"/vaddr":6443916160,"@id":"__memset_spec_avx_ermsb"}
 {"/rva":1901576,"/size":0,"/vaddr":6444352520,"@id":"g_ShimsEnabled"}
 {"/rva":1879936,"/size":0,"/vaddr":6444330880,"@id":"g_SxsMaxDeadActivationContexts"}

@@ -9,9 +9,9 @@
 {"/rva":1049676,"/size":196,"/vaddr":6443500620,"@id":"EtwpUpdatePrivateEnableInfo"}
 {"/rva":1135536,"/size":48,"/vaddr":6443586480,"@id":"LdrFastFailInLoaderCallout"}
 {"/rva":297552,"/size":176,"/vaddr":6442748496,"@id":"LdrGetDllHandleByName"}
-{"/rva":1182316,"/size":48,"/vaddr":6443633260,"@id":"LdrpIncludeAlternateForwarders"}
+{"/rva":1182332,"/size":48,"/vaddr":6443633276,"@id":"LdrpIncludeAlternateForwarders"}
 {"/rva":328848,"/size":80,"/vaddr":6442779792,"@id":"LdrpUpdateStatistics"}
-{"/rva":1442944,"/size":0,"/vaddr":6443893888,"@id":"NtAllocateReserveObject"}
+{"/rva":1442960,"/size":0,"/vaddr":6443893904,"@id":"NtAllocateReserveObject"}
 {"/rva":694592,"/size":192,"/vaddr":6443145536,"@id":"RtlAbPostRelease"}
 {"/rva":920224,"/size":16,"/vaddr":6443371168,"@id":"RtlInitializeBitMapEx"}
 {"/rva":702224,"/size":176,"/vaddr":6443153168,"@id":"RtlIsValidLocaleName"}
@@ -23,8 +23,8 @@
 {"/rva":1001772,"/size":328,"/vaddr":6443452716,"@id":"RtlpMuiRegGetInstalledLangInfoIndex"}
 {"/rva":978048,"/size":352,"/vaddr":6443428992,"@id":"RtlpOwnerAcesPresent"}
 {"/rva":92064,"/size":240,"/vaddr":6442543008,"@id":"RtlpVerCompare"}
-{"/rva":1442976,"/size":32,"/vaddr":6443893920,"@id":"ZwAllocateUserPhysicalPages"}
-{"/rva":1454432,"/size":32,"/vaddr":6443905376,"@id":"ZwUnloadKey2"}
-{"/rva":1199584,"/size":16,"/vaddr":6443650528,"@id":"_strnicmp"}
-{"/rva":1196832,"/size":32,"/vaddr":6443647776,"@id":"_ui64toa"}
-{"/rva":1389452,"/size":52,"/vaddr":6443840396,"@id":"inflateReset"}
+{"/rva":1442992,"/size":32,"/vaddr":6443893936,"@id":"ZwAllocateUserPhysicalPages"}
+{"/rva":1454448,"/size":32,"/vaddr":6443905392,"@id":"ZwUnloadKey2"}
+{"/rva":1199600,"/size":16,"/vaddr":6443650544,"@id":"_strnicmp"}
+{"/rva":1196848,"/size":32,"/vaddr":6443647792,"@id":"_ui64toa"}
+{"/rva":1389468,"/size":52,"/vaddr":6443840412,"@id":"inflateReset"}

@@ -7,10 +7,10 @@
 {"/rva":1552392,"/size":0,"/vaddr":6444003336,"@id":"??_C@_1M@BMHNFIME@?$AAe?$AAn?$AA?9?$AAU?$AAS@"}
 {"/rva":679248,"/size":688,"/vaddr":6443130192,"@id":"EtwpRelogEvent"}
 {"/rva":1983520,"/size":0,"/vaddr":6444434464,"@id":"LdrpInvertedFunctionTables"}
-{"/rva":1442912,"/size":0,"/vaddr":6443893856,"@id":"NtAllocateLocallyUniqueId"}
-{"/rva":1451648,"/size":0,"/vaddr":6443902592,"@id":"NtReplacePartitionUnit"}
-{"/rva":1453632,"/size":0,"/vaddr":6443904576,"@id":"NtSetTimerResolution"}
-{"/rva":1306672,"/size":368,"/vaddr":6443757616,"@id":"RtlCheckBootStatusIntegrity"}
+{"/rva":1442928,"/size":0,"/vaddr":6443893872,"@id":"NtAllocateLocallyUniqueId"}
+{"/rva":1451664,"/size":0,"/vaddr":6443902608,"@id":"NtReplacePartitionUnit"}
+{"/rva":1453648,"/size":0,"/vaddr":6443904592,"@id":"NtSetTimerResolution"}
+{"/rva":1306688,"/size":368,"/vaddr":6443757632,"@id":"RtlCheckBootStatusIntegrity"}
 {"/rva":805184,"/size":2080,"/vaddr":6443256128,"@id":"RtlCompressBufferXpressHuffMax"}
 {"/rva":951536,"/size":208,"/vaddr":6443402480,"@id":"RtlGetThreadWorkOnBehalfTicket"}
 {"/rva":279632,"/size":384,"/vaddr":6442730576,"@id":"RtlInsertElementGenericTable"}
@@ -27,8 +27,8 @@
 {"/rva":712072,"/size":152,"/vaddr":6443163016,"@id":"RtlpMuiRegDupLanguageList"}
 {"/rva":1908360,"/size":0,"/vaddr":6444359304,"@id":"RtlpPropStoreEntries"}
 {"/rva":328928,"/size":288,"/vaddr":6442779872,"@id":"TpCallbackMayRunLong"}
-{"/rva":1411956,"/size":400,"/vaddr":6443862900,"@id":"UcpRetrieveCurrentConfigSettings"}
+{"/rva":1411972,"/size":400,"/vaddr":6443862916,"@id":"UcpRetrieveCurrentConfigSettings"}
 {"/rva":1515768,"/size":0,"/vaddr":6443966712,"@id":"VerifierDllString"}
-{"/rva":1443456,"/size":32,"/vaddr":6443894400,"@id":"ZwAlpcDeleteSectionView"}
-{"/rva":1448160,"/size":32,"/vaddr":6443899104,"@id":"ZwLockVirtualMemory"}
-{"/rva":1454816,"/size":32,"/vaddr":6443905760,"@id":"ZwWaitHighEventPair"}
+{"/rva":1443472,"/size":32,"/vaddr":6443894416,"@id":"ZwAlpcDeleteSectionView"}
+{"/rva":1448176,"/size":32,"/vaddr":6443899120,"@id":"ZwLockVirtualMemory"}
+{"/rva":1454832,"/size":32,"/vaddr":6443905776,"@id":"ZwWaitHighEventPair"}

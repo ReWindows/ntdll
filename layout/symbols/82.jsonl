@@ -7,8 +7,8 @@
 {"/rva":1544648,"/size":0,"/vaddr":6443995592,"@id":"??_C@_1O@PILNADBK@?$AAL?$AAa?$AAt?$AAe?$AAs?$AAt@"}
 {"/rva":1792360,"/size":0,"/vaddr":6444243304,"@id":"Feature_UxConfTest__private_descriptor"}
 {"/procedure_size":26,"/rva":987008,"/size":26,"/vaddr":6443437952,"@id":"ImageTlsCallbackCaller"}
-{"/rva":1448832,"/size":0,"/vaddr":6443899776,"@id":"NtOpenKeyTransacted"}
-{"/rva":1449888,"/size":0,"/vaddr":6443900832,"@id":"NtQueryDirectoryFileEx"}
+{"/rva":1448848,"/size":0,"/vaddr":6443899792,"@id":"NtOpenKeyTransacted"}
+{"/rva":1449904,"/size":0,"/vaddr":6443900848,"@id":"NtQueryDirectoryFileEx"}
 {"/rva":887504,"/size":0,"/vaddr":6443338448,"@id":"RtlAnsiStringToUnicodeSize"}
 {"/rva":637328,"/size":676,"/vaddr":6443088272,"@id":"RtlAppendPathElement"}
 {"/rva":310384,"/size":368,"/vaddr":6442761328,"@id":"RtlCustomCPToUnicodeN"}
@@ -17,7 +17,7 @@
 {"/rva":1025296,"/size":144,"/vaddr":6443476240,"@id":"RtlQueryProtectedPolicy"}
 {"/rva":343984,"/size":464,"/vaddr":6442794928,"@id":"RtlReleaseSRWLockExclusive"}
 {"/rva":977600,"/size":96,"/vaddr":6443428544,"@id":"RtlTimeToSecondsSince1970"}
-{"/rva":1323424,"/size":288,"/vaddr":6443774368,"@id":"RtlpExtendedHeapInformationWorkerCallback"}
+{"/rva":1323440,"/size":288,"/vaddr":6443774384,"@id":"RtlpExtendedHeapInformationWorkerCallback"}
 {"/rva":555980,"/size":240,"/vaddr":6443006924,"@id":"RtlpHpLfhOwnerLockUnlock"}
 {"/rva":8328,"/size":152,"/vaddr":6442459272,"@id":"RtlpInitCurrentDir"}
 {"/procedure_size":20,"/rva":1479406,"/size":20,"/vaddr":6443930350,"@id":"RtlpMoveActCtxToFreeList$fin$0"}
@@ -25,6 +25,6 @@
 {"/rva":270760,"/size":136,"/vaddr":6442721704,"@id":"TppETWTimerCancelNtTimer"}
 {"/rva":1515008,"/size":0,"/vaddr":6443965952,"@id":"TppIopCleanupGroupMemberVFuncs"}
 {"/rva":1901272,"/size":0,"/vaddr":6444352216,"@id":"TppPoolpDefaultPoolCpuSetLock"}
-{"/rva":1446144,"/size":32,"/vaddr":6443897088,"@id":"ZwDeleteAtom"}
+{"/rva":1446160,"/size":32,"/vaddr":6443897104,"@id":"ZwDeleteAtom"}
 {"/rva":1612724,"/size":0,"/vaddr":6444063668,"@id":"__lconv_static_W_decimal"}
-{"/rva":1201360,"/size":112,"/vaddr":6443652304,"@id":"_wcsnicmp"}
+{"/rva":1201376,"/size":112,"/vaddr":6443652320,"@id":"_wcsnicmp"}

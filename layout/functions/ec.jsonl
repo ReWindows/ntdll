@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1467696,"/size":57,"@id":"LdrpHandleProtectedDelayload$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1155868,"/size":180,"@id":"LdrpMapDllPatchImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009248,"/size":120,"@id":"LdrpThreadTokenSetMainThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1451200,"/size":32,"@id":"NtReadOnlyEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1442368,"/size":32,"@id":"NtSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451216,"/size":32,"@id":"NtReadOnlyEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1442384,"/size":32,"@id":"NtSetTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1472544,"/size":76,"@id":"RtlCreateTimer$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1145808,"/size":112,"@id":"RtlDestroyHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":931984,"/size":112,"@id":"RtlGetEnabledExtendedFeatures"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":568044,"/size":356,"@id":"RtlpHpVsSubsegmentWalk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705248,"/size":444,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936736,"/size":512,"@id":"RtlpSetupExtendedBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1339600,"/size":32,"@id":"UserDiagnosticProviderCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1359268,"/size":380,"@id":"_RtlpRemovePendingDeleteLanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1339616,"/size":32,"@id":"UserDiagnosticProviderCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1359284,"/size":380,"@id":"_RtlpRemovePendingDeleteLanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489676,"/size":116,"@id":"_StartPathWithLongPathPrefixIfNeeded"}

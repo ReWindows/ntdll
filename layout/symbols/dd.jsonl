@@ -2,11 +2,11 @@
 {"/rva":1549248,"/size":0,"/vaddr":6444000192,"@id":"??_C@_0EC@MBGDCKJD@SXS?3?5Attempt?5to?5translate?5DOS?5p@"}
 {"/rva":1618560,"/size":0,"/vaddr":6444069504,"@id":"??_C@_0HC@NOEIDEDC@SXS?3?5Assembly?5directory?5name?5st@"}
 {"/rva":1912280,"/size":0,"/vaddr":6444363224,"@id":"CsrPortMemoryRemoteDelta"}
-{"/rva":1180768,"/size":44,"/vaddr":6443631712,"@id":"LZ4_compressBound"}
+{"/rva":1180784,"/size":44,"/vaddr":6443631728,"@id":"LZ4_compressBound"}
 {"/rva":43344,"/size":56,"/vaddr":6442494288,"@id":"LdrpGenRandom"}
-{"/rva":1438448,"/size":16,"/vaddr":6443889392,"@id":"NtdllMessageWindowProc_A"}
-{"/rva":1439232,"/size":16,"/vaddr":6443890176,"@id":"NtdllScrollBarWndProcWorker"}
-{"/rva":1332032,"/size":0,"/vaddr":6443782976,"@id":"RtlEnterUmsSchedulingMode"}
+{"/rva":1438464,"/size":16,"/vaddr":6443889408,"@id":"NtdllMessageWindowProc_A"}
+{"/rva":1439248,"/size":16,"/vaddr":6443890192,"@id":"NtdllScrollBarWndProcWorker"}
+{"/rva":1332048,"/size":0,"/vaddr":6443782992,"@id":"RtlEnterUmsSchedulingMode"}
 {"/rva":565712,"/size":400,"/vaddr":6443016656,"@id":"RtlFlsSetValue"}
 {"/procedure_size":30,"/rva":1475680,"/size":30,"/vaddr":6443926624,"@id":"RtlGetUserInfoHeap$filt$0"}
 {"/rva":593968,"/size":1024,"/vaddr":6443044912,"@id":"RtlpAssemblyStorageMapResolutionDefaultCallback"}
@@ -21,6 +21,6 @@
 {"/rva":995516,"/size":68,"/vaddr":6443446460,"@id":"RtlpWaitOnAddressWakeEntireList"}
 {"/rva":1565544,"/size":0,"/vaddr":6444016488,"@id":"SecondsToStartOf1980"}
 {"/rva":1901288,"/size":0,"/vaddr":6444352232,"@id":"TppPoolpDefaultPoolCpuSetCount"}
-{"/rva":1446976,"/size":32,"/vaddr":6443897920,"@id":"ZwFlushKey"}
-{"/rva":1449216,"/size":32,"/vaddr":6443900160,"@id":"ZwOpenSymbolicLinkObject"}
+{"/rva":1446992,"/size":32,"/vaddr":6443897936,"@id":"ZwFlushKey"}
+{"/rva":1449232,"/size":32,"/vaddr":6443900176,"@id":"ZwOpenSymbolicLinkObject"}
 {"/rva":1883596,"/size":0,"/vaddr":6444334540,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUmgwooUwzbglmzUlyquivUznwGEUkxsOlyq@ntdll"}

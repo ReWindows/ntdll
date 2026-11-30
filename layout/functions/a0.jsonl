@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":794992,"/size":1280,"@id":"EtwpInitLoggerContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678352,"/size":896,"@id":"EtwpTraceUmEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1476346,"/size":26,"@id":"LdrShutdownThread$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1267044,"/size":76,"@id":"LdrpEnclaveFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1267060,"/size":76,"@id":"LdrpEnclaveFreeModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":867352,"/size":216,"@id":"LdrpInitializationComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1119124,"/size":252,"@id":"LdrpValidateIntegrityContinuity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834752,"/size":672,"@id":"PssNtQuerySnapshot"}
@@ -18,6 +18,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":603740,"/size":32,"@id":"RtlpAllocationSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544652,"/size":592,"@id":"RtlpCheckBusyBlockTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616516,"/size":616,"@id":"RtlpCheckRelativeDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1177960,"/size":52,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1177976,"/size":52,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1479474,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1178468,"/size":332,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1178484,"/size":332,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}

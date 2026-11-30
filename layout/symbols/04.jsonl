@@ -8,9 +8,9 @@
 {"/procedure_size":23,"/rva":356240,"/size":23,"/vaddr":6442807184,"@id":"FreeMemory"}
 {"/rva":36704,"/size":960,"/vaddr":6442487648,"@id":"LdrpCompleteMapModule"}
 {"/rva":192224,"/size":1152,"/vaddr":6442643168,"@id":"LdrpLangFallbackListAppendNode"}
-{"/rva":1447776,"/size":0,"/vaddr":6443898720,"@id":"NtIsSystemResumeAutomatic"}
-{"/rva":1448128,"/size":0,"/vaddr":6443899072,"@id":"NtLockRegistryKey"}
-{"/rva":1453984,"/size":0,"/vaddr":6443904928,"@id":"NtSubscribeWnfStateChange"}
+{"/rva":1447792,"/size":0,"/vaddr":6443898736,"@id":"NtIsSystemResumeAutomatic"}
+{"/rva":1448144,"/size":0,"/vaddr":6443899088,"@id":"NtLockRegistryKey"}
+{"/rva":1454000,"/size":0,"/vaddr":6443904944,"@id":"NtSubscribeWnfStateChange"}
 {"/procedure_size":781,"/rva":831900,"/size":781,"/vaddr":6443282844,"@id":"PsspWalkHandleTable"}
 {"/rva":659872,"/size":352,"/vaddr":6443110816,"@id":"RtlCreateServiceSid"}
 {"/rva":961216,"/size":144,"/vaddr":6443412160,"@id":"RtlImageRvaToVa"}
@@ -20,7 +20,7 @@
 {"/rva":1487424,"/size":64,"/vaddr":6443938368,"@id":"ScpCfgHandleInvalidCallTarget_Fptr"}
 {"/procedure_size":28,"/rva":1479610,"/size":28,"/vaddr":6443930554,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
 {"/rva":1142432,"/size":160,"/vaddr":6443593376,"@id":"TppETWTimerCancelled"}
-{"/rva":1448352,"/size":32,"/vaddr":6443899296,"@id":"ZwMapUserPhysicalPages"}
-{"/rva":1451712,"/size":32,"/vaddr":6443902656,"@id":"ZwRequestPort"}
+{"/rva":1448368,"/size":32,"/vaddr":6443899312,"@id":"ZwMapUserPhysicalPages"}
+{"/rva":1451728,"/size":32,"/vaddr":6443902672,"@id":"ZwRequestPort"}
 {"/rva":1902104,"/size":0,"/vaddr":6444353048,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUorynrmUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcachemin"}
-{"/rva":1201616,"/size":96,"/vaddr":6443652560,"@id":"_wcsset_s"}
+{"/rva":1201632,"/size":96,"/vaddr":6443652576,"@id":"_wcsset_s"}

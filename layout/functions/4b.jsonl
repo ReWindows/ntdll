@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1410500,"/size":48,"@id":"Feature_Servicing_UNCL_ResetCount__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1410516,"/size":48,"@id":"Feature_Servicing_UNCL_ResetCount__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1048664,"/size":232,"@id":"LdrpAllocateSchedulerSharedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448544,"/size":32,"@id":"NtNotifyChangeKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448640,"/size":32,"@id":"NtOpenCpuPartition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440048,"/size":32,"@id":"NtQueryInformationProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1380160,"/size":1520,"@id":"RtlDecompressBufferLz4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448560,"/size":32,"@id":"NtNotifyChangeKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448656,"/size":32,"@id":"NtOpenCpuPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440064,"/size":32,"@id":"NtQueryInformationProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1380176,"/size":1520,"@id":"RtlDecompressBufferLz4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":974864,"/size":416,"@id":"RtlDeleteGrowableFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770016,"/size":768,"@id":"RtlIpv6AddressToStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998448,"/size":32,"@id":"RtlQuerySystemTime"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":969644,"/size":36,"@id":"RtlpInitializeSecondLevelDir"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643516,"/size":452,"@id":"RtlpRemoveUserSubFromNameSub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923268,"/size":460,"@id":"RtlpScanHeapAllocBlocks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1176896,"/size":204,"@id":"RtlpWnfMarkFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1183464,"/size":84,"@id":"TpSetDefaultPoolCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1176912,"/size":204,"@id":"RtlpWnfMarkFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1183480,"/size":84,"@id":"TpSetDefaultPoolCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485712,"/size":464,"@id":"UpcaseUnicodeToUTF8NHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1196528,"/size":48,"@id":"isupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1196544,"/size":48,"@id":"isupper"}

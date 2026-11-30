@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1479169,"/size":22,"@id":"LdrGetDllHandleByMapping$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16464,"/size":464,"@id":"LdrpDrainWorkQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1473200,"/size":29,"@id":"LdrpLoadDependentModuleInternal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449568,"/size":32,"@id":"NtPrivilegeObjectAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452480,"/size":32,"@id":"NtSetDefaultUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449584,"/size":32,"@id":"NtPrivilegeObjectAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452496,"/size":32,"@id":"NtSetDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1125152,"/size":48,"@id":"RtlGetSecurityDescriptorRMControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123232,"/size":736,"@id":"RtlRaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1480388,"/size":114,"@id":"RtlReportExceptionEx$fin$0"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":645200,"/size":228,"@id":"RtlpInitRandomExVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866284,"/size":64,"@id":"RtlpUnregisterLockedMemoryZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820236,"/size":292,"@id":"RtlpWow64SelectSystem32PathInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1207968,"/size":154,"@id":"sin_piby4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1220624,"/size":112,"@id":"wcsncat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1207984,"/size":154,"@id":"sin_piby4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1220640,"/size":112,"@id":"wcsncat"}

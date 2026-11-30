@@ -10,13 +10,13 @@
 {"/rva":1983280,"/size":0,"/vaddr":6444434224,"@id":"LdrpKnownDllDirectoryHandle"}
 {"/rva":1545472,"/size":0,"/vaddr":6443996416,"@id":"LoadFailureOperational"}
 {"/rva":1569064,"/size":0,"/vaddr":6444020008,"@id":"Magic10000000"}
-{"/rva":1446816,"/size":0,"/vaddr":6443897760,"@id":"NtFilterToken"}
-{"/rva":1450848,"/size":0,"/vaddr":6443901792,"@id":"NtQuerySymbolicLinkObject"}
-{"/rva":1453536,"/size":0,"/vaddr":6443904480,"@id":"NtSetThreadExecutionState"}
-{"/rva":1327920,"/size":16,"/vaddr":6443778864,"@id":"RtlDecompressFragmentNS"}
+{"/rva":1446832,"/size":0,"/vaddr":6443897776,"@id":"NtFilterToken"}
+{"/rva":1450864,"/size":0,"/vaddr":6443901808,"@id":"NtQuerySymbolicLinkObject"}
+{"/rva":1453552,"/size":0,"/vaddr":6443904496,"@id":"NtSetThreadExecutionState"}
+{"/rva":1327936,"/size":16,"/vaddr":6443778880,"@id":"RtlDecompressFragmentNS"}
 {"/procedure_size":50,"/rva":1477564,"/size":50,"/vaddr":6443928508,"@id":"RtlIsNameInUnUpcasedExpression$fin$0"}
 {"/rva":617132,"/size":52,"/vaddr":6443068076,"@id":"RtlpAllocateEnvironmentHashTable"}
-{"/rva":1412936,"/size":424,"/vaddr":6443863880,"@id":"RtlpHpHeapProtect"}
+{"/rva":1412952,"/size":424,"/vaddr":6443863896,"@id":"RtlpHpHeapProtect"}
 {"/rva":1885800,"/size":0,"/vaddr":6444336744,"@id":"RtlpMemoryZoneLock"}
 {"/rva":1112084,"/size":92,"/vaddr":6443563028,"@id":"RtlpNeedCurrentDirectoryForExePath"}
 {"/rva":113104,"/size":96,"/vaddr":6442564048,"@id":"RtlpOptimizeWaitOnAddressWaitList"}
@@ -25,6 +25,6 @@
 {"/rva":257104,"/size":112,"/vaddr":6442708048,"@id":"TppCleanupGroupRemoveMember"}
 {"/rva":263812,"/size":136,"/vaddr":6442714756,"@id":"TppETWTimerExpirationBegin"}
 {"/rva":1880144,"/size":0,"/vaddr":6444331088,"@id":"Utf8TableInfo"}
-{"/rva":1454304,"/size":32,"/vaddr":6443905248,"@id":"ZwTranslateFilePath"}
+{"/rva":1454320,"/size":32,"/vaddr":6443905264,"@id":"ZwTranslateFilePath"}
 {"/rva":1594552,"/size":0,"/vaddr":6444045496,"@id":"__real@3f22a75ce41b9f87"}
-{"/rva":1199312,"/size":0,"/vaddr":6443650256,"@id":"_strcmpi"}
+{"/rva":1199328,"/size":0,"/vaddr":6443650272,"@id":"_strcmpi"}

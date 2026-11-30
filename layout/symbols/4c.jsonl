@@ -2,11 +2,11 @@
 {"/procedure_size":22,"/rva":1472946,"/size":22,"/vaddr":6443923890,"@id":"LdrGetDllHandleByName$filt$0"}
 {"/rva":479888,"/size":144,"/vaddr":6442930832,"@id":"LdrQueryNextListEntry"}
 {"/rva":867568,"/size":176,"/vaddr":6443318512,"@id":"LdrpWaitForInitializationComplete"}
-{"/rva":1334576,"/size":144,"/vaddr":6443785520,"@id":"RtlFlushNonVolatileMemoryRanges"}
+{"/rva":1334592,"/size":144,"/vaddr":6443785536,"@id":"RtlFlushNonVolatileMemoryRanges"}
 {"/rva":196096,"/size":48,"/vaddr":6442647040,"@id":"RtlFreeUnicodeString"}
 {"/rva":394992,"/size":36,"/vaddr":6442845936,"@id":"RtlGetCurrentServiceSessionId"}
 {"/rva":1127744,"/size":24,"/vaddr":6443578688,"@id":"RtlGetCurrentThreadPrimaryGroup"}
-{"/rva":1306176,"/size":40,"/vaddr":6443757120,"@id":"RtlInitBarrier"}
+{"/rva":1306192,"/size":40,"/vaddr":6443757136,"@id":"RtlInitBarrier"}
 {"/rva":986128,"/size":80,"/vaddr":6443437072,"@id":"RtlUniform"}
 {"/procedure_size":30,"/rva":1472449,"/size":30,"/vaddr":6443923393,"@id":"RtlUpdateTimer$fin$0"}
 {"/procedure_size":825,"/rva":712224,"/size":825,"/vaddr":6443163168,"@id":"RtlpAddNeutralsToMergedList"}
@@ -14,9 +14,9 @@
 {"/rva":440816,"/size":320,"/vaddr":6442891760,"@id":"RtlpHpFreeVA"}
 {"/rva":270896,"/size":36,"/vaddr":6442721840,"@id":"TpAllocAlpcCompletionEx"}
 {"/rva":270528,"/size":144,"/vaddr":6442721472,"@id":"TpBindFileToDirect"}
-{"/rva":1448288,"/size":32,"/vaddr":6443899232,"@id":"ZwManagePartition"}
-{"/rva":1452288,"/size":32,"/vaddr":6443903232,"@id":"ZwSetCachedSigningLevel"}
-{"/rva":1441104,"/size":32,"/vaddr":6443892048,"@id":"ZwWriteVirtualMemory"}
+{"/rva":1448304,"/size":32,"/vaddr":6443899248,"@id":"ZwManagePartition"}
+{"/rva":1452304,"/size":32,"/vaddr":6443903248,"@id":"ZwSetCachedSigningLevel"}
+{"/rva":1441120,"/size":32,"/vaddr":6443892064,"@id":"ZwWriteVirtualMemory"}
 {"/rva":1594584,"/size":0,"/vaddr":6444045528,"@id":"__real@3fd12bcb0a9169f3"}
-{"/rva":1191888,"/size":380,"/vaddr":6443642832,"@id":"__report_gsfailure"}
+{"/rva":1191904,"/size":380,"/vaddr":6443642848,"@id":"__report_gsfailure"}
 {"/rva":1905664,"/size":0,"/vaddr":6444356608,"@id":"g_hPrivLoggerNotificationProvider"}

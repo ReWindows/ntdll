@@ -6,7 +6,7 @@
 {"/rva":678352,"/size":896,"/vaddr":6443129296,"@id":"EtwpTraceUmEvent"}
 {"/rva":1518080,"/size":0,"/vaddr":6443969024,"@id":"Feature_ValConf__private_requiresFeatures"}
 {"/procedure_size":26,"/rva":1476346,"/size":26,"/vaddr":6443927290,"@id":"LdrShutdownThread$fin$1"}
-{"/rva":1267044,"/size":76,"/vaddr":6443717988,"@id":"LdrpEnclaveFreeModule"}
+{"/rva":1267060,"/size":76,"/vaddr":6443718004,"@id":"LdrpEnclaveFreeModule"}
 {"/rva":1901664,"/size":0,"/vaddr":6444352608,"@id":"LdrpForkConditionVariable"}
 {"/rva":867352,"/size":216,"/vaddr":6443318296,"@id":"LdrpInitializationComplete"}
 {"/rva":1119124,"/size":252,"/vaddr":6443570068,"@id":"LdrpValidateIntegrityContinuity"}
@@ -22,7 +22,7 @@
 {"/rva":603740,"/size":32,"/vaddr":6443054684,"@id":"RtlpAllocationSize"}
 {"/rva":544652,"/size":592,"/vaddr":6442995596,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":616516,"/size":616,"/vaddr":6443067460,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":1177960,"/size":52,"/vaddr":6443628904,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":1177976,"/size":52,"/vaddr":6443628920,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":1124192,"/size":0,"/vaddr":6443575136,"@id":"SwitchedRtlGetVersion_Current"}
 {"/procedure_size":30,"/rva":1479474,"/size":30,"/vaddr":6443930418,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/rva":1178468,"/size":332,"/vaddr":6443629412,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/rva":1178484,"/size":332,"/vaddr":6443629428,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
