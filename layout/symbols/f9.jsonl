@@ -5,7 +5,7 @@
 {"/rva":282384,"/size":40,"/vaddr":6442733328,"@id":"LdrpFindTlsEntry"}
 {"/rva":92636,"/size":100,"/vaddr":6442543580,"@id":"LdrpInitializeDllPath"}
 {"/rva":607056,"/size":0,"/vaddr":6443058000,"@id":"NtMakeTemporaryObject"}
-{"/procedure_size":39,"/rva":967114,"/size":39,"/vaddr":6443418058,"@id":"RtlDebugAllocateHeap$fin$1"}
+{"/procedure_size":39,"/rva":967138,"/size":39,"/vaddr":6443418082,"@id":"RtlDebugAllocateHeap$fin$1"}
 {"/rva":33200,"/size":256,"/vaddr":6442484144,"@id":"RtlDeleteCriticalSection"}
 {"/rva":427072,"/size":272,"/vaddr":6442878016,"@id":"RtlMultiAppendUnicodeStringBuffer"}
 {"/rva":462240,"/size":136,"/vaddr":6442913184,"@id":"RtlQueryImageFileExecutionOptions"}
@@ -18,4 +18,4 @@
 {"/rva":604336,"/size":16,"/vaddr":6443055280,"@id":"ZwReadRequestData"}
 {"/rva":609344,"/size":16,"/vaddr":6443060288,"@id":"ZwSetSystemEnvironmentValueEx"}
 {"/rva":540608,"/size":16,"/vaddr":6442991552,"@id":"__toascii"}
-{"/rva":557136,"/size":60,"/vaddr":6443008080,"@id":"sscanf"}
+{"/rva":556944,"/size":60,"/vaddr":6443007888,"@id":"sscanf"}

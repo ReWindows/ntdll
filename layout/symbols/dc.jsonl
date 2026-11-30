@@ -9,12 +9,12 @@
 {"/rva":791536,"/size":0,"/vaddr":6443242480,"@id":"RtlQueryInterfaceMemoryStream"}
 {"/procedure_size":104,"/rva":393844,"/size":104,"/vaddr":6442844788,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":53152,"/size":528,"/vaddr":6442504096,"@id":"RtlpQueryTimeZoneInformationWorker"}
-{"/rva":983968,"/size":144,"/vaddr":6443434912,"@id":"RtlpStackTraceDatabaseLogPrefix"}
+{"/rva":984000,"/size":144,"/vaddr":6443434944,"@id":"RtlpStackTraceDatabaseLogPrefix"}
 {"/rva":9540,"/size":92,"/vaddr":6442460484,"@id":"TppETWTimerExpirationEnd"}
 {"/rva":608624,"/size":16,"/vaddr":6443059568,"@id":"ZwRestoreKey"}
 {"/rva":609728,"/size":16,"/vaddr":6443060672,"@id":"ZwThawTransactions"}
 {"/rva":582336,"/size":48,"/vaddr":6443033280,"@id":"_snwprintf_s"}
-{"/rva":549648,"/size":272,"/vaddr":6443000592,"@id":"bsearch"}
+{"/rva":549456,"/size":272,"/vaddr":6443000400,"@id":"bsearch"}
 {"/rva":562400,"/size":64,"/vaddr":6443013344,"@id":"wcscmp"}
 {"/rva":562848,"/size":80,"/vaddr":6443013792,"@id":"wcspbrk"}
 {"/procedure_size":266,"/rva":580672,"/size":266,"/vaddr":6443031616,"@id":"xtoa_s"}

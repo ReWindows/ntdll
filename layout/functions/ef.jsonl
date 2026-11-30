@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":610384,"/size":48,"@id":"ExpInterlockedFlushSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835280,"/size":12,"@id":"LdrProcessRelocationBlockEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273232,"/size":28,"@id":"LdrpIsSecurityEtwLoggingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968588,"/size":192,"@id":"RtlDebugDestroyHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968612,"/size":192,"@id":"RtlDebugDestroyHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38096,"/size":24,"@id":"RtlFlushHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768000,"/size":352,"@id":"RtlReadThreadProfilingData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538992,"/size":128,"@id":"RtlResetNtUserPfn"}
@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":886848,"/size":16,"@id":"RtlWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814560,"/size":48,"@id":"RtlWow64GetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9368,"/size":84,"@id":"RtlpHpLargeAllocSetExtraPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":984360,"/size":136,"@id":"RtlpHpLargeAllocationProtect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984392,"/size":124,"@id":"RtlpHpLargeAllocationProtect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529540,"/size":348,"@id":"RtlpLoadInstallLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330716,"/size":292,"@id":"SHA256Final"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487376,"/size":112,"@id":"TpWaitForIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459156,"/size":76,"@id":"TppCallbackCheckThreadBeforeCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958468,"/size":332,"@id":"_RtlpMuiRegValidatePartialLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545520,"/size":128,"@id":"_wcslwr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545328,"/size":128,"@id":"_wcslwr_s"}

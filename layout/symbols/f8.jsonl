@@ -18,7 +18,7 @@
 {"/rva":320768,"/size":96,"/vaddr":6442771712,"@id":"RtlSetGroupSecurityDescriptor"}
 {"/rva":791536,"/size":0,"/vaddr":6443242480,"@id":"RtlSetMemoryStreamSize"}
 {"/rva":398592,"/size":48,"/vaddr":6442849536,"@id":"RtlSubtreePredecessor"}
-{"/rva":966024,"/size":172,"/vaddr":6443416968,"@id":"RtlpHpVirtValidateHeap"}
+{"/rva":966048,"/size":172,"/vaddr":6443416992,"@id":"RtlpHpVirtValidateHeap"}
 {"/rva":15788,"/size":192,"/vaddr":6442466732,"@id":"RtlpHpVsContextInitialize"}
 {"/rva":1326440,"/size":0,"/vaddr":6443777384,"@id":"RtlpSecMemListHead"}
 {"/rva":1008732,"/size":164,"/vaddr":6443459676,"@id":"SbpParseFuncName"}
@@ -26,6 +26,6 @@
 {"/rva":249808,"/size":40,"/vaddr":6442700752,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":1335840,"/size":0,"/vaddr":6443786784,"@id":"Wow64PrepareForDebuggerAttach"}
 {"/rva":604320,"/size":16,"/vaddr":6443055264,"@id":"ZwTerminateThread"}
-{"/rva":580128,"/size":16,"/vaddr":6443031072,"@id":"_flswbuf"}
-{"/rva":544896,"/size":28,"/vaddr":6442995840,"@id":"_vsnprintf"}
+{"/rva":580132,"/size":16,"/vaddr":6443031076,"@id":"_flswbuf"}
+{"/rva":544704,"/size":28,"/vaddr":6442995648,"@id":"_vsnprintf"}
 {"/rva":1341112,"/size":0,"/vaddr":6443792056,"@id":"g_SxsKeepActivationContextsAlive"}

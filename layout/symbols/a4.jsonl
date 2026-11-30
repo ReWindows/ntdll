@@ -10,7 +10,7 @@
 {"/rva":608400,"/size":0,"/vaddr":6443059344,"@id":"NtRegisterProtocolAddressInformation"}
 {"/rva":609888,"/size":0,"/vaddr":6443060832,"@id":"NtUnmapViewOfSectionEx"}
 {"/rva":602400,"/size":16,"/vaddr":6443053344,"@id":"NtdllDialogWndProc_A"}
-{"/rva":969560,"/size":353,"/vaddr":6443420504,"@id":"RtlDebugGetUserInfoHeap"}
+{"/rva":969584,"/size":353,"/vaddr":6443420528,"@id":"RtlDebugGetUserInfoHeap"}
 {"/rva":446256,"/size":256,"/vaddr":6442897200,"@id":"RtlDnsHostNameToComputerName"}
 {"/rva":537728,"/size":64,"/vaddr":6442988672,"@id":"RtlEraseUnicodeString"}
 {"/procedure_size":29,"/rva":631621,"/size":29,"/vaddr":6443082565,"@id":"RtlSetIoCompletionCallback$fin$0"}
@@ -26,4 +26,4 @@
 {"/rva":1327900,"/size":0,"/vaddr":6443778844,"@id":"__@@_PchSym_@00@nrmpvimvoUzkkxlnkzgUhdrgxsyzxpUxlmgvcgUolzwviUlyquivUznwGEUkivxlnkOlyq@SwitchContextLoader"}
 {"/rva":1065856,"/size":0,"/vaddr":6443516800,"@id":"__real@3f81111111110bb3"}
 {"/rva":541232,"/size":32,"/vaddr":6442992176,"@id":"atol"}
-{"/rva":558144,"/size":192,"/vaddr":6443009088,"@id":"strlen"}
+{"/rva":557952,"/size":192,"/vaddr":6443008896,"@id":"strlen"}

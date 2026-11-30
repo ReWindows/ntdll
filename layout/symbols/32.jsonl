@@ -6,11 +6,11 @@
 {"/rva":900000,"/size":16,"/vaddr":6443350944,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/rva":220488,"/size":120,"/vaddr":6442671432,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/rva":422468,"/size":24,"/vaddr":6442873412,"@id":"RtlpGetContextFlagsLocation"}
-{"/rva":984208,"/size":152,"/vaddr":6443435152,"@id":"RtlpHpLargeAllocationDestroy"}
+{"/rva":984240,"/size":152,"/vaddr":6443435184,"@id":"RtlpHpLargeAllocationDestroy"}
 {"/rva":478428,"/size":180,"/vaddr":6442929372,"@id":"RtlpUninitializeAssemblyStorageMap"}
 {"/procedure_size":24,"/rva":628008,"/size":24,"/vaddr":6443078952,"@id":"TppPoolpDereferenceGlobalPool$fin$0"}
 {"/rva":605264,"/size":16,"/vaddr":6443056208,"@id":"ZwCancelSynchronousIoFile"}
 {"/rva":605936,"/size":16,"/vaddr":6443056880,"@id":"ZwCreateTransaction"}
 {"/rva":606240,"/size":16,"/vaddr":6443057184,"@id":"ZwDisableLastKnownGood"}
 {"/rva":1065808,"/size":0,"/vaddr":6443516752,"@id":"__real@3e5ae600b42fdfa7"}
-{"/rva":559552,"/size":48,"/vaddr":6443010496,"@id":"strrchr"}
+{"/rva":559360,"/size":48,"/vaddr":6443010304,"@id":"strrchr"}

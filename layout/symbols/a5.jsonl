@@ -20,8 +20,8 @@
 {"/rva":609456,"/size":16,"/vaddr":6443060400,"@id":"ZwSetTimerResolution"}
 {"/rva":1065784,"/size":0,"/vaddr":6443516728,"@id":"__real@3dd0b4611a626331"}
 {"/rva":1061592,"/size":0,"/vaddr":6443512536,"@id":"__real@3fdb2cb05bf9beff"}
-{"/rva":579920,"/size":10,"/vaddr":6443030864,"@id":"_set_fpsr"}
+{"/rva":579936,"/size":10,"/vaddr":6443030880,"@id":"_set_fpsr"}
 {"/rva":617920,"/size":160,"/vaddr":6443068864,"@id":"_setjmp"}
-{"/rva":546032,"/size":52,"/vaddr":6442996976,"@id":"_wcstoui64"}
+{"/rva":545840,"/size":52,"/vaddr":6442996784,"@id":"_wcstoui64"}
 {"/rva":1055704,"/size":0,"/vaddr":6443506648,"@id":"g_SbModuleTable_RTL"}
-{"/rva":559808,"/size":96,"/vaddr":6443010752,"@id":"strstr"}
+{"/rva":559616,"/size":96,"/vaddr":6443010560,"@id":"strstr"}

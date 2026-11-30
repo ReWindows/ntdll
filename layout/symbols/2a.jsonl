@@ -12,7 +12,7 @@
 {"/rva":351216,"/size":480,"/vaddr":6442802160,"@id":"RtlFlsAlloc"}
 {"/rva":791536,"/size":0,"/vaddr":6443242480,"@id":"RtlReadOutOfProcessMemoryStream"}
 {"/rva":216960,"/size":464,"/vaddr":6442667904,"@id":"RtlpEnterCriticalSectionContended"}
-{"/rva":978900,"/size":136,"/vaddr":6443429844,"@id":"RtlpHeapLogRangeRelease"}
+{"/rva":978924,"/size":136,"/vaddr":6443429868,"@id":"RtlpHeapLogRangeRelease"}
 {"/rva":1057216,"/size":0,"/vaddr":6443508160,"@id":"RtlpLegacyApplicationCapabilityNames"}
 {"/procedure_size":27,"/rva":633868,"/size":27,"/vaddr":6443084812,"@id":"RtlpTpIoDllUnloaded$fin$0"}
 {"/procedure_size":28,"/rva":630698,"/size":28,"/vaddr":6443081642,"@id":"TppPoolAddWorker$fin$0"}
@@ -22,4 +22,4 @@
 {"/rva":1067120,"/size":0,"/vaddr":6443518064,"@id":"__real@3fd7d50f6638564a"}
 {"/rva":1312864,"/size":0,"/vaddr":6443763808,"@id":"_matherr_flag"}
 {"/rva":540816,"/size":48,"/vaddr":6442991760,"@id":"isgraph"}
-{"/rva":558976,"/size":368,"/vaddr":6443009920,"@id":"strncpy"}
+{"/rva":558784,"/size":368,"/vaddr":6443009728,"@id":"strncpy"}
