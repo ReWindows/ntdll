@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":684848,"/size":32,"@id":"NtAlpcCreateResourceReserve"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687696,"/size":32,"@id":"NtEnumerateBootEntries"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693968,"/size":32,"@id":"NtSetSystemEnvironmentValueEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684864,"/size":32,"@id":"NtAlpcCreateResourceReserve"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687712,"/size":32,"@id":"NtEnumerateBootEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693984,"/size":32,"@id":"NtSetSystemEnvironmentValueEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38112,"/size":32,"@id":"NtdllpFreeStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717738,"/size":70,"@id":"RtlGetUserInfoHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9008,"/size":140,"@id":"RtlUnlockCurrentThread"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1023256,"/size":120,"@id":"RtlpReportHeapFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4340,"/size":120,"@id":"RtlpTpETWCallbackStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249584,"/size":312,"@id":"TpPostWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653840,"/size":124,"@id":"_sptype"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657708,"/size":184,"@id":"_wctomb_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653872,"/size":124,"@id":"_sptype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657740,"/size":184,"@id":"_wctomb_s_l"}

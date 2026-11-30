@@ -7,11 +7,11 @@
 {"/rva":1166240,"/size":0,"/vaddr":6443617184,"@id":"LdrpComPlusVersionName"}
 {"/rva":185260,"/size":368,"/vaddr":6442636204,"@id":"LdrpMapDllNtFileName"}
 {"/rva":56456,"/size":124,"/vaddr":6442507400,"@id":"LdrpRemoveDataTableEntry"}
-{"/rva":690320,"/size":0,"/vaddr":6443141264,"@id":"NtPrePrepareComplete"}
-{"/rva":682720,"/size":0,"/vaddr":6443133664,"@id":"NtQuerySystemInformation"}
-{"/rva":914176,"/size":224,"/vaddr":6443365120,"@id":"PfxFindPrefix"}
-{"/procedure_size":30,"/rva":966948,"/size":30,"/vaddr":6443417892,"@id":"RtlZeroHeap$filt$0"}
-{"/rva":1053876,"/size":100,"/vaddr":6443504820,"@id":"RtlpSparseBitmapRangeArrayCleanup"}
+{"/rva":690336,"/size":0,"/vaddr":6443141280,"@id":"NtPrePrepareComplete"}
+{"/rva":682736,"/size":0,"/vaddr":6443133680,"@id":"NtQuerySystemInformation"}
+{"/rva":914368,"/size":224,"/vaddr":6443365312,"@id":"PfxFindPrefix"}
+{"/procedure_size":30,"/rva":967140,"/size":30,"/vaddr":6443418084,"@id":"RtlZeroHeap$filt$0"}
+{"/rva":1053732,"/size":100,"/vaddr":6443504676,"@id":"RtlpSparseBitmapRangeArrayCleanup"}
 {"/rva":419088,"/size":516,"/vaddr":6442870032,"@id":"RtlpWakeByAddress"}
 {"/rva":249896,"/size":504,"/vaddr":6442700840,"@id":"TpPostTask"}
 {"/rva":1107984,"/size":0,"/vaddr":6443558928,"@id":"__real@3ff699c644c48d2e"}
