@@ -1,9 +1,9 @@
 {"/rva":1547104,"/size":0,"/vaddr":6443998048,"@id":"??_C@_0BM@KDCOCPEB@minkernel?2ldr?2ldrredirect?4c@"}
 {"/rva":1670496,"/size":0,"/vaddr":6444121440,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
-{"/rva":1653008,"/size":0,"/vaddr":6444103952,"@id":"??_C@_0FE@NGCGCHAC@Number?5of?5free?5blocks?5in?5arena?5@"}
+{"/rva":1652864,"/size":0,"/vaddr":6444103808,"@id":"??_C@_0FE@NGCGCHAC@Number?5of?5free?5blocks?5in?5arena?5@"}
 {"/rva":1642992,"/size":0,"/vaddr":6444093936,"@id":"??_C@_1CA@NGLLFDHA@?$AAD?$AAi?$AAg?$AAi?$AAt?$AAa?$AAl?$AA?5?$AAS?$AAi?$AAg?$AAn?$AAa?$AAg?$AAe@"}
 {"/rva":1570816,"/size":0,"/vaddr":6444021760,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
-{"/rva":1649040,"/size":0,"/vaddr":6444099984,"@id":"??_C@_1DK@DKGPACEB@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu@"}
+{"/rva":1649000,"/size":0,"/vaddr":6444099944,"@id":"??_C@_1DK@DKGPACEB@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu@"}
 {"/rva":1540064,"/size":0,"/vaddr":6443991008,"@id":"??_C@_1EC@EEAGLMFE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu@"}
 {"/rva":485872,"/size":140,"/vaddr":6442936816,"@id":"EtwpStopLoggerInstance"}
 {"/rva":1920776,"/size":0,"/vaddr":6444371720,"@id":"Feature_SettingsDel__private_featureState"}
@@ -12,7 +12,7 @@
 {"/rva":90480,"/size":2640,"/vaddr":6442541424,"@id":"LdrpFindLoadedDllByName"}
 {"/rva":562244,"/size":572,"/vaddr":6443013188,"@id":"LdrpInitShimEngine"}
 {"/rva":570336,"/size":152,"/vaddr":6443021280,"@id":"LdrpInitializationFailure"}
-{"/rva":1909688,"/size":0,"/vaddr":6444360632,"@id":"LdrpReleaseActCtxW"}
+{"/rva":1909672,"/size":0,"/vaddr":6444360616,"@id":"LdrpReleaseActCtxW"}
 {"/rva":1446768,"/size":0,"/vaddr":6443897712,"@id":"NtReadFileScatter"}
 {"/rva":1460864,"/size":0,"/vaddr":6443911808,"@id":"NtWaitHighEventPair"}
 {"/rva":1444688,"/size":16,"/vaddr":6443895632,"@id":"NtdllEditWndProc_W"}
@@ -33,4 +33,4 @@
 {"/rva":1456800,"/size":32,"/vaddr":6443907744,"@id":"ZwQuerySecurityObject"}
 {"/rva":1639672,"/size":0,"/vaddr":6444090616,"@id":"__real@3ff921fb50000000"}
 {"/rva":1638256,"/size":0,"/vaddr":6444089200,"@id":"_wctype"}
-{"/rva":1909528,"/size":0,"/vaddr":6444360472,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
+{"/rva":1909512,"/size":0,"/vaddr":6444360456,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}

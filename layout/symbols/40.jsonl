@@ -1,10 +1,10 @@
 {"/rva":1562704,"/size":0,"/vaddr":6444013648,"@id":"??_C@_0BJ@PCCOMMAO@minkernel?2ldr?2ldrdload?4c@"}
 {"/rva":1598568,"/size":0,"/vaddr":6444049512,"@id":"??_C@_0CE@EGBPIMOH@LdrpThreadTokenUnsetMainThreadT@"}
-{"/rva":1666528,"/size":0,"/vaddr":6444117472,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
-{"/rva":1652152,"/size":0,"/vaddr":6444103096,"@id":"??_C@_0CO@CCGGHLHH@About?5to?5reallocate?5block?5at?5?$CFp@"}
+{"/rva":1666360,"/size":0,"/vaddr":6444117304,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
+{"/rva":1652104,"/size":0,"/vaddr":6444103048,"@id":"??_C@_0CO@CCGGHLHH@About?5to?5reallocate?5block?5at?5?$CFp@"}
 {"/rva":1544832,"/size":0,"/vaddr":6443995776,"@id":"??_C@_0DH@GNHBPCPJ@Nonpackaged?5process?5attempted?5t@"}
 {"/rva":1620288,"/size":0,"/vaddr":6444071232,"@id":"??_C@_0O@BJIIKNLL@Crc64?5ReFS?9v1@"}
-{"/rva":1689664,"/size":0,"/vaddr":6444140608,"@id":"??_C@_1EG@CKHAPHHN@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAS?$AAy?$AAs@"}
+{"/rva":1689824,"/size":0,"/vaddr":6444140768,"@id":"??_C@_1EG@CKHAPHHN@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAS?$AAy?$AAs@"}
 {"/rva":1885168,"/size":0,"/vaddr":6444336112,"@id":"?g_SbTableEntry_HeapPaddingAndLFHSubsegmentCommitSwitch_RTL@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":994784,"/size":32,"/vaddr":6443445728,"@id":"AlpcGetOutstandingCompletionListMessageCount"}
 {"/rva":1920528,"/size":0,"/vaddr":6444371472,"@id":"CsrProcessId"}
@@ -28,7 +28,7 @@
 {"/rva":206272,"/size":660,"/vaddr":6442657216,"@id":"RtlpHpVsSlotAllocate"}
 {"/rva":343088,"/size":544,"/vaddr":6442794032,"@id":"RtlpInheritAcl"}
 {"/rva":1143472,"/size":176,"/vaddr":6443594416,"@id":"RtlpLogHeapSubSegmentFreeCached"}
-{"/rva":1909464,"/size":0,"/vaddr":6444360408,"@id":"RtlpTpIoTreeLock"}
+{"/rva":1909456,"/size":0,"/vaddr":6444360400,"@id":"RtlpTpIoTreeLock"}
 {"/rva":1445776,"/size":32,"/vaddr":6443896720,"@id":"ZwClose"}
 {"/rva":1450688,"/size":32,"/vaddr":6443901632,"@id":"ZwCreateCrossVmEvent"}
 {"/rva":1452992,"/size":32,"/vaddr":6443903936,"@id":"ZwFlushInstructionCache"}

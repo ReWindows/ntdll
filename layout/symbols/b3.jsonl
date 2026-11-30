@@ -1,15 +1,15 @@
 {"/rva":1558512,"/size":0,"/vaddr":6444009456,"@id":"??_C@_0BA@INBNLPDA@_LdrpInitialize@"}
 {"/rva":1565648,"/size":0,"/vaddr":6444016592,"@id":"??_C@_0BH@MDCCNKEN@LdrpComputeLazyDllPath@"}
-{"/rva":1685192,"/size":0,"/vaddr":6444136136,"@id":"??_C@_0BJ@MOOIFPKM@Wow64PrepareForException@"}
+{"/rva":1685232,"/size":0,"/vaddr":6444136176,"@id":"??_C@_0BJ@MOOIFPKM@Wow64PrepareForException@"}
 {"/rva":1559480,"/size":0,"/vaddr":6444010424,"@id":"??_C@_0CJ@NAGLDNBO@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@"}
 {"/rva":1541536,"/size":0,"/vaddr":6443992480,"@id":"??_C@_0ED@KFDANBGF@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
-{"/rva":1649832,"/size":0,"/vaddr":6444100776,"@id":"??_C@_1BI@NCAMIPEM@?$AAr?$AAd?$AAp?$AAi?$AAn?$AAi?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":1649792,"/size":0,"/vaddr":6444100736,"@id":"??_C@_1BI@NCAMIPEM@?$AAr?$AAd?$AAp?$AAi?$AAn?$AAi?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":1994824,"/size":0,"/vaddr":6444445768,"@id":"AvrfpAPILookupCallbackRoutine"}
 {"/rva":561488,"/size":68,"/vaddr":6443012432,"@id":"CfgAddressToBitState"}
 {"/rva":998688,"/size":112,"/vaddr":6443449632,"@id":"EvtIntReportEventAndSourceAsync"}
 {"/rva":98112,"/size":272,"/vaddr":6442549056,"@id":"LdrpDereferenceModule"}
 {"/rva":1120892,"/size":412,"/vaddr":6443571836,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
-{"/rva":1909544,"/size":0,"/vaddr":6444360488,"@id":"LdrpPathLock"}
+{"/rva":1909528,"/size":0,"/vaddr":6444360472,"@id":"LdrpPathLock"}
 {"/rva":1448016,"/size":0,"/vaddr":6443898960,"@id":"NtCreateFile"}
 {"/rva":1460096,"/size":0,"/vaddr":6443911040,"@id":"NtSuspendThread"}
 {"/procedure_size":70,"/rva":1475648,"/size":70,"/vaddr":6443926592,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
@@ -25,6 +25,6 @@
 {"/rva":949360,"/size":144,"/vaddr":6443400304,"@id":"RtlpHpLfhPrivateSlotsCompact"}
 {"/rva":637840,"/size":96,"/vaddr":6443088784,"@id":"RtlpHpQueryVA"}
 {"/rva":1520064,"/size":0,"/vaddr":6443971008,"@id":"SlashSystem32SlashString"}
-{"/rva":1909360,"/size":0,"/vaddr":6444360304,"@id":"TppNumberNodes"}
+{"/rva":1909364,"/size":0,"/vaddr":6444360308,"@id":"TppNumberNodes"}
 {"/rva":1445680,"/size":32,"/vaddr":6443896624,"@id":"ZwReplyPort"}
 {"/rva":1625984,"/size":0,"/vaddr":6444076928,"@id":"__real@3fa5555555555555"}

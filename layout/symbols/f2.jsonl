@@ -1,9 +1,9 @@
 {"/rva":1541024,"/size":0,"/vaddr":6443991968,"@id":"??_C@_0BH@FEBILGAL@minkernel?2ldr?2ldrtls?4c@"}
-{"/rva":1651688,"/size":0,"/vaddr":6444102632,"@id":"??_C@_0DH@GBJBLKHF@May?5not?5specify?5Lock?5parameter?5@"}
+{"/rva":1651792,"/size":0,"/vaddr":6444102736,"@id":"??_C@_0DH@GBJBLKHF@May?5not?5specify?5Lock?5parameter?5@"}
 {"/rva":1554608,"/size":0,"/vaddr":6444005552,"@id":"??_C@_1HO@HGEJKIOJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1094204,"/size":992,"/vaddr":6443545148,"@id":"ApiSetQuerySchemaInfo_V7"}
 {"/rva":1110256,"/size":76,"/vaddr":6443561200,"@id":"EtwReplyNotification"}
-{"/rva":1802088,"/size":0,"/vaddr":6444253032,"@id":"Feature_GetPreferredThreadLanguage_Watson_AccessViolation_BugFix__private_descriptor"}
+{"/rva":1802216,"/size":0,"/vaddr":6444253160,"@id":"Feature_GetPreferredThreadLanguage_Watson_AccessViolation_BugFix__private_descriptor"}
 {"/rva":1313264,"/size":96,"/vaddr":6443764208,"@id":"LdrpCreateKey"}
 {"/rva":738656,"/size":216,"/vaddr":6443189600,"@id":"LdrpCreateLangFallbackList"}
 {"/rva":1448640,"/size":0,"/vaddr":6443899584,"@id":"NtAddAtomEx"}
@@ -13,7 +13,7 @@
 {"/rva":848224,"/size":388,"/vaddr":6443299168,"@id":"PsspWalkInfoClass_PSS_WALK_HANDLES"}
 {"/rva":1100288,"/size":48,"/vaddr":6443551232,"@id":"RtlFreeUserFiberShadowStack"}
 {"/rva":1352656,"/size":192,"/vaddr":6443803600,"@id":"RtlWow64PopCrossProcessWorkFromFreeList"}
-{"/rva":1912912,"/size":0,"/vaddr":6444363856,"@id":"RtlpDllSearchPathWithOptions"}
+{"/rva":1912928,"/size":0,"/vaddr":6444363872,"@id":"RtlpDllSearchPathWithOptions"}
 {"/rva":874624,"/size":48,"/vaddr":6443325568,"@id":"RtlpFcBufferManagerDereferenceBuffers"}
 {"/procedure_size":297,"/rva":984076,"/size":297,"/vaddr":6443435020,"@id":"SaferpIsV2PolicyPresent"}
 {"/rva":1168608,"/size":40,"/vaddr":6443619552,"@id":"SymCryptSha1Append"}
@@ -26,4 +26,4 @@
 {"/rva":1362308,"/size":568,"/vaddr":6443813252,"@id":"_RtlpMuiRegValidateLIPLanguage"}
 {"/rva":1198240,"/size":64,"/vaddr":6443649184,"@id":"__iscsymf"}
 {"/rva":1627128,"/size":0,"/vaddr":6444078072,"@id":"__real@3f62492307f1519f"}
-{"/rva":1690192,"/size":0,"/vaddr":6444141136,"@id":"__xmm@1112131415161718191a1b1c1d1e1f20"}
+{"/rva":1690224,"/size":0,"/vaddr":6444141168,"@id":"__xmm@1112131415161718191a1b1c1d1e1f20"}
