@@ -1,10 +1,10 @@
 {"/rva":1182808,"/size":0,"/vaddr":6443633752,"@id":"??_C@_04FJHINJAO@tanh?$AA@"}
 {"/rva":1179128,"/size":0,"/vaddr":6443630072,"@id":"??_C@_04GFPJNGEK@ceil?$AA@"}
-{"/rva":1288304,"/size":0,"/vaddr":6443739248,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
-{"/rva":1291032,"/size":0,"/vaddr":6443741976,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
+{"/rva":1288320,"/size":0,"/vaddr":6443739264,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
+{"/rva":1291016,"/size":0,"/vaddr":6443741960,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
 {"/rva":914308,"/size":260,"/vaddr":6443365252,"@id":"GetShipAssertBuffer"}
 {"/rva":165664,"/size":180,"/vaddr":6442616608,"@id":"LdrpGenSecurityCookie"}
-{"/rva":1466960,"/size":0,"/vaddr":6443917904,"@id":"LdrpLoadCompleteEvent"}
+{"/rva":1466928,"/size":0,"/vaddr":6443917872,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":460908,"/size":504,"/vaddr":6442911852,"@id":"LdrpProcessWork"}
 {"/rva":929952,"/size":224,"/vaddr":6443380896,"@id":"LdrpTraceLoadMUIDll"}
 {"/rva":666208,"/size":0,"/vaddr":6443117152,"@id":"NtQueryPortInformationProcess"}
@@ -22,4 +22,4 @@
 {"/rva":656368,"/size":32,"/vaddr":6443107312,"@id":"ZwCreateKey"}
 {"/rva":657104,"/size":32,"/vaddr":6443108048,"@id":"ZwDelayExecution"}
 {"/rva":668064,"/size":32,"/vaddr":6443119008,"@id":"ZwSetHighEventPair"}
-{"/rva":1467248,"/size":0,"/vaddr":6443918192,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}
+{"/rva":1467216,"/size":0,"/vaddr":6443918160,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}

@@ -1,5 +1,5 @@
 {"/rva":1183584,"/size":0,"/vaddr":6443634528,"@id":"??_C@_0BG@DLDBJBKM@LdrpInitializeProcess?$AA@"}
-{"/rva":1239688,"/size":0,"/vaddr":6443690632,"@id":"??_C@_0BO@CKOHJDLG@Searching?5for?5?$CC?$CFwZ?$CC?5in?5?$CC?$CFwZ?$CC?6?$AA@"}
+{"/rva":1239704,"/size":0,"/vaddr":6443690648,"@id":"??_C@_0BO@CKOHJDLG@Searching?5for?5?$CC?$CFwZ?$CC?5in?5?$CC?$CFwZ?$CC?6?$AA@"}
 {"/rva":857880,"/size":264,"/vaddr":6443308824,"@id":"LdrpLogFatalLdrEtwEvent"}
 {"/rva":463064,"/size":164,"/vaddr":6442914008,"@id":"LdrpLogLoadFailureEtwEvent"}
 {"/rva":959168,"/size":848,"/vaddr":6443410112,"@id":"RtlAddResourceAttributeAce"}
@@ -12,6 +12,6 @@
 {"/rva":385448,"/size":232,"/vaddr":6442836392,"@id":"RtlpDecRefWnfNameSubscription"}
 {"/procedure_size":26,"/rva":419644,"/size":26,"/vaddr":6442870588,"@id":"RtlpGetCorrelationVectorBufferLength"}
 {"/rva":896064,"/size":528,"/vaddr":6443347008,"@id":"RtlpWalkCallbackRoutine"}
-{"/rva":1471592,"/size":0,"/vaddr":6443922536,"@id":"SbpContextLock"}
+{"/rva":1471560,"/size":0,"/vaddr":6443922504,"@id":"SbpContextLock"}
 {"/rva":186412,"/size":100,"/vaddr":6442637356,"@id":"TppPoolpDereferenceGlobalPool"}
-{"/rva":1471816,"/size":0,"/vaddr":6443922760,"@id":"VsmEnclaveTelemetryInitRunOnce"}
+{"/rva":1471784,"/size":0,"/vaddr":6443922728,"@id":"VsmEnclaveTelemetryInitRunOnce"}

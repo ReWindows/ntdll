@@ -1,12 +1,12 @@
-{"/rva":1239904,"/size":0,"/vaddr":6443690848,"@id":"??_C@_0CJ@HBDOFKNO@VerifierActivationFilter?5match?5?$CF@"}
+{"/rva":1239920,"/size":0,"/vaddr":6443690864,"@id":"??_C@_0CJ@HBDOFKNO@VerifierActivationFilter?5match?5?$CF@"}
 {"/rva":1219840,"/size":0,"/vaddr":6443670784,"@id":"??_C@_1CI@MKBKMNBL@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAi?$AAn?$AAg?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":900988,"/size":220,"/vaddr":6443351932,"@id":"AVrfpDllLoadNotificationInternal"}
 {"/rva":1003768,"/size":48,"/vaddr":6443454712,"@id":"ChkSum"}
 {"/rva":1064016,"/size":20,"/vaddr":6443514960,"@id":"HeapCommitFailAvoidTriageRules"}
-{"/rva":1235328,"/size":0,"/vaddr":6443686272,"@id":"HeapSnapshotSnap"}
+{"/rva":1235344,"/size":0,"/vaddr":6443686288,"@id":"HeapSnapshotSnap"}
 {"/rva":343456,"/size":40,"/vaddr":6442794400,"@id":"LdrGetDllPath"}
 {"/rva":928608,"/size":360,"/vaddr":6443379552,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
-{"/rva":1462368,"/size":0,"/vaddr":6443913312,"@id":"NlsMbAnsiCodePageTables"}
+{"/rva":1462336,"/size":0,"/vaddr":6443913280,"@id":"NlsMbAnsiCodePageTables"}
 {"/rva":659296,"/size":0,"/vaddr":6443110240,"@id":"NtAlpcCreatePort"}
 {"/rva":665920,"/size":0,"/vaddr":6443116864,"@id":"NtQueryInformationWorkerFactory"}
 {"/procedure_size":561,"/rva":1130804,"/size":561,"/vaddr":6443581748,"@id":"PsspDumpThread"}
@@ -21,5 +21,5 @@
 {"/rva":664160,"/size":32,"/vaddr":6443115104,"@id":"ZwNotifyChangeDirectoryFile"}
 {"/rva":667488,"/size":32,"/vaddr":6443118432,"@id":"ZwRollbackTransaction"}
 {"/rva":591984,"/size":224,"/vaddr":6443042928,"@id":"_snwprintf"}
-{"/rva":1471888,"/size":0,"/vaddr":6443922832,"@id":"g_SxsCurrentDeadActivationContexts"}
-{"/rva":1471896,"/size":0,"/vaddr":6443922840,"@id":"g_SxsFreeActivationContexts"}
+{"/rva":1471856,"/size":0,"/vaddr":6443922800,"@id":"g_SxsCurrentDeadActivationContexts"}
+{"/rva":1471864,"/size":0,"/vaddr":6443922808,"@id":"g_SxsFreeActivationContexts"}
