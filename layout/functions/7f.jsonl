@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476320,"/size":236,"@id":"LdrGetKnownDllSectionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482064,"/size":16,"@id":"LdrQueryModuleInfoLocalLoaderLock32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606560,"/size":16,"@id":"NtCreateEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605296,"/size":16,"@id":"NtCreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606928,"/size":16,"@id":"NtCreateEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605664,"/size":16,"@id":"NtCreateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870032,"/size":272,"@id":"RtlConvertLCIDToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287200,"/size":1128,"@id":"RtlCreateProcessParametersEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844144,"/size":40,"@id":"RtlSecondsSince1980ToTime"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519776,"/size":160,"@id":"RtlWriteRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123064,"/size":288,"@id":"RtlpMuiRegTryToAppendLangId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14112,"/size":348,"@id":"RtlpQueryDiskSpacePolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541968,"/size":48,"@id":"isprint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542336,"/size":48,"@id":"isprint"}

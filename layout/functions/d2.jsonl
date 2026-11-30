@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":478752,"/size":120,"@id":"LdrFindResourceEx_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605344,"/size":16,"@id":"NtQuerySection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1011512,"/size":456,"@id":"ResCKeCreateRuntimeView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605712,"/size":16,"@id":"NtQuerySection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1012024,"/size":456,"@id":"ResCKeCreateRuntimeView"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490080,"/size":64,"@id":"RtlCopyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491840,"/size":104,"@id":"RtlDeleteHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423120,"/size":128,"@id":"RtlGetExtendedContextLength"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":488352,"/size":80,"@id":"RtlpCopyMappedMemoryEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285764,"/size":604,"@id":"WerpGlobalFlagsForProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372576,"/size":976,"@id":"XpressBuildHuffmanDecodingTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590780,"/size":88,"@id":"_safecrt_mbtowc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561504,"/size":192,"@id":"_swprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591164,"/size":88,"@id":"_safecrt_mbtowc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545760,"/size":192,"@id":"_swprintf"}

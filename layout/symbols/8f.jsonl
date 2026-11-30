@@ -1,5 +1,5 @@
 {"/rva":1053792,"/size":0,"/vaddr":6443504736,"@id":"??_C@_1FI@HBDJIBFB@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
-{"/rva":1094544,"/size":0,"/vaddr":6443545488,"@id":"??_C@_1MC@KHGHMMCK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":1094736,"/size":0,"/vaddr":6443545680,"@id":"??_C@_1MC@KHGHMMCK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":484512,"/size":112,"/vaddr":6442935456,"@id":"EtwpCreateEtwThread"}
 {"/rva":773460,"/size":160,"/vaddr":6443224404,"@id":"LdrpGetDelayloadDescriptor"}
 {"/rva":931096,"/size":336,"/vaddr":6443382040,"@id":"Normalization__CanCombinableCharactersCombine"}
@@ -17,8 +17,8 @@
 {"/rva":453856,"/size":240,"/vaddr":6442904800,"@id":"RtlpQueryRunLevel"}
 {"/rva":1329544,"/size":0,"/vaddr":6443780488,"@id":"RtlpStackTraceDatabase"}
 {"/rva":48304,"/size":352,"/vaddr":6442499248,"@id":"RtlpTpWaitCallback"}
-{"/rva":607168,"/size":16,"/vaddr":6443058112,"@id":"ZwDeleteDriverEntry"}
-{"/rva":609856,"/size":16,"/vaddr":6443060800,"@id":"ZwSerializeBoot"}
-{"/rva":610304,"/size":16,"/vaddr":6443061248,"@id":"ZwSetLdtEntries"}
-{"/procedure_size":38,"/rva":592380,"/size":38,"/vaddr":6443043324,"@id":"_inc#1"}
-{"/procedure_size":291,"/rva":582188,"/size":291,"/vaddr":6443033132,"@id":"x64tow_s"}
+{"/rva":607536,"/size":16,"/vaddr":6443058480,"@id":"ZwDeleteDriverEntry"}
+{"/rva":610224,"/size":16,"/vaddr":6443061168,"@id":"ZwSerializeBoot"}
+{"/rva":610672,"/size":16,"/vaddr":6443061616,"@id":"ZwSetLdtEntries"}
+{"/procedure_size":38,"/rva":592764,"/size":38,"/vaddr":6443043708,"@id":"_inc#1"}
+{"/procedure_size":291,"/rva":582572,"/size":291,"/vaddr":6443033516,"@id":"x64tow_s"}

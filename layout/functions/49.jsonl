@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38576,"/size":424,"@id":"EtwpLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629879,"/size":26,"@id":"LdrShutdownProcess$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626491,"/size":84,"@id":"LdrpLoadDllInternal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609552,"/size":16,"@id":"NtRenameKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609632,"/size":16,"@id":"NtRequestPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610640,"/size":16,"@id":"NtStartProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630263,"/size":26,"@id":"LdrShutdownProcess$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626875,"/size":84,"@id":"LdrpLoadDllInternal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609920,"/size":16,"@id":"NtRenameKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610000,"/size":16,"@id":"NtRequestPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611008,"/size":16,"@id":"NtStartProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":908944,"/size":144,"@id":"RtlDequeueUmsCompletionListItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":960015,"/size":75,"@id":"RtlReportCriticalFailure$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484736,"/size":352,"@id":"RtlpCreateUserThreadEx"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":983328,"/size":452,"@id":"RtlpRegisterStackTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":878256,"/size":1372,"@id":"RtlpSetInstallLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007176,"/size":140,"@id":"TppETWWorkerNodeSwitch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":561344,"/size":48,"@id":"strtol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561904,"/size":48,"@id":"strtol"}

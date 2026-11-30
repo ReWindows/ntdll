@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":772880,"/size":176,"@id":"LdrUnregisterDllNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626928,"/size":126,"@id":"LdrpCallInitRoutine$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627312,"/size":126,"@id":"LdrpCallInitRoutine$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789788,"/size":148,"@id":"LdrpCompleteProcessCloning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429424,"/size":376,"@id":"LdrpGetModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836688,"/size":236,"@id":"LdrpResFileSize"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":984984,"/size":212,"@id":"RtlpInitializeLowFragHeapManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":803440,"/size":272,"@id":"RtlpQueryProcessEnumHeapsRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522884,"/size":492,"@id":"RtlpSysVolCheckOwnerAndSecurity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581012,"/size":160,"@id":"_ungetc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553920,"/size":16,"@id":"iswalnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554000,"/size":16,"@id":"iswgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581396,"/size":160,"@id":"_ungetc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554480,"/size":16,"@id":"iswalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554560,"/size":16,"@id":"iswgraph"}

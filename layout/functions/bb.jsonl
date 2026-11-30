@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460676,"/size":588,"@id":"LdrpCodeAuthzInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834940,"/size":116,"@id":"LdrpUnmapCMFSegmentIfUnreferenced"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607520,"/size":16,"@id":"NtFlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608192,"/size":16,"@id":"NtModifyDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634348,"/size":33,"@id":"RtlCreateTimer$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607888,"/size":16,"@id":"NtFlushInstructionCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608560,"/size":16,"@id":"NtModifyDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634732,"/size":33,"@id":"RtlCreateTimer$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490496,"/size":48,"@id":"RtlDecodeSystemPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":859024,"/size":224,"@id":"RtlDestroyAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479356,"/size":128,"@id":"RtlpFreeActivationContext"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":269600,"/size":560,"@id":"SbSelectProcedure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275628,"/size":68,"@id":"SbpFindMatchingContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11772,"/size":92,"@id":"TppETWPoolThreadMax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565536,"/size":16,"@id":"__NLG_Dispatch2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543148,"/size":110,"@id":"xtow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565904,"/size":16,"@id":"__NLG_Dispatch2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543516,"/size":110,"@id":"xtow"}

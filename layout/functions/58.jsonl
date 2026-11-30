@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":774028,"/size":116,"@id":"LdrpEventAddUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353764,"/size":108,"@id":"LdrpQueueDeferredTlsData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608240,"/size":16,"@id":"NtNotifyChangeMultipleKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604608,"/size":16,"@id":"NtQueryVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604032,"/size":16,"@id":"NtdllCtfHookProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608608,"/size":16,"@id":"NtNotifyChangeMultipleKeys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604976,"/size":16,"@id":"NtQueryVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604400,"/size":16,"@id":"NtdllCtfHookProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796192,"/size":272,"@id":"RtlCompleteProcessCloning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495056,"/size":16,"@id":"RtlCreateAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989648,"/size":560,"@id":"RtlDecompressFragmentLZNT1"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":985196,"/size":88,"@id":"RtlpIsLFHZoneAllocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":858088,"/size":116,"@id":"RtlpValidAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496256,"/size":96,"@id":"TpSetPoolThreadBasePriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1023572,"/size":168,"@id":"_ResFindClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586176,"/size":160,"@id":"strcat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023932,"/size":168,"@id":"_ResFindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586560,"/size":160,"@id":"strcat_s"}

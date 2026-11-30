@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62992,"/size":80,"@id":"EtwEventWriteFull"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1003168,"/size":228,"@id":"EtwpAddProviderToSession"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916468,"/size":252,"@id":"GetNextWchar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606528,"/size":16,"@id":"NtCreateDirectoryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606704,"/size":16,"@id":"NtCreateMailslotFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":539184,"/size":32,"@id":"RtlAddVectoredContinueHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606896,"/size":16,"@id":"NtCreateDirectoryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607072,"/size":16,"@id":"NtCreateMailslotFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539552,"/size":32,"@id":"RtlAddVectoredContinueHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395472,"/size":64,"@id":"RtlDeleteElementGenericTableAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":909776,"/size":96,"@id":"RtlGetUmsCompletionListEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359632,"/size":48,"@id":"RtlGetUserInfoHeap"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":803200,"/size":240,"@id":"RtlpQueryProcessDebugInformationRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":913500,"/size":124,"@id":"RtlpReadProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348792,"/size":172,"@id":"RtlpSparseBitmapCtxUpdateBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629214,"/size":39,"@id":"TppWorkInitialize$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554032,"/size":16,"@id":"iswprint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557344,"/size":205,"@id":"shortsort_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629598,"/size":39,"@id":"TppWorkInitialize$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554592,"/size":16,"@id":"iswprint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557904,"/size":205,"@id":"shortsort_s"}

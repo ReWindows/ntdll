@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":630997,"/size":136,"@id":"LdrpProtectedCopyMemory$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606832,"/size":16,"@id":"NtCreateProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609712,"/size":16,"@id":"NtRevertContainerImpersonation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631381,"/size":136,"@id":"LdrpProtectedCopyMemory$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607200,"/size":16,"@id":"NtCreateProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610080,"/size":16,"@id":"NtRevertContainerImpersonation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798544,"/size":16,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408064,"/size":64,"@id":"RtlFreeThreadActivationContextStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45184,"/size":96,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":389344,"/size":172,"@id":"RtlpNormalizeStringWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819776,"/size":48,"@id":"ShipAssertGetBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478872,"/size":40,"@id":"TppCallbackPerformDeferredWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582784,"/size":320,"@id":"_makepath_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546304,"/size":80,"@id":"_wcslwr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583168,"/size":320,"@id":"_makepath_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546864,"/size":80,"@id":"_wcslwr"}

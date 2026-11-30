@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":606224,"/size":16,"@id":"NtAlpcSendWaitReceivePort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605008,"/size":16,"@id":"NtDuplicateObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607504,"/size":16,"@id":"NtFlushInstallUILanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":538720,"/size":64,"@id":"PssNtFreeWalkMarker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592020,"/size":351,"@id":"ReadStringDelimited#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606592,"/size":16,"@id":"NtAlpcSendWaitReceivePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605376,"/size":16,"@id":"NtDuplicateObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607872,"/size":16,"@id":"NtFlushInstallUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":539088,"/size":64,"@id":"PssNtFreeWalkMarker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592404,"/size":351,"@id":"ReadStringDelimited#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527216,"/size":320,"@id":"RtlAddProcessTrustLabelAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":908480,"/size":202,"@id":"RtlCreateUmsThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007440,"/size":16,"@id":"RtlDeleteTimerQueue"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":776744,"/size":113,"@id":"RtlStringCopyWorkerW#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426600,"/size":152,"@id":"RtlpGetDirPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226284,"/size":224,"@id":"RtlpHpSegDescriptorValidate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634851,"/size":66,"@id":"RtlpTpTimerCallback$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580556,"/size":32,"@id":"_get_printf_count_output"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635235,"/size":66,"@id":"RtlpTpTimerCallback$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580940,"/size":32,"@id":"_get_printf_count_output"}

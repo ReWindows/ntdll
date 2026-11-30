@@ -3,9 +3,9 @@
 {"/rva":122332,"/size":520,"/vaddr":6442573276,"@id":"LdrpConvertLangFallbackListToMultiSz"}
 {"/rva":472964,"/size":108,"/vaddr":6442923908,"@id":"LdrpLogDllRelocationEtwEvent"}
 {"/rva":1341032,"/size":0,"/vaddr":6443791976,"@id":"MuiCacheSWRLock"}
-{"/rva":606112,"/size":0,"/vaddr":6443057056,"@id":"NtAlpcImpersonateClientContainerOfPort"}
-{"/rva":605024,"/size":0,"/vaddr":6443055968,"@id":"NtQueryAttributesFile"}
-{"/rva":611088,"/size":0,"/vaddr":6443062032,"@id":"NtWaitLowEventPair"}
+{"/rva":606480,"/size":0,"/vaddr":6443057424,"@id":"NtAlpcImpersonateClientContainerOfPort"}
+{"/rva":605392,"/size":0,"/vaddr":6443056336,"@id":"NtQueryAttributesFile"}
+{"/rva":611456,"/size":0,"/vaddr":6443062400,"@id":"NtWaitLowEventPair"}
 {"/rva":773152,"/size":16,"/vaddr":6443224096,"@id":"RtlGetUnloadEventTrace"}
 {"/rva":861632,"/size":96,"/vaddr":6443312576,"@id":"RtlUpperString"}
 {"/rva":919592,"/size":172,"/vaddr":6443370536,"@id":"RtlpGetLocaleDataKey"}
@@ -14,7 +14,7 @@
 {"/rva":299200,"/size":240,"/vaddr":6442750144,"@id":"RtlpMuiRegLoadRegistryInfo"}
 {"/rva":278136,"/size":256,"/vaddr":6442729080,"@id":"SbpRetrieveCompatibilityManifest"}
 {"/rva":1069424,"/size":0,"/vaddr":6443520368,"@id":"UserLoaderGuid"}
-{"/rva":605088,"/size":16,"/vaddr":6443056032,"@id":"ZwAdjustPrivilegesToken"}
-{"/rva":606304,"/size":16,"/vaddr":6443057248,"@id":"ZwCancelIoFileEx"}
-{"/rva":610144,"/size":16,"/vaddr":6443061088,"@id":"ZwSetInformationResourceManager"}
-{"/rva":610448,"/size":16,"/vaddr":6443061392,"@id":"ZwSetSystemTime"}
+{"/rva":605456,"/size":16,"/vaddr":6443056400,"@id":"ZwAdjustPrivilegesToken"}
+{"/rva":606672,"/size":16,"/vaddr":6443057616,"@id":"ZwCancelIoFileEx"}
+{"/rva":610512,"/size":16,"/vaddr":6443061456,"@id":"ZwSetInformationResourceManager"}
+{"/rva":610816,"/size":16,"/vaddr":6443061760,"@id":"ZwSetSystemTime"}

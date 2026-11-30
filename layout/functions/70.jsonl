@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":999024,"/size":48,"@id":"EtwSetMark"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147492,"/size":156,"@id":"LdrpCallInitRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608080,"/size":16,"@id":"NtLockVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609616,"/size":16,"@id":"NtReplyWaitReplyPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610592,"/size":16,"@id":"NtShutdownWorkerFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608448,"/size":16,"@id":"NtLockVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609984,"/size":16,"@id":"NtReplyWaitReplyPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610960,"/size":16,"@id":"NtShutdownWorkerFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533768,"/size":568,"@id":"PsspCaptureHandleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489312,"/size":48,"@id":"RtlAddAuditAccessAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":899856,"/size":16,"@id":"RtlCreateHashTableEx"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":361948,"/size":240,"@id":"RtlpHpLargeFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348716,"/size":36,"@id":"RtlpSparseBitmapCtxLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505600,"/size":96,"@id":"TpSetPoolWorkerThreadIdleTimeout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":563776,"/size":80,"@id":"wcsncpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564144,"/size":80,"@id":"wcsncpy"}

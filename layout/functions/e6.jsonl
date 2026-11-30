@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58224,"/size":216,"@id":"EtwNotificationUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606736,"/size":16,"@id":"NtCreateNamedPipeFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610448,"/size":16,"@id":"NtSetSystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603792,"/size":16,"@id":"NtdllDispatchDefWindowProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1027308,"/size":1092,"@id":"ResCGetIndexedName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607104,"/size":16,"@id":"NtCreateNamedPipeFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610816,"/size":16,"@id":"NtSetSystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604160,"/size":16,"@id":"NtdllDispatchDefWindowProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1027668,"/size":1092,"@id":"ResCGetIndexedName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":900080,"/size":32,"@id":"RtlCopyExtendedContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481936,"/size":64,"@id":"RtlGetSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816464,"/size":272,"@id":"RtlReportException"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":218760,"/size":344,"@id":"RtlpQueryEnvironmentCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":995300,"/size":176,"@id":"RtlpSaveUmsDebugRegisterState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006680,"/size":98,"@id":"TppRaiseInvalidParameter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602960,"/size":48,"@id":"_frnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603328,"/size":48,"@id":"_frnd"}

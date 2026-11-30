@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":808480,"/size":284,"@id":"AVrfpDllUnloadNotificationInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57728,"/size":92,"@id":"EtwEventSetInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1000818,"/size":24,"@id":"EtwpRelogEvent$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607680,"/size":16,"@id":"NtGetContextThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605376,"/size":16,"@id":"NtTerminateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608048,"/size":16,"@id":"NtGetContextThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605744,"/size":16,"@id":"NtTerminateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490160,"/size":128,"@id":"RtlAreBitsClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845664,"/size":32,"@id":"RtlCheckTokenMembership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":967056,"/size":270,"@id":"RtlDebugCompactHeap"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":873600,"/size":1136,"@id":"RtlpCleanupRegistryKeys"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435368,"/size":144,"@id":"RtlpHpSegSetExtraPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467456,"/size":240,"@id":"RtlpSetSegmentInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634605,"/size":77,"@id":"TpSimpleTryPost$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634989,"/size":77,"@id":"TpSimpleTryPost$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475704,"/size":56,"@id":"TppDestroyTimerSubQueue"}

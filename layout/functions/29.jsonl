@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431312,"/size":48,"@id":"LdrQueryInLoadOrderModuleList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136676,"/size":68,"@id":"LdrpAllocateFileNameBufferIfNeeded"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630275,"/size":36,"@id":"LdrpAllocateTls$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630659,"/size":36,"@id":"LdrpAllocateTls$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89040,"/size":576,"@id":"LdrpGetProcedureAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607104,"/size":16,"@id":"NtDebugActiveProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603520,"/size":16,"@id":"NtdllListBoxWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603856,"/size":16,"@id":"NtdllMDIActivateDlgProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607472,"/size":16,"@id":"NtDebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603888,"/size":16,"@id":"NtdllListBoxWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604224,"/size":16,"@id":"NtdllMDIActivateDlgProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523840,"/size":176,"@id":"RtlCompareString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":911056,"/size":288,"@id":"RtlGetElementGenericTableAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415232,"/size":144,"@id":"RtlInsertEntryHashTable"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":891936,"/size":2104,"@id":"RtlpQueryExtendedInformationHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008768,"/size":180,"@id":"SbpResolveBasedOnName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501280,"/size":64,"@id":"TpWaitForJobNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565552,"/size":8,"@id":"__NLG_Return2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":544944,"/size":48,"@id":"_strlwr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":583424,"/size":176,"@id":"_vsnwprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565920,"/size":8,"@id":"__NLG_Return2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":545312,"/size":48,"@id":"_strlwr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":583808,"/size":176,"@id":"_vsnwprintf_s"}

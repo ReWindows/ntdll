@@ -1,9 +1,9 @@
-{"/rva":1107224,"/size":0,"/vaddr":6443558168,"@id":"??_C@_1CE@OGDJKNMF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAs?$AAc?$AAa?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":1107416,"/size":0,"/vaddr":6443558360,"@id":"??_C@_1CE@OGDJKNMF@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAs?$AAc?$AAa?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1056128,"/size":0,"/vaddr":6443507072,"@id":"??_C@_1IA@GPBHBJN@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":612144,"/size":96,"/vaddr":6443063088,"@id":"KiRaiseUserExceptionDispatcher"}
+{"/rva":612512,"/size":96,"/vaddr":6443063456,"@id":"KiRaiseUserExceptionDispatcher"}
 {"/rva":439484,"/size":36,"/vaddr":6442890428,"@id":"LdrLogNewDataDllLoad"}
 {"/rva":1405712,"/size":0,"/vaddr":6443856656,"@id":"LdrpMrdataUnprotected"}
-{"/rva":607792,"/size":0,"/vaddr":6443058736,"@id":"NtGetNlsSectionPtr"}
+{"/rva":608160,"/size":0,"/vaddr":6443059104,"@id":"NtGetNlsSectionPtr"}
 {"/procedure_size":567,"/rva":535056,"/size":567,"/vaddr":6442986000,"@id":"PsspHandleDumper"}
 {"/rva":474224,"/size":80,"/vaddr":6442925168,"@id":"RtlAddAccessDeniedObjectAce"}
 {"/rva":340304,"/size":332,"/vaddr":6442791248,"@id":"RtlGetAssemblyStorageRoot"}
@@ -15,4 +15,4 @@
 {"/rva":246388,"/size":156,"/vaddr":6442697332,"@id":"TppCleanupGroupMemberCallbackProlog"}
 {"/rva":1006808,"/size":36,"/vaddr":6443457752,"@id":"TppReportExceptionFilter"}
 {"/rva":1065504,"/size":0,"/vaddr":6443516448,"@id":"__real@3ba3198a2e037073"}
-{"/rva":540448,"/size":36,"/vaddr":6442991392,"@id":"__security_check_cookie"}
+{"/rva":540816,"/size":36,"/vaddr":6442991760,"@id":"__security_check_cookie"}

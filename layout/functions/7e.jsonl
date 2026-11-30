@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":436,"@id":"CsrClientConnectToServer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":829604,"/size":140,"@id":"ImportTablepInsertFunctionSorted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604624,"/size":16,"@id":"NtOpenThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610896,"/size":16,"@id":"NtUnloadKeyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603696,"/size":16,"@id":"NtdllHkINLPCWPSTRUCT_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633173,"/size":26,"@id":"RtlCreateTimerQueue$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604992,"/size":16,"@id":"NtOpenThreadToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611264,"/size":16,"@id":"NtUnloadKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604064,"/size":16,"@id":"NtdllHkINLPCWPSTRUCT_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633557,"/size":26,"@id":"RtlCreateTimerQueue$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428112,"/size":16,"@id":"RtlInterlockedFlushSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411840,"/size":112,"@id":"RtlQueryPackageIdentityEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246544,"/size":88,"@id":"RtlSetThreadSubProcessTag"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344104,"/size":316,"@id":"RtlpInsertAssemblyStorageMapEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13700,"/size":140,"@id":"TpInitializePackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243008,"/size":1152,"@id":"TppPrepareDirectParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":578240,"/size":2316,"@id":"_input_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":542384,"/size":48,"@id":"_itoa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557728,"/size":272,"@id":"sqrt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":562416,"/size":461,"@id":"tan_piby4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588096,"/size":272,"@id":"wcsncpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":578624,"/size":2316,"@id":"_input_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542752,"/size":48,"@id":"_itoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558288,"/size":272,"@id":"sqrt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":562784,"/size":461,"@id":"tan_piby4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588480,"/size":272,"@id":"wcsncpy_s"}

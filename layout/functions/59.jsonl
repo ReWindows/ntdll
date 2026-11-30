@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":772784,"/size":96,"@id":"LdrSetImplicitPathOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282788,"/size":252,"@id":"LdrpCallTlsInitializers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500220,"/size":444,"@id":"LdrpLoadForwardedDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606256,"/size":16,"@id":"NtAreMappedFilesTheSame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606624,"/size":16,"@id":"NtAreMappedFilesTheSame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926752,"/size":400,"@id":"RtlRemoteCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115376,"/size":832,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48768,"/size":16,"@id":"RtlTryAcquireSRWLockExclusive"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":174884,"/size":108,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505488,"/size":112,"@id":"TpSetPoolMaxThreads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249712,"/size":368,"@id":"TppCancelTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541520,"/size":80,"@id":"__iscsym"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543504,"/size":48,"@id":"_memccpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":545588,"/size":172,"@id":"_vswprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541888,"/size":80,"@id":"__iscsym"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543872,"/size":48,"@id":"_memccpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546148,"/size":172,"@id":"_vswprintf_l"}

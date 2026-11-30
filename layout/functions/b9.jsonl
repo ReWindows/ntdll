@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":262552,"/size":284,"@id":"LdrpAllocatePlaceHolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100332,"/size":356,"@id":"LdrpFindLoadedDllInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430964,"/size":139,"@id":"LdrpReadMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":604864,"/size":16,"@id":"NtOpenFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609728,"/size":16,"@id":"NtRollbackComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605232,"/size":16,"@id":"NtOpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610096,"/size":16,"@id":"NtRollbackComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009056,"/size":520,"@id":"PssNtFreeRemoteSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159536,"/size":256,"@id":"RtlHashUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489264,"/size":48,"@id":"RtlMultiByteToUnicodeSize"}
@@ -20,5 +20,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":423616,"/size":116,"@id":"RtlpValidateContextFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":986096,"/size":1500,"@id":"RtlpWalkLFHBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502924,"/size":100,"@id":"TppAlpcpValidateAlpc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026120,"/size":172,"@id":"_ResOpenFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026480,"/size":172,"@id":"_ResOpenFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154104,"/size":247,"@id":"sxsisol_CanonicalizeFullPathFileName"}
