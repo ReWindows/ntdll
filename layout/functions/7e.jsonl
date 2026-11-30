@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495728,"/size":452,"@id":"CsrClientConnectToServer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":965552,"/size":128,"@id":"ImportTablepInsertFunctionSorted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886960,"/size":160,"@id":"LdrIsEnclaveAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672096,"/size":32,"@id":"NtOpenThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685936,"/size":32,"@id":"NtUnloadKeyEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670560,"/size":16,"@id":"NtdllHkINLPCWPSTRUCT_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706632,"/size":26,"@id":"RtlCreateTimerQueue$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964736,"/size":128,"@id":"ImportTablepInsertFunctionSorted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886144,"/size":160,"@id":"LdrIsEnclaveAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671936,"/size":32,"@id":"NtOpenThreadToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685776,"/size":32,"@id":"NtUnloadKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670400,"/size":16,"@id":"NtdllHkINLPCWPSTRUCT_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706440,"/size":26,"@id":"RtlCreateTimerQueue$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486720,"/size":12,"@id":"RtlInterlockedFlushSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296608,"/size":176,"@id":"RtlIsApiSetImplemented"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472784,"/size":112,"@id":"RtlQueryPackageIdentityEx"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":385488,"/size":16,"@id":"RtlTimeToTimeFields"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207584,"/size":240,"@id":"RtlpComputeDllPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184936,"/size":712,"@id":"RtlpHpLfhSubsegmentCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1185604,"/size":140,"@id":"RtlpHpVsContextFreeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1184788,"/size":140,"@id":"RtlpHpVsContextFreeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428644,"/size":300,"@id":"RtlpInsertAssemblyStorageMapEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498544,"/size":176,"@id":"TpInitializePackage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97116,"/size":1044,"@id":"TppPrepareDirectParams"}
