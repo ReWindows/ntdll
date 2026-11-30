@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":497980,"/size":80,"@id":"LdrpDropLastInProgressCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660880,"/size":32,"@id":"NtCreateKeyTransacted"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662320,"/size":32,"@id":"NtEnableLastKnownGood"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667888,"/size":32,"@id":"NtSetDebugFilterState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668784,"/size":32,"@id":"NtSetSystemEnvironmentValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659328,"/size":32,"@id":"NtCreateKeyTransacted"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660768,"/size":32,"@id":"NtEnableLastKnownGood"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666336,"/size":32,"@id":"NtSetDebugFilterState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667232,"/size":32,"@id":"NtSetSystemEnvironmentValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451112,"/size":132,"@id":"RtlUnicodeStringCbCopyStringN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503136,"/size":60,"@id":"RtlpHpGCCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480768,"/size":224,"@id":"RtlpHpSegLfhVsDecommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040560,"/size":176,"@id":"RtlpInitializeStackTraceDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685013,"/size":33,"@id":"TppWorkerThread$filt$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1039024,"/size":176,"@id":"RtlpInitializeStackTraceDatabase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683477,"/size":33,"@id":"TppWorkerThread$filt$5"}
