@@ -1,6 +1,6 @@
 {"/rva":1097824,"/size":0,"/vaddr":6443548768,"@id":"??_C@_0BE@NKMLFNDG@SE_InitializeEngine?$AA@"}
 {"/rva":1161504,"/size":0,"/vaddr":6443612448,"@id":"??_C@_1BO@IADKKJID@?$AA_?$AAN?$AAO?$AA_?$AAD?$AAE?$AAB?$AAU?$AAG?$AA_?$AAH?$AAE?$AAA?$AAP?$AA?$AA@"}
-{"/rva":987124,"/size":52,"/vaddr":6443438068,"@id":"ComposeHangulLVT"}
+{"/rva":987140,"/size":52,"/vaddr":6443438084,"@id":"ComposeHangulLVT"}
 {"/rva":110224,"/size":136,"/vaddr":6442561168,"@id":"LdrpDoPostSnapWork"}
 {"/rva":31016,"/size":40,"/vaddr":6442481960,"@id":"LdrpFindTlsEntry"}
 {"/rva":41688,"/size":100,"/vaddr":6442492632,"@id":"LdrpInitializeDllPath"}
@@ -10,9 +10,9 @@
 {"/rva":90912,"/size":256,"/vaddr":6442541856,"@id":"RtlDeleteCriticalSection"}
 {"/rva":484832,"/size":272,"/vaddr":6442935776,"@id":"RtlMultiAppendUnicodeStringBuffer"}
 {"/rva":519440,"/size":144,"/vaddr":6442970384,"@id":"RtlQueryImageFileExecutionOptions"}
-{"/rva":917728,"/size":132,"/vaddr":6443368672,"@id":"RtlSidIsHigherLevel"}
+{"/rva":917744,"/size":132,"/vaddr":6443368688,"@id":"RtlSidIsHigherLevel"}
 {"/rva":277636,"/size":152,"/vaddr":6442728580,"@id":"RtlpGetHeapProtection"}
-{"/rva":999852,"/size":340,"/vaddr":6443450796,"@id":"RtlpMuiRegConfigListAddLanguage"}
+{"/rva":999868,"/size":340,"/vaddr":6443450812,"@id":"RtlpMuiRegConfigListAddLanguage"}
 {"/rva":419772,"/size":212,"/vaddr":6442870716,"@id":"RtlpWow64ThunkEnvironment32To64"}
 {"/rva":322400,"/size":272,"/vaddr":6442773344,"@id":"TpSetTimerEx"}
 {"/rva":680240,"/size":32,"/vaddr":6443131184,"@id":"ZwCompleteConnectPort"}

@@ -10,14 +10,14 @@
 {"/rva":680400,"/size":0,"/vaddr":6443131344,"@id":"NtCreateDirectoryObjectEx"}
 {"/rva":688048,"/size":0,"/vaddr":6443138992,"@id":"NtSetInformationWorkerFactory"}
 {"/rva":692528,"/size":48,"/vaddr":6443143472,"@id":"RtlCompareMemoryUlong"}
-{"/rva":929440,"/size":192,"/vaddr":6443380384,"@id":"RtlEmptyAtomTable"}
+{"/rva":929456,"/size":192,"/vaddr":6443380400,"@id":"RtlEmptyAtomTable"}
 {"/rva":469792,"/size":160,"/vaddr":6442920736,"@id":"RtlEqualString"}
-{"/rva":934224,"/size":64,"/vaddr":6443385168,"@id":"RtlFindLongestRunClear"}
+{"/rva":934240,"/size":64,"/vaddr":6443385184,"@id":"RtlFindLongestRunClear"}
 {"/rva":188032,"/size":144,"/vaddr":6442638976,"@id":"RtlGetFullPathName_UEx"}
 {"/rva":587616,"/size":108,"/vaddr":6443038560,"@id":"RtlGetProcessHeaps"}
 {"/rva":420096,"/size":80,"/vaddr":6442871040,"@id":"RtlSetEnvironmentVariable"}
-{"/rva":917584,"/size":144,"/vaddr":6443368528,"@id":"RtlSidEqualLevel"}
-{"/rva":1050448,"/size":304,"/vaddr":6443501392,"@id":"RtlSparseBitmapCtxSubtractBitmap"}
+{"/rva":917600,"/size":144,"/vaddr":6443368544,"@id":"RtlSidEqualLevel"}
+{"/rva":1050464,"/size":304,"/vaddr":6443501408,"@id":"RtlSparseBitmapCtxSubtractBitmap"}
 {"/procedure_size":109,"/rva":582064,"/size":109,"/vaddr":6443033008,"@id":"RtlpHeapTrkGenerateHashRandoms"}
 {"/rva":434576,"/size":304,"/vaddr":6442885520,"@id":"SwapSplayLinks"}
 {"/rva":334160,"/size":320,"/vaddr":6442785104,"@id":"TpSimpleTryPost"}
@@ -25,6 +25,6 @@
 {"/rva":323304,"/size":308,"/vaddr":6442774248,"@id":"TppSetTimer"}
 {"/rva":685968,"/size":32,"/vaddr":6443136912,"@id":"ZwQuerySymbolicLinkObject"}
 {"/rva":687312,"/size":32,"/vaddr":6443138256,"@id":"ZwSetBootOptions"}
-{"/rva":1067108,"/size":204,"/vaddr":6443518052,"@id":"_ResGetFileAttributesW"}
+{"/rva":1067124,"/size":204,"/vaddr":6443518068,"@id":"_ResGetFileAttributesW"}
 {"/rva":615136,"/size":32,"/vaddr":6443066080,"@id":"_memicmp"}
 {"/rva":652392,"/size":88,"/vaddr":6443103336,"@id":"mbtowc"}

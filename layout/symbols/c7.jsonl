@@ -1,4 +1,4 @@
-{"/rva":1037456,"/size":420,"/vaddr":6443488400,"@id":"EtwTraceEventInstance"}
+{"/rva":1037472,"/size":420,"/vaddr":6443488416,"@id":"EtwTraceEventInstance"}
 {"/rva":1377214,"/size":0,"/vaddr":6443828158,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":713556,"/size":29,"/vaddr":6443164500,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1098088,"/size":0,"/vaddr":6443549032,"@id":"LdrpComPlusInstallRootName"}
@@ -7,16 +7,16 @@
 {"/rva":684624,"/size":0,"/vaddr":6443135568,"@id":"NtOpenTransaction"}
 {"/rva":676064,"/size":0,"/vaddr":6443127008,"@id":"NtQueryDefaultLocale"}
 {"/rva":424464,"/size":96,"/vaddr":6442875408,"@id":"RtlCompressBufferXpressHuff"}
-{"/rva":967792,"/size":218,"/vaddr":6443418736,"@id":"RtlCreateUmsCompletionList"}
+{"/rva":967808,"/size":218,"/vaddr":6443418752,"@id":"RtlCreateUmsCompletionList"}
 {"/procedure_size":38,"/rva":713355,"/size":38,"/vaddr":6443164299,"@id":"RtlDispatchAPC$fin$0"}
-{"/rva":887680,"/size":112,"/vaddr":6443338624,"@id":"RtlEncodeRemotePointer"}
-{"/rva":938208,"/size":240,"/vaddr":6443389152,"@id":"RtlLargeIntegerToUnicode"}
+{"/rva":887696,"/size":112,"/vaddr":6443338640,"@id":"RtlEncodeRemotePointer"}
+{"/rva":938224,"/size":240,"/vaddr":6443389168,"@id":"RtlLargeIntegerToUnicode"}
 {"/rva":197152,"/size":676,"/vaddr":6442648096,"@id":"RtlQueryEnvironmentVariable"}
 {"/rva":4920,"/size":0,"/vaddr":6442455864,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/rva":1388736,"/size":0,"/vaddr":6443839680,"@id":"RtlpTpIoRegistered"}
 {"/rva":550832,"/size":0,"/vaddr":6443001776,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1121248,"/size":0,"/vaddr":6443572192,"@id":"SHA256Magic"}
-{"/rva":1043528,"/size":104,"/vaddr":6443494472,"@id":"StringCchCopyNW"}
+{"/rva":1043544,"/size":104,"/vaddr":6443494488,"@id":"StringCchCopyNW"}
 {"/rva":680976,"/size":32,"/vaddr":6443131920,"@id":"ZwCreateProcess"}
 {"/rva":682864,"/size":32,"/vaddr":6443133808,"@id":"ZwGetMUIRegistryInfo"}
 {"/rva":675424,"/size":32,"/vaddr":6443126368,"@id":"ZwWorkerFactoryWorkerReady"}

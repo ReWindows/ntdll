@@ -9,9 +9,9 @@
 {"/rva":65792,"/size":124,"/vaddr":6442516736,"@id":"LdrpRemoveDataTableEntry"}
 {"/rva":684720,"/size":0,"/vaddr":6443135664,"@id":"NtPrePrepareComplete"}
 {"/rva":677120,"/size":0,"/vaddr":6443128064,"@id":"NtQuerySystemInformation"}
-{"/rva":915120,"/size":224,"/vaddr":6443366064,"@id":"PfxFindPrefix"}
-{"/procedure_size":30,"/rva":967076,"/size":30,"/vaddr":6443418020,"@id":"RtlZeroHeap$filt$0"}
-{"/rva":1053348,"/size":100,"/vaddr":6443504292,"@id":"RtlpSparseBitmapRangeArrayCleanup"}
+{"/rva":915136,"/size":224,"/vaddr":6443366080,"@id":"PfxFindPrefix"}
+{"/procedure_size":30,"/rva":967092,"/size":30,"/vaddr":6443418036,"@id":"RtlZeroHeap$filt$0"}
+{"/rva":1053364,"/size":100,"/vaddr":6443504308,"@id":"RtlpSparseBitmapRangeArrayCleanup"}
 {"/rva":192384,"/size":516,"/vaddr":6442643328,"@id":"RtlpWakeByAddress"}
 {"/rva":326536,"/size":504,"/vaddr":6442777480,"@id":"TpPostTask"}
 {"/rva":1110288,"/size":0,"/vaddr":6443561232,"@id":"__real@3ff699c644c48d2e"}

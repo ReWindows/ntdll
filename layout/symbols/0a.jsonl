@@ -8,9 +8,9 @@
 {"/rva":172192,"/size":672,"/vaddr":6442623136,"@id":"RtlGetFullPathName_UstrEx"}
 {"/rva":419984,"/size":112,"/vaddr":6442870928,"@id":"RtlQueryEnvironmentVariable_U"}
 {"/rva":468816,"/size":540,"/vaddr":6442919760,"@id":"RtlSetUserValueHeap"}
-{"/procedure_size":30,"/rva":1014978,"/size":30,"/vaddr":6443465922,"@id":"RtlpAnalyzeHeapFailure$filt$0"}
-{"/rva":894808,"/size":152,"/vaddr":6443345752,"@id":"RtlpEnsureTailingSlashAndAddToList"}
-{"/rva":1031636,"/size":96,"/vaddr":6443482580,"@id":"RtlpHpLargeAllocReport"}
+{"/procedure_size":30,"/rva":1014994,"/size":30,"/vaddr":6443465938,"@id":"RtlpAnalyzeHeapFailure$filt$0"}
+{"/rva":894824,"/size":152,"/vaddr":6443345768,"@id":"RtlpEnsureTailingSlashAndAddToList"}
+{"/rva":1031652,"/size":96,"/vaddr":6443482596,"@id":"RtlpHpLargeAllocReport"}
 {"/rva":690096,"/size":48,"/vaddr":6443141040,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":580288,"/size":112,"/vaddr":6443031232,"@id":"RtlpSetHeapDebuggingInformation"}
 {"/rva":1389576,"/size":0,"/vaddr":6443840520,"@id":"TppPoolpGlobalPoolLock"}

@@ -13,12 +13,12 @@
 {"/rva":683376,"/size":0,"/vaddr":6443134320,"@id":"NtLoadEnclaveData"}
 {"/rva":676896,"/size":0,"/vaddr":6443127840,"@id":"NtOpenThreadTokenEx"}
 {"/rva":675520,"/size":0,"/vaddr":6443126464,"@id":"NtWaitForSingleObject"}
-{"/rva":936208,"/size":640,"/vaddr":6443387152,"@id":"RtlNumberOfSetBitsInRange"}
+{"/rva":936224,"/size":640,"/vaddr":6443387168,"@id":"RtlNumberOfSetBitsInRange"}
 {"/rva":496148,"/size":268,"/vaddr":6442947092,"@id":"RtlSparseBitmapCtxAllocateRange"}
-{"/rva":1032016,"/size":12,"/vaddr":6443482960,"@id":"RtlpHpStackDbFreeRoutine"}
-{"/rva":972104,"/size":164,"/vaddr":6443423048,"@id":"RtlpInitializeLeakDetection"}
-{"/rva":1018920,"/size":716,"/vaddr":6443469864,"@id":"RtlpLocateRelatedBlocks"}
-{"/rva":980520,"/size":480,"/vaddr":6443431464,"@id":"RtlpOpenAndMapCustomCultureFile"}
+{"/rva":1032032,"/size":12,"/vaddr":6443482976,"@id":"RtlpHpStackDbFreeRoutine"}
+{"/rva":972120,"/size":164,"/vaddr":6443423064,"@id":"RtlpInitializeLeakDetection"}
+{"/rva":1018936,"/size":716,"/vaddr":6443469880,"@id":"RtlpLocateRelatedBlocks"}
+{"/rva":980536,"/size":480,"/vaddr":6443431480,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/rva":193808,"/size":76,"/vaddr":6442644752,"@id":"RtlpWaitCouldDeadlock"}
 {"/rva":337584,"/size":80,"/vaddr":6442788528,"@id":"TpSetPoolMaxThreadsSoftLimit"}
 {"/rva":85472,"/size":0,"/vaddr":6442536416,"@id":"WinSqmCommonDatapointSetDWORD"}

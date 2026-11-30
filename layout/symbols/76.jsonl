@@ -7,12 +7,12 @@
 {"/procedure_size":38,"/rva":711045,"/size":38,"/vaddr":6443161989,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/rva":60432,"/size":396,"/vaddr":6442511376,"@id":"LdrpAllocateModuleEntry"}
 {"/rva":27056,"/size":240,"/vaddr":6442478000,"@id":"LdrpHandleUnprotectedDelayLoad"}
-{"/rva":863608,"/size":472,"/vaddr":6443314552,"@id":"LdrpIsVerifierActivationFilterMatched"}
+{"/rva":863624,"/size":472,"/vaddr":6443314568,"@id":"LdrpIsVerifierActivationFilterMatched"}
 {"/rva":676000,"/size":0,"/vaddr":6443126944,"@id":"NtEnumerateValueKey"}
 {"/rva":685008,"/size":0,"/vaddr":6443135952,"@id":"NtPulseEvent"}
 {"/rva":689168,"/size":0,"/vaddr":6443140112,"@id":"NtTraceControl"}
-{"/rva":864372,"/size":32,"/vaddr":6443315316,"@id":"NtdllpReallocateStringRoutine"}
-{"/rva":1061220,"/size":172,"/vaddr":6443512164,"@id":"ResCRequestInitMutex"}
+{"/rva":864388,"/size":32,"/vaddr":6443315332,"@id":"NtdllpReallocateStringRoutine"}
+{"/rva":1061236,"/size":172,"/vaddr":6443512180,"@id":"ResCRequestInitMutex"}
 {"/rva":527776,"/size":32,"/vaddr":6442978720,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":706373,"/size":43,"/vaddr":6443157317,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/procedure_size":39,"/rva":714227,"/size":39,"/vaddr":6443165171,"@id":"RtlDebugFreeHeap$fin$1"}
@@ -23,8 +23,8 @@
 {"/rva":80204,"/size":164,"/vaddr":6442531148,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/rva":114168,"/size":568,"/vaddr":6442565112,"@id":"RtlpHpAllocateHeap"}
 {"/rva":1388560,"/size":0,"/vaddr":6443839504,"@id":"RtlpNumberOfProtectedHeaps"}
-{"/rva":1051108,"/size":180,"/vaddr":6443502052,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
-{"/rva":1041264,"/size":64,"/vaddr":6443492208,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
+{"/rva":1051124,"/size":180,"/vaddr":6443502068,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
+{"/rva":1041280,"/size":64,"/vaddr":6443492224,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
 {"/rva":679952,"/size":32,"/vaddr":6443130896,"@id":"ZwCancelTimer2"}
 {"/rva":683504,"/size":32,"/vaddr":6443134448,"@id":"ZwLockFile"}
 {"/rva":677600,"/size":32,"/vaddr":6443128544,"@id":"ZwQueueApcThread"}

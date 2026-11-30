@@ -2,7 +2,7 @@
 {"/rva":195064,"/size":624,"/vaddr":6442646008,"@id":"LdrpGetDllPath"}
 {"/rva":38964,"/size":304,"/vaddr":6442489908,"@id":"LdrpQueryValueKey"}
 {"/rva":57544,"/size":72,"/vaddr":6442508488,"@id":"LdrpValidateEntrySection"}
-{"/rva":1035664,"/size":208,"/vaddr":6443486608,"@id":"MD4Final"}
+{"/rva":1035680,"/size":208,"/vaddr":6443486624,"@id":"MD4Final"}
 {"/rva":683952,"/size":0,"/vaddr":6443134896,"@id":"NtNotifyChangeSession"}
 {"/rva":675296,"/size":16,"/vaddr":6443126240,"@id":"NtdllListBoxWndProcWorker"}
 {"/rva":1379912,"/size":0,"/vaddr":6443830856,"@id":"OemTransUniDefaultChar"}
@@ -14,7 +14,7 @@
 {"/rva":171488,"/size":224,"/vaddr":6442622432,"@id":"RtlUnicodeStringToAnsiString"}
 {"/rva":694544,"/size":32,"/vaddr":6443145488,"@id":"RtlpExecuteHandlerForException"}
 {"/rva":447664,"/size":272,"/vaddr":6442898608,"@id":"RtlpHpLfhBucketActivate"}
-{"/rva":949936,"/size":3404,"/vaddr":6443400880,"@id":"RtlpSetUserPreferredUILanguages"}
+{"/rva":949952,"/size":3404,"/vaddr":6443400896,"@id":"RtlpSetUserPreferredUILanguages"}
 {"/rva":1081600,"/size":0,"/vaddr":6443532544,"@id":"SbSupportedOsList"}
 {"/rva":539648,"/size":0,"/vaddr":6442990592,"@id":"TpDbgSetLogRoutine"}
 {"/rva":212992,"/size":560,"/vaddr":6442663936,"@id":"TppCallbackCheckThreadAfterCallback"}

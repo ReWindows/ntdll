@@ -8,13 +8,13 @@
 {"/rva":682480,"/size":0,"/vaddr":6443133424,"@id":"NtFlushProcessWriteBuffers"}
 {"/rva":678016,"/size":0,"/vaddr":6443128960,"@id":"NtResumeThread"}
 {"/rva":687568,"/size":0,"/vaddr":6443138512,"@id":"NtSetDriverEntryOrder"}
-{"/rva":937616,"/size":16,"/vaddr":6443388560,"@id":"RtlBarrierForDelete"}
-{"/procedure_size":39,"/rva":1029161,"/size":39,"/vaddr":6443480105,"@id":"RtlDebugSizeHeap$fin$1"}
-{"/rva":975232,"/size":336,"/vaddr":6443426176,"@id":"RtlEthernetStringToAddressA"}
+{"/rva":937632,"/size":16,"/vaddr":6443388576,"@id":"RtlBarrierForDelete"}
+{"/procedure_size":39,"/rva":1029177,"/size":39,"/vaddr":6443480121,"@id":"RtlDebugSizeHeap$fin$1"}
+{"/rva":975248,"/size":336,"/vaddr":6443426192,"@id":"RtlEthernetStringToAddressA"}
 {"/rva":188448,"/size":68,"/vaddr":6442639392,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":497024,"/size":288,"/vaddr":6442947968,"@id":"RtlSidHashLookup"}
 {"/rva":1389800,"/size":0,"/vaddr":6443840744,"@id":"RtlpGlobalTagHeap"}
-{"/rva":1017732,"/size":104,"/vaddr":6443468676,"@id":"RtlpHpStackTraceRemoveStack"}
+{"/rva":1017748,"/size":104,"/vaddr":6443468692,"@id":"RtlpHpStackTraceRemoveStack"}
 {"/rva":1375712,"/size":0,"/vaddr":6443826656,"@id":"RtlpMaxNumberOfProtectedHeaps"}
 {"/rva":34060,"/size":156,"/vaddr":6442485004,"@id":"RtlpMuiRegGetLanguageSpec"}
 {"/rva":109572,"/size":32,"/vaddr":6442560516,"@id":"RtlpSparseBitmapCtxUnlockShared"}

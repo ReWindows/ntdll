@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":899208,"/size":192,"@id":"??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899224,"/size":192,"@id":"??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122144,"/size":208,"@id":"InitializeUserOrMachineLangList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862996,"/size":236,"@id":"LdrpInitializeExceptionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863012,"/size":236,"@id":"LdrpInitializeExceptionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49264,"/size":788,"@id":"LdrpSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675712,"/size":32,"@id":"NtReleaseSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678384,"/size":32,"@id":"NtTraceEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416240,"/size":96,"@id":"RtlExitUserThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":940656,"/size":208,"@id":"RtlGetThreadLangIdByIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":940672,"/size":208,"@id":"RtlGetThreadLangIdByIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284096,"/size":48,"@id":"RtlImageNtHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515120,"/size":288,"@id":"RtlImpersonateSelfEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91208,"/size":80,"@id":"RtlpFreeDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341280,"/size":128,"@id":"TpSetPoolMinThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040272,"/size":16,"@id":"TppJobpStopCallbackGeneration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040288,"/size":16,"@id":"TppJobpStopCallbackGeneration"}
