@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":903764,"/size":88,"@id":"AVrfpSetProcessVerifierOptions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543904,"/size":64,"@id":"EtwGetTraceLoggerHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543664,"/size":64,"@id":"EtwGetTraceLoggerHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315888,"/size":88,"@id":"EtwLogTraceEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208248,"/size":312,"@id":"IsLanguageOverlayBlockedByPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268400,"/size":36,"@id":"LdrControlFlowGuardEnforced"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228672,"/size":1048,"@id":"LdrpResGetResourceDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1109104,"/size":320,"@id":"MD4Update"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032984,"/size":200,"@id":"NormBuffer__Insert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667296,"/size":32,"@id":"NtRestoreKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511216,"/size":16,"@id":"RtlCopyLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667312,"/size":32,"@id":"NtRestoreKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510976,"/size":16,"@id":"RtlCopyLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":948704,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691961,"/size":18,"@id":"RtlCreateUserStack$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1084036,"/size":383,"@id":"RtlDebugSetUserFlagsHeap"}

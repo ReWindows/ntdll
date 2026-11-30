@@ -1,10 +1,10 @@
 {"/rva":1289696,"/size":0,"/vaddr":6443740640,"@id":"??_C@_0CO@HBNLODKA@?$CIROUND_UP_TO_POWER2?$CISize?0?5PAGE_S@"}
-{"/rva":1236104,"/size":0,"/vaddr":6443687048,"@id":"??_C@_0DH@GNHBPCPJ@Nonpackaged?5process?5attempted?5to@"}
+{"/rva":1236120,"/size":0,"/vaddr":6443687064,"@id":"??_C@_0DH@GNHBPCPJ@Nonpackaged?5process?5attempted?5to@"}
 {"/rva":1172704,"/size":0,"/vaddr":6443623648,"@id":"??_C@_0N@IIJNFABN@SE_DllLoaded?$AA@"}
 {"/rva":1283948,"/size":0,"/vaddr":6443734892,"@id":"??_C@_13BBDEGPLJ@?$AA?$CK?$AA?$AA@"}
-{"/rva":1194512,"/size":0,"/vaddr":6443645456,"@id":"??_C@_1BM@KLJKCBDE@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAs?$AAe?$AAv?$AAe?$AAn?$AA?$AA@"}
+{"/rva":1194528,"/size":0,"/vaddr":6443645472,"@id":"??_C@_1BM@KLJKCBDE@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAs?$AAe?$AAv?$AAe?$AAn?$AA?$AA@"}
 {"/rva":1171512,"/size":0,"/vaddr":6443622456,"@id":"??_C@_1CI@GMLPCOJB@?$AAT?$AAi?$AAm?$AAe?$AAZ?$AAo?$AAn?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":668128,"/size":0,"/vaddr":6443119072,"@id":"NtSetIRTimer"}
+{"/rva":668144,"/size":0,"/vaddr":6443119088,"@id":"NtSetIRTimer"}
 {"/rva":1085428,"/size":214,"/vaddr":6443536372,"@id":"RtlDebugZeroHeap"}
 {"/rva":956560,"/size":80,"/vaddr":6443407504,"@id":"RtlDumpResource"}
 {"/procedure_size":26,"/rva":693557,"/size":26,"/vaddr":6443144501,"@id":"RtlSetIoCompletionCallback$fin$1"}
@@ -13,9 +13,9 @@
 {"/rva":1105020,"/size":148,"/vaddr":6443555964,"@id":"RtlpHpSegMgrApplyLargePagePolicy"}
 {"/rva":1014968,"/size":392,"/vaddr":6443465912,"@id":"RtlpSetBlockInfo"}
 {"/rva":189952,"/size":432,"/vaddr":6442640896,"@id":"TppPoolpReferenceGlobalPool"}
-{"/rva":659328,"/size":32,"/vaddr":6443110272,"@id":"ZwAlpcCreatePortSection"}
-{"/rva":661824,"/size":32,"/vaddr":6443112768,"@id":"ZwDebugActiveProcess"}
-{"/rva":662720,"/size":32,"/vaddr":6443113664,"@id":"ZwFlushProcessWriteBuffers"}
-{"/rva":668480,"/size":32,"/vaddr":6443119424,"@id":"ZwSetInformationWorkerFactory"}
+{"/rva":659344,"/size":32,"/vaddr":6443110288,"@id":"ZwAlpcCreatePortSection"}
+{"/rva":661840,"/size":32,"/vaddr":6443112784,"@id":"ZwDebugActiveProcess"}
+{"/rva":662736,"/size":32,"/vaddr":6443113680,"@id":"ZwFlushProcessWriteBuffers"}
+{"/rva":668496,"/size":32,"/vaddr":6443119440,"@id":"ZwSetInformationWorkerFactory"}
 {"/rva":1179224,"/size":0,"/vaddr":6443630168,"@id":"__real@3e927e4fa17f65f6"}
 {"/rva":1471832,"/size":0,"/vaddr":6443922776,"@id":"g_disableEscalation"}

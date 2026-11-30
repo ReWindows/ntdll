@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":927104,"/size":128,"@id":"RtlLookupFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1004372,"/size":492,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137824,"/size":112,"@id":"RtlpHeapListCompare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652616,"/size":36,"@id":"RtlpHpReleaseQueuedLockExclusive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652632,"/size":36,"@id":"RtlpHpReleaseQueuedLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380248,"/size":308,"@id":"RtlpHpSegSegmentAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124032,"/size":2112,"@id":"RtlpHpVsChunkSplit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359120,"/size":224,"@id":"RtlpLookupCurDirSetting"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":191836,"/size":628,"@id":"TppWorkCallbackPrologRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684980,"/size":33,"@id":"TppWorkerThread$filt$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":912864,"/size":168,"@id":"WerReportExceptionWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682736,"/size":80,"@id":"_get_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682752,"/size":64,"@id":"_get_fpsr"}

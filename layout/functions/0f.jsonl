@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166624,"/size":196,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496192,"/size":368,"@id":"LZNT1FindMatchStandard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495952,"/size":368,"@id":"LZNT1FindMatchStandard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215556,"/size":204,"@id":"LdrpGetLoadAsEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":552912,"/size":252,"@id":"LdrpSetProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658656,"/size":32,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657456,"/size":32,"@id":"NtReadVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668256,"/size":32,"@id":"NtSetInformationKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552672,"/size":252,"@id":"LdrpSetProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658672,"/size":32,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657472,"/size":32,"@id":"NtReadVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668272,"/size":32,"@id":"NtSetInformationKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1085642,"/size":30,"@id":"RtlDebugZeroHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304416,"/size":208,"@id":"RtlGetAppContainerParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60048,"/size":208,"@id":"RtlRunOnceBeginInitialize"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":686859,"/size":26,"@id":"TppCritSetThread$fin$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186836,"/size":160,"@id":"TppInitializeTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207208,"/size":248,"@id":"TppJobpRundownJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599440,"/size":288,"@id":"ceil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589856,"/size":48,"@id":"isalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599456,"/size":288,"@id":"ceil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589872,"/size":48,"@id":"isalnum"}

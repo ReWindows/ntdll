@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":926240,"/size":32,"@id":"AlpcGetCompletionListLastMessageInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":947768,"/size":136,"@id":"ComputeNameLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926416,"/size":64,"@id":"DbgPrompt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670368,"/size":32,"@id":"DebugPrint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535536,"/size":36,"@id":"LdrGetProcedureAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670384,"/size":32,"@id":"DebugPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":535296,"/size":36,"@id":"LdrGetProcedureAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852704,"/size":176,"@id":"LdrQueryModuleServiceTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170164,"/size":288,"@id":"LdrpFindKnownDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":977900,"/size":468,"@id":"LdrpMergeParentBaseLanguagesToList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660096,"/size":32,"@id":"NtCancelTimer2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655408,"/size":16,"@id":"NtdllGhostWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625332,"/size":458,"@id":"ReadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660112,"/size":32,"@id":"NtCancelTimer2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655424,"/size":16,"@id":"NtdllGhostWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625348,"/size":458,"@id":"ReadString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170816,"/size":152,"@id":"RtlAppendUnicodeStringToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169632,"/size":320,"@id":"RtlGetPersistedStateLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31664,"/size":256,"@id":"RtlImageNtHeaderEx"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1045968,"/size":116,"@id":"RtlWow64PopCrossProcessWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201296,"/size":80,"@id":"TpAllocPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192824,"/size":108,"@id":"TppCleanupGroupAddMember"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639280,"/size":80,"@id":"write_char#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639296,"/size":80,"@id":"write_char#2"}

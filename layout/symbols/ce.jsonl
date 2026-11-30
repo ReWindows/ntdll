@@ -2,11 +2,11 @@
 {"/rva":343264,"/size":192,"/vaddr":6442794208,"@id":"LdrpComputeLazyDllPath"}
 {"/rva":1467408,"/size":0,"/vaddr":6443918352,"@id":"LdrpIsSecureProcess"}
 {"/rva":1461792,"/size":0,"/vaddr":6443912736,"@id":"NlsLeadByteInfoTable"}
-{"/rva":1190688,"/size":0,"/vaddr":6443641632,"@id":"NullGuid"}
-{"/rva":539920,"/size":0,"/vaddr":6442990864,"@id":"RtlDestroyEnvironment"}
-{"/rva":556304,"/size":32,"/vaddr":6443007248,"@id":"RtlFindLeastSignificantBit"}
-{"/rva":457376,"/size":64,"/vaddr":6442908320,"@id":"RtlInitStrongEnumerationHashTable"}
-{"/rva":530176,"/size":16,"/vaddr":6442981120,"@id":"RtlIsPartialPlaceholder"}
+{"/rva":1190704,"/size":0,"/vaddr":6443641648,"@id":"NullGuid"}
+{"/rva":539680,"/size":0,"/vaddr":6442990624,"@id":"RtlDestroyEnvironment"}
+{"/rva":556320,"/size":32,"/vaddr":6443007264,"@id":"RtlFindLeastSignificantBit"}
+{"/rva":457136,"/size":64,"/vaddr":6442908080,"@id":"RtlInitStrongEnumerationHashTable"}
+{"/rva":529936,"/size":16,"/vaddr":6442980880,"@id":"RtlIsPartialPlaceholder"}
 {"/rva":359344,"/size":156,"/vaddr":6442810288,"@id":"RtlMultiByteToUnicodeN"}
 {"/rva":1042528,"/size":616,"/vaddr":6443493472,"@id":"RtlRaiseCustomSystemEventTrigger"}
 {"/rva":40000,"/size":68,"/vaddr":6442490944,"@id":"RtlSectionTableFromVirtualAddress"}
@@ -17,6 +17,6 @@
 {"/rva":1470528,"/size":0,"/vaddr":6443921472,"@id":"RtlpLockedMemoryBlockLookasideCount"}
 {"/rva":179384,"/size":72,"/vaddr":6442630328,"@id":"RtlpTpResumeImpersonation"}
 {"/rva":911980,"/size":524,"/vaddr":6443362924,"@id":"SendMessageToWERService"}
-{"/procedure_size":72,"/rva":519592,"/size":72,"/vaddr":6442970536,"@id":"TimeToDaysAndFraction"}
-{"/rva":519152,"/size":96,"/vaddr":6442970096,"@id":"TppPoolRemoveWorker"}
-{"/rva":668384,"/size":32,"/vaddr":6443119328,"@id":"ZwSetInformationTransaction"}
+{"/procedure_size":72,"/rva":519352,"/size":72,"/vaddr":6442970296,"@id":"TimeToDaysAndFraction"}
+{"/rva":518912,"/size":96,"/vaddr":6442969856,"@id":"TppPoolRemoveWorker"}
+{"/rva":668400,"/size":32,"/vaddr":6443119344,"@id":"ZwSetInformationTransaction"}

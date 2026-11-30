@@ -1,9 +1,9 @@
-{"/rva":1242128,"/size":0,"/vaddr":6443693072,"@id":"??_C@_0BF@EPJGNFBO@Unmapping?5DLL?5?$CC?$CFwZ?$CC?6?$AA@"}
-{"/rva":1196744,"/size":0,"/vaddr":6443647688,"@id":"??_C@_0BI@GBGOEBBF@Wow64SuspendLocalThread?$AA@"}
-{"/rva":1279824,"/size":0,"/vaddr":6443730768,"@id":"??_C@_0CK@BNECCOKI@?$CB?$CICheckedFlags?5?$CG?5?$HOHEAP_CREATE_VA@"}
+{"/rva":1242144,"/size":0,"/vaddr":6443693088,"@id":"??_C@_0BF@EPJGNFBO@Unmapping?5DLL?5?$CC?$CFwZ?$CC?6?$AA@"}
+{"/rva":1196760,"/size":0,"/vaddr":6443647704,"@id":"??_C@_0BI@GBGOEBBF@Wow64SuspendLocalThread?$AA@"}
+{"/rva":1279840,"/size":0,"/vaddr":6443730784,"@id":"??_C@_0CK@BNECCOKI@?$CB?$CICheckedFlags?5?$CG?5?$HOHEAP_CREATE_VA@"}
 {"/rva":1283504,"/size":0,"/vaddr":6443734448,"@id":"??_C@_1DO@PGOAJPNE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAS?$AAe?$AAt?$AAu?$AAp?$AA?$AA@"}
 {"/rva":897080,"/size":2728,"/vaddr":6443348024,"@id":"AVrfInitializeVerifier"}
-{"/rva":671156,"/size":0,"/vaddr":6443122100,"@id":"KiUserCallbackDispatcherContinue"}
+{"/rva":671172,"/size":0,"/vaddr":6443122116,"@id":"KiUserCallbackDispatcherContinue"}
 {"/rva":884244,"/size":60,"/vaddr":6443335188,"@id":"LdrpHashAsciizString"}
 {"/rva":265632,"/size":176,"/vaddr":6442716576,"@id":"RtlLocaleNameToLcid"}
 {"/procedure_size":115,"/rva":861944,"/size":115,"/vaddr":6443312888,"@id":"RtlStringCopyWorkerW#2"}
@@ -12,6 +12,6 @@
 {"/rva":410128,"/size":116,"/vaddr":6442861072,"@id":"RtlpHpTagAllocateHeap"}
 {"/rva":1456032,"/size":0,"/vaddr":6443906976,"@id":"RtlpWaitOnAddressSpinCount"}
 {"/rva":916480,"/size":176,"/vaddr":6443367424,"@id":"WerpEscalationIsDisabled"}
-{"/rva":663872,"/size":32,"/vaddr":6443114816,"@id":"ZwMakePermanentObject"}
-{"/rva":664416,"/size":32,"/vaddr":6443115360,"@id":"ZwOpenJobObject"}
-{"/rva":633616,"/size":160,"/vaddr":6443084560,"@id":"memcpy_s"}
+{"/rva":663888,"/size":32,"/vaddr":6443114832,"@id":"ZwMakePermanentObject"}
+{"/rva":664432,"/size":32,"/vaddr":6443115376,"@id":"ZwOpenJobObject"}
+{"/rva":633632,"/size":160,"/vaddr":6443084576,"@id":"memcpy_s"}
