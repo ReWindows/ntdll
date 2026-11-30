@@ -3,12 +3,12 @@
 {"/rva":1208424,"/size":0,"/vaddr":6443659368,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
 {"/rva":1210552,"/size":0,"/vaddr":6443661496,"@id":"??_C@_17MBALNCPH@?$AAu?$AAp?$AAd?$AA?$AA@"}
 {"/rva":1124776,"/size":0,"/vaddr":6443575720,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
-{"/rva":888208,"/size":260,"/vaddr":6443339152,"@id":"GetShipAssertBuffer"}
+{"/rva":888272,"/size":260,"/vaddr":6443339216,"@id":"GetShipAssertBuffer"}
 {"/rva":191812,"/size":180,"/vaddr":6442642756,"@id":"LdrpGenSecurityCookie"}
 {"/rva":1376840,"/size":0,"/vaddr":6443827784,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":56892,"/size":448,"/vaddr":6442507836,"@id":"LdrpProcessWork"}
-{"/rva":903280,"/size":212,"/vaddr":6443354224,"@id":"LdrpTraceLoadMUIDll"}
-{"/rva":689408,"/size":0,"/vaddr":6443140352,"@id":"NtQueryPortInformationProcess"}
+{"/rva":903344,"/size":212,"/vaddr":6443354288,"@id":"LdrpTraceLoadMUIDll"}
+{"/rva":689424,"/size":0,"/vaddr":6443140368,"@id":"NtQueryPortInformationProcess"}
 {"/rva":472688,"/size":64,"/vaddr":6442923632,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/rva":324608,"/size":48,"/vaddr":6442775552,"@id":"RtlSparseBitmapCtxSetBits"}
 {"/rva":85088,"/size":608,"/vaddr":6442536032,"@id":"RtlValidAcl"}
@@ -18,7 +18,7 @@
 {"/rva":1116000,"/size":0,"/vaddr":6443566944,"@id":"RtlpLfhBucketIndexMap"}
 {"/rva":320760,"/size":1240,"/vaddr":6442771704,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/rva":236512,"/size":640,"/vaddr":6442687456,"@id":"RtlpTpWorkCallback"}
-{"/rva":679952,"/size":32,"/vaddr":6443130896,"@id":"ZwCreateKey"}
-{"/rva":680688,"/size":32,"/vaddr":6443131632,"@id":"ZwDelayExecution"}
-{"/rva":691264,"/size":32,"/vaddr":6443142208,"@id":"ZwSetHighEventPair"}
+{"/rva":679968,"/size":32,"/vaddr":6443130912,"@id":"ZwCreateKey"}
+{"/rva":680704,"/size":32,"/vaddr":6443131648,"@id":"ZwDelayExecution"}
+{"/rva":691280,"/size":32,"/vaddr":6443142224,"@id":"ZwSetHighEventPair"}
 {"/rva":1377112,"/size":0,"/vaddr":6443828056,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}
