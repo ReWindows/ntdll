@@ -1,10 +1,10 @@
-{"/rva":1276872,"/size":0,"/vaddr":6443727816,"@id":"??_C@_0BF@DFCHPNNC@?3?3ffff?30?3?$CFu?4?$CFu?4?$CFu?4?$CFu?$AA@"}
-{"/rva":1247376,"/size":0,"/vaddr":6443698320,"@id":"??_C@_0GD@HNPBCIKP@SXS?3?5?$CFs?$CI?$CJ?5received?5invalid?5sub?9i@"}
-{"/rva":1254120,"/size":0,"/vaddr":6443705064,"@id":"??_C@_1BC@OPEDGAKD@?$AAS?$AAy?$AAC?$AAH?$AAP?$AAE?$AA3?$AA2?$AA?$AA@"}
-{"/rva":1277264,"/size":0,"/vaddr":6443728208,"@id":"??_C@_1DG@IPEDDMBI@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?2?$AA?$AA@"}
+{"/rva":1276888,"/size":0,"/vaddr":6443727832,"@id":"??_C@_0BF@DFCHPNNC@?3?3ffff?30?3?$CFu?4?$CFu?4?$CFu?4?$CFu?$AA@"}
+{"/rva":1247392,"/size":0,"/vaddr":6443698336,"@id":"??_C@_0GD@HNPBCIKP@SXS?3?5?$CFs?$CI?$CJ?5received?5invalid?5sub?9i@"}
+{"/rva":1254136,"/size":0,"/vaddr":6443705080,"@id":"??_C@_1BC@OPEDGAKD@?$AAS?$AAy?$AAC?$AAH?$AAP?$AAE?$AA3?$AA2?$AA?$AA@"}
+{"/rva":1277280,"/size":0,"/vaddr":6443728224,"@id":"??_C@_1DG@IPEDDMBI@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?2?$AA?$AA@"}
 {"/rva":393148,"/size":104,"/vaddr":6442844092,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":847440,"/size":224,"/vaddr":6443298384,"@id":"LdrpCreatePendingEnclaveModule"}
-{"/rva":1462944,"/size":0,"/vaddr":6443913888,"@id":"LdrpWorkQueueLock"}
+{"/rva":1462912,"/size":0,"/vaddr":6443913856,"@id":"LdrpWorkQueueLock"}
 {"/rva":665872,"/size":0,"/vaddr":6443116816,"@id":"NtRollforwardTransactionManager"}
 {"/rva":216000,"/size":1644,"/vaddr":6442666944,"@id":"RtlGetFileMUIPath"}
 {"/rva":176816,"/size":656,"/vaddr":6442627760,"@id":"RtlGetFullPathName_UstrEx"}
@@ -16,7 +16,7 @@
 {"/rva":290736,"/size":376,"/vaddr":6442741680,"@id":"RtlpIdnToUnicodeWorker"}
 {"/rva":668944,"/size":48,"/vaddr":6443119888,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":995936,"/size":208,"/vaddr":6443446880,"@id":"RtlpSetHeapDebuggingInformation"}
-{"/rva":1467488,"/size":0,"/vaddr":6443918432,"@id":"TppPoolpGlobalPoolLock"}
+{"/rva":1467448,"/size":0,"/vaddr":6443918392,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1174968,"/size":0,"/vaddr":6443625912,"@id":"__real@3fc99999999643a3"}
 {"/rva":629904,"/size":0,"/vaddr":6443080848,"@id":"_itow_s"}
 {"/rva":633904,"/size":96,"/vaddr":6443084848,"@id":"sscanf_s"}
