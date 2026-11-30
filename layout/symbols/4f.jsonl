@@ -5,14 +5,14 @@
 {"/rva":1380840,"/size":0,"/vaddr":6443831784,"@id":"LdrpTlsLock"}
 {"/rva":576752,"/size":64,"/vaddr":6443027696,"@id":"RtlAddAuditAccessAce"}
 {"/rva":27376,"/size":208,"/vaddr":6442478320,"@id":"RtlExitUserProcess"}
-{"/rva":933360,"/size":16,"/vaddr":6443384304,"@id":"RtlFindNextForwardRunClear"}
+{"/rva":933488,"/size":16,"/vaddr":6443384432,"@id":"RtlFindNextForwardRunClear"}
 {"/rva":487600,"/size":224,"/vaddr":6442938544,"@id":"RtlFreeActivationContextStack"}
 {"/procedure_size":31,"/rva":712149,"/size":31,"/vaddr":6443163093,"@id":"RtlQueryInformationActivationContext$fin$0"}
 {"/rva":71888,"/size":96,"/vaddr":6442522832,"@id":"RtlUpcaseUnicodeChar"}
 {"/procedure_size":49,"/rva":708336,"/size":49,"/vaddr":6443159280,"@id":"RtlUpcaseUnicodeString$fin$0"}
 {"/rva":423224,"/size":88,"/vaddr":6442874168,"@id":"RtlpFreeHandleForAtom"}
 {"/rva":492580,"/size":104,"/vaddr":6442943524,"@id":"RtlpSameFunction"}
-{"/rva":993104,"/size":52,"/vaddr":6443444048,"@id":"RtlpStackTraceDatabaseHeapEnum"}
+{"/rva":993232,"/size":52,"/vaddr":6443444176,"@id":"RtlpStackTraceDatabaseHeapEnum"}
 {"/rva":177280,"/size":388,"/vaddr":6442628224,"@id":"SwitchedRtlGetVersion"}
 {"/procedure_size":33,"/rva":709494,"/size":33,"/vaddr":6443160438,"@id":"TppWorkerThread$filt$6"}
 {"/rva":26608,"/size":72,"/vaddr":6442477552,"@id":"WerpIsDebugPortPresent"}

@@ -6,11 +6,11 @@
 {"/rva":679328,"/size":0,"/vaddr":6443130272,"@id":"NtReleaseSemaphore"}
 {"/rva":682000,"/size":0,"/vaddr":6443132944,"@id":"NtTraceEvent"}
 {"/rva":336704,"/size":96,"/vaddr":6442787648,"@id":"RtlExitUserThread"}
-{"/rva":939728,"/size":208,"/vaddr":6443390672,"@id":"RtlGetThreadLangIdByIndex"}
+{"/rva":939856,"/size":208,"/vaddr":6443390800,"@id":"RtlGetThreadLangIdByIndex"}
 {"/rva":202928,"/size":48,"/vaddr":6442653872,"@id":"RtlImageNtHeader"}
 {"/rva":511488,"/size":288,"/vaddr":6442962432,"@id":"RtlImpersonateSelfEx"}
 {"/rva":335592,"/size":80,"/vaddr":6442786536,"@id":"RtlpFreeDebugInfo"}
 {"/rva":552944,"/size":128,"/vaddr":6443003888,"@id":"TpSetPoolMinThreads"}
-{"/rva":1039568,"/size":16,"/vaddr":6443490512,"@id":"TppJobpStopCallbackGeneration"}
+{"/rva":1039696,"/size":16,"/vaddr":6443490640,"@id":"TppJobpStopCallbackGeneration"}
 {"/rva":683376,"/size":32,"/vaddr":6443134320,"@id":"ZwAlpcSetInformation"}
 {"/rva":690800,"/size":32,"/vaddr":6443141744,"@id":"ZwSaveMergedKeys"}

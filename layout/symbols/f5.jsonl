@@ -10,8 +10,8 @@
 {"/rva":688336,"/size":0,"/vaddr":6443139280,"@id":"NtPrePrepareComplete"}
 {"/rva":680736,"/size":0,"/vaddr":6443131680,"@id":"NtQuerySystemInformation"}
 {"/rva":914192,"/size":224,"/vaddr":6443365136,"@id":"PfxFindPrefix"}
-{"/procedure_size":30,"/rva":966148,"/size":30,"/vaddr":6443417092,"@id":"RtlZeroHeap$filt$0"}
-{"/rva":1052852,"/size":100,"/vaddr":6443503796,"@id":"RtlpSparseBitmapRangeArrayCleanup"}
+{"/procedure_size":30,"/rva":966276,"/size":30,"/vaddr":6443417220,"@id":"RtlZeroHeap$filt$0"}
+{"/rva":1053140,"/size":100,"/vaddr":6443504084,"@id":"RtlpSparseBitmapRangeArrayCleanup"}
 {"/rva":417568,"/size":516,"/vaddr":6442868512,"@id":"RtlpWakeByAddress"}
 {"/rva":248376,"/size":504,"/vaddr":6442699320,"@id":"TpPostTask"}
 {"/rva":1104144,"/size":0,"/vaddr":6443555088,"@id":"__real@3ff699c644c48d2e"}

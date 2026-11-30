@@ -3,12 +3,12 @@
 {"/rva":1103256,"/size":0,"/vaddr":6443554200,"@id":"??_C@_1BE@DNDHOCGP@?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy?$AA?$AA@"}
 {"/rva":1098240,"/size":0,"/vaddr":6443549184,"@id":"??_C@_1EA@FMIONCIH@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?2?$AAM?$AAu?$AAi?$AAC?$AAa?$AAc?$AAh?$AAe?$AAd?$AA?$AA@"}
 {"/rva":1102024,"/size":0,"/vaddr":6443552968,"@id":"??_C@_1M@NGDNBJPL@?$AAR?$AAX?$AAA?$AAC?$AAT?$AA?$AA@"}
-{"/rva":1059320,"/size":132,"/vaddr":6443510264,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/rva":1059608,"/size":132,"/vaddr":6443510552,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/rva":1446944,"/size":0,"/vaddr":6443897888,"@id":"KiUserInvertedFunctionTable"}
 {"/rva":256856,"/size":140,"/vaddr":6442707800,"@id":"LdrIsResItemExist"}
 {"/rva":554080,"/size":0,"/vaddr":6443005024,"@id":"LdrProcessInitializationComplete"}
 {"/rva":87328,"/size":420,"/vaddr":6442538272,"@id":"LdrpPreprocessDllName"}
-{"/rva":986392,"/size":136,"/vaddr":6443437336,"@id":"NormBuffer__AppendAndSortDecomposed"}
+{"/rva":986520,"/size":136,"/vaddr":6443437464,"@id":"NormBuffer__AppendAndSortDecomposed"}
 {"/rva":680832,"/size":0,"/vaddr":6443131776,"@id":"NtFsControlFile"}
 {"/rva":691920,"/size":0,"/vaddr":6443142864,"@id":"NtSetSecurityObject"}
 {"/rva":435248,"/size":360,"/vaddr":6442886192,"@id":"RtlCreateActivationContext"}
@@ -16,7 +16,7 @@
 {"/rva":502048,"/size":528,"/vaddr":6442952992,"@id":"RtlGetSystemPreferredUILanguages"}
 {"/rva":8800,"/size":192,"/vaddr":6442459744,"@id":"RtlLockCurrentThread"}
 {"/rva":465600,"/size":16,"/vaddr":6442916544,"@id":"RtlRunOnceInitialize"}
-{"/procedure_size":184,"/rva":975268,"/size":184,"/vaddr":6443426212,"@id":"RtlStringExHandleOtherFlagsW"}
+{"/procedure_size":184,"/rva":975396,"/size":184,"/vaddr":6443426340,"@id":"RtlStringExHandleOtherFlagsW"}
 {"/rva":254384,"/size":44,"/vaddr":6442705328,"@id":"RtlpHpSegLfhAllocate"}
 {"/rva":1380456,"/size":0,"/vaddr":6443831400,"@id":"RtlpLowFragHeapGlobalFlags"}
 {"/rva":540488,"/size":104,"/vaddr":6442991432,"@id":"TppJobpValidateJob"}

@@ -12,12 +12,12 @@
 {"/rva":867600,"/size":720,"/vaddr":6443318544,"@id":"RtlCloneUserProcess"}
 {"/rva":393024,"/size":144,"/vaddr":6442843968,"@id":"RtlCompressBuffer"}
 {"/rva":863872,"/size":0,"/vaddr":6443314816,"@id":"RtlCopyMemoryStreamTo"}
-{"/rva":974784,"/size":320,"/vaddr":6443425728,"@id":"RtlEthernetStringToAddressW"}
+{"/rva":974912,"/size":320,"/vaddr":6443425856,"@id":"RtlEthernetStringToAddressW"}
 {"/rva":913504,"/size":112,"/vaddr":6443364448,"@id":"RtlLocalTimeToSystemTime"}
 {"/rva":171184,"/size":0,"/vaddr":6442622128,"@id":"RtlRandom"}
-{"/procedure_size":70,"/rva":955516,"/size":70,"/vaddr":6443406460,"@id":"RtlSetUserFlagsHeap$fin$1"}
-{"/rva":924320,"/size":864,"/vaddr":6443375264,"@id":"RtlpConvertAbsoluteToRelativeSecurityAttribute"}
-{"/rva":935940,"/size":428,"/vaddr":6443386884,"@id":"RtlpCopyBitMapTailToHead"}
+{"/procedure_size":70,"/rva":955644,"/size":70,"/vaddr":6443406588,"@id":"RtlSetUserFlagsHeap$fin$1"}
+{"/rva":924448,"/size":864,"/vaddr":6443375392,"@id":"RtlpConvertAbsoluteToRelativeSecurityAttribute"}
+{"/rva":936068,"/size":428,"/vaddr":6443387012,"@id":"RtlpCopyBitMapTailToHead"}
 {"/rva":1385448,"/size":0,"/vaddr":6443836392,"@id":"RtlpLeaksCount"}
 {"/procedure_size":27,"/rva":716930,"/size":27,"/vaddr":6443167874,"@id":"TpSetDefaultPoolStackInformation$fin$0"}
 {"/rva":679360,"/size":32,"/vaddr":6443130304,"@id":"ZwReplyWaitReceivePort"}

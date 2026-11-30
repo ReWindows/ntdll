@@ -13,12 +13,12 @@
 {"/rva":681152,"/size":0,"/vaddr":6443132096,"@id":"NtContinue"}
 {"/rva":691760,"/size":0,"/vaddr":6443142704,"@id":"NtSetIoCompletionEx"}
 {"/rva":649392,"/size":148,"/vaddr":6443100336,"@id":"RaiseException"}
-{"/rva":929392,"/size":96,"/vaddr":6443380336,"@id":"RtlDowncaseUnicodeChar"}
-{"/rva":975104,"/size":32,"/vaddr":6443426048,"@id":"RtlFillMemory"}
-{"/rva":933696,"/size":880,"/vaddr":6443384640,"@id":"RtlFindSetBitsAndClear"}
+{"/rva":929520,"/size":96,"/vaddr":6443380464,"@id":"RtlDowncaseUnicodeChar"}
+{"/rva":975232,"/size":32,"/vaddr":6443426176,"@id":"RtlFillMemory"}
+{"/rva":933824,"/size":880,"/vaddr":6443384768,"@id":"RtlFindSetBitsAndClear"}
 {"/rva":133648,"/size":80,"/vaddr":6442584592,"@id":"RtlReAllocateHeap"}
 {"/rva":502576,"/size":112,"/vaddr":6442953520,"@id":"RtlSetThreadErrorMode"}
-{"/rva":1048576,"/size":32,"/vaddr":6443499520,"@id":"RtlSparseBitmapCtxAreAllSet"}
+{"/rva":1048864,"/size":32,"/vaddr":6443499808,"@id":"RtlSparseBitmapCtxAreAllSet"}
 {"/rva":863872,"/size":0,"/vaddr":6443314816,"@id":"RtlStatMemoryStream"}
 {"/rva":1371072,"/size":0,"/vaddr":6443822016,"@id":"RtlpDefaultHeapDebuggingOptions"}
 {"/rva":262216,"/size":968,"/vaddr":6442713160,"@id":"RtlpInheritAcl2"}

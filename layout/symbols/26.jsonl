@@ -7,14 +7,14 @@
 {"/rva":903672,"/size":152,"/vaddr":6443354616,"@id":"RtlOpenModernAppOptionsKey"}
 {"/rva":538176,"/size":304,"/vaddr":6442989120,"@id":"RtlWow64IsWowGuestMachineSupported"}
 {"/rva":423096,"/size":128,"/vaddr":6442874040,"@id":"RtlpFreeAllAtom"}
-{"/rva":981152,"/size":176,"/vaddr":6443432096,"@id":"RtlpGuardIsSuppressedImageRva"}
+{"/rva":981280,"/size":176,"/vaddr":6443432224,"@id":"RtlpGuardIsSuppressedImageRva"}
 {"/rva":1380424,"/size":0,"/vaddr":6443831368,"@id":"RtlpHeapKey"}
-{"/rva":1034188,"/size":84,"/vaddr":6443485132,"@id":"RtlpMakeXpressCallback"}
+{"/rva":1034316,"/size":84,"/vaddr":6443485260,"@id":"RtlpMakeXpressCallback"}
 {"/rva":506368,"/size":60,"/vaddr":6442957312,"@id":"VerSetConditionMask"}
 {"/rva":688528,"/size":32,"/vaddr":6443139472,"@id":"ZwPrivilegedServiceAuditAlarm"}
 {"/rva":693008,"/size":32,"/vaddr":6443143952,"@id":"ZwUnlockFile"}
 {"/rva":1462272,"/size":0,"/vaddr":6443913216,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":622928,"/size":16,"/vaddr":6443073872,"@id":"labs"}
+{"/rva":629232,"/size":16,"/vaddr":6443080176,"@id":"labs"}
 {"/rva":352872,"/size":1384,"/vaddr":6442803816,"@id":"punycode_decode"}
 {"/rva":661872,"/size":240,"/vaddr":6443112816,"@id":"strncpy_s"}
 {"/procedure_size":420,"/rva":894664,"/size":420,"/vaddr":6443345608,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}

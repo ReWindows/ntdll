@@ -18,12 +18,12 @@
 {"/rva":441424,"/size":20,"/vaddr":6442892368,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
 {"/rva":193968,"/size":24,"/vaddr":6442644912,"@id":"RtlIsProcessorFeaturePresent"}
 {"/rva":849520,"/size":128,"/vaddr":6443300464,"@id":"RtlStringCbPrintfW"}
-{"/rva":958232,"/size":260,"/vaddr":6443409176,"@id":"RtlpGetTagName"}
-{"/rva":959008,"/size":320,"/vaddr":6443409952,"@id":"RtlpHpRemoteStackSerializeWriter"}
+{"/rva":958360,"/size":260,"/vaddr":6443409304,"@id":"RtlpGetTagName"}
+{"/rva":959136,"/size":320,"/vaddr":6443410080,"@id":"RtlpHpRemoteStackSerializeWriter"}
 {"/rva":450120,"/size":284,"/vaddr":6442901064,"@id":"RtlpHpVsFreeChunkInsert"}
-{"/rva":1001288,"/size":308,"/vaddr":6443452232,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
+{"/rva":1001416,"/size":308,"/vaddr":6443452360,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/rva":174952,"/size":116,"/vaddr":6442625896,"@id":"RtlpQueryPhysicalMemoryPolicy"}
-{"/rva":996132,"/size":76,"/vaddr":6443447076,"@id":"RtlpTraceDatabaseAllocate"}
+{"/rva":996260,"/size":76,"/vaddr":6443447204,"@id":"RtlpTraceDatabaseAllocate"}
 {"/rva":688624,"/size":32,"/vaddr":6443139568,"@id":"ZwPulseEvent"}
 {"/rva":689200,"/size":32,"/vaddr":6443140144,"@id":"ZwQueryIoCompletion"}
 {"/rva":1109592,"/size":0,"/vaddr":6443560536,"@id":"__real@3f977c24c7569abb"}

@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":686672,"/size":32,"@id":"NtImpersonateAnonymousToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510880,"/size":516,"@id":"RtlAcquirePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437248,"/size":144,"@id":"RtlSidDominatesForTrust"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053908,"/size":1620,"@id":"RtlStackDbStackAdd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980208,"/size":436,"@id":"RtlpGetNtProductTypeFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":981756,"/size":339,"@id":"RtlpHeapTrkDumpStacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054196,"/size":1620,"@id":"RtlStackDbStackAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980336,"/size":436,"@id":"RtlpGetNtProductTypeFromRegistry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":981884,"/size":339,"@id":"RtlpHeapTrkDumpStacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465552,"/size":48,"@id":"RtlpHpSegVsAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548512,"/size":216,"@id":"RtlpRemoveVectoredHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411664,"/size":80,"@id":"TppFreeWait"}

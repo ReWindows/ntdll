@@ -16,7 +16,7 @@
 {"/rva":863872,"/size":0,"/vaddr":6443314816,"@id":"RtlCloneMemoryStream"}
 {"/rva":441264,"/size":160,"/vaddr":6442892208,"@id":"RtlpApplyLengthFunction"}
 {"/rva":1205776,"/size":0,"/vaddr":6443656720,"@id":"RtlpBitsClearTotal"}
-{"/rva":963228,"/size":144,"/vaddr":6443414172,"@id":"RtlpCopyExtendedContext"}
+{"/rva":963356,"/size":144,"/vaddr":6443414300,"@id":"RtlpCopyExtendedContext"}
 {"/rva":564488,"/size":24,"/vaddr":6443015432,"@id":"RtlpGetHeapWalkEntryOverheadBytes"}
 {"/rva":328052,"/size":116,"/vaddr":6442778996,"@id":"RtlpHpMetadataAlloc"}
 {"/procedure_size":65,"/rva":448160,"/size":65,"/vaddr":6442899104,"@id":"RtlpQueryReadVirtualMemory"}
@@ -27,5 +27,5 @@
 {"/rva":681568,"/size":32,"/vaddr":6443132512,"@id":"ZwProtectVirtualMemory"}
 {"/rva":689392,"/size":32,"/vaddr":6443140336,"@id":"ZwQueryPortInformationProcess"}
 {"/rva":689776,"/size":32,"/vaddr":6443140720,"@id":"ZwQueryWnfStateNameInformation"}
-{"/rva":623568,"/size":2000,"/vaddr":6443074512,"@id":"atan2"}
+{"/rva":623552,"/size":2000,"/vaddr":6443074496,"@id":"atan2"}
 {"/rva":1381604,"/size":0,"/vaddr":6443832548,"@id":"g_SxsTrackReleaseStacks"}

@@ -5,7 +5,7 @@
 {"/rva":1446480,"/size":0,"/vaddr":6443897424,"@id":"LdrpMrdataBase"}
 {"/rva":687152,"/size":0,"/vaddr":6443138096,"@id":"NtLockProductActivationKeys"}
 {"/rva":682032,"/size":0,"/vaddr":6443132976,"@id":"NtPowerInformation"}
-{"/rva":1072272,"/size":160,"/vaddr":6443523216,"@id":"ResCSegmentCreateAndPopulate"}
+{"/rva":1072416,"/size":160,"/vaddr":6443523360,"@id":"ResCSegmentCreateAndPopulate"}
 {"/rva":543408,"/size":48,"/vaddr":6442994352,"@id":"RtlDestroyProcessParameters"}
 {"/rva":421824,"/size":16,"/vaddr":6442872768,"@id":"RtlDoesFileExists_U"}
 {"/rva":327056,"/size":832,"/vaddr":6442778000,"@id":"RtlFindClearBitsAndSet"}
@@ -13,7 +13,7 @@
 {"/rva":473440,"/size":112,"/vaddr":6442924384,"@id":"RtlInsertElementGenericTableAvl"}
 {"/rva":893424,"/size":72,"/vaddr":6443344368,"@id":"RtlpAllocateDirPrefixBlock"}
 {"/rva":252552,"/size":152,"/vaddr":6442703496,"@id":"RtlpGetActivationContextData"}
-{"/rva":980844,"/size":152,"/vaddr":6443431788,"@id":"RtlpGuardGrantSuppressedCallAccess"}
+{"/rva":980972,"/size":152,"/vaddr":6443431916,"@id":"RtlpGuardGrantSuppressedCallAccess"}
 {"/rva":559696,"/size":520,"/vaddr":6443010640,"@id":"RtlpHpLfhSubsegmentFreeBlock"}
 {"/rva":1370768,"/size":0,"/vaddr":6443821712,"@id":"RtlpProcessMemoryMap"}
 {"/rva":237456,"/size":416,"/vaddr":6442688400,"@id":"TpAllocWait"}

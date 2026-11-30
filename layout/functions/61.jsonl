@@ -8,10 +8,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474400,"/size":80,"@id":"RealSuccessor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404496,"/size":128,"@id":"RtlEnumerateGenericTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106080,"/size":224,"@id":"RtlEqualUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970352,"/size":112,"@id":"RtlFlushSecureMemoryCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970480,"/size":112,"@id":"RtlFlushSecureMemoryCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524224,"/size":160,"@id":"RtlGetLocaleFileMappingAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385088,"/size":16,"@id":"RtlStringFromGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989872,"/size":32,"@id":"RtlUnhandledExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990000,"/size":32,"@id":"RtlUnhandledExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":910640,"/size":560,"@id":"RtlUnicodeToCustomCPN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517964,"/size":44,"@id":"RtlpAllocateSecondLevelDir"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434208,"/size":60,"@id":"RtlpFreeTraverseNodes"}
@@ -20,4 +20,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":325952,"/size":32,"@id":"RtlpSparseBitmapCtxUnlockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497328,"/size":500,"@id":"TpAllocIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119024,"/size":944,"@id":"TppAlpcpExecuteCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067596,"/size":80,"@id":"_ResWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067884,"/size":80,"@id":"_ResWaitForSingleObject"}

@@ -7,10 +7,10 @@
 {"/rva":561296,"/size":48,"/vaddr":6443012240,"@id":"RtlDestroyHandleTable"}
 {"/rva":551808,"/size":32,"/vaddr":6443002752,"@id":"RtlGetEnabledExtendedFeatures"}
 {"/rva":318632,"/size":296,"/vaddr":6442769576,"@id":"RtlpHpVsSubsegmentWalk"}
-{"/rva":1000436,"/size":460,"/vaddr":6443451380,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
+{"/rva":1000564,"/size":460,"/vaddr":6443451508,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
 {"/rva":584400,"/size":336,"/vaddr":6443035344,"@id":"RtlpSetupExtendedBlock"}
-{"/rva":977856,"/size":32,"/vaddr":6443428800,"@id":"UserDiagnosticProviderCallback"}
+{"/rva":977984,"/size":32,"/vaddr":6443428928,"@id":"UserDiagnosticProviderCallback"}
 {"/rva":685744,"/size":32,"/vaddr":6443136688,"@id":"ZwEnumerateDriverEntries"}
 {"/rva":689328,"/size":32,"/vaddr":6443140272,"@id":"ZwQueryOpenSubKeys"}
-{"/rva":1011156,"/size":400,"/vaddr":6443462100,"@id":"_RtlpRemovePendingDeleteLanguages"}
+{"/rva":1011284,"/size":400,"/vaddr":6443462228,"@id":"_RtlpRemovePendingDeleteLanguages"}
 {"/procedure_size":81,"/rva":646112,"/size":81,"/vaddr":6443097056,"@id":"write_multi_char#3"}

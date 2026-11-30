@@ -6,7 +6,7 @@
 {"/rva":480720,"/size":96,"/vaddr":6442931664,"@id":"RtlCreateTagHeap"}
 {"/rva":177760,"/size":80,"/vaddr":6442628704,"@id":"RtlFindMessageInTable"}
 {"/rva":530464,"/size":176,"/vaddr":6442981408,"@id":"RtlRegisterThreadWithCsrss"}
-{"/rva":995968,"/size":48,"/vaddr":6443446912,"@id":"RtlTraceDatabaseLock"}
+{"/rva":996096,"/size":48,"/vaddr":6443447040,"@id":"RtlTraceDatabaseLock"}
 {"/rva":72384,"/size":256,"/vaddr":6442523328,"@id":"RtlUpcaseUnicodeString"}
 {"/rva":266776,"/size":240,"/vaddr":6442717720,"@id":"RtlpHpSegPageRangeDecommit"}
 {"/rva":552116,"/size":172,"/vaddr":6443003060,"@id":"RtlpInitializeStaticCriticalSection"}
@@ -15,5 +15,5 @@
 {"/rva":891184,"/size":32,"/vaddr":6443342128,"@id":"WinSqmGetInstrumentationProperty"}
 {"/rva":682096,"/size":32,"/vaddr":6443133040,"@id":"ZwCancelTimer"}
 {"/rva":684080,"/size":32,"/vaddr":6443135024,"@id":"ZwCreateEnlistment"}
-{"/rva":1007192,"/size":820,"/vaddr":6443458136,"@id":"_RtlpMuiRegLoadInstalled"}
+{"/rva":1007320,"/size":820,"/vaddr":6443458264,"@id":"_RtlpMuiRegLoadInstalled"}
 {"/rva":662448,"/size":96,"/vaddr":6443113392,"@id":"vswprintf_s"}

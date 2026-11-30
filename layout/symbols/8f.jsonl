@@ -3,10 +3,10 @@
 {"/rva":343552,"/size":112,"/vaddr":6442794496,"@id":"EtwpCreateEtwThread"}
 {"/rva":855812,"/size":160,"/vaddr":6443306756,"@id":"LdrpGetDelayloadDescriptor"}
 {"/rva":1079312,"/size":0,"/vaddr":6443530256,"@id":"LongPathRegKeyValue"}
-{"/rva":988568,"/size":396,"/vaddr":6443439512,"@id":"Normalization__CanCombinableCharactersCombine"}
-{"/rva":952592,"/size":240,"/vaddr":6443403536,"@id":"RtlCmEncodeMemIoResource"}
+{"/rva":988696,"/size":396,"/vaddr":6443439640,"@id":"Normalization__CanCombinableCharactersCombine"}
+{"/rva":952720,"/size":240,"/vaddr":6443403664,"@id":"RtlCmEncodeMemIoResource"}
 {"/rva":872096,"/size":16,"/vaddr":6443323040,"@id":"RtlCommitDebugInfo"}
-{"/procedure_size":39,"/rva":1023808,"/size":39,"/vaddr":6443474752,"@id":"RtlDebugCompactHeap$fin$1"}
+{"/procedure_size":39,"/rva":1023952,"/size":39,"/vaddr":6443474896,"@id":"RtlDebugCompactHeap$fin$1"}
 {"/rva":546144,"/size":0,"/vaddr":6442997088,"@id":"RtlFinalReleaseOutOfProcessMemoryStream"}
 {"/rva":397008,"/size":1216,"/vaddr":6442847952,"@id":"RtlIsTextUnicode"}
 {"/rva":279232,"/size":228,"/vaddr":6442730176,"@id":"RtlLCIDToCultureName"}
@@ -15,7 +15,7 @@
 {"/rva":895240,"/size":108,"/vaddr":6443346184,"@id":"RtlpEnsureLiveDeadListsInitialized"}
 {"/rva":554768,"/size":480,"/vaddr":6443005712,"@id":"RtlpGetSetBootStatusData"}
 {"/rva":562296,"/size":212,"/vaddr":6443013240,"@id":"RtlpHpApplySegmentHeapConfigurations"}
-{"/rva":979348,"/size":224,"/vaddr":6443430292,"@id":"RtlpMatchUILanguage"}
+{"/rva":979476,"/size":224,"/vaddr":6443430420,"@id":"RtlpMatchUILanguage"}
 {"/rva":504540,"/size":240,"/vaddr":6442955484,"@id":"RtlpQueryRunLevel"}
 {"/rva":1370728,"/size":0,"/vaddr":6443821672,"@id":"RtlpStackTraceDatabase"}
 {"/rva":521600,"/size":328,"/vaddr":6442972544,"@id":"RtlpTpWaitCallback"}

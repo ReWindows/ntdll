@@ -1,5 +1,5 @@
-{"/rva":1036752,"/size":420,"/vaddr":6443487696,"@id":"EtwTraceEventInstance"}
-{"/rva":1369026,"/size":0,"/vaddr":6443819970,"@id":"EtwpReplySend"}
+{"/rva":1036880,"/size":420,"/vaddr":6443487824,"@id":"EtwTraceEventInstance"}
+{"/rva":1369022,"/size":0,"/vaddr":6443819966,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":717304,"/size":29,"/vaddr":6443168248,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1101712,"/size":0,"/vaddr":6443552656,"@id":"LdrpComPlusInstallRootName"}
 {"/rva":465656,"/size":204,"/vaddr":6442916600,"@id":"LdrpInitializeGraphRecurse"}
@@ -7,16 +7,16 @@
 {"/rva":688240,"/size":0,"/vaddr":6443139184,"@id":"NtOpenTransaction"}
 {"/rva":679680,"/size":0,"/vaddr":6443130624,"@id":"NtQueryDefaultLocale"}
 {"/rva":393168,"/size":96,"/vaddr":6442844112,"@id":"RtlCompressBufferXpressHuff"}
-{"/rva":966864,"/size":218,"/vaddr":6443417808,"@id":"RtlCreateUmsCompletionList"}
+{"/rva":966992,"/size":218,"/vaddr":6443417936,"@id":"RtlCreateUmsCompletionList"}
 {"/procedure_size":38,"/rva":717068,"/size":38,"/vaddr":6443168012,"@id":"RtlDispatchAPC$fin$0"}
 {"/rva":886368,"/size":112,"/vaddr":6443337312,"@id":"RtlEncodeRemotePointer"}
-{"/rva":937280,"/size":240,"/vaddr":6443388224,"@id":"RtlLargeIntegerToUnicode"}
+{"/rva":937408,"/size":240,"/vaddr":6443388352,"@id":"RtlLargeIntegerToUnicode"}
 {"/rva":103264,"/size":676,"/vaddr":6442554208,"@id":"RtlQueryEnvironmentVariable"}
 {"/rva":4920,"/size":0,"/vaddr":6442455864,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/rva":1380576,"/size":0,"/vaddr":6443831520,"@id":"RtlpTpIoRegistered"}
 {"/rva":555952,"/size":0,"/vaddr":6443006896,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1115424,"/size":0,"/vaddr":6443566368,"@id":"SHA256Magic"}
-{"/rva":1042824,"/size":104,"/vaddr":6443493768,"@id":"StringCchCopyNW"}
+{"/rva":1042952,"/size":104,"/vaddr":6443493896,"@id":"StringCchCopyNW"}
 {"/rva":684592,"/size":32,"/vaddr":6443135536,"@id":"ZwCreateProcess"}
 {"/rva":686480,"/size":32,"/vaddr":6443137424,"@id":"ZwGetMUIRegistryInfo"}
 {"/rva":679040,"/size":32,"/vaddr":6443129984,"@id":"ZwWorkerFactoryWorkerReady"}

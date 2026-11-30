@@ -7,7 +7,7 @@
 {"/rva":100616,"/size":144,"/vaddr":6442551560,"@id":"LdrpAppendUnicodeStringToFilenameBuffer"}
 {"/rva":474724,"/size":52,"/vaddr":6442925668,"@id":"LdrpCondenseGraph"}
 {"/procedure_size":29,"/rva":715894,"/size":29,"/vaddr":6443166838,"@id":"LdrpQuerySxSMUIFile$fin$0"}
-{"/rva":987032,"/size":168,"/vaddr":6443437976,"@id":"NormBuffer__IsBlocked"}
+{"/rva":987160,"/size":168,"/vaddr":6443438104,"@id":"NormBuffer__IsBlocked"}
 {"/rva":682704,"/size":0,"/vaddr":6443133648,"@id":"NtAlpcCancelMessage"}
 {"/rva":684400,"/size":0,"/vaddr":6443135344,"@id":"NtCreateMutant"}
 {"/rva":686480,"/size":0,"/vaddr":6443137424,"@id":"NtGetMUIRegistryInfo"}
@@ -16,14 +16,14 @@
 {"/rva":474244,"/size":88,"/vaddr":6442925188,"@id":"PromoteNode"}
 {"/rva":475984,"/size":16,"/vaddr":6442926928,"@id":"RtlAddVectoredExceptionHandler"}
 {"/rva":276864,"/size":480,"/vaddr":6442727808,"@id":"RtlCultureNameToLCID"}
-{"/procedure_size":39,"/rva":1028070,"/size":39,"/vaddr":6443479014,"@id":"RtlDebugSetUserValueHeap$fin$1"}
+{"/procedure_size":39,"/rva":1028214,"/size":39,"/vaddr":6443479158,"@id":"RtlDebugSetUserValueHeap$fin$1"}
 {"/rva":402688,"/size":356,"/vaddr":6442853632,"@id":"RtlSleepConditionVariableCS"}
 {"/rva":559236,"/size":164,"/vaddr":6443010180,"@id":"RtlpCompareConfigNodeWithSpec"}
 {"/rva":494760,"/size":468,"/vaddr":6442945704,"@id":"RtlpCreateNewDirectoryReference"}
 {"/rva":1385536,"/size":0,"/vaddr":6443836480,"@id":"RtlpHeapStackTraceLog"}
 {"/procedure_size":327,"/rva":585536,"/size":327,"/vaddr":6443036480,"@id":"RtlpHeapTrkAllocCacheAligned"}
-{"/rva":1015220,"/size":208,"/vaddr":6443466164,"@id":"RtlpHpStackTraceAddStack"}
-{"/rva":999720,"/size":368,"/vaddr":6443450664,"@id":"RtlpMuiRegGetFallbackInstalledLanguageInfoByLangId"}
+{"/rva":1015364,"/size":208,"/vaddr":6443466308,"@id":"RtlpHpStackTraceAddStack"}
+{"/rva":999848,"/size":368,"/vaddr":6443450792,"@id":"RtlpMuiRegGetFallbackInstalledLanguageInfoByLangId"}
 {"/rva":897268,"/size":188,"/vaddr":6443348212,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
 {"/rva":409104,"/size":48,"/vaddr":6442860048,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/rva":412576,"/size":336,"/vaddr":6442863520,"@id":"TpCallbackIndependent"}

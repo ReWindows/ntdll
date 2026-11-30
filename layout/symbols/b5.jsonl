@@ -10,10 +10,10 @@
 {"/rva":331724,"/size":220,"/vaddr":6442782668,"@id":"RtlSparseBitmapCtxAllocateArray"}
 {"/procedure_size":30,"/rva":710448,"/size":30,"/vaddr":6443161392,"@id":"RtlpHpAllocWithExceptionProtection$filt$0"}
 {"/rva":310704,"/size":116,"/vaddr":6442761648,"@id":"RtlpHpLfhSubsegmentDecBlockCounts"}
-{"/rva":1017784,"/size":432,"/vaddr":6443468728,"@id":"RtlpInitializeStackTraceLog"}
+{"/rva":1017928,"/size":432,"/vaddr":6443468872,"@id":"RtlpInitializeStackTraceLog"}
 {"/rva":693616,"/size":64,"/vaddr":6443144560,"@id":"RtlpInterlockedPopEntrySList"}
 {"/rva":278268,"/size":128,"/vaddr":6442729212,"@id":"RtlpLfhBucketUsageUpdate"}
-{"/rva":1019732,"/size":140,"/vaddr":6443470676,"@id":"RtlpLogHeapDecommit"}
+{"/rva":1019876,"/size":140,"/vaddr":6443470820,"@id":"RtlpLogHeapDecommit"}
 {"/rva":134752,"/size":4320,"/vaddr":6442585696,"@id":"RtlpReAllocateHeap"}
 {"/rva":524804,"/size":92,"/vaddr":6442975748,"@id":"RtlpSearchFunctionTable"}
 {"/rva":48104,"/size":120,"/vaddr":6442499048,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe"}
@@ -22,5 +22,5 @@
 {"/rva":686000,"/size":32,"/vaddr":6443136944,"@id":"ZwFlushInstallUILanguage"}
 {"/rva":687184,"/size":32,"/vaddr":6443138128,"@id":"ZwLockRegistryKey"}
 {"/rva":691184,"/size":32,"/vaddr":6443142128,"@id":"ZwSetDriverEntryOrder"}
-{"/rva":1062784,"/size":528,"/vaddr":6443513728,"@id":"_ResCreateFile"}
+{"/rva":1063072,"/size":528,"/vaddr":6443514016,"@id":"_ResCreateFile"}
 {"/rva":1104168,"/size":0,"/vaddr":6443555112,"@id":"__real@3ffd372a17cdf5a0"}
