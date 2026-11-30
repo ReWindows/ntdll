@@ -1,5 +1,5 @@
-{"/rva":1256816,"/size":0,"/vaddr":6443707760,"@id":"??_C@_0BN@JKLCHGJG@Stack?5trace?5available?5at?5?$CFp?6?$AA@"}
-{"/rva":1259336,"/size":0,"/vaddr":6443710280,"@id":"??_C@_0M@GFKDEDGG@SegmentList?$AA@"}
+{"/rva":1256800,"/size":0,"/vaddr":6443707744,"@id":"??_C@_0BN@JKLCHGJG@Stack?5trace?5available?5at?5?$CFp?6?$AA@"}
+{"/rva":1259320,"/size":0,"/vaddr":6443710264,"@id":"??_C@_0M@GFKDEDGG@SegmentList?$AA@"}
 {"/rva":396128,"/size":16,"/vaddr":6442847072,"@id":"EtwEventUnregister"}
 {"/rva":500624,"/size":172,"/vaddr":6442951568,"@id":"LdrGetDllHandleByMapping"}
 {"/rva":666704,"/size":0,"/vaddr":6443117648,"@id":"NtRaiseHardError"}
@@ -8,12 +8,12 @@
 {"/rva":381320,"/size":92,"/vaddr":6442832264,"@id":"PsspCaptureIptTrace"}
 {"/rva":433356,"/size":180,"/vaddr":6442884300,"@id":"RebalanceNode"}
 {"/rva":580976,"/size":600,"/vaddr":6443031920,"@id":"ResCRuntimeGetResourceDataEx"}
-{"/rva":945792,"/size":368,"/vaddr":6443396736,"@id":"RtlAddCompoundAce"}
-{"/rva":960608,"/size":352,"/vaddr":6443411552,"@id":"RtlCreateBootStatusDataFile"}
+{"/rva":945696,"/size":368,"/vaddr":6443396640,"@id":"RtlAddCompoundAce"}
+{"/rva":960512,"/size":352,"/vaddr":6443411456,"@id":"RtlCreateBootStatusDataFile"}
 {"/rva":118176,"/size":480,"/vaddr":6442569120,"@id":"RtlFlsAlloc"}
-{"/rva":879488,"/size":0,"/vaddr":6443330432,"@id":"RtlReadOutOfProcessMemoryStream"}
+{"/rva":879392,"/size":0,"/vaddr":6443330336,"@id":"RtlReadOutOfProcessMemoryStream"}
 {"/rva":294048,"/size":480,"/vaddr":6442744992,"@id":"RtlpEnterCriticalSectionContended"}
-{"/rva":1047304,"/size":160,"/vaddr":6443498248,"@id":"RtlpHeapLogRangeRelease"}
+{"/rva":1047208,"/size":160,"/vaddr":6443498152,"@id":"RtlpHeapLogRangeRelease"}
 {"/rva":1127664,"/size":0,"/vaddr":6443578608,"@id":"RtlpLegacyApplicationCapabilityNames"}
 {"/procedure_size":27,"/rva":692497,"/size":27,"/vaddr":6443143441,"@id":"RtlpTpIoDllUnloaded$fin$0"}
 {"/procedure_size":28,"/rva":684354,"/size":28,"/vaddr":6443135298,"@id":"TppPoolAddWorker$fin$0"}

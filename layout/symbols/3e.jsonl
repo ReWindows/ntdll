@@ -1,10 +1,10 @@
 {"/rva":1160304,"/size":0,"/vaddr":6443611248,"@id":"??_C@_04ODHECPBC@fabs?$AA@"}
 {"/rva":1156472,"/size":0,"/vaddr":6443607416,"@id":"??_C@_05KNGEOGJB@atan2?$AA@"}
-{"/rva":1254672,"/size":0,"/vaddr":6443705616,"@id":"??_C@_0FC@EAFCLJDE@If?5this?5bug?5ends?5up?5in?5the?5shipp@"}
-{"/rva":1192336,"/size":0,"/vaddr":6443643280,"@id":"??_C@_1BA@NGJEKKJM@?$AAM?$AAe?$AAd?$AAi?$AAc?$AAa?$AAl?$AA?$AA@"}
-{"/rva":1257008,"/size":0,"/vaddr":6443707952,"@id":"??_C@_1BA@NPJPKIM@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd?$AA?$AA@"}
-{"/rva":1206528,"/size":0,"/vaddr":6443657472,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":1171016,"/size":0,"/vaddr":6443621960,"@id":"??_C@_1CA@DAHKLIGG@?$AAP?$AAI?$AAC?$AAT?$AAU?$AAR?$AAE?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
+{"/rva":1254656,"/size":0,"/vaddr":6443705600,"@id":"??_C@_0FC@EAFCLJDE@If?5this?5bug?5ends?5up?5in?5the?5shipp@"}
+{"/rva":1194640,"/size":0,"/vaddr":6443645584,"@id":"??_C@_1BA@NGJEKKJM@?$AAM?$AAe?$AAd?$AAi?$AAc?$AAa?$AAl?$AA?$AA@"}
+{"/rva":1256992,"/size":0,"/vaddr":6443707936,"@id":"??_C@_1BA@NPJPKIM@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd?$AA?$AA@"}
+{"/rva":1193280,"/size":0,"/vaddr":6443644224,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":1173192,"/size":0,"/vaddr":6443624136,"@id":"??_C@_1CA@DAHKLIGG@?$AAP?$AAI?$AAC?$AAT?$AAU?$AAR?$AAE?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
 {"/rva":413712,"/size":116,"/vaddr":6442864656,"@id":"EtwpAddProviderTrackingInfo"}
 {"/rva":396892,"/size":80,"/vaddr":6442847836,"@id":"EtwpSynchronizeWithLogger"}
 {"/rva":190176,"/size":140,"/vaddr":6442641120,"@id":"LdrpBuildForwarderLink"}
@@ -21,7 +21,7 @@
 {"/rva":72896,"/size":608,"/vaddr":6442523840,"@id":"RtlRegisterWait"}
 {"/rva":91424,"/size":288,"/vaddr":6442542368,"@id":"RtlWow64GetProcessMachines"}
 {"/rva":39900,"/size":188,"/vaddr":6442490844,"@id":"RtlpAddDebugInfoToCriticalSection"}
-{"/rva":1441844,"/size":0,"/vaddr":6443892788,"@id":"RtlpDisableBreakOnFailureCookie"}
+{"/rva":1441876,"/size":0,"/vaddr":6443892820,"@id":"RtlpDisableBreakOnFailureCookie"}
 {"/rva":29104,"/size":168,"/vaddr":6442480048,"@id":"RtlpInitializeLowFragHeap"}
 {"/rva":536416,"/size":256,"/vaddr":6442987360,"@id":"RtlpNtEnumerateSubKey"}
 {"/rva":100348,"/size":712,"/vaddr":6442551292,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}

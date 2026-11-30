@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":927440,"/size":48,"@id":"LdrProcessRelocationBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927344,"/size":48,"@id":"LdrProcessRelocationBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852940,"/size":196,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40744,"/size":76,"@id":"LdrpCreateLoaderEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662608,"/size":32,"@id":"NtFilterTokenEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663344,"/size":32,"@id":"NtImpersonateAnonymousToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508112,"/size":532,"@id":"RtlAcquirePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357152,"/size":144,"@id":"RtlSidDominatesForTrust"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1102332,"/size":1508,"@id":"RtlStackDbStackAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102236,"/size":1508,"@id":"RtlStackDbStackAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580540,"/size":436,"@id":"RtlpGetNtProductTypeFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1012424,"/size":331,"@id":"RtlpHeapTrkDumpStacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1012328,"/size":331,"@id":"RtlpHeapTrkDumpStacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494224,"/size":80,"@id":"RtlpHpSegVsAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550728,"/size":452,"@id":"RtlpRemoveVectoredHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45760,"/size":72,"@id":"TppFreeWait"}

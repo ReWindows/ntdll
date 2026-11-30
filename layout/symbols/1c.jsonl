@@ -1,10 +1,10 @@
-{"/rva":1259248,"/size":0,"/vaddr":6443710192,"@id":"??_C@_0BA@OMHBDFIN@MaximumTagIndex?$AA@"}
-{"/rva":1256200,"/size":0,"/vaddr":6443707144,"@id":"??_C@_0BF@BAOFEOOI@heap_failure_unknown?$AA@"}
-{"/rva":1213688,"/size":0,"/vaddr":6443664632,"@id":"??_C@_0BF@GGGOKJKP@LdrpMinimalMapModule?$AA@"}
-{"/rva":1208328,"/size":0,"/vaddr":6443659272,"@id":"??_C@_0BK@IODOFKLI@minkernel?2ntdll?2ldrfind?4c?$AA@"}
-{"/rva":1220224,"/size":0,"/vaddr":6443671168,"@id":"??_C@_0FF@CJICNIOA@SXS?1RTL?3?5Activation?5context?5data@"}
-{"/rva":1191704,"/size":0,"/vaddr":6443642648,"@id":"??_C@_1CG@NLECOABM@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr?$AAN?$AAa?$AAn?$AAo?$AA?$AA@"}
-{"/rva":1205808,"/size":0,"/vaddr":6443656752,"@id":"AppModelRuntimeProviderId"}
+{"/rva":1259232,"/size":0,"/vaddr":6443710176,"@id":"??_C@_0BA@OMHBDFIN@MaximumTagIndex?$AA@"}
+{"/rva":1256184,"/size":0,"/vaddr":6443707128,"@id":"??_C@_0BF@BAOFEOOI@heap_failure_unknown?$AA@"}
+{"/rva":1213672,"/size":0,"/vaddr":6443664616,"@id":"??_C@_0BF@GGGOKJKP@LdrpMinimalMapModule?$AA@"}
+{"/rva":1210584,"/size":0,"/vaddr":6443661528,"@id":"??_C@_0BK@IODOFKLI@minkernel?2ntdll?2ldrfind?4c?$AA@"}
+{"/rva":1220208,"/size":0,"/vaddr":6443671152,"@id":"??_C@_0FF@CJICNIOA@SXS?1RTL?3?5Activation?5context?5data@"}
+{"/rva":1194008,"/size":0,"/vaddr":6443644952,"@id":"??_C@_1CG@NLECOABM@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr?$AAN?$AAa?$AAn?$AAo?$AA?$AA@"}
+{"/rva":1208112,"/size":0,"/vaddr":6443659056,"@id":"AppModelRuntimeProviderId"}
 {"/rva":846224,"/size":32,"/vaddr":6443297168,"@id":"CsrGetProcessId"}
 {"/rva":404984,"/size":448,"/vaddr":6442855928,"@id":"EtwpFlushBuffer"}
 {"/rva":40820,"/size":252,"/vaddr":6442491764,"@id":"LdrpEnableParallelLoading"}
@@ -13,10 +13,10 @@
 {"/rva":654640,"/size":16,"/vaddr":6443105584,"@id":"NtdllScrollBarWndProc_A"}
 {"/rva":848400,"/size":112,"/vaddr":6443299344,"@id":"RtlDisableThreadProfiling"}
 {"/rva":494592,"/size":224,"/vaddr":6442945536,"@id":"RtlRunOnceComplete"}
-{"/rva":1024992,"/size":80,"/vaddr":6443475936,"@id":"RtlStdLogStackTrace"}
+{"/rva":1024896,"/size":80,"/vaddr":6443475840,"@id":"RtlStdLogStackTrace"}
 {"/rva":517584,"/size":64,"/vaddr":6442968528,"@id":"RtlTimeToSecondsSince1980"}
 {"/rva":522144,"/size":316,"/vaddr":6442973088,"@id":"RtlpComputeDllPathWithOptions"}
-{"/rva":1038284,"/size":260,"/vaddr":6443489228,"@id":"RtlpMuiRegResizeStringPool"}
+{"/rva":1038188,"/size":260,"/vaddr":6443489132,"@id":"RtlpMuiRegResizeStringPool"}
 {"/rva":511680,"/size":192,"/vaddr":6442962624,"@id":"RtlpQueryInformationActivationContextCompatibilityInformation"}
 {"/rva":1148488,"/size":0,"/vaddr":6443599432,"@id":"SystemTraceControlGuid"}
 {"/rva":587312,"/size":168,"/vaddr":6443038256,"@id":"WerReportSQMEvent"}
@@ -24,5 +24,5 @@
 {"/rva":661712,"/size":32,"/vaddr":6443112656,"@id":"ZwCreateUserProcess"}
 {"/rva":666736,"/size":32,"/vaddr":6443117680,"@id":"ZwReadOnlyEnlistment"}
 {"/rva":675248,"/size":96,"/vaddr":6443126192,"@id":"_alloca_probe"}
-{"/rva":1232832,"/size":0,"/vaddr":6443683776,"@id":"crc64Map32_"}
+{"/rva":1232816,"/size":0,"/vaddr":6443683760,"@id":"crc64Map32_"}
 {"/rva":610928,"/size":160,"/vaddr":6443061872,"@id":"sprintf"}

@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":660848,"/size":32,"@id":"NtCreateIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658368,"/size":32,"@id":"NtOpenDirectoryObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655264,"/size":16,"@id":"NtdllDispatchHook_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1016816,"/size":20,"@id":"RtlIsNonEmptyDirectoryReparsePointAllowed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1016720,"/size":20,"@id":"RtlIsNonEmptyDirectoryReparsePointAllowed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94148,"/size":244,"@id":"RtlQueryProcessModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313444,"/size":264,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231396,"/size":20,"@id":"RtlpHpSegFreeRangeCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330196,"/size":108,"@id":"RtlpIsALicensedLIPLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1054984,"/size":156,"@id":"RtlpLogHeapReuseThresholdActivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054888,"/size":156,"@id":"RtlpLogHeapReuseThresholdActivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675552,"/size":96,"@id":"RtlpUnwindHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483096,"/size":232,"@id":"RtlpWakeSRWLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485272,"/size":104,"@id":"SbCleanupTrace"}

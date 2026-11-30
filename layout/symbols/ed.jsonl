@@ -1,7 +1,7 @@
-{"/rva":1256432,"/size":0,"/vaddr":6443707376,"@id":"??_C@_0BM@MCBFAPEC@heap_failure_block_not_busy?$AA@"}
-{"/rva":1211952,"/size":0,"/vaddr":6443662896,"@id":"??_C@_0DH@IDGIBBJA@Calling?5KernelbasePostInit?5faile@"}
-{"/rva":1207080,"/size":0,"/vaddr":6443658024,"@id":"??_C@_0DM@OGNHJPFC@Failed?5to?5find?5export?5?$CFs?$CB?$CFs?5?$CIOrd@"}
-{"/rva":1221008,"/size":0,"/vaddr":6443671952,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return_@"}
+{"/rva":1256416,"/size":0,"/vaddr":6443707360,"@id":"??_C@_0BM@MCBFAPEC@heap_failure_block_not_busy?$AA@"}
+{"/rva":1162848,"/size":0,"/vaddr":6443613792,"@id":"??_C@_0DH@IDGIBBJA@Calling?5KernelbasePostInit?5faile@"}
+{"/rva":1209344,"/size":0,"/vaddr":6443660288,"@id":"??_C@_0DM@OGNHJPFC@Failed?5to?5find?5export?5?$CFs?$CB?$CFs?5?$CIOrd@"}
+{"/rva":1220992,"/size":0,"/vaddr":6443671936,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return_@"}
 {"/rva":1437664,"/size":0,"/vaddr":6443888608,"@id":"LdrpPageSize"}
 {"/rva":659920,"/size":0,"/vaddr":6443110864,"@id":"NtAlpcSendWaitReceivePort"}
 {"/rva":657472,"/size":0,"/vaddr":6443108416,"@id":"NtDuplicateObject"}
@@ -9,11 +9,11 @@
 {"/rva":559824,"/size":48,"/vaddr":6443010768,"@id":"PssNtFreeWalkMarker"}
 {"/procedure_size":410,"/rva":650372,"/size":410,"/vaddr":6443101316,"@id":"ReadStringDelimited#1"}
 {"/rva":555808,"/size":320,"/vaddr":6443006752,"@id":"RtlAddProcessTrustLabelAce"}
-{"/rva":995632,"/size":202,"/vaddr":6443446576,"@id":"RtlCreateUmsThreadContext"}
-{"/rva":1094416,"/size":16,"/vaddr":6443545360,"@id":"RtlDeleteTimerQueue"}
+{"/rva":995536,"/size":202,"/vaddr":6443446480,"@id":"RtlCreateUmsThreadContext"}
+{"/rva":1094320,"/size":16,"/vaddr":6443545264,"@id":"RtlDeleteTimerQueue"}
 {"/rva":429488,"/size":128,"/vaddr":6442880432,"@id":"RtlGetCurrentUmsThread"}
 {"/rva":573792,"/size":96,"/vaddr":6443024736,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
-{"/rva":883440,"/size":304,"/vaddr":6443334384,"@id":"RtlPrepareForProcessCloning"}
+{"/rva":883344,"/size":304,"/vaddr":6443334288,"@id":"RtlPrepareForProcessCloning"}
 {"/procedure_size":113,"/rva":861860,"/size":113,"/vaddr":6443312804,"@id":"RtlStringCopyWorkerW#1"}
 {"/rva":513684,"/size":156,"/vaddr":6442964628,"@id":"RtlpGetDirPath"}
 {"/rva":296560,"/size":212,"/vaddr":6442747504,"@id":"RtlpHpSegDescriptorValidate"}

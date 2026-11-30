@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":564312,"/size":156,"@id":"LdrpSetModuleSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661296,"/size":32,"@id":"NtCreateProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667376,"/size":32,"@id":"NtRevertContainerImpersonation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884304,"/size":16,"@id":"RtlConvertToAutoInheritSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884208,"/size":16,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492464,"/size":48,"@id":"RtlFreeThreadActivationContextStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448912,"/size":112,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456088,"/size":72,"@id":"RtlpHpLargeAllocGetMetadata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060980,"/size":140,"@id":"RtlpHpSizeHeapInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048096,"/size":16,"@id":"RtlpHpStackDbAllocRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060884,"/size":140,"@id":"RtlpHpSizeHeapInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048000,"/size":16,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526056,"/size":128,"@id":"RtlpNormalizeStringWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":907472,"/size":48,"@id":"ShipAssertGetBufferInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907376,"/size":48,"@id":"ShipAssertGetBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635152,"/size":320,"@id":"_makepath_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599728,"/size":80,"@id":"_wcslwr"}

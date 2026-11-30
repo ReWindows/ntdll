@@ -1,5 +1,5 @@
-{"/rva":1219232,"/size":0,"/vaddr":6443670176,"@id":"??_C@_0EB@KBDMMBIN@SXS?3?5Warning?3?5Activation?5context@"}
-{"/rva":1254768,"/size":0,"/vaddr":6443705712,"@id":"??_C@_0GD@NFJCCKFC@The?5stack?5trace?5should?5show?5the?5@"}
+{"/rva":1219216,"/size":0,"/vaddr":6443670160,"@id":"??_C@_0EB@KBDMMBIN@SXS?3?5Warning?3?5Activation?5context@"}
+{"/rva":1254752,"/size":0,"/vaddr":6443705696,"@id":"??_C@_0GD@NFJCCKFC@The?5stack?5trace?5should?5show?5the?5@"}
 {"/rva":299400,"/size":136,"/vaddr":6442750344,"@id":"LdrpGetFileSizeFromLoadAsDataTable"}
 {"/rva":593648,"/size":160,"/vaddr":6443044592,"@id":"LdrpHandleInvalidUserCallTarget"}
 {"/rva":661680,"/size":0,"/vaddr":6443112624,"@id":"NtCreateTransactionManager"}
@@ -8,10 +8,10 @@
 {"/rva":665040,"/size":0,"/vaddr":6443115984,"@id":"NtPlugPlayControl"}
 {"/rva":656064,"/size":0,"/vaddr":6443107008,"@id":"NtQueryObject"}
 {"/rva":666192,"/size":0,"/vaddr":6443117136,"@id":"NtQueryOpenSubKeysEx"}
-{"/rva":1024336,"/size":32,"/vaddr":6443475280,"@id":"RtlReleaseStackTrace"}
+{"/rva":1024240,"/size":32,"/vaddr":6443475184,"@id":"RtlReleaseStackTrace"}
 {"/rva":399232,"/size":152,"/vaddr":6442850176,"@id":"RtlpHpLfhContextCleanup"}
 {"/rva":419280,"/size":176,"/vaddr":6442870224,"@id":"RtlpRegTziFormatToTzi"}
-{"/rva":1029248,"/size":176,"/vaddr":6443480192,"@id":"RtlpTraceDatabaseInternalFind"}
+{"/rva":1029152,"/size":176,"/vaddr":6443480096,"@id":"RtlpTraceDatabaseInternalFind"}
 {"/rva":656192,"/size":32,"/vaddr":6443107136,"@id":"ZwFindAtom"}
 {"/rva":663024,"/size":32,"/vaddr":6443113968,"@id":"ZwGetContextThread"}
 {"/rva":664944,"/size":32,"/vaddr":6443115888,"@id":"ZwOpenTimer"}

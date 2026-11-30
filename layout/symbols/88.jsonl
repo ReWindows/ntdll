@@ -1,6 +1,6 @@
-{"/rva":1258964,"/size":0,"/vaddr":6443709908,"@id":"??_C@_05BOOEKJH@Flags?$AA@"}
-{"/rva":1228768,"/size":0,"/vaddr":6443679712,"@id":"??_C@_0EO@HEAMCGFP@RTL?3?5Pid?4Tid?5?$CFp?4?$CFp?0?5owner?5tid?5?$CFp@"}
-{"/rva":1168624,"/size":0,"/vaddr":6443619568,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAD?$AAo?$AAn?$AAt?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?$AA@"}
+{"/rva":1258948,"/size":0,"/vaddr":6443709892,"@id":"??_C@_05BOOEKJH@Flags?$AA@"}
+{"/rva":1228752,"/size":0,"/vaddr":6443679696,"@id":"??_C@_0EO@HEAMCGFP@RTL?3?5Pid?4Tid?5?$CFp?4?$CFp?0?5owner?5tid?5?$CFp@"}
+{"/rva":1170864,"/size":0,"/vaddr":6443621808,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAD?$AAo?$AAn?$AAt?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?$AA@"}
 {"/rva":424200,"/size":108,"/vaddr":6442875144,"@id":"EtwpAddEventToBuffer"}
 {"/procedure_size":119,"/rva":580112,"/size":119,"/vaddr":6443031056,"@id":"GetEntryIndex<_RESCDIRECTORY * __ptr64,_RESCDENTRY * __ptr64,0>"}
 {"/rva":1438552,"/size":0,"/vaddr":6443889496,"@id":"LdrpUseImpersonatedDeviceMap"}
@@ -12,13 +12,13 @@
 {"/rva":580448,"/size":80,"/vaddr":6443031392,"@id":"ResCCompareCacheIDs"}
 {"/rva":449024,"/size":12,"/vaddr":6442899968,"@id":"RtlDllShutdownInProgress"}
 {"/rva":486816,"/size":48,"/vaddr":6442937760,"@id":"RtlInitializeSListHead"}
-{"/rva":1130736,"/size":0,"/vaddr":6443581680,"@id":"RtlpEmptyString"}
+{"/rva":1130816,"/size":0,"/vaddr":6443581760,"@id":"RtlpEmptyString"}
 {"/rva":327856,"/size":560,"/vaddr":6442778800,"@id":"RtlpGetDeviceFamilyInfoEnum"}
-{"/rva":1010152,"/size":40,"/vaddr":6443461096,"@id":"RtlpGuardIsSuppressedAddress"}
+{"/rva":1010056,"/size":40,"/vaddr":6443461000,"@id":"RtlpGuardIsSuppressedAddress"}
 {"/rva":449460,"/size":328,"/vaddr":6442900404,"@id":"RtlpSubscribeWnfStateChangeNotificationInternal"}
 {"/rva":135412,"/size":576,"/vaddr":6442586356,"@id":"SbUpdateSwitchContextBasedOnDll"}
 {"/rva":1126840,"/size":0,"/vaddr":6443577784,"@id":"TppAlpcpCleanupGroupMemberVFuncs"}
 {"/rva":665616,"/size":32,"/vaddr":6443116560,"@id":"ZwQueryEaFile"}
 {"/rva":665840,"/size":32,"/vaddr":6443116784,"@id":"ZwQueryInformationResourceManager"}
-{"/rva":1042300,"/size":1120,"/vaddr":6443493244,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
+{"/rva":1042204,"/size":1120,"/vaddr":6443493148,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
 {"/procedure_size":89,"/rva":649716,"/size":89,"/vaddr":6443100660,"@id":"write_string#3"}
