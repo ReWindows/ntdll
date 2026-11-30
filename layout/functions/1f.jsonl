@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":549876,"/size":244,"@id":"EtwpProviderArrivalCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540392,"/size":332,"@id":"LdrpLogCFGModuleInfoTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639904,"/size":32,"@id":"NtQueryPerformanceCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549892,"/size":244,"@id":"EtwpProviderArrivalCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540408,"/size":332,"@id":"LdrpLogCFGModuleInfoTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639920,"/size":32,"@id":"NtQueryPerformanceCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":880928,"/size":672,"@id":"RtlCreateQueryDebugBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636176,"/size":16,"@id":"RtlSetBitEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636192,"/size":16,"@id":"RtlSetBitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1148816,"/size":372,"@id":"RtlStackDbStackRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":540160,"/size":144,"@id":"RtlTestAndPublishWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":540176,"/size":144,"@id":"RtlTestAndPublishWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674562,"/size":58,"@id":"RtlUnicodeStringToAnsiString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297880,"/size":104,"@id":"RtlpGetBlockSizeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10388,"/size":204,"@id":"RtlpHpLfhSubsegmentFree"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1060760,"/size":472,"@id":"RtlpWow64CtxToAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288828,"/size":84,"@id":"TpPoolReferenceExistingGlobalPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1122364,"/size":124,"@id":"TppETWPoolClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519312,"/size":320,"@id":"TppJobpExecuteCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519328,"/size":320,"@id":"TppJobpExecuteCallback"}

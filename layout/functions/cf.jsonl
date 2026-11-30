@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":325916,"/size":232,"@id":"EtwpGetCpuSpeedFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":527096,"/size":196,"@id":"EtwpTrackProviderBinary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":527112,"/size":196,"@id":"EtwpTrackProviderBinary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6508,"/size":52,"@id":"InsertChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842944,"/size":176,"@id":"LdrQueryInLoadOrderModuleList32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":832968,"/size":248,"@id":"LdrpAppxEtwIntegrityFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341908,"/size":1340,"@id":"LdrpHandleTlsData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376016,"/size":288,"@id":"RtlCreateVirtualAccountSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504592,"/size":656,"@id":"RtlGetUserPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504608,"/size":656,"@id":"RtlGetUserPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":882035,"/size":27,"@id":"RtlQueryProcessBackTraceInformation$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1093704,"/size":88,"@id":"RtlSetLFHDebuggingInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87760,"/size":640,"@id":"RtlSizeHeap"}
@@ -14,9 +14,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30612,"/size":44,"@id":"RtlpHpMetadataHeapCtxGet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1108468,"/size":292,"@id":"RtlpHpSegMgrVaCtxFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930648,"/size":392,"@id":"RtlpQueryEafPlusModuleList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506832,"/size":208,"@id":"RtlpTestHookInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506848,"/size":208,"@id":"RtlpTestHookInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287372,"/size":420,"@id":"RtlpWaitOnAddressRemoveWaitBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260160,"/size":284,"@id":"TpSetWaitEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275600,"/size":80,"@id":"TpWaitOutstandingCallbackCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676133,"/size":32,"@id":"TppPoolRemoveWorker$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606964,"/size":132,"@id":"_ctrlfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606980,"/size":132,"@id":"_ctrlfp"}

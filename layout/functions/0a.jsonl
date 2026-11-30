@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":396500,"/size":108,"@id":"LdrpChangeMrdataProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839348,"/size":232,"@id":"LdrpCreatePendingEnclaveModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650640,"/size":32,"@id":"NtRollforwardTransactionManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650656,"/size":32,"@id":"NtRollforwardTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331520,"/size":1636,"@id":"RtlGetFileMUIPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244144,"/size":656,"@id":"RtlGetFullPathName_UstrEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294640,"/size":112,"@id":"RtlQueryEnvironmentVariable_U"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1105664,"/size":160,"@id":"RtlpHpLargeAllocReport"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197280,"/size":376,"@id":"RtlpIdnToUnicodeWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1000160,"/size":212,"@id":"RtlpSetHeapDebuggingInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612128,"/size":48,"@id":"_itow_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616160,"/size":96,"@id":"sscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612144,"/size":48,"@id":"_itow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616176,"/size":96,"@id":"sscanf_s"}

@@ -1,12 +1,12 @@
-{"/rva":1257744,"/size":0,"/vaddr":6443708688,"@id":"??_C@_0BL@IACDIBFN@LdrpGenericExceptionFilter@"}
-{"/rva":1260656,"/size":0,"/vaddr":6443711600,"@id":"??_C@_0EH@KHJLEPEI@AVRF?3?5Failed?5to?5find?5?$GAVerifierS@"}
-{"/rva":1262128,"/size":0,"/vaddr":6443713072,"@id":"??_C@_0GP@CKEDAPEP@?$CIThis?9?$DOPrivateDynamicallyAlloca@"}
-{"/rva":1210560,"/size":0,"/vaddr":6443661504,"@id":"??_C@_17CNBAFMOM@?$AAA?$AAU?$AAX@"}
-{"/rva":1229896,"/size":0,"/vaddr":6443680840,"@id":"??_C@_1BG@OLJFPOOD@?$AAW?$AAP?$AA?3?$AA?1?$AA?1?$AAS?$AAK?$AAU?$AAI?$AAD@"}
-{"/rva":1247640,"/size":0,"/vaddr":6443698584,"@id":"??_C@_1BM@LMNMHOPK@?$AA?2?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?2@"}
+{"/rva":1257728,"/size":0,"/vaddr":6443708672,"@id":"??_C@_0BL@IACDIBFN@LdrpGenericExceptionFilter@"}
+{"/rva":1260640,"/size":0,"/vaddr":6443711584,"@id":"??_C@_0EH@KHJLEPEI@AVRF?3?5Failed?5to?5find?5?$GAVerifierS@"}
+{"/rva":1262112,"/size":0,"/vaddr":6443713056,"@id":"??_C@_0GP@CKEDAPEP@?$CIThis?9?$DOPrivateDynamicallyAlloca@"}
+{"/rva":1210544,"/size":0,"/vaddr":6443661488,"@id":"??_C@_17CNBAFMOM@?$AAA?$AAU?$AAX@"}
+{"/rva":1229880,"/size":0,"/vaddr":6443680824,"@id":"??_C@_1BG@OLJFPOOD@?$AAW?$AAP?$AA?3?$AA?1?$AA?1?$AAS?$AAK?$AAU?$AAI?$AAD@"}
+{"/rva":1247624,"/size":0,"/vaddr":6443698568,"@id":"??_C@_1BM@LMNMHOPK@?$AA?2?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?2@"}
 {"/rva":386172,"/size":156,"/vaddr":6442837116,"@id":"FindNodeOrParent"}
 {"/procedure_size":145,"/rva":417832,"/size":145,"/vaddr":6442868776,"@id":"FindNodeOrParent#1"}
-{"/rva":648208,"/size":0,"/vaddr":6443099152,"@id":"NtPrepareComplete"}
+{"/rva":648224,"/size":0,"/vaddr":6443099168,"@id":"NtPrepareComplete"}
 {"/procedure_size":30,"/rva":667990,"/size":30,"/vaddr":6443118934,"@id":"RtlCreateHeap$filt$0"}
 {"/procedure_size":52,"/rva":1010443,"/size":52,"/vaddr":6443461387,"@id":"RtlEnterUmsSchedulingMode$filt$0"}
 {"/rva":1012048,"/size":304,"/vaddr":6443462992,"@id":"RtlEnumerateGenericTableLikeADirectory"}
@@ -16,5 +16,5 @@
 {"/rva":978948,"/size":760,"/vaddr":6443429892,"@id":"RtlpAddLanguagesToMultiSZ"}
 {"/rva":1082056,"/size":736,"/vaddr":6443533000,"@id":"RtlpHpStackTraceAllocAdd"}
 {"/rva":259296,"/size":224,"/vaddr":6442710240,"@id":"TpWaitForTimer"}
-{"/rva":643760,"/size":32,"/vaddr":6443094704,"@id":"ZwCreateEventPair"}
-{"/rva":644624,"/size":32,"/vaddr":6443095568,"@id":"ZwCreateTokenEx"}
+{"/rva":643776,"/size":32,"/vaddr":6443094720,"@id":"ZwCreateEventPair"}
+{"/rva":644640,"/size":32,"/vaddr":6443095584,"@id":"ZwCreateTokenEx"}

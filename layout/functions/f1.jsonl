@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":213584,"/size":304,"@id":"LdrpFindLoadedDllByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248444,"/size":260,"@id":"LdrpGetFullPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404732,"/size":144,"@id":"LdrpLogDeprecatedDllEtwEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642096,"/size":32,"@id":"NtAllocateVirtualMemoryEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649488,"/size":32,"@id":"NtQuerySemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642112,"/size":32,"@id":"NtAllocateVirtualMemoryEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649504,"/size":32,"@id":"NtQuerySemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1023405,"/size":39,"@id":"RtlDebugZeroHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951952,"/size":48,"@id":"RtlGetCriticalSectionRecursionCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185408,"/size":360,"@id":"RtlLcidToLocaleName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506688,"/size":144,"@id":"RtlPublishWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506704,"/size":144,"@id":"RtlPublishWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427680,"/size":112,"@id":"RtlSetSaclSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1051712,"/size":288,"@id":"RtlStdReleaseStackTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139440,"/size":112,"@id":"RtlVirtualUnwind"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1083936,"/size":240,"@id":"RtlpHpStackTraceEventWriter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199652,"/size":264,"@id":"RtlpNameprepAsciiWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257368,"/size":144,"@id":"TppStartThreadData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606496,"/size":308,"@id":"_decomp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573664,"/size":176,"@id":"_lfind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606512,"/size":308,"@id":"_decomp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573680,"/size":176,"@id":"_lfind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6408,"/size":100,"@id":"adapt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621532,"/size":82,"@id":"write_multi_char#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621548,"/size":82,"@id":"write_multi_char#2"}

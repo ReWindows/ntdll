@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208032,"/size":348,"@id":"LdrpPrepareImportAddressTableForSnap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932836,"/size":884,"@id":"LdrpResMapFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":933900,"/size":1772,"@id":"LdrpResSearchResourceHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645488,"/size":32,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645504,"/size":32,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170672,"/size":172,"@id":"RtlAppendUnicodeToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386128,"/size":44,"@id":"RtlLookupElementGenericTableAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38816,"/size":76,"@id":"RtlSubscribeWnfStateChangeNotification"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1054288,"/size":168,"@id":"RtlpFcQueryFeatureConfigurationFromKernel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1107361,"/size":30,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95824,"/size":3104,"@id":"RtlpLowFragHeapAllocFromContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572944,"/size":118,"@id":"x64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572960,"/size":118,"@id":"x64toa"}
