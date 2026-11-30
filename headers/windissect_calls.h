@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1729457875U || rva >= image_size) return nullptr;
+if (live_timestamp != 2729984534U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "b072efaeac06c558b1ab71d7e91f2d7c14903262af53e33bd277edc4ce5aed21"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "a0f81bf5c610c0ff0a550adc020a58446f214790c748057bb575042e972e6a34"; }
 
 // RVA 0x6FA2C; ?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z; PDB internal.
 [[nodiscard]] inline void* RTL_BINARY_ARRAY_struct_RTLP_FLS_CALLBACK_ENTRY__8__4__ChunkAllocate(void* p0, std::uint32_t p1) {
