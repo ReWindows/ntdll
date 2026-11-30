@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":16,"@id":"EtwEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482336,"/size":176,"@id":"LdrGetDllHandleByMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482320,"/size":176,"@id":"LdrGetDllHandleByMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851060,"/size":60,"@id":"LdrpInitializeEnclaves"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664384,"/size":32,"@id":"NtRaiseHardError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665920,"/size":32,"@id":"NtSetInformationJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667680,"/size":32,"@id":"NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664368,"/size":32,"@id":"NtRaiseHardError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665904,"/size":32,"@id":"NtSetInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667664,"/size":32,"@id":"NtUpdateWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1122156,"/size":348,"@id":"PsspCaptureIptTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412264,"/size":188,"@id":"RebalanceNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412248,"/size":188,"@id":"RebalanceNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":956816,"/size":368,"@id":"RtlAddCompoundAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136736,"/size":576,"@id":"RtlCSparseBitmapFindBitSetCapped"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972128,"/size":352,"@id":"RtlCreateBootStatusDataFile"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":691139,"/size":27,"@id":"RtlpTpIoDllUnloaded$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689538,"/size":28,"@id":"TppPoolAddWorker$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686615,"/size":33,"@id":"TppWorkerThread$fin$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589824,"/size":48,"@id":"isgraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608048,"/size":368,"@id":"strncpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589808,"/size":48,"@id":"isgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608032,"/size":368,"@id":"strncpy"}

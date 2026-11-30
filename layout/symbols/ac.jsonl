@@ -7,11 +7,11 @@
 {"/rva":213312,"/size":544,"/vaddr":6442664256,"@id":"LdrRscIsTypeExist"}
 {"/rva":312992,"/size":192,"/vaddr":6442763936,"@id":"LdrpFetchAddressOfSecurityCookie"}
 {"/rva":259636,"/size":52,"/vaddr":6442710580,"@id":"LdrpFreeUnicodeString"}
-{"/rva":530976,"/size":160,"/vaddr":6442981920,"@id":"LdrpLogRelativePathWithAlteredSearchError"}
-{"/rva":660928,"/size":0,"/vaddr":6443111872,"@id":"NtGetNotificationResourceManager"}
-{"/rva":652736,"/size":16,"/vaddr":6443103680,"@id":"NtdllHkINLPCWPSTRUCT_A"}
+{"/rva":530960,"/size":160,"/vaddr":6442981904,"@id":"LdrpLogRelativePathWithAlteredSearchError"}
+{"/rva":660912,"/size":0,"/vaddr":6443111856,"@id":"NtGetNotificationResourceManager"}
+{"/rva":652720,"/size":16,"/vaddr":6443103664,"@id":"NtdllHkINLPCWPSTRUCT_A"}
 {"/rva":946576,"/size":208,"/vaddr":6443397520,"@id":"PfxRemovePrefix"}
-{"/procedure_size":149,"/rva":488164,"/size":149,"/vaddr":6442939108,"@id":"ReadUlongFromKey"}
+{"/procedure_size":149,"/rva":488148,"/size":149,"/vaddr":6442939092,"@id":"ReadUlongFromKey"}
 {"/procedure_size":84,"/rva":684164,"/size":84,"/vaddr":6443135108,"@id":"RtlRegisterWait$fin$1"}
 {"/rva":1456808,"/size":0,"/vaddr":6443907752,"@id":"RtlpDphInitFailureFlags"}
 {"/rva":1466396,"/size":0,"/vaddr":6443917340,"@id":"RtlpLockedMemoryZoneCount"}
@@ -20,8 +20,8 @@
 {"/rva":1090288,"/size":91,"/vaddr":6443541232,"@id":"RtlpValidateLFHBlock"}
 {"/rva":1114096,"/size":176,"/vaddr":6443565040,"@id":"TppDirectUnposted"}
 {"/procedure_size":36,"/rva":151232,"/size":36,"/vaddr":6442602176,"@id":"ValidateStringParameter"}
-{"/rva":399672,"/size":688,"/vaddr":6442850616,"@id":"XpressDoHuffmanPass"}
-{"/rva":661120,"/size":32,"/vaddr":6443112064,"@id":"ZwInitializeRegistry"}
+{"/rva":399656,"/size":688,"/vaddr":6442850600,"@id":"XpressDoHuffmanPass"}
+{"/rva":661104,"/size":32,"/vaddr":6443112048,"@id":"ZwInitializeRegistry"}
 {"/rva":1176480,"/size":0,"/vaddr":6443627424,"@id":"__newctype"}
 {"/rva":1175152,"/size":0,"/vaddr":6443626096,"@id":"__real@3f2a01a019e83e5c"}
-{"/rva":643028,"/size":2280,"/vaddr":6443093972,"@id":"_woutput_s"}
+{"/rva":643012,"/size":2280,"/vaddr":6443093956,"@id":"_woutput_s"}

@@ -5,7 +5,7 @@
 {"/rva":335228,"/size":116,"/vaddr":6442786172,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":849408,"/size":224,"/vaddr":6443300352,"@id":"LdrpCreatePendingEnclaveModule"}
 {"/rva":1462912,"/size":0,"/vaddr":6443913856,"@id":"LdrpWorkQueueLock"}
-{"/rva":665216,"/size":0,"/vaddr":6443116160,"@id":"NtRollforwardTransactionManager"}
+{"/rva":665200,"/size":0,"/vaddr":6443116144,"@id":"NtRollforwardTransactionManager"}
 {"/rva":161264,"/size":1644,"/vaddr":6442612208,"@id":"RtlGetFileMUIPath"}
 {"/rva":309696,"/size":656,"/vaddr":6442760640,"@id":"RtlGetFullPathName_UstrEx"}
 {"/rva":152192,"/size":112,"/vaddr":6442603136,"@id":"RtlQueryEnvironmentVariable_U"}
@@ -14,9 +14,9 @@
 {"/rva":918064,"/size":152,"/vaddr":6443369008,"@id":"RtlpEnsureTailingSlashAndAddToList"}
 {"/rva":1100908,"/size":160,"/vaddr":6443551852,"@id":"RtlpHpLargeAllocReport"}
 {"/rva":248704,"/size":376,"/vaddr":6442699648,"@id":"RtlpIdnToUnicodeWorker"}
-{"/rva":668256,"/size":48,"/vaddr":6443119200,"@id":"RtlpInterlockedFlushSList"}
+{"/rva":668240,"/size":48,"/vaddr":6443119184,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":997680,"/size":208,"/vaddr":6443448624,"@id":"RtlpSetHeapDebuggingInformation"}
-{"/rva":1467432,"/size":0,"/vaddr":6443918376,"@id":"TppPoolpGlobalPoolLock"}
+{"/rva":1467440,"/size":0,"/vaddr":6443918384,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1174968,"/size":0,"/vaddr":6443625912,"@id":"__real@3fc99999999643a3"}
-{"/rva":629776,"/size":0,"/vaddr":6443080720,"@id":"_itow_s"}
-{"/rva":633776,"/size":96,"/vaddr":6443084720,"@id":"sscanf_s"}
+{"/rva":629760,"/size":0,"/vaddr":6443080704,"@id":"_itow_s"}
+{"/rva":633760,"/size":96,"/vaddr":6443084704,"@id":"sscanf_s"}

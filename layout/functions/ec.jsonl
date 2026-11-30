@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211808,"/size":324,"@id":"LdrpGetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681712,"/size":57,"@id":"LdrpHandleProtectedDelayload$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664416,"/size":32,"@id":"NtReadOnlyEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656256,"/size":32,"@id":"NtSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664400,"/size":32,"@id":"NtReadOnlyEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656240,"/size":32,"@id":"NtSetTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684047,"/size":81,"@id":"RtlCreateTimer$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558640,"/size":48,"@id":"RtlDestroyHandleTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547824,"/size":32,"@id":"RtlGetEnabledExtendedFeatures"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558624,"/size":48,"@id":"RtlDestroyHandleTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547808,"/size":32,"@id":"RtlGetEnabledExtendedFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363416,"/size":228,"@id":"RtlpCSparseBitmapPageCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342332,"/size":100,"@id":"RtlpHpSegFreeRangeRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135336,"/size":320,"@id":"RtlpHpVsSubsegmentWalk"}

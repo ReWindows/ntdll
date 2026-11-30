@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":881044,"/size":112,"@id":"LdrpBuildImportRedirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51408,"/size":32,"@id":"NtdllpAllocateStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298096,"/size":552,"@id":"RtlAnsiStringToUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477632,"/size":24,"@id":"RtlCreateHashTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474304,"/size":264,"@id":"RtlDeactivateActivationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477616,"/size":24,"@id":"RtlCreateHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474288,"/size":264,"@id":"RtlDeactivateActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1134176,"/size":480,"@id":"RtlStackDbContextCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1035472,"/size":984,"@id":"RtlUnhandledExceptionFilter2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":943456,"/size":496,"@id":"RtlUpcaseUnicodeToCustomCPN"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1063904,"/size":416,"@id":"RtlpHpPerHeapStackTraceCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212132,"/size":152,"@id":"RtlpHpTagReAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918216,"/size":824,"@id":"RtlpLookupSafeCurDirList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":459764,"/size":340,"@id":"RtlpQueryPackageIdentityAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459748,"/size":340,"@id":"RtlpQueryPackageIdentityAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271908,"/size":364,"@id":"RtlpWin32NtNameToNtPathName"}

@@ -8,14 +8,14 @@
 {"/rva":1467400,"/size":0,"/vaddr":6443918344,"@id":"EtwpRegisterTpInitOnce"}
 {"/rva":189920,"/size":144,"/vaddr":6442640864,"@id":"GetLCIDFromLangListNode"}
 {"/rva":1466984,"/size":0,"/vaddr":6443917928,"@id":"LdrpModuleBaseAddressIndex"}
-{"/rva":654896,"/size":0,"/vaddr":6443105840,"@id":"NtOpenSection"}
-{"/rva":662880,"/size":0,"/vaddr":6443113824,"@id":"NtPrivilegeCheck"}
+{"/rva":654880,"/size":0,"/vaddr":6443105824,"@id":"NtOpenSection"}
+{"/rva":662864,"/size":0,"/vaddr":6443113808,"@id":"NtPrivilegeCheck"}
 {"/rva":1123572,"/size":264,"/vaddr":6443574516,"@id":"PsspCaptureImageInformation"}
 {"/procedure_size":16,"/rva":1007296,"/size":16,"/vaddr":6443458240,"@id":"RtlDeleteUmsThreadContext$fin$0"}
 {"/rva":115840,"/size":620,"/vaddr":6442566784,"@id":"RtlDestroyHeap"}
 {"/rva":969296,"/size":48,"/vaddr":6443420240,"@id":"RtlNumberOfClearBitsInRange"}
-{"/rva":541040,"/size":96,"/vaddr":6442991984,"@id":"RtlStartRXact"}
-{"/rva":534152,"/size":120,"/vaddr":6442985096,"@id":"RtlStringCbPrintfA"}
+{"/rva":541024,"/size":96,"/vaddr":6442991968,"@id":"RtlStartRXact"}
+{"/rva":534136,"/size":120,"/vaddr":6442985080,"@id":"RtlStringCbPrintfA"}
 {"/rva":1540776,"/size":0,"/vaddr":6443991720,"@id":"RtlpDynamicFunctionTable"}
 {"/rva":103960,"/size":124,"/vaddr":6442554904,"@id":"RtlpFindEntry"}
 {"/rva":1068644,"/size":488,"/vaddr":6443519588,"@id":"RtlpHpStackTraceSerializeRemote"}
@@ -23,6 +23,6 @@
 {"/rva":1048000,"/size":56,"/vaddr":6443498944,"@id":"RtlpMuiRegCreateRegistryInfo"}
 {"/rva":985232,"/size":0,"/vaddr":6443436176,"@id":"RtlpSetPreferredUILanguages"}
 {"/procedure_size":33,"/rva":686064,"/size":33,"/vaddr":6443137008,"@id":"TppWorkerThread$fin$0"}
-{"/rva":660512,"/size":32,"/vaddr":6443111456,"@id":"ZwFreeUserPhysicalPages"}
+{"/rva":660496,"/size":32,"/vaddr":6443111440,"@id":"ZwFreeUserPhysicalPages"}
 {"/rva":862672,"/size":0,"/vaddr":6443313616,"@id":"_TlgDefineProvider_annotation__TlgRtlpCapChkTraceLoggingProviderProv"}
 {"/rva":1540592,"/size":0,"/vaddr":6443991536,"@id":"g_pfnSE_GetProcAddressForCaller"}

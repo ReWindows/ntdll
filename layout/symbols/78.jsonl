@@ -8,7 +8,7 @@
 {"/rva":924656,"/size":16,"/vaddr":6443375600,"@id":"DbgQueryDebugFilterState"}
 {"/rva":848832,"/size":376,"/vaddr":6443299776,"@id":"LdrLoadEnclaveModule"}
 {"/rva":1033944,"/size":1256,"/vaddr":6443484888,"@id":"Normalization__IsNormalized"}
-{"/rva":658016,"/size":0,"/vaddr":6443108960,"@id":"NtCompareObjects"}
+{"/rva":658000,"/size":0,"/vaddr":6443108944,"@id":"NtCompareObjects"}
 {"/rva":1151920,"/size":0,"/vaddr":6443602864,"@id":"NtDllName"}
 {"/rva":163760,"/size":64,"/vaddr":6442614704,"@id":"RtlDoesFileExists_UEx"}
 {"/rva":1027836,"/size":52,"/vaddr":6443478780,"@id":"RtlIsAnyDebuggerPresent"}
@@ -18,10 +18,10 @@
 {"/rva":135828,"/size":188,"/vaddr":6442586772,"@id":"RtlpHpVsChunkSize"}
 {"/rva":245764,"/size":332,"/vaddr":6442696708,"@id":"RtlpValidateAsciiStd3AndLength"}
 {"/procedure_size":24,"/rva":683374,"/size":24,"/vaddr":6443134318,"@id":"TppPoolpReferenceGlobalPool$fin$0"}
-{"/rva":654192,"/size":32,"/vaddr":6443105136,"@id":"ZwQueryInformationToken"}
-{"/rva":664448,"/size":32,"/vaddr":6443115392,"@id":"ZwRecoverEnlistment"}
-{"/rva":665280,"/size":32,"/vaddr":6443116224,"@id":"ZwSaveKeyEx"}
-{"/rva":665792,"/size":32,"/vaddr":6443116736,"@id":"ZwSetHighWaitLowEventPair"}
+{"/rva":654176,"/size":32,"/vaddr":6443105120,"@id":"ZwQueryInformationToken"}
+{"/rva":664432,"/size":32,"/vaddr":6443115376,"@id":"ZwRecoverEnlistment"}
+{"/rva":665264,"/size":32,"/vaddr":6443116208,"@id":"ZwSaveKeyEx"}
+{"/rva":665776,"/size":32,"/vaddr":6443116720,"@id":"ZwSetHighWaitLowEventPair"}
 {"/rva":1175000,"/size":0,"/vaddr":6443625944,"@id":"__real@4010000000000000"}
 {"/rva":10832,"/size":12,"/vaddr":6442461776,"@id":"_matherr"}
-{"/rva":596192,"/size":0,"/vaddr":6443047136,"@id":"abs"}
+{"/rva":596176,"/size":0,"/vaddr":6443047120,"@id":"abs"}
