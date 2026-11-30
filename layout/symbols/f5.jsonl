@@ -7,8 +7,8 @@
 {"/rva":244708,"/size":520,"/vaddr":6442695652,"@id":"LdrpMapDllNtFileName"}
 {"/rva":640016,"/size":0,"/vaddr":6443090960,"@id":"NtPrePrepareComplete"}
 {"/rva":632160,"/size":0,"/vaddr":6443083104,"@id":"NtQuerySystemInformation"}
-{"/rva":916528,"/size":224,"/vaddr":6443367472,"@id":"PfxFindPrefix"}
-{"/procedure_size":30,"/rva":979753,"/size":30,"/vaddr":6443430697,"@id":"RtlZeroHeap$filt$0"}
+{"/rva":916336,"/size":224,"/vaddr":6443367280,"@id":"PfxFindPrefix"}
+{"/procedure_size":30,"/rva":979561,"/size":30,"/vaddr":6443430505,"@id":"RtlZeroHeap$filt$0"}
 {"/rva":382480,"/size":84,"/vaddr":6442833424,"@id":"RtlpHpSegContextCleanup"}
 {"/rva":276632,"/size":520,"/vaddr":6442727576,"@id":"RtlpWakeByAddress"}
 {"/rva":127272,"/size":440,"/vaddr":6442578216,"@id":"TpPostTask"}

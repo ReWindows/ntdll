@@ -8,14 +8,14 @@
 {"/rva":638032,"/size":0,"/vaddr":6443088976,"@id":"NtGetDevicePowerState"}
 {"/rva":1089648,"/size":128,"/vaddr":6443540592,"@id":"PssNtDuplicateSnapshot"}
 {"/rva":511296,"/size":48,"/vaddr":6442962240,"@id":"RtlDeleteSecurityObject"}
-{"/rva":940800,"/size":768,"/vaddr":6443391744,"@id":"RtlFindClearRuns"}
+{"/rva":940608,"/size":768,"/vaddr":6443391552,"@id":"RtlFindClearRuns"}
 {"/rva":220208,"/size":1200,"/vaddr":6442671152,"@id":"RtlpDosPathNameToRelativeNtPathName"}
 {"/rva":509924,"/size":304,"/vaddr":6442960868,"@id":"RtlpInitParameterBlock"}
 {"/rva":390308,"/size":168,"/vaddr":6442841252,"@id":"RtlpLfhFindClearBitAndSet"}
 {"/rva":194228,"/size":92,"/vaddr":6442645172,"@id":"RtlpNlsGetLcidIndex"}
 {"/rva":510944,"/size":32,"/vaddr":6442961888,"@id":"RtlpNtOpenKey"}
 {"/procedure_size":27,"/rva":660596,"/size":27,"/vaddr":6443111540,"@id":"RtlpSetProcUserMachineLangList$fin$0"}
-{"/rva":1431424,"/size":0,"/vaddr":6443882368,"@id":"RtlpTempBlocks"}
+{"/rva":1431408,"/size":0,"/vaddr":6443882352,"@id":"RtlpTempBlocks"}
 {"/rva":637360,"/size":32,"/vaddr":6443088304,"@id":"ZwEnumerateSystemEnvironmentValuesEx"}
 {"/rva":641872,"/size":32,"/vaddr":6443092816,"@id":"ZwReleaseKeyedEvent"}
 {"/rva":1144872,"/size":0,"/vaddr":6443595816,"@id":"__real@3fb5555555555557"}

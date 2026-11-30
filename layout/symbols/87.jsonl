@@ -10,7 +10,7 @@
 {"/procedure_size":55,"/rva":665837,"/size":55,"/vaddr":6443116781,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/rva":437536,"/size":96,"/vaddr":6442888480,"@id":"RtlQueryUnbiasedInterruptTime"}
 {"/rva":510640,"/size":96,"/vaddr":6442961584,"@id":"RtlRemoveEntryHashTable"}
-{"/rva":946896,"/size":32,"/vaddr":6443397840,"@id":"RtlSetSystemBootStatusEx"}
+{"/rva":946704,"/size":32,"/vaddr":6443397648,"@id":"RtlSetSystemBootStatusEx"}
 {"/rva":1130728,"/size":0,"/vaddr":6443581672,"@id":"RtlpAppPackageAuthority"}
 {"/rva":487756,"/size":164,"/vaddr":6442938700,"@id":"RtlpCommitQueryDebugInfo"}
 {"/rva":271952,"/size":288,"/vaddr":6442722896,"@id":"RtlpCreateSerializationGroup"}
@@ -26,4 +26,4 @@
 {"/rva":571760,"/size":32,"/vaddr":6443022704,"@id":"_stricmp"}
 {"/rva":610976,"/size":96,"/vaddr":6443061920,"@id":"_strset_s"}
 {"/rva":621680,"/size":276,"/vaddr":6443072624,"@id":"_swoutput_s"}
-{"/rva":582848,"/size":928,"/vaddr":6443033792,"@id":"qsort"}
+{"/rva":582656,"/size":928,"/vaddr":6443033600,"@id":"qsort"}

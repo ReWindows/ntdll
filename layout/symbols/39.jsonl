@@ -10,7 +10,7 @@
 {"/rva":642800,"/size":0,"/vaddr":6443093744,"@id":"NtSetContextThread"}
 {"/rva":629920,"/size":16,"/vaddr":6443080864,"@id":"NtdllMDIClientWndProc_W"}
 {"/rva":483760,"/size":80,"/vaddr":6442934704,"@id":"RtlDosPathNameToRelativeNtPathName"}
-{"/rva":915648,"/size":176,"/vaddr":6443366592,"@id":"RtlGetInterruptTimePrecise"}
+{"/rva":915456,"/size":176,"/vaddr":6443366400,"@id":"RtlGetInterruptTimePrecise"}
 {"/rva":523712,"/size":128,"/vaddr":6442974656,"@id":"RtlIsParentOfChildAppContainer"}
 {"/rva":159000,"/size":564,"/vaddr":6442609944,"@id":"RtlpGetDefaultsSubjectContext"}
 {"/procedure_size":30,"/rva":658736,"/size":30,"/vaddr":6443109680,"@id":"RtlpReAllocateHeap$filt$3"}

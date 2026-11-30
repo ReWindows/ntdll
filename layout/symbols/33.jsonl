@@ -8,11 +8,11 @@
 {"/rva":448184,"/size":32,"/vaddr":6442899128,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/rva":643472,"/size":0,"/vaddr":6443094416,"@id":"NtSetIntervalProfile"}
 {"/rva":648256,"/size":128,"/vaddr":6443099200,"@id":"RtlCompareMemory"}
-{"/rva":862800,"/size":16,"/vaddr":6443313744,"@id":"RtlDeCommitDebugInfo"}
+{"/rva":862608,"/size":16,"/vaddr":6443313552,"@id":"RtlDeCommitDebugInfo"}
 {"/rva":292704,"/size":1616,"/vaddr":6442743648,"@id":"RtlFormatMessageEx"}
-{"/rva":862816,"/size":357,"/vaddr":6443313760,"@id":"RtlQueryProcessBackTraceInformation"}
+{"/rva":862624,"/size":357,"/vaddr":6443313568,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/rva":466676,"/size":48,"/vaddr":6442917620,"@id":"RtlRemoveInvertedFunctionTable"}
-{"/rva":946816,"/size":80,"/vaddr":6443397760,"@id":"RtlRestoreSystemBootStatusDefaults"}
+{"/rva":946624,"/size":80,"/vaddr":6443397568,"@id":"RtlRestoreSystemBootStatusDefaults"}
 {"/rva":249756,"/size":164,"/vaddr":6442700700,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":42508,"/size":304,"/vaddr":6442493452,"@id":"RtlpHpSegSizeInternal"}
 {"/rva":481404,"/size":100,"/vaddr":6442932348,"@id":"RtlpOpenBaseImageFileOptionsKeyEx"}

@@ -8,8 +8,8 @@
 {"/rva":200060,"/size":628,"/vaddr":6442651004,"@id":"LdrpLoadDllInternal"}
 {"/rva":1008492,"/size":52,"/vaddr":6443459436,"@id":"Normalization__GuessCharCountBySize"}
 {"/rva":1049584,"/size":696,"/vaddr":6443500528,"@id":"RtlDebugFreeHeap"}
-{"/rva":898512,"/size":128,"/vaddr":6443349456,"@id":"RtlLookupFunctionTable"}
-{"/rva":976924,"/size":484,"/vaddr":6443427868,"@id":"RtlpCopyLegacyContextAmd64"}
+{"/rva":898320,"/size":128,"/vaddr":6443349264,"@id":"RtlLookupFunctionTable"}
+{"/rva":976732,"/size":484,"/vaddr":6443427676,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/rva":368796,"/size":96,"/vaddr":6442819740,"@id":"RtlpHeapListCompare"}
 {"/rva":378816,"/size":372,"/vaddr":6442829760,"@id":"RtlpHpSegSegmentAllocate"}
 {"/rva":107200,"/size":1984,"/vaddr":6442558144,"@id":"RtlpHpVsChunkSplit"}
@@ -17,7 +17,7 @@
 {"/rva":1086676,"/size":220,"/vaddr":6443537620,"@id":"RtlpTpIoDllProcessUnloads"}
 {"/rva":143680,"/size":352,"/vaddr":6442594624,"@id":"TppTimerpExecuteCallback"}
 {"/rva":125628,"/size":628,"/vaddr":6442576572,"@id":"TppWorkCallbackPrologRelease"}
-{"/rva":884208,"/size":164,"/vaddr":6443335152,"@id":"WerReportExceptionWorker"}
+{"/rva":884016,"/size":164,"/vaddr":6443334960,"@id":"WerReportExceptionWorker"}
 {"/rva":635824,"/size":32,"/vaddr":6443086768,"@id":"ZwCreateJobSet"}
 {"/rva":631520,"/size":32,"/vaddr":6443082464,"@id":"ZwRequestWaitReplyPort"}
 {"/rva":1143448,"/size":0,"/vaddr":6443594392,"@id":"__real@3fb70c3192d751c2"}

@@ -5,7 +5,7 @@
 {"/rva":632544,"/size":0,"/vaddr":6443083488,"@id":"NtDuplicateToken"}
 {"/rva":629712,"/size":16,"/vaddr":6443080656,"@id":"NtdllButtonWndProc_A"}
 {"/rva":74992,"/size":128,"/vaddr":6442525936,"@id":"RtlAllocateHeap"}
-{"/procedure_size":30,"/rva":963649,"/size":30,"/vaddr":6443414593,"@id":"RtlCompactHeap$filt$0"}
+{"/procedure_size":30,"/rva":963457,"/size":30,"/vaddr":6443414401,"@id":"RtlCompactHeap$filt$0"}
 {"/rva":1117368,"/size":0,"/vaddr":6443568312,"@id":"RtlCompressBufferProcs"}
 {"/rva":554512,"/size":784,"/vaddr":6443005456,"@id":"RtlFindSetBits"}
 {"/rva":527904,"/size":64,"/vaddr":6442978848,"@id":"RtlGetNextEntryHashTable"}
@@ -15,7 +15,7 @@
 {"/rva":445600,"/size":524,"/vaddr":6442896544,"@id":"RtlpMuiRegFreeRegistryInfo"}
 {"/rva":1033056,"/size":44,"/vaddr":6443484000,"@id":"RtlpNtSetValueKey"}
 {"/rva":354032,"/size":176,"/vaddr":6442804976,"@id":"TpReleaseTimer"}
-{"/rva":885380,"/size":224,"/vaddr":6443336324,"@id":"WerpWaitForCrashReporting"}
+{"/rva":885188,"/size":224,"/vaddr":6443336132,"@id":"WerpWaitForCrashReporting"}
 {"/rva":1116920,"/size":0,"/vaddr":6443567864,"@id":"__initiallocalestructinfo"}
 {"/rva":1158640,"/size":0,"/vaddr":6443609584,"@id":"crc32Map32_"}
-{"/rva":585792,"/size":192,"/vaddr":6443036736,"@id":"strcmp"}
+{"/rva":585600,"/size":192,"/vaddr":6443036544,"@id":"strcmp"}

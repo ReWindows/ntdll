@@ -11,13 +11,13 @@
 {"/rva":631680,"/size":0,"/vaddr":6443082624,"@id":"NtSetInformationFile"}
 {"/rva":40592,"/size":388,"/vaddr":6442491536,"@id":"RtlAcquireSRWLockShared"}
 {"/rva":497456,"/size":616,"/vaddr":6442948400,"@id":"RtlCreateUserStack"}
-{"/rva":988864,"/size":288,"/vaddr":6443439808,"@id":"RtlIpv6AddressToStringExA"}
+{"/rva":988672,"/size":288,"/vaddr":6443439616,"@id":"RtlIpv6AddressToStringExA"}
 {"/rva":40384,"/size":208,"/vaddr":6442491328,"@id":"RtlReleaseSRWLockShared"}
 {"/rva":533104,"/size":60,"/vaddr":6442984048,"@id":"RtlSetControlSecurityDescriptor"}
 {"/rva":387392,"/size":32,"/vaddr":6442838336,"@id":"RtlTryAcquirePebLock"}
 {"/rva":307056,"/size":80,"/vaddr":6442758000,"@id":"RtlpDereferenceAtom"}
-{"/rva":985148,"/size":68,"/vaddr":6443436092,"@id":"RtlpGetBlockInfo"}
-{"/rva":955524,"/size":332,"/vaddr":6443406468,"@id":"RtlpGetCompleteLanguageFallback"}
+{"/rva":984956,"/size":68,"/vaddr":6443435900,"@id":"RtlpGetBlockInfo"}
+{"/rva":955332,"/size":332,"/vaddr":6443406276,"@id":"RtlpGetCompleteLanguageFallback"}
 {"/rva":1150288,"/size":0,"/vaddr":6443601232,"@id":"RtlpIntegerChars"}
 {"/rva":450076,"/size":92,"/vaddr":6442901020,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/rva":506116,"/size":140,"/vaddr":6442957060,"@id":"TppCritSetThread"}
@@ -25,5 +25,5 @@
 {"/rva":630976,"/size":32,"/vaddr":6443081920,"@id":"ZwQueryInformationFile"}
 {"/rva":1143712,"/size":0,"/vaddr":6443594656,"@id":"__real@3ff921fb54400000"}
 {"/rva":592728,"/size":8,"/vaddr":6443043672,"@id":"_flsbuf_s"}
-{"/rva":585536,"/size":192,"/vaddr":6443036480,"@id":"strcpy"}
+{"/rva":585344,"/size":192,"/vaddr":6443036288,"@id":"strcpy"}
 {"/rva":590064,"/size":64,"/vaddr":6443041008,"@id":"wcscat"}

@@ -1,4 +1,4 @@
-{"/rva":897184,"/size":288,"/vaddr":6443348128,"@id":"AlpcGetMessageFromCompletionList"}
+{"/rva":896992,"/size":288,"/vaddr":6443347936,"@id":"AlpcGetMessageFromCompletionList"}
 {"/rva":123028,"/size":592,"/vaddr":6442573972,"@id":"LdrpGetDllPath"}
 {"/rva":447884,"/size":300,"/vaddr":6442898828,"@id":"LdrpQueryValueKey"}
 {"/rva":147860,"/size":68,"/vaddr":6442598804,"@id":"LdrpValidateEntrySection"}
@@ -13,13 +13,13 @@
 {"/rva":202688,"/size":452,"/vaddr":6442653632,"@id":"RtlUnicodeStringToAnsiString"}
 {"/rva":650464,"/size":32,"/vaddr":6443101408,"@id":"RtlpExecuteHandlerForException"}
 {"/rva":380940,"/size":280,"/vaddr":6442831884,"@id":"RtlpHpLfhBucketActivate"}
-{"/rva":1430312,"/size":0,"/vaddr":6443881256,"@id":"RtlpHpStackTraceProviderHandle"}
+{"/rva":1430216,"/size":0,"/vaddr":6443881160,"@id":"RtlpHpStackTraceProviderHandle"}
 {"/rva":1101752,"/size":96,"/vaddr":6443552696,"@id":"RtlpQueryDiskWriteConstraintPolicy"}
-{"/rva":958800,"/size":3292,"/vaddr":6443409744,"@id":"RtlpSetUserPreferredUILanguages"}
+{"/rva":958608,"/size":3292,"/vaddr":6443409552,"@id":"RtlpSetUserPreferredUILanguages"}
 {"/rva":1114560,"/size":0,"/vaddr":6443565504,"@id":"SbSupportedOsList"}
 {"/rva":510736,"/size":0,"/vaddr":6442961680,"@id":"TpDbgSetLogRoutine"}
 {"/rva":132032,"/size":512,"/vaddr":6442582976,"@id":"TppCallbackCheckThreadAfterCallback"}
 {"/rva":633904,"/size":32,"/vaddr":6443084848,"@id":"ZwAlertResumeThread"}
 {"/rva":469952,"/size":96,"/vaddr":6442920896,"@id":"_TlgEnableCallback"}
 {"/rva":603556,"/size":28,"/vaddr":6443054500,"@id":"_statfp"}
-{"/rva":575088,"/size":608,"/vaddr":6443026032,"@id":"atan"}
+{"/rva":574896,"/size":608,"/vaddr":6443025840,"@id":"atan"}

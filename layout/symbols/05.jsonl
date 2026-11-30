@@ -6,13 +6,13 @@
 {"/rva":523888,"/size":264,"/vaddr":6442974832,"@id":"EtwProcessPrivateLoggerRequest"}
 {"/rva":298016,"/size":208,"/vaddr":6442748960,"@id":"EtwRegisterTraceGuidsW"}
 {"/rva":280748,"/size":880,"/vaddr":6442731692,"@id":"EtwpStartUmLogger"}
-{"/rva":1430488,"/size":0,"/vaddr":6443881432,"@id":"LdrpDllDirectoryLock"}
+{"/rva":1430480,"/size":0,"/vaddr":6443881424,"@id":"LdrpDllDirectoryLock"}
 {"/rva":642608,"/size":0,"/vaddr":6443093552,"@id":"NtSecureConnectPort"}
 {"/rva":1085168,"/size":16,"/vaddr":6443536112,"@id":"RtlCancelTimer"}
-{"/rva":979868,"/size":104,"/vaddr":6443430812,"@id":"RtlpAllocateHeapRaiseException"}
+{"/rva":979676,"/size":104,"/vaddr":6443430620,"@id":"RtlpAllocateHeapRaiseException"}
 {"/rva":384636,"/size":104,"/vaddr":6442835580,"@id":"RtlpHpHeapCompact"}
 {"/rva":8960,"/size":168,"/vaddr":6442459904,"@id":"RtlpHpSegReportBusyBlock"}
-{"/rva":988412,"/size":148,"/vaddr":6443439356,"@id":"RtlpInitializeNonVolatileFlush"}
+{"/rva":988220,"/size":148,"/vaddr":6443439164,"@id":"RtlpInitializeNonVolatileFlush"}
 {"/rva":549264,"/size":352,"/vaddr":6443000208,"@id":"RtlpSysVolCreateSecurityDescriptor"}
 {"/rva":1082528,"/size":112,"/vaddr":6443533472,"@id":"TpQueryPoolStackInformation"}
 {"/procedure_size":51,"/rva":666132,"/size":51,"/vaddr":6443117076,"@id":"TppCritSetThread$fin$0"}

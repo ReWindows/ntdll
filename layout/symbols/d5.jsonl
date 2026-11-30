@@ -8,11 +8,11 @@
 {"/rva":551872,"/size":256,"/vaddr":6443002816,"@id":"LdrFlushAlternateResourceModules"}
 {"/rva":638928,"/size":0,"/vaddr":6443089872,"@id":"NtManagePartition"}
 {"/rva":1090384,"/size":504,"/vaddr":6443541328,"@id":"PsspCaptureHandleTrace"}
-{"/rva":975248,"/size":528,"/vaddr":6443426192,"@id":"RtlCompareAltitudes"}
+{"/rva":975056,"/size":528,"/vaddr":6443426000,"@id":"RtlCompareAltitudes"}
 {"/rva":1069900,"/size":416,"/vaddr":6443520844,"@id":"RtlpHpLfhSubsegmentAllocateBlock"}
 {"/rva":1022884,"/size":32,"/vaddr":6443473828,"@id":"RtlpMuiRegGrowLanguageList"}
 {"/rva":1425080,"/size":0,"/vaddr":6443876024,"@id":"RtlpTimeoutDisable"}
-{"/rva":1430632,"/size":0,"/vaddr":6443881576,"@id":"RtlpUserPolicies"}
+{"/rva":1430624,"/size":0,"/vaddr":6443881568,"@id":"RtlpUserPolicies"}
 {"/rva":156832,"/size":544,"/vaddr":6442607776,"@id":"SbpUpdateCacheWithCurrentImpl"}
 {"/rva":354408,"/size":88,"/vaddr":6442805352,"@id":"TppCleanupGroupMemberRelease"}
 {"/rva":1083916,"/size":172,"/vaddr":6443534860,"@id":"TppRaiseHandleStatus"}
@@ -21,4 +21,4 @@
 {"/rva":639920,"/size":32,"/vaddr":6443090864,"@id":"ZwOpenTransaction"}
 {"/rva":640816,"/size":32,"/vaddr":6443091760,"@id":"ZwQueryInformationTransaction"}
 {"/rva":569440,"/size":28,"/vaddr":6443020384,"@id":"_ultoa"}
-{"/rva":897984,"/size":32,"/vaddr":6443348928,"@id":"vDbgPrintExWithPrefix"}
+{"/rva":897792,"/size":32,"/vaddr":6443348736,"@id":"vDbgPrintExWithPrefix"}

@@ -4,10 +4,10 @@
 {"/rva":637744,"/size":0,"/vaddr":6443088688,"@id":"NtFlushWriteBuffer"}
 {"/rva":633184,"/size":0,"/vaddr":6443084128,"@id":"NtQueryEvent"}
 {"/rva":646800,"/size":192,"/vaddr":6443097744,"@id":"RtlCaptureContext"}
-{"/rva":976400,"/size":16,"/vaddr":6443427344,"@id":"RtlWeaklyEnumerateEntryHashTable"}
+{"/rva":976208,"/size":16,"/vaddr":6443427152,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/rva":121776,"/size":112,"/vaddr":6442572720,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/rva":547156,"/size":16,"/vaddr":6442998100,"@id":"RtlpGetContextFlagsLocation"}
-{"/procedure_size":58,"/rva":990856,"/size":58,"/vaddr":6443441800,"@id":"RtlpGetCorrelationVectorEndPosition"}
+{"/procedure_size":58,"/rva":990664,"/size":58,"/vaddr":6443441608,"@id":"RtlpGetCorrelationVectorEndPosition"}
 {"/rva":1071192,"/size":236,"/vaddr":6443522136,"@id":"RtlpHpLargeAllocationDestroy"}
 {"/rva":1037796,"/size":156,"/vaddr":6443488740,"@id":"RtlpHpStackTraceEnable"}
 {"/rva":529284,"/size":188,"/vaddr":6442980228,"@id":"RtlpUninitializeAssemblyStorageMap"}
@@ -17,4 +17,4 @@
 {"/rva":636560,"/size":32,"/vaddr":6443087504,"@id":"ZwCreateTransaction"}
 {"/rva":637168,"/size":32,"/vaddr":6443088112,"@id":"ZwDisableLastKnownGood"}
 {"/rva":1143632,"/size":0,"/vaddr":6443594576,"@id":"__real@3e5ae600b42fdfa7"}
-{"/rva":587568,"/size":64,"/vaddr":6443038512,"@id":"strrchr"}
+{"/rva":587376,"/size":64,"/vaddr":6443038320,"@id":"strrchr"}

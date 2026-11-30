@@ -5,12 +5,12 @@
 {"/rva":1156328,"/size":0,"/vaddr":6443607272,"@id":"??_C@_1BC@EFOJIMEP@?$AAC?$AAO?$AAN?$AAT?$AAA?$AAC?$AAT?$AAS?$AA?$AA@"}
 {"/rva":1178040,"/size":0,"/vaddr":6443628984,"@id":"??_C@_1CE@KKJIIBMF@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA8?$AAx?$AA?$AA@"}
 {"/rva":1158368,"/size":0,"/vaddr":6443609312,"@id":"??_C@_1EA@KEFFBOME@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI?$AAn?$AAf?$AAo?$AAL?$AAe?$AAg?$AAa?$AAc?$AAy?$AAM?$AAa?$AAp?$AAp?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":868648,"/size":192,"/vaddr":6443319592,"@id":"AVrfDllUnloadNotification"}
+{"/rva":868456,"/size":192,"/vaddr":6443319400,"@id":"AVrfDllUnloadNotification"}
 {"/rva":284752,"/size":64,"/vaddr":6442735696,"@id":"DbgPrintEx"}
 {"/rva":298828,"/size":84,"/vaddr":6442749772,"@id":"EtwpGetKmRegHandle"}
 {"/procedure_size":39,"/rva":660623,"/size":39,"/vaddr":6443111567,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/rva":238956,"/size":156,"/vaddr":6442689900,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
-{"/rva":837072,"/size":268,"/vaddr":6443288016,"@id":"LdrpLogNewDllLoadInternal"}
+{"/rva":836880,"/size":268,"/vaddr":6443287824,"@id":"LdrpLogNewDllLoadInternal"}
 {"/rva":635216,"/size":0,"/vaddr":6443086160,"@id":"NtCommitRegistryTransaction"}
 {"/rva":638992,"/size":0,"/vaddr":6443089936,"@id":"NtMapUserPhysicalPages"}
 {"/rva":648432,"/size":288,"/vaddr":6443099376,"@id":"RtlCopyMemoryNonTemporal"}
@@ -19,7 +19,7 @@
 {"/rva":302288,"/size":2356,"/vaddr":6442753232,"@id":"RtlSetEnvironmentVar"}
 {"/rva":481712,"/size":16,"/vaddr":6442932656,"@id":"RtlSubAuthorityCountSid"}
 {"/rva":387020,"/size":60,"/vaddr":6442837964,"@id":"RtlpEstimateAllocatedSize"}
-{"/rva":1431464,"/size":0,"/vaddr":6443882408,"@id":"RtlpLDPreviousPage"}
+{"/rva":1431448,"/size":0,"/vaddr":6443882392,"@id":"RtlpLDPreviousPage"}
 {"/rva":1419776,"/size":0,"/vaddr":6443870720,"@id":"RtlpRandomExAuxVarY"}
 {"/rva":1190512,"/size":0,"/vaddr":6443641456,"@id":"RtlpSmMessageInfo"}
 {"/rva":632704,"/size":32,"/vaddr":6443083648,"@id":"ZwAddAtom"}

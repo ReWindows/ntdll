@@ -4,7 +4,7 @@
 {"/rva":1178680,"/size":0,"/vaddr":6443629624,"@id":"??_C@_1BG@PIIBHLDM@?$AAA?$AAl?$AAl?$AA?5?$AAi?$AAn?$AA?5?$AAO?$AAn?$AAe?$AA?$AA@"}
 {"/rva":1138424,"/size":0,"/vaddr":6443589368,"@id":"??_C@_1M@PFFFELPH@?$AAW?$AAi?$AAn?$AAN?$AAt?$AA?$AA@"}
 {"/rva":1419868,"/size":0,"/vaddr":6443870812,"@id":"ConditionVariableSpinCount"}
-{"/rva":908016,"/size":48,"/vaddr":6443358960,"@id":"LdrProcessRelocationBlock"}
+{"/rva":907824,"/size":48,"/vaddr":6443358768,"@id":"LdrProcessRelocationBlock"}
 {"/rva":827116,"/size":196,"/vaddr":6443278060,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/rva":371368,"/size":88,"/vaddr":6442822312,"@id":"LdrpCreateLoaderEvents"}
 {"/rva":1428072,"/size":0,"/vaddr":6443879016,"@id":"LdrpCurrentDllInitializer"}
@@ -18,7 +18,7 @@
 {"/procedure_size":331,"/rva":998072,"/size":331,"/vaddr":6443449016,"@id":"RtlpHeapTrkDumpStacks"}
 {"/rva":467248,"/size":80,"/vaddr":6442918192,"@id":"RtlpHpSegVsAllocate"}
 {"/rva":525720,"/size":488,"/vaddr":6442976664,"@id":"RtlpRemoveVectoredHandler"}
-{"/rva":1430576,"/size":0,"/vaddr":6443881520,"@id":"RtlpShutdownProcessFlags"}
+{"/rva":1430568,"/size":0,"/vaddr":6443881512,"@id":"RtlpShutdownProcessFlags"}
 {"/rva":353056,"/size":80,"/vaddr":6442804000,"@id":"TppFreeWait"}
 {"/rva":642352,"/size":32,"/vaddr":6443093296,"@id":"ZwRollbackComplete"}
 {"/rva":642672,"/size":32,"/vaddr":6443093616,"@id":"ZwSetBootEntryOrder"}

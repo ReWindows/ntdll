@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":637744,"/size":32,"@id":"NtFlushWriteBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633184,"/size":32,"@id":"NtQueryEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646800,"/size":192,"@id":"RtlCaptureContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":976400,"/size":16,"@id":"RtlWeaklyEnumerateEntryHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976208,"/size":16,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121776,"/size":112,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547156,"/size":16,"@id":"RtlpGetContextFlagsLocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990856,"/size":58,"@id":"RtlpGetCorrelationVectorEndPosition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990664,"/size":58,"@id":"RtlpGetCorrelationVectorEndPosition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071192,"/size":236,"@id":"RtlpHpLargeAllocationDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1037796,"/size":156,"@id":"RtlpHpStackTraceEnable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529284,"/size":188,"@id":"RtlpUninitializeAssemblyStorageMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297556,"/size":56,"@id":"StringToGuidNoBrackets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661914,"/size":24,"@id":"TppPoolpDereferenceGlobalPool$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587568,"/size":64,"@id":"strrchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587376,"/size":64,"@id":"strrchr"}

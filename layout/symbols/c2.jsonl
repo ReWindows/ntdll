@@ -1,11 +1,11 @@
 {"/rva":1190344,"/size":0,"/vaddr":6443641288,"@id":"??_C@_04BEADLPGM@INFO?$AA@"}
 {"/rva":1133192,"/size":0,"/vaddr":6443584136,"@id":"??_C@_0BL@OEJMHOGE@SE_GetProcAddressForCaller?$AA@"}
 {"/rva":289968,"/size":80,"/vaddr":6442740912,"@id":"EtwUnregisterTraceGuids"}
-{"/rva":1430384,"/size":0,"/vaddr":6443881328,"@id":"EtwpRegistrationTable"}
+{"/rva":1430376,"/size":0,"/vaddr":6443881320,"@id":"EtwpRegistrationTable"}
 {"/rva":530128,"/size":24,"/vaddr":6442981072,"@id":"LdrSetDllManifestProber"}
-{"/rva":833792,"/size":404,"/vaddr":6443284736,"@id":"LdrpCheckComponentOnDemandEtwEvent"}
-{"/rva":832408,"/size":408,"/vaddr":6443283352,"@id":"LdrpCorFixupImage"}
-{"/rva":844496,"/size":8355,"/vaddr":6443295440,"@id":"LdrpInitializeProcess"}
+{"/rva":833600,"/size":404,"/vaddr":6443284544,"@id":"LdrpCheckComponentOnDemandEtwEvent"}
+{"/rva":832216,"/size":408,"/vaddr":6443283160,"@id":"LdrpCorFixupImage"}
+{"/rva":844304,"/size":8355,"/vaddr":6443295248,"@id":"LdrpInitializeProcess"}
 {"/rva":632512,"/size":0,"/vaddr":6443083456,"@id":"NtAdjustPrivilegesToken"}
 {"/rva":633488,"/size":0,"/vaddr":6443084432,"@id":"NtSetValueKey"}
 {"/rva":630160,"/size":16,"/vaddr":6443081104,"@id":"NtdllDispatchMessage_A"}
@@ -17,5 +17,5 @@
 {"/rva":644208,"/size":32,"/vaddr":6443095152,"@id":"ZwSinglePhaseReject"}
 {"/rva":566816,"/size":32,"/vaddr":6443017760,"@id":"__raise_securityfailure"}
 {"/rva":603524,"/size":32,"/vaddr":6443054468,"@id":"_set_statfp"}
-{"/rva":573176,"/size":232,"/vaddr":6443024120,"@id":"_vsnwprintf_l"}
-{"/rva":574784,"/size":48,"/vaddr":6443025728,"@id":"_wcsupr"}
+{"/rva":572984,"/size":232,"/vaddr":6443023928,"@id":"_vsnwprintf_l"}
+{"/rva":574592,"/size":48,"/vaddr":6443025536,"@id":"_wcsupr"}

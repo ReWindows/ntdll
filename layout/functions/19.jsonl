@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":635600,"/size":32,"@id":"NtCreateDirectoryObjectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643440,"/size":32,"@id":"NtSetInformationWorkerFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648384,"/size":48,"@id":"RtlCompareMemoryUlong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936928,"/size":192,"@id":"RtlEmptyAtomTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936736,"/size":192,"@id":"RtlEmptyAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522464,"/size":160,"@id":"RtlEqualString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":941568,"/size":64,"@id":"RtlFindLongestRunClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941376,"/size":64,"@id":"RtlFindLongestRunClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216128,"/size":136,"@id":"RtlGetFullPathName_UEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":963744,"/size":128,"@id":"RtlGetProcessHeaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963552,"/size":128,"@id":"RtlGetProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302208,"/size":80,"@id":"RtlSetEnvironmentVariable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":919200,"/size":144,"@id":"RtlSidEqualLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919008,"/size":144,"@id":"RtlSidEqualLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998524,"/size":109,"@id":"RtlpHeapTrkGenerateHashRandoms"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412392,"/size":312,"@id":"SwapSplayLinks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344272,"/size":320,"@id":"TpSimpleTryPost"}

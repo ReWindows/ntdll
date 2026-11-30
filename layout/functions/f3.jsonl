@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":643344,"/size":32,"@id":"NtSetInformationTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540144,"/size":272,"@id":"PssNtFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1110416,"/size":105,"@id":"RtlFreeMemoryBlockLookaside"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937552,"/size":80,"@id":"RtlResetMemoryZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937360,"/size":80,"@id":"RtlResetMemoryZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269424,"/size":96,"@id":"RtlUnlockMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998636,"/size":159,"@id":"RtlpHeapTrkHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44124,"/size":576,"@id":"RtlpHpAllocVA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106956,"/size":244,"@id":"RtlpHpSegFreeRangeInsert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":879408,"/size":48,"@id":"RtlpWow64SuspendWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":879216,"/size":48,"@id":"RtlpWow64SuspendWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666474,"/size":65,"@id":"TpAllocCleanupGroup$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192244,"/size":69,"@id":"_MuiRegAllocArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449460,"/size":320,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}

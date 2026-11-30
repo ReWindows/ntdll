@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16384,"/size":48,"@id":"LdrQueryProcessModuleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832304,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832112,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635824,"/size":32,"@id":"NtCreateJobSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640624,"/size":32,"@id":"NtQueryInformationAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644176,"/size":32,"@id":"NtSignalAndWaitForSingleObject"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123708,"/size":340,"@id":"RtlpGetCachedPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1037952,"/size":208,"@id":"RtlpHpStackTraceEtwCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1020036,"/size":152,"@id":"RtlpMuiRegCreateStringPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893148,"/size":111,"@id":"RtlpPlaceActivationContextOnLiveList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":892956,"/size":111,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134592,"/size":60,"@id":"TppWorkCallbackEpilog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579520,"/size":1088,"@id":"sin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579328,"/size":1088,"@id":"sin"}

@@ -2,7 +2,7 @@
 {"/rva":1202144,"/size":0,"/vaddr":6443653088,"@id":"??_C@_0ED@FIHNAPML@Querying?5the?5active?5activation?5c@"}
 {"/rva":1132720,"/size":0,"/vaddr":6443583664,"@id":"??_C@_1DI@KINILAEE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAM?$AAa?$AAp?$AAp?$AAi?$AAn?$AAg?$AAS?$AAi?$AAz?$AAe?$AA?5?$AAE?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1154896,"/size":0,"/vaddr":6443605840,"@id":"??_C@_1GG@PEPDLAMB@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn?$AAg?$AAA?$AAn?$AAd?$AAL@"}
-{"/rva":875456,"/size":80,"/vaddr":6443326400,"@id":"AVrfpSetProcessVerifierOptions"}
+{"/rva":875264,"/size":80,"/vaddr":6443326208,"@id":"AVrfpSetProcessVerifierOptions"}
 {"/rva":526784,"/size":80,"/vaddr":6442977728,"@id":"EtwGetTraceLoggerHandle"}
 {"/rva":6624,"/size":60,"/vaddr":6442457568,"@id":"EtwLogTraceEvent"}
 {"/rva":1193264,"/size":0,"/vaddr":6443644208,"@id":"FatalUserCallbackException"}
@@ -14,14 +14,14 @@
 {"/rva":1005632,"/size":192,"/vaddr":6443456576,"@id":"NormBuffer__Insert"}
 {"/rva":642256,"/size":0,"/vaddr":6443093200,"@id":"NtRestoreKey"}
 {"/rva":485264,"/size":16,"/vaddr":6442936208,"@id":"RtlCopyLuid"}
-{"/rva":917488,"/size":48,"/vaddr":6443368432,"@id":"RtlCopyLuidAndAttributesArray"}
+{"/rva":917296,"/size":48,"/vaddr":6443368240,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/procedure_size":18,"/rva":665947,"/size":18,"/vaddr":6443116891,"@id":"RtlCreateUserStack$filt$0"}
 {"/rva":1052520,"/size":383,"/vaddr":6443503464,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/rva":218592,"/size":1504,"/vaddr":6442669536,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
 {"/rva":645568,"/size":80,"/vaddr":6443096512,"@id":"RtlInterlockedPushListSList"}
-{"/rva":893312,"/size":40,"/vaddr":6443344256,"@id":"RtlIsActivationContextActive"}
+{"/rva":893120,"/size":40,"/vaddr":6443344064,"@id":"RtlIsActivationContextActive"}
 {"/rva":1010608,"/size":64,"/vaddr":6443461552,"@id":"RtlStdDeleteStackDatabase"}
-{"/rva":985216,"/size":152,"/vaddr":6443436160,"@id":"RtlpGetHeapBlock"}
+{"/rva":985024,"/size":152,"/vaddr":6443435968,"@id":"RtlpGetHeapBlock"}
 {"/rva":1034220,"/size":156,"/vaddr":6443485164,"@id":"RtlpHeapLogRangeCreate"}
 {"/rva":376908,"/size":68,"/vaddr":6442827852,"@id":"RtlpHpSegHeapAddSegment"}
 {"/rva":1042916,"/size":160,"/vaddr":6443493860,"@id":"RtlpLogHeapSubSegmentActivate"}

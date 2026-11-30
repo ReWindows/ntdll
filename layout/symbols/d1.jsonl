@@ -14,7 +14,7 @@
 {"/rva":642928,"/size":0,"/vaddr":6443093872,"@id":"NtSetDefaultUILanguage"}
 {"/rva":535472,"/size":32,"/vaddr":6442986416,"@id":"RtlGetSecurityDescriptorRMControl"}
 {"/rva":20400,"/size":2112,"/vaddr":6442471344,"@id":"RtlRaiseException"}
-{"/procedure_size":114,"/rva":881285,"/size":114,"/vaddr":6443332229,"@id":"RtlReportExceptionEx$fin$0"}
+{"/procedure_size":114,"/rva":881093,"/size":114,"/vaddr":6443332037,"@id":"RtlReportExceptionEx$fin$0"}
 {"/rva":379368,"/size":24,"/vaddr":6442830312,"@id":"RtlpCSparseBitmapUnlock"}
 {"/rva":1430152,"/size":0,"/vaddr":6443881096,"@id":"RtlpFreezeTimeBias"}
 {"/rva":1119408,"/size":0,"/vaddr":6443570352,"@id":"RtlpHeapHeaderFieldOffsets"}
@@ -22,9 +22,9 @@
 {"/rva":1430224,"/size":0,"/vaddr":6443881168,"@id":"RtlpHpStackTrackingContext"}
 {"/rva":1014608,"/size":224,"/vaddr":6443465552,"@id":"RtlpInitRandomExVector"}
 {"/rva":269660,"/size":68,"/vaddr":6442720604,"@id":"RtlpUnregisterLockedMemoryZone"}
-{"/rva":939248,"/size":160,"/vaddr":6443390192,"@id":"RtlpWow64SelectSystem32PathInternal"}
+{"/rva":939056,"/size":160,"/vaddr":6443390000,"@id":"RtlpWow64SelectSystem32PathInternal"}
 {"/rva":633776,"/size":32,"/vaddr":6443084720,"@id":"ZwAddBootEntry"}
 {"/rva":637392,"/size":32,"/vaddr":6443088336,"@id":"ZwEnumerateTransactionObject"}
 {"/rva":638032,"/size":32,"/vaddr":6443088976,"@id":"ZwGetDevicePowerState"}
-{"/procedure_size":155,"/rva":580608,"/size":155,"/vaddr":6443031552,"@id":"sin_piby4"}
+{"/procedure_size":155,"/rva":580416,"/size":155,"/vaddr":6443031360,"@id":"sin_piby4"}
 {"/rva":590400,"/size":80,"/vaddr":6443041344,"@id":"wcsncat"}

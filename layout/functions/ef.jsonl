@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":645520,"/size":48,"@id":"ExpInterlockedFlushSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825984,"/size":16,"@id":"LdrCallEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":908064,"/size":8,"@id":"LdrProcessRelocationBlockEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":907872,"/size":8,"@id":"LdrProcessRelocationBlockEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241828,"/size":92,"@id":"LdrpIsSecurityEtwLoggingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1049396,"/size":188,"@id":"RtlDebugDestroyHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382736,"/size":32,"@id":"RtlFlushHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823520,"/size":352,"@id":"RtlReadThreadProfilingData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566400,"/size":128,"@id":"RtlResetNtUserPfn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966896,"/size":304,"@id":"RtlValidateProcessHeaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967200,"/size":8,"@id":"RtlWalkHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":879040,"/size":48,"@id":"RtlWow64GetThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966704,"/size":304,"@id":"RtlValidateProcessHeaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967008,"/size":8,"@id":"RtlWalkHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878848,"/size":48,"@id":"RtlWow64GetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396800,"/size":100,"@id":"RtlpHpLargeAllocSetExtraPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071428,"/size":116,"@id":"RtlpHpLargeAllocationProtect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564916,"/size":348,"@id":"RtlpLoadInstallLanguageFallback"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":532864,"/size":96,"@id":"TpWaitForIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502328,"/size":60,"@id":"TppCallbackCheckThreadBeforeCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032168,"/size":316,"@id":"_RtlpMuiRegValidatePartialLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":573600,"/size":128,"@id":"_wcslwr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573408,"/size":128,"@id":"_wcslwr_s"}

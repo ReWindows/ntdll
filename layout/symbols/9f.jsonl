@@ -10,7 +10,7 @@
 {"/rva":533968,"/size":96,"/vaddr":6442984912,"@id":"RtlDestroyMemoryBlockLookaside"}
 {"/rva":503232,"/size":28,"/vaddr":6442954176,"@id":"RtlGetControlSecurityDescriptor"}
 {"/procedure_size":33,"/rva":666695,"/size":33,"/vaddr":6443117639,"@id":"RtlQueryWnfStateDataWithExplicitScope$filt$0"}
-{"/rva":856224,"/size":0,"/vaddr":6443307168,"@id":"RtlUnlockMemoryStreamRegion"}
+{"/rva":856032,"/size":0,"/vaddr":6443306976,"@id":"RtlUnlockMemoryStreamRegion"}
 {"/rva":522624,"/size":48,"/vaddr":6442973568,"@id":"RtlUpperChar"}
 {"/rva":380508,"/size":40,"/vaddr":6442831452,"@id":"RtlpHpCalculateAllocSize"}
 {"/rva":1429504,"/size":0,"/vaddr":6443880448,"@id":"RtlpHpHeapFeatures"}
@@ -18,7 +18,7 @@
 {"/rva":191916,"/size":328,"/vaddr":6442642860,"@id":"RtlpMuiRegGetInstalledLanguageIndexByLangId"}
 {"/rva":1503940,"/size":0,"/vaddr":6443954884,"@id":"RtlpProtectedPoliciesTotalCount"}
 {"/procedure_size":37,"/rva":660304,"/size":37,"/vaddr":6443111248,"@id":"TppWorkerThread$fin$7"}
-{"/rva":884680,"/size":108,"/vaddr":6443335624,"@id":"WerpCreateCompletionEvent"}
+{"/rva":884488,"/size":108,"/vaddr":6443335432,"@id":"WerpCreateCompletionEvent"}
 {"/rva":638512,"/size":32,"/vaddr":6443089456,"@id":"ZwListenPort"}
 {"/rva":639984,"/size":32,"/vaddr":6443090928,"@id":"ZwPlugPlayControl"}
 {"/rva":641136,"/size":32,"/vaddr":6443092080,"@id":"ZwQueryOpenSubKeysEx"}
