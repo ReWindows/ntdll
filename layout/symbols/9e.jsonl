@@ -1,5 +1,5 @@
 {"/rva":1254024,"/size":0,"/vaddr":6443704968,"@id":"??_C@_1BC@KHIEHEMG@?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4?$AA?$AA@"}
-{"/rva":1236744,"/size":0,"/vaddr":6443687688,"@id":"??_C@_1BI@CLFLIEOH@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAF?$AAl?$AAa?$AAg?$AA2?$AA?$AA@"}
+{"/rva":1236632,"/size":0,"/vaddr":6443687576,"@id":"??_C@_1BI@CLFLIEOH@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAF?$AAl?$AAa?$AAg?$AA2?$AA?$AA@"}
 {"/rva":1170144,"/size":0,"/vaddr":6443621088,"@id":"??_C@_1JK@FKEAKDJE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":215664,"/size":80,"/vaddr":6442666608,"@id":"LdrFindEntryForAddress"}
 {"/rva":853392,"/size":68,"/vaddr":6443304336,"@id":"LdrResolveDelayLoadsFromDll"}
@@ -10,16 +10,16 @@
 {"/rva":661936,"/size":0,"/vaddr":6443112880,"@id":"NtLoadDriver"}
 {"/rva":663952,"/size":0,"/vaddr":6443114896,"@id":"NtQueryEaFile"}
 {"/rva":654624,"/size":0,"/vaddr":6443105568,"@id":"NtWaitForMultipleObjects32"}
-{"/rva":1128308,"/size":1396,"/vaddr":6443579252,"@id":"PsspDuplicateSnapshotLocalToRemote"}
+{"/rva":1127956,"/size":1396,"/vaddr":6443578900,"@id":"PsspDuplicateSnapshotLocalToRemote"}
 {"/rva":468112,"/size":384,"/vaddr":6442919056,"@id":"RtlAddMandatoryAce"}
 {"/rva":457728,"/size":192,"/vaddr":6442908672,"@id":"RtlEnumerateEntryHashTable"}
 {"/rva":668800,"/size":16,"/vaddr":6443119744,"@id":"RtlFirstEntrySList"}
-{"/rva":1225592,"/size":0,"/vaddr":6443676536,"@id":"RtlIsSystemAceType"}
+{"/rva":1225480,"/size":0,"/vaddr":6443676424,"@id":"RtlIsSystemAceType"}
 {"/rva":340240,"/size":36,"/vaddr":6442791184,"@id":"RtlQueryRegistryValuesEx"}
 {"/rva":449072,"/size":212,"/vaddr":6442900016,"@id":"RtlReleaseResource"}
-{"/rva":977840,"/size":336,"/vaddr":6443428784,"@id":"RtlpAutoCompleteLanguageFallback"}
+{"/rva":977488,"/size":336,"/vaddr":6443428432,"@id":"RtlpAutoCompleteLanguageFallback"}
 {"/rva":473336,"/size":48,"/vaddr":6442924280,"@id":"TppItePush"}
-{"/rva":909776,"/size":364,"/vaddr":6443360720,"@id":"WerpCreateCrashDataSection"}
+{"/rva":909728,"/size":364,"/vaddr":6443360672,"@id":"WerpCreateCrashDataSection"}
 {"/rva":668368,"/size":32,"/vaddr":6443119312,"@id":"ZwVdmControl"}
 {"/rva":555760,"/size":16,"/vaddr":6443006704,"@id":"_filwbuf_s"}
 {"/rva":590240,"/size":48,"/vaddr":6443041184,"@id":"isxdigit"}

@@ -1,6 +1,6 @@
 {"/rva":1283288,"/size":0,"/vaddr":6443734232,"@id":"??_C@_0BI@BLDENADN@AllocatorBackTraceIndex?$AA@"}
 {"/rva":1253008,"/size":0,"/vaddr":6443703952,"@id":"??_C@_0DA@GALAENKK@RTL?3?5Acquire?5Shared?5Sem?5Timeout?5@"}
-{"/rva":1248784,"/size":0,"/vaddr":6443699728,"@id":"??_C@_0GF@KJOPMKPI@RtlpLocateActivationContextSecti@"}
+{"/rva":1248672,"/size":0,"/vaddr":6443699616,"@id":"??_C@_0GF@KJOPMKPI@RtlpLocateActivationContextSecti@"}
 {"/rva":543872,"/size":96,"/vaddr":6442994816,"@id":"EtwpGetMaxLogger"}
 {"/rva":668800,"/size":0,"/vaddr":6443119744,"@id":"FirstEntrySList"}
 {"/rva":43344,"/size":272,"/vaddr":6442494288,"@id":"LdrpFindLoadedDllByNameLockHeld"}
@@ -10,16 +10,16 @@
 {"/rva":555184,"/size":96,"/vaddr":6443006128,"@id":"RtlDestroyMemoryBlockLookaside"}
 {"/rva":521216,"/size":48,"/vaddr":6442972160,"@id":"RtlGetControlSecurityDescriptor"}
 {"/procedure_size":33,"/rva":691460,"/size":33,"/vaddr":6443142404,"@id":"RtlQueryWnfStateDataWithExplicitScope$filt$0"}
-{"/rva":880608,"/size":0,"/vaddr":6443331552,"@id":"RtlUnlockMemoryStreamRegion"}
+{"/rva":880560,"/size":0,"/vaddr":6443331504,"@id":"RtlUnlockMemoryStreamRegion"}
 {"/rva":478032,"/size":20,"/vaddr":6442928976,"@id":"RtlUpperChar"}
 {"/rva":238112,"/size":88,"/vaddr":6442689056,"@id":"RtlpFindMessageInTable"}
 {"/rva":410932,"/size":44,"/vaddr":6442861876,"@id":"RtlpHpCalculateAllocSize"}
-{"/rva":1466448,"/size":0,"/vaddr":6443917392,"@id":"RtlpHpHeapFeatures"}
+{"/rva":1466480,"/size":0,"/vaddr":6443917424,"@id":"RtlpHpHeapFeatures"}
 {"/rva":1150208,"/size":0,"/vaddr":6443601152,"@id":"RtlpMemoryBlockLookasideCriticalRoutines"}
 {"/rva":260564,"/size":332,"/vaddr":6442711508,"@id":"RtlpMuiRegGetInstalledLanguageIndexByLangId"}
 {"/rva":1540828,"/size":0,"/vaddr":6443991772,"@id":"RtlpProtectedPoliciesTotalCount"}
 {"/procedure_size":37,"/rva":683698,"/size":37,"/vaddr":6443134642,"@id":"TppWorkerThread$fin$7"}
-{"/rva":909660,"/size":116,"/vaddr":6443360604,"@id":"WerpCreateCompletionEvent"}
+{"/rva":909612,"/size":116,"/vaddr":6443360556,"@id":"WerpCreateCompletionEvent"}
 {"/rva":661904,"/size":32,"/vaddr":6443112848,"@id":"ZwListenPort"}
 {"/rva":663376,"/size":32,"/vaddr":6443114320,"@id":"ZwPlugPlayControl"}
 {"/rva":664528,"/size":32,"/vaddr":6443115472,"@id":"ZwQueryOpenSubKeysEx"}

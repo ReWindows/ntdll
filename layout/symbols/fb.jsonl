@@ -1,6 +1,6 @@
-{"/rva":1231376,"/size":0,"/vaddr":6443682320,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule?$AA@"}
-{"/rva":1212888,"/size":0,"/vaddr":6443663832,"@id":"??_C@_1CA@HFHJBLGP@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAX?$AAB?$AAo?$AAx?$AAS?$AAR?$AAA?$AA?$AA@"}
-{"/rva":899864,"/size":204,"/vaddr":6443350808,"@id":"AVrfpQueryProcessVerifierOptions"}
+{"/rva":1231264,"/size":0,"/vaddr":6443682208,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule?$AA@"}
+{"/rva":1212776,"/size":0,"/vaddr":6443663720,"@id":"??_C@_1CA@HFHJBLGP@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAX?$AAB?$AAo?$AAx?$AAS?$AAR?$AAA?$AA?$AA@"}
+{"/rva":899816,"/size":204,"/vaddr":6443350760,"@id":"AVrfpQueryProcessVerifierOptions"}
 {"/rva":299472,"/size":208,"/vaddr":6442750416,"@id":"A_SHAUpdate"}
 {"/rva":133944,"/size":376,"/vaddr":6442584888,"@id":"EtwpRegisterProvider"}
 {"/rva":649580,"/size":292,"/vaddr":6443100524,"@id":"LdrpCompareResourceNamesWithValidation"}
@@ -8,13 +8,13 @@
 {"/rva":219768,"/size":300,"/vaddr":6442670712,"@id":"LdrpWriteBackProtectedDelayLoad"}
 {"/rva":658512,"/size":0,"/vaddr":6443109456,"@id":"NtCommitComplete"}
 {"/rva":653088,"/size":16,"/vaddr":6443104032,"@id":"NtdllButtonWndProc_W"}
-{"/rva":1458816,"/size":0,"/vaddr":6443909760,"@id":"OemDefaultChar"}
-{"/rva":1017008,"/size":64,"/vaddr":6443467952,"@id":"RtlGetConsoleSessionForegroundProcessId"}
+{"/rva":1458848,"/size":0,"/vaddr":6443909792,"@id":"OemDefaultChar"}
+{"/rva":1016656,"/size":64,"/vaddr":6443467600,"@id":"RtlGetConsoleSessionForegroundProcessId"}
 {"/rva":6336,"/size":220,"/vaddr":6442457280,"@id":"RtlLargeIntegerToChar"}
-{"/rva":886304,"/size":784,"/vaddr":6443337248,"@id":"RtlQuerySecurityObject"}
+{"/rva":886256,"/size":784,"/vaddr":6443337200,"@id":"RtlQuerySecurityObject"}
 {"/rva":559824,"/size":0,"/vaddr":6443010768,"@id":"RtlWow64CallFunction64"}
 {"/rva":568268,"/size":404,"/vaddr":6443019212,"@id":"RtlpAddKnownObjectAce"}
-{"/rva":1457664,"/size":0,"/vaddr":6443908608,"@id":"RtlpForceCSDebugInfoCreation"}
+{"/rva":1457696,"/size":0,"/vaddr":6443908640,"@id":"RtlpForceCSDebugInfoCreation"}
 {"/rva":532528,"/size":260,"/vaddr":6442983472,"@id":"RtlpModuleEnumeratorCallback"}
 {"/rva":530680,"/size":40,"/vaddr":6442981624,"@id":"RtlpValidateSidBuffer"}
 {"/rva":197832,"/size":252,"/vaddr":6442648776,"@id":"TppCallbackMayRunLongProlog"}

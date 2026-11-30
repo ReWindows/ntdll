@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":155380,"/size":180,"@id":"ApiSetpSearchForApiSetHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1106234,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1105882,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370164,"/size":76,"@id":"EtwpFreeStreamIndexMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553424,"/size":224,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215744,"/size":256,"@id":"LdrpFindLoadedDllByAddress"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":418876,"/size":128,"@id":"RtlpHpLargeAllocSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262124,"/size":148,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362404,"/size":76,"@id":"RtlpOptimizeConditionVariableWaitList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954784,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954432,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548748,"/size":92,"@id":"RtlpUpdateUCRIndexInsert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":910888,"/size":120,"@id":"SetAssertBufferPtrinPeb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":910840,"/size":120,"@id":"SetAssertBufferPtrinPeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88996,"/size":80,"@id":"TppCheckForTransactions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201104,"/size":96,"@id":"TppIopValidateIo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593680,"/size":28,"@id":"_vscprintf"}

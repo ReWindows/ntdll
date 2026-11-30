@@ -3,8 +3,8 @@
 {"/rva":1277156,"/size":0,"/vaddr":6443728100,"@id":"??_C@_15NDBANMBJ@?$AAh?$AAs?$AA?$AA@"}
 {"/rva":1167976,"/size":0,"/vaddr":6443618920,"@id":"??_C@_1BC@EHCEHCFN@?$AAC?$AAA?$AAP?$AAT?$AAU?$AAR?$AAE?$AA?$AA?$AA?$AA@"}
 {"/rva":1165416,"/size":0,"/vaddr":6443616360,"@id":"??_C@_1BE@BNDIFIKI@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":1186144,"/size":0,"/vaddr":6443637088,"@id":"?AppModelPolicy_PolicyValue_Table@?1??AppModelPolicy_GetPolicy_Internal@@9@9"}
-{"/rva":898652,"/size":808,"/vaddr":6443349596,"@id":"AVrfpLoadAndInitializeProvider"}
+{"/rva":1186032,"/size":0,"/vaddr":6443636976,"@id":"?AppModelPolicy_PolicyValue_Table@?1??AppModelPolicy_GetPolicy_Internal@@9@9"}
+{"/rva":898604,"/size":808,"/vaddr":6443349548,"@id":"AVrfpLoadAndInitializeProvider"}
 {"/rva":1150688,"/size":0,"/vaddr":6443601632,"@id":"LdrpCriticalLoaderFunctions"}
 {"/rva":158192,"/size":176,"/vaddr":6442609136,"@id":"LdrpFastpthReloadedDll"}
 {"/rva":666896,"/size":0,"/vaddr":6443117840,"@id":"NtSetIoCompletion"}
@@ -12,12 +12,12 @@
 {"/procedure_size":29,"/rva":691077,"/size":29,"/vaddr":6443142021,"@id":"RtlCheckHeldCriticalSections$fin$0"}
 {"/rva":11040,"/size":784,"/vaddr":6442461984,"@id":"RtlComputePrivatizedDllName_U"}
 {"/rva":543456,"/size":224,"/vaddr":6442994400,"@id":"RtlCreateBoundaryDescriptor"}
-{"/rva":877872,"/size":68,"/vaddr":6443328816,"@id":"RtlGetNtVersionNumbers"}
+{"/rva":877824,"/size":68,"/vaddr":6443328768,"@id":"RtlGetNtVersionNumbers"}
 {"/rva":496976,"/size":172,"/vaddr":6442947920,"@id":"RtlLockMemoryZone"}
 {"/rva":217644,"/size":276,"/vaddr":6442668588,"@id":"RtlpGetMUIRedirectedFilePath"}
-{"/rva":914312,"/size":172,"/vaddr":6443365256,"@id":"RtlpWnfETWEventSubscribe"}
+{"/rva":914264,"/size":172,"/vaddr":6443365208,"@id":"RtlpWnfETWEventSubscribe"}
 {"/rva":567356,"/size":100,"/vaddr":6443018300,"@id":"TppQueueRemoveHead"}
 {"/rva":655136,"/size":32,"/vaddr":6443106080,"@id":"ZwUnmapViewOfSection"}
-{"/rva":1226016,"/size":0,"/vaddr":6443676960,"@id":"_TraceLoggingMetadata"}
+{"/rva":1225904,"/size":0,"/vaddr":6443676848,"@id":"_TraceLoggingMetadata"}
 {"/rva":1167208,"/size":0,"/vaddr":6443618152,"@id":"szDaylightStart"}
 {"/rva":635424,"/size":160,"/vaddr":6443086368,"@id":"wcscat_s"}

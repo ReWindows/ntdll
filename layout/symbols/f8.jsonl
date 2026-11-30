@@ -1,7 +1,7 @@
 {"/rva":1283960,"/size":0,"/vaddr":6443734904,"@id":"??_C@_0CO@DOLLCJPN@Invalid?5allocation?5size?5?9?5?$CFIx?5?$CIe@"}
 {"/rva":1280344,"/size":0,"/vaddr":6443731288,"@id":"??_C@_0DH@CLALMMLF@?$CK?$CK?$CK?5RtlpMuiRegLoadLicInformation@"}
 {"/rva":1179280,"/size":0,"/vaddr":6443630224,"@id":"??_C@_0DP@NBPADFJL@LDR?3MRDATA?3?5Process?5initializati@"}
-{"/rva":901000,"/size":2232,"/vaddr":6443351944,"@id":"AvrfMiniLoadDll"}
+{"/rva":900952,"/size":2232,"/vaddr":6443351896,"@id":"AvrfMiniLoadDll"}
 {"/rva":557748,"/size":252,"/vaddr":6443008692,"@id":"EtwpGenerateFileName"}
 {"/rva":860716,"/size":132,"/vaddr":6443311660,"@id":"InitSecurityCookie"}
 {"/rva":669328,"/size":144,"/vaddr":6443120272,"@id":"KiUserCallbackDispatcherHandler"}
@@ -12,15 +12,15 @@
 {"/procedure_size":139,"/rva":691653,"/size":139,"/vaddr":6443142597,"@id":"PssNtValidateDescriptor$filt$0"}
 {"/rva":436416,"/size":144,"/vaddr":6442887360,"@id":"RtlBackoff"}
 {"/rva":449760,"/size":128,"/vaddr":6442900704,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/rva":1000656,"/size":16,"/vaddr":6443451600,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/rva":1000304,"/size":16,"/vaddr":6443451248,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/rva":457488,"/size":76,"/vaddr":6442908432,"@id":"RtlLookupEntryHashTable"}
 {"/rva":280992,"/size":96,"/vaddr":6442731936,"@id":"RtlSetGroupSecurityDescriptor"}
-{"/rva":880608,"/size":0,"/vaddr":6443331552,"@id":"RtlSetMemoryStreamSize"}
+{"/rva":880560,"/size":0,"/vaddr":6443331504,"@id":"RtlSetMemoryStreamSize"}
 {"/rva":414364,"/size":88,"/vaddr":6442865308,"@id":"RtlSparseArrayElementAllocated"}
 {"/rva":443696,"/size":48,"/vaddr":6442894640,"@id":"RtlSubtreePredecessor"}
 {"/rva":408916,"/size":244,"/vaddr":6442859860,"@id":"RtlpHpVsContextInitialize"}
 {"/rva":1440376,"/size":0,"/vaddr":6443891320,"@id":"RtlpSecMemListHead"}
-{"/rva":1117872,"/size":152,"/vaddr":6443568816,"@id":"SbpParseFuncName"}
+{"/rva":1117520,"/size":152,"/vaddr":6443568464,"@id":"SbpParseFuncName"}
 {"/procedure_size":82,"/rva":685724,"/size":82,"/vaddr":6443136668,"@id":"TpAllocWork$fin$0"}
 {"/rva":84212,"/size":40,"/vaddr":6442535156,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":860544,"/size":40,"/vaddr":6443311488,"@id":"VsmEnclaveTelemetryInitOnce"}
@@ -28,4 +28,4 @@
 {"/rva":1455172,"/size":0,"/vaddr":6443906116,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUgsivzwklloUmgwooUwzbglmzUlyquivUznwGEUgkkOlyq@tp"}
 {"/rva":629032,"/size":16,"/vaddr":6443079976,"@id":"_flswbuf"}
 {"/rva":594176,"/size":28,"/vaddr":6443045120,"@id":"_vsnprintf"}
-{"/rva":1467593,"/size":0,"/vaddr":6443918537,"@id":"g_SxsKeepActivationContextsAlive"}
+{"/rva":1467625,"/size":0,"/vaddr":6443918569,"@id":"g_SxsKeepActivationContextsAlive"}

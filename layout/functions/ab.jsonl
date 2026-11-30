@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1108344,"/size":104,"@id":"EtwpFindAndLockBufferForFlushing"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1109104,"/size":212,"@id":"EtwpIncrementUmLoggerFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1107992,"/size":104,"@id":"EtwpFindAndLockBufferForFlushing"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108752,"/size":212,"@id":"EtwpIncrementUmLoggerFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359404,"/size":112,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233784,"/size":360,"@id":"LdrpResCompareResourceNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657776,"/size":32,"@id":"NtAlpcCreateSecurityContext"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":507760,"/size":16,"@id":"RtlImpersonateSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670784,"/size":816,"@id":"RtlRestoreContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321424,"/size":128,"@id":"RtlRestoreLastWin32Error"}
-{"/cfg_edges":[],"/instructions":[],"/rva":903664,"/size":128,"@id":"RtlWow64GetSharedInfoProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":903616,"/size":128,"@id":"RtlWow64GetSharedInfoProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569964,"/size":532,"@id":"RtlpComputeMergedAcl2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074304,"/size":12,"@id":"RtlpProtectInvertedFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116640,"/size":332,"@id":"RtlpTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1073952,"/size":12,"@id":"RtlpProtectInvertedFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116288,"/size":332,"@id":"RtlpTpIoCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206768,"/size":112,"@id":"TpReleaseAlpcCompletion"}
