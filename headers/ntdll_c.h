@@ -1503,6 +1503,8 @@ extern "C" {
 // Export: RtlDeleteTimerQueue (ABI unverified)
 // Export: RtlSetTimer (ABI unverified)
 // Export: SbExecuteProcedure (ABI unverified)
+// Export: ApiSetGetImplementationHost (ABI unverified)
+// Export: ApiSetQuerySchema (ABI unverified)
 // Export: CsrSetPriorityClass (ABI unverified)
 // Export: LdrGetFailureData (ABI unverified)
 // Export: LdrHotPatchNotify (ABI unverified)
