@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":705985,"/size":43,"@id":"LdrShutdownThread$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926456,"/size":120,"@id":"LdrpLocateMrdata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684192,"/size":32,"@id":"NtReplaceKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709567,"/size":203,"@id":"RtlCreateTagHeap$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705857,"/size":43,"@id":"LdrShutdownThread$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":925704,"/size":120,"@id":"LdrpLocateMrdata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684064,"/size":32,"@id":"NtReplaceKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709439,"/size":203,"@id":"RtlCreateTagHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458144,"/size":624,"@id":"RtlCreateTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1075636,"/size":467,"@id":"RtlDebugSizeHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074884,"/size":467,"@id":"RtlDebugSizeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404400,"/size":64,"@id":"RtlIsValidIndexHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597632,"/size":192,"@id":"RtlRestoreThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":574628,"/size":70,"@id":"RtlpGetCorrelationVectorLastDotPosition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1178116,"/size":116,"@id":"RtlpHpLfhOwnerListLockUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1177364,"/size":116,"@id":"RtlpHpLfhOwnerListLockUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365492,"/size":716,"@id":"RtlpHpLfhSubsegmentWalk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154264,"/size":44,"@id":"RtlpIsSubSegmentReuseable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193608,"/size":280,"@id":"RtlpMoveHeapBetweenLists"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":185648,"/size":940,"@id":"RtlpSubSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336368,"/size":32,"@id":"RtlpVerGetConditionMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539220,"/size":156,"@id":"RtlpWnfRegisterTpNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703486,"/size":56,"@id":"TppWorkpFree$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703358,"/size":56,"@id":"TppWorkpFree$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664192,"/size":124,"@id":"_swinput_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":629472,"/size":64,"@id":"wcsrchr"}
