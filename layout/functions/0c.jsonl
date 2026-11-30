@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":717363,"/size":86,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717427,"/size":86,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88768,"/size":48,"@id":"LdrpLogDllState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538972,"/size":180,"@id":"LdrpReleaseTlsEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679184,"/size":32,"@id":"NtCallbackReturn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684576,"/size":32,"@id":"NtCreatePrivateNamespace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693216,"/size":32,"@id":"NtWaitForAlertByThreadId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679200,"/size":32,"@id":"NtCallbackReturn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684592,"/size":32,"@id":"NtCreatePrivateNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693232,"/size":32,"@id":"NtWaitForAlertByThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65056,"/size":48,"@id":"RtlIsDosDeviceName_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":929072,"/size":96,"@id":"RtlResetMemoryBlockLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929136,"/size":96,"@id":"RtlResetMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327904,"/size":164,"@id":"RtlSetBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36272,"/size":144,"@id":"RtlpComputeSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259524,"/size":764,"@id":"RtlpGenerateInheritedAce"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":569616,"/size":304,"@id":"RtlpGetVolumeHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255868,"/size":576,"@id":"RtlpHpSegPageRangeCoalesce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181120,"/size":192,"@id":"SbAtomicCaptureContextGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622912,"/size":32,"@id":"_wtol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623104,"/size":32,"@id":"_wtol"}

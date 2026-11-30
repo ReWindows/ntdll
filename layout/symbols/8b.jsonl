@@ -1,5 +1,5 @@
 {"/rva":1112544,"/size":0,"/vaddr":6443563488,"@id":"??_C@_1DG@HCPBKMAB@?$AAS?$AAt?$AAa?$AAc?$AAk?$AAT?$AAr?$AAa?$AAc?$AAe?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAS?$AAi?$AAz?$AAe?$AAI?$AAn?$AAM?$AAb?$AA?$AA@"}
-{"/rva":852192,"/size":16,"/vaddr":6443303136,"@id":"DbgUiConvertStateChangeStructure"}
+{"/rva":852256,"/size":16,"/vaddr":6443303200,"@id":"DbgUiConvertStateChangeStructure"}
 {"/rva":1156712,"/size":0,"/vaddr":6443607656,"@id":"EtwpOneSecond"}
 {"/rva":1376016,"/size":0,"/vaddr":6443826960,"@id":"Kernel32ThreadInitThunkFunction"}
 {"/rva":499120,"/size":188,"/vaddr":6442950064,"@id":"LdrEnumerateLoadedModules"}
@@ -9,11 +9,11 @@
 {"/rva":73680,"/size":200,"/vaddr":6442524624,"@id":"LdrpFindLoadedDll"}
 {"/rva":552816,"/size":144,"/vaddr":6443003760,"@id":"LdrpResReportResourceAccessInternalInitOnce"}
 {"/rva":227096,"/size":1892,"/vaddr":6442678040,"@id":"LdrpResSearchResourceMappedFile"}
-{"/procedure_size":27,"/rva":714584,"/size":27,"/vaddr":6443165528,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
-{"/rva":683616,"/size":0,"/vaddr":6443134560,"@id":"NtCancelWaitCompletionPacket"}
-{"/rva":689824,"/size":0,"/vaddr":6443140768,"@id":"NtQueueApcThreadEx"}
-{"/rva":678512,"/size":16,"/vaddr":6443129456,"@id":"NtdllListBoxWndProc_W"}
-{"/rva":924124,"/size":244,"/vaddr":6443375068,"@id":"RtlFindAceBySid"}
+{"/procedure_size":27,"/rva":714648,"/size":27,"/vaddr":6443165592,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
+{"/rva":683632,"/size":0,"/vaddr":6443134576,"@id":"NtCancelWaitCompletionPacket"}
+{"/rva":689840,"/size":0,"/vaddr":6443140784,"@id":"NtQueueApcThreadEx"}
+{"/rva":678528,"/size":16,"/vaddr":6443129472,"@id":"NtdllListBoxWndProc_W"}
+{"/rva":924188,"/size":244,"/vaddr":6443375132,"@id":"RtlFindAceBySid"}
 {"/rva":584400,"/size":16,"/vaddr":6443035344,"@id":"RtlOwnerAcesPresent"}
 {"/rva":553088,"/size":176,"/vaddr":6443004032,"@id":"RtlReleasePrivilege"}
 {"/rva":455984,"/size":352,"/vaddr":6442906928,"@id":"RtlSelfRelativeToAbsoluteSD2"}
@@ -23,6 +23,6 @@
 {"/rva":258272,"/size":188,"/vaddr":6442709216,"@id":"RtlpGetSystemDefaultUILanguage"}
 {"/rva":314336,"/size":36,"/vaddr":6442765280,"@id":"RtlpHpLfhSubsegmentSetOwner"}
 {"/rva":491072,"/size":112,"/vaddr":6442942016,"@id":"TpReleaseIoCompletion"}
-{"/procedure_size":31,"/rva":716644,"/size":31,"/vaddr":6443167588,"@id":"TppCritSetThread$fin$3"}
-{"/rva":1039568,"/size":112,"/vaddr":6443490512,"@id":"TppIopCancelPendingCallbacks"}
-{"/rva":661488,"/size":144,"/vaddr":6443112432,"@id":"strcpy_s"}
+{"/procedure_size":31,"/rva":716708,"/size":31,"/vaddr":6443167652,"@id":"TppCritSetThread$fin$3"}
+{"/rva":1039632,"/size":112,"/vaddr":6443490576,"@id":"TppIopCancelPendingCallbacks"}
+{"/rva":661520,"/size":144,"/vaddr":6443112464,"@id":"strcpy_s"}
