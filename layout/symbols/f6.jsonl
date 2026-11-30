@@ -3,13 +3,13 @@
 {"/rva":1169816,"/size":0,"/vaddr":6443620760,"@id":"??_C@_17LLLMIFAB@?$AAL?$AAo?$AAg?$AA?$AA@"}
 {"/rva":1215768,"/size":0,"/vaddr":6443666712,"@id":"??_C@_1BG@PIIBHLDM@?$AAA?$AAl?$AAl?$AA?5?$AAi?$AAn?$AA?5?$AAO?$AAn?$AAe?$AA?$AA@"}
 {"/rva":1169464,"/size":0,"/vaddr":6443620408,"@id":"??_C@_1M@PFFFELPH@?$AAW?$AAi?$AAn?$AAN?$AAt?$AA?$AA@"}
-{"/rva":1456860,"/size":0,"/vaddr":6443907804,"@id":"ConditionVariableSpinCount"}
+{"/rva":1456892,"/size":0,"/vaddr":6443907836,"@id":"ConditionVariableSpinCount"}
 {"/rva":937168,"/size":48,"/vaddr":6443388112,"@id":"LdrProcessRelocationBlock"}
 {"/rva":847880,"/size":200,"/vaddr":6443298824,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/rva":405780,"/size":84,"/vaddr":6442856724,"@id":"LdrpCreateLoaderEvents"}
-{"/rva":1465032,"/size":0,"/vaddr":6443915976,"@id":"LdrpCurrentDllInitializer"}
+{"/rva":1465064,"/size":0,"/vaddr":6443916008,"@id":"LdrpCurrentDllInitializer"}
 {"/rva":854272,"/size":148,"/vaddr":6443305216,"@id":"LdrpFindDelayloadedMethodInDescriptor"}
-{"/rva":1467080,"/size":0,"/vaddr":6443918024,"@id":"LdrpMappingInfoIndex"}
+{"/rva":1467112,"/size":0,"/vaddr":6443918056,"@id":"LdrpMappingInfoIndex"}
 {"/rva":663184,"/size":0,"/vaddr":6443114128,"@id":"NtFilterTokenEx"}
 {"/rva":663920,"/size":0,"/vaddr":6443114864,"@id":"NtImpersonateAnonymousToken"}
 {"/rva":508416,"/size":536,"/vaddr":6442959360,"@id":"RtlAcquirePrivilege"}
@@ -19,7 +19,7 @@
 {"/procedure_size":331,"/rva":1024372,"/size":331,"/vaddr":6443475316,"@id":"RtlpHeapTrkDumpStacks"}
 {"/rva":532624,"/size":32,"/vaddr":6442983568,"@id":"RtlpHpSegVsAllocate"}
 {"/rva":546048,"/size":476,"/vaddr":6442996992,"@id":"RtlpRemoveVectoredHandler"}
-{"/rva":1467636,"/size":0,"/vaddr":6443918580,"@id":"RtlpShutdownProcessFlags"}
+{"/rva":1467668,"/size":0,"/vaddr":6443918612,"@id":"RtlpShutdownProcessFlags"}
 {"/rva":194432,"/size":80,"/vaddr":6442645376,"@id":"TppFreeWait"}
 {"/rva":668016,"/size":32,"/vaddr":6443118960,"@id":"ZwRollbackComplete"}
 {"/rva":668336,"/size":32,"/vaddr":6443119280,"@id":"ZwSetBootEntryOrder"}

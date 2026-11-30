@@ -1,9 +1,9 @@
 {"/rva":1109728,"/size":420,"/vaddr":6443560672,"@id":"EtwTraceEventInstance"}
-{"/rva":1455252,"/size":0,"/vaddr":6443906196,"@id":"EtwpReplySend"}
+{"/rva":1455256,"/size":0,"/vaddr":6443906200,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":694486,"/size":29,"/vaddr":6443145430,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1167400,"/size":0,"/vaddr":6443618344,"@id":"LdrpComPlusInstallRootName"}
 {"/rva":165844,"/size":220,"/vaddr":6442616788,"@id":"LdrpInitializeGraphRecurse"}
-{"/rva":1458888,"/size":0,"/vaddr":6443909832,"@id":"LoadAsDataTableBlockCount"}
+{"/rva":1458920,"/size":0,"/vaddr":6443909864,"@id":"LoadAsDataTableBlockCount"}
 {"/rva":665584,"/size":0,"/vaddr":6443116528,"@id":"NtOpenTransaction"}
 {"/rva":656736,"/size":0,"/vaddr":6443107680,"@id":"NtQueryDefaultLocale"}
 {"/rva":422544,"/size":96,"/vaddr":6442873488,"@id":"RtlCompressBufferXpressHuff"}
@@ -15,7 +15,7 @@
 {"/rva":414256,"/size":68,"/vaddr":6442865200,"@id":"RtlpHpMetadataHeapCreate"}
 {"/rva":1104480,"/size":368,"/vaddr":6443555424,"@id":"RtlpHpSegMgrCommitInitiate"}
 {"/rva":1116916,"/size":0,"/vaddr":6443567860,"@id":"RtlpTpETWCallbackEnqueue"}
-{"/rva":1466592,"/size":0,"/vaddr":6443917536,"@id":"RtlpTpIoRegistered"}
+{"/rva":1466624,"/size":0,"/vaddr":6443917568,"@id":"RtlpTpIoRegistered"}
 {"/rva":157472,"/size":0,"/vaddr":6442608416,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1186752,"/size":0,"/vaddr":6443637696,"@id":"SHA256Magic"}
 {"/rva":1120756,"/size":108,"/vaddr":6443571700,"@id":"StringCchCopyNW"}

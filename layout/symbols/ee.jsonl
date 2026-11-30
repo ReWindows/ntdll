@@ -1,9 +1,9 @@
 {"/rva":1235192,"/size":0,"/vaddr":6443686136,"@id":"??_C@_0BD@NFCOMHHO@LdrpInitShimEngine?$AA@"}
 {"/rva":1236192,"/size":0,"/vaddr":6443687136,"@id":"??_C@_0BF@FNBJIACI@LdrpTouchThreadStack?$AA@"}
-{"/rva":1283568,"/size":0,"/vaddr":6443734512,"@id":"??_C@_0L@PMBPJEGA@AlignRound?$AA@"}
+{"/rva":1283600,"/size":0,"/vaddr":6443734544,"@id":"??_C@_0L@PMBPJEGA@AlignRound?$AA@"}
 {"/rva":1253520,"/size":0,"/vaddr":6443704464,"@id":"??_C@_0P@ODEPNAEE@Resource?5?$EA?5?$CFp?6?$AA@"}
 {"/rva":1232008,"/size":0,"/vaddr":6443682952,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ?$AA?$AA@"}
-{"/rva":1467716,"/size":0,"/vaddr":6443918660,"@id":"LdrpCODScenarioTriggered"}
+{"/rva":1467748,"/size":0,"/vaddr":6443918692,"@id":"LdrpCODScenarioTriggered"}
 {"/rva":859624,"/size":260,"/vaddr":6443310568,"@id":"LdrpLogVsmEnclaveLdrCreateEnclaveTelemetry"}
 {"/rva":667856,"/size":0,"/vaddr":6443118800,"@id":"NtResetEvent"}
 {"/rva":658992,"/size":0,"/vaddr":6443109936,"@id":"NtSetInformationObject"}
@@ -12,7 +12,7 @@
 {"/rva":215392,"/size":48,"/vaddr":6442666336,"@id":"RtlDosPathNameToNtPathName_U"}
 {"/rva":853392,"/size":40,"/vaddr":6443304336,"@id":"RtlGetUnloadEventTraceEx"}
 {"/rva":1255520,"/size":0,"/vaddr":6443706464,"@id":"RtlpBootStatusFields"}
-{"/rva":1467360,"/size":0,"/vaddr":6443918304,"@id":"RtlpCapChkTelemetryRunOnceCtx"}
+{"/rva":1467392,"/size":0,"/vaddr":6443918336,"@id":"RtlpCapChkTelemetryRunOnceCtx"}
 {"/rva":489800,"/size":368,"/vaddr":6442940744,"@id":"RtlpCreateHashTable"}
 {"/rva":671152,"/size":64,"/vaddr":6443122096,"@id":"RtlpInterlockedPushEntrySList"}
 {"/rva":893792,"/size":120,"/vaddr":6443344736,"@id":"RtlpSetProcessDebugInformationRemote"}
