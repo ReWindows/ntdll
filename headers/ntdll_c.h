@@ -822,6 +822,7 @@ extern "C" {
 // Export: AlpcRundownCompletionList (ABI unverified)
 // Export: AlpcUnregisterCompletionList (ABI unverified)
 // Export: AlpcGetOutstandingCompletionListMessageCount (ABI unverified)
+// Export: Feature_20H2_Rollback__private_areDependenciesEnabled (ABI unverified)
 // Export: SwitchedRtlGetVersion_Win8 (ABI unverified)
 // Export: WinSqmCommonDatapointDelete (ABI unverified)
 // Export: WinSqmCommonDatapointSetDWORD (ABI unverified)
