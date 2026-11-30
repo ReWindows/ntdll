@@ -7,7 +7,7 @@
 {"/rva":669712,"/size":16,"/vaddr":6443120656,"@id":"DbgBreakPoint"}
 {"/procedure_size":29,"/rva":691853,"/size":29,"/vaddr":6443142797,"@id":"LdrAddDllDirectory$fin$0"}
 {"/rva":303772,"/size":352,"/vaddr":6442754716,"@id":"LdrEnsureMrdataHeapExists"}
-{"/rva":964496,"/size":192,"/vaddr":6443415440,"@id":"LdrpGetMUILangConfigNode"}
+{"/rva":964416,"/size":192,"/vaddr":6443415360,"@id":"LdrpGetMUILangConfigNode"}
 {"/rva":862372,"/size":276,"/vaddr":6443313316,"@id":"LdrpMakeUnicodeStringFromPathElement"}
 {"/rva":662208,"/size":0,"/vaddr":6443113152,"@id":"NtFlushVirtualMemory"}
 {"/rva":665152,"/size":0,"/vaddr":6443116096,"@id":"NtQueryInformationEnlistment"}
@@ -17,7 +17,7 @@
 {"/rva":903728,"/size":112,"/vaddr":6443354672,"@id":"RtlDecodeRemotePointer"}
 {"/rva":414784,"/size":952,"/vaddr":6442865728,"@id":"RtlQueueWorkItem"}
 {"/rva":7152,"/size":80,"/vaddr":6442458096,"@id":"RtlRealPredecessor"}
-{"/rva":954960,"/size":215,"/vaddr":6443405904,"@id":"RtlUpcaseUnicodeStringToAnsiString"}
+{"/rva":954880,"/size":215,"/vaddr":6443405824,"@id":"RtlUpcaseUnicodeStringToAnsiString"}
 {"/rva":675056,"/size":48,"/vaddr":6443126000,"@id":"RtlpExecuteHandlerForUnwind"}
 {"/rva":34768,"/size":476,"/vaddr":6442485712,"@id":"RtlpInitializeUserList"}
 {"/rva":311628,"/size":136,"/vaddr":6442762572,"@id":"RtlpWaitOnAddressWithTimeout"}

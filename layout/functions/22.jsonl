@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237192,"/size":476,"@id":"LdrpMapDllWithSectionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667360,"/size":32,"@id":"NtSetDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556864,"/size":16,"@id":"RtlFindMostSignificantBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962432,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1011568,"/size":928,"@id":"RtlHeapTrkInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962352,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011488,"/size":928,"@id":"RtlHeapTrkInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6336,"/size":132,"@id":"RtlIsNormalizedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39840,"/size":96,"@id":"RtlSetOwnerSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457504,"/size":128,"@id":"RtlWow64GetCurrentCpuArea"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":228144,"/size":336,"@id":"RtlpTpTimerCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417264,"/size":80,"@id":"RtlpTpTimerQueueRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":225392,"/size":252,"@id":"TpAllocTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1093680,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1093600,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687608,"/size":76,"@id":"TpSimpleTryPost$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617208,"/size":56,"@id":"wcstolX"}

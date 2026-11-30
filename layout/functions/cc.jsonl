@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":375776,"/size":56,"@id":"RtlCopySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522928,"/size":464,"@id":"RtlCreateMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555072,"/size":96,"@id":"RtlNumberOfSetBitsUlongPtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1028640,"/size":304,"@id":"RtlTraceDatabaseCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028560,"/size":304,"@id":"RtlTraceDatabaseCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455456,"/size":192,"@id":"RtlUnicodeStringToOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510560,"/size":96,"@id":"RtlpFunctionAddressTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94304,"/size":304,"@id":"RtlpGetCachedPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1049000,"/size":132,"@id":"RtlpHpStackDbInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051136,"/size":160,"@id":"RtlpHpStackTraceEtwCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033700,"/size":152,"@id":"RtlpMuiRegCreateStringPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048920,"/size":132,"@id":"RtlpHpStackDbInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051056,"/size":160,"@id":"RtlpHpStackTraceEtwCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033620,"/size":152,"@id":"RtlpMuiRegCreateStringPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":913696,"/size":106,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221424,"/size":44,"@id":"TppWorkCallbackEpilog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604992,"/size":1092,"@id":"sin"}

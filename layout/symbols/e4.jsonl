@@ -8,14 +8,14 @@
 {"/rva":496096,"/size":32,"/vaddr":6442947040,"@id":"LdrInitializeThunk"}
 {"/rva":61672,"/size":616,"/vaddr":6442512616,"@id":"LdrpMapAndSnapDependency"}
 {"/rva":1433552,"/size":0,"/vaddr":6443884496,"@id":"NlsUnicodeToOemData"}
-{"/rva":1020116,"/size":80,"/vaddr":6443471060,"@id":"NormBuffer__GetCurrentOutputChar"}
+{"/rva":1020036,"/size":80,"/vaddr":6443470980,"@id":"NormBuffer__GetCurrentOutputChar"}
 {"/rva":658368,"/size":0,"/vaddr":6443109312,"@id":"NtAdjustGroupsToken"}
 {"/rva":658592,"/size":0,"/vaddr":6443109536,"@id":"NtAllocateUserPhysicalPages"}
 {"/rva":665280,"/size":0,"/vaddr":6443116224,"@id":"NtQueryInformationTransaction"}
 {"/rva":667776,"/size":0,"/vaddr":6443118720,"@id":"NtSetInformationToken"}
 {"/rva":573232,"/size":48,"/vaddr":6443024176,"@id":"RtlConvertExclusiveToShared"}
 {"/rva":1414544,"/size":0,"/vaddr":6443865488,"@id":"RtlCriticalSectionList"}
-{"/procedure_size":42,"/rva":1067337,"/size":42,"/vaddr":6443518281,"@id":"RtlDebugReAllocateHeap$fin$1"}
+{"/procedure_size":42,"/rva":1067257,"/size":42,"/vaddr":6443518201,"@id":"RtlDebugReAllocateHeap$fin$1"}
 {"/rva":322496,"/size":236,"/vaddr":6442773440,"@id":"RtlInitializeResource"}
 {"/rva":286424,"/size":148,"/vaddr":6442737368,"@id":"RtlStringCbCatW"}
 {"/rva":8400,"/size":128,"/vaddr":6442459344,"@id":"RtlTpETWCallbackDequeue"}

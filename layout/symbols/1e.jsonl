@@ -1,9 +1,9 @@
 {"/rva":1260512,"/size":0,"/vaddr":6443711456,"@id":"??_C@_0BE@HNLMHCKB@RtlSetUserValueHeap?$AA@"}
 {"/rva":1256496,"/size":0,"/vaddr":6443707440,"@id":"??_C@_0CC@DEFHEJOP@heap_failure_cross_heap_operatio@"}
 {"/rva":899464,"/size":132,"/vaddr":6443350408,"@id":"AVrfpSnapAlreadyLoadedDlls"}
-{"/rva":929776,"/size":120,"/vaddr":6443380720,"@id":"LdrResFindResource"}
+{"/rva":929696,"/size":120,"/vaddr":6443380640,"@id":"LdrResFindResource"}
 {"/rva":102636,"/size":1236,"/vaddr":6442553580,"@id":"LdrpLoadResourceFromAlternativeModule"}
-{"/rva":1021476,"/size":64,"/vaddr":6443472420,"@id":"NormBuffer__RewindOutputCharacter"}
+{"/rva":1021396,"/size":64,"/vaddr":6443472340,"@id":"NormBuffer__RewindOutputCharacter"}
 {"/rva":658720,"/size":0,"/vaddr":6443109664,"@id":"NtAlpcConnectPort"}
 {"/rva":564624,"/size":96,"/vaddr":6443015568,"@id":"RtlCapabilityCheckForSingleSessionSku"}
 {"/rva":462032,"/size":96,"/vaddr":6442912976,"@id":"RtlConvertSharedToExclusive"}
@@ -11,7 +11,7 @@
 {"/rva":465088,"/size":8,"/vaddr":6442916032,"@id":"RtlInterlockedPushEntrySList"}
 {"/rva":267872,"/size":356,"/vaddr":6442718816,"@id":"RtlNtStatusToDosError"}
 {"/rva":301068,"/size":80,"/vaddr":6442752012,"@id":"RtlpHpLfhSubsegmentCountEmptyUnits"}
-{"/rva":1036920,"/size":564,"/vaddr":6443487864,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
-{"/rva":1092864,"/size":240,"/vaddr":6443543808,"@id":"TpSetDefaultPoolMaxThreads"}
+{"/rva":1036840,"/size":564,"/vaddr":6443487784,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
+{"/rva":1092784,"/size":240,"/vaddr":6443543728,"@id":"TpSetDefaultPoolMaxThreads"}
 {"/rva":418752,"/size":96,"/vaddr":6442869696,"@id":"TppTimerpStopCallbackGeneration"}
 {"/rva":1443028,"/size":0,"/vaddr":6443893972,"@id":"g_isErrorOriginProviderEnabled"}

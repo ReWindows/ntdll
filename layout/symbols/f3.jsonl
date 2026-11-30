@@ -12,14 +12,14 @@
 {"/rva":667808,"/size":0,"/vaddr":6443118752,"@id":"NtSetInformationTransaction"}
 {"/rva":439984,"/size":320,"/vaddr":6442890928,"@id":"PssNtFreeSnapshot"}
 {"/rva":1122656,"/size":149,"/vaddr":6443573600,"@id":"RtlFreeMemoryBlockLookaside"}
-{"/rva":954448,"/size":80,"/vaddr":6443405392,"@id":"RtlResetMemoryZone"}
+{"/rva":954368,"/size":80,"/vaddr":6443405312,"@id":"RtlResetMemoryZone"}
 {"/rva":534992,"/size":96,"/vaddr":6442985936,"@id":"RtlUnlockMemoryBlockLookaside"}
-{"/procedure_size":159,"/rva":1013868,"/size":159,"/vaddr":6443464812,"@id":"RtlpHeapTrkHash"}
+{"/procedure_size":159,"/rva":1013788,"/size":159,"/vaddr":6443464732,"@id":"RtlpHeapTrkHash"}
 {"/rva":903680,"/size":48,"/vaddr":6443354624,"@id":"RtlpWow64SuspendWorker"}
 {"/procedure_size":65,"/rva":691116,"/size":65,"/vaddr":6443142060,"@id":"TpAllocCleanupGroup$fin$0"}
 {"/rva":663456,"/size":32,"/vaddr":6443114400,"@id":"ZwMapCMFModule"}
 {"/rva":666976,"/size":32,"/vaddr":6443117920,"@id":"ZwSaveKey"}
 {"/rva":668416,"/size":32,"/vaddr":6443119360,"@id":"ZwSetTimerEx"}
-{"/procedure_size":70,"/rva":978396,"/size":70,"/vaddr":6443429340,"@id":"_MuiRegAllocArray"}
+{"/procedure_size":70,"/rva":978316,"/size":70,"/vaddr":6443429260,"@id":"_MuiRegAllocArray"}
 {"/rva":21456,"/size":332,"/vaddr":6442472400,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}
 {"/rva":1413120,"/size":0,"/vaddr":6443864064,"@id":"_pctype"}

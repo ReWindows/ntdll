@@ -9,8 +9,8 @@
 {"/rva":457180,"/size":156,"/vaddr":6442908124,"@id":"LdrpFreeLoadContext"}
 {"/rva":920900,"/size":204,"/vaddr":6443371844,"@id":"LdrpGetMappingFromCacheEntry"}
 {"/rva":479364,"/size":348,"/vaddr":6442930308,"@id":"LdrpPrepareImportAddressTableForSnap"}
-{"/rva":930260,"/size":880,"/vaddr":6443381204,"@id":"LdrpResMapFile"}
-{"/rva":931312,"/size":1772,"/vaddr":6443382256,"@id":"LdrpResSearchResourceHandle"}
+{"/rva":930180,"/size":880,"/vaddr":6443381124,"@id":"LdrpResMapFile"}
+{"/rva":931232,"/size":1772,"/vaddr":6443382176,"@id":"LdrpResSearchResourceHandle"}
 {"/rva":1434248,"/size":0,"/vaddr":6443885192,"@id":"LoadAsDataTable"}
 {"/rva":661856,"/size":0,"/vaddr":6443112800,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
 {"/rva":49984,"/size":176,"/vaddr":6442500928,"@id":"RtlAppendUnicodeToString"}
@@ -18,7 +18,7 @@
 {"/rva":324592,"/size":68,"/vaddr":6442775536,"@id":"RtlSubscribeWnfStateChangeNotification"}
 {"/rva":537124,"/size":420,"/vaddr":6442988068,"@id":"RtlpChangeQueryDebugBufferTarget"}
 {"/rva":1442496,"/size":0,"/vaddr":6443893440,"@id":"RtlpFlsLock"}
-{"/procedure_size":30,"/rva":1084688,"/size":30,"/vaddr":6443535632,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
+{"/procedure_size":30,"/rva":1084608,"/size":30,"/vaddr":6443535552,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
 {"/rva":169024,"/size":3728,"/vaddr":6442619968,"@id":"RtlpLowFragHeapAllocFromContext"}
 {"/rva":265572,"/size":252,"/vaddr":6442716516,"@id":"_ResGetSystemWindowsDirectory"}
 {"/rva":681728,"/size":832,"/vaddr":6443132672,"@id":"memmove"}

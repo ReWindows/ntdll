@@ -10,13 +10,13 @@
 {"/rva":654992,"/size":0,"/vaddr":6443105936,"@id":"NtWorkerFactoryWorkerReady"}
 {"/rva":541632,"/size":316,"/vaddr":6442992576,"@id":"RXactpCommit"}
 {"/rva":885312,"/size":160,"/vaddr":6443336256,"@id":"RtlCreateUserSecurityObject"}
-{"/rva":1008192,"/size":304,"/vaddr":6443459136,"@id":"RtlIsValidOemCharacter"}
+{"/rva":1008112,"/size":304,"/vaddr":6443459056,"@id":"RtlIsValidOemCharacter"}
 {"/procedure_size":91,"/rva":689424,"/size":91,"/vaddr":6443140368,"@id":"RtlUserThreadStart$filt$0"}
 {"/rva":909136,"/size":16,"/vaddr":6443360080,"@id":"RtlWnfCompareChangeStamp"}
-{"/rva":983524,"/size":92,"/vaddr":6443434468,"@id":"RtlpCallInterceptRoutine"}
+{"/rva":983444,"/size":92,"/vaddr":6443434388,"@id":"RtlpCallInterceptRoutine"}
 {"/rva":480784,"/size":172,"/vaddr":6442931728,"@id":"RtlpEnsureBufferSize"}
-{"/rva":985196,"/size":252,"/vaddr":6443436140,"@id":"RtlpGetContainingRange"}
-{"/rva":1060928,"/size":28,"/vaddr":6443511872,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
+{"/rva":985116,"/size":252,"/vaddr":6443436060,"@id":"RtlpGetContainingRange"}
+{"/rva":1060848,"/size":28,"/vaddr":6443511792,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
 {"/rva":7008,"/size":144,"/vaddr":6442457952,"@id":"TppETWCallbackEnqueue"}
 {"/rva":278524,"/size":52,"/vaddr":6442729468,"@id":"WerpProcessId"}
 {"/rva":663616,"/size":32,"/vaddr":6443114560,"@id":"ZwNotifyChangeDirectoryFileEx"}

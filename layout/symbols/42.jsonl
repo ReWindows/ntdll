@@ -1,7 +1,7 @@
 {"/rva":1212656,"/size":0,"/vaddr":6443663600,"@id":"??_C@_0CJ@HBDOFKNO@VerifierActivationFilter?5match?5?$CF@"}
 {"/rva":1191744,"/size":0,"/vaddr":6443642688,"@id":"??_C@_1CI@MKBKMNBL@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAi?$AAn?$AAg?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":896688,"/size":216,"/vaddr":6443347632,"@id":"AVrfpDllLoadNotificationInternal"}
-{"/rva":991296,"/size":44,"/vaddr":6443442240,"@id":"ChkSum"}
+{"/rva":991216,"/size":44,"/vaddr":6443442160,"@id":"ChkSum"}
 {"/rva":1205504,"/size":0,"/vaddr":6443656448,"@id":"HeapSnapshotSnap"}
 {"/rva":93584,"/size":36,"/vaddr":6442544528,"@id":"LdrGetDllPath"}
 {"/rva":920516,"/size":357,"/vaddr":6443371460,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
@@ -9,12 +9,12 @@
 {"/rva":658784,"/size":0,"/vaddr":6443109728,"@id":"NtAlpcCreatePort"}
 {"/rva":665344,"/size":0,"/vaddr":6443116288,"@id":"NtQueryInformationWorkerFactory"}
 {"/procedure_size":514,"/rva":434404,"/size":514,"/vaddr":6442885348,"@id":"PsspDumpThread"}
-{"/rva":1119600,"/size":168,"/vaddr":6443570544,"@id":"ResCGetSubIndexedName"}
-{"/rva":1110516,"/size":96,"/vaddr":6443561460,"@id":"ResCultureNameToLCID"}
+{"/rva":1119520,"/size":168,"/vaddr":6443570464,"@id":"ResCGetSubIndexedName"}
+{"/rva":1110436,"/size":96,"/vaddr":6443561380,"@id":"ResCultureNameToLCID"}
 {"/rva":541520,"/size":48,"/vaddr":6442992464,"@id":"RtlApplyRXactNoFlush"}
 {"/rva":554176,"/size":80,"/vaddr":6443005120,"@id":"RtlQueryWnfMetaNotification"}
 {"/procedure_size":70,"/rva":685056,"/size":70,"/vaddr":6443136000,"@id":"RtlpAllocateHeap$fin$0"}
-{"/rva":970240,"/size":544,"/vaddr":6443421184,"@id":"RtlpConvertLCIDsToCultureNames"}
+{"/rva":970160,"/size":544,"/vaddr":6443421104,"@id":"RtlpConvertLCIDsToCultureNames"}
 {"/rva":409008,"/size":204,"/vaddr":6442859952,"@id":"RtlpValidateActivationContextData"}
 {"/rva":209608,"/size":496,"/vaddr":6442660552,"@id":"TppSingleTimerExpiration"}
 {"/rva":663200,"/size":32,"/vaddr":6443114144,"@id":"ZwLoadKeyEx"}

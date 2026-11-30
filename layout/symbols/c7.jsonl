@@ -1,4 +1,4 @@
-{"/rva":1088288,"/size":412,"/vaddr":6443539232,"@id":"EtwTraceEventInstance"}
+{"/rva":1088208,"/size":412,"/vaddr":6443539152,"@id":"EtwTraceEventInstance"}
 {"/rva":1430546,"/size":0,"/vaddr":6443881490,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":691608,"/size":29,"/vaddr":6443142552,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1149456,"/size":0,"/vaddr":6443600400,"@id":"LdrpComPlusInstallRootName"}
@@ -7,16 +7,16 @@
 {"/rva":664384,"/size":0,"/vaddr":6443115328,"@id":"NtOpenTransaction"}
 {"/rva":655632,"/size":0,"/vaddr":6443106576,"@id":"NtQueryDefaultLocale"}
 {"/rva":423424,"/size":96,"/vaddr":6442874368,"@id":"RtlCompressBufferXpressHuff"}
-{"/rva":996416,"/size":218,"/vaddr":6443447360,"@id":"RtlCreateUmsCompletionList"}
+{"/rva":996336,"/size":218,"/vaddr":6443447280,"@id":"RtlCreateUmsCompletionList"}
 {"/procedure_size":38,"/rva":691336,"/size":38,"/vaddr":6443142280,"@id":"RtlDispatchAPC$fin$0"}
 {"/rva":903840,"/size":112,"/vaddr":6443354784,"@id":"RtlEncodeRemotePointer"}
-{"/rva":961000,"/size":232,"/vaddr":6443411944,"@id":"RtlLargeIntegerToUnicode"}
+{"/rva":960920,"/size":232,"/vaddr":6443411864,"@id":"RtlLargeIntegerToUnicode"}
 {"/rva":252992,"/size":512,"/vaddr":6442703936,"@id":"RtlQueryEnvironmentVariable"}
 {"/rva":7008,"/size":0,"/vaddr":6442457952,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/rva":1441974,"/size":0,"/vaddr":6443892918,"@id":"RtlpTpIoRegistered"}
-{"/rva":955584,"/size":0,"/vaddr":6443406528,"@id":"RtlxAnsiStringToUnicodeSize"}
+{"/rva":955504,"/size":0,"/vaddr":6443406448,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1163440,"/size":0,"/vaddr":6443614384,"@id":"SHA256Magic"}
-{"/rva":1096716,"/size":100,"/vaddr":6443547660,"@id":"StringCchCopyNW"}
+{"/rva":1096636,"/size":100,"/vaddr":6443547580,"@id":"StringCchCopyNW"}
 {"/rva":660672,"/size":32,"/vaddr":6443111616,"@id":"ZwCreateProcess"}
 {"/rva":662560,"/size":32,"/vaddr":6443113504,"@id":"ZwGetMUIRegistryInfo"}
 {"/rva":654992,"/size":32,"/vaddr":6443105936,"@id":"ZwWorkerFactoryWorkerReady"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":555252,"/size":224,"@id":"EtwpFlushUmLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668256,"/size":32,"@id":"NtSetSystemInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066016,"/size":1291,"@id":"RtlDebugReAllocateHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065936,"/size":1291,"@id":"RtlDebugReAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333024,"/size":84,"@id":"RtlGetNtProductType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962464,"/size":32,"@id":"RtlLockBootStatusData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029296,"/size":128,"@id":"RtlTraceDatabaseFind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029472,"/size":32,"@id":"RtlTraceDatabaseUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962384,"/size":32,"@id":"RtlLockBootStatusData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029216,"/size":128,"@id":"RtlTraceDatabaseFind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029392,"/size":32,"@id":"RtlTraceDatabaseUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303232,"/size":32,"@id":"RtlWaitOnAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":992676,"/size":336,"@id":"RtlpCopyLegacyContextArm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":992596,"/size":336,"@id":"RtlpCopyLegacyContextArm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":889316,"/size":432,"@id":"RtlpCopyRemoteDebugInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139260,"/size":204,"@id":"RtlpHpExtrasGet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299684,"/size":240,"@id":"RtlpHpLfhCacheAddSubsegment"}

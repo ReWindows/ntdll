@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":669712,"/size":16,"@id":"DbgBreakPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691853,"/size":29,"@id":"LdrAddDllDirectory$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303772,"/size":352,"@id":"LdrEnsureMrdataHeapExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964496,"/size":192,"@id":"LdrpGetMUILangConfigNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964416,"/size":192,"@id":"LdrpGetMUILangConfigNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862372,"/size":276,"@id":"LdrpMakeUnicodeStringFromPathElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662208,"/size":32,"@id":"NtFlushVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665152,"/size":32,"@id":"NtQueryInformationEnlistment"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":903728,"/size":112,"@id":"RtlDecodeRemotePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414784,"/size":952,"@id":"RtlQueueWorkItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":80,"@id":"RtlRealPredecessor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954960,"/size":215,"@id":"RtlUpcaseUnicodeStringToAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954880,"/size":215,"@id":"RtlUpcaseUnicodeStringToAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675056,"/size":48,"@id":"RtlpExecuteHandlerForUnwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34768,"/size":476,"@id":"RtlpInitializeUserList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311628,"/size":136,"@id":"RtlpWaitOnAddressWithTimeout"}

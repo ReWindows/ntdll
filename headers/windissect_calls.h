@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 973070763U || rva >= image_size) return nullptr;
+if (live_timestamp != 4026306854U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "31f7d7f6a1fcb352ea104d5b24ae05276c7c02f88883efed1d35f7a03ac9f4d2"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "f5fe851a614d0c4c8b271706b02fa6189363ce514d84ea2ddecef8e0f81b1e2a"; }
 
 // RVA 0x898D0; ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_SbFilterProcedure_RTL(void* p0) {
@@ -57,38 +57,38 @@ namespace windissect_calls { inline constexpr const char* expected_binary_sha256
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x10C5FC; ??$RecurseValidate@PEAU_RESCDIRECTORY@@@@YAHPEAU_RESCDIRECTORY@@HPEAE@Z; PDB internal.
+// RVA 0x10C5AC; ??$RecurseValidate@PEAU_RESCDIRECTORY@@@@YAHPEAU_RESCDIRECTORY@@HPEAE@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RecurseValidate_struct__RESCDIRECTORY(void* p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C5FCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C5ACU)));
     return target(p0, p1, p2);
 }
 
-// RVA 0x10C804; ??$StackPush@H@@YAHHPEAX@Z; PDB internal.
+// RVA 0x10C7B4; ??$StackPush@H@@YAHHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StackPush_int(std::int32_t p0, void* p1) {
     using Fn = std::int32_t (*)(std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C804U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C7B4U)));
     return target(p0, p1);
 }
 
-// RVA 0x10C804; ??$StackPush@I@@YAHIPEAX@Z; PDB internal.
+// RVA 0x10C7B4; ??$StackPush@I@@YAHIPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StackPush_unsigned_int(std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C804U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C7B4U)));
     return target(p0, p1);
 }
 
-// RVA 0x10C8CC; ??$Validate@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@@@YAHPEAU_RESCDIRECTORY@@@Z; PDB internal.
+// RVA 0x10C87C; ??$Validate@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@@@YAHPEAU_RESCDIRECTORY@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_Validate_struct__RESCDIRECTORY____struct__RESCDENTRY(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C8CCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10C87CU)));
     return target(p0);
 }
 
-// RVA 0x111C00; ??$ReleaseStack@I@@YAXPEAX@Z; PDB internal.
+// RVA 0x111BB0; ??$ReleaseStack@I@@YAXPEAX@Z; PDB internal.
 inline void global_ReleaseStack_unsigned_int(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x111C00U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x111BB0U)));
     target(p0);
 }
 
