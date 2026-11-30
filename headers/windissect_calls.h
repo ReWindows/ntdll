@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1598159063U || rva >= image_size) return nullptr;
+if (live_timestamp != 207990611U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,82 +34,82 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "f90b65dc7031f9fe0cb1b6056d705c967eacb0a79f6f6cebc78555d9864a80e1"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "83c4e6ee8a18552cc9b31af8e8eb762bd7b9aa273f6a0de6bc69d69966c519ae"; }
 
-// RVA 0x87E40; ?Cleanup@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAXPEAU1@@Z; PDB internal.
+// RVA 0x87E10; ?Cleanup@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAXPEAU1@@Z; PDB internal.
 inline void RTL_BINARY_ARRAY_struct_RTLP_FLS_SLOT__8__4__Cleanup(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87E40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x87E10U)));
     target(p0);
 }
 
-// RVA 0x931D8; ?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z; PDB internal.
+// RVA 0x931A8; ?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z; PDB internal.
 [[nodiscard]] inline void* RTL_BINARY_ARRAY_struct_RTLP_FLS_CALLBACK_ENTRY__8__4__ChunkAllocate(void* p0, std::uint32_t p1) {
     using Fn = void* (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x931D8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x931A8U)));
     return target(p0, p1);
 }
 
-// RVA 0x944C0; ?SlotFree@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAXPEAU1@K@Z; PDB internal.
+// RVA 0x94490; ?SlotFree@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAXPEAU1@K@Z; PDB internal.
 inline void RTL_BINARY_ARRAY_struct_RTLP_FLS_CALLBACK_ENTRY__8__4__SlotFree(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x944C0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x94490U)));
     target(p0, p1);
 }
 
-// RVA 0xBF5D4; ??$RtlpVirtualPopShadowStack@PEAU_CONTEXT@@@@YAXPEAU_CONTEXT@@KK@Z; PDB internal.
+// RVA 0xBF5A4; ??$RtlpVirtualPopShadowStack@PEAU_CONTEXT@@@@YAXPEAU_CONTEXT@@KK@Z; PDB internal.
 inline void global_RtlpVirtualPopShadowStack_struct__CONTEXT(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xBF5D4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xBF5A4U)));
     target(p0, p1, p2);
 }
 
-// RVA 0xFD268; ??$RtlpVirtualPopShadowStack@PEAU_CONTEXT_FOR_STACKWALK@@@@YAXPEAU_CONTEXT_FOR_STACKWALK@@KK@Z; PDB internal.
+// RVA 0xFD238; ??$RtlpVirtualPopShadowStack@PEAU_CONTEXT_FOR_STACKWALK@@@@YAXPEAU_CONTEXT_FOR_STACKWALK@@KK@Z; PDB internal.
 inline void global_RtlpVirtualPopShadowStack_struct__CONTEXT_FOR_STACKWALK(void* p0, std::uint32_t p1, std::uint32_t p2) {
     using Fn = void (*)(void*, std::uint32_t, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFD268U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFD238U)));
     target(p0, p1, p2);
 }
 
-// RVA 0x1268B0; ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z; PDB internal.
+// RVA 0x126870; ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_SbFilterProcedure_RTL(void* p0) {
     using Fn = void* (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1268B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x126870U)));
     return target(p0);
 }
 
-// RVA 0x13B260; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0x13B220; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA32__unsigned_long__-2147483648(void* p0, void* p1, void* p2, const void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13B260U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13B220U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x13B324; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0x13B2E4; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA64__uint64_t__0(void* p0, void* p1, void* p2, const void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13B324U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13B2E4U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x13F3DC; ?RtlpOrAffinityEx@@YAKPEAU_KAFFINITY_EX@@00G@Z; PDB internal.
+// RVA 0x13F39C; ?RtlpOrAffinityEx@@YAKPEAU_KAFFINITY_EX@@00G@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_RtlpOrAffinityEx(void* p0, void* p1, void* p2, std::uint16_t p3) {
     using Fn = std::uint32_t (*)(void*, void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13F3DCU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13F39CU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x13F4F8; ?RtlpSubtractAffinityEx@@YAKPEAU_KAFFINITY_EX@@00G@Z; PDB internal.
+// RVA 0x13F4B8; ?RtlpSubtractAffinityEx@@YAKPEAU_KAFFINITY_EX@@00G@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_RtlpSubtractAffinityEx(void* p0, void* p1, void* p2, std::uint16_t p3) {
     using Fn = std::uint32_t (*)(void*, void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13F4F8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13F4B8U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0x13F5E4; ?RtlpXorAffinityEx@@YAKPEAU_KAFFINITY_EX@@00G@Z; PDB internal.
+// RVA 0x13F5A4; ?RtlpXorAffinityEx@@YAKPEAU_KAFFINITY_EX@@00G@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_RtlpXorAffinityEx(void* p0, void* p1, void* p2, std::uint16_t p3) {
     using Fn = std::uint32_t (*)(void*, void*, void*, std::uint16_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13F5E4U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x13F5A4U)));
     return target(p0, p1, p2, p3);
 }
 
