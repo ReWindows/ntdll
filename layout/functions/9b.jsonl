@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556144,"/size":12,"@id":"AlpcMaxAllowedMessageLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525296,"/size":176,"@id":"EtwpRegisterTpNotificationOnce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653296,"/size":32,"@id":"NtSetInformationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652128,"/size":16,"@id":"NtdllSwitchWindowProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653312,"/size":32,"@id":"NtSetInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652144,"/size":16,"@id":"NtdllSwitchWindowProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550448,"/size":32,"@id":"RtlAllocateWnfSerializationGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238288,"/size":192,"@id":"RtlEqualPrefixSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964032,"/size":368,"@id":"RtlFindUnicodeSubstring"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1070052,"/size":164,"@id":"RtlpLogHeapAffinityManagerEnable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327552,"/size":3056,"@id":"TppWorkerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054808,"/size":88,"@id":"ValidateRegistrLangType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595136,"/size":48,"@id":"_wcstoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599456,"/size":1056,"@id":"cos"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612672,"/size":64,"@id":"wcstoul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595152,"/size":48,"@id":"_wcstoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599472,"/size":1056,"@id":"cos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612688,"/size":64,"@id":"wcstoul"}

@@ -5,8 +5,8 @@
 {"/rva":285120,"/size":280,"/vaddr":6442736064,"@id":"LdrGetDllHandleEx"}
 {"/rva":281384,"/size":296,"/vaddr":6442732328,"@id":"LdrpInsertDataTableEntry"}
 {"/rva":1031216,"/size":380,"/vaddr":6443482160,"@id":"NormBuffer__RecheckStartCombinations"}
-{"/rva":660480,"/size":0,"/vaddr":6443111424,"@id":"NtGetCurrentProcessorNumberEx"}
-{"/rva":666144,"/size":0,"/vaddr":6443117088,"@id":"NtSetQuotaInformationFile"}
+{"/rva":660496,"/size":0,"/vaddr":6443111440,"@id":"NtGetCurrentProcessorNumberEx"}
+{"/rva":666160,"/size":0,"/vaddr":6443117104,"@id":"NtSetQuotaInformationFile"}
 {"/rva":974480,"/size":48,"/vaddr":6443425424,"@id":"RtlQueryRegistryValues"}
 {"/procedure_size":33,"/rva":690343,"/size":33,"/vaddr":6443141287,"@id":"RtlSetEnvironmentStrings$fin$0"}
 {"/rva":341680,"/size":460,"/vaddr":6442792624,"@id":"RtlpHpSegPageRangeAllocate"}
@@ -14,6 +14,6 @@
 {"/rva":1050756,"/size":120,"/vaddr":6443501700,"@id":"RtlpMuiRegGrowStringPool"}
 {"/rva":492624,"/size":64,"/vaddr":6442943568,"@id":"TpWaitForWork"}
 {"/rva":479360,"/size":96,"/vaddr":6442930304,"@id":"TppExecuteWaitTimerCallback"}
-{"/rva":654928,"/size":32,"/vaddr":6443105872,"@id":"ZwOpenEvent"}
+{"/rva":654944,"/size":32,"/vaddr":6443105888,"@id":"ZwOpenEvent"}
 {"/rva":1176288,"/size":0,"/vaddr":6443627232,"@id":"__real@03d0000000000000"}
 {"/rva":1540608,"/size":0,"/vaddr":6443991552,"@id":"g_pfnSE_ProcessDying"}

@@ -9,9 +9,9 @@
 {"/rva":311424,"/size":292,"/vaddr":6442762368,"@id":"LdrpAllocatePlaceHolder"}
 {"/rva":285692,"/size":480,"/vaddr":6442736636,"@id":"LdrpFindLoadedDllInternal"}
 {"/procedure_size":63,"/rva":407940,"/size":63,"/vaddr":6442858884,"@id":"LdrpReadMemory"}
-{"/rva":654512,"/size":0,"/vaddr":6443105456,"@id":"NtOpenFile"}
-{"/rva":662816,"/size":0,"/vaddr":6443113760,"@id":"NtQueryAuxiliaryCounterFrequency"}
-{"/rva":664832,"/size":0,"/vaddr":6443115776,"@id":"NtRollbackComplete"}
+{"/rva":654528,"/size":0,"/vaddr":6443105472,"@id":"NtOpenFile"}
+{"/rva":662832,"/size":0,"/vaddr":6443113776,"@id":"NtQueryAuxiliaryCounterFrequency"}
+{"/rva":664848,"/size":0,"/vaddr":6443115792,"@id":"NtRollbackComplete"}
 {"/rva":1120768,"/size":524,"/vaddr":6443571712,"@id":"PssNtFreeRemoteSnapshot"}
 {"/rva":306784,"/size":244,"/vaddr":6442757728,"@id":"RtlHashUnicodeString"}
 {"/rva":287248,"/size":56,"/vaddr":6442738192,"@id":"RtlMultiByteToUnicodeSize"}

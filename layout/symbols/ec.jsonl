@@ -2,8 +2,8 @@
 {"/rva":211808,"/size":324,"/vaddr":6442662752,"@id":"LdrpGetRcConfig"}
 {"/procedure_size":57,"/rva":681456,"/size":57,"/vaddr":6443132400,"@id":"LdrpHandleProtectedDelayload$fin$0"}
 {"/rva":1459008,"/size":0,"/vaddr":6443909952,"@id":"LdrpOriginalAppPackagesPath"}
-{"/rva":664160,"/size":0,"/vaddr":6443115104,"@id":"NtReadOnlyEnlistment"}
-{"/rva":656000,"/size":0,"/vaddr":6443106944,"@id":"NtSetTimer"}
+{"/rva":664176,"/size":0,"/vaddr":6443115120,"@id":"NtReadOnlyEnlistment"}
+{"/rva":656016,"/size":0,"/vaddr":6443106960,"@id":"NtSetTimer"}
 {"/procedure_size":81,"/rva":683791,"/size":81,"/vaddr":6443134735,"@id":"RtlCreateTimer$fin$1"}
 {"/rva":558608,"/size":48,"/vaddr":6443009552,"@id":"RtlDestroyHandleTable"}
 {"/rva":547792,"/size":32,"/vaddr":6442998736,"@id":"RtlGetEnabledExtendedFeatures"}
@@ -13,6 +13,6 @@
 {"/rva":1048612,"/size":456,"/vaddr":6443499556,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
 {"/rva":1005876,"/size":444,"/vaddr":6443456820,"@id":"RtlpSetupExtendedBlock"}
 {"/rva":1018400,"/size":32,"/vaddr":6443469344,"@id":"UserDiagnosticProviderCallback"}
-{"/rva":659808,"/size":32,"/vaddr":6443110752,"@id":"ZwEnumerateDriverEntries"}
-{"/rva":663584,"/size":32,"/vaddr":6443114528,"@id":"ZwQueryOpenSubKeys"}
+{"/rva":659824,"/size":32,"/vaddr":6443110768,"@id":"ZwEnumerateDriverEntries"}
+{"/rva":663600,"/size":32,"/vaddr":6443114544,"@id":"ZwQueryOpenSubKeys"}
 {"/rva":1061128,"/size":400,"/vaddr":6443512072,"@id":"_RtlpRemovePendingDeleteLanguages"}

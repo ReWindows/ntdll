@@ -5,8 +5,8 @@
 {"/rva":166424,"/size":180,"/vaddr":6442617368,"@id":"LdrpDoPostSnapWork"}
 {"/rva":299164,"/size":40,"/vaddr":6442750108,"@id":"LdrpFindTlsEntry"}
 {"/rva":285032,"/size":88,"/vaddr":6442735976,"@id":"LdrpInitializeDllPath"}
-{"/rva":661344,"/size":0,"/vaddr":6443112288,"@id":"NtMakeTemporaryObject"}
-{"/rva":662176,"/size":0,"/vaddr":6443113120,"@id":"NtOpenRegistryTransaction"}
+{"/rva":661360,"/size":0,"/vaddr":6443112304,"@id":"NtMakeTemporaryObject"}
+{"/rva":662192,"/size":0,"/vaddr":6443113136,"@id":"NtOpenRegistryTransaction"}
 {"/procedure_size":39,"/rva":1077073,"/size":39,"/vaddr":6443528017,"@id":"RtlDebugAllocateHeap$fin$1"}
 {"/rva":315088,"/size":240,"/vaddr":6442766032,"@id":"RtlDeleteCriticalSection"}
 {"/rva":469872,"/size":272,"/vaddr":6442920816,"@id":"RtlMultiAppendUnicodeStringBuffer"}
@@ -19,8 +19,8 @@
 {"/rva":403776,"/size":248,"/vaddr":6442854720,"@id":"RtlpTimeFieldsToTime"}
 {"/rva":151980,"/size":212,"/vaddr":6442602924,"@id":"RtlpWow64ThunkEnvironment32To64"}
 {"/rva":325008,"/size":268,"/vaddr":6442775952,"@id":"TpSetTimerEx"}
-{"/rva":657856,"/size":32,"/vaddr":6443108800,"@id":"ZwCompleteConnectPort"}
-{"/rva":655568,"/size":32,"/vaddr":6443106512,"@id":"ZwReadRequestData"}
-{"/rva":666240,"/size":32,"/vaddr":6443117184,"@id":"ZwSetSystemEnvironmentValueEx"}
-{"/rva":589568,"/size":16,"/vaddr":6443040512,"@id":"__toascii"}
-{"/rva":606176,"/size":60,"/vaddr":6443057120,"@id":"sscanf"}
+{"/rva":657872,"/size":32,"/vaddr":6443108816,"@id":"ZwCompleteConnectPort"}
+{"/rva":655584,"/size":32,"/vaddr":6443106528,"@id":"ZwReadRequestData"}
+{"/rva":666256,"/size":32,"/vaddr":6443117200,"@id":"ZwSetSystemEnvironmentValueEx"}
+{"/rva":589584,"/size":16,"/vaddr":6443040528,"@id":"__toascii"}
+{"/rva":606192,"/size":60,"/vaddr":6443057136,"@id":"sscanf"}

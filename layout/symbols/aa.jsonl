@@ -1,6 +1,6 @@
-{"/rva":1283896,"/size":0,"/vaddr":6443734840,"@id":"??_C@_0BA@HKDEHBAO@RtlAllocateHeap?$AA@"}
+{"/rva":1283960,"/size":0,"/vaddr":6443734904,"@id":"??_C@_0BA@HKDEHBAO@RtlAllocateHeap?$AA@"}
 {"/rva":1229232,"/size":0,"/vaddr":6443680176,"@id":"??_C@_0BJ@IBPGLFND@minkernel?2ntdll?2ldrapi?4c?$AA@"}
-{"/rva":1285176,"/size":0,"/vaddr":6443736120,"@id":"??_C@_0DH@HHAFOCAN@dedicated?5?$CI?$CF04Ix?$CJ?5free?5list?5elem@"}
+{"/rva":1285032,"/size":0,"/vaddr":6443735976,"@id":"??_C@_0DH@HHAFOCAN@dedicated?5?$CI?$CF04Ix?$CJ?5free?5list?5elem@"}
 {"/rva":1231784,"/size":0,"/vaddr":6443682728,"@id":"??_C@_0DH@JLKAGLIO@Loading?5the?5shim?5DLL?5?$CC?$CFwZ?$CC?5faile@"}
 {"/rva":1237248,"/size":0,"/vaddr":6443688192,"@id":"??_C@_0IC@OIHMCJLI@LdrpDoPostSnapWork?3Unable?5to?5uns@"}
 {"/rva":1465152,"/size":0,"/vaddr":6443916096,"@id":"CsrHeap"}
@@ -14,11 +14,11 @@
 {"/rva":905952,"/size":576,"/vaddr":6443356896,"@id":"RtlWow64SuspendThread"}
 {"/rva":450752,"/size":404,"/vaddr":6442901696,"@id":"RtlpCheckDynamicTimeZoneInformation"}
 {"/rva":141728,"/size":16,"/vaddr":6442592672,"@id":"RtlpHpSegLfhExtendContext"}
-{"/rva":650172,"/size":992,"/vaddr":6443101116,"@id":"RtlpHpVsContextAllocateInternal"}
+{"/rva":650188,"/size":992,"/vaddr":6443101132,"@id":"RtlpHpVsContextAllocateInternal"}
 {"/rva":145708,"/size":60,"/vaddr":6442596652,"@id":"RtlpUnWaitCriticalSectionEx"}
 {"/procedure_size":30,"/rva":1090123,"/size":30,"/vaddr":6443541067,"@id":"RtlpValidateLFHBlock$filt$0"}
 {"/rva":382056,"/size":292,"/vaddr":6442833000,"@id":"SHA256Update"}
-{"/rva":652976,"/size":32,"/vaddr":6443103920,"@id":"ZwMapUserPhysicalPagesScatter"}
+{"/rva":652992,"/size":32,"/vaddr":6443103936,"@id":"ZwMapUserPhysicalPagesScatter"}
 {"/rva":1176416,"/size":0,"/vaddr":6443627360,"@id":"__real@3f9ab0f4f80a0acf"}
 {"/rva":1456840,"/size":0,"/vaddr":6443907784,"@id":"g_hUserDiagnosticProvider"}
 {"/rva":680192,"/size":0,"/vaddr":6443131136,"@id":"memcpy"}

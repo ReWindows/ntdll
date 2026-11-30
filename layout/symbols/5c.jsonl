@@ -7,8 +7,8 @@
 {"/rva":1228288,"/size":0,"/vaddr":6443679232,"@id":"AeSbContextUpdateEvent"}
 {"/rva":288572,"/size":564,"/vaddr":6442739516,"@id":"LdrpInitializeThread"}
 {"/rva":1438968,"/size":0,"/vaddr":6443889912,"@id":"LdrpLoaderLock"}
-{"/rva":655408,"/size":0,"/vaddr":6443106352,"@id":"NtIsProcessInJob"}
-{"/rva":654416,"/size":0,"/vaddr":6443105360,"@id":"NtOpenProcessTokenEx"}
+{"/rva":655424,"/size":0,"/vaddr":6443106368,"@id":"NtIsProcessInJob"}
+{"/rva":654432,"/size":0,"/vaddr":6443105376,"@id":"NtOpenProcessTokenEx"}
 {"/procedure_size":106,"/rva":1126816,"/size":106,"/vaddr":6443577760,"@id":"PsspHandleStreamSizeCalculator"}
 {"/rva":139368,"/size":132,"/vaddr":6442590312,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/rva":487312,"/size":224,"/vaddr":6442938256,"@id":"RtlConvertDeviceFamilyInfoToString"}
@@ -27,5 +27,5 @@
 {"/rva":1451920,"/size":0,"/vaddr":6443902864,"@id":"RtlpUnloadEventTraceExNumber"}
 {"/rva":887048,"/size":136,"/vaddr":6443337992,"@id":"RtlpUnlockFlsCallbackVector"}
 {"/rva":539568,"/size":0,"/vaddr":6442990512,"@id":"WinSqmSetDWORD"}
-{"/rva":589968,"/size":48,"/vaddr":6443040912,"@id":"isspace"}
-{"/rva":603584,"/size":48,"/vaddr":6443054528,"@id":"memchr"}
+{"/rva":589984,"/size":48,"/vaddr":6443040928,"@id":"isspace"}
+{"/rva":603600,"/size":48,"/vaddr":6443054544,"@id":"memchr"}

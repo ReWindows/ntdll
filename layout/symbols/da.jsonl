@@ -5,7 +5,7 @@
 {"/rva":1233712,"/size":0,"/vaddr":6443684656,"@id":"??_C@_1O@BCGMDHAO@?$AAN?$AAT?$AAD?$AAL?$AAL?$AA?$CB?$AA?$AA@"}
 {"/procedure_size":144,"/rva":419072,"/size":144,"/vaddr":6442870016,"@id":"FindNodeOrParent"}
 {"/rva":411576,"/size":152,"/vaddr":6442862520,"@id":"FindNodeOrParent#1"}
-{"/rva":662560,"/size":0,"/vaddr":6443113504,"@id":"NtPrepareComplete"}
+{"/rva":662576,"/size":0,"/vaddr":6443113520,"@id":"NtPrepareComplete"}
 {"/procedure_size":30,"/rva":682370,"/size":30,"/vaddr":6443133314,"@id":"RtlCreateHeap$filt$0"}
 {"/procedure_size":52,"/rva":1007370,"/size":52,"/vaddr":6443458314,"@id":"RtlEnterUmsSchedulingMode$filt$0"}
 {"/rva":1008896,"/size":304,"/vaddr":6443459840,"@id":"RtlEnumerateGenericTableLikeADirectory"}
@@ -15,5 +15,5 @@
 {"/rva":978212,"/size":764,"/vaddr":6443429156,"@id":"RtlpAddLanguagesToMultiSZ"}
 {"/rva":1065008,"/size":792,"/vaddr":6443515952,"@id":"RtlpHpStackTraceAllocAdd"}
 {"/rva":314624,"/size":224,"/vaddr":6442765568,"@id":"TpWaitForTimer"}
-{"/rva":658144,"/size":32,"/vaddr":6443109088,"@id":"ZwCreateEventPair"}
-{"/rva":659008,"/size":32,"/vaddr":6443109952,"@id":"ZwCreateTokenEx"}
+{"/rva":658160,"/size":32,"/vaddr":6443109104,"@id":"ZwCreateEventPair"}
+{"/rva":659024,"/size":32,"/vaddr":6443109968,"@id":"ZwCreateTokenEx"}

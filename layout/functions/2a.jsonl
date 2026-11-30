@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":353264,"/size":16,"@id":"EtwEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482304,"/size":176,"@id":"LdrGetDllHandleByMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850804,"/size":60,"@id":"LdrpInitializeEnclaves"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664128,"/size":32,"@id":"NtRaiseHardError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665664,"/size":32,"@id":"NtSetInformationJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667424,"/size":32,"@id":"NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664144,"/size":32,"@id":"NtRaiseHardError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665680,"/size":32,"@id":"NtSetInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667440,"/size":32,"@id":"NtUpdateWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1121900,"/size":348,"@id":"PsspCaptureIptTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412232,"/size":188,"@id":"RebalanceNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":956560,"/size":368,"@id":"RtlAddCompoundAce"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":690883,"/size":27,"@id":"RtlpTpIoDllUnloaded$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689282,"/size":28,"@id":"TppPoolAddWorker$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686359,"/size":33,"@id":"TppWorkerThread$fin$9"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589776,"/size":48,"@id":"isgraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608000,"/size":368,"@id":"strncpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589792,"/size":48,"@id":"isgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608016,"/size":368,"@id":"strncpy"}

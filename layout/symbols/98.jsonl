@@ -5,7 +5,7 @@
 {"/rva":881676,"/size":220,"/vaddr":6443332620,"@id":"LdrpFatalExceptionFilter"}
 {"/rva":1541328,"/size":0,"/vaddr":6443992272,"@id":"LdrpInvertedFunctionTable"}
 {"/rva":1458880,"/size":0,"/vaddr":6443909824,"@id":"LoadAsDataCrits"}
-{"/rva":652224,"/size":16,"/vaddr":6443103168,"@id":"NtdllComboListBoxProc_A"}
+{"/rva":652240,"/size":16,"/vaddr":6443103184,"@id":"NtdllComboListBoxProc_A"}
 {"/rva":13968,"/size":160,"/vaddr":6442464912,"@id":"RtlCaptureStackBackTrace"}
 {"/rva":575072,"/size":664,"/vaddr":6443026016,"@id":"RtlCreateSystemVolumeInformationFolder"}
 {"/procedure_size":30,"/rva":1077043,"/size":30,"/vaddr":6443527987,"@id":"RtlDebugAllocateHeap$filt$0"}
@@ -19,4 +19,4 @@
 {"/rva":1451984,"/size":0,"/vaddr":6443902928,"@id":"RtlpOptimalFlushMethod"}
 {"/rva":562960,"/size":488,"/vaddr":6443013904,"@id":"RtlpWow64CtxFromAmd64"}
 {"/rva":539568,"/size":0,"/vaddr":6442990512,"@id":"WinSqmSetIfMaxDWORD"}
-{"/rva":653840,"/size":32,"/vaddr":6443104784,"@id":"ZwFreeVirtualMemory"}
+{"/rva":653856,"/size":32,"/vaddr":6443104800,"@id":"ZwFreeVirtualMemory"}

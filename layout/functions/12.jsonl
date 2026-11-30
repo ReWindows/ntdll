@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435052,"/size":356,"@id":"EtwpStopUmLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520968,"/size":524,"@id":"LdrpLoadShimEngine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663424,"/size":32,"@id":"NtQueryIntervalProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651952,"/size":16,"@id":"NtdllScrollBarWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671648,"/size":64,"@id":"RtlGetCurrentProcessorNumber"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663440,"/size":32,"@id":"NtQueryIntervalProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651968,"/size":16,"@id":"NtdllScrollBarWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671664,"/size":64,"@id":"RtlGetCurrentProcessorNumber"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244832,"/size":36,"@id":"RtlIdnToAscii"}
 {"/cfg_edges":[],"/instructions":[],"/rva":890810,"/size":27,"@id":"RtlQueryProcessLockInformation$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395920,"/size":816,"@id":"RtlUnicodeToUTF8N"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":915688,"/size":144,"@id":"RtlpWnfETWEventNameSubRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688695,"/size":27,"@id":"TpPoolReferenceExistingGlobalPool$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1117424,"/size":132,"@id":"TppWorkerpInnerExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611504,"/size":64,"@id":"wcsncmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616144,"/size":128,"@id":"write_string"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611520,"/size":64,"@id":"wcsncmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616160,"/size":128,"@id":"write_string"}

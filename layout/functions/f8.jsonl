@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":902664,"/size":2232,"@id":"AvrfMiniLoadDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455156,"/size":252,"@id":"EtwpGenerateFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862428,"/size":132,"@id":"InitSecurityCookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668384,"/size":144,"@id":"KiUserCallbackDispatcherHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668400,"/size":144,"@id":"KiUserCallbackDispatcherHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555572,"/size":76,"@id":"LdrpCorValidateImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521636,"/size":320,"@id":"LdrpInitializeShimDllDependencies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218252,"/size":364,"@id":"LdrpLangFallbackListFindNode"}
@@ -19,5 +19,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":687625,"/size":82,"@id":"TpAllocWork$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326660,"/size":40,"@id":"TppValidateCleanupGroupMember"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862256,"/size":40,"@id":"VsmEnclaveTelemetryInitOnce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628824,"/size":16,"@id":"_flswbuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594000,"/size":28,"@id":"_vsnprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628840,"/size":16,"@id":"_flswbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594016,"/size":28,"@id":"_vsnprintf"}

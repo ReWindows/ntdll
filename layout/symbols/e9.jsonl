@@ -6,8 +6,8 @@
 {"/rva":1213688,"/size":0,"/vaddr":6443664632,"@id":"LeapYearDaysPrecedingMonth"}
 {"/rva":1031596,"/size":120,"/vaddr":6443482540,"@id":"NormBuffer__ReplaceLastStartBase"}
 {"/rva":1033124,"/size":204,"/vaddr":6443484068,"@id":"Normalization__GetLastChar"}
-{"/rva":656768,"/size":0,"/vaddr":6443107712,"@id":"NtAlpcCreatePortSection"}
-{"/rva":652816,"/size":16,"/vaddr":6443103760,"@id":"NtdllStaticWndProcWorker"}
+{"/rva":656784,"/size":0,"/vaddr":6443107728,"@id":"NtAlpcCreatePortSection"}
+{"/rva":652832,"/size":16,"/vaddr":6443103776,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":428176,"/size":112,"/vaddr":6442879120,"@id":"RtlClearThreadWorkOnBehalfTicket"}
 {"/rva":555472,"/size":100,"/vaddr":6443006416,"@id":"RtlDestroyMemoryZone"}
 {"/rva":990688,"/size":112,"/vaddr":6443441632,"@id":"RtlMultipleFreeHeap"}
@@ -17,6 +17,6 @@
 {"/rva":919440,"/size":128,"/vaddr":6443370384,"@id":"RtlZombifyActivationContext"}
 {"/rva":566012,"/size":244,"/vaddr":6443016956,"@id":"RtlpCopyXStateChunk"}
 {"/rva":1067504,"/size":520,"/vaddr":6443518448,"@id":"RtlpHpStackTraceHeapSerialize"}
-{"/rva":651704,"/size":12,"/vaddr":6443102648,"@id":"RtlpHpVsDelayFreeContextFlush"}
+{"/rva":651720,"/size":12,"/vaddr":6443102664,"@id":"RtlpHpVsDelayFreeContextFlush"}
 {"/rva":4104,"/size":108,"/vaddr":6442455048,"@id":"RtlpHpVsFreeChunkRemove"}
-{"/rva":654320,"/size":32,"/vaddr":6443105264,"@id":"ZwSetEventBoostPriority"}
+{"/rva":654336,"/size":32,"/vaddr":6443105280,"@id":"ZwSetEventBoostPriority"}

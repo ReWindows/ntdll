@@ -4,10 +4,10 @@
 {"/rva":1211688,"/size":0,"/vaddr":6443662632,"@id":"??_C@_1BO@BOGEHPME@?$AAW?$AAI?$AAN?$AA?3?$AA?1?$AA?1?$AAS?$AAY?$AAS?$AAA?$AAP?$AAP?$AAI?$AAD?$AA?$AA@"}
 {"/rva":881616,"/size":48,"/vaddr":6443332560,"@id":"ApiSetQueryApiSetPresenceEx"}
 {"/rva":7768,"/size":488,"/vaddr":6442458712,"@id":"EtwpWriteBufferCompressed"}
-{"/rva":667904,"/size":0,"/vaddr":6443118848,"@id":"ExpInterlockedPopEntrySListEnd"}
+{"/rva":667920,"/size":0,"/vaddr":6443118864,"@id":"ExpInterlockedPopEntrySListEnd"}
 {"/rva":200960,"/size":152,"/vaddr":6442651904,"@id":"LdrFindResource_U"}
 {"/rva":1466336,"/size":0,"/vaddr":6443917280,"@id":"LdrpManifestProberRoutine"}
-{"/rva":664224,"/size":0,"/vaddr":6443115168,"@id":"NtRecoverResourceManager"}
+{"/rva":664240,"/size":0,"/vaddr":6443115184,"@id":"NtRecoverResourceManager"}
 {"/rva":970208,"/size":304,"/vaddr":6443421152,"@id":"RtlAssert"}
 {"/rva":508964,"/size":156,"/vaddr":6442959908,"@id":"RtlQueryApplicationKeyOption"}
 {"/rva":558464,"/size":48,"/vaddr":6443009408,"@id":"RtlSetSystemBootStatus"}
@@ -15,5 +15,5 @@
 {"/rva":1049756,"/size":288,"/vaddr":6443500700,"@id":"RtlpMuiRegGetInstalledLanguageInfoByIndex"}
 {"/rva":997180,"/size":244,"/vaddr":6443448124,"@id":"RtlpQueryMemoryUsageHeap"}
 {"/rva":558512,"/size":96,"/vaddr":6443009456,"@id":"RtlpSystemBootStatusRequest"}
-{"/rva":655936,"/size":32,"/vaddr":6443106880,"@id":"ZwSetValueKey"}
-{"/rva":608400,"/size":176,"/vaddr":6443059344,"@id":"strpbrk"}
+{"/rva":655952,"/size":32,"/vaddr":6443106896,"@id":"ZwSetValueKey"}
+{"/rva":608416,"/size":176,"/vaddr":6443059360,"@id":"strpbrk"}

@@ -8,7 +8,7 @@
 {"/rva":156108,"/size":160,"/vaddr":6442607052,"@id":"IsOverlaySupportedPath"}
 {"/rva":196192,"/size":584,"/vaddr":6442647136,"@id":"LdrpAccessResourceDataNoMultipleLanguage"}
 {"/rva":310352,"/size":236,"/vaddr":6442761296,"@id":"LdrpRecordModuleDependency"}
-{"/rva":653872,"/size":0,"/vaddr":6443104816,"@id":"NtImpersonateClientOfPort"}
+{"/rva":653888,"/size":0,"/vaddr":6443104832,"@id":"NtImpersonateClientOfPort"}
 {"/rva":542512,"/size":192,"/vaddr":6442993456,"@id":"RtlCreateTimerQueue"}
 {"/rva":381080,"/size":120,"/vaddr":6442832024,"@id":"RtlStringCchPrintfW"}
 {"/rva":582000,"/size":108,"/vaddr":6443032944,"@id":"RtlpDiskSpeedInitialize"}
@@ -19,6 +19,6 @@
 {"/rva":314492,"/size":132,"/vaddr":6442765436,"@id":"TppWorkWait"}
 {"/rva":560688,"/size":0,"/vaddr":6443011632,"@id":"WinSqmCommonDatapointSetDWORD64"}
 {"/rva":1437712,"/size":0,"/vaddr":6443888656,"@id":"__initiallocinfo"}
-{"/rva":602416,"/size":16,"/vaddr":6443053360,"@id":"iswlower"}
+{"/rva":602432,"/size":16,"/vaddr":6443053376,"@id":"iswlower"}
 {"/rva":545096,"/size":696,"/vaddr":6442996040,"@id":"punycode_encode"}
-{"/rva":611920,"/size":108,"/vaddr":6443062864,"@id":"wcsstr"}
+{"/rva":611936,"/size":108,"/vaddr":6443062880,"@id":"wcsstr"}

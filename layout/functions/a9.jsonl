@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557044,"/size":76,"@id":"LdrpCompareModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481932,"/size":372,"@id":"LdrpFindLoadedDllByMappingFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201948,"/size":1380,"@id":"LdrpMergeLangFallbackLists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654064,"/size":32,"@id":"NtQueryInformationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654320,"/size":32,"@id":"NtSetEventBoostPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654080,"/size":32,"@id":"NtQueryInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654336,"/size":32,"@id":"NtSetEventBoostPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1080208,"/size":39,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683479,"/size":30,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163824,"/size":48,"@id":"RtlGetFullPathName_U"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":352332,"/size":136,"@id":"RtlpHpLfhSubsegmentFindEmptyUnits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132120,"/size":64,"@id":"RtlpHpMetadataFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587056,"/size":48,"@id":"UninitUser32Proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":594896,"/size":144,"@id":"_wcsnset_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601776,"/size":240,"@id":"fabs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594912,"/size":144,"@id":"_wcsnset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601792,"/size":240,"@id":"fabs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368136,"/size":592,"@id":"vDbgPrintExWithPrefixInternal"}

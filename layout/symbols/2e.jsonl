@@ -11,8 +11,8 @@
 {"/rva":282064,"/size":124,"/vaddr":6442733008,"@id":"LdrpLogNewDllLoad"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"MatchAll"}
 {"/rva":1032804,"/size":76,"/vaddr":6443483748,"@id":"Normalization__CanCombineWithStartBase"}
-{"/rva":654192,"/size":0,"/vaddr":6443105136,"@id":"NtAccessCheckAndAuditAlarm"}
-{"/rva":665152,"/size":0,"/vaddr":6443116096,"@id":"NtSetBootEntryOrder"}
+{"/rva":654208,"/size":0,"/vaddr":6443105152,"@id":"NtAccessCheckAndAuditAlarm"}
+{"/rva":665168,"/size":0,"/vaddr":6443116112,"@id":"NtSetBootEntryOrder"}
 {"/procedure_size":121,"/rva":1126112,"/size":121,"/vaddr":6443577056,"@id":"PsspDumpObject_Thread"}
 {"/rva":1037184,"/size":16,"/vaddr":6443488128,"@id":"RtlLogStackBackTrace"}
 {"/rva":142800,"/size":28,"/vaddr":6442593744,"@id":"RtlWakeAddressSingle"}
@@ -27,6 +27,6 @@
 {"/rva":539568,"/size":0,"/vaddr":6442990512,"@id":"WinSqmAddToStream"}
 {"/rva":1175104,"/size":0,"/vaddr":6443626048,"@id":"__real@3de5e0b2f9a43bb8"}
 {"/rva":1175016,"/size":0,"/vaddr":6443625960,"@id":"__real@8000000000000000"}
-{"/rva":603632,"/size":224,"/vaddr":6443054576,"@id":"memcmp"}
-{"/rva":608640,"/size":208,"/vaddr":6443059584,"@id":"strspn"}
-{"/procedure_size":131,"/rva":606236,"/size":131,"/vaddr":6443057180,"@id":"vscan_fn"}
+{"/rva":603648,"/size":224,"/vaddr":6443054592,"@id":"memcmp"}
+{"/rva":608656,"/size":208,"/vaddr":6443059600,"@id":"strspn"}
+{"/procedure_size":131,"/rva":606252,"/size":131,"/vaddr":6443057196,"@id":"vscan_fn"}

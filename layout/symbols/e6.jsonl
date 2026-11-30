@@ -3,9 +3,9 @@
 {"/rva":1187736,"/size":0,"/vaddr":6443638680,"@id":"??_C@_1CE@IHKHGEAG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAt?$AAh?$AAr?$AAe?$AAs?$AAh?$AAo?$AAl?$AAd?$AA?$AA@"}
 {"/rva":1165168,"/size":0,"/vaddr":6443616112,"@id":"??_C@_1DI@CNCPGFIN@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":352928,"/size":264,"/vaddr":6442803872,"@id":"EtwNotificationUnregister"}
-{"/rva":658464,"/size":0,"/vaddr":6443109408,"@id":"NtCreateNamedPipeFile"}
-{"/rva":666336,"/size":0,"/vaddr":6443117280,"@id":"NtSetSystemTime"}
-{"/rva":652592,"/size":16,"/vaddr":6443103536,"@id":"NtdllDispatchDefWindowProc_W"}
+{"/rva":658480,"/size":0,"/vaddr":6443109424,"@id":"NtCreateNamedPipeFile"}
+{"/rva":666352,"/size":0,"/vaddr":6443117296,"@id":"NtSetSystemTime"}
+{"/rva":652608,"/size":16,"/vaddr":6443103552,"@id":"NtdllDispatchDefWindowProc_W"}
 {"/rva":1001824,"/size":32,"/vaddr":6443452768,"@id":"RtlCopyExtendedContext"}
 {"/rva":550896,"/size":64,"/vaddr":6443001840,"@id":"RtlGetSearchPath"}
 {"/rva":907376,"/size":208,"/vaddr":6443358320,"@id":"RtlReportException"}
@@ -16,6 +16,6 @@
 {"/rva":278536,"/size":344,"/vaddr":6442729480,"@id":"RtlpQueryEnvironmentCache"}
 {"/rva":1096372,"/size":176,"/vaddr":6443547316,"@id":"RtlpSaveUmsDebugRegisterState"}
 {"/rva":1114920,"/size":98,"/vaddr":6443565864,"@id":"TppRaiseInvalidParameter"}
-{"/rva":666368,"/size":32,"/vaddr":6443117312,"@id":"ZwSetThreadExecutionState"}
-{"/rva":651888,"/size":48,"/vaddr":6443102832,"@id":"_frnd"}
+{"/rva":666384,"/size":32,"/vaddr":6443117328,"@id":"ZwSetThreadExecutionState"}
+{"/rva":651904,"/size":48,"/vaddr":6443102848,"@id":"_frnd"}
 {"/rva":1540600,"/size":0,"/vaddr":6443991544,"@id":"g_pfnSE_DllUnloaded"}

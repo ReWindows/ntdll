@@ -2,7 +2,7 @@
 {"/rva":1458936,"/size":0,"/vaddr":6443909880,"@id":"AlternateResourceModules"}
 {"/rva":857656,"/size":400,"/vaddr":6443308600,"@id":"LdrpLogEtwEvent"}
 {"/rva":254472,"/size":320,"/vaddr":6442705416,"@id":"LdrpMapDllFullPath"}
-{"/rva":657472,"/size":0,"/vaddr":6443108416,"@id":"NtCancelIoFileEx"}
+{"/rva":657488,"/size":0,"/vaddr":6443108432,"@id":"NtCancelIoFileEx"}
 {"/procedure_size":395,"/rva":1140236,"/size":395,"/vaddr":6443591180,"@id":"OpenGlobalizationUserSettingsKey_ForSingleUserModel"}
 {"/rva":365104,"/size":928,"/vaddr":6442816048,"@id":"RtlAvlRemoveNode"}
 {"/rva":851680,"/size":24,"/vaddr":6443302624,"@id":"RtlGetFrame"}
@@ -17,6 +17,6 @@
 {"/rva":558980,"/size":124,"/vaddr":6443009924,"@id":"RtlpUpdateHeapWatermarks"}
 {"/procedure_size":88,"/rva":689484,"/size":88,"/vaddr":6443140428,"@id":"TppAllocAlpcCompletion$fin$1"}
 {"/rva":1213528,"/size":0,"/vaddr":6443664472,"@id":"WNF_SEB_DEV_MNF_CUSTOM_NOTIFICATION_RECEIVED"}
-{"/rva":660192,"/size":32,"/vaddr":6443111136,"@id":"ZwFlushVirtualMemory"}
-{"/rva":666592,"/size":32,"/vaddr":6443117536,"@id":"ZwShutdownSystem"}
+{"/rva":660208,"/size":32,"/vaddr":6443111152,"@id":"ZwFlushVirtualMemory"}
+{"/rva":666608,"/size":32,"/vaddr":6443117552,"@id":"ZwShutdownSystem"}
 {"/rva":1176344,"/size":0,"/vaddr":6443627288,"@id":"__real@3f89999999bac6d4"}

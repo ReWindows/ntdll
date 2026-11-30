@@ -8,10 +8,10 @@
 {"/rva":298648,"/size":284,"/vaddr":6442749592,"@id":"LdrpCallInitRoutine"}
 {"/rva":1466376,"/size":0,"/vaddr":6443917320,"@id":"LdrpDllDirectory"}
 {"/rva":282636,"/size":564,"/vaddr":6442733580,"@id":"LdrpMinimalMapModule"}
-{"/rva":661280,"/size":0,"/vaddr":6443112224,"@id":"NtLockVirtualMemory"}
-{"/rva":664608,"/size":0,"/vaddr":6443115552,"@id":"NtReplyWaitReplyPort"}
-{"/rva":666624,"/size":0,"/vaddr":6443117568,"@id":"NtShutdownWorkerFactory"}
-{"/rva":652672,"/size":16,"/vaddr":6443103616,"@id":"NtdllFilteredProcessRedirectingWndProc_A"}
+{"/rva":661296,"/size":0,"/vaddr":6443112240,"@id":"NtLockVirtualMemory"}
+{"/rva":664624,"/size":0,"/vaddr":6443115568,"@id":"NtReplyWaitReplyPort"}
+{"/rva":666640,"/size":0,"/vaddr":6443117584,"@id":"NtShutdownWorkerFactory"}
+{"/rva":652688,"/size":16,"/vaddr":6443103632,"@id":"NtdllFilteredProcessRedirectingWndProc_A"}
 {"/rva":1124940,"/size":740,"/vaddr":6443575884,"@id":"PsspCaptureHandleInformation"}
 {"/rva":548384,"/size":80,"/vaddr":6442999328,"@id":"RtlAddAuditAccessAceEx"}
 {"/rva":573024,"/size":16,"/vaddr":6443023968,"@id":"RtlCreateHashTableEx"}
@@ -25,6 +25,6 @@
 {"/rva":1151456,"/size":0,"/vaddr":6443602400,"@id":"RtlpInterceptorRoutines"}
 {"/rva":1224960,"/size":0,"/vaddr":6443675904,"@id":"RtlpSearchWidth"}
 {"/rva":415168,"/size":96,"/vaddr":6442866112,"@id":"TpSetPoolWorkerThreadIdleTimeout"}
-{"/rva":665376,"/size":32,"/vaddr":6443116320,"@id":"ZwSetDefaultLocale"}
+{"/rva":665392,"/size":32,"/vaddr":6443116336,"@id":"ZwSetDefaultLocale"}
 {"/rva":1455160,"/size":0,"/vaddr":6443906104,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUkilxhmzkUmgwooUlyquivUznwGEUkivxlnkOlyq@pssntlib"}
-{"/rva":611568,"/size":80,"/vaddr":6443062512,"@id":"wcsncpy"}
+{"/rva":611584,"/size":80,"/vaddr":6443062528,"@id":"wcsncpy"}

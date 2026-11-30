@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":556156,"/size":268,"@id":"LdrpCheckPagesForTampering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196980,"/size":216,"@id":"LdrpGetImageSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1030580,"/size":148,"@id":"NormBuffer__GetLastChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656896,"/size":32,"@id":"NtAlpcDeletePortSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656928,"/size":32,"@id":"NtAlpcDeleteResourceReserve"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664992,"/size":32,"@id":"NtSaveKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652032,"/size":16,"@id":"NtdllDesktopWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656912,"/size":32,"@id":"NtAlpcDeletePortSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656944,"/size":32,"@id":"NtAlpcDeleteResourceReserve"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665008,"/size":32,"@id":"NtSaveKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652048,"/size":16,"@id":"NtdllDesktopWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":944576,"/size":496,"@id":"RtlGetMultiTimePrecise"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946848,"/size":176,"@id":"RtlGetSessionProperties"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429216,"/size":112,"@id":"RtlStronglyEnumerateEntryHashTable"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":368876,"/size":100,"@id":"RtlpFlushHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233864,"/size":500,"@id":"RtlpInheritAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1072620,"/size":176,"@id":"RtlpLogHeapSubSegmentFreeCached"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628840,"/size":40,"@id":"_getbuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633616,"/size":80,"@id":"vsprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628856,"/size":40,"@id":"_getbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633632,"/size":80,"@id":"vsprintf_s"}

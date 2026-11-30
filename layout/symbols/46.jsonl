@@ -1,13 +1,13 @@
 {"/rva":1178712,"/size":0,"/vaddr":6443629656,"@id":"??_C@_04FJHINJAO@tanh?$AA@"}
 {"/rva":1175032,"/size":0,"/vaddr":6443625976,"@id":"??_C@_04GFPJNGEK@ceil?$AA@"}
-{"/rva":1284288,"/size":0,"/vaddr":6443735232,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
-{"/rva":1286952,"/size":0,"/vaddr":6443737896,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
+{"/rva":1284160,"/size":0,"/vaddr":6443735104,"@id":"??_C@_0CL@IGFDCMGE@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
+{"/rva":1286920,"/size":0,"/vaddr":6443737864,"@id":"??_C@_1O@CDOGJPJJ@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AA?$AA@"}
 {"/rva":912292,"/size":260,"/vaddr":6443363236,"@id":"GetShipAssertBuffer"}
 {"/rva":473300,"/size":188,"/vaddr":6442924244,"@id":"LdrpGenSecurityCookie"}
 {"/rva":1462832,"/size":0,"/vaddr":6443913776,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":253900,"/size":504,"/vaddr":6442704844,"@id":"LdrpProcessWork"}
 {"/rva":927840,"/size":224,"/vaddr":6443378784,"@id":"LdrpTraceLoadMUIDll"}
-{"/rva":663648,"/size":0,"/vaddr":6443114592,"@id":"NtQueryPortInformationProcess"}
+{"/rva":663664,"/size":0,"/vaddr":6443114608,"@id":"NtQueryPortInformationProcess"}
 {"/rva":429504,"/size":176,"/vaddr":6442880448,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/rva":221312,"/size":624,"/vaddr":6442672256,"@id":"RtlValidAcl"}
 {"/rva":63584,"/size":9520,"/vaddr":6442514528,"@id":"RtlpAllocateHeap"}
@@ -19,7 +19,7 @@
 {"/rva":128784,"/size":1228,"/vaddr":6442579728,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/rva":467008,"/size":624,"/vaddr":6442917952,"@id":"RtlpTpWorkCallback"}
 {"/rva":475728,"/size":368,"/vaddr":6442926672,"@id":"RtlpWow64SetContextOnAmd64"}
-{"/rva":653808,"/size":32,"/vaddr":6443104752,"@id":"ZwCreateKey"}
-{"/rva":654544,"/size":32,"/vaddr":6443105488,"@id":"ZwDelayExecution"}
-{"/rva":665504,"/size":32,"/vaddr":6443116448,"@id":"ZwSetHighEventPair"}
+{"/rva":653824,"/size":32,"/vaddr":6443104768,"@id":"ZwCreateKey"}
+{"/rva":654560,"/size":32,"/vaddr":6443105504,"@id":"ZwDelayExecution"}
+{"/rva":665520,"/size":32,"/vaddr":6443116464,"@id":"ZwSetHighEventPair"}
 {"/rva":1463120,"/size":0,"/vaddr":6443914064,"@id":"g_LdrBreakOnLdrpInitializeProcessFailure"}

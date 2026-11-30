@@ -1,10 +1,10 @@
 {"/rva":1277096,"/size":0,"/vaddr":6443728040,"@id":"??_C@_1BC@DNCBBMLH@?$AA?$CF?$AA?$CF?$AA?$CF?$AAu?$AA?$CB?$AA?$CF?$AAs?$AA?$CB?$AA?$AA@"}
 {"/rva":1236136,"/size":0,"/vaddr":6443687080,"@id":"??_C@_1DC@OGGBPDH@?$AAU?$AAs?$AAe?$AAI?$AAm?$AAp?$AAe?$AAr?$AAs?$AAo?$AAn?$AAa?$AAt?$AAe?$AAd?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAM?$AAa?$AAp?$AA?$AA@"}
 {"/rva":1252720,"/size":0,"/vaddr":6443703664,"@id":"??_C@_1EC@EOGKALAO@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AA?5?$AAE?$AAx?$AAi?$AAt@"}
-{"/rva":1286088,"/size":0,"/vaddr":6443737032,"@id":"??_C@_1M@HGOFLOFI@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAd?$AA?$AA@"}
+{"/rva":1286072,"/size":0,"/vaddr":6443737016,"@id":"??_C@_1M@HGOFLOFI@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":1464992,"/size":0,"/vaddr":6443915936,"@id":"LdrpLoaderLockAcquisitionCount"}
-{"/rva":654160,"/size":0,"/vaddr":6443105104,"@id":"NtMapViewOfSection"}
-{"/rva":663584,"/size":0,"/vaddr":6443114528,"@id":"NtQueryOpenSubKeys"}
+{"/rva":654176,"/size":0,"/vaddr":6443105120,"@id":"NtMapViewOfSection"}
+{"/rva":663600,"/size":0,"/vaddr":6443114544,"@id":"NtQueryOpenSubKeys"}
 {"/rva":562664,"/size":296,"/vaddr":6443013608,"@id":"PsspWalkInfoClass_PSS_WALK_THREADS"}
 {"/rva":334080,"/size":360,"/vaddr":6442785024,"@id":"RtlAcquireSRWLockExclusive"}
 {"/rva":532416,"/size":288,"/vaddr":6442983360,"@id":"RtlAddSIDToBoundaryDescriptorEx"}
@@ -18,8 +18,8 @@
 {"/rva":1467208,"/size":0,"/vaddr":6443918152,"@id":"RtlpProtectedPoliciesSRWLock"}
 {"/rva":319568,"/size":252,"/vaddr":6442770512,"@id":"RtlpWaitOnAddress"}
 {"/rva":1118668,"/size":260,"/vaddr":6443569612,"@id":"SbpLookup"}
-{"/rva":656032,"/size":32,"/vaddr":6443106976,"@id":"ZwAccessCheckByType"}
-{"/rva":654864,"/size":32,"/vaddr":6443105808,"@id":"ZwClearEvent"}
-{"/rva":663360,"/size":32,"/vaddr":6443114304,"@id":"ZwQueryInformationWorkerFactory"}
-{"/rva":666144,"/size":32,"/vaddr":6443117088,"@id":"ZwSetQuotaInformationFile"}
+{"/rva":656048,"/size":32,"/vaddr":6443106992,"@id":"ZwAccessCheckByType"}
+{"/rva":654880,"/size":32,"/vaddr":6443105824,"@id":"ZwClearEvent"}
+{"/rva":663376,"/size":32,"/vaddr":6443114320,"@id":"ZwQueryInformationWorkerFactory"}
+{"/rva":666160,"/size":32,"/vaddr":6443117104,"@id":"ZwSetQuotaInformationFile"}
 {"/rva":1451960,"/size":0,"/vaddr":6443902904,"@id":"g_sqmSessionHandle"}

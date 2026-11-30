@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":928256,"/size":24,"@id":"LdrOpenImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926856,"/size":27,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1031096,"/size":44,"@id":"NormBuffer__LastStartBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664768,"/size":32,"@id":"NtResumeProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666560,"/size":32,"@id":"NtSetWnfProcessNotificationEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664784,"/size":32,"@id":"NtResumeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666576,"/size":32,"@id":"NtSetWnfProcessNotificationEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189264,"/size":128,"@id":"OpenGlobalizationUserSettingsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507520,"/size":24,"@id":"RtlAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1083048,"/size":30,"@id":"RtlDebugWalkHeap$filt$0"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242344,"/size":360,"@id":"RtlpGetDefaultTrustSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354952,"/size":172,"@id":"RtlpHpVsSubsegmentCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1133756,"/size":164,"@id":"RtlpQueryDiskWriteConstraintPolicyByHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589680,"/size":48,"@id":"iscntrl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618616,"/size":73,"@id":"write_char#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589696,"/size":48,"@id":"iscntrl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618632,"/size":73,"@id":"write_char#1"}

@@ -1,7 +1,7 @@
 {"/rva":1178800,"/size":0,"/vaddr":6443629744,"@id":"??_C@_03ONILCKOB@_yn?$AA@"}
 {"/rva":1166792,"/size":0,"/vaddr":6443617736,"@id":"??_C@_0BA@EEJAMNOM@RtlValidateHeap?$AA@"}
 {"/rva":1230976,"/size":0,"/vaddr":6443681920,"@id":"??_C@_0BB@LAJKEFGI@LdrDeleteEnclave?$AA@"}
-{"/rva":1280736,"/size":0,"/vaddr":6443731680,"@id":"??_C@_0CF@MMNKPCPL@heap_failure_invalid_allocation_@"}
+{"/rva":1280800,"/size":0,"/vaddr":6443731744,"@id":"??_C@_0CF@MMNKPCPL@heap_failure_invalid_allocation_@"}
 {"/rva":1240896,"/size":0,"/vaddr":6443691840,"@id":"??_C@_0EH@PGGHMMNF@AVRF?3?5pid?50x?$CFX?3?5found?5dll?5descri@"}
 {"/rva":1232704,"/size":0,"/vaddr":6443683648,"@id":"??_C@_0FI@CLBHLNJA@Locating?5procedure?5?$CC?$CFZ?$CC?5in?5WOW64@"}
 {"/rva":1246176,"/size":0,"/vaddr":6443697120,"@id":"??_C@_0GG@EFMLCHKL@SXS?3?5?$CFs?$CI?$CJ?5passed?5string?5section?5@"}
@@ -11,8 +11,8 @@
 {"/rva":1167888,"/size":0,"/vaddr":6443618832,"@id":"GuidFormat"}
 {"/rva":877584,"/size":204,"/vaddr":6443328528,"@id":"LdrpIsSubstringFound"}
 {"/rva":534644,"/size":92,"/vaddr":6442985588,"@id":"LdrpLogError"}
-{"/rva":662016,"/size":0,"/vaddr":6443112960,"@id":"NtOpenMutant"}
-{"/rva":667328,"/size":0,"/vaddr":6443118272,"@id":"NtUnlockVirtualMemory"}
+{"/rva":662032,"/size":0,"/vaddr":6443112976,"@id":"NtOpenMutant"}
+{"/rva":667344,"/size":0,"/vaddr":6443118288,"@id":"NtUnlockVirtualMemory"}
 {"/rva":565088,"/size":344,"/vaddr":6443016032,"@id":"RtlCopyContext"}
 {"/rva":111104,"/size":3376,"/vaddr":6442562048,"@id":"RtlCreateHeap"}
 {"/rva":573216,"/size":480,"/vaddr":6443024160,"@id":"RtlExpandHashTable"}
@@ -25,7 +25,7 @@
 {"/rva":504400,"/size":84,"/vaddr":6442955344,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":505920,"/size":112,"/vaddr":6442956864,"@id":"TpCancelAsyncIoOperation"}
 {"/procedure_size":149,"/rva":686696,"/size":149,"/vaddr":6443137640,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
-{"/rva":655280,"/size":32,"/vaddr":6443106224,"@id":"ZwFlushBuffersFile"}
-{"/rva":662720,"/size":32,"/vaddr":6443113664,"@id":"ZwPropagationComplete"}
-{"/rva":642412,"/size":104,"/vaddr":6443093356,"@id":"_sinput_s"}
+{"/rva":655296,"/size":32,"/vaddr":6443106240,"@id":"ZwFlushBuffersFile"}
+{"/rva":662736,"/size":32,"/vaddr":6443113680,"@id":"ZwPropagationComplete"}
+{"/rva":642428,"/size":104,"/vaddr":6443093372,"@id":"_sinput_s"}
 {"/procedure_size":190,"/rva":10844,"/size":190,"/vaddr":6442461788,"@id":"sxsisol_RespectDotLocal"}

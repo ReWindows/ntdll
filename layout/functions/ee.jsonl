@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":860696,"/size":260,"@id":"LdrpLogVsmEnclaveLdrCreateEnclaveTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664672,"/size":32,"@id":"NtResetEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655808,"/size":32,"@id":"NtSetInformationObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664688,"/size":32,"@id":"NtResetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655824,"/size":32,"@id":"NtSetInformationObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287520,"/size":64,"@id":"RtlCreateUnicodeStringFromAsciiz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255840,"/size":336,"@id":"RtlDeleteTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253136,"/size":48,"@id":"RtlDosPathNameToNtPathName_U"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":477624,"/size":368,"@id":"RtlpCreateHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":892656,"/size":120,"@id":"RtlpSetProcessDebugInformationRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529200,"/size":104,"@id":"TpReleaseJobNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612736,"/size":124,"@id":"wcstombs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612752,"/size":124,"@id":"wcstombs"}

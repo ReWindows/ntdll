@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":683172,"/size":39,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287304,"/size":152,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860116,"/size":276,"@id":"LdrpLogNewDllLoadInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657664,"/size":32,"@id":"NtCommitRegistryTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661472,"/size":32,"@id":"NtMapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671328,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657680,"/size":32,"@id":"NtCommitRegistryTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661488,"/size":32,"@id":"NtMapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671344,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47248,"/size":2656,"@id":"RtlGetFullPathName_Ustr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377024,"/size":32,"@id":"RtlGetTokenNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152384,"/size":2344,"@id":"RtlSetEnvironmentVar"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500664,"/size":64,"@id":"RtlpEstimateAllocatedSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34468,"/size":44,"@id":"RtlpGetEntireXStateAreaLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201808,"/size":131,"@id":"_SafeAllocBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629008,"/size":28,"@id":"_ultoa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629024,"/size":28,"@id":"_ultoa_s"}

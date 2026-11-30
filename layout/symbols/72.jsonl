@@ -1,4 +1,4 @@
-{"/rva":1280472,"/size":0,"/vaddr":6443731416,"@id":"??_C@_0BF@KAEPDJD@heap_failure_generic?$AA@"}
+{"/rva":1280528,"/size":0,"/vaddr":6443731472,"@id":"??_C@_0BF@KAEPDJD@heap_failure_generic?$AA@"}
 {"/rva":1243776,"/size":0,"/vaddr":6443694720,"@id":"??_C@_0BL@KNFPEMBH@RtlCreateActivationContext?$AA@"}
 {"/rva":1237592,"/size":0,"/vaddr":6443688536,"@id":"??_C@_0CH@BDJJPJGD@Calling?5init?5routine?5?$CFp?5for?5DLL?5@"}
 {"/rva":1213312,"/size":0,"/vaddr":6443664256,"@id":"??_C@_1BC@BDONHKCN@?$AAP?$AAr?$AAi?$AAn?$AAt?$AAi?$AAn?$AAg?$AA?$AA@"}
@@ -11,9 +11,9 @@
 {"/procedure_size":39,"/rva":683172,"/size":39,"/vaddr":6443134116,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/rva":287304,"/size":152,"/vaddr":6442738248,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
 {"/rva":860116,"/size":276,"/vaddr":6443311060,"@id":"LdrpLogNewDllLoadInternal"}
-{"/rva":657664,"/size":0,"/vaddr":6443108608,"@id":"NtCommitRegistryTransaction"}
-{"/rva":661472,"/size":0,"/vaddr":6443112416,"@id":"NtMapUserPhysicalPages"}
-{"/rva":671328,"/size":288,"/vaddr":6443122272,"@id":"RtlCopyMemoryNonTemporal"}
+{"/rva":657680,"/size":0,"/vaddr":6443108624,"@id":"NtCommitRegistryTransaction"}
+{"/rva":661488,"/size":0,"/vaddr":6443112432,"@id":"NtMapUserPhysicalPages"}
+{"/rva":671344,"/size":288,"/vaddr":6443122288,"@id":"RtlCopyMemoryNonTemporal"}
 {"/rva":47248,"/size":2656,"/vaddr":6442498192,"@id":"RtlGetFullPathName_Ustr"}
 {"/rva":377024,"/size":32,"/vaddr":6442827968,"@id":"RtlGetTokenNamedObjectPath"}
 {"/rva":152384,"/size":2344,"/vaddr":6442603328,"@id":"RtlSetEnvironmentVar"}
@@ -23,7 +23,7 @@
 {"/rva":1468488,"/size":0,"/vaddr":6443919432,"@id":"RtlpLDPreviousPage"}
 {"/rva":1456736,"/size":0,"/vaddr":6443907680,"@id":"RtlpRandomExAuxVarY"}
 {"/rva":1225312,"/size":0,"/vaddr":6443676256,"@id":"RtlpSmMessageInfo"}
-{"/rva":655152,"/size":32,"/vaddr":6443106096,"@id":"ZwAddAtom"}
+{"/rva":655168,"/size":32,"/vaddr":6443106112,"@id":"ZwAddAtom"}
 {"/procedure_size":131,"/rva":201808,"/size":131,"/vaddr":6442652752,"@id":"_SafeAllocBlob"}
 {"/rva":1182040,"/size":0,"/vaddr":6443632984,"@id":"__imp_NtCreateFile"}
-{"/rva":629008,"/size":28,"/vaddr":6443079952,"@id":"_ultoa_s"}
+{"/rva":629024,"/size":28,"/vaddr":6443079968,"@id":"_ultoa_s"}

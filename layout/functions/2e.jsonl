@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":684430,"/size":29,"@id":"LdrpInitializeNode$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282064,"/size":124,"@id":"LdrpLogNewDllLoad"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032804,"/size":76,"@id":"Normalization__CanCombineWithStartBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654192,"/size":32,"@id":"NtAccessCheckAndAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665152,"/size":32,"@id":"NtSetBootEntryOrder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654208,"/size":32,"@id":"NtAccessCheckAndAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665168,"/size":32,"@id":"NtSetBootEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1126112,"/size":121,"@id":"PsspDumpObject_Thread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1037184,"/size":16,"@id":"RtlLogStackBackTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142800,"/size":28,"@id":"RtlWakeAddressSingle"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":955513,"/size":32,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530144,"/size":800,"@id":"TpTrimPools"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479704,"/size":280,"@id":"TppExecuteWaitCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603632,"/size":224,"@id":"memcmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608640,"/size":208,"@id":"strspn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606236,"/size":131,"@id":"vscan_fn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603648,"/size":224,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608656,"/size":208,"@id":"strspn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606252,"/size":131,"@id":"vscan_fn"}

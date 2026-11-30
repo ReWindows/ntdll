@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":877416,"/size":168,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277240,"/size":152,"@id":"LdrpQueueWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665760,"/size":32,"@id":"NtSetInformationSymbolicLink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665776,"/size":32,"@id":"NtSetInformationSymbolicLink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156752,"/size":256,"@id":"QueryRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502960,"/size":56,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524256,"/size":384,"@id":"RtlNumberOfSetBits"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1024736,"/size":237,"@id":"RtlpHeapTrkReportResult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484924,"/size":148,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687839,"/size":241,"@id":"TpAllocPoolInternal$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630816,"/size":160,"@id":"_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630832,"/size":160,"@id":"_vsnprintf_s"}

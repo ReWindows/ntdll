@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558048,"/size":80,"@id":"EtwEventWriteFull"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1015776,"/size":236,"@id":"GetNextWchar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658016,"/size":32,"@id":"NtCreateDirectoryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658400,"/size":32,"@id":"NtCreateMailslotFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658032,"/size":32,"@id":"NtCreateDirectoryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658416,"/size":32,"@id":"NtCreateMailslotFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":894576,"/size":32,"@id":"RtlAddVectoredContinueHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411104,"/size":64,"@id":"RtlDeleteElementGenericTableAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008000,"/size":96,"@id":"RtlGetUmsCompletionListEvent"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":892144,"/size":240,"@id":"RtlpQueryProcessDebugInformationRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011648,"/size":124,"@id":"RtlpReadProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685465,"/size":39,"@id":"TppWorkInitialize$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602432,"/size":16,"@id":"iswprint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602448,"/size":16,"@id":"iswprint"}

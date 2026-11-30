@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":313184,"/size":160,"@id":"LdrImageDirectoryEntryToLoadConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258912,"/size":724,"@id":"LdrpMapDllSearchPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665600,"/size":32,"@id":"NtSetInformationDebugObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665616,"/size":32,"@id":"NtSetInformationDebugObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":954384,"/size":48,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1027632,"/size":48,"@id":"RtlIsCurrentThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587520,"/size":56,"@id":"RtlRetrieveNtUserPfn"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":548092,"/size":168,"@id":"RtlpInsertUCRBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517592,"/size":76,"@id":"TppFreeDirectParamsCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321960,"/size":144,"@id":"TppWorkInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636336,"/size":2120,"@id":"_output_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":602576,"/size":736,"@id":"log"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634976,"/size":48,"@id":"swprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636352,"/size":2120,"@id":"_output_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":602592,"/size":736,"@id":"log"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634992,"/size":48,"@id":"swprintf_s"}

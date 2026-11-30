@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340452,"/size":324,"@id":"LdrpInsertModuleToIndexLockHeld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356028,"/size":544,"@id":"LdrpRecordUnloadEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":940736,"/size":528,"@id":"LdrpResValidateFilePath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656416,"/size":32,"@id":"NtAlertThreadByThreadId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657824,"/size":32,"@id":"NtCompareTokens"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655024,"/size":32,"@id":"NtContinue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666016,"/size":32,"@id":"NtSetIoCompletionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621904,"/size":148,"@id":"RaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656432,"/size":32,"@id":"NtAlertThreadByThreadId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657840,"/size":32,"@id":"NtCompareTokens"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655040,"/size":32,"@id":"NtContinue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666032,"/size":32,"@id":"NtSetIoCompletionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621920,"/size":148,"@id":"RaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963936,"/size":96,"@id":"RtlDowncaseUnicodeChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1015136,"/size":32,"@id":"RtlFillMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":967696,"/size":928,"@id":"RtlFindSetBitsAndClear"}
@@ -20,5 +20,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":201540,"/size":52,"@id":"RtlpMuiRegFreeLanguageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456952,"/size":44,"@id":"TppIteWakeWaiters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588208,"/size":28,"@id":"__report_rangecheckfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609600,"/size":64,"@id":"strtoul"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611200,"/size":48,"@id":"wcschr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609616,"/size":64,"@id":"strtoul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611216,"/size":48,"@id":"wcschr"}

@@ -6,7 +6,7 @@
 {"/procedure_size":69,"/rva":853976,"/size":69,"/vaddr":6443304920,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/rva":228184,"/size":140,"/vaddr":6442679128,"@id":"LdrpDecrementModuleLoadCountEx"}
 {"/rva":1033532,"/size":116,"/vaddr":6443484476,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
-{"/rva":658336,"/size":0,"/vaddr":6443109280,"@id":"NtCreateKeyedEvent"}
+{"/rva":658352,"/size":0,"/vaddr":6443109296,"@id":"NtCreateKeyedEvent"}
 {"/rva":182512,"/size":160,"/vaddr":6442633456,"@id":"RtlClearBits"}
 {"/rva":411728,"/size":92,"/vaddr":6442862672,"@id":"RtlDeleteElementGenericTableAvlEx"}
 {"/rva":274516,"/size":308,"/vaddr":6442725460,"@id":"RtlDoesFileExists_UstrEx"}
@@ -23,5 +23,5 @@
 {"/rva":557456,"/size":64,"/vaddr":6443008400,"@id":"TpCallbackSetEventOnCompletion"}
 {"/rva":339632,"/size":156,"/vaddr":6442790576,"@id":"TppEnqueueTimer"}
 {"/rva":560384,"/size":16,"/vaddr":6443011328,"@id":"WinSqmStartSessionForPartner"}
-{"/rva":655344,"/size":32,"/vaddr":6443106288,"@id":"ZwCreateProcessEx"}
-{"/procedure_size":145,"/rva":590816,"/size":145,"/vaddr":6443041760,"@id":"x64tow"}
+{"/rva":655360,"/size":32,"/vaddr":6443106304,"@id":"ZwCreateProcessEx"}
+{"/procedure_size":145,"/rva":590832,"/size":145,"/vaddr":6443041776,"@id":"x64tow"}

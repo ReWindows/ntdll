@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166424,"/size":180,"@id":"LdrpDoPostSnapWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299164,"/size":40,"@id":"LdrpFindTlsEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285032,"/size":88,"@id":"LdrpInitializeDllPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661344,"/size":32,"@id":"NtMakeTemporaryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662176,"/size":32,"@id":"NtOpenRegistryTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661360,"/size":32,"@id":"NtMakeTemporaryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662192,"/size":32,"@id":"NtOpenRegistryTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1077073,"/size":39,"@id":"RtlDebugAllocateHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315088,"/size":240,"@id":"RtlDeleteCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469872,"/size":272,"@id":"RtlMultiAppendUnicodeStringBuffer"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":403776,"/size":248,"@id":"RtlpTimeFieldsToTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151980,"/size":212,"@id":"RtlpWow64ThunkEnvironment32To64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325008,"/size":268,"@id":"TpSetTimerEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589568,"/size":16,"@id":"__toascii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606176,"/size":60,"@id":"sscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589584,"/size":16,"@id":"__toascii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606192,"/size":60,"@id":"sscanf"}

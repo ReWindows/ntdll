@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435408,"/size":480,"@id":"EtwpLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684241,"/size":26,"@id":"LdrShutdownProcess$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685168,"/size":84,"@id":"LdrpLoadDllInternal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664480,"/size":32,"@id":"NtRenameKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664640,"/size":32,"@id":"NtRequestPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666720,"/size":32,"@id":"NtStartProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664496,"/size":32,"@id":"NtRenameKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664656,"/size":32,"@id":"NtRequestPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666736,"/size":32,"@id":"NtStartProfile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007072,"/size":144,"@id":"RtlDequeueUmsCompletionListItems"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442768,"/size":380,"@id":"RtlpCreateUserThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1098936,"/size":240,"@id":"RtlpHpReallocMove"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1074260,"/size":460,"@id":"RtlpRegisterStackTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983136,"/size":1372,"@id":"RtlpSetInstallLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1117248,"/size":176,"@id":"TppETWWorkerNodeSwitch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609504,"/size":48,"@id":"strtol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609520,"/size":48,"@id":"strtol"}

@@ -4,9 +4,9 @@
 {"/rva":435052,"/size":356,"/vaddr":6442885996,"@id":"EtwpStopUmLogger"}
 {"/rva":1463320,"/size":0,"/vaddr":6443914264,"@id":"LdrpCorExeMainRoutine"}
 {"/rva":520968,"/size":524,"/vaddr":6442971912,"@id":"LdrpLoadShimEngine"}
-{"/rva":663424,"/size":0,"/vaddr":6443114368,"@id":"NtQueryIntervalProfile"}
-{"/rva":651952,"/size":16,"/vaddr":6443102896,"@id":"NtdllScrollBarWndProc_W"}
-{"/rva":671648,"/size":64,"/vaddr":6443122592,"@id":"RtlGetCurrentProcessorNumber"}
+{"/rva":663440,"/size":0,"/vaddr":6443114384,"@id":"NtQueryIntervalProfile"}
+{"/rva":651968,"/size":16,"/vaddr":6443102912,"@id":"NtdllScrollBarWndProc_W"}
+{"/rva":671664,"/size":64,"/vaddr":6443122608,"@id":"RtlGetCurrentProcessorNumber"}
 {"/rva":244832,"/size":36,"/vaddr":6442695776,"@id":"RtlIdnToAscii"}
 {"/procedure_size":27,"/rva":890810,"/size":27,"/vaddr":6443341754,"@id":"RtlQueryProcessLockInformation$fin$0"}
 {"/rva":395920,"/size":816,"/vaddr":6442846864,"@id":"RtlUnicodeToUTF8N"}
@@ -22,5 +22,5 @@
 {"/procedure_size":27,"/rva":688695,"/size":27,"/vaddr":6443139639,"@id":"TpPoolReferenceExistingGlobalPool$fin$0"}
 {"/rva":1466488,"/size":0,"/vaddr":6443917432,"@id":"TppPoolpGlobalPoolStackSize"}
 {"/rva":1117424,"/size":132,"/vaddr":6443568368,"@id":"TppWorkerpInnerExceptionFilter"}
-{"/rva":611504,"/size":64,"/vaddr":6443062448,"@id":"wcsncmp"}
-{"/procedure_size":106,"/rva":639152,"/size":106,"/vaddr":6443090096,"@id":"write_string"}
+{"/rva":611520,"/size":64,"/vaddr":6443062464,"@id":"wcsncmp"}
+{"/procedure_size":106,"/rva":639168,"/size":106,"/vaddr":6443090112,"@id":"write_string"}

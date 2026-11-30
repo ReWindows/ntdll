@@ -3,8 +3,8 @@
 {"/rva":1236192,"/size":0,"/vaddr":6443687136,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
 {"/rva":1108144,"/size":96,"/vaddr":6443559088,"@id":"EtwCreateTraceInstanceId"}
 {"/rva":199868,"/size":748,"/vaddr":6442650812,"@id":"InitializeTEBUserLangList"}
-{"/rva":655120,"/size":0,"/vaddr":6443106064,"@id":"NtYieldExecution"}
-{"/rva":652640,"/size":16,"/vaddr":6443103584,"@id":"NtdllMDIActivateDlgProc_A"}
+{"/rva":655136,"/size":0,"/vaddr":6443106080,"@id":"NtYieldExecution"}
+{"/rva":652656,"/size":16,"/vaddr":6443103600,"@id":"NtdllMDIActivateDlgProc_A"}
 {"/rva":882272,"/size":0,"/vaddr":6443333216,"@id":"RtlCommitMemoryStream"}
 {"/rva":1079924,"/size":254,"/vaddr":6443530868,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":392432,"/size":1300,"/vaddr":6442843376,"@id":"RtlDecompressBufferXpressHuff"}
@@ -19,9 +19,9 @@
 {"/rva":353548,"/size":252,"/vaddr":6442804492,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":681328,"/size":37,"/vaddr":6443132272,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/rva":14256,"/size":3696,"/vaddr":6442465200,"@id":"RtlpWalkFrameChain"}
-{"/rva":659520,"/size":32,"/vaddr":6443110464,"@id":"ZwDeletePrivateNamespace"}
-{"/rva":662336,"/size":32,"/vaddr":6443113280,"@id":"ZwOpenThread"}
-{"/rva":655504,"/size":32,"/vaddr":6443106448,"@id":"ZwResumeThread"}
+{"/rva":659536,"/size":32,"/vaddr":6443110480,"@id":"ZwDeletePrivateNamespace"}
+{"/rva":662352,"/size":32,"/vaddr":6443113296,"@id":"ZwOpenThread"}
+{"/rva":655520,"/size":32,"/vaddr":6443106464,"@id":"ZwResumeThread"}
 {"/rva":1174984,"/size":0,"/vaddr":6443625928,"@id":"__real@3fd5555555555538"}
-{"/rva":620056,"/size":16,"/vaddr":6443071000,"@id":"_controlfp"}
-{"/rva":629744,"/size":32,"/vaddr":6443080688,"@id":"_ui64tow_s"}
+{"/rva":620072,"/size":16,"/vaddr":6443071016,"@id":"_controlfp"}
+{"/rva":629760,"/size":32,"/vaddr":6443080704,"@id":"_ui64tow_s"}

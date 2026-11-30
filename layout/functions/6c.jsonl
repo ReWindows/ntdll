@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":902472,"/size":192,"@id":"AVrfpVerifierStopInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283616,"/size":260,"@id":"LdrpFindDllActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252604,"/size":292,"@id":"LdrpVerifyAlternateResourceModuleEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659616,"/size":32,"@id":"NtDeleteWnfStateName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660704,"/size":32,"@id":"NtGetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659632,"/size":32,"@id":"NtDeleteWnfStateName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660720,"/size":32,"@id":"NtGetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532752,"/size":68,"@id":"RtlAbortRXact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1082152,"/size":328,"@id":"RtlDebugSetUserValueHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468608,"/size":976,"@id":"RtlDecompressBufferXpressLz"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115352,"/size":488,"@id":"RtlpCreateLowFragHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223256,"/size":160,"@id":"RtlpMuiRegGetOrAddString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690450,"/size":56,"@id":"TppAlpcpFree$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620180,"/size":186,"@id":"_exception_enabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":628416,"/size":28,"@id":"wctomb_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620196,"/size":186,"@id":"_exception_enabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628432,"/size":28,"@id":"wctomb_s"}
