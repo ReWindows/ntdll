@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":379704,"/size":356,"@id":"EtwpSwitchBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715577,"/size":29,"@id":"LdrpInitializeNode$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989012,"/size":76,"@id":"Normalization__CanCombineWithStartBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681392,"/size":32,"@id":"NtAccessCheckAndAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691968,"/size":32,"@id":"NtSetBootEntryOrder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681376,"/size":32,"@id":"NtAccessCheckAndAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691952,"/size":32,"@id":"NtSetBootEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25584,"/size":121,"@id":"PsspDumpObject_Thread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375872,"/size":32,"@id":"RtlBeginReadTickLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":991872,"/size":16,"@id":"RtlLogStackBackTrace"}
@@ -13,9 +13,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":521608,"/size":452,"@id":"RtlpHpSegHeapAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313708,"/size":516,"@id":"RtlpInitializeHeapSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322640,"/size":880,"@id":"RtlpLocalInfoAllocFromCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867425,"/size":32,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867233,"/size":32,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402112,"/size":832,"@id":"TpTrimPools"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240116,"/size":332,"@id":"TppExecuteWaitCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631552,"/size":224,"@id":"memcmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636720,"/size":208,"@id":"strspn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634348,"/size":129,"@id":"vscan_fn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631360,"/size":224,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636528,"/size":208,"@id":"strspn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634156,"/size":129,"@id":"vscan_fn"}

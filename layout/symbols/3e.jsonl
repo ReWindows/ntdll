@@ -9,9 +9,9 @@
 {"/rva":334504,"/size":84,"/vaddr":6442785448,"@id":"EtwpSynchronizeWithLogger"}
 {"/rva":472296,"/size":148,"/vaddr":6442923240,"@id":"LdrpBuildForwarderLink"}
 {"/rva":50968,"/size":120,"/vaddr":6442501912,"@id":"LdrpLogDllStateEx2"}
-{"/rva":680432,"/size":0,"/vaddr":6443131376,"@id":"NtReplyWaitReceivePort"}
+{"/rva":680416,"/size":0,"/vaddr":6443131360,"@id":"NtReplyWaitReceivePort"}
 {"/procedure_size":121,"/rva":25888,"/size":121,"/vaddr":6442476832,"@id":"PsspDumpObject_Mutant"}
-{"/procedure_size":410,"/rva":674404,"/size":410,"/vaddr":6443125348,"@id":"ReadStringDelimited#2"}
+{"/procedure_size":410,"/rva":674388,"/size":410,"/vaddr":6443125332,"@id":"ReadStringDelimited#2"}
 {"/rva":581360,"/size":176,"/vaddr":6443032304,"@id":"RtlApplyRXact"}
 {"/rva":592544,"/size":16,"/vaddr":6443043488,"@id":"RtlEqualComputerName"}
 {"/rva":706048,"/size":0,"/vaddr":6443156992,"@id":"RtlMoveMemory"}
@@ -25,5 +25,5 @@
 {"/rva":431136,"/size":736,"/vaddr":6442882080,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}
 {"/rva":410752,"/size":80,"/vaddr":6442861696,"@id":"TpTimerOutstandingCallbackCount"}
 {"/rva":541648,"/size":92,"/vaddr":6442992592,"@id":"TppJobpFree"}
-{"/rva":681968,"/size":32,"/vaddr":6443132912,"@id":"ZwCloseObjectAuditAlarm"}
-{"/rva":688512,"/size":32,"/vaddr":6443139456,"@id":"ZwModifyDriverEntry"}
+{"/rva":681952,"/size":32,"/vaddr":6443132896,"@id":"ZwCloseObjectAuditAlarm"}
+{"/rva":688496,"/size":32,"/vaddr":6443139440,"@id":"ZwModifyDriverEntry"}

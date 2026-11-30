@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":88512,"/size":256,"@id":"ApiSetpSearchForApiSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852144,"/size":16,"@id":"DbgUiConvertStateChangeStructureEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331304,"/size":300,"@id":"LdrpInitializeTls"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853500,"/size":248,"@id":"LdrpLogDbgPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853308,"/size":248,"@id":"LdrpLogDbgPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102992,"/size":288,"@id":"RtlCompareUnicodeStrings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1028104,"/size":30,"@id":"RtlDebugSetUserValueHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028088,"/size":30,"@id":"RtlDebugSetUserValueHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489440,"/size":100,"@id":"RtlGetAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222164,"/size":60,"@id":"RtlGuardIsValidStackPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474608,"/size":316,"@id":"RtlInsertElementGenericTableFullAvl"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420296,"/size":96,"@id":"RtlpCreateDeferredCriticalSectionEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269812,"/size":500,"@id":"RtlpHpLfhSubsegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462116,"/size":532,"@id":"RtlpLoadLanguageConfigList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698592,"/size":320,"@id":"RtlpUmsPrimaryContextWrap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698576,"/size":320,"@id":"RtlpUmsPrimaryContextWrap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315684,"/size":1876,"@id":"RtlpWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412640,"/size":232,"@id":"TpWaitForWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642384,"/size":16,"@id":"_flsbuf"}

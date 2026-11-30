@@ -8,7 +8,7 @@
 {"/rva":519392,"/size":0,"/vaddr":6442970336,"@id":"LdrQueryImageFileExecutionOptionsEx"}
 {"/rva":1446456,"/size":0,"/vaddr":6443897400,"@id":"LdrpMrdataHeap"}
 {"/procedure_size":26,"/rva":709053,"/size":26,"/vaddr":6443159997,"@id":"LdrpProcessDetachNode$fin$1"}
-{"/rva":688160,"/size":0,"/vaddr":6443139104,"@id":"NtLoadKeyEx"}
+{"/rva":688144,"/size":0,"/vaddr":6443139088,"@id":"NtLoadKeyEx"}
 {"/rva":381704,"/size":196,"/vaddr":6442832648,"@id":"ResCGetRegistryLatestIndex"}
 {"/rva":99312,"/size":372,"/vaddr":6442550256,"@id":"RtlDeactivateActivationContextUnsafeFast"}
 {"/procedure_size":26,"/rva":714813,"/size":26,"/vaddr":6443165757,"@id":"RtlDeleteTimer$fin$1"}
@@ -22,5 +22,5 @@
 {"/rva":119984,"/size":32,"/vaddr":6442570928,"@id":"TppAlpcpCallbackEpilog"}
 {"/rva":1376960,"/size":0,"/vaddr":6443827904,"@id":"UseWOW64"}
 {"/rva":555024,"/size":16,"/vaddr":6443005968,"@id":"WinSqmSetEscalationInfo"}
-{"/rva":682192,"/size":32,"/vaddr":6443133136,"@id":"ZwDuplicateToken"}
-{"/rva":637648,"/size":48,"/vaddr":6443088592,"@id":"strtolX"}
+{"/rva":682176,"/size":32,"/vaddr":6443133120,"@id":"ZwDuplicateToken"}
+{"/rva":637456,"/size":48,"/vaddr":6443088400,"@id":"strtolX"}

@@ -4,7 +4,7 @@
 {"/rva":1113920,"/size":0,"/vaddr":6443564864,"@id":"??_C@_0FP@MHJEMPFN@Walking?5the?5import?5tables?5of?5the@"}
 {"/rva":1093744,"/size":0,"/vaddr":6443544688,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO?$AA?$AA@"}
 {"/rva":399972,"/size":620,"/vaddr":6442850916,"@id":"CountUTF8ToUnicode"}
-{"/rva":1072480,"/size":153,"/vaddr":6443523424,"@id":"ResCSegmentPopulate"}
+{"/rva":1072496,"/size":153,"/vaddr":6443523440,"@id":"ResCSegmentPopulate"}
 {"/rva":90128,"/size":196,"/vaddr":6442541072,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/rva":105360,"/size":468,"/vaddr":6442556304,"@id":"RtlFindActivationContextSectionGuid"}
 {"/rva":558640,"/size":28,"/vaddr":6443009584,"@id":"RtlGetExtendedFeaturesMask"}
@@ -17,6 +17,6 @@
 {"/procedure_size":64,"/rva":986197,"/size":64,"/vaddr":6443437141,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/rva":188324,"/size":356,"/vaddr":6442639268,"@id":"SbpDetermineDllContext"}
 {"/rva":549396,"/size":156,"/vaddr":6443000340,"@id":"TppCritResetThread"}
-{"/rva":684384,"/size":32,"/vaddr":6443135328,"@id":"ZwAlpcRevokeSecurityContext"}
-{"/rva":681072,"/size":32,"/vaddr":6443132016,"@id":"ZwImpersonateClientOfPort"}
-{"/rva":631296,"/size":208,"/vaddr":6443082240,"@id":"mbstowcs"}
+{"/rva":684368,"/size":32,"/vaddr":6443135312,"@id":"ZwAlpcRevokeSecurityContext"}
+{"/rva":681056,"/size":32,"/vaddr":6443132000,"@id":"ZwImpersonateClientOfPort"}
+{"/rva":631104,"/size":208,"/vaddr":6443082048,"@id":"mbstowcs"}

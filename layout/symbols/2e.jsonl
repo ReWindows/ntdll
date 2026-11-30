@@ -8,8 +8,8 @@
 {"/procedure_size":29,"/rva":715577,"/size":29,"/vaddr":6443166521,"@id":"LdrpInitializeNode$fin$0"}
 {"/rva":550128,"/size":0,"/vaddr":6443001072,"@id":"MatchAll"}
 {"/rva":989012,"/size":76,"/vaddr":6443439956,"@id":"Normalization__CanCombineWithStartBase"}
-{"/rva":681392,"/size":0,"/vaddr":6443132336,"@id":"NtAccessCheckAndAuditAlarm"}
-{"/rva":691968,"/size":0,"/vaddr":6443142912,"@id":"NtSetBootEntryOrder"}
+{"/rva":681376,"/size":0,"/vaddr":6443132320,"@id":"NtAccessCheckAndAuditAlarm"}
+{"/rva":691952,"/size":0,"/vaddr":6443142896,"@id":"NtSetBootEntryOrder"}
 {"/procedure_size":121,"/rva":25584,"/size":121,"/vaddr":6442476528,"@id":"PsspDumpObject_Thread"}
 {"/rva":375872,"/size":32,"/vaddr":6442826816,"@id":"RtlBeginReadTickLock"}
 {"/rva":991872,"/size":16,"/vaddr":6443442816,"@id":"RtlLogStackBackTrace"}
@@ -18,7 +18,7 @@
 {"/rva":521608,"/size":452,"/vaddr":6442972552,"@id":"RtlpHpSegHeapAllocate"}
 {"/rva":313708,"/size":516,"/vaddr":6442764652,"@id":"RtlpInitializeHeapSegment"}
 {"/rva":322640,"/size":880,"/vaddr":6442773584,"@id":"RtlpLocalInfoAllocFromCache"}
-{"/procedure_size":32,"/rva":867425,"/size":32,"/vaddr":6443318369,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
+{"/procedure_size":32,"/rva":867233,"/size":32,"/vaddr":6443318177,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/rva":1369856,"/size":0,"/vaddr":6443820800,"@id":"RtlpRandomExConstantVector"}
 {"/rva":1385416,"/size":0,"/vaddr":6443836360,"@id":"RtlpSecMemLock"}
 {"/rva":402112,"/size":832,"/vaddr":6442853056,"@id":"TpTrimPools"}
@@ -27,6 +27,6 @@
 {"/rva":1381632,"/size":0,"/vaddr":6443832576,"@id":"__@@_PchSym_@00@nrmpvimvoUmgwooUwzbglmzUlyquivUznwGEUkxsOlyq@ntdll"}
 {"/rva":1108032,"/size":0,"/vaddr":6443558976,"@id":"__real@3de5e0b2f9a43bb8"}
 {"/rva":1107944,"/size":0,"/vaddr":6443558888,"@id":"__real@8000000000000000"}
-{"/rva":631552,"/size":224,"/vaddr":6443082496,"@id":"memcmp"}
-{"/rva":636720,"/size":208,"/vaddr":6443087664,"@id":"strspn"}
-{"/procedure_size":129,"/rva":634348,"/size":129,"/vaddr":6443085292,"@id":"vscan_fn"}
+{"/rva":631360,"/size":224,"/vaddr":6443082304,"@id":"memcmp"}
+{"/rva":636528,"/size":208,"/vaddr":6443087472,"@id":"strspn"}
+{"/procedure_size":129,"/rva":634156,"/size":129,"/vaddr":6443085100,"@id":"vscan_fn"}

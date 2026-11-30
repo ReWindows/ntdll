@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":856592,"/size":116,"@id":"LdrpEventAddUnicodeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856400,"/size":116,"@id":"LdrpEventAddUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546464,"/size":96,"@id":"LdrpQueueDeferredTlsData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688608,"/size":32,"@id":"NtNotifyChangeMultipleKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681200,"/size":32,"@id":"NtQueryVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680064,"/size":16,"@id":"NtdllCtfHookProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868432,"/size":272,"@id":"RtlCompleteProcessCloning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688592,"/size":32,"@id":"NtNotifyChangeMultipleKeys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681184,"/size":32,"@id":"NtQueryVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680048,"/size":16,"@id":"NtdllCtfHookProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868240,"/size":272,"@id":"RtlCompleteProcessCloning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423024,"/size":16,"@id":"RtlCreateAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032208,"/size":560,"@id":"RtlDecompressFragmentLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554688,"/size":112,"@id":"RtlInitNlsTables"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":458032,"/size":332,"@id":"RtlMakeSelfRelativeSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529072,"/size":152,"@id":"RtlTimeToElapsedTimeFields"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":96,"@id":"RtlpIsLFHZoneAllocation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":927592,"/size":116,"@id":"RtlpValidAttributeAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":927400,"/size":116,"@id":"RtlpValidAttributeAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558496,"/size":96,"@id":"TpSetPoolThreadBasePriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064604,"/size":168,"@id":"_ResFindClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662400,"/size":160,"@id":"strcat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064764,"/size":168,"@id":"_ResFindClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662384,"/size":160,"@id":"strcat_s"}

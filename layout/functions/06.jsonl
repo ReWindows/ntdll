@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":471492,"/size":172,"@id":"LdrpDetectDetour"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684096,"/size":32,"@id":"NtAlpcDeleteSectionView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686048,"/size":32,"@id":"NtCreateTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687392,"/size":32,"@id":"NtGetCompleteWnfStateSubscription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688704,"/size":32,"@id":"NtOpenEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689344,"/size":32,"@id":"NtOpenTransactionManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692288,"/size":32,"@id":"NtSetEaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693216,"/size":32,"@id":"NtSetTimer2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684080,"/size":32,"@id":"NtAlpcDeleteSectionView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686032,"/size":32,"@id":"NtCreateTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687376,"/size":32,"@id":"NtGetCompleteWnfStateSubscription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688688,"/size":32,"@id":"NtOpenEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689328,"/size":32,"@id":"NtOpenTransactionManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692272,"/size":32,"@id":"NtSetEaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693200,"/size":32,"@id":"NtSetTimer2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581536,"/size":128,"@id":"RtlDecompressBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936944,"/size":48,"@id":"RtlDeleteBarrier"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936752,"/size":48,"@id":"RtlDeleteBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104432,"/size":72,"@id":"RtlEnterCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983652,"/size":28,"@id":"RtlImageNtHeaderEx_ExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375680,"/size":192,"@id":"RtlQueryPerformanceCounter"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315396,"/size":288,"@id":"RtlpWalkHeapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1040672,"/size":180,"@id":"TpDbgDumpHeapUsage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337532,"/size":276,"@id":"TppIsWorkerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061044,"/size":244,"@id":"_CreateSecureFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061204,"/size":244,"@id":"_CreateSecureFileMapping"}

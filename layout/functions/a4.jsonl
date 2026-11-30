@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":481344,"/size":64,"@id":"CsrAllocateMessagePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439352,"/size":60,"@id":"LdrpHandlePendingModuleReplaced"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189176,"/size":148,"@id":"LdrpSendDllNotifications"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687264,"/size":32,"@id":"NtFreeUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691104,"/size":32,"@id":"NtRegisterProtocolAddressInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694144,"/size":32,"@id":"NtUnmapViewOfSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679488,"/size":16,"@id":"NtdllDialogWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1025188,"/size":344,"@id":"RtlDebugGetUserInfoHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687248,"/size":32,"@id":"NtFreeUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691088,"/size":32,"@id":"NtRegisterProtocolAddressInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694128,"/size":32,"@id":"NtUnmapViewOfSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679472,"/size":16,"@id":"NtdllDialogWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025172,"/size":344,"@id":"RtlDebugGetUserInfoHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507968,"/size":256,"@id":"RtlDnsHostNameToComputerName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587824,"/size":64,"@id":"RtlEraseUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718642,"/size":29,"@id":"RtlSetIoCompletionCallback$fin$0"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":707168,"/size":16,"@id":"RtlpTargetCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717910,"/size":34,"@id":"TpReleasePool$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618464,"/size":32,"@id":"atol"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635264,"/size":192,"@id":"strlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635072,"/size":192,"@id":"strlen"}
