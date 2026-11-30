@@ -1,12 +1,12 @@
 {"/rva":1555304,"/size":0,"/vaddr":6444006248,"@id":"??_C@_0BB@GGNGOJOC@LdrpDetectDetour@"}
-{"/rva":1670784,"/size":0,"/vaddr":6444121728,"@id":"??_C@_0CP@PHIFJIAO@Trace?5database?3?5failed?5to?5relea@"}
+{"/rva":1670824,"/size":0,"/vaddr":6444121768,"@id":"??_C@_0CP@PHIFJIAO@Trace?5database?3?5failed?5to?5relea@"}
 {"/rva":1561584,"/size":0,"/vaddr":6444012528,"@id":"??_C@_0EA@OCPKFPKK@Init?5routine?5?$CFp?5for?5DLL?5?$CC?$CFwZ?$CC?5f@"}
 {"/rva":1558976,"/size":0,"/vaddr":6444009920,"@id":"??_C@_1BK@DBDEIDLH@?$AAK?$AAE?$AAR?$AAN?$AAE?$AAL?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":1653080,"/size":0,"/vaddr":6444104024,"@id":"??_C@_1DK@EOBOFKDB@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
 {"/rva":1179776,"/size":196,"/vaddr":6443630720,"@id":"AVrfDllUnloadNotification"}
 {"/rva":368096,"/size":64,"/vaddr":6442819040,"@id":"DbgPrintEx"}
 {"/procedure_size":36,"/rva":1480976,"/size":36,"/vaddr":6443931920,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
-{"/rva":1913848,"/size":0,"/vaddr":6444364792,"@id":"LdrpAppPackagesPathVersion"}
+{"/rva":1913864,"/size":0,"/vaddr":6444364808,"@id":"LdrpAppPackagesPathVersion"}
 {"/rva":67312,"/size":448,"/vaddr":6442518256,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
 {"/rva":246160,"/size":256,"/vaddr":6442697104,"@id":"LdrpLogNewDllLoadInternal"}
 {"/rva":1454800,"/size":0,"/vaddr":6443905744,"@id":"NtCommitRegistryTransaction"}
@@ -26,5 +26,5 @@
 {"/procedure_size":33,"/rva":1277840,"/size":33,"/vaddr":6443728784,"@id":"RtlpWow64SuspendThreadWorker"}
 {"/rva":1452096,"/size":32,"/vaddr":6443903040,"@id":"ZwAddAtom"}
 {"/procedure_size":98,"/rva":971088,"/size":98,"/vaddr":6443422032,"@id":"_SafeAllocBlob"}
-{"/rva":1693248,"/size":0,"/vaddr":6444144192,"@id":"__imp_NtCreateFile"}
+{"/rva":1693200,"/size":0,"/vaddr":6444144144,"@id":"__imp_NtCreateFile"}
 {"/rva":1253568,"/size":28,"/vaddr":6443704512,"@id":"_ultoa_s"}

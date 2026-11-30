@@ -1,10 +1,10 @@
 {"/rva":1549904,"/size":0,"/vaddr":6444000848,"@id":"??_C@_0BJ@PCCOMMAO@minkernel?2ldr?2ldrdload?4c@"}
 {"/rva":1602168,"/size":0,"/vaddr":6444053112,"@id":"??_C@_0CE@EGBPIMOH@LdrpThreadTokenUnsetMainThreadT@"}
-{"/rva":1669232,"/size":0,"/vaddr":6444120176,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
+{"/rva":1669064,"/size":0,"/vaddr":6444120008,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
 {"/rva":1654968,"/size":0,"/vaddr":6444105912,"@id":"??_C@_0CO@CCGGHLHH@About?5to?5reallocate?5block?5at?5?$CFp@"}
 {"/rva":1552048,"/size":0,"/vaddr":6444002992,"@id":"??_C@_0DH@GNHBPCPJ@Nonpackaged?5process?5attempted?5t@"}
 {"/rva":1624608,"/size":0,"/vaddr":6444075552,"@id":"??_C@_0O@BJIIKNLL@Crc64?5ReFS?9v1@"}
-{"/rva":1690096,"/size":0,"/vaddr":6444141040,"@id":"??_C@_1EG@CKHAPHHN@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAS?$AAy?$AAs@"}
+{"/rva":1690048,"/size":0,"/vaddr":6444140992,"@id":"??_C@_1EG@CKHAPHHN@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAS?$AAy?$AAs@"}
 {"/rva":1889264,"/size":0,"/vaddr":6444340208,"@id":"?g_SbTableEntry_HeapPaddingAndLFHSubsegmentCommitSwitch_RTL@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":1017952,"/size":32,"/vaddr":6443468896,"@id":"AlpcGetOutstandingCompletionListMessageCount"}
 {"/rva":1924624,"/size":0,"/vaddr":6444375568,"@id":"CsrProcessId"}
@@ -26,7 +26,7 @@
 {"/rva":1180208,"/size":564,"/vaddr":6443631152,"@id":"RtlpHpVsSlotAllocate"}
 {"/rva":870560,"/size":544,"/vaddr":6443321504,"@id":"RtlpInheritAcl"}
 {"/rva":1167656,"/size":176,"/vaddr":6443618600,"@id":"RtlpLogHeapSubSegmentFreeCached"}
-{"/rva":1913640,"/size":0,"/vaddr":6444364584,"@id":"RtlpTpIoTreeLock"}
+{"/rva":1913672,"/size":0,"/vaddr":6444364616,"@id":"RtlpTpIoTreeLock"}
 {"/rva":1450304,"/size":32,"/vaddr":6443901248,"@id":"ZwClose"}
 {"/rva":1455216,"/size":32,"/vaddr":6443906160,"@id":"ZwCreateCrossVmEvent"}
 {"/rva":1457520,"/size":32,"/vaddr":6443908464,"@id":"ZwFlushInstructionCache"}
