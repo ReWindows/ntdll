@@ -19,6 +19,7 @@
 {"@id":"RtlpConvertToAutoInheritSecurityObject","symbol_ids":["RtlpConvertToAutoInheritSecurityObject"]}
 {"@id":"RtlpCreateSplitBlock","symbol_ids":["RtlpCreateSplitBlock"]}
 {"@id":"RtlpDeCommitQueryDebugInfo","symbol_ids":["RtlpDeCommitQueryDebugInfo"]}
+{"@id":"RtlpGetFreeBlockInsidePageBoundaries","symbol_ids":["RtlpGetFreeBlockInsidePageBoundaries"]}
 {"@id":"RtlpGetRegistryHandle","symbol_ids":["RtlpGetRegistryHandle"]}
 {"@id":"RtlpLogHeapSubSegmentInitialize","symbol_ids":["RtlpLogHeapSubSegmentInitialize"]}
 {"@id":"RtlpMoveActCtxToFreeList","symbol_ids":["RtlpMoveActCtxToFreeList"]}

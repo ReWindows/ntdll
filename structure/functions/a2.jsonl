@@ -5,6 +5,7 @@
 {"@id":"NtCreateIoCompletion","symbol_ids":["NtCreateIoCompletion","ZwCreateIoCompletion"]}
 {"@id":"NtOpenDirectoryObject","symbol_ids":["NtOpenDirectoryObject","ZwOpenDirectoryObject"]}
 {"@id":"NtdllDispatchHook_W","symbol_ids":["NtdllDispatchHook_W"]}
+{"@id":"NtdllUMenuWndProc_W","symbol_ids":["NtdllUMenuWndProc_W"]}
 {"@id":"RtlIsNonEmptyDirectoryReparsePointAllowed","symbol_ids":["RtlIsNonEmptyDirectoryReparsePointAllowed"]}
 {"@id":"RtlQueryProcessModuleInformation","symbol_ids":["RtlQueryProcessModuleInformation"]}
 {"@id":"RtlRcuSynchronize","symbol_ids":["RtlRcuSynchronize"]}
