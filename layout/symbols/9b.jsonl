@@ -7,8 +7,8 @@
 {"/rva":1193336,"/size":0,"/vaddr":6443644280,"@id":"??_C@_1DA@NDENMJEC@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8?$AA6?$AA?$CJ?$AA?$AA@"}
 {"/rva":557312,"/size":0,"/vaddr":6443008256,"@id":"AlpcMaxAllowedMessageLength"}
 {"/rva":531440,"/size":176,"/vaddr":6442982384,"@id":"EtwpRegisterTpNotificationOnce"}
-{"/rva":656528,"/size":0,"/vaddr":6443107472,"@id":"NtSetInformationThread"}
-{"/rva":655360,"/size":16,"/vaddr":6443106304,"@id":"NtdllSwitchWindowProc_A"}
+{"/rva":656512,"/size":0,"/vaddr":6443107456,"@id":"NtSetInformationThread"}
+{"/rva":655344,"/size":16,"/vaddr":6443106288,"@id":"NtdllSwitchWindowProc_A"}
 {"/rva":552080,"/size":32,"/vaddr":6443003024,"@id":"RtlAllocateWnfSerializationGroup"}
 {"/rva":282096,"/size":192,"/vaddr":6442733040,"@id":"RtlEqualPrefixSid"}
 {"/rva":965440,"/size":368,"/vaddr":6443416384,"@id":"RtlFindUnicodeSubstring"}
@@ -20,9 +20,9 @@
 {"/rva":1147536,"/size":0,"/vaddr":6443598480,"@id":"TppSimplepTaskVFuncs"}
 {"/rva":90912,"/size":3056,"/vaddr":6442541856,"@id":"TppWorkerThread"}
 {"/rva":1056232,"/size":88,"/vaddr":6443507176,"@id":"ValidateRegistrLangType"}
-{"/rva":659616,"/size":32,"/vaddr":6443110560,"@id":"ZwAlertThread"}
-{"/rva":664064,"/size":32,"/vaddr":6443115008,"@id":"ZwInitializeNlsFiles"}
-{"/rva":1358864,"/size":0,"/vaddr":6443809808,"@id":"_setjmpexused"}
+{"/rva":659600,"/size":32,"/vaddr":6443110544,"@id":"ZwAlertThread"}
+{"/rva":664048,"/size":32,"/vaddr":6443114992,"@id":"ZwInitializeNlsFiles"}
+{"/rva":1358896,"/size":0,"/vaddr":6443809840,"@id":"_setjmpexused"}
 {"/rva":596864,"/size":48,"/vaddr":6443047808,"@id":"_wcstoi64"}
 {"/rva":601184,"/size":1056,"/vaddr":6443052128,"@id":"cos"}
 {"/rva":614400,"/size":64,"/vaddr":6443065344,"@id":"wcstoul"}

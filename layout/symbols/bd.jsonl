@@ -2,15 +2,15 @@
 {"/rva":1216120,"/size":0,"/vaddr":6443667064,"@id":"??_C@_1CM@LOJPCJHB@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAi?$AAa?$AAl?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1165376,"/size":0,"/vaddr":6443616320,"@id":"??_C@_1FI@DIKMNOCP@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?2?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo@"}
 {"/rva":544976,"/size":64,"/vaddr":6442995920,"@id":"EtwGetTraceEnableLevel"}
-{"/rva":658480,"/size":0,"/vaddr":6443109424,"@id":"NtCreateSection"}
-{"/rva":667424,"/size":0,"/vaddr":6443118368,"@id":"NtRecoverEnlistment"}
+{"/rva":658464,"/size":0,"/vaddr":6443109408,"@id":"NtCreateSection"}
+{"/rva":667408,"/size":0,"/vaddr":6443118352,"@id":"NtRecoverEnlistment"}
 {"/rva":493168,"/size":96,"/vaddr":6442944112,"@id":"RtlGetDaclSecurityDescriptor"}
 {"/rva":1027872,"/size":36,"/vaddr":6443478816,"@id":"RtlIdnToNameprepUnicode"}
 {"/rva":296448,"/size":88,"/vaddr":6442747392,"@id":"RtlInitializeSidEx"}
 {"/rva":541184,"/size":560,"/vaddr":6442992128,"@id":"RtlpAddVectoredHandler"}
 {"/rva":567176,"/size":548,"/vaddr":6443018120,"@id":"RtlpCopyLegacyContextX86"}
 {"/rva":1468504,"/size":0,"/vaddr":6443919448,"@id":"RtlpCrtHeapAddress"}
-{"/rva":1467632,"/size":0,"/vaddr":6443918576,"@id":"RtlpDisableHeapLookaside"}
+{"/rva":1467636,"/size":0,"/vaddr":6443918580,"@id":"RtlpDisableHeapLookaside"}
 {"/rva":1146944,"/size":0,"/vaddr":6443597888,"@id":"RtlpDosAUXDevice"}
 {"/rva":1455264,"/size":0,"/vaddr":6443906208,"@id":"RtlpHpHeapGlobals"}
 {"/rva":1065488,"/size":128,"/vaddr":6443516432,"@id":"RtlpHpPerHeapStackTraceInitialize"}
@@ -20,6 +20,6 @@
 {"/rva":185812,"/size":44,"/vaddr":6442636756,"@id":"TppDestroyTimer"}
 {"/rva":944976,"/size":332,"/vaddr":6443395920,"@id":"UpcaseUnicodeToMultiByteNHelper"}
 {"/rva":911832,"/size":184,"/vaddr":6443362776,"@id":"WaitForWerSvc"}
-{"/rva":660960,"/size":32,"/vaddr":6443111904,"@id":"ZwCompactKeys"}
-{"/rva":656912,"/size":32,"/vaddr":6443107856,"@id":"ZwQueryInformationProcess"}
+{"/rva":660944,"/size":32,"/vaddr":6443111888,"@id":"ZwCompactKeys"}
+{"/rva":656896,"/size":32,"/vaddr":6443107840,"@id":"ZwQueryInformationProcess"}
 {"/rva":1540616,"/size":0,"/vaddr":6443991560,"@id":"g_pfnApphelpCheckModuleProc"}

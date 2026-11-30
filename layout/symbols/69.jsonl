@@ -11,8 +11,8 @@
 {"/rva":1168512,"/size":0,"/vaddr":6443619456,"@id":"GuidFormat"}
 {"/rva":878764,"/size":204,"/vaddr":6443329708,"@id":"LdrpIsSubstringFound"}
 {"/rva":464524,"/size":88,"/vaddr":6442915468,"@id":"LdrpLogError"}
-{"/rva":665248,"/size":0,"/vaddr":6443116192,"@id":"NtOpenMutant"}
-{"/rva":670560,"/size":0,"/vaddr":6443121504,"@id":"NtUnlockVirtualMemory"}
+{"/rva":665232,"/size":0,"/vaddr":6443116176,"@id":"NtOpenMutant"}
+{"/rva":670544,"/size":0,"/vaddr":6443121488,"@id":"NtUnlockVirtualMemory"}
 {"/rva":566800,"/size":344,"/vaddr":6443017744,"@id":"RtlCopyContext"}
 {"/rva":391136,"/size":3376,"/vaddr":6442842080,"@id":"RtlCreateHeap"}
 {"/rva":574928,"/size":480,"/vaddr":6443025872,"@id":"RtlExpandHashTable"}
@@ -24,7 +24,7 @@
 {"/rva":559680,"/size":84,"/vaddr":6443010624,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":200992,"/size":112,"/vaddr":6442651936,"@id":"TpCancelAsyncIoOperation"}
 {"/procedure_size":149,"/rva":690972,"/size":149,"/vaddr":6443141916,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
-{"/rva":658512,"/size":32,"/vaddr":6443109456,"@id":"ZwFlushBuffersFile"}
-{"/rva":665952,"/size":32,"/vaddr":6443116896,"@id":"ZwPropagationComplete"}
+{"/rva":658496,"/size":32,"/vaddr":6443109440,"@id":"ZwFlushBuffersFile"}
+{"/rva":665936,"/size":32,"/vaddr":6443116880,"@id":"ZwPropagationComplete"}
 {"/rva":644316,"/size":104,"/vaddr":6443095260,"@id":"_sinput_s"}
 {"/procedure_size":190,"/rva":10844,"/size":190,"/vaddr":6442461788,"@id":"sxsisol_RespectDotLocal"}

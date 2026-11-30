@@ -11,9 +11,9 @@
 {"/procedure_size":39,"/rva":690329,"/size":39,"/vaddr":6443141273,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/rva":143548,"/size":148,"/vaddr":6442594492,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
 {"/rva":859092,"/size":276,"/vaddr":6443310036,"@id":"LdrpLogNewDllLoadInternal"}
-{"/rva":660896,"/size":0,"/vaddr":6443111840,"@id":"NtCommitRegistryTransaction"}
-{"/rva":664704,"/size":0,"/vaddr":6443115648,"@id":"NtMapUserPhysicalPages"}
-{"/rva":674592,"/size":288,"/vaddr":6443125536,"@id":"RtlCopyMemoryNonTemporal"}
+{"/rva":660880,"/size":0,"/vaddr":6443111824,"@id":"NtCommitRegistryTransaction"}
+{"/rva":664688,"/size":0,"/vaddr":6443115632,"@id":"NtMapUserPhysicalPages"}
+{"/rva":674576,"/size":288,"/vaddr":6443125520,"@id":"RtlCopyMemoryNonTemporal"}
 {"/rva":56096,"/size":2656,"/vaddr":6442507040,"@id":"RtlGetFullPathName_Ustr"}
 {"/rva":313872,"/size":32,"/vaddr":6442764816,"@id":"RtlGetTokenNamedObjectPath"}
 {"/rva":358032,"/size":2344,"/vaddr":6442808976,"@id":"RtlSetEnvironmentVar"}
@@ -23,7 +23,7 @@
 {"/rva":1468520,"/size":0,"/vaddr":6443919464,"@id":"RtlpLDPreviousPage"}
 {"/rva":1456768,"/size":0,"/vaddr":6443907712,"@id":"RtlpRandomExAuxVarY"}
 {"/rva":1228560,"/size":0,"/vaddr":6443679504,"@id":"RtlpSmMessageInfo"}
-{"/rva":658384,"/size":32,"/vaddr":6443109328,"@id":"ZwAddAtom"}
+{"/rva":658368,"/size":32,"/vaddr":6443109312,"@id":"ZwAddAtom"}
 {"/procedure_size":131,"/rva":247012,"/size":131,"/vaddr":6442697956,"@id":"_SafeAllocBlob"}
 {"/rva":1185064,"/size":0,"/vaddr":6443636008,"@id":"__imp_NtCreateFile"}
 {"/rva":630768,"/size":28,"/vaddr":6443081712,"@id":"_ultoa_s"}

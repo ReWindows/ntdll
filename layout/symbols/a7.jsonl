@@ -2,10 +2,10 @@
 {"/rva":1180128,"/size":0,"/vaddr":6443631072,"@id":"??_C@_1BC@FJJJFDD@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$DL?$AA?$AA@"}
 {"/rva":1459688,"/size":0,"/vaddr":6443910632,"@id":"AVrfpEnabledSystemWide"}
 {"/rva":336288,"/size":152,"/vaddr":6442787232,"@id":"EtwpAddInstanceIdToLogFileName"}
-{"/rva":671136,"/size":0,"/vaddr":6443122080,"@id":"ExpInterlockedPopEntrySList"}
+{"/rva":671120,"/size":0,"/vaddr":6443122064,"@id":"ExpInterlockedPopEntrySList"}
 {"/rva":156828,"/size":116,"/vaddr":6442607772,"@id":"LdrpBuildSystem32FileName"}
 {"/rva":139536,"/size":160,"/vaddr":6442590480,"@id":"LdrpLogDelayLoadTrigger"}
-{"/rva":663744,"/size":0,"/vaddr":6443114688,"@id":"NtGetDevicePowerState"}
+{"/rva":663728,"/size":0,"/vaddr":6443114672,"@id":"NtGetDevicePowerState"}
 {"/rva":1122144,"/size":128,"/vaddr":6443573088,"@id":"PssNtDuplicateSnapshot"}
 {"/rva":523040,"/size":48,"/vaddr":6442973984,"@id":"RtlDeleteSecurityObject"}
 {"/rva":968288,"/size":752,"/vaddr":6443419232,"@id":"RtlFindClearRuns"}
@@ -16,7 +16,7 @@
 {"/rva":530960,"/size":32,"/vaddr":6442981904,"@id":"RtlpNtOpenKey"}
 {"/procedure_size":27,"/rva":690296,"/size":27,"/vaddr":6443141240,"@id":"RtlpSetProcUserMachineLangList$fin$0"}
 {"/rva":1468480,"/size":0,"/vaddr":6443919424,"@id":"RtlpTempBlocks"}
-{"/rva":663072,"/size":32,"/vaddr":6443114016,"@id":"ZwEnumerateSystemEnvironmentValuesEx"}
-{"/rva":667584,"/size":32,"/vaddr":6443118528,"@id":"ZwReleaseKeyedEvent"}
+{"/rva":663056,"/size":32,"/vaddr":6443114000,"@id":"ZwEnumerateSystemEnvironmentValuesEx"}
+{"/rva":667568,"/size":32,"/vaddr":6443118512,"@id":"ZwReleaseKeyedEvent"}
 {"/rva":1176104,"/size":0,"/vaddr":6443627048,"@id":"__real@3fb5555555555557"}
 {"/rva":1166984,"/size":0,"/vaddr":6443617928,"@id":"szDaylightBias"}

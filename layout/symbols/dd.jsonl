@@ -4,7 +4,7 @@
 {"/rva":651708,"/size":128,"/vaddr":6443102652,"@id":"EvaluateCurrentStateFromRegistry"}
 {"/rva":160868,"/size":76,"/vaddr":6442611812,"@id":"LdrpGenRandom"}
 {"/procedure_size":29,"/rva":686672,"/size":29,"/vaddr":6443137616,"@id":"LdrpLoadDependentModule$fin$0"}
-{"/rva":655328,"/size":16,"/vaddr":6443106272,"@id":"NtdllMessageWindowProc_A"}
+{"/rva":655312,"/size":16,"/vaddr":6443106256,"@id":"NtdllMessageWindowProc_A"}
 {"/rva":1008624,"/size":154,"/vaddr":6443459568,"@id":"RtlEnterUmsSchedulingMode"}
 {"/procedure_size":30,"/rva":691585,"/size":30,"/vaddr":6443142529,"@id":"RtlGetUserInfoHeap$filt$0"}
 {"/rva":208976,"/size":916,"/vaddr":6442659920,"@id":"RtlpAssemblyStorageMapResolutionDefaultCallback"}
@@ -17,6 +17,6 @@
 {"/rva":509456,"/size":2112,"/vaddr":6442960400,"@id":"RtlpSetSecurityObject"}
 {"/rva":379484,"/size":68,"/vaddr":6442830428,"@id":"RtlpWaitOnAddressWakeEntireList"}
 {"/rva":1216912,"/size":0,"/vaddr":6443667856,"@id":"SecondsToStartOf1980"}
-{"/rva":663360,"/size":32,"/vaddr":6443114304,"@id":"ZwFlushKey"}
-{"/rva":665536,"/size":32,"/vaddr":6443116480,"@id":"ZwOpenSymbolicLinkObject"}
+{"/rva":663344,"/size":32,"/vaddr":6443114288,"@id":"ZwFlushKey"}
+{"/rva":665520,"/size":32,"/vaddr":6443116464,"@id":"ZwOpenSymbolicLinkObject"}
 {"/rva":1467712,"/size":0,"/vaddr":6443918656,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUmgwooUwzbglmzUlyquivUznwGEUkxsOlyq@ntdll"}

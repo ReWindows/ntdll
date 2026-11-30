@@ -3,14 +3,14 @@
 {"/rva":1283176,"/size":0,"/vaddr":6443734120,"@id":"??_C@_0O@CPHFHPH@SegmentCommit?$AA@"}
 {"/rva":1194720,"/size":0,"/vaddr":6443645664,"@id":"??_C@_1CO@MBAJCLOO@?$AAS?$AAH?$AAA?$AAR?$AAE?$AAD?$AAU?$AAS?$AAE?$AAR?$AAC?$AAE?$AAR?$AAT?$AAI?$AAF?$AAI?$AAC?$AAA?$AAT?$AAE?$AAS?$AA?$AA@"}
 {"/rva":1195344,"/size":0,"/vaddr":6443646288,"@id":"??_C@_1LI@FFKDHKIH@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
-{"/rva":671159,"/size":0,"/vaddr":6443122103,"@id":"ExpInterlockedPopEntrySListFault"}
+{"/rva":671143,"/size":0,"/vaddr":6443122087,"@id":"ExpInterlockedPopEntrySListFault"}
 {"/rva":883468,"/size":52,"/vaddr":6443334412,"@id":"LdrForkMrdata"}
 {"/rva":851536,"/size":64,"/vaddr":6443302480,"@id":"LdrIsModuleSxsRedirected"}
 {"/rva":270352,"/size":296,"/vaddr":6442721296,"@id":"LdrpFindLoadedDllByHandle"}
 {"/rva":167908,"/size":268,"/vaddr":6442618852,"@id":"LdrpGetFullPath"}
 {"/rva":464380,"/size":144,"/vaddr":6442915324,"@id":"LdrpLogDeprecatedDllEtwEvent"}
-{"/rva":659808,"/size":0,"/vaddr":6443110752,"@id":"NtAllocateVirtualMemoryEx"}
-{"/rva":667040,"/size":0,"/vaddr":6443117984,"@id":"NtQuerySemaphore"}
+{"/rva":659792,"/size":0,"/vaddr":6443110736,"@id":"NtAllocateVirtualMemoryEx"}
+{"/rva":667024,"/size":0,"/vaddr":6443117968,"@id":"NtQuerySemaphore"}
 {"/procedure_size":39,"/rva":1084840,"/size":39,"/vaddr":6443535784,"@id":"RtlDebugZeroHeap$fin$1"}
 {"/rva":955840,"/size":32,"/vaddr":6443406784,"@id":"RtlGetCriticalSectionRecursionCount"}
 {"/rva":263936,"/size":360,"/vaddr":6442714880,"@id":"RtlLcidToLocaleName"}
@@ -27,7 +27,7 @@
 {"/rva":288388,"/size":260,"/vaddr":6442739332,"@id":"RtlpNameprepAsciiWorker"}
 {"/rva":191524,"/size":144,"/vaddr":6442642468,"@id":"TppStartThreadData"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"WinSqmGetEscalationRuleStatus"}
-{"/rva":663200,"/size":32,"/vaddr":6443114144,"@id":"ZwFilterToken"}
+{"/rva":663184,"/size":32,"/vaddr":6443114128,"@id":"ZwFilterToken"}
 {"/rva":1174720,"/size":0,"/vaddr":6443625664,"@id":"__real@3fd5555555550877"}
 {"/rva":1176112,"/size":0,"/vaddr":6443627056,"@id":"__real@3fe62e42e0000000"}
 {"/rva":625792,"/size":320,"/vaddr":6443076736,"@id":"_decomp"}

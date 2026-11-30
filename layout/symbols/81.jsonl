@@ -3,8 +3,8 @@
 {"/rva":554472,"/size":248,"/vaddr":6443005416,"@id":"LdrRelocateImageWithBias"}
 {"/rva":460744,"/size":840,"/vaddr":6442911688,"@id":"LdrpGetShimEngineInterface"}
 {"/rva":1463104,"/size":0,"/vaddr":6443914048,"@id":"LdrpSuppressedExportOverrideListPtr"}
-{"/rva":659776,"/size":0,"/vaddr":6443110720,"@id":"NtAllocateUuids"}
-{"/rva":670528,"/size":0,"/vaddr":6443121472,"@id":"NtUnlockFile"}
+{"/rva":659760,"/size":0,"/vaddr":6443110704,"@id":"NtAllocateUuids"}
+{"/rva":670512,"/size":0,"/vaddr":6443121456,"@id":"NtUnlockFile"}
 {"/rva":266720,"/size":128,"/vaddr":6442717664,"@id":"RtlCopyUnicodeString"}
 {"/procedure_size":210,"/rva":558820,"/size":210,"/vaddr":6443009764,"@id":"RtlpBase64Encode"}
 {"/rva":1038044,"/size":460,"/vaddr":6443488988,"@id":"RtlpLogExceptionHandler"}

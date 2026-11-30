@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":549232,"/size":288,"@id":"EtwpShutdownPrivateLoggers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174360,"/size":648,"@id":"LdrpMapResourceFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159628,"/size":496,"@id":"LdrpProcessMappedModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664736,"/size":32,"@id":"NtMapViewOfSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664720,"/size":32,"@id":"NtMapViewOfSectionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641024,"/size":419,"@id":"ReadString#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":947808,"/size":16,"@id":"RtlAreAnyAccessesGranted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":608,"@id":"RtlFindCharInUnicodeString"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":405864,"/size":72,"@id":"RtlpInitializeLfhRandomDataArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161208,"/size":228,"@id":"RtlpInsertInvertedFunctionTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":999404,"/size":516,"@id":"RtlpUpdateTagEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683152,"/size":256,"@id":"__longjmp_internal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683136,"/size":256,"@id":"__longjmp_internal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626472,"/size":56,"@id":"_mbstrlen"}

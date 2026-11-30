@@ -3,11 +3,11 @@
 {"/rva":1192224,"/size":0,"/vaddr":6443643168,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAD?$AAo?$AAn?$AAt?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?$AA@"}
 {"/rva":1113156,"/size":124,"/vaddr":6443564100,"@id":"EtwpAddEventToBuffer"}
 {"/rva":1463136,"/size":0,"/vaddr":6443914080,"@id":"LdrpUseImpersonatedDeviceMap"}
-{"/rva":661120,"/size":0,"/vaddr":6443112064,"@id":"NtCompressKey"}
-{"/rva":656848,"/size":0,"/vaddr":6443107792,"@id":"NtQueryValueKey"}
-{"/rva":667936,"/size":0,"/vaddr":6443118880,"@id":"NtResetWriteWatch"}
-{"/rva":669920,"/size":0,"/vaddr":6443120864,"@id":"NtSinglePhaseReject"}
-{"/rva":1132276,"/size":1768,"/vaddr":6443583220,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
+{"/rva":661104,"/size":0,"/vaddr":6443112048,"@id":"NtCompressKey"}
+{"/rva":656832,"/size":0,"/vaddr":6443107776,"@id":"NtQueryValueKey"}
+{"/rva":667920,"/size":0,"/vaddr":6443118864,"@id":"NtResetWriteWatch"}
+{"/rva":669904,"/size":0,"/vaddr":6443120848,"@id":"NtSinglePhaseReject"}
+{"/rva":1132356,"/size":1808,"/vaddr":6443583300,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
 {"/rva":387616,"/size":20,"/vaddr":6442838560,"@id":"RtlDllShutdownInProgress"}
 {"/rva":483904,"/size":48,"/vaddr":6442934848,"@id":"RtlInitializeSListHead"}
 {"/rva":1147008,"/size":0,"/vaddr":6443597952,"@id":"RtlpEmptyString"}
@@ -16,7 +16,7 @@
 {"/rva":376396,"/size":332,"/vaddr":6442827340,"@id":"RtlpSubscribeWnfStateChangeNotificationInternal"}
 {"/rva":162288,"/size":596,"/vaddr":6442613232,"@id":"SbUpdateSwitchContextBasedOnDll"}
 {"/rva":1147600,"/size":0,"/vaddr":6443598544,"@id":"TppAlpcpCleanupGroupMemberVFuncs"}
-{"/rva":666272,"/size":32,"/vaddr":6443117216,"@id":"ZwQueryEaFile"}
-{"/rva":666496,"/size":32,"/vaddr":6443117440,"@id":"ZwQueryInformationResourceManager"}
+{"/rva":666256,"/size":32,"/vaddr":6443117200,"@id":"ZwQueryEaFile"}
+{"/rva":666480,"/size":32,"/vaddr":6443117424,"@id":"ZwQueryInformationResourceManager"}
 {"/rva":1059368,"/size":1128,"/vaddr":6443510312,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
 {"/procedure_size":89,"/rva":647068,"/size":89,"/vaddr":6443098012,"@id":"write_string#3"}

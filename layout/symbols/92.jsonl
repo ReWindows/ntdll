@@ -4,7 +4,7 @@
 {"/rva":1163744,"/size":0,"/vaddr":6443614688,"@id":"??_C@_1HG@LDHOILNO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
 {"/rva":878596,"/size":168,"/vaddr":6443329540,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/rva":465100,"/size":140,"/vaddr":6442916044,"@id":"LdrpQueueWork"}
-{"/rva":668992,"/size":0,"/vaddr":6443119936,"@id":"NtSetInformationSymbolicLink"}
+{"/rva":668976,"/size":0,"/vaddr":6443119920,"@id":"NtSetInformationSymbolicLink"}
 {"/rva":1455224,"/size":0,"/vaddr":6443906168,"@id":"PrivateLoggerNotificationEntry"}
 {"/rva":208732,"/size":244,"/vaddr":6442659676,"@id":"QueryRegistryValue"}
 {"/rva":515584,"/size":56,"/vaddr":6442966528,"@id":"RtlDestroyQueryDebugBuffer"}
@@ -18,7 +18,7 @@
 {"/rva":1456880,"/size":0,"/vaddr":6443907824,"@id":"RtlpLeakHeap"}
 {"/rva":498588,"/size":148,"/vaddr":6442949532,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
 {"/procedure_size":241,"/rva":689316,"/size":241,"/vaddr":6443140260,"@id":"TpAllocPoolInternal$fin$2"}
-{"/rva":661632,"/size":32,"/vaddr":6443112576,"@id":"ZwCreateMailslotFile"}
-{"/rva":666944,"/size":32,"/vaddr":6443117888,"@id":"ZwQuerySecurityAttributesToken"}
-{"/rva":670720,"/size":32,"/vaddr":6443121664,"@id":"ZwWaitForAlertByThreadId"}
+{"/rva":661616,"/size":32,"/vaddr":6443112560,"@id":"ZwCreateMailslotFile"}
+{"/rva":666928,"/size":32,"/vaddr":6443117872,"@id":"ZwQuerySecurityAttributesToken"}
+{"/rva":670704,"/size":32,"/vaddr":6443121648,"@id":"ZwWaitForAlertByThreadId"}
 {"/rva":632576,"/size":160,"/vaddr":6443083520,"@id":"_vsnprintf_s"}
