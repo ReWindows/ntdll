@@ -5,10 +5,10 @@
 {"/rva":1468432,"/size":0,"/vaddr":6443919376,"@id":"RtlpCsVerifyDoNotBreak"}
 {"/rva":1020868,"/size":224,"/vaddr":6443471812,"@id":"RtlpGetUserLocaleName"}
 {"/rva":1452016,"/size":0,"/vaddr":6443902960,"@id":"RtlpIsFlushRequired"}
-{"/rva":1037688,"/size":420,"/vaddr":6443488632,"@id":"RtlpLogExceptionDispatch"}
+{"/rva":1037624,"/size":420,"/vaddr":6443488568,"@id":"RtlpLogExceptionDispatch"}
 {"/rva":956704,"/size":217,"/vaddr":6443407648,"@id":"RtlpNotOwnerCriticalSection"}
 {"/rva":582020,"/size":764,"/vaddr":6443032964,"@id":"RtlpQueryPseudoEnvironmentVariable"}
-{"/rva":1090876,"/size":732,"/vaddr":6443541820,"@id":"RtlpSubSegmentDebugInitialize"}
+{"/rva":1090812,"/size":732,"/vaddr":6443541756,"@id":"RtlpSubSegmentDebugInitialize"}
 {"/rva":180688,"/size":104,"/vaddr":6442631632,"@id":"TppWaitpValidateWait"}
 {"/rva":915808,"/size":176,"/vaddr":6443366752,"@id":"WerpEscalationIsWMRSendStringSet"}
 {"/rva":1185080,"/size":0,"/vaddr":6443636024,"@id":"__imp_NtClose"}

@@ -7,9 +7,9 @@
 {"/rva":1231536,"/size":0,"/vaddr":6443682480,"@id":"AeSbContextUpdateEvent"}
 {"/rva":144748,"/size":564,"/vaddr":6442595692,"@id":"LdrpInitializeThread"}
 {"/rva":1439176,"/size":0,"/vaddr":6443890120,"@id":"LdrpLoaderLock"}
-{"/rva":658624,"/size":0,"/vaddr":6443109568,"@id":"NtIsProcessInJob"}
-{"/rva":657632,"/size":0,"/vaddr":6443108576,"@id":"NtOpenProcessTokenEx"}
-{"/procedure_size":106,"/rva":1128384,"/size":106,"/vaddr":6443579328,"@id":"PsspHandleStreamSizeCalculator"}
+{"/rva":658640,"/size":0,"/vaddr":6443109584,"@id":"NtIsProcessInJob"}
+{"/rva":657648,"/size":0,"/vaddr":6443108592,"@id":"NtOpenProcessTokenEx"}
+{"/procedure_size":106,"/rva":1128320,"/size":106,"/vaddr":6443579264,"@id":"PsspHandleStreamSizeCalculator"}
 {"/rva":373944,"/size":132,"/vaddr":6442824888,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/rva":501856,"/size":224,"/vaddr":6442952800,"@id":"RtlConvertDeviceFamilyInfoToString"}
 {"/rva":887200,"/size":224,"/vaddr":6443338144,"@id":"RtlDeNormalizeProcessParams"}
@@ -18,11 +18,11 @@
 {"/rva":140576,"/size":256,"/vaddr":6442591520,"@id":"RtlIntegerToChar"}
 {"/rva":1028704,"/size":16,"/vaddr":6443479648,"@id":"RtlInterlockedPushListSListEx"}
 {"/rva":887792,"/size":344,"/vaddr":6443338736,"@id":"RtlWow64LogMessageInEventLogger"}
-{"/rva":1044992,"/size":186,"/vaddr":6443495936,"@id":"RtlWow64PopAllCrossProcessWork"}
+{"/rva":1044928,"/size":186,"/vaddr":6443495872,"@id":"RtlWow64PopAllCrossProcessWork"}
 {"/rva":1254416,"/size":0,"/vaddr":6443705360,"@id":"RtlpBitsClearHigh"}
 {"/rva":507536,"/size":0,"/vaddr":6442958480,"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid"}
 {"/rva":408352,"/size":276,"/vaddr":6442859296,"@id":"RtlpHpHeapExtendContext"}
-{"/rva":1054524,"/size":100,"/vaddr":6443505468,"@id":"RtlpMuiRegResizeLanguages"}
+{"/rva":1054460,"/size":100,"/vaddr":6443505404,"@id":"RtlpMuiRegResizeLanguages"}
 {"/rva":260312,"/size":192,"/vaddr":6442711256,"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"}
 {"/rva":1451920,"/size":0,"/vaddr":6443902864,"@id":"RtlpUnloadEventTraceExNumber"}
 {"/rva":888232,"/size":136,"/vaddr":6443339176,"@id":"RtlpUnlockFlsCallbackVector"}

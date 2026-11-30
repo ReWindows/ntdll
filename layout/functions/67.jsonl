@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":590576,"/size":96,"@id":"LdrpDispatchUserCallTargetES"}
 {"/cfg_edges":[],"/instructions":[],"/rva":864480,"/size":3732,"@id":"LdrpInitializeExecutionOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361652,"/size":492,"@id":"LdrpQuerySxSMUIFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668560,"/size":32,"@id":"NtSetDefaultHardErrorPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655280,"/size":16,"@id":"NtdllDefWindowProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668576,"/size":32,"@id":"NtSetDefaultHardErrorPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655296,"/size":16,"@id":"NtdllDefWindowProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4524,"/size":1676,"@id":"RtlCompressBufferXpressLzStandard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1005136,"/size":32,"@id":"RtlCrc64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176628,"/size":108,"@id":"RtlGuardGrantSuppressedCallAccess"}
@@ -21,8 +21,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435312,"/size":240,"@id":"RtlUpcaseUnicodeStringToOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376728,"/size":376,"@id":"RtlpAddWnfUserSubToNameSub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196356,"/size":180,"@id":"RtlpLocateActivationContextSectionForQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135080,"/size":176,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135016,"/size":176,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684528,"/size":46,"@id":"RtlpWalkFrameChain$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692486,"/size":53,"@id":"TpReleaseCleanupGroupMembers$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116672,"/size":168,"@id":"TppETWCallbackCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116608,"/size":168,"@id":"TppETWCallbackCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197060,"/size":124,"@id":"TppInitializeTimerQueue"}

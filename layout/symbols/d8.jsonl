@@ -7,7 +7,7 @@
 {"/rva":146112,"/size":7824,"/vaddr":6442597056,"@id":"LdrpLoadDependentModule"}
 {"/rva":928880,"/size":248,"/vaddr":6443379824,"@id":"LdrpSpecialCacheTypeHandle"}
 {"/rva":540180,"/size":48,"/vaddr":6442991124,"@id":"NormBuffer__Append"}
-{"/rva":663504,"/size":0,"/vaddr":6443114448,"@id":"NtFreezeRegistry"}
+{"/rva":663520,"/size":0,"/vaddr":6443114464,"@id":"NtFreezeRegistry"}
 {"/rva":586624,"/size":48,"/vaddr":6443037568,"@id":"RtlAddAccessDeniedAce"}
 {"/rva":492048,"/size":240,"/vaddr":6442942992,"@id":"RtlDowncaseUnicodeString"}
 {"/rva":404896,"/size":36,"/vaddr":6442855840,"@id":"RtlGetSuiteMask"}
@@ -19,7 +19,7 @@
 {"/procedure_size":32,"/rva":685052,"/size":32,"/vaddr":6443135996,"@id":"RtlpReAllocateHeap$filt$4"}
 {"/rva":435904,"/size":40,"/vaddr":6442886848,"@id":"RtlxUnicodeStringToOemSize"}
 {"/rva":544112,"/size":112,"/vaddr":6442995056,"@id":"TpReleaseCleanupGroup"}
-{"/rva":664912,"/size":32,"/vaddr":6443115856,"@id":"ZwNotifyChangeMultipleKeys"}
-{"/rva":666608,"/size":32,"/vaddr":6443117552,"@id":"ZwQueryInstallUILanguage"}
-{"/rva":667472,"/size":32,"/vaddr":6443118416,"@id":"ZwRecoverTransactionManager"}
+{"/rva":664928,"/size":32,"/vaddr":6443115872,"@id":"ZwNotifyChangeMultipleKeys"}
+{"/rva":666624,"/size":32,"/vaddr":6443117568,"@id":"ZwQueryInstallUILanguage"}
+{"/rva":667488,"/size":32,"/vaddr":6443118432,"@id":"ZwRecoverTransactionManager"}
 {"/rva":1178288,"/size":0,"/vaddr":6443629232,"@id":"__clocalestr"}

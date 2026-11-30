@@ -3,7 +3,7 @@
 {"/rva":1214608,"/size":0,"/vaddr":6443665552,"@id":"??_C@_1IG@EPMAHCPK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":946536,"/size":384,"/vaddr":6443397480,"@id":"CompareNamesCaseSensitive"}
 {"/rva":846672,"/size":32,"/vaddr":6443297616,"@id":"DbgUiStopDebugging"}
-{"/rva":1134108,"/size":292,"/vaddr":6443585052,"@id":"GetProcessIptTrace"}
+{"/rva":1134044,"/size":292,"/vaddr":6443584988,"@id":"GetProcessIptTrace"}
 {"/rva":175544,"/size":432,"/vaddr":6442626488,"@id":"LdrpCheckForRetryLoading"}
 {"/procedure_size":54,"/rva":1008226,"/size":54,"/vaddr":6443459170,"@id":"RtlCreateUmsThreadContext$fin$0"}
 {"/rva":405048,"/size":496,"/vaddr":6442855992,"@id":"RtlpActivateLowFragmentationHeap"}
@@ -13,8 +13,8 @@
 {"/rva":516936,"/size":152,"/vaddr":6442967880,"@id":"SbGetContextDetailsByVersion"}
 {"/procedure_size":33,"/rva":687746,"/size":33,"/vaddr":6443138690,"@id":"TpSimpleTryPost$fin$0"}
 {"/rva":1467480,"/size":0,"/vaddr":6443918424,"@id":"TppPoolpGlobalPool"}
-{"/rva":658240,"/size":32,"/vaddr":6443109184,"@id":"ZwContinue"}
-{"/rva":662096,"/size":32,"/vaddr":6443113040,"@id":"ZwCreateThreadEx"}
-{"/rva":666288,"/size":32,"/vaddr":6443117232,"@id":"ZwQueryFullAttributesFile"}
+{"/rva":658256,"/size":32,"/vaddr":6443109200,"@id":"ZwContinue"}
+{"/rva":662112,"/size":32,"/vaddr":6443113056,"@id":"ZwCreateThreadEx"}
+{"/rva":666304,"/size":32,"/vaddr":6443117248,"@id":"ZwQueryFullAttributesFile"}
 {"/rva":1170744,"/size":0,"/vaddr":6443621688,"@id":"__real@43d0dc0000000000"}
 {"/rva":591456,"/size":48,"/vaddr":6443042400,"@id":"isdigit"}

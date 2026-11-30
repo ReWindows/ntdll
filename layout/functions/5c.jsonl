@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":144748,"/size":564,"@id":"LdrpInitializeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658624,"/size":32,"@id":"NtIsProcessInJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657632,"/size":32,"@id":"NtOpenProcessTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1128384,"/size":106,"@id":"PsspHandleStreamSizeCalculator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658640,"/size":32,"@id":"NtIsProcessInJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657648,"/size":32,"@id":"NtOpenProcessTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1128320,"/size":106,"@id":"PsspHandleStreamSizeCalculator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373944,"/size":132,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501856,"/size":224,"@id":"RtlConvertDeviceFamilyInfoToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887200,"/size":224,"@id":"RtlDeNormalizeProcessParams"}
@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":140576,"/size":256,"@id":"RtlIntegerToChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028704,"/size":16,"@id":"RtlInterlockedPushListSListEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887792,"/size":344,"@id":"RtlWow64LogMessageInEventLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1044992,"/size":186,"@id":"RtlWow64PopAllCrossProcessWork"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1044928,"/size":186,"@id":"RtlWow64PopAllCrossProcessWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507536,"/size":32,"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408352,"/size":276,"@id":"RtlpHpHeapExtendContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1054524,"/size":100,"@id":"RtlpMuiRegResizeLanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054460,"/size":100,"@id":"RtlpMuiRegResizeLanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260312,"/size":192,"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888232,"/size":136,"@id":"RtlpUnlockFlsCallbackVector"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591696,"/size":48,"@id":"isspace"}

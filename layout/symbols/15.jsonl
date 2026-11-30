@@ -8,7 +8,7 @@
 {"/rva":1463144,"/size":0,"/vaddr":6443914088,"@id":"LdrpProcessInitContextRecord"}
 {"/rva":539400,"/size":328,"/vaddr":6442990344,"@id":"Normalization__Normalize"}
 {"/rva":946352,"/size":0,"/vaddr":6443397296,"@id":"NtGetTickCount"}
-{"/rva":668112,"/size":0,"/vaddr":6443119056,"@id":"NtRollbackRegistryTransaction"}
+{"/rva":668128,"/size":0,"/vaddr":6443119072,"@id":"NtRollbackRegistryTransaction"}
 {"/rva":971920,"/size":16,"/vaddr":6443422864,"@id":"RtlBarrier"}
 {"/rva":4432,"/size":92,"/vaddr":6442455376,"@id":"RtlCompressBufferXpressLz"}
 {"/rva":518192,"/size":16,"/vaddr":6442969136,"@id":"RtlIsGenericTableEmpty"}
@@ -17,8 +17,8 @@
 {"/rva":1007144,"/size":140,"/vaddr":6443458088,"@id":"RtlpHpConvertSegmentFlagsToFlags"}
 {"/rva":448476,"/size":276,"/vaddr":6442899420,"@id":"RtlpHpHeapUnlock"}
 {"/rva":413392,"/size":452,"/vaddr":6442864336,"@id":"RtlpHpTagContextAllocateTag"}
-{"/rva":654300,"/size":408,"/vaddr":6443105244,"@id":"RtlpHpVsContextFreeInternal"}
+{"/rva":654316,"/size":408,"/vaddr":6443105260,"@id":"RtlpHpVsContextFreeInternal"}
 {"/rva":242332,"/size":120,"/vaddr":6442693276,"@id":"RtlpIsALicensedRegularLanguage"}
-{"/rva":1139688,"/size":1716,"/vaddr":6443590632,"@id":"RtlpStackDbSegmentFindOrCreate"}
+{"/rva":1139624,"/size":1716,"/vaddr":6443590568,"@id":"RtlpStackDbSegmentFindOrCreate"}
 {"/procedure_size":48,"/rva":687420,"/size":48,"/vaddr":6443138364,"@id":"TppCritSetThread$fin$2"}
 {"/rva":650892,"/size":72,"/vaddr":6443101836,"@id":"_fgetwc_nolock"}

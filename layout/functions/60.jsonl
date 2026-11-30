@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":316112,"/size":80,"@id":"EtwEventWriteFull"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1017184,"/size":236,"@id":"GetNextWchar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661232,"/size":32,"@id":"NtCreateDirectoryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661616,"/size":32,"@id":"NtCreateMailslotFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661248,"/size":32,"@id":"NtCreateDirectoryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661632,"/size":32,"@id":"NtCreateMailslotFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":895760,"/size":32,"@id":"RtlAddVectoredContinueHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440384,"/size":64,"@id":"RtlDeleteElementGenericTableAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009408,"/size":96,"@id":"RtlGetUmsCompletionListEvent"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526880,"/size":28,"@id":"RtlIsCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389668,"/size":204,"@id":"RtlpExtendListLookup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011984,"/size":100,"@id":"RtlpGetMemoryFlag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065680,"/size":176,"@id":"RtlpHpRaiseFatalLimitError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1065616,"/size":176,"@id":"RtlpHpRaiseFatalLimitError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374436,"/size":120,"@id":"RtlpHpTagDestroyHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566492,"/size":260,"@id":"RtlpIsCustomLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":893328,"/size":240,"@id":"RtlpQueryProcessDebugInformationRemote"}

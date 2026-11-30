@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330352,"/size":308,"@id":"EtwpGetNextRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223644,"/size":332,"@id":"LdrpAllocateTlsEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662064,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663344,"/size":32,"@id":"NtFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662080,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663360,"/size":32,"@id":"NtFlushKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445392,"/size":192,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691970,"/size":55,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465616,"/size":96,"@id":"RtlQueryUnbiasedInterruptTime"}
@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":974368,"/size":32,"@id":"RtlSetSystemBootStatusEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515420,"/size":164,"@id":"RtlpCommitQueryDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377736,"/size":296,"@id":"RtlpCreateSerializationGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1064284,"/size":32,"@id":"RtlpHeapHandleError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101960,"/size":260,"@id":"RtlpHpLfhSubsegmentCommitBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064220,"/size":32,"@id":"RtlpHeapHandleError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101896,"/size":260,"@id":"RtlpHpLfhSubsegmentCommitBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499924,"/size":44,"@id":"RtlpHpTagMappingComparison"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406048,"/size":488,"@id":"RtlpHpVaMgrAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14136,"/size":36,"@id":"RtlpPopUserShadowStack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1138956,"/size":132,"@id":"RtlpStackDbEntryCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1138892,"/size":132,"@id":"RtlpStackDbEntryCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569452,"/size":100,"@id":"TppAreNodeWorkersSteadyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633904,"/size":96,"@id":"_strset_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644420,"/size":288,"@id":"_swoutput_s"}

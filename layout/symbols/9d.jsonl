@@ -3,8 +3,8 @@
 {"/rva":1255568,"/size":0,"/vaddr":6443706512,"@id":"??_C@_1KM@IAIDLDJP@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":1467440,"/size":0,"/vaddr":6443918384,"@id":"EtwpPrivSessionLock"}
 {"/rva":1540744,"/size":0,"/vaddr":6443991688,"@id":"LdrpMrdataBase"}
-{"/rva":664432,"/size":0,"/vaddr":6443115376,"@id":"NtLockProductActivationKeys"}
-{"/rva":659120,"/size":0,"/vaddr":6443110064,"@id":"NtPowerInformation"}
+{"/rva":664448,"/size":0,"/vaddr":6443115392,"@id":"NtLockProductActivationKeys"}
+{"/rva":659136,"/size":0,"/vaddr":6443110080,"@id":"NtPowerInformation"}
 {"/rva":541120,"/size":48,"/vaddr":6442992064,"@id":"RtlDestroyProcessParameters"}
 {"/rva":561776,"/size":16,"/vaddr":6443012720,"@id":"RtlDoesFileExists_U"}
 {"/rva":224352,"/size":832,"/vaddr":6442675296,"@id":"RtlFindClearBitsAndSet"}
@@ -14,10 +14,10 @@
 {"/rva":189376,"/size":184,"/vaddr":6442640320,"@id":"RtlpGetActivationContextData"}
 {"/rva":176736,"/size":176,"/vaddr":6442627680,"@id":"RtlpGuardGrantSuppressedCallAccess"}
 {"/rva":105360,"/size":1072,"/vaddr":6442556304,"@id":"RtlpHpLfhSubsegmentFreeBlock"}
-{"/rva":654852,"/size":20,"/vaddr":6443105796,"@id":"RtlpHpVsDelayFreeContextInitialize"}
+{"/rva":654868,"/size":20,"/vaddr":6443105812,"@id":"RtlpHpVsDelayFreeContextInitialize"}
 {"/rva":1456888,"/size":0,"/vaddr":6443907832,"@id":"RtlpProcessMemoryMap"}
 {"/rva":179984,"/size":416,"/vaddr":6442630928,"@id":"TpAllocWait"}
 {"/rva":1466568,"/size":0,"/vaddr":6443917512,"@id":"TppHeapTag"}
-{"/rva":668112,"/size":32,"/vaddr":6443119056,"@id":"ZwRollbackRegistryTransaction"}
+{"/rva":668128,"/size":32,"/vaddr":6443119072,"@id":"ZwRollbackRegistryTransaction"}
 {"/rva":1178592,"/size":0,"/vaddr":6443629536,"@id":"__lconv_static_decimal"}
 {"/rva":624880,"/size":640,"/vaddr":6443075824,"@id":"_raise_exc_ex"}

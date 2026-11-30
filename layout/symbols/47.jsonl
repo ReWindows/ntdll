@@ -9,8 +9,8 @@
 {"/rva":321660,"/size":164,"/vaddr":6442772604,"@id":"EtwpDequeueFreeBuffer"}
 {"/rva":1462872,"/size":0,"/vaddr":6443913816,"@id":"LdrpMapAndSnapWork"}
 {"/rva":1462832,"/size":0,"/vaddr":6443913776,"@id":"LdrpTlsBitmap"}
-{"/rva":657024,"/size":0,"/vaddr":6443107968,"@id":"NtCreateKey"}
-{"/rva":658880,"/size":0,"/vaddr":6443109824,"@id":"NtWriteRequestData"}
+{"/rva":657040,"/size":0,"/vaddr":6443107984,"@id":"NtCreateKey"}
+{"/rva":658896,"/size":0,"/vaddr":6443109840,"@id":"NtWriteRequestData"}
 {"/rva":959184,"/size":388,"/vaddr":6443410128,"@id":"RtlAddScopedPolicyIDAce"}
 {"/rva":517248,"/size":64,"/vaddr":6442968192,"@id":"RtlGetOwnerSecurityDescriptor"}
 {"/rva":7040,"/size":356,"/vaddr":6442457984,"@id":"RtlNtPathNameToDosPathName"}
@@ -19,10 +19,10 @@
 {"/rva":993840,"/size":320,"/vaddr":6443444784,"@id":"RtlUnlockHeapManagerForCloning"}
 {"/procedure_size":146,"/rva":1023884,"/size":146,"/vaddr":6443474828,"@id":"RtlpHeapTrkDereferenceStack"}
 {"/rva":1012252,"/size":68,"/vaddr":6443463196,"@id":"RtlpInitializeMap"}
-{"/rva":1050556,"/size":380,"/vaddr":6443501500,"@id":"RtlpMuiRegGetFallbackLanguageInfoByName"}
-{"/rva":676464,"/size":32,"/vaddr":6443127408,"@id":"XSaveCHelper"}
-{"/rva":662416,"/size":32,"/vaddr":6443113360,"@id":"ZwCreateWnfStateName"}
-{"/rva":657248,"/size":32,"/vaddr":6443108192,"@id":"ZwOpenThreadToken"}
-{"/rva":666032,"/size":32,"/vaddr":6443116976,"@id":"ZwQueryAuxiliaryCounterFrequency"}
-{"/rva":657472,"/size":32,"/vaddr":6443108416,"@id":"ZwReplyWaitReceivePortEx"}
+{"/rva":1050492,"/size":380,"/vaddr":6443501436,"@id":"RtlpMuiRegGetFallbackLanguageInfoByName"}
+{"/rva":676480,"/size":32,"/vaddr":6443127424,"@id":"XSaveCHelper"}
+{"/rva":662432,"/size":32,"/vaddr":6443113376,"@id":"ZwCreateWnfStateName"}
+{"/rva":657264,"/size":32,"/vaddr":6443108208,"@id":"ZwOpenThreadToken"}
+{"/rva":666048,"/size":32,"/vaddr":6443116992,"@id":"ZwQueryAuxiliaryCounterFrequency"}
+{"/rva":657488,"/size":32,"/vaddr":6443108432,"@id":"ZwReplyWaitReceivePortEx"}
 {"/rva":609088,"/size":432,"/vaddr":6443060032,"@id":"strncat"}

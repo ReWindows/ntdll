@@ -3,10 +3,10 @@
 {"/rva":10352,"/size":148,"/vaddr":6442461296,"@id":"EtwpInitializeCompression"}
 {"/rva":574196,"/size":60,"/vaddr":6443025140,"@id":"IsHangulLV"}
 {"/rva":1462272,"/size":0,"/vaddr":6443913216,"@id":"LdrpMaximumUserModeAddress"}
-{"/rva":661360,"/size":0,"/vaddr":6443112304,"@id":"NtCreateEventPair"}
-{"/rva":661936,"/size":0,"/vaddr":6443112880,"@id":"NtCreateRegistryTransaction"}
-{"/rva":657312,"/size":0,"/vaddr":6443108256,"@id":"NtOpenProcess"}
-{"/rva":670192,"/size":0,"/vaddr":6443121136,"@id":"NtTestAlert"}
+{"/rva":661376,"/size":0,"/vaddr":6443112320,"@id":"NtCreateEventPair"}
+{"/rva":661952,"/size":0,"/vaddr":6443112896,"@id":"NtCreateRegistryTransaction"}
+{"/rva":657328,"/size":0,"/vaddr":6443108272,"@id":"NtOpenProcess"}
+{"/rva":670208,"/size":0,"/vaddr":6443121152,"@id":"NtTestAlert"}
 {"/rva":253580,"/size":440,"/vaddr":6442704524,"@id":"ResourceEntryBinarySearch"}
 {"/rva":1003328,"/size":52,"/vaddr":6443454272,"@id":"RtlSetExtendedFeaturesMask"}
 {"/rva":530576,"/size":44,"/vaddr":6442981520,"@id":"RtlSetThreadPlaceholderCompatibilityMode"}
@@ -15,7 +15,7 @@
 {"/rva":983420,"/size":500,"/vaddr":6443434364,"@id":"RtlpGetDefaultLanguageBaseOrParent"}
 {"/rva":508984,"/size":72,"/vaddr":6442959928,"@id":"RtlpOpenThreadToken"}
 {"/rva":479732,"/size":92,"/vaddr":6442930676,"@id":"RtlpOptimizeSRWLockList"}
-{"/rva":1040020,"/size":224,"/vaddr":6443490964,"@id":"RtlpStdExtendLowerWatermark"}
+{"/rva":1039956,"/size":224,"/vaddr":6443490900,"@id":"RtlpStdExtendLowerWatermark"}
 {"/rva":195920,"/size":240,"/vaddr":6442646864,"@id":"RtlpTpWorkUnposted"}
 {"/rva":584304,"/size":464,"/vaddr":6443035248,"@id":"RtlpVerifyAndCommitUILanguageSettings"}
 {"/rva":186512,"/size":324,"/vaddr":6442637456,"@id":"TpAllocWork"}

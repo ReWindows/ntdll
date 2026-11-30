@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":537592,"/size":360,"@id":"LdrpInitializePolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658560,"/size":32,"@id":"NtCreateProcessEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666896,"/size":32,"@id":"NtQueryQuotaInformationFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655968,"/size":16,"@id":"NtdllDialogWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1127504,"/size":95,"@id":"PsspDumpObject_Section"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1122860,"/size":96,"@id":"PsspSampleCounters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658576,"/size":32,"@id":"NtCreateProcessEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666912,"/size":32,"@id":"NtQueryQuotaInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655984,"/size":16,"@id":"NtdllDialogWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1127440,"/size":95,"@id":"PsspDumpObject_Section"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1122796,"/size":96,"@id":"PsspSampleCounters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692619,"/size":18,"@id":"RtlCreateUserStack$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081424,"/size":30,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081360,"/size":30,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008384,"/size":64,"@id":"RtlDeleteUmsThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287696,"/size":80,"@id":"RtlIsCapabilitySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305760,"/size":48,"@id":"RtlIsMultiSessionSku"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":397656,"/size":84,"@id":"RtlpGetFreeBlockInsidePageBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344012,"/size":376,"@id":"RtlpGetRegistryHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472304,"/size":304,"@id":"RtlpHashStringToAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1074284,"/size":192,"@id":"RtlpLogHeapSubSegmentInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074220,"/size":192,"@id":"RtlpLogHeapSubSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920904,"/size":259,"@id":"RtlpMoveActCtxToFreeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552428,"/size":100,"@id":"RtlpRunOnceWaitForInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343940,"/size":72,"@id":"RtlpValidateKeyTrust"}

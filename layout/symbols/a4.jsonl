@@ -7,11 +7,11 @@
 {"/rva":848776,"/size":192,"/vaddr":6443299720,"@id":"LdrpEnclaveAddDelayloadModules"}
 {"/rva":167132,"/size":60,"/vaddr":6442618076,"@id":"LdrpHandlePendingModuleReplaced"}
 {"/rva":162140,"/size":148,"/vaddr":6442613084,"@id":"LdrpSendDllNotifications"}
-{"/rva":663472,"/size":0,"/vaddr":6443114416,"@id":"NtFreeUserPhysicalPages"}
-{"/rva":667504,"/size":0,"/vaddr":6443118448,"@id":"NtRegisterProtocolAddressInformation"}
-{"/rva":670576,"/size":0,"/vaddr":6443121520,"@id":"NtUnmapViewOfSectionEx"}
-{"/rva":655472,"/size":16,"/vaddr":6443106416,"@id":"NtdllDialogWndProc_A"}
-{"/rva":1081080,"/size":344,"/vaddr":6443532024,"@id":"RtlDebugGetUserInfoHeap"}
+{"/rva":663488,"/size":0,"/vaddr":6443114432,"@id":"NtFreeUserPhysicalPages"}
+{"/rva":667520,"/size":0,"/vaddr":6443118464,"@id":"NtRegisterProtocolAddressInformation"}
+{"/rva":670592,"/size":0,"/vaddr":6443121536,"@id":"NtUnmapViewOfSectionEx"}
+{"/rva":655488,"/size":16,"/vaddr":6443106432,"@id":"NtdllDialogWndProc_A"}
+{"/rva":1081016,"/size":344,"/vaddr":6443531960,"@id":"RtlDebugGetUserInfoHeap"}
 {"/rva":434640,"/size":256,"/vaddr":6442885584,"@id":"RtlDnsHostNameToComputerName"}
 {"/rva":556320,"/size":64,"/vaddr":6443007264,"@id":"RtlEraseUnicodeString"}
 {"/procedure_size":29,"/rva":694168,"/size":29,"/vaddr":6443145112,"@id":"RtlSetIoCompletionCallback$fin$0"}
@@ -22,8 +22,8 @@
 {"/rva":984436,"/size":108,"/vaddr":6443435380,"@id":"RtlpMuiRegGetLanginfoTypeNSpec"}
 {"/rva":562432,"/size":16,"/vaddr":6443013376,"@id":"RtlpTargetCompare"}
 {"/procedure_size":34,"/rva":693522,"/size":34,"/vaddr":6443144466,"@id":"TpReleasePool$fin$0"}
-{"/rva":661776,"/size":32,"/vaddr":6443112720,"@id":"ZwCreatePort"}
-{"/rva":665744,"/size":32,"/vaddr":6443116688,"@id":"ZwPrePrepareEnlistment"}
+{"/rva":661792,"/size":32,"/vaddr":6443112736,"@id":"ZwCreatePort"}
+{"/rva":665760,"/size":32,"/vaddr":6443116704,"@id":"ZwPrePrepareEnlistment"}
 {"/rva":1174912,"/size":0,"/vaddr":6443625856,"@id":"__real@3f81111111110bb3"}
 {"/rva":591920,"/size":32,"/vaddr":6443042864,"@id":"atol"}
 {"/rva":608896,"/size":192,"/vaddr":6443059840,"@id":"strlen"}

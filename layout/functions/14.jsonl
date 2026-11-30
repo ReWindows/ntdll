@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476508,"/size":260,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852952,"/size":69,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271992,"/size":140,"@id":"LdrpDecrementModuleLoadCountEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1035008,"/size":116,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661552,"/size":32,"@id":"NtCreateKeyedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1034956,"/size":116,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661568,"/size":32,"@id":"NtCreateKeyedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219952,"/size":160,"@id":"RtlClearBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441008,"/size":92,"@id":"RtlDeleteElementGenericTableAvlEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173060,"/size":308,"@id":"RtlDoesFileExists_UstrEx"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":949488,"/size":48,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560000,"/size":48,"@id":"RtlSetProxiedProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906688,"/size":416,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090460,"/size":64,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090396,"/size":64,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482452,"/size":264,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387636,"/size":436,"@id":"RtlpWaitOnCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558304,"/size":64,"@id":"TpCallbackSetEventOnCompletion"}

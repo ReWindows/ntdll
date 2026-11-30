@@ -11,8 +11,8 @@
 {"/procedure_size":22,"/rva":692573,"/size":22,"/vaddr":6443143517,"@id":"LdrGetDllHandleByMapping$filt$0"}
 {"/rva":164504,"/size":400,"/vaddr":6442615448,"@id":"LdrpDrainWorkQueue"}
 {"/rva":1462992,"/size":0,"/vaddr":6443913936,"@id":"LdrpWorkQueue"}
-{"/rva":665872,"/size":0,"/vaddr":6443116816,"@id":"NtPrivilegeObjectAuditAlarm"}
-{"/rva":668624,"/size":0,"/vaddr":6443119568,"@id":"NtSetDefaultUILanguage"}
+{"/rva":665888,"/size":0,"/vaddr":6443116832,"@id":"NtPrivilegeObjectAuditAlarm"}
+{"/rva":668640,"/size":0,"/vaddr":6443119584,"@id":"NtSetDefaultUILanguage"}
 {"/rva":550736,"/size":32,"/vaddr":6443001680,"@id":"RtlGetSecurityDescriptorRMControl"}
 {"/rva":34768,"/size":2128,"/vaddr":6442485712,"@id":"RtlRaiseException"}
 {"/procedure_size":114,"/rva":909877,"/size":114,"/vaddr":6443360821,"@id":"RtlReportExceptionEx$fin$0"}
@@ -21,11 +21,11 @@
 {"/rva":1152576,"/size":0,"/vaddr":6443603520,"@id":"RtlpHeapHeaderFieldOffsets"}
 {"/rva":9668,"/size":160,"/vaddr":6442460612,"@id":"RtlpHpLfhSubsegmentSizeBlockInternal"}
 {"/rva":1467264,"/size":0,"/vaddr":6443918208,"@id":"RtlpHpStackTrackingContext"}
-{"/rva":1042816,"/size":224,"/vaddr":6443493760,"@id":"RtlpInitRandomExVector"}
+{"/rva":1042752,"/size":224,"/vaddr":6443493696,"@id":"RtlpInitRandomExVector"}
 {"/rva":498000,"/size":64,"/vaddr":6442948944,"@id":"RtlpUnregisterLockedMemoryZone"}
 {"/rva":966860,"/size":148,"/vaddr":6443417804,"@id":"RtlpWow64SelectSystem32PathInternal"}
-{"/rva":659440,"/size":32,"/vaddr":6443110384,"@id":"ZwAddBootEntry"}
-{"/rva":663088,"/size":32,"/vaddr":6443114032,"@id":"ZwEnumerateTransactionObject"}
-{"/rva":663728,"/size":32,"/vaddr":6443114672,"@id":"ZwGetDevicePowerState"}
+{"/rva":659456,"/size":32,"/vaddr":6443110400,"@id":"ZwAddBootEntry"}
+{"/rva":663104,"/size":32,"/vaddr":6443114048,"@id":"ZwEnumerateTransactionObject"}
+{"/rva":663744,"/size":32,"/vaddr":6443114688,"@id":"ZwGetDevicePowerState"}
 {"/procedure_size":155,"/rva":603336,"/size":155,"/vaddr":6443054280,"@id":"sin_piby4"}
 {"/rva":613152,"/size":80,"/vaddr":6443064096,"@id":"wcsncat"}
