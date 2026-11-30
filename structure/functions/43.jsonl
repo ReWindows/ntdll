@@ -1,7 +1,7 @@
 {"@id":"NtAlpcCreateResourceReserve","symbol_ids":["NtAlpcCreateResourceReserve","ZwAlpcCreateResourceReserve"]}
 {"@id":"NtEnumerateBootEntries","symbol_ids":["NtEnumerateBootEntries","ZwEnumerateBootEntries"]}
 {"@id":"NtSetSystemEnvironmentValueEx","symbol_ids":["NtSetSystemEnvironmentValueEx","ZwSetSystemEnvironmentValueEx"]}
-{"@id":"NtdllpFreeStringRoutine","symbol_ids":["NtdllpFreeStringRoutine","RtlDeleteBoundaryDescriptor"]}
+{"@id":"NtdllpFreeStringRoutine","symbol_ids":["NtdllpFreeStringRoutine","RtlDeleteBoundaryDescriptor","RtlpFcFree"]}
 {"@id":"RtlCallEnclave","symbol_ids":["RtlCallEnclave"]}
 {"@id":"RtlGetUserInfoHeap$fin$1","symbol_ids":["RtlGetUserInfoHeap$fin$1"]}
 {"@id":"RtlUnlockCurrentThread","symbol_ids":["RtlUnlockCurrentThread"]}
