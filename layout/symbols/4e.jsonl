@@ -4,22 +4,22 @@
 {"/rva":1173640,"/size":0,"/vaddr":6443624584,"@id":"??_C@_1BA@BFGBFLGI@?$AA?2?$AA?2?$AA?$DP?$AA?2?$AAU?$AAN?$AAC?$AA?$AA@"}
 {"/rva":1172784,"/size":0,"/vaddr":6443623728,"@id":"??_C@_1GI@HGIHOLK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":851344,"/size":112,"/vaddr":6443302288,"@id":"DbgUiDebugActiveProcess"}
-{"/rva":411756,"/size":356,"/vaddr":6442862700,"@id":"EtwpAllocateFreeBuffers"}
-{"/procedure_size":213,"/rva":580232,"/size":213,"/vaddr":6443031176,"@id":"GetFirstEntryIndex<_RESCDIRECTORY * __ptr64,_RESCDENTRY * __ptr64,0>"}
-{"/rva":447900,"/size":156,"/vaddr":6442898844,"@id":"LdrpFreeLoadContext"}
-{"/rva":919988,"/size":204,"/vaddr":6443370932,"@id":"LdrpGetMappingFromCacheEntry"}
+{"/rva":411724,"/size":356,"/vaddr":6442862668,"@id":"EtwpAllocateFreeBuffers"}
+{"/procedure_size":213,"/rva":580200,"/size":213,"/vaddr":6443031144,"@id":"GetFirstEntryIndex<_RESCDIRECTORY * __ptr64,_RESCDENTRY * __ptr64,0>"}
+{"/rva":447868,"/size":156,"/vaddr":6442898812,"@id":"LdrpFreeLoadContext"}
+{"/rva":919844,"/size":204,"/vaddr":6443370788,"@id":"LdrpGetMappingFromCacheEntry"}
 {"/rva":140700,"/size":340,"/vaddr":6442591644,"@id":"LdrpPrepareImportAddressTableForSnap"}
-{"/rva":929268,"/size":880,"/vaddr":6443380212,"@id":"LdrpResMapFile"}
-{"/rva":930320,"/size":1772,"/vaddr":6443381264,"@id":"LdrpResSearchResourceHandle"}
+{"/rva":929124,"/size":880,"/vaddr":6443380068,"@id":"LdrpResMapFile"}
+{"/rva":930176,"/size":1772,"/vaddr":6443381120,"@id":"LdrpResSearchResourceHandle"}
 {"/rva":1434248,"/size":0,"/vaddr":6443885192,"@id":"LoadAsDataTable"}
-{"/rva":662448,"/size":0,"/vaddr":6443113392,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
-{"/rva":180512,"/size":176,"/vaddr":6442631456,"@id":"RtlAppendUnicodeToString"}
-{"/rva":435408,"/size":160,"/vaddr":6442886352,"@id":"RtlLookupElementGenericTableAvl"}
-{"/rva":449392,"/size":68,"/vaddr":6442900336,"@id":"RtlSubscribeWnfStateChangeNotification"}
-{"/rva":536772,"/size":420,"/vaddr":6442987716,"@id":"RtlpChangeQueryDebugBufferTarget"}
+{"/rva":662416,"/size":0,"/vaddr":6443113360,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
+{"/rva":180448,"/size":176,"/vaddr":6442631392,"@id":"RtlAppendUnicodeToString"}
+{"/rva":435376,"/size":160,"/vaddr":6442886320,"@id":"RtlLookupElementGenericTableAvl"}
+{"/rva":449360,"/size":68,"/vaddr":6442900304,"@id":"RtlSubscribeWnfStateChangeNotification"}
+{"/rva":536740,"/size":420,"/vaddr":6442987684,"@id":"RtlpChangeQueryDebugBufferTarget"}
 {"/rva":1442544,"/size":0,"/vaddr":6443893488,"@id":"RtlpFlsLock"}
-{"/procedure_size":30,"/rva":1083696,"/size":30,"/vaddr":6443534640,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
-{"/rva":268912,"/size":3728,"/vaddr":6442719856,"@id":"RtlpLowFragHeapAllocFromContext"}
+{"/procedure_size":30,"/rva":1083744,"/size":30,"/vaddr":6443534688,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
+{"/rva":268848,"/size":3728,"/vaddr":6442719792,"@id":"RtlpLowFragHeapAllocFromContext"}
 {"/rva":111044,"/size":252,"/vaddr":6442561988,"@id":"_ResGetSystemWindowsDirectory"}
 {"/rva":682304,"/size":832,"/vaddr":6443133248,"@id":"memmove"}
-{"/procedure_size":88,"/rva":595708,"/size":88,"/vaddr":6443046652,"@id":"x64toa"}
+{"/procedure_size":88,"/rva":595676,"/size":88,"/vaddr":6443046620,"@id":"x64toa"}
