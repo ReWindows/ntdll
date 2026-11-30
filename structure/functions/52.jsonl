@@ -4,6 +4,7 @@
 {"@id":"LdrpCompareModuleMappingInfo","symbol_ids":["LdrpCompareModuleMappingInfo"]}
 {"@id":"NtAlertResumeThread","symbol_ids":["NtAlertResumeThread","ZwAlertResumeThread"]}
 {"@id":"NtDeviceIoControlFile","symbol_ids":["NtDeviceIoControlFile","ZwDeviceIoControlFile"]}
+{"@id":"NtLoadEnclaveData","symbol_ids":["NtLoadEnclaveData","ZwLoadEnclaveData"]}
 {"@id":"NtOpenThreadTokenEx","symbol_ids":["NtOpenThreadTokenEx","ZwOpenThreadTokenEx"]}
 {"@id":"NtWaitForSingleObject","symbol_ids":["NtWaitForSingleObject","ZwWaitForSingleObject"]}
 {"@id":"RtlNumberOfSetBitsInRange","symbol_ids":["RtlNumberOfSetBitsInRange"]}

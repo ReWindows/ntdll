@@ -4,6 +4,7 @@
 {"@id":"LdrpAllocateUnicodeString","symbol_ids":["LdrpAllocateUnicodeString"]}
 {"@id":"LdrpCMFRemoveFromStandbyQueue","symbol_ids":["LdrpCMFRemoveFromStandbyQueue"]}
 {"@id":"LdrpFindLoadedDll","symbol_ids":["LdrpFindLoadedDll"]}
+{"@id":"LdrpResReportResourceAccessInternalInitOnce","symbol_ids":["LdrpResReportResourceAccessInternalInitOnce"]}
 {"@id":"LdrpResSearchResourceMappedFile","symbol_ids":["LdrpResSearchResourceMappedFile"]}
 {"@id":"LdrpSetAlternateResourceModuleHandle$fin$0","symbol_ids":["LdrpSetAlternateResourceModuleHandle$fin$0"]}
 {"@id":"NtCancelWaitCompletionPacket","symbol_ids":["NtCancelWaitCompletionPacket","ZwCancelWaitCompletionPacket"]}

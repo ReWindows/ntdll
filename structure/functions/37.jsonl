@@ -6,8 +6,6 @@
 {"@id":"RtlGetNtGlobalFlags","symbol_ids":["RtlGetNtGlobalFlags"]}
 {"@id":"RtlTryEnterCriticalSection","symbol_ids":["RtlTryEnterCriticalSection"]}
 {"@id":"RtlpHpLargeLockAcquireShared","symbol_ids":["RtlpHpLargeLockAcquireShared"]}
-{"@id":"RtlpHpVirtFindHeapByAlloc","symbol_ids":["RtlpHpVirtFindHeapByAlloc"]}
-{"@id":"RtlpHpVirtFreeHeap","symbol_ids":["RtlpHpVirtFreeHeap"]}
 {"@id":"RtlpLogHeapAffinitySlotAssign","symbol_ids":["RtlpLogHeapAffinitySlotAssign"]}
 {"@id":"RtlpQuerySecurityDescriptor","symbol_ids":["RtlpQuerySecurityDescriptor"]}
 {"@id":"RtlpSysVolTakeOwnership","symbol_ids":["RtlpSysVolTakeOwnership"]}

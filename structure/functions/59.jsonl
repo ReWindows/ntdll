@@ -2,6 +2,7 @@
 {"@id":"LdrpCallTlsInitializers","symbol_ids":["LdrpCallTlsInitializers"]}
 {"@id":"LdrpLoadForwardedDll","symbol_ids":["LdrpLoadForwardedDll"]}
 {"@id":"NtAreMappedFilesTheSame","symbol_ids":["NtAreMappedFilesTheSame","ZwAreMappedFilesTheSame"]}
+{"@id":"NtCreateEnclave","symbol_ids":["NtCreateEnclave","ZwCreateEnclave"]}
 {"@id":"RtlRemoteCall","symbol_ids":["RtlRemoteCall"]}
 {"@id":"RtlSetThreadPreferredUILanguages","symbol_ids":["RtlSetThreadPreferredUILanguages"]}
 {"@id":"RtlTryAcquireSRWLockExclusive","symbol_ids":["RtlTryAcquireSRWLockExclusive"]}

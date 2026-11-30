@@ -4,6 +4,7 @@
 {"@id":"MD4Init","symbol_ids":["MD4Init"]}
 {"@id":"NormalizationList__Lookup","symbol_ids":["NormalizationList__Lookup"]}
 {"@id":"NtFlushBuffersFile","symbol_ids":["NtFlushBuffersFile","ZwFlushBuffersFile"]}
+{"@id":"NtInitializeEnclave","symbol_ids":["NtInitializeEnclave","ZwInitializeEnclave"]}
 {"@id":"NtQueryDirectoryObject","symbol_ids":["NtQueryDirectoryObject","ZwQueryDirectoryObject"]}
 {"@id":"NtQueryLicenseValue","symbol_ids":["NtQueryLicenseValue","ZwQueryLicenseValue"]}
 {"@id":"PsspFreeLinkedHandleList","symbol_ids":["PsspFreeLinkedHandleList"]}

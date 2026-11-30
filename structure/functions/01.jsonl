@@ -15,10 +15,9 @@
 {"@id":"RtlTryAcquireSRWLockShared","symbol_ids":["RtlTryAcquireSRWLockShared"]}
 {"@id":"RtlpAddHeapToProtectedList","symbol_ids":["RtlpAddHeapToProtectedList"]}
 {"@id":"RtlpGetChainHead","symbol_ids":["RtlpGetChainHead"]}
-{"@id":"RtlpGetUserInfoHeapInternal$filt$0","symbol_ids":["RtlpGetUserInfoHeapInternal$filt$0"]}
-{"@id":"RtlpHpVirtHeapTableFindById","symbol_ids":["RtlpHpVirtHeapTableFindById"]}
-{"@id":"RtlpHpVirtHeapTableFindOrCreateHeap","symbol_ids":["RtlpHpVirtHeapTableFindOrCreateHeap"]}
+{"@id":"RtlpHpTagContextGetTag","symbol_ids":["RtlpHpTagContextGetTag"]}
 {"@id":"RtlpHpVsSubsegmentCreate","symbol_ids":["RtlpHpVsSubsegmentCreate"]}
+{"@id":"RtlpQueueWaitBlockToSRWLock","symbol_ids":["RtlpQueueWaitBlockToSRWLock"]}
 {"@id":"RtlpValidRelativeAttribute","symbol_ids":["RtlpValidRelativeAttribute"]}
 {"@id":"TppETWCallbackDequeue","symbol_ids":["TppETWCallbackDequeue"]}
 {"@id":"_RtlpMuiRegAddBaseLanguage","symbol_ids":["_RtlpMuiRegAddBaseLanguage"]}

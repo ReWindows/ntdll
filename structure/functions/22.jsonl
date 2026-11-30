@@ -7,6 +7,8 @@
 {"@id":"RtlHeapTrkInitialize","symbol_ids":["RtlHeapTrkInitialize"]}
 {"@id":"RtlIsNormalizedString","symbol_ids":["RtlIsNormalizedString"]}
 {"@id":"RtlSetOwnerSecurityDescriptor","symbol_ids":["RtlSetOwnerSecurityDescriptor"]}
+{"@id":"RtlWow64GetCurrentCpuArea","symbol_ids":["RtlWow64GetCurrentCpuArea"]}
+{"@id":"RtlpHpTagQueryTags","symbol_ids":["RtlpHpTagQueryTags"]}
 {"@id":"RtlpRegisterLockedMemoryZone","symbol_ids":["RtlpRegisterLockedMemoryZone"]}
 {"@id":"RtlpTpTimerCallback","symbol_ids":["RtlpTpTimerCallback"]}
 {"@id":"RtlpTpTimerQueueRundown","symbol_ids":["RtlpTpTimerQueueRundown"]}
