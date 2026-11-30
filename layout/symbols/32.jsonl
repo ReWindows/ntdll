@@ -1,9 +1,9 @@
 {"/rva":1200192,"/size":0,"/vaddr":6443651136,"@id":"??_C@_1EK@ONFECCIN@?$AAF?$AAa?$AAi?$AAl?$AAe?$AAd?$AA?5?$AAt?$AAo?$AA?5?$AAr?$AAe?$AAt?$AAr?$AAi?$AAe?$AAv?$AAe?$AA?5?$AAs?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AA?5?$AAc?$AAh?$AAe?$AAc?$AAk@"}
 {"/rva":1066016,"/size":552,"/vaddr":6443516960,"@id":"EtwEventWriteString"}
 {"/rva":198508,"/size":424,"/vaddr":6442649452,"@id":"LdrpResolveProcedureAddress"}
-{"/rva":683872,"/size":0,"/vaddr":6443134816,"@id":"NtFlushWriteBuffer"}
-{"/rva":679376,"/size":0,"/vaddr":6443130320,"@id":"NtQueryEvent"}
-{"/rva":692640,"/size":192,"/vaddr":6443143584,"@id":"RtlCaptureContext"}
+{"/rva":683888,"/size":0,"/vaddr":6443134832,"@id":"NtFlushWriteBuffer"}
+{"/rva":679392,"/size":0,"/vaddr":6443130336,"@id":"NtQueryEvent"}
+{"/rva":692656,"/size":192,"/vaddr":6443143600,"@id":"RtlCaptureContext"}
 {"/rva":988688,"/size":16,"/vaddr":6443439632,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/rva":48844,"/size":104,"/vaddr":6442499788,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/rva":429504,"/size":16,"/vaddr":6442880448,"@id":"RtlpGetContextFlagsLocation"}
@@ -11,8 +11,8 @@
 {"/rva":1042964,"/size":76,"/vaddr":6443493908,"@id":"RtlpHpStackTraceEnable"}
 {"/rva":553940,"/size":188,"/vaddr":6443004884,"@id":"RtlpUninitializeAssemblyStorageMap"}
 {"/procedure_size":24,"/rva":707639,"/size":24,"/vaddr":6443158583,"@id":"TppPoolpDereferenceGlobalPool$fin$0"}
-{"/rva":681184,"/size":32,"/vaddr":6443132128,"@id":"ZwCancelSynchronousIoFile"}
-{"/rva":682688,"/size":32,"/vaddr":6443133632,"@id":"ZwCreateTransaction"}
-{"/rva":683296,"/size":32,"/vaddr":6443134240,"@id":"ZwDisableLastKnownGood"}
+{"/rva":681200,"/size":32,"/vaddr":6443132144,"@id":"ZwCancelSynchronousIoFile"}
+{"/rva":682704,"/size":32,"/vaddr":6443133648,"@id":"ZwCreateTransaction"}
+{"/rva":683312,"/size":32,"/vaddr":6443134256,"@id":"ZwDisableLastKnownGood"}
 {"/rva":1147472,"/size":0,"/vaddr":6443598416,"@id":"__real@3e5ae600b42fdfa7"}
-{"/rva":634736,"/size":48,"/vaddr":6443085680,"@id":"strrchr"}
+{"/rva":634544,"/size":48,"/vaddr":6443085488,"@id":"strrchr"}

@@ -25,9 +25,9 @@
 {"/rva":236440,"/size":220,"/vaddr":6442687384,"@id":"RtlpInsertInvertedFunctionTableEntry"}
 {"/rva":987052,"/size":516,"/vaddr":6443437996,"@id":"RtlpUpdateTagEntry"}
 {"/rva":1412496,"/size":0,"/vaddr":6443863440,"@id":"SbDynamicContextDllCount"}
-{"/rva":682496,"/size":32,"/vaddr":6443133440,"@id":"ZwCreateSymbolicLinkObject"}
-{"/rva":682944,"/size":32,"/vaddr":6443133888,"@id":"ZwDebugContinue"}
-{"/rva":683872,"/size":32,"/vaddr":6443134816,"@id":"ZwFlushWriteBuffer"}
+{"/rva":682512,"/size":32,"/vaddr":6443133456,"@id":"ZwCreateSymbolicLinkObject"}
+{"/rva":682960,"/size":32,"/vaddr":6443133904,"@id":"ZwDebugContinue"}
+{"/rva":683888,"/size":32,"/vaddr":6443134832,"@id":"ZwFlushWriteBuffer"}
 {"/rva":1487312,"/size":0,"/vaddr":6443938256,"@id":"__guard_check_icall_fptr"}
-{"/rva":702784,"/size":256,"/vaddr":6443153728,"@id":"__longjmp_internal"}
+{"/rva":702800,"/size":256,"/vaddr":6443153744,"@id":"__longjmp_internal"}
 {"/rva":650816,"/size":48,"/vaddr":6443101760,"@id":"_mbstrlen"}

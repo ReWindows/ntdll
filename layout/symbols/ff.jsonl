@@ -9,11 +9,11 @@
 {"/rva":378448,"/size":1140,"/vaddr":6442829392,"@id":"LdrResGetRCConfig"}
 {"/rva":542084,"/size":104,"/vaddr":6442993028,"@id":"LdrpCompareServiceChecksum"}
 {"/rva":1421920,"/size":0,"/vaddr":6443872864,"@id":"LdrpDetourExist"}
-{"/rva":683040,"/size":0,"/vaddr":6443133984,"@id":"NtDeleteDriverEntry"}
-{"/rva":684992,"/size":0,"/vaddr":6443135936,"@id":"NtMakePermanentObject"}
-{"/rva":678000,"/size":0,"/vaddr":6443128944,"@id":"NtReplyWaitReceivePortEx"}
-{"/rva":688416,"/size":0,"/vaddr":6443139360,"@id":"NtRollbackEnlistment"}
-{"/rva":1103560,"/size":404,"/vaddr":6443554504,"@id":"ResCGetHighestCacheIndex"}
+{"/rva":683056,"/size":0,"/vaddr":6443134000,"@id":"NtDeleteDriverEntry"}
+{"/rva":685008,"/size":0,"/vaddr":6443135952,"@id":"NtMakePermanentObject"}
+{"/rva":678016,"/size":0,"/vaddr":6443128960,"@id":"NtReplyWaitReceivePortEx"}
+{"/rva":688432,"/size":0,"/vaddr":6443139376,"@id":"NtRollbackEnlistment"}
+{"/rva":1103364,"/size":404,"/vaddr":6443554308,"@id":"ResCGetHighestCacheIndex"}
 {"/rva":517120,"/size":160,"/vaddr":6442968064,"@id":"RtlAreBitsSet"}
 {"/rva":384800,"/size":120,"/vaddr":6442835744,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/rva":1415776,"/size":0,"/vaddr":6443866720,"@id":"RtlSecureMemorySystemRangeStart"}
@@ -23,8 +23,8 @@
 {"/rva":135600,"/size":1048,"/vaddr":6442586544,"@id":"RtlpHpReAllocateHeap"}
 {"/rva":1046716,"/size":176,"/vaddr":6443497660,"@id":"RtlpLogHeapContractEvent"}
 {"/rva":22860,"/size":160,"/vaddr":6442473804,"@id":"RtlpQueryExtendedInformationAllHeaps"}
-{"/rva":679936,"/size":32,"/vaddr":6443130880,"@id":"ZwAddAtomEx"}
-{"/rva":688000,"/size":32,"/vaddr":6443138944,"@id":"ZwRemoveProcessDebug"}
+{"/rva":679952,"/size":32,"/vaddr":6443130896,"@id":"ZwAddAtomEx"}
+{"/rva":688016,"/size":32,"/vaddr":6443138960,"@id":"ZwRemoveProcessDebug"}
 {"/rva":452464,"/size":256,"/vaddr":6442903408,"@id":"_RtlpMuiRegAddNeutralLanguage"}
 {"/rva":1147408,"/size":0,"/vaddr":6443598352,"@id":"__real@397b839a252049c1"}
 {"/rva":617088,"/size":28,"/vaddr":6443068032,"@id":"_ultow"}

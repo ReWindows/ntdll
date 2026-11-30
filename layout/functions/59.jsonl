@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":875168,"/size":112,"@id":"LdrSetImplicitPathOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458636,"/size":236,"@id":"LdrpCallTlsInitializers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244616,"/size":456,"@id":"LdrpLoadForwardedDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681056,"/size":32,"@id":"NtAreMappedFilesTheSame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681760,"/size":32,"@id":"NtCreateEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681072,"/size":32,"@id":"NtAreMappedFilesTheSame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681776,"/size":32,"@id":"NtCreateEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1010720,"/size":400,"@id":"RtlRemoteCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443856,"/size":828,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561536,"/size":16,"@id":"RtlTryAcquireSRWLockExclusive"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96160,"/size":372,"@id":"TppCancelTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615664,"/size":64,"@id":"__iscsym"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617600,"/size":40,"@id":"_memccpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619772,"/size":164,"@id":"_vswprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619580,"/size":164,"@id":"_vswprintf_l"}

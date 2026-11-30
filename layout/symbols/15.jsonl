@@ -8,7 +8,7 @@
 {"/rva":1422064,"/size":0,"/vaddr":6443873008,"@id":"LdrpProcessInitContextRecord"}
 {"/rva":438664,"/size":444,"/vaddr":6442889608,"@id":"Normalization__Normalize"}
 {"/rva":936848,"/size":0,"/vaddr":6443387792,"@id":"NtGetTickCount"}
-{"/rva":688448,"/size":0,"/vaddr":6443139392,"@id":"NtRollbackRegistryTransaction"}
+{"/rva":688464,"/size":0,"/vaddr":6443139408,"@id":"NtRollbackRegistryTransaction"}
 {"/rva":962624,"/size":16,"/vaddr":6443413568,"@id":"RtlBarrier"}
 {"/rva":18528,"/size":88,"/vaddr":6442469472,"@id":"RtlCompressBufferXpressLz"}
 {"/rva":519952,"/size":16,"/vaddr":6442970896,"@id":"RtlIsGenericTableEmpty"}
@@ -17,6 +17,6 @@
 {"/rva":460468,"/size":152,"/vaddr":6442911412,"@id":"RtlpHpHeapUnlock"}
 {"/rva":35148,"/size":468,"/vaddr":6442486092,"@id":"RtlpHpTagContextAllocateTag"}
 {"/rva":290172,"/size":96,"/vaddr":6442741116,"@id":"RtlpIsALicensedRegularLanguage"}
-{"/rva":1093144,"/size":1564,"/vaddr":6443544088,"@id":"RtlpStackDbSegmentFindOrCreate"}
+{"/rva":1092948,"/size":1564,"/vaddr":6443543892,"@id":"RtlpStackDbSegmentFindOrCreate"}
 {"/procedure_size":48,"/rva":706024,"/size":48,"/vaddr":6443156968,"@id":"TppCritSetThread$fin$2"}
-{"/rva":674532,"/size":80,"/vaddr":6443125476,"@id":"_fgetwc_nolock"}
+{"/rva":674540,"/size":80,"/vaddr":6443125484,"@id":"_fgetwc_nolock"}

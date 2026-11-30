@@ -8,10 +8,10 @@
 {"/rva":196292,"/size":208,"/vaddr":6442647236,"@id":"LdrpGetImageSize"}
 {"/rva":1410676,"/size":0,"/vaddr":6443861620,"@id":"LdrpPolicyBits"}
 {"/rva":1013768,"/size":148,"/vaddr":6443464712,"@id":"NormBuffer__GetLastChar"}
-{"/rva":680608,"/size":0,"/vaddr":6443131552,"@id":"NtAlpcDeletePortSection"}
-{"/rva":680640,"/size":0,"/vaddr":6443131584,"@id":"NtAlpcDeleteResourceReserve"}
-{"/rva":688544,"/size":0,"/vaddr":6443139488,"@id":"NtSaveKey"}
-{"/rva":675808,"/size":16,"/vaddr":6443126752,"@id":"NtdllDesktopWndProc_A"}
+{"/rva":680624,"/size":0,"/vaddr":6443131568,"@id":"NtAlpcDeletePortSection"}
+{"/rva":680656,"/size":0,"/vaddr":6443131600,"@id":"NtAlpcDeleteResourceReserve"}
+{"/rva":688560,"/size":0,"/vaddr":6443139504,"@id":"NtSaveKey"}
+{"/rva":675824,"/size":16,"/vaddr":6443126768,"@id":"NtdllDesktopWndProc_A"}
 {"/rva":938736,"/size":176,"/vaddr":6443389680,"@id":"RtlGetSessionProperties"}
 {"/rva":988576,"/size":112,"/vaddr":6443439520,"@id":"RtlStronglyEnumerateEntryHashTable"}
 {"/rva":290384,"/size":240,"/vaddr":6442741328,"@id":"RtlValidSecurityDescriptor"}
@@ -20,8 +20,8 @@
 {"/rva":299356,"/size":476,"/vaddr":6442750300,"@id":"RtlpInheritAcl"}
 {"/rva":1048288,"/size":168,"/vaddr":6443499232,"@id":"RtlpLogHeapSubSegmentFreeCached"}
 {"/rva":1427432,"/size":0,"/vaddr":6443878376,"@id":"RtlpTpIoTreeLock"}
-{"/rva":677104,"/size":32,"/vaddr":6443128048,"@id":"ZwClose"}
-{"/rva":683744,"/size":32,"/vaddr":6443134688,"@id":"ZwFlushInstructionCache"}
-{"/rva":686720,"/size":32,"/vaddr":6443137664,"@id":"ZwQueryInformationEnlistment"}
+{"/rva":677120,"/size":32,"/vaddr":6443128064,"@id":"ZwClose"}
+{"/rva":683760,"/size":32,"/vaddr":6443134704,"@id":"ZwFlushInstructionCache"}
+{"/rva":686736,"/size":32,"/vaddr":6443137680,"@id":"ZwQueryInformationEnlistment"}
 {"/rva":654756,"/size":44,"/vaddr":6443105700,"@id":"_getbuf"}
 {"/rva":659536,"/size":80,"/vaddr":6443110480,"@id":"vsprintf_s"}

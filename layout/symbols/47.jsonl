@@ -9,8 +9,8 @@
 {"/rva":393972,"/size":172,"/vaddr":6442844916,"@id":"EtwpDequeueFreeBuffer"}
 {"/rva":1421776,"/size":0,"/vaddr":6443872720,"@id":"LdrpMapAndSnapWork"}
 {"/rva":1421744,"/size":0,"/vaddr":6443872688,"@id":"LdrpTlsBitmap"}
-{"/rva":677552,"/size":0,"/vaddr":6443128496,"@id":"NtCreateKey"}
-{"/rva":679408,"/size":0,"/vaddr":6443130352,"@id":"NtWriteRequestData"}
+{"/rva":677568,"/size":0,"/vaddr":6443128512,"@id":"NtCreateKey"}
+{"/rva":679424,"/size":0,"/vaddr":6443130368,"@id":"NtWriteRequestData"}
 {"/rva":12520,"/size":132,"/vaddr":6442463464,"@id":"ResCDirectoryCreateAndPopulate"}
 {"/rva":949952,"/size":376,"/vaddr":6443400896,"@id":"RtlAddScopedPolicyIDAce"}
 {"/rva":515248,"/size":52,"/vaddr":6442966192,"@id":"RtlGetOwnerSecurityDescriptor"}
@@ -22,9 +22,9 @@
 {"/rva":471352,"/size":92,"/vaddr":6442922296,"@id":"RtlpHpSegUpdateCommit"}
 {"/rva":996812,"/size":68,"/vaddr":6443447756,"@id":"RtlpInitializeMap"}
 {"/rva":1027808,"/size":388,"/vaddr":6443478752,"@id":"RtlpMuiRegGetFallbackLanguageInfoByName"}
-{"/rva":696128,"/size":32,"/vaddr":6443147072,"@id":"XSaveCHelper"}
-{"/rva":682848,"/size":32,"/vaddr":6443133792,"@id":"ZwCreateWnfStateName"}
-{"/rva":677776,"/size":32,"/vaddr":6443128720,"@id":"ZwOpenThreadToken"}
-{"/rva":686400,"/size":32,"/vaddr":6443137344,"@id":"ZwQueryAuxiliaryCounterFrequency"}
-{"/rva":678000,"/size":32,"/vaddr":6443128944,"@id":"ZwReplyWaitReceivePortEx"}
-{"/rva":633520,"/size":432,"/vaddr":6443084464,"@id":"strncat"}
+{"/rva":696144,"/size":32,"/vaddr":6443147088,"@id":"XSaveCHelper"}
+{"/rva":682864,"/size":32,"/vaddr":6443133808,"@id":"ZwCreateWnfStateName"}
+{"/rva":677792,"/size":32,"/vaddr":6443128736,"@id":"ZwOpenThreadToken"}
+{"/rva":686416,"/size":32,"/vaddr":6443137360,"@id":"ZwQueryAuxiliaryCounterFrequency"}
+{"/rva":678016,"/size":32,"/vaddr":6443128960,"@id":"ZwReplyWaitReceivePortEx"}
+{"/rva":633328,"/size":432,"/vaddr":6443084272,"@id":"strncat"}

@@ -12,8 +12,8 @@
 {"/rva":1063908,"/size":1436,"/vaddr":6443514852,"@id":"MD4Transform"}
 {"/rva":1417713,"/size":0,"/vaddr":6443868657,"@id":"NlsMbCodePageTag"}
 {"/rva":1016112,"/size":100,"/vaddr":6443467056,"@id":"Normalization__GetFirstDecomposedCharPlane0"}
-{"/rva":677328,"/size":0,"/vaddr":6443128272,"@id":"NtQueryKey"}
-{"/rva":690528,"/size":0,"/vaddr":6443141472,"@id":"NtThawRegistry"}
+{"/rva":677344,"/size":0,"/vaddr":6443128288,"@id":"NtQueryKey"}
+{"/rva":690544,"/size":0,"/vaddr":6443141488,"@id":"NtThawRegistry"}
 {"/rva":511968,"/size":8,"/vaddr":6442962912,"@id":"RtlAddSIDToBoundaryDescriptor"}
 {"/rva":979888,"/size":8,"/vaddr":6443430832,"@id":"RtlEnumProcessHeaps"}
 {"/rva":291408,"/size":144,"/vaddr":6442742352,"@id":"RtlIntegerToUnicodeString"}
@@ -30,6 +30,6 @@
 {"/rva":68720,"/size":112,"/vaddr":6442519664,"@id":"StringCbLengthW"}
 {"/rva":550248,"/size":144,"/vaddr":6443001192,"@id":"TraceLoggingRegisterEx"}
 {"/rva":540704,"/size":0,"/vaddr":6442991648,"@id":"WinSqmAddToStreamEx"}
-{"/rva":681728,"/size":32,"/vaddr":6443132672,"@id":"ZwCreateDirectoryObjectEx"}
-{"/rva":682144,"/size":32,"/vaddr":6443133088,"@id":"ZwCreateNamedPipeFile"}
-{"/rva":687360,"/size":32,"/vaddr":6443138304,"@id":"ZwQuerySemaphore"}
+{"/rva":681744,"/size":32,"/vaddr":6443132688,"@id":"ZwCreateDirectoryObjectEx"}
+{"/rva":682160,"/size":32,"/vaddr":6443133104,"@id":"ZwCreateNamedPipeFile"}
+{"/rva":687376,"/size":32,"/vaddr":6443138320,"@id":"ZwQuerySemaphore"}

@@ -4,13 +4,13 @@
 {"/rva":902132,"/size":2172,"/vaddr":6443353076,"@id":"AvrfMiniLoadDll"}
 {"/rva":1069220,"/size":252,"/vaddr":6443520164,"@id":"EtwpGenerateFileName"}
 {"/rva":568448,"/size":112,"/vaddr":6443019392,"@id":"InitSecurityCookie"}
-{"/rva":692080,"/size":144,"/vaddr":6443143024,"@id":"KiUserCallbackDispatcherHandler"}
+{"/rva":692096,"/size":144,"/vaddr":6443143040,"@id":"KiUserCallbackDispatcherHandler"}
 {"/rva":559368,"/size":72,"/vaddr":6443010312,"@id":"LdrpCorValidateImage"}
 {"/rva":455492,"/size":312,"/vaddr":6442906436,"@id":"LdrpInitializeShimDllDependencies"}
 {"/rva":286156,"/size":352,"/vaddr":6442737100,"@id":"LdrpLangFallbackListFindNode"}
 {"/rva":219192,"/size":2904,"/vaddr":6442670136,"@id":"LdrpSearchResourceSection_U"}
 {"/procedure_size":139,"/rva":704192,"/size":139,"/vaddr":6443155136,"@id":"PssNtValidateDescriptor$filt$0"}
-{"/rva":1088096,"/size":176,"/vaddr":6443539040,"@id":"ResCDirectoryValidate"}
+{"/rva":1087900,"/size":176,"/vaddr":6443538844,"@id":"ResCDirectoryValidate"}
 {"/rva":418496,"/size":144,"/vaddr":6442869440,"@id":"RtlBackoff"}
 {"/rva":418320,"/size":96,"/vaddr":6442869264,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
 {"/rva":988560,"/size":16,"/vaddr":6443439504,"@id":"RtlInitWeakEnumerationHashTable"}
@@ -23,8 +23,8 @@
 {"/rva":1074612,"/size":160,"/vaddr":6443525556,"@id":"SbpParseFuncName"}
 {"/procedure_size":82,"/rva":706304,"/size":82,"/vaddr":6443157248,"@id":"TpAllocWork$fin$0"}
 {"/rva":96124,"/size":36,"/vaddr":6442547068,"@id":"TppValidateCleanupGroupMember"}
-{"/rva":679280,"/size":32,"/vaddr":6443130224,"@id":"ZwTerminateThread"}
+{"/rva":679296,"/size":32,"/vaddr":6443130240,"@id":"ZwTerminateThread"}
 {"/rva":1414052,"/size":0,"/vaddr":6443864996,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUgsivzwklloUmgwooUwzbglmzUlyquivUznwGEUgkkOlyq@tp"}
 {"/rva":654744,"/size":12,"/vaddr":6443105688,"@id":"_flswbuf"}
-{"/rva":619936,"/size":24,"/vaddr":6443070880,"@id":"_vsnprintf"}
+{"/rva":619744,"/size":24,"/vaddr":6443070688,"@id":"_vsnprintf"}
 {"/rva":1426509,"/size":0,"/vaddr":6443877453,"@id":"g_SxsKeepActivationContextsAlive"}

@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":384584,"/size":132,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512692,"/size":540,"@id":"LdrpReportError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679472,"/size":32,"@id":"NtAccessCheckByTypeAndAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683008,"/size":32,"@id":"NtDeleteBootEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685568,"/size":32,"@id":"NtOpenKeyedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679488,"/size":32,"@id":"NtAccessCheckByTypeAndAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683024,"/size":32,"@id":"NtDeleteBootEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685584,"/size":32,"@id":"NtOpenKeyedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11652,"/size":96,"@id":"ResCKeSegmentOpenMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51632,"/size":32,"@id":"RtlAcquireReleaseSRWLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525664,"/size":8,"@id":"RtlInitializeBitMap"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":992092,"/size":276,"@id":"RtlpHeapExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119632,"/size":1556,"@id":"RtlpInsertFreeBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291124,"/size":140,"@id":"RtlpMuiRegCreateLanguageList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691216,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691232,"/size":32,"@id":"_guard_dispatch_icall_nop"}

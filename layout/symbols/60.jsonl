@@ -2,8 +2,8 @@
 {"/rva":394144,"/size":80,"/vaddr":6442845088,"@id":"EtwEventWriteFull"}
 {"/rva":502228,"/size":224,"/vaddr":6442953172,"@id":"EtwpAddProviderToSession"}
 {"/rva":1001076,"/size":228,"/vaddr":6443452020,"@id":"GetNextWchar"}
-{"/rva":681696,"/size":0,"/vaddr":6443132640,"@id":"NtCreateDirectoryObject"}
-{"/rva":682080,"/size":0,"/vaddr":6443133024,"@id":"NtCreateMailslotFile"}
+{"/rva":681712,"/size":0,"/vaddr":6443132656,"@id":"NtCreateDirectoryObject"}
+{"/rva":682096,"/size":0,"/vaddr":6443133040,"@id":"NtCreateMailslotFile"}
 {"/rva":591200,"/size":16,"/vaddr":6443042144,"@id":"RtlAddVectoredContinueHandler"}
 {"/rva":430528,"/size":64,"/vaddr":6442881472,"@id":"RtlDeleteElementGenericTableAvl"}
 {"/rva":994032,"/size":96,"/vaddr":6443444976,"@id":"RtlGetUmsCompletionListEvent"}
@@ -18,9 +18,9 @@
 {"/rva":997604,"/size":116,"/vaddr":6443448548,"@id":"RtlpReadProcessHeaps"}
 {"/rva":363092,"/size":172,"/vaddr":6442814036,"@id":"RtlpSparseBitmapCtxUpdateBits"}
 {"/procedure_size":39,"/rva":707156,"/size":39,"/vaddr":6443158100,"@id":"TppWorkInitialize$fin$0"}
-{"/rva":680608,"/size":32,"/vaddr":6443131552,"@id":"ZwAlpcDeletePortSection"}
-{"/rva":684672,"/size":32,"/vaddr":6443135616,"@id":"ZwLoadDriver"}
-{"/rva":686336,"/size":32,"/vaddr":6443137280,"@id":"ZwPropagationFailed"}
+{"/rva":680624,"/size":32,"/vaddr":6443131568,"@id":"ZwAlpcDeletePortSection"}
+{"/rva":684688,"/size":32,"/vaddr":6443135632,"@id":"ZwLoadDriver"}
+{"/rva":686352,"/size":32,"/vaddr":6443137296,"@id":"ZwPropagationFailed"}
 {"/rva":1147512,"/size":0,"/vaddr":6443598456,"@id":"__real@3f56c16c16c16967"}
-{"/rva":628352,"/size":16,"/vaddr":6443079296,"@id":"iswprint"}
-{"/procedure_size":205,"/rva":631696,"/size":205,"/vaddr":6443082640,"@id":"shortsort_s"}
+{"/rva":628160,"/size":16,"/vaddr":6443079104,"@id":"iswprint"}
+{"/procedure_size":205,"/rva":631504,"/size":205,"/vaddr":6443082448,"@id":"shortsort_s"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":921280,"/size":228,"@id":"ImportTablepHashCanonicalLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438664,"/size":444,"@id":"Normalization__Normalize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936848,"/size":32,"@id":"NtGetTickCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688448,"/size":32,"@id":"NtRollbackRegistryTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688464,"/size":32,"@id":"NtRollbackRegistryTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962624,"/size":16,"@id":"RtlBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18528,"/size":88,"@id":"RtlCompressBufferXpressLz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519952,"/size":16,"@id":"RtlIsGenericTableEmpty"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":460468,"/size":152,"@id":"RtlpHpHeapUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35148,"/size":468,"@id":"RtlpHpTagContextAllocateTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290172,"/size":96,"@id":"RtlpIsALicensedRegularLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1093144,"/size":1564,"@id":"RtlpStackDbSegmentFindOrCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1092948,"/size":1564,"@id":"RtlpStackDbSegmentFindOrCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706024,"/size":48,"@id":"TppCritSetThread$fin$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674532,"/size":80,"@id":"_fgetwc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674540,"/size":80,"@id":"_fgetwc_nolock"}

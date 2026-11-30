@@ -22,9 +22,9 @@
 {"/rva":398180,"/size":204,"/vaddr":6442849124,"@id":"RtlpInitializeLowFragHeapManager"}
 {"/rva":611760,"/size":224,"/vaddr":6443062704,"@id":"RtlpQueryProcessEnumHeapsRoutine"}
 {"/rva":575924,"/size":488,"/vaddr":6443026868,"@id":"RtlpSysVolCheckOwnerAndSecurity"}
-{"/rva":680192,"/size":32,"/vaddr":6443131136,"@id":"ZwAllocateLocallyUniqueId"}
-{"/rva":679616,"/size":32,"/vaddr":6443130560,"@id":"ZwTraceEvent"}
+{"/rva":680208,"/size":32,"/vaddr":6443131152,"@id":"ZwAllocateLocallyUniqueId"}
+{"/rva":679632,"/size":32,"/vaddr":6443130576,"@id":"ZwTraceEvent"}
 {"/rva":1148648,"/size":0,"/vaddr":6443599592,"@id":"__real@3e6efa39ef35793c"}
 {"/rva":654592,"/size":152,"/vaddr":6443105536,"@id":"_ungetc_nolock"}
-{"/rva":628240,"/size":16,"/vaddr":6443079184,"@id":"iswalnum"}
-{"/rva":628320,"/size":16,"/vaddr":6443079264,"@id":"iswgraph"}
+{"/rva":628048,"/size":16,"/vaddr":6443078992,"@id":"iswalnum"}
+{"/rva":628128,"/size":16,"/vaddr":6443079072,"@id":"iswgraph"}

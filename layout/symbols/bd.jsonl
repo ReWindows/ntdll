@@ -3,8 +3,8 @@
 {"/rva":1182520,"/size":0,"/vaddr":6443633464,"@id":"??_C@_1CM@LOJPCJHB@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAi?$AAa?$AAl?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1136592,"/size":0,"/vaddr":6443587536,"@id":"??_C@_1FI@DIKMNOCP@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?2?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo@"}
 {"/rva":560768,"/size":44,"/vaddr":6443011712,"@id":"EtwGetTraceEnableLevel"}
-{"/rva":678992,"/size":0,"/vaddr":6443129936,"@id":"NtCreateSection"}
-{"/rva":687744,"/size":0,"/vaddr":6443138688,"@id":"NtRecoverEnlistment"}
+{"/rva":679008,"/size":0,"/vaddr":6443129952,"@id":"NtCreateSection"}
+{"/rva":687760,"/size":0,"/vaddr":6443138704,"@id":"NtRecoverEnlistment"}
 {"/rva":490560,"/size":96,"/vaddr":6442941504,"@id":"RtlGetDaclSecurityDescriptor"}
 {"/rva":1010352,"/size":32,"/vaddr":6443461296,"@id":"RtlIdnToNameprepUnicode"}
 {"/rva":292320,"/size":96,"/vaddr":6442743264,"@id":"RtlInitializeSidEx"}
@@ -18,6 +18,6 @@
 {"/rva":893120,"/size":228,"/vaddr":6443344064,"@id":"RtlpValidateRange"}
 {"/rva":103320,"/size":40,"/vaddr":6442554264,"@id":"TppDestroyTimer"}
 {"/rva":16388,"/size":156,"/vaddr":6442467332,"@id":"WaitForWerSvc"}
-{"/rva":681408,"/size":32,"/vaddr":6443132352,"@id":"ZwCompactKeys"}
-{"/rva":677424,"/size":32,"/vaddr":6443128368,"@id":"ZwQueryInformationProcess"}
+{"/rva":681424,"/size":32,"/vaddr":6443132368,"@id":"ZwCompactKeys"}
+{"/rva":677440,"/size":32,"/vaddr":6443128384,"@id":"ZwQueryInformationProcess"}
 {"/rva":1487352,"/size":0,"/vaddr":6443938296,"@id":"g_pfnApphelpCheckModuleProc"}

@@ -7,8 +7,8 @@
 {"/rva":540704,"/size":0,"/vaddr":6442991648,"@id":"LdrQueryModuleInfoLocalLoaderUnlock32"}
 {"/rva":113416,"/size":60,"/vaddr":6442564360,"@id":"LdrpDependencyExist"}
 {"/rva":1197488,"/size":0,"/vaddr":6443648432,"@id":"M_strAceEmailPrefix"}
-{"/rva":679056,"/size":0,"/vaddr":6443130000,"@id":"NtApphelpCacheControl"}
-{"/rva":682752,"/size":0,"/vaddr":6443133696,"@id":"NtCreateUserProcess"}
+{"/rva":679072,"/size":0,"/vaddr":6443130016,"@id":"NtApphelpCacheControl"}
+{"/rva":682768,"/size":0,"/vaddr":6443133712,"@id":"NtCreateUserProcess"}
 {"/rva":231872,"/size":24,"/vaddr":6442682816,"@id":"RtlIsCriticalSectionLockedByThread"}
 {"/rva":466736,"/size":48,"/vaddr":6442917680,"@id":"RtlPushFrame"}
 {"/rva":869920,"/size":48,"/vaddr":6443320864,"@id":"RtlQueryThreadProfiling"}
@@ -20,9 +20,9 @@
 {"/procedure_size":33,"/rva":706433,"/size":33,"/vaddr":6443157377,"@id":"TppWorkerThread$fin$1"}
 {"/rva":556048,"/size":0,"/vaddr":6443006992,"@id":"WinSqmEventEnabled"}
 {"/rva":556048,"/size":0,"/vaddr":6443006992,"@id":"WinSqmStartSqmOptinListener"}
-{"/rva":684736,"/size":32,"/vaddr":6443135680,"@id":"ZwLoadHotPatch"}
-{"/rva":689152,"/size":32,"/vaddr":6443140096,"@id":"ZwSetInformationDebugObject"}
-{"/rva":689632,"/size":32,"/vaddr":6443140576,"@id":"ZwSetLowEventPair"}
+{"/rva":684752,"/size":32,"/vaddr":6443135696,"@id":"ZwLoadHotPatch"}
+{"/rva":689168,"/size":32,"/vaddr":6443140112,"@id":"ZwSetInformationDebugObject"}
+{"/rva":689648,"/size":32,"/vaddr":6443140592,"@id":"ZwSetLowEventPair"}
 {"/rva":619344,"/size":112,"/vaddr":6443070288,"@id":"_strupr_s"}
-{"/rva":619648,"/size":24,"/vaddr":6443070592,"@id":"_vscwprintf"}
+{"/rva":619456,"/size":24,"/vaddr":6443070400,"@id":"_vscwprintf"}
 {"/rva":637184,"/size":8,"/vaddr":6443088128,"@id":"towupper"}

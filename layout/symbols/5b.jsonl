@@ -5,7 +5,7 @@
 {"/rva":884232,"/size":120,"/vaddr":6443335176,"@id":"LdrpLocateMrdata"}
 {"/rva":1247424,"/size":0,"/vaddr":6443698368,"@id":"LoadMUIDllGuid"}
 {"/rva":1417856,"/size":0,"/vaddr":6443868800,"@id":"MuiCriticalSection"}
-{"/rva":688096,"/size":0,"/vaddr":6443139040,"@id":"NtReplaceKey"}
+{"/rva":688112,"/size":0,"/vaddr":6443139056,"@id":"NtReplaceKey"}
 {"/procedure_size":39,"/rva":712302,"/size":39,"/vaddr":6443163246,"@id":"RtlCreateTagHeap$fin$0"}
 {"/rva":69904,"/size":624,"/vaddr":6442520848,"@id":"RtlCreateTimer"}
 {"/rva":1056720,"/size":311,"/vaddr":6443507664,"@id":"RtlDebugSizeHeap"}
@@ -20,8 +20,8 @@
 {"/rva":64152,"/size":28,"/vaddr":6442515096,"@id":"RtlpVerGetConditionMask"}
 {"/rva":536496,"/size":140,"/vaddr":6442987440,"@id":"RtlpWnfRegisterTpNotification"}
 {"/procedure_size":56,"/rva":707517,"/size":56,"/vaddr":6443158461,"@id":"TppWorkpFree$fin$0"}
-{"/rva":684704,"/size":32,"/vaddr":6443135648,"@id":"ZwLoadEnclaveData"}
-{"/rva":677488,"/size":32,"/vaddr":6443128432,"@id":"ZwWriteFileGather"}
+{"/rva":684720,"/size":32,"/vaddr":6443135664,"@id":"ZwLoadEnclaveData"}
+{"/rva":677504,"/size":32,"/vaddr":6443128448,"@id":"ZwWriteFileGather"}
 {"/rva":1151232,"/size":0,"/vaddr":6443602176,"@id":"__lookuptable_s"}
 {"/rva":1151008,"/size":0,"/vaddr":6443601952,"@id":"__real@3e5110b460000000"}
 {"/rva":671860,"/size":100,"/vaddr":6443122804,"@id":"_swinput_s"}

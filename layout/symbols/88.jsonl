@@ -4,10 +4,10 @@
 {"/rva":330340,"/size":108,"/vaddr":6442781284,"@id":"EtwpAddEventToBuffer"}
 {"/procedure_size":119,"/rva":6220,"/size":119,"/vaddr":6442457164,"@id":"GetEntryIndex<_RESCDIRECTORY * __ptr64,_RESCDENTRY * __ptr64,0>"}
 {"/rva":1422056,"/size":0,"/vaddr":6443873000,"@id":"LdrpUseImpersonatedDeviceMap"}
-{"/rva":681568,"/size":0,"/vaddr":6443132512,"@id":"NtCompressKey"}
-{"/rva":677360,"/size":0,"/vaddr":6443128304,"@id":"NtQueryValueKey"}
-{"/rva":688256,"/size":0,"/vaddr":6443139200,"@id":"NtResetWriteWatch"}
-{"/rva":690240,"/size":0,"/vaddr":6443141184,"@id":"NtSinglePhaseReject"}
+{"/rva":681584,"/size":0,"/vaddr":6443132528,"@id":"NtCompressKey"}
+{"/rva":677376,"/size":0,"/vaddr":6443128320,"@id":"NtQueryValueKey"}
+{"/rva":688272,"/size":0,"/vaddr":6443139216,"@id":"NtResetWriteWatch"}
+{"/rva":690256,"/size":0,"/vaddr":6443141200,"@id":"NtSinglePhaseReject"}
 {"/rva":1083612,"/size":1612,"/vaddr":6443534556,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
 {"/rva":6556,"/size":84,"/vaddr":6442457500,"@id":"ResCCompareCacheIDs"}
 {"/rva":46352,"/size":12,"/vaddr":6442497296,"@id":"RtlDllShutdownInProgress"}
@@ -18,7 +18,7 @@
 {"/rva":104676,"/size":328,"/vaddr":6442555620,"@id":"RtlpSubscribeWnfStateChangeNotificationInternal"}
 {"/rva":233460,"/size":556,"/vaddr":6442684404,"@id":"SbUpdateSwitchContextBasedOnDll"}
 {"/rva":1116000,"/size":0,"/vaddr":6443566944,"@id":"TppAlpcpCleanupGroupMemberVFuncs"}
-{"/rva":686592,"/size":32,"/vaddr":6443137536,"@id":"ZwQueryEaFile"}
-{"/rva":686816,"/size":32,"/vaddr":6443137760,"@id":"ZwQueryInformationResourceManager"}
+{"/rva":686608,"/size":32,"/vaddr":6443137552,"@id":"ZwQueryEaFile"}
+{"/rva":686832,"/size":32,"/vaddr":6443137776,"@id":"ZwQueryInformationResourceManager"}
 {"/rva":1035020,"/size":1120,"/vaddr":6443485964,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
 {"/procedure_size":98,"/rva":670784,"/size":98,"/vaddr":6443121728,"@id":"write_string#3"}

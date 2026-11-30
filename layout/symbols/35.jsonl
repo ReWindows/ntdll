@@ -1,11 +1,11 @@
-{"/rva":1087264,"/size":0,"/vaddr":6443538208,"@id":"??$StackPush@H@@YAHHPEAX@Z"}
+{"/rva":1106884,"/size":0,"/vaddr":6443557828,"@id":"??$StackPush@H@@YAHHPEAX@Z"}
 {"/rva":1242320,"/size":0,"/vaddr":6443693264,"@id":"??_C@_0BN@DNAIKFFE@Critical?5error?5detected?5?$CFlx?6?$AA@"}
 {"/rva":1205232,"/size":0,"/vaddr":6443656176,"@id":"??_C@_1BI@CPNGMKLH@?$AAv?$AAr?$AAf?$AAc?$AAo?$AAr?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1140536,"/size":0,"/vaddr":6443591480,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
 {"/rva":1065648,"/size":96,"/vaddr":6443516592,"@id":"EtwCreateTraceInstanceId"}
 {"/rva":448628,"/size":740,"/vaddr":6442899572,"@id":"InitializeTEBUserLangList"}
-{"/rva":678864,"/size":0,"/vaddr":6443129808,"@id":"NtYieldExecution"}
-{"/rva":676416,"/size":16,"/vaddr":6443127360,"@id":"NtdllMDIActivateDlgProc_A"}
+{"/rva":678880,"/size":0,"/vaddr":6443129824,"@id":"NtYieldExecution"}
+{"/rva":676432,"/size":16,"/vaddr":6443127376,"@id":"NtdllMDIActivateDlgProc_A"}
 {"/rva":884176,"/size":0,"/vaddr":6443335120,"@id":"RtlCommitMemoryStream"}
 {"/rva":1054156,"/size":254,"/vaddr":6443505100,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":569168,"/size":1316,"/vaddr":6443020112,"@id":"RtlDecompressBufferXpressHuff"}
@@ -20,9 +20,9 @@
 {"/rva":137168,"/size":284,"/vaddr":6442588112,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":708736,"/size":37,"/vaddr":6443159680,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/rva":201696,"/size":3936,"/vaddr":6442652640,"@id":"RtlpWalkFrameChain"}
-{"/rva":683168,"/size":32,"/vaddr":6443134112,"@id":"ZwDeletePrivateNamespace"}
-{"/rva":685920,"/size":32,"/vaddr":6443136864,"@id":"ZwOpenThread"}
-{"/rva":679248,"/size":32,"/vaddr":6443130192,"@id":"ZwResumeThread"}
+{"/rva":683184,"/size":32,"/vaddr":6443134128,"@id":"ZwDeletePrivateNamespace"}
+{"/rva":685936,"/size":32,"/vaddr":6443136880,"@id":"ZwOpenThread"}
+{"/rva":679264,"/size":32,"/vaddr":6443130208,"@id":"ZwResumeThread"}
 {"/rva":1147336,"/size":0,"/vaddr":6443598280,"@id":"__real@3fd5555555555538"}
 {"/rva":646128,"/size":12,"/vaddr":6443097072,"@id":"_controlfp"}
 {"/rva":655680,"/size":32,"/vaddr":6443106624,"@id":"_ui64tow_s"}

@@ -8,9 +8,9 @@
 {"/rva":454408,"/size":424,"/vaddr":6442905352,"@id":"LdrpInitShimEngine"}
 {"/rva":18616,"/size":80,"/vaddr":6442469560,"@id":"LdrpInitializationFailure"}
 {"/rva":1425224,"/size":0,"/vaddr":6443876168,"@id":"LdrpReleaseActCtxW"}
-{"/rva":678096,"/size":0,"/vaddr":6443129040,"@id":"NtReadFileScatter"}
-{"/rva":691136,"/size":0,"/vaddr":6443142080,"@id":"NtWaitHighEventPair"}
-{"/rva":676080,"/size":16,"/vaddr":6443127024,"@id":"NtdllEditWndProc_W"}
+{"/rva":678112,"/size":0,"/vaddr":6443129056,"@id":"NtReadFileScatter"}
+{"/rva":691152,"/size":0,"/vaddr":6443142096,"@id":"NtWaitHighEventPair"}
+{"/rva":676096,"/size":16,"/vaddr":6443127040,"@id":"NtdllEditWndProc_W"}
 {"/rva":36032,"/size":80,"/vaddr":6442486976,"@id":"RtlDeleteResource"}
 {"/procedure_size":29,"/rva":712929,"/size":29,"/vaddr":6443163873,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/rva":229296,"/size":172,"/vaddr":6442680240,"@id":"RtlFindMessage"}
@@ -24,6 +24,6 @@
 {"/rva":116544,"/size":88,"/vaddr":6442567488,"@id":"RtlpUpdateUCRIndexRemove"}
 {"/rva":17656,"/size":60,"/vaddr":6442468600,"@id":"RtlpValidTrustSubjectContext"}
 {"/rva":95488,"/size":16,"/vaddr":6442546432,"@id":"TpSetTimer"}
-{"/rva":687296,"/size":32,"/vaddr":6443138240,"@id":"ZwQuerySecurityObject"}
+{"/rva":687312,"/size":32,"/vaddr":6443138256,"@id":"ZwQuerySecurityObject"}
 {"/rva":1151016,"/size":0,"/vaddr":6443601960,"@id":"__real@3ff921fb50000000"}
 {"/rva":1149600,"/size":0,"/vaddr":6443600544,"@id":"_wctype"}

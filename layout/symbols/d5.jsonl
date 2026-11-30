@@ -7,7 +7,7 @@
 {"/rva":338232,"/size":28,"/vaddr":6442789176,"@id":"EtwpReferenceUmGuidEntry"}
 {"/rva":338260,"/size":304,"/vaddr":6442789204,"@id":"EtwpRegisterGuidsApiCallback"}
 {"/rva":582016,"/size":340,"/vaddr":6443032960,"@id":"LdrFlushAlternateResourceModules"}
-{"/rva":685056,"/size":0,"/vaddr":6443136000,"@id":"NtManagePartition"}
+{"/rva":685072,"/size":0,"/vaddr":6443136016,"@id":"NtManagePartition"}
 {"/rva":10392,"/size":168,"/vaddr":6442461336,"@id":"PsspCaptureHandleTrace"}
 {"/rva":1086272,"/size":176,"/vaddr":6443537216,"@id":"ResCRuntimeGetCultureID"}
 {"/rva":987568,"/size":512,"/vaddr":6443438512,"@id":"RtlCompareAltitudes"}
@@ -19,10 +19,10 @@
 {"/rva":83128,"/size":88,"/vaddr":6442534072,"@id":"TppCleanupGroupMemberRelease"}
 {"/rva":1071084,"/size":172,"/vaddr":6443522028,"@id":"TppRaiseHandleStatus"}
 {"/procedure_size":22,"/rva":1071354,"/size":22,"/vaddr":6443522298,"@id":"TppRaiseInvalidParameter$filt$0"}
-{"/rva":682592,"/size":32,"/vaddr":6443133536,"@id":"ZwCreateTimer2"}
-{"/rva":685984,"/size":32,"/vaddr":6443136928,"@id":"ZwOpenTransaction"}
-{"/rva":686848,"/size":32,"/vaddr":6443137792,"@id":"ZwQueryInformationTransaction"}
-{"/rva":1098680,"/size":80,"/vaddr":6443549624,"@id":"_ResCompareString"}
-{"/rva":1099576,"/size":136,"/vaddr":6443550520,"@id":"_ResCreateMutex"}
+{"/rva":682608,"/size":32,"/vaddr":6443133552,"@id":"ZwCreateTimer2"}
+{"/rva":686000,"/size":32,"/vaddr":6443136944,"@id":"ZwOpenTransaction"}
+{"/rva":686864,"/size":32,"/vaddr":6443137808,"@id":"ZwQueryInformationTransaction"}
+{"/rva":1098484,"/size":80,"/vaddr":6443549428,"@id":"_ResCompareString"}
+{"/rva":1099380,"/size":136,"/vaddr":6443550324,"@id":"_ResCreateMutex"}
 {"/rva":616688,"/size":28,"/vaddr":6443067632,"@id":"_ultoa"}
 {"/rva":922720,"/size":48,"/vaddr":6443373664,"@id":"vDbgPrintExWithPrefix"}

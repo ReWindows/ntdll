@@ -8,8 +8,8 @@
 {"/rva":875168,"/size":112,"/vaddr":6443326112,"@id":"LdrSetImplicitPathOptions"}
 {"/rva":458636,"/size":236,"/vaddr":6442909580,"@id":"LdrpCallTlsInitializers"}
 {"/rva":244616,"/size":456,"/vaddr":6442695560,"@id":"LdrpLoadForwardedDll"}
-{"/rva":681056,"/size":0,"/vaddr":6443132000,"@id":"NtAreMappedFilesTheSame"}
-{"/rva":681760,"/size":0,"/vaddr":6443132704,"@id":"NtCreateEnclave"}
+{"/rva":681072,"/size":0,"/vaddr":6443132016,"@id":"NtAreMappedFilesTheSame"}
+{"/rva":681776,"/size":0,"/vaddr":6443132720,"@id":"NtCreateEnclave"}
 {"/rva":1010720,"/size":400,"/vaddr":6443461664,"@id":"RtlRemoteCall"}
 {"/rva":443856,"/size":828,"/vaddr":6442894800,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/rva":561536,"/size":16,"/vaddr":6443012480,"@id":"RtlTryAcquireSRWLockExclusive"}
@@ -19,10 +19,10 @@
 {"/rva":1425192,"/size":0,"/vaddr":6443876136,"@id":"RtlpUnloadEventTraceEx"}
 {"/rva":65088,"/size":128,"/vaddr":6442516032,"@id":"TpSetPoolMaxThreads"}
 {"/rva":96160,"/size":372,"/vaddr":6442547104,"@id":"TppCancelTimer"}
-{"/rva":679648,"/size":32,"/vaddr":6443130592,"@id":"ZwPowerInformation"}
-{"/rva":678320,"/size":32,"/vaddr":6443129264,"@id":"ZwQueryDirectoryFile"}
-{"/rva":687040,"/size":32,"/vaddr":6443137984,"@id":"ZwQueryLicenseValue"}
-{"/rva":678864,"/size":32,"/vaddr":6443129808,"@id":"ZwYieldExecution"}
+{"/rva":679664,"/size":32,"/vaddr":6443130608,"@id":"ZwPowerInformation"}
+{"/rva":678336,"/size":32,"/vaddr":6443129280,"@id":"ZwQueryDirectoryFile"}
+{"/rva":687056,"/size":32,"/vaddr":6443138000,"@id":"ZwQueryLicenseValue"}
+{"/rva":678880,"/size":32,"/vaddr":6443129824,"@id":"ZwYieldExecution"}
 {"/rva":615664,"/size":64,"/vaddr":6443066608,"@id":"__iscsym"}
 {"/rva":617600,"/size":40,"/vaddr":6443068544,"@id":"_memccpy"}
-{"/rva":619772,"/size":164,"/vaddr":6443070716,"@id":"_vswprintf_l"}
+{"/rva":619580,"/size":164,"/vaddr":6443070524,"@id":"_vswprintf_l"}

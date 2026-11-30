@@ -10,8 +10,8 @@
 {"/procedure_size":24,"/rva":710178,"/size":24,"/vaddr":6443161122,"@id":"EtwpTraceUmEvent$fin$0"}
 {"/rva":365112,"/size":108,"/vaddr":6442816056,"@id":"LdrpGetNewTlsVector"}
 {"/rva":1417688,"/size":0,"/vaddr":6443868632,"@id":"NlsUnicodeToAnsiData"}
-{"/rva":681664,"/size":0,"/vaddr":6443132608,"@id":"NtCreateDebugObject"}
-{"/rva":685888,"/size":0,"/vaddr":6443136832,"@id":"NtOpenSymbolicLinkObject"}
+{"/rva":681680,"/size":0,"/vaddr":6443132624,"@id":"NtCreateDebugObject"}
+{"/rva":685904,"/size":0,"/vaddr":6443136848,"@id":"NtOpenSymbolicLinkObject"}
 {"/rva":353328,"/size":52,"/vaddr":6442804272,"@id":"RtlCheckRegistryKey"}
 {"/rva":252448,"/size":112,"/vaddr":6442703392,"@id":"RtlDosPathNameToRelativeNtPathName_U_WithStatus"}
 {"/rva":884176,"/size":0,"/vaddr":6443335120,"@id":"RtlSeekMemoryStream"}
@@ -23,6 +23,6 @@
 {"/rva":361436,"/size":144,"/vaddr":6442812380,"@id":"RtlpTraverseParents"}
 {"/rva":92144,"/size":32,"/vaddr":6442543088,"@id":"TppJobpCallbackEpilog"}
 {"/rva":464108,"/size":292,"/vaddr":6442915052,"@id":"TppPoolUpdateTrimmedWorker"}
-{"/rva":677040,"/size":32,"/vaddr":6443127984,"@id":"ZwSetInformationThread"}
+{"/rva":677056,"/size":32,"/vaddr":6443128000,"@id":"ZwSetInformationThread"}
 {"/rva":617640,"/size":88,"/vaddr":6443068584,"@id":"__ascii_memicmp"}
 {"/procedure_size":531,"/rva":639444,"/size":531,"/vaddr":6443090388,"@id":"strtoxq"}

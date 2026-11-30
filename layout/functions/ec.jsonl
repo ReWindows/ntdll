@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":222780,"/size":340,"@id":"LdrpGetRcConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708784,"/size":57,"@id":"LdrpHandleProtectedDelayload$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687712,"/size":32,"@id":"NtReadOnlyEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679744,"/size":32,"@id":"NtSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687728,"/size":32,"@id":"NtReadOnlyEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679760,"/size":32,"@id":"NtSetTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704960,"/size":81,"@id":"RtlCreateTimer$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563968,"/size":48,"@id":"RtlDestroyHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556736,"/size":32,"@id":"RtlGetEnabledExtendedFeatures"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":568176,"/size":188,"@id":"RtlpSetupExtendedBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1003392,"/size":32,"@id":"UserDiagnosticProviderCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1038128,"/size":392,"@id":"_RtlpRemovePendingDeleteLanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691248,"/size":48,"@id":"__guard_ss_verify_failure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691264,"/size":48,"@id":"__guard_ss_verify_failure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670708,"/size":74,"@id":"write_multi_char#3"}

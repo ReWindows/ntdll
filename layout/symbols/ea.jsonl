@@ -8,11 +8,11 @@
 {"/rva":876640,"/size":144,"/vaddr":6443327584,"@id":"LdrpIsCODServiceEnabled"}
 {"/rva":498220,"/size":148,"/vaddr":6442949164,"@id":"LdrpParseForwarderDescription"}
 {"/rva":550916,"/size":224,"/vaddr":6443001860,"@id":"LdrpProtectAndRelocateImage"}
-{"/rva":677200,"/size":0,"/vaddr":6443128144,"@id":"NtOpenKey"}
+{"/rva":677216,"/size":0,"/vaddr":6443128160,"@id":"NtOpenKey"}
 {"/rva":988768,"/size":216,"/vaddr":6443439712,"@id":"RtlLocateExtendedFeature2"}
 {"/rva":400668,"/size":264,"/vaddr":6442851612,"@id":"RtlStringCbPrintfExW"}
 {"/procedure_size":325,"/rva":1009928,"/size":325,"/vaddr":6443460872,"@id":"RtlpHeapTrkTrackRemoveHeap"}
-{"/rva":675340,"/size":161,"/vaddr":6443126284,"@id":"RtlpLogHeapFailure"}
+{"/rva":675356,"/size":161,"/vaddr":6443126300,"@id":"RtlpLogHeapFailure"}
 {"/rva":1027004,"/size":344,"/vaddr":6443477948,"@id":"RtlpMuiRegGetFallbackLanguageInfoByIndex"}
 {"/rva":448304,"/size":324,"/vaddr":6442899248,"@id":"RtlpQueryDefaultUILanguage"}
 {"/rva":464448,"/size":332,"/vaddr":6442915392,"@id":"RtlpWakeConditionVariable"}

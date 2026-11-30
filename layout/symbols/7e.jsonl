@@ -3,9 +3,9 @@
 {"/rva":1207264,"/size":0,"/vaddr":6443658208,"@id":"??_C@_1JI@IDAENJPE@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC@"}
 {"/rva":46624,"/size":460,"/vaddr":6442497568,"@id":"CsrClientConnectToServer"}
 {"/rva":921508,"/size":0,"/vaddr":6443372452,"@id":"ImportTablepInsertFunctionSorted"}
-{"/rva":677776,"/size":0,"/vaddr":6443128720,"@id":"NtOpenThreadToken"}
-{"/rva":690784,"/size":0,"/vaddr":6443141728,"@id":"NtUnloadKeyEx"}
-{"/rva":676272,"/size":16,"/vaddr":6443127216,"@id":"NtdllHkINLPCWPSTRUCT_W"}
+{"/rva":677792,"/size":0,"/vaddr":6443128736,"@id":"NtOpenThreadToken"}
+{"/rva":690800,"/size":0,"/vaddr":6443141744,"@id":"NtUnloadKeyEx"}
+{"/rva":676288,"/size":16,"/vaddr":6443127232,"@id":"NtdllHkINLPCWPSTRUCT_W"}
 {"/procedure_size":26,"/rva":712844,"/size":26,"/vaddr":6443163788,"@id":"RtlCreateTimerQueue$fin$0"}
 {"/rva":490544,"/size":16,"/vaddr":6442941488,"@id":"RtlInterlockedFlushSList"}
 {"/rva":399840,"/size":112,"/vaddr":6442850784,"@id":"RtlQueryPackageIdentityEx"}
@@ -21,6 +21,6 @@
 {"/rva":910672,"/size":152,"/vaddr":6443361616,"@id":"WerpGetProcessSnapshot"}
 {"/rva":651936,"/size":2232,"/vaddr":6443102880,"@id":"_input_l"}
 {"/rva":616512,"/size":48,"/vaddr":6443067456,"@id":"_itoa"}
-{"/rva":632080,"/size":272,"/vaddr":6443083024,"@id":"sqrt"}
+{"/rva":631888,"/size":272,"/vaddr":6443082832,"@id":"sqrt"}
 {"/procedure_size":453,"/rva":636492,"/size":453,"/vaddr":6443087436,"@id":"tan_piby4"}
 {"/rva":661632,"/size":272,"/vaddr":6443112576,"@id":"wcsncpy_s"}

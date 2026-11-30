@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1066016,"/size":552,"@id":"EtwEventWriteString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198508,"/size":424,"@id":"LdrpResolveProcedureAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683872,"/size":32,"@id":"NtFlushWriteBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679376,"/size":32,"@id":"NtQueryEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692640,"/size":192,"@id":"RtlCaptureContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683888,"/size":32,"@id":"NtFlushWriteBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679392,"/size":32,"@id":"NtQueryEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692656,"/size":192,"@id":"RtlCaptureContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":988688,"/size":16,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48844,"/size":104,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429504,"/size":16,"@id":"RtlpGetContextFlagsLocation"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1042964,"/size":76,"@id":"RtlpHpStackTraceEnable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553940,"/size":188,"@id":"RtlpUninitializeAssemblyStorageMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707639,"/size":24,"@id":"TppPoolpDereferenceGlobalPool$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634736,"/size":48,"@id":"strrchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634544,"/size":48,"@id":"strrchr"}

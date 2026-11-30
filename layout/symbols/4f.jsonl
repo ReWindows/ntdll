@@ -18,8 +18,8 @@
 {"/rva":64180,"/size":396,"/vaddr":6442515124,"@id":"SwitchedRtlGetVersion"}
 {"/procedure_size":33,"/rva":706499,"/size":33,"/vaddr":6443157443,"@id":"TppWorkerThread$filt$6"}
 {"/rva":910824,"/size":64,"/vaddr":6443361768,"@id":"WerpIsDebugPortPresent"}
-{"/rva":686784,"/size":32,"/vaddr":6443137728,"@id":"ZwQueryInformationPort"}
-{"/rva":678032,"/size":32,"/vaddr":6443128976,"@id":"ZwTerminateProcess"}
+{"/rva":686800,"/size":32,"/vaddr":6443137744,"@id":"ZwQueryInformationPort"}
+{"/rva":678048,"/size":32,"/vaddr":6443128992,"@id":"ZwTerminateProcess"}
 {"/rva":1147272,"/size":0,"/vaddr":6443598216,"@id":"__real@3f70000000000000"}
 {"/rva":614492,"/size":164,"/vaddr":6443065436,"@id":"__report_securityfailure"}
-{"/rva":619760,"/size":12,"/vaddr":6443070704,"@id":"_vswprintf"}
+{"/rva":619568,"/size":12,"/vaddr":6443070512,"@id":"_vswprintf"}

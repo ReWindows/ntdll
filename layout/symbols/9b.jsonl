@@ -7,8 +7,8 @@
 {"/rva":1160352,"/size":0,"/vaddr":6443611296,"@id":"??_C@_1DA@NDENMJEC@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8?$AA6?$AA?$CJ?$AA?$AA@"}
 {"/rva":560288,"/size":0,"/vaddr":6443011232,"@id":"AlpcMaxAllowedMessageLength"}
 {"/rva":65872,"/size":176,"/vaddr":6442516816,"@id":"EtwpRegisterTpNotificationOnce"}
-{"/rva":677040,"/size":0,"/vaddr":6443127984,"@id":"NtSetInformationThread"}
-{"/rva":675904,"/size":16,"/vaddr":6443126848,"@id":"NtdllSwitchWindowProc_A"}
+{"/rva":677056,"/size":0,"/vaddr":6443128000,"@id":"NtSetInformationThread"}
+{"/rva":675920,"/size":16,"/vaddr":6443126864,"@id":"NtdllSwitchWindowProc_A"}
 {"/rva":554656,"/size":32,"/vaddr":6443005600,"@id":"RtlAllocateWnfSerializationGroup"}
 {"/rva":303024,"/size":192,"/vaddr":6442753968,"@id":"RtlEqualPrefixSid"}
 {"/rva":427168,"/size":240,"/vaddr":6442878112,"@id":"RtlFindUnicodeSubstring"}
@@ -19,9 +19,9 @@
 {"/rva":1115984,"/size":0,"/vaddr":6443566928,"@id":"TppSimplepTaskVFuncs"}
 {"/rva":84352,"/size":3376,"/vaddr":6442535296,"@id":"TppWorkerThread"}
 {"/rva":1031940,"/size":80,"/vaddr":6443482884,"@id":"ValidateRegistrLangType"}
-{"/rva":680128,"/size":32,"/vaddr":6443131072,"@id":"ZwAlertThread"}
-{"/rva":684480,"/size":32,"/vaddr":6443135424,"@id":"ZwInitializeNlsFiles"}
+{"/rva":680144,"/size":32,"/vaddr":6443131088,"@id":"ZwAlertThread"}
+{"/rva":684496,"/size":32,"/vaddr":6443135440,"@id":"ZwInitializeNlsFiles"}
 {"/rva":1321008,"/size":0,"/vaddr":6443771952,"@id":"_setjmpexused"}
-{"/rva":621024,"/size":48,"/vaddr":6443071968,"@id":"_wcstoi64"}
-{"/rva":625392,"/size":1056,"/vaddr":6443076336,"@id":"cos"}
+{"/rva":620832,"/size":48,"/vaddr":6443071776,"@id":"_wcstoi64"}
+{"/rva":625200,"/size":1056,"/vaddr":6443076144,"@id":"cos"}
 {"/rva":638928,"/size":64,"/vaddr":6443089872,"@id":"wcstoul"}

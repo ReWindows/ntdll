@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":337716,"/size":200,"@id":"EtwpGetNextRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365220,"/size":324,"@id":"LdrpAllocateTlsEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197508,"/size":44,"@id":"LdrpCompareModuleBaseAddresses"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682496,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683776,"/size":32,"@id":"NtFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682512,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683792,"/size":32,"@id":"NtFlushKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12652,"/size":88,"@id":"ResCDirectoryPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422832,"/size":192,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711573,"/size":55,"@id":"RtlOemStringToUnicodeString$fin$0"}
@@ -13,8 +13,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1039752,"/size":24,"@id":"RtlpHeapHandleError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129560,"/size":260,"@id":"RtlpHpLfhSubsegmentCommitBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35880,"/size":40,"@id":"RtlpHpTagMappingComparison"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1092444,"/size":124,"@id":"RtlpStackDbEntryCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1092248,"/size":124,"@id":"RtlpStackDbEntryCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589932,"/size":72,"@id":"TppAreNodeWorkersSteadyState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658016,"/size":96,"@id":"_strset_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668064,"/size":276,"@id":"_swoutput_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629792,"/size":832,"@id":"qsort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629600,"/size":832,"@id":"qsort"}

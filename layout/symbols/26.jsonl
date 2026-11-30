@@ -10,10 +10,10 @@
 {"/rva":1425320,"/size":0,"/vaddr":6443876264,"@id":"RtlpHeapKey"}
 {"/rva":1062932,"/size":76,"/vaddr":6443513876,"@id":"RtlpMakeXpressCallback"}
 {"/rva":518224,"/size":64,"/vaddr":6442969168,"@id":"VerSetConditionMask"}
-{"/rva":686272,"/size":32,"/vaddr":6443137216,"@id":"ZwPrivilegedServiceAuditAlarm"}
-{"/rva":690816,"/size":32,"/vaddr":6443141760,"@id":"ZwUnlockFile"}
+{"/rva":686288,"/size":32,"/vaddr":6443137232,"@id":"ZwPrivilegedServiceAuditAlarm"}
+{"/rva":690832,"/size":32,"/vaddr":6443141776,"@id":"ZwUnlockFile"}
 {"/rva":1503232,"/size":0,"/vaddr":6443954176,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":628496,"/size":16,"/vaddr":6443079440,"@id":"labs"}
+{"/rva":628304,"/size":16,"/vaddr":6443079248,"@id":"labs"}
 {"/rva":436984,"/size":1380,"/vaddr":6442887928,"@id":"punycode_decode"}
 {"/rva":660272,"/size":240,"/vaddr":6443111216,"@id":"strncpy_s"}
 {"/procedure_size":420,"/rva":917712,"/size":420,"/vaddr":6443368656,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}

@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":236748,"/size":388,"@id":"LdrpAllocateModuleEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20184,"/size":196,"@id":"LdrpHandleUnprotectedDelayLoad"}
 {"/cfg_edges":[],"/instructions":[],"/rva":882892,"/size":468,"@id":"LdrpIsVerifierActivationFilterMatched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681472,"/size":32,"@id":"NtCompareSigningLevels"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677232,"/size":32,"@id":"NtEnumerateValueKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686368,"/size":32,"@id":"NtPulseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690592,"/size":32,"@id":"NtTraceControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681488,"/size":32,"@id":"NtCompareSigningLevels"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677248,"/size":32,"@id":"NtEnumerateValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686384,"/size":32,"@id":"NtPulseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690608,"/size":32,"@id":"NtTraceControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883644,"/size":28,"@id":"NtdllpReallocateStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1097048,"/size":164,"@id":"ResCRequestInitMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1096852,"/size":164,"@id":"ResCRequestInitMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534352,"/size":28,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709744,"/size":43,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710416,"/size":39,"@id":"RtlDebugFreeHeap$fin$1"}

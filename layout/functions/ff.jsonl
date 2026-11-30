@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":711465,"/size":27,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378448,"/size":1140,"@id":"LdrResGetRCConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542084,"/size":104,"@id":"LdrpCompareServiceChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683040,"/size":32,"@id":"NtDeleteDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684992,"/size":32,"@id":"NtMakePermanentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678000,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688416,"/size":32,"@id":"NtRollbackEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1103560,"/size":404,"@id":"ResCGetHighestCacheIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683056,"/size":32,"@id":"NtDeleteDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685008,"/size":32,"@id":"NtMakePermanentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678016,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688432,"/size":32,"@id":"NtRollbackEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1103364,"/size":404,"@id":"ResCGetHighestCacheIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517120,"/size":160,"@id":"RtlAreBitsSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384800,"/size":120,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293936,"/size":92,"@id":"RtlSetDaclSecurityDescriptor"}

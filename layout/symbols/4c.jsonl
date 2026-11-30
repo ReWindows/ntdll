@@ -12,9 +12,9 @@
 {"/procedure_size":361,"/rva":1008104,"/size":361,"/vaddr":6443459048,"@id":"RtlpHeapTrkDumpOutstandingAllocs"}
 {"/rva":521296,"/size":32,"/vaddr":6442972240,"@id":"TpAllocAlpcCompletionEx"}
 {"/rva":66236,"/size":132,"/vaddr":6442517180,"@id":"TpBindFileToDirect"}
-{"/rva":685056,"/size":32,"/vaddr":6443136000,"@id":"ZwManagePartition"}
-{"/rva":688768,"/size":32,"/vaddr":6443139712,"@id":"ZwSetCachedSigningLevel"}
-{"/rva":678480,"/size":32,"/vaddr":6443129424,"@id":"ZwWriteVirtualMemory"}
+{"/rva":685072,"/size":32,"/vaddr":6443136016,"@id":"ZwManagePartition"}
+{"/rva":688784,"/size":32,"/vaddr":6443139728,"@id":"ZwSetCachedSigningLevel"}
+{"/rva":678496,"/size":32,"/vaddr":6443129440,"@id":"ZwWriteVirtualMemory"}
 {"/rva":591348,"/size":156,"/vaddr":6443042292,"@id":"_TlgWrite"}
 {"/rva":1143248,"/size":0,"/vaddr":6443594192,"@id":"__real@3fd12bcb0a9169f3"}
 {"/rva":614144,"/size":328,"/vaddr":6443065088,"@id":"__report_gsfailure"}

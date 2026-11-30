@@ -5,13 +5,13 @@
 {"/rva":1151344,"/size":0,"/vaddr":6443602288,"@id":"AeSbImplEvent"}
 {"/rva":1487552,"/size":0,"/vaddr":6443938496,"@id":"LdrSystemDllInitBlock"}
 {"/rva":108980,"/size":168,"/vaddr":6442559924,"@id":"LdrpDetectDetour"}
-{"/rva":680672,"/size":0,"/vaddr":6443131616,"@id":"NtAlpcDeleteSectionView"}
-{"/rva":682688,"/size":0,"/vaddr":6443133632,"@id":"NtCreateTransaction"}
-{"/rva":684032,"/size":0,"/vaddr":6443134976,"@id":"NtGetCompleteWnfStateSubscription"}
-{"/rva":685376,"/size":0,"/vaddr":6443136320,"@id":"NtOpenEventPair"}
-{"/rva":686016,"/size":0,"/vaddr":6443136960,"@id":"NtOpenTransactionManager"}
-{"/rva":689024,"/size":0,"/vaddr":6443139968,"@id":"NtSetEaFile"}
-{"/rva":689952,"/size":0,"/vaddr":6443140896,"@id":"NtSetTimer2"}
+{"/rva":680688,"/size":0,"/vaddr":6443131632,"@id":"NtAlpcDeleteSectionView"}
+{"/rva":682704,"/size":0,"/vaddr":6443133648,"@id":"NtCreateTransaction"}
+{"/rva":684048,"/size":0,"/vaddr":6443134992,"@id":"NtGetCompleteWnfStateSubscription"}
+{"/rva":685392,"/size":0,"/vaddr":6443136336,"@id":"NtOpenEventPair"}
+{"/rva":686032,"/size":0,"/vaddr":6443136976,"@id":"NtOpenTransactionManager"}
+{"/rva":689040,"/size":0,"/vaddr":6443139984,"@id":"NtSetEaFile"}
+{"/rva":689968,"/size":0,"/vaddr":6443140912,"@id":"NtSetTimer2"}
 {"/rva":587680,"/size":128,"/vaddr":6443038624,"@id":"RtlDecompressBuffer"}
 {"/rva":962656,"/size":48,"/vaddr":6443413600,"@id":"RtlDeleteBarrier"}
 {"/rva":195008,"/size":80,"/vaddr":6442645952,"@id":"RtlEnterCriticalSection"}
@@ -22,5 +22,5 @@
 {"/rva":33812,"/size":296,"/vaddr":6442484756,"@id":"RtlpWalkHeapInternal"}
 {"/rva":1070848,"/size":176,"/vaddr":6443521792,"@id":"TpDbgDumpHeapUsage"}
 {"/rva":331476,"/size":264,"/vaddr":6442782420,"@id":"TppIsWorkerThread"}
-{"/rva":1097308,"/size":236,"/vaddr":6443548252,"@id":"_CreateSecureFileMapping"}
+{"/rva":1097112,"/size":236,"/vaddr":6443548056,"@id":"_CreateSecureFileMapping"}
 {"/rva":1427336,"/size":0,"/vaddr":6443878280,"@id":"gLocaleDataRegKey"}

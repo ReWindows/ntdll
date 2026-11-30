@@ -8,8 +8,8 @@
 {"/rva":1425264,"/size":0,"/vaddr":6443876208,"@id":"CMFStandbyQueue"}
 {"/rva":267456,"/size":576,"/vaddr":6442718400,"@id":"LdrpInitializeThread"}
 {"/rva":1398184,"/size":0,"/vaddr":6443849128,"@id":"LdrpLoaderLock"}
-{"/rva":679152,"/size":0,"/vaddr":6443130096,"@id":"NtIsProcessInJob"}
-{"/rva":678160,"/size":0,"/vaddr":6443129104,"@id":"NtOpenProcessTokenEx"}
+{"/rva":679168,"/size":0,"/vaddr":6443130112,"@id":"NtIsProcessInJob"}
+{"/rva":678176,"/size":0,"/vaddr":6443129120,"@id":"NtOpenProcessTokenEx"}
 {"/procedure_size":91,"/rva":1078400,"/size":91,"/vaddr":6443529344,"@id":"PsspHandleStreamSizeCalculator"}
 {"/rva":496912,"/size":224,"/vaddr":6442947856,"@id":"RtlConvertDeviceFamilyInfoToString"}
 {"/rva":887792,"/size":192,"/vaddr":6443338736,"@id":"RtlDeNormalizeProcessParams"}
@@ -26,4 +26,4 @@
 {"/rva":888776,"/size":136,"/vaddr":6443339720,"@id":"RtlpUnlockFlsCallbackVector"}
 {"/rva":540704,"/size":0,"/vaddr":6442991648,"@id":"WinSqmSetDWORD"}
 {"/rva":616192,"/size":48,"/vaddr":6443067136,"@id":"isspace"}
-{"/rva":629520,"/size":48,"/vaddr":6443080464,"@id":"memchr"}
+{"/rva":629328,"/size":48,"/vaddr":6443080272,"@id":"memchr"}

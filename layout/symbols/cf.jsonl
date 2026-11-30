@@ -11,7 +11,7 @@
 {"/rva":868120,"/size":244,"/vaddr":6443319064,"@id":"LdrpAppxEtwIntegrityFailure"}
 {"/rva":363480,"/size":1172,"/vaddr":6442814424,"@id":"LdrpHandleTlsData"}
 {"/rva":1107080,"/size":427,"/vaddr":6443558024,"@id":"ResCDirectoryValidateEntries"}
-{"/rva":1103964,"/size":228,"/vaddr":6443554908,"@id":"ResCGetHighestConsecutiveCacheIndex"}
+{"/rva":1103768,"/size":228,"/vaddr":6443554712,"@id":"ResCGetHighestConsecutiveCacheIndex"}
 {"/rva":329584,"/size":272,"/vaddr":6442780528,"@id":"RtlCreateVirtualAccountSid"}
 {"/rva":445440,"/size":656,"/vaddr":6442896384,"@id":"RtlGetUserPreferredUILanguages"}
 {"/procedure_size":27,"/rva":890933,"/size":27,"/vaddr":6443341877,"@id":"RtlQueryProcessBackTraceInformation$fin$0"}
@@ -26,6 +26,6 @@
 {"/rva":94976,"/size":276,"/vaddr":6442545920,"@id":"TpSetWaitEx"}
 {"/rva":75840,"/size":80,"/vaddr":6442526784,"@id":"TpWaitOutstandingCallbackCount"}
 {"/procedure_size":32,"/rva":712370,"/size":32,"/vaddr":6443163314,"@id":"TppPoolRemoveWorker$fin$0"}
-{"/rva":680992,"/size":32,"/vaddr":6443131936,"@id":"ZwAlpcSendWaitReceivePort"}
-{"/rva":690496,"/size":32,"/vaddr":6443141440,"@id":"ZwTestAlert"}
+{"/rva":681008,"/size":32,"/vaddr":6443131952,"@id":"ZwAlpcSendWaitReceivePort"}
+{"/rva":690512,"/size":32,"/vaddr":6443141456,"@id":"ZwTestAlert"}
 {"/rva":650636,"/size":124,"/vaddr":6443101580,"@id":"_ctrlfp"}

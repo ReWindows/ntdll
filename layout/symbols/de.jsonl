@@ -4,8 +4,8 @@
 {"/rva":1182568,"/size":0,"/vaddr":6443633512,"@id":"??_C@_1M@IAHDLIKO@?$AAK?$AAi?$AAo?$AAs?$AAk?$AA?$AA@"}
 {"/rva":556048,"/size":0,"/vaddr":6443006992,"@id":"LdrSetAppCompatDllRedirectionCallback"}
 {"/rva":578576,"/size":128,"/vaddr":6443029520,"@id":"LdrpProcessMachineMismatch"}
-{"/rva":684736,"/size":0,"/vaddr":6443135680,"@id":"NtLoadHotPatch"}
-{"/rva":676176,"/size":16,"/vaddr":6443127120,"@id":"NtdllStaticWndProc_W"}
+{"/rva":684752,"/size":0,"/vaddr":6443135696,"@id":"NtLoadHotPatch"}
+{"/rva":676192,"/size":16,"/vaddr":6443127136,"@id":"NtdllStaticWndProc_W"}
 {"/rva":288384,"/size":644,"/vaddr":6442739328,"@id":"RtlCheckTokenCapability"}
 {"/rva":613216,"/size":480,"/vaddr":6443064160,"@id":"RtlInitializeNtUserPfn"}
 {"/rva":1002592,"/size":448,"/vaddr":6443453536,"@id":"RtlIsNameLegalDOS8Dot3"}
@@ -14,5 +14,5 @@
 {"/procedure_size":129,"/rva":1009796,"/size":129,"/vaddr":6443460740,"@id":"RtlpHeapTrkSyncWithDiagnoser"}
 {"/rva":1020860,"/size":176,"/vaddr":6443471804,"@id":"RtlpStdGetSpaceForTrace"}
 {"/procedure_size":28,"/rva":706276,"/size":28,"/vaddr":6443157220,"@id":"TppCleanupGroupAddMember$fin$0"}
-{"/rva":691040,"/size":32,"/vaddr":6443141984,"@id":"ZwWaitForDebugEvent"}
-{"/rva":628208,"/size":32,"/vaddr":6443079152,"@id":"isleadbyte"}
+{"/rva":691056,"/size":32,"/vaddr":6443142000,"@id":"ZwWaitForDebugEvent"}
+{"/rva":628016,"/size":32,"/vaddr":6443078960,"@id":"isleadbyte"}

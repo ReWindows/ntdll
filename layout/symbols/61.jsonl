@@ -4,8 +4,8 @@
 {"/rva":45024,"/size":384,"/vaddr":6442495968,"@id":"CsrClientCallServer"}
 {"/rva":493200,"/size":552,"/vaddr":6442944144,"@id":"LdrAddLoadAsDataTable"}
 {"/rva":329088,"/size":352,"/vaddr":6442780032,"@id":"LdrpLoadContextReplaceModule"}
-{"/rva":677968,"/size":0,"/vaddr":6443128912,"@id":"NtUnmapViewOfSection"}
-{"/rva":676128,"/size":16,"/vaddr":6443127072,"@id":"NtdllMDIClientWndProc_A"}
+{"/rva":677984,"/size":0,"/vaddr":6443128928,"@id":"NtUnmapViewOfSection"}
+{"/rva":676144,"/size":16,"/vaddr":6443127088,"@id":"NtdllMDIClientWndProc_A"}
 {"/rva":9980,"/size":412,"/vaddr":6442460924,"@id":"PsspCaptureProcessInformation"}
 {"/rva":7796,"/size":1368,"/vaddr":6442458740,"@id":"PsspCaptureVaSpaceInformation"}
 {"/rva":470888,"/size":68,"/vaddr":6442921832,"@id":"RealSuccessor"}
@@ -24,9 +24,9 @@
 {"/rva":66368,"/size":492,"/vaddr":6442517312,"@id":"TpAllocIoCompletion"}
 {"/rva":90384,"/size":1056,"/vaddr":6442541328,"@id":"TppAlpcpExecuteCallback"}
 {"/rva":1426272,"/size":0,"/vaddr":6443877216,"@id":"TppPoolpListLock"}
-{"/rva":680352,"/size":32,"/vaddr":6443131296,"@id":"ZwAlpcCancelMessage"}
-{"/rva":680864,"/size":32,"/vaddr":6443131808,"@id":"ZwAlpcOpenSenderThread"}
-{"/rva":682208,"/size":32,"/vaddr":6443133152,"@id":"ZwCreatePartition"}
-{"/rva":1103484,"/size":76,"/vaddr":6443554428,"@id":"_ResWaitForSingleObject"}
+{"/rva":680368,"/size":32,"/vaddr":6443131312,"@id":"ZwAlpcCancelMessage"}
+{"/rva":680880,"/size":32,"/vaddr":6443131824,"@id":"ZwAlpcOpenSenderThread"}
+{"/rva":682224,"/size":32,"/vaddr":6443133168,"@id":"ZwCreatePartition"}
+{"/rva":1103288,"/size":76,"/vaddr":6443554232,"@id":"_ResWaitForSingleObject"}
 {"/rva":1143296,"/size":0,"/vaddr":6443594240,"@id":"__real@3fef730bd281f69b"}
 {"/rva":1147376,"/size":0,"/vaddr":6443598320,"@id":"__real@c010000000000000"}

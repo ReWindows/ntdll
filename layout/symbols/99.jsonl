@@ -4,7 +4,7 @@
 {"/rva":1248816,"/size":0,"/vaddr":6443699760,"@id":"??_C@_1BC@GLIGFLDD@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":364652,"/size":460,"/vaddr":6442815596,"@id":"LdrpAllocateTls"}
 {"/rva":237416,"/size":924,"/vaddr":6442688360,"@id":"LdrpCfgProcessLoadConfig"}
-{"/rva":678896,"/size":0,"/vaddr":6443129840,"@id":"NtAddAtom"}
+{"/rva":678912,"/size":0,"/vaddr":6443129856,"@id":"NtAddAtom"}
 {"/rva":884176,"/size":0,"/vaddr":6443335120,"@id":"RtlLockMemoryStreamRegion"}
 {"/procedure_size":31,"/rva":1021780,"/size":31,"/vaddr":6443472724,"@id":"RtlOsDeploymentState$fin$0"}
 {"/rva":963808,"/size":240,"/vaddr":6443414752,"@id":"RtlRestoreBootStatusDefaults"}
@@ -15,8 +15,8 @@
 {"/rva":947740,"/size":142,"/vaddr":6443398684,"@id":"RtlpPossibleDeadlock"}
 {"/rva":1020668,"/size":192,"/vaddr":6443471612,"@id":"RtlpStdGetRecordedStackTraceIndex"}
 {"/rva":954196,"/size":92,"/vaddr":6443405140,"@id":"RtlpValidAccessFilterAce"}
-{"/rva":1105360,"/size":140,"/vaddr":6443556304,"@id":"_CopyLowerCaseAndSubstitute"}
-{"/rva":691264,"/size":0,"/vaddr":6443142208,"@id":"__guard_ss_verify_failure_rdx"}
+{"/rva":1105164,"/size":140,"/vaddr":6443556108,"@id":"_CopyLowerCaseAndSubstitute"}
+{"/rva":691280,"/size":0,"/vaddr":6443142224,"@id":"__guard_ss_verify_failure_rdx"}
 {"/rva":1147280,"/size":0,"/vaddr":6443598224,"@id":"__real@3fb0000000000000"}
 {"/rva":1180480,"/size":0,"/vaddr":6443631424,"@id":"crc32Mult_"}
 {"/rva":1487368,"/size":0,"/vaddr":6443938312,"@id":"g_pfnSE_InstallAfterInit"}

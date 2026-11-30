@@ -6,8 +6,8 @@
 {"/rva":1242128,"/size":0,"/vaddr":6443693072,"@id":"??_C@_0DC@EBFNFNIL@?5Leaked?5Block?50x?$CFp?5size?50x?$CFp?5?$CIst@"}
 {"/rva":1206632,"/size":0,"/vaddr":6443657576,"@id":"??_C@_0DC@OBKHLHPO@AVRF?3?5internal?5error?3?5New?5thunk?5@"}
 {"/rva":451360,"/size":32,"/vaddr":6442902304,"@id":"CloseGlobalizationUserSettingsKey"}
-{"/rva":689504,"/size":0,"/vaddr":6443140448,"@id":"NtSetIntervalProfile"}
-{"/rva":694096,"/size":128,"/vaddr":6443145040,"@id":"RtlCompareMemory"}
+{"/rva":689520,"/size":0,"/vaddr":6443140464,"@id":"NtSetIntervalProfile"}
+{"/rva":694112,"/size":128,"/vaddr":6443145056,"@id":"RtlCompareMemory"}
 {"/rva":890560,"/size":16,"/vaddr":6443341504,"@id":"RtlDeCommitDebugInfo"}
 {"/rva":395248,"/size":1432,"/vaddr":6442846192,"@id":"RtlFormatMessageEx"}
 {"/rva":890576,"/size":357,"/vaddr":6443341520,"@id":"RtlQueryProcessBackTraceInformation"}
@@ -18,10 +18,10 @@
 {"/rva":70848,"/size":264,"/vaddr":6442521792,"@id":"TppPoolUpdateNodeRelation"}
 {"/rva":568120,"/size":56,"/vaddr":6443019064,"@id":"ValidateStd3Range"}
 {"/rva":540704,"/size":0,"/vaddr":6442991648,"@id":"WinSqmEndSession"}
-{"/rva":682016,"/size":32,"/vaddr":6443132960,"@id":"ZwCreateKeyedEvent"}
-{"/rva":688960,"/size":32,"/vaddr":6443139904,"@id":"ZwSetDefaultUILanguage"}
+{"/rva":682032,"/size":32,"/vaddr":6443132976,"@id":"ZwCreateKeyedEvent"}
+{"/rva":688976,"/size":32,"/vaddr":6443139920,"@id":"ZwSetDefaultUILanguage"}
 {"/procedure_size":84,"/rva":1038520,"/size":84,"/vaddr":6443489464,"@id":"_SafeReallocBlob"}
 {"/rva":639372,"/size":64,"/vaddr":6443090316,"@id":"__except_validate_jump_buffer"}
 {"/rva":655632,"/size":48,"/vaddr":6443106576,"@id":"_ltow_s"}
-{"/rva":674612,"/size":156,"/vaddr":6443125556,"@id":"_ungetwc_nolock"}
+{"/rva":674620,"/size":164,"/vaddr":6443125564,"@id":"_ungetwc_nolock"}
 {"/rva":661216,"/size":144,"/vaddr":6443112160,"@id":"wcscpy_s"}

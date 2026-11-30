@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109500,"/size":420,"@id":"EtwpEventApiCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385932,"/size":76,"@id":"EtwpReleasePrivateBuffers"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681888,"/size":32,"@id":"NtCreateIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679440,"/size":32,"@id":"NtOpenDirectoryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676336,"/size":16,"@id":"NtdllDispatchHook_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681904,"/size":32,"@id":"NtCreateIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679456,"/size":32,"@id":"NtOpenDirectoryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676352,"/size":16,"@id":"NtdllDispatchHook_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1013040,"/size":24,"@id":"RtlIsNonEmptyDirectoryReparsePointAllowed"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424344,"/size":244,"@id":"RtlQueryProcessModuleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55520,"/size":244,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128332,"/size":20,"@id":"RtlpHpSegFreeRangeCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304012,"/size":88,"@id":"RtlpIsALicensedLIPLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1047468,"/size":156,"@id":"RtlpLogHeapReuseThresholdActivate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":696336,"/size":96,"@id":"RtlpUnwindHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696352,"/size":96,"@id":"RtlpUnwindHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488752,"/size":240,"@id":"RtlpWakeSRWLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459784,"/size":104,"@id":"SbCleanupTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704523,"/size":82,"@id":"TpAllocIoCompletion$fin$1"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639316,"/size":56,"@id":"__except_validate_context_record"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617760,"/size":176,"@id":"_snprintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617056,"/size":32,"@id":"_ui64tow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632912,"/size":48,"@id":"strchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632720,"/size":48,"@id":"strchr"}
