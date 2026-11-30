@@ -2,13 +2,13 @@
 {"/rva":1277776,"/size":0,"/vaddr":6443728720,"@id":"??_C@_1BM@FDCLHDIB@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":1600544,"/size":0,"/vaddr":6444051488,"@id":"CsrHeap"}
 {"/rva":522020,"/size":184,"/vaddr":6442972964,"@id":"LdrpInitializeSmtDelayedSleep"}
-{"/rva":968496,"/size":492,"/vaddr":6443419440,"@id":"LdrpMUIEtwOutput"}
+{"/rva":968512,"/size":492,"/vaddr":6443419456,"@id":"LdrpMUIEtwOutput"}
 {"/rva":581028,"/size":92,"/vaddr":6443031972,"@id":"Normalization__LoadClassMapExceptions"}
 {"/rva":1603956,"/size":0,"/vaddr":6444054900,"@id":"PossibleDeadlockReportCounter"}
-{"/rva":1038256,"/size":112,"/vaddr":6443489200,"@id":"RtlCmDecodeMemIoResource"}
+{"/rva":1038272,"/size":112,"/vaddr":6443489216,"@id":"RtlCmDecodeMemIoResource"}
 {"/rva":509088,"/size":128,"/vaddr":6442960032,"@id":"RtlDeleteAce"}
 {"/rva":875952,"/size":256,"/vaddr":6443326896,"@id":"RtlEnableThreadProfiling"}
-{"/procedure_size":117,"/rva":949990,"/size":117,"/vaddr":6443400934,"@id":"RtlReportExceptionHelper$fin$0"}
+{"/procedure_size":117,"/rva":950006,"/size":117,"/vaddr":6443400950,"@id":"RtlReportExceptionHelper$fin$0"}
 {"/rva":7312,"/size":16,"/vaddr":6442458256,"@id":"RtlWow64SuspendThread"}
 {"/rva":520320,"/size":408,"/vaddr":6442971264,"@id":"RtlpCheckDynamicTimeZoneInformation"}
 {"/rva":362768,"/size":208,"/vaddr":6442813712,"@id":"RtlpCreateAndInsertEnvironmentHashTableEntry"}
@@ -17,7 +17,7 @@
 {"/rva":171824,"/size":64,"/vaddr":6442622768,"@id":"RtlpUnWaitCriticalSectionEx"}
 {"/procedure_size":30,"/rva":722960,"/size":30,"/vaddr":6443173904,"@id":"RtlpValidateLFHBlock$filt$0"}
 {"/rva":50960,"/size":228,"/vaddr":6442501904,"@id":"SHA256Update"}
-{"/rva":1160068,"/size":368,"/vaddr":6443611012,"@id":"Xp10BitCopy"}
+{"/rva":1160084,"/size":368,"/vaddr":6443611028,"@id":"Xp10BitCopy"}
 {"/rva":656432,"/size":32,"/vaddr":6443107376,"@id":"ZwMapUserPhysicalPagesScatter"}
 {"/rva":1289312,"/size":0,"/vaddr":6443740256,"@id":"__real@3f9ab0f4f80a0acf"}
 {"/rva":1593120,"/size":0,"/vaddr":6444044064,"@id":"g_hUserDiagnosticProvider"}

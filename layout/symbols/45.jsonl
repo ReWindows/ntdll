@@ -1,7 +1,7 @@
 {"/rva":1374256,"/size":0,"/vaddr":6443825200,"@id":"??_C@_0BG@LPHFFLAA@DeregisterEventSource@"}
 {"/rva":544612,"/size":124,"/vaddr":6442995556,"@id":"LdrpInitializeImportRedirection"}
 {"/rva":498012,"/size":88,"/vaddr":6442948956,"@id":"LdrpPinNodeRecurse"}
-{"/rva":886492,"/size":464,"/vaddr":6443337436,"@id":"LdrpTryAcquireLoaderLock"}
+{"/rva":886508,"/size":464,"/vaddr":6443337452,"@id":"LdrpTryAcquireLoaderLock"}
 {"/rva":669600,"/size":0,"/vaddr":6443120544,"@id":"NtSetHighEventPair"}
 {"/rva":669632,"/size":0,"/vaddr":6443120576,"@id":"NtSetHighWaitLowEventPair"}
 {"/rva":207200,"/size":328,"/vaddr":6442658144,"@id":"ProviderHandleInsert"}
@@ -12,9 +12,9 @@
 {"/rva":557728,"/size":64,"/vaddr":6443008672,"@id":"RtlUserFiberStart"}
 {"/rva":579392,"/size":32,"/vaddr":6443030336,"@id":"RtlZeroMemory"}
 {"/rva":288376,"/size":124,"/vaddr":6442739320,"@id":"RtlpHpHeapValidateProtection"}
-{"/rva":1110100,"/size":32,"/vaddr":6443561044,"@id":"RtlpStdLockAcquire"}
+{"/rva":1110116,"/size":32,"/vaddr":6443561060,"@id":"RtlpStdLockAcquire"}
 {"/rva":1604072,"/size":0,"/vaddr":6444055016,"@id":"RtlpValidateHeapHdrsEnable"}
-{"/rva":1080000,"/size":1952,"/vaddr":6443530944,"@id":"RtlpValidateHeapSegment"}
+{"/rva":1080016,"/size":1952,"/vaddr":6443530960,"@id":"RtlpValidateHeapSegment"}
 {"/rva":334800,"/size":112,"/vaddr":6442785744,"@id":"TpWaitForAlpcCompletion"}
 {"/rva":659648,"/size":32,"/vaddr":6443110592,"@id":"ZwAcquireProcessActivityReference"}
 {"/rva":669920,"/size":32,"/vaddr":6443120864,"@id":"ZwSetInformationSymbolicLink"}

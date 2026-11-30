@@ -11,7 +11,7 @@
 {"/rva":331440,"/size":148,"/vaddr":6442782384,"@id":"LdrUnlockLoaderLock"}
 {"/rva":68504,"/size":88,"/vaddr":6442519448,"@id":"LdrpCodeAuthzCheckDllAllowed"}
 {"/rva":143048,"/size":472,"/vaddr":6442593992,"@id":"LdrpGetFromMUIMemCache"}
-{"/rva":902056,"/size":952,"/vaddr":6443353000,"@id":"LdrpInitializeApplicationVerifierPackage"}
+{"/rva":902072,"/size":952,"/vaddr":6443353016,"@id":"LdrpInitializeApplicationVerifierPackage"}
 {"/rva":715902,"/size":230,"/vaddr":6443166846,"@id":"LdrpPayloadRestrictionMitigationsEnabled"}
 {"/rva":660224,"/size":0,"/vaddr":6443111168,"@id":"NtAlpcConnectPortEx"}
 {"/rva":661280,"/size":0,"/vaddr":6443112224,"@id":"NtCommitTransaction"}
@@ -21,8 +21,8 @@
 {"/rva":655600,"/size":16,"/vaddr":6443106544,"@id":"NtdllSwitchWindowProc_W"}
 {"/rva":527600,"/size":400,"/vaddr":6442978544,"@id":"RtlAddAttributeActionToRXact"}
 {"/rva":468992,"/size":640,"/vaddr":6442919936,"@id":"RtlAddGrowableFunctionTable"}
-{"/rva":925888,"/size":112,"/vaddr":6443376832,"@id":"RtlCreateProcessParameters"}
-{"/rva":1056032,"/size":172,"/vaddr":6443506976,"@id":"RtlDecompressFragment"}
+{"/rva":925904,"/size":112,"/vaddr":6443376848,"@id":"RtlCreateProcessParameters"}
+{"/rva":1056048,"/size":172,"/vaddr":6443506992,"@id":"RtlDecompressFragment"}
 {"/rva":583376,"/size":188,"/vaddr":6443034320,"@id":"RtlSetCurrentEnvironment"}
 {"/rva":301008,"/size":60,"/vaddr":6442751952,"@id":"RtlpHpStackTraceHeapDestroy"}
 {"/rva":304292,"/size":84,"/vaddr":6442755236,"@id":"RtlpPerformHeapMaintenance"}

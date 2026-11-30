@@ -2,11 +2,11 @@
 {"/rva":1391608,"/size":0,"/vaddr":6443842552,"@id":"??_C@_1CE@DBBJFFBK@?$AAr?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAb?$AAr?$AAo?$AAk?$AAe?$AAr?$AA?4?$AAe@"}
 {"/rva":1305992,"/size":0,"/vaddr":6443756936,"@id":"??_C@_1CO@KPLMNPIA@?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AAO?$AAR?$AA_?$AAA?$AAR?$AAC?$AAH?$AAI@"}
 {"/rva":1306408,"/size":0,"/vaddr":6443757352,"@id":"??_C@_1DI@LPPACPOE@?$AAS?$AAm?$AAt?$AAD?$AAe?$AAl?$AAa?$AAy?$AAS?$AAl?$AAe?$AAe?$AAp?$AAL?$AAo@"}
-{"/rva":952484,"/size":252,"/vaddr":6443403428,"@id":"GetShipAssertBuffer"}
+{"/rva":952500,"/size":252,"/vaddr":6443403444,"@id":"GetShipAssertBuffer"}
 {"/rva":184572,"/size":196,"/vaddr":6442635516,"@id":"LdrpGenSecurityCookie"}
 {"/rva":1598168,"/size":0,"/vaddr":6444049112,"@id":"LdrpLoadCompleteEvent"}
 {"/rva":70248,"/size":456,"/vaddr":6442521192,"@id":"LdrpProcessWork"}
-{"/rva":968988,"/size":216,"/vaddr":6443419932,"@id":"LdrpTraceLoadMUIDll"}
+{"/rva":969004,"/size":216,"/vaddr":6443419948,"@id":"LdrpTraceLoadMUIDll"}
 {"/rva":667680,"/size":0,"/vaddr":6443118624,"@id":"NtQueryPortInformationProcess"}
 {"/rva":424320,"/size":208,"/vaddr":6442875264,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/rva":110928,"/size":416,"/vaddr":6442561872,"@id":"RtlValidAcl"}
@@ -17,8 +17,8 @@
 {"/rva":420044,"/size":152,"/vaddr":6442870988,"@id":"RtlpHpVaMgrCtxAllocatorReference"}
 {"/rva":466716,"/size":68,"/vaddr":6442917660,"@id":"RtlpHpVsChunkSetUnusedBytes"}
 {"/rva":1297552,"/size":0,"/vaddr":6443748496,"@id":"RtlpLfhBucketIndexMap"}
-{"/rva":1154052,"/size":1828,"/vaddr":6443604996,"@id":"RtlpLowFragHeapFlushCaches"}
-{"/rva":932236,"/size":180,"/vaddr":6443383180,"@id":"RtlpQueryCriticalSectionOwner64"}
+{"/rva":1154068,"/size":1828,"/vaddr":6443605012,"@id":"RtlpLowFragHeapFlushCaches"}
+{"/rva":932252,"/size":180,"/vaddr":6443383196,"@id":"RtlpQueryCriticalSectionOwner64"}
 {"/rva":314768,"/size":628,"/vaddr":6442765712,"@id":"RtlpTpWorkCallback"}
 {"/rva":492400,"/size":384,"/vaddr":6442943344,"@id":"RtlpWow64SetContextOnAmd64"}
 {"/rva":657264,"/size":32,"/vaddr":6443108208,"@id":"ZwCreateKey"}

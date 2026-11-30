@@ -10,12 +10,12 @@
 {"/rva":471940,"/size":348,"/vaddr":6442922884,"@id":"LdrpLoadContextReplaceModule"}
 {"/rva":657680,"/size":0,"/vaddr":6443108624,"@id":"NtUnmapViewOfSection"}
 {"/rva":655808,"/size":16,"/vaddr":6443106752,"@id":"NtdllMDIClientWndProc_A"}
-{"/rva":1216216,"/size":416,"/vaddr":6443667160,"@id":"PsspCaptureProcessInformation"}
-{"/rva":1217568,"/size":228,"/vaddr":6443668512,"@id":"PsspCaptureVaSpaceInformation"}
-{"/rva":1062564,"/size":76,"/vaddr":6443513508,"@id":"RealSuccessor"}
+{"/rva":1216232,"/size":416,"/vaddr":6443667176,"@id":"PsspCaptureProcessInformation"}
+{"/rva":1217584,"/size":228,"/vaddr":6443668528,"@id":"PsspCaptureVaSpaceInformation"}
+{"/rva":1062580,"/size":76,"/vaddr":6443513524,"@id":"RealSuccessor"}
 {"/rva":403792,"/size":112,"/vaddr":6442854736,"@id":"RtlEnumerateGenericTable"}
 {"/rva":170992,"/size":208,"/vaddr":6442621936,"@id":"RtlEqualUnicodeString"}
-{"/rva":1063440,"/size":112,"/vaddr":6443514384,"@id":"RtlFlushSecureMemoryCache"}
+{"/rva":1063456,"/size":112,"/vaddr":6443514400,"@id":"RtlFlushSecureMemoryCache"}
 {"/rva":523888,"/size":128,"/vaddr":6442974832,"@id":"RtlGetLocaleFileMappingAddress"}
 {"/rva":450528,"/size":12,"/vaddr":6442901472,"@id":"RtlInitializeSRWLock"}
 {"/rva":721552,"/size":144,"/vaddr":6443172496,"@id":"RtlNotifyFeatureUsage"}
@@ -28,7 +28,7 @@
 {"/rva":223856,"/size":1568,"/vaddr":6442674800,"@id":"RtlpHpVsContextFree"}
 {"/rva":310400,"/size":512,"/vaddr":6442761344,"@id":"TpAllocIoCompletion"}
 {"/rva":324112,"/size":500,"/vaddr":6442775056,"@id":"TppAlpcpExecuteCallback"}
-{"/rva":1602216,"/size":0,"/vaddr":6444053160,"@id":"TppPoolpListLock"}
+{"/rva":1602224,"/size":0,"/vaddr":6444053168,"@id":"TppPoolpListLock"}
 {"/rva":660160,"/size":32,"/vaddr":6443111104,"@id":"ZwAlpcCancelMessage"}
 {"/rva":660672,"/size":32,"/vaddr":6443111616,"@id":"ZwAlpcOpenSenderThread"}
 {"/rva":662304,"/size":32,"/vaddr":6443113248,"@id":"ZwCreatePartition"}

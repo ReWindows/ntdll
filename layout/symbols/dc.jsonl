@@ -1,4 +1,4 @@
-{"/rva":963268,"/size":196,"/vaddr":6443414212,"@id":"??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z"}
+{"/rva":963284,"/size":196,"/vaddr":6443414228,"@id":"??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z"}
 {"/rva":1281712,"/size":0,"/vaddr":6443732656,"@id":"??_C@_0BF@OBMHMPNJ@SE_LdrResolveDllName@"}
 {"/rva":1416752,"/size":0,"/vaddr":6443867696,"@id":"??_C@_0GG@GLOMMEJH@The?5critical?5section?5is?5unowned@"}
 {"/rva":1274168,"/size":0,"/vaddr":6443725112,"@id":"??_C@_17JCBKHJFJ@?$AAM?$AAU?$AAI@"}
@@ -10,16 +10,16 @@
 {"/rva":1274336,"/size":0,"/vaddr":6443725280,"@id":"??_C@_1HG@MHMMLEKG@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
 {"/rva":460876,"/size":172,"/vaddr":6442911820,"@id":"LdrpFreeTls"}
 {"/rva":659808,"/size":0,"/vaddr":6443110752,"@id":"NtAdjustTokenClaimsAndDeviceGroups"}
-{"/rva":922512,"/size":0,"/vaddr":6443373456,"@id":"RtlAddRefMemoryStream"}
+{"/rva":922528,"/size":0,"/vaddr":6443373472,"@id":"RtlAddRefMemoryStream"}
 {"/procedure_size":129,"/rva":688320,"/size":129,"/vaddr":6443139264,"@id":"RtlGetFullPathName_Ustr$fin$0"}
-{"/rva":1010432,"/size":16,"/vaddr":6443461376,"@id":"RtlInitUTF8StringEx"}
+{"/rva":1010448,"/size":16,"/vaddr":6443461392,"@id":"RtlInitUTF8StringEx"}
 {"/rva":540768,"/size":112,"/vaddr":6442991712,"@id":"RtlInitializeGenericTableAvl"}
-{"/rva":922608,"/size":16,"/vaddr":6443373552,"@id":"RtlQueryInterfaceMemoryStream"}
+{"/rva":922624,"/size":16,"/vaddr":6443373568,"@id":"RtlQueryInterfaceMemoryStream"}
 {"/procedure_size":105,"/rva":427084,"/size":105,"/vaddr":6442878028,"@id":"RtlUnicodeStringValidateDestWorker"}
 {"/rva":48040,"/size":1172,"/vaddr":6442498984,"@id":"RtlpGetTokenNamedObjectPath"}
 {"/rva":391824,"/size":96,"/vaddr":6442842768,"@id":"RtlpHpGCFlushCallback"}
 {"/rva":385168,"/size":512,"/vaddr":6442836112,"@id":"RtlpQueryTimeZoneInformationWorker"}
-{"/rva":1149568,"/size":160,"/vaddr":6443600512,"@id":"RtlpStackTraceDatabaseLogPrefix"}
+{"/rva":1149584,"/size":160,"/vaddr":6443600528,"@id":"RtlpStackTraceDatabaseLogPrefix"}
 {"/rva":668832,"/size":32,"/vaddr":6443119776,"@id":"ZwRestoreKey"}
 {"/rva":671232,"/size":32,"/vaddr":6443122176,"@id":"ZwThawTransactions"}
 {"/rva":651788,"/size":36,"/vaddr":6443102732,"@id":"__ft_has_proxy"}

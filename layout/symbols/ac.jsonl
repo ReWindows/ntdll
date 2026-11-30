@@ -1,5 +1,5 @@
 {"/rva":1275896,"/size":0,"/vaddr":6443726840,"@id":"??_C@_0BJ@IBPGLFND@minkernel?2ntdll?2ldrapi?4c@"}
-{"/rva":1419672,"/size":0,"/vaddr":6443870616,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
+{"/rva":1419608,"/size":0,"/vaddr":6443870552,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
 {"/rva":1373680,"/size":0,"/vaddr":6443824624,"@id":"??_C@_0FK@DNJHCCOK@Function?5?$CFs?5raised?5exception?50x@"}
 {"/rva":1380672,"/size":0,"/vaddr":6443831616,"@id":"??_C@_0FO@OFLDABFF@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
 {"/rva":1374336,"/size":0,"/vaddr":6443825280,"@id":"??_C@_0N@OGEMJOHI@ReportEventW@"}
@@ -12,16 +12,16 @@
 {"/rva":519412,"/size":172,"/vaddr":6442970356,"@id":"LdrpLogRelativePathWithAlteredSearchError"}
 {"/rva":664544,"/size":0,"/vaddr":6443115488,"@id":"NtGetNotificationResourceManager"}
 {"/rva":655936,"/size":16,"/vaddr":6443106880,"@id":"NtdllHkINLPCWPSTRUCT_A"}
-{"/rva":988592,"/size":208,"/vaddr":6443439536,"@id":"PfxRemovePrefix"}
+{"/rva":988608,"/size":208,"/vaddr":6443439552,"@id":"PfxRemovePrefix"}
 {"/procedure_size":148,"/rva":493732,"/size":148,"/vaddr":6442944676,"@id":"ReadUlongFromKey"}
-{"/rva":1054160,"/size":336,"/vaddr":6443505104,"@id":"RtlCompareExchangePointerMapping"}
+{"/rva":1054176,"/size":336,"/vaddr":6443505120,"@id":"RtlCompareExchangePointerMapping"}
 {"/procedure_size":85,"/rva":693878,"/size":85,"/vaddr":6443144822,"@id":"RtlRegisterWait$fin$1"}
 {"/rva":1592840,"/size":0,"/vaddr":6444043784,"@id":"RtlpDphInitFailureFlags"}
 {"/rva":1600856,"/size":0,"/vaddr":6444051800,"@id":"RtlpLockedMemoryZoneCount"}
 {"/procedure_size":43,"/rva":691928,"/size":43,"/vaddr":6443142872,"@id":"RtlpReAllocateHeap$filt$2"}
 {"/rva":1602272,"/size":0,"/vaddr":6444053216,"@id":"RtlpTestHookInit"}
 {"/rva":722870,"/size":90,"/vaddr":6443173814,"@id":"RtlpValidateLFHBlock"}
-{"/rva":1204944,"/size":176,"/vaddr":6443655888,"@id":"TppDirectUnposted"}
+{"/rva":1204960,"/size":176,"/vaddr":6443655904,"@id":"TppDirectUnposted"}
 {"/procedure_size":48,"/rva":361280,"/size":48,"/vaddr":6442812224,"@id":"ValidateStringParameter"}
 {"/rva":353824,"/size":752,"/vaddr":6442804768,"@id":"XpressDoHuffmanPass"}
 {"/rva":664736,"/size":32,"/vaddr":6443115680,"@id":"ZwInitializeRegistry"}
