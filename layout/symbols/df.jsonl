@@ -10,7 +10,8 @@
 {"/rva":686896,"/size":0,"/vaddr":6443137840,"@id":"NtIsUILanguageComitted"}
 {"/rva":864048,"/size":1472,"/vaddr":6443314992,"@id":"RtlCreateProcessReflection"}
 {"/procedure_size":139,"/rva":711263,"/size":139,"/vaddr":6443162207,"@id":"RtlQueueWorkItem$fin$0"}
-{"/procedure_size":75,"/rva":941284,"/size":75,"/vaddr":6443392228,"@id":"RtlStringCopyWorkerW"}
+{"/procedure_size":75,"/rva":941412,"/size":75,"/vaddr":6443392356,"@id":"RtlStringCopyWorkerW"}
+{"/rva":916932,"/size":36,"/vaddr":6443367876,"@id":"RtlUShortAdd"}
 {"/rva":26192,"/size":16,"/vaddr":6442477136,"@id":"RtlWerpReportException"}
 {"/rva":578268,"/size":152,"/vaddr":6443029212,"@id":"RtlpGetInstalledLanguageType"}
 {"/rva":518816,"/size":208,"/vaddr":6442969760,"@id":"RtlpProcessIFEOKeyFilter"}

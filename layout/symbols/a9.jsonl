@@ -8,7 +8,7 @@
 {"/rva":264808,"/size":1332,"/vaddr":6442715752,"@id":"LdrpMergeLangFallbackLists"}
 {"/rva":680192,"/size":0,"/vaddr":6443131136,"@id":"NtQueryInformationThread"}
 {"/rva":680448,"/size":0,"/vaddr":6443131392,"@id":"NtSetEventBoostPriority"}
-{"/procedure_size":39,"/rva":1025828,"/size":39,"/vaddr":6443476772,"@id":"RtlDebugQueryTagHeap$fin$1"}
+{"/procedure_size":39,"/rva":1025972,"/size":39,"/vaddr":6443476916,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/procedure_size":30,"/rva":713629,"/size":30,"/vaddr":6443164573,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/rva":434544,"/size":44,"/vaddr":6442885488,"@id":"RtlGetFullPathName_U"}
 {"/rva":191200,"/size":288,"/vaddr":6442642144,"@id":"RtlGetVersion"}
@@ -20,5 +20,5 @@
 {"/rva":1156704,"/size":0,"/vaddr":6443607648,"@id":"XpressHighBitIndexTable"}
 {"/rva":684912,"/size":32,"/vaddr":6443135856,"@id":"ZwCreateToken"}
 {"/rva":621664,"/size":144,"/vaddr":6443072608,"@id":"_wcsnset_s"}
-{"/rva":628448,"/size":240,"/vaddr":6443079392,"@id":"fabs"}
+{"/rva":628432,"/size":240,"/vaddr":6443079376,"@id":"fabs"}
 {"/rva":376376,"/size":632,"/vaddr":6442827320,"@id":"vDbgPrintExWithPrefixInternal"}

@@ -7,7 +7,7 @@
 {"/rva":1160472,"/size":0,"/vaddr":6443611416,"@id":"LoaderFatalErrorProc"}
 {"/rva":688560,"/size":0,"/vaddr":6443139504,"@id":"NtPropagationComplete"}
 {"/rva":690864,"/size":0,"/vaddr":6443141808,"@id":"NtSerializeBoot"}
-{"/rva":1045400,"/size":136,"/vaddr":6443496344,"@id":"ResCRuntimeUnmapSegment"}
+{"/rva":1045528,"/size":136,"/vaddr":6443496472,"@id":"ResCRuntimeUnmapSegment"}
 {"/rva":234752,"/size":272,"/vaddr":6442685696,"@id":"RtlGuardCheckLongJumpTarget"}
 {"/rva":474480,"/size":244,"/vaddr":6442925424,"@id":"RtlLengthSecurityDescriptor"}
 {"/rva":80336,"/size":96,"/vaddr":6442531280,"@id":"RtlLengthSidAsUnicodeString"}
@@ -19,5 +19,5 @@
 {"/rva":891668,"/size":108,"/vaddr":6443342612,"@id":"RtlpWnfETWEventPublish"}
 {"/rva":541184,"/size":108,"/vaddr":6442992128,"@id":"TpDisassociateCallback"}
 {"/rva":240964,"/size":60,"/vaddr":6442691908,"@id":"TppCompleteThreadData"}
-{"/rva":1062076,"/size":76,"/vaddr":6443513020,"@id":"_ResCFlushMappedView"}
+{"/rva":1062364,"/size":76,"/vaddr":6443513308,"@id":"_ResCFlushMappedView"}
 {"/rva":676536,"/size":0,"/vaddr":6443127480,"@id":"_filbuf"}

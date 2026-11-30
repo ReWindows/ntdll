@@ -7,16 +7,16 @@
 {"/rva":903952,"/size":12,"/vaddr":6443354896,"@id":"LdrProcessRelocationBlockEx"}
 {"/rva":55700,"/size":28,"/vaddr":6442506644,"@id":"LdrpIsSecurityEtwLoggingEnabled"}
 {"/rva":1377216,"/size":0,"/vaddr":6443828160,"@id":"PebLdr"}
-{"/rva":1024932,"/size":192,"/vaddr":6443475876,"@id":"RtlDebugDestroyHeap"}
+{"/rva":1025076,"/size":192,"/vaddr":6443476020,"@id":"RtlDebugDestroyHeap"}
 {"/rva":329952,"/size":24,"/vaddr":6442780896,"@id":"RtlFlushHeaps"}
 {"/rva":850064,"/size":352,"/vaddr":6443301008,"@id":"RtlReadThreadProfilingData"}
 {"/rva":615152,"/size":128,"/vaddr":6443066096,"@id":"RtlResetNtUserPfn"}
-{"/rva":955888,"/size":292,"/vaddr":6443406832,"@id":"RtlValidateProcessHeaps"}
+{"/rva":956016,"/size":292,"/vaddr":6443406960,"@id":"RtlValidateProcessHeaps"}
 {"/rva":4592,"/size":16,"/vaddr":6442455536,"@id":"RtlWalkHeap"}
 {"/rva":884752,"/size":48,"/vaddr":6443335696,"@id":"RtlWow64GetThreadContext"}
 {"/rva":1446544,"/size":0,"/vaddr":6443897488,"@id":"RtlpDynamicFunctionTableTreeMax"}
 {"/rva":323376,"/size":84,"/vaddr":6442774320,"@id":"RtlpHpLargeAllocSetExtraPresent"}
-{"/rva":1031176,"/size":136,"/vaddr":6443482120,"@id":"RtlpHpLargeAllocationProtect"}
+{"/rva":1031320,"/size":124,"/vaddr":6443482264,"@id":"RtlpHpLargeAllocationProtect"}
 {"/rva":578420,"/size":348,"/vaddr":6443029364,"@id":"RtlpLoadInstallLanguageFallback"}
 {"/rva":1385464,"/size":0,"/vaddr":6443836408,"@id":"RtlpPreviousStartAddress"}
 {"/rva":40628,"/size":300,"/vaddr":6442491572,"@id":"SHA256Final"}
@@ -24,5 +24,5 @@
 {"/rva":237136,"/size":80,"/vaddr":6442688080,"@id":"TppCallbackCheckThreadBeforeCallback"}
 {"/rva":553968,"/size":0,"/vaddr":6443004912,"@id":"WinSqmCommonDatapointDelete"}
 {"/rva":689712,"/size":32,"/vaddr":6443140656,"@id":"ZwQueryTimerResolution"}
-{"/rva":1010824,"/size":332,"/vaddr":6443461768,"@id":"_RtlpMuiRegValidatePartialLanguage"}
+{"/rva":1010952,"/size":332,"/vaddr":6443461896,"@id":"_RtlpMuiRegValidatePartialLanguage"}
 {"/rva":621440,"/size":128,"/vaddr":6443072384,"@id":"_wcslwr_s"}

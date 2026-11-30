@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":77712,"/size":444,"@id":"LdrpLoadForwardedDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683408,"/size":32,"@id":"NtAreMappedFilesTheSame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684048,"/size":32,"@id":"NtCreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":983936,"/size":400,"@id":"RtlRemoteCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984064,"/size":400,"@id":"RtlRemoteCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79088,"/size":820,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417440,"/size":16,"@id":"RtlTryAcquireSRWLockExclusive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":978228,"/size":120,"@id":"RtlpGetCustomCultureData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978356,"/size":120,"@id":"RtlpGetCustomCultureData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482844,"/size":68,"@id":"RtlpGetLegacyContextLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":928912,"/size":32,"@id":"RtlpHeapFatalExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":929040,"/size":32,"@id":"RtlpHeapFatalExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286876,"/size":100,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468384,"/size":112,"@id":"TpSetPoolMaxThreads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244856,"/size":288,"@id":"TppCancelTimer"}

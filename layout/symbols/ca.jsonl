@@ -4,7 +4,7 @@
 {"/rva":1209136,"/size":0,"/vaddr":6443660080,"@id":"??_C@_0EK@GAEMMPJH@Heap?5Segment?5at?5?$CFp?5contains?5inva@"}
 {"/rva":1102240,"/size":0,"/vaddr":6443553184,"@id":"??_C@_1DA@LMPHJKLA@?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AA?$AA@"}
 {"/rva":1206712,"/size":0,"/vaddr":6443657656,"@id":"??_C@_1DE@JIOMGOFI@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAN?$AAu?$AAm?$AAb?$AAe?$AAr?$AA?9?$AAA?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AA?$AA@"}
-{"/rva":1037544,"/size":68,"/vaddr":6443488488,"@id":"EtwpCheckForEnoughStackSpace"}
+{"/rva":1037672,"/size":68,"/vaddr":6443488616,"@id":"EtwpCheckForEnoughStackSpace"}
 {"/procedure_size":27,"/rva":710934,"/size":27,"/vaddr":6443161878,"@id":"LdrpGetFileSizeFromLoadAsDataTable$fin$0"}
 {"/rva":1376064,"/size":0,"/vaddr":6443827008,"@id":"LdrpLargePageDllKeyHandle"}
 {"/rva":1372368,"/size":0,"/vaddr":6443823312,"@id":"NlsMbOemCodePageTag"}
@@ -17,13 +17,13 @@
 {"/rva":175768,"/size":56,"/vaddr":6442626712,"@id":"RtlLogStackBackTraceEx"}
 {"/rva":383712,"/size":388,"/vaddr":6442834656,"@id":"RtlQueryPackageClaims"}
 {"/rva":58816,"/size":64,"/vaddr":6442509760,"@id":"RtlReleaseRelativeName"}
-{"/rva":1052952,"/size":956,"/vaddr":6443503896,"@id":"RtlStackDbContextSerialize"}
+{"/rva":1053240,"/size":956,"/vaddr":6443504184,"@id":"RtlStackDbContextSerialize"}
 {"/rva":243068,"/size":32,"/vaddr":6442694012,"@id":"RtlpHpSegLockRelease"}
 {"/rva":1370464,"/size":0,"/vaddr":6443821408,"@id":"RtlpLowFragHeapRandomData"}
 {"/rva":500400,"/size":20,"/vaddr":6442951344,"@id":"RtlpSearchProtectedPolicyEntry"}
 {"/rva":1077328,"/size":0,"/vaddr":6443528272,"@id":"RtlpSlashSlashDot"}
 {"/rva":555952,"/size":48,"/vaddr":6443006896,"@id":"RtlxOemStringToUnicodeSize"}
 {"/procedure_size":28,"/rva":716179,"/size":28,"/vaddr":6443167123,"@id":"TppCleanupGroupRemoveMember$fin$0"}
-{"/rva":1041464,"/size":92,"/vaddr":6443492408,"@id":"TppETWPoolThreadMin"}
+{"/rva":1041592,"/size":92,"/vaddr":6443492536,"@id":"TppETWPoolThreadMin"}
 {"/rva":692464,"/size":32,"/vaddr":6443143408,"@id":"ZwStartProfile"}
 {"/rva":1368992,"/size":0,"/vaddr":6443819936,"@id":"__@@_PchSym_@00@nrmpvimvoUgsivzwklloUxlnkzgUwzbglmzUlyquivUznwGEUgkxlnkzgOlyq@tpcompat"}

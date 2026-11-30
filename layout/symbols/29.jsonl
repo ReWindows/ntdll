@@ -3,7 +3,7 @@
 {"/rva":1097144,"/size":0,"/vaddr":6443548088,"@id":"??_C@_1CE@DBBJFFBK@?$AAr?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAb?$AAr?$AAo?$AAk?$AAe?$AAr?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":1097680,"/size":0,"/vaddr":6443548624,"@id":"??_C@_1HK@BCFBOMIG@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?2?$AAM?$AAu?$AAi?$AAC?$AAa?$AAc?$AAh?$AAe?$AAd?$AA?2@"}
 {"/rva":1098624,"/size":0,"/vaddr":6443549568,"@id":"??_C@_1IG@IDLMENCF@?$AAC?$AAl?$AAe?$AAa?$AAn?$AAu?$AAp?$AA?5?$AAG?$AAr?$AAo?$AAu?$AAp?$AA?$AA?$AAI?$AAO?$AA?$AA?$AAA?$AAl?$AAp?$AAc?$AA?$AA?$AAP?$AAo?$AAo?$AAl?$AA?$AA?$AAT?$AAi?$AAm?$AAe?$AAr@"}
-{"/rva":1369024,"/size":0,"/vaddr":6443819968,"@id":"EtwpRegistrationSequence"}
+{"/rva":1369020,"/size":0,"/vaddr":6443819964,"@id":"EtwpRegistrationSequence"}
 {"/rva":1381248,"/size":0,"/vaddr":6443832192,"@id":"InitRegistryInfoCritSect"}
 {"/rva":448240,"/size":48,"/vaddr":6442899184,"@id":"LdrQueryInLoadOrderModuleList"}
 {"/rva":77644,"/size":68,"/vaddr":6442528588,"@id":"LdrpAllocateFileNameBufferIfNeeded"}
@@ -13,12 +13,12 @@
 {"/rva":678480,"/size":16,"/vaddr":6443129424,"@id":"NtdllListBoxWndProc_A"}
 {"/rva":678816,"/size":16,"/vaddr":6443129760,"@id":"NtdllMDIActivateDlgProc_W"}
 {"/rva":573328,"/size":176,"/vaddr":6443024272,"@id":"RtlCompareString"}
-{"/rva":969728,"/size":288,"/vaddr":6443420672,"@id":"RtlGetElementGenericTableAvl"}
+{"/rva":969856,"/size":288,"/vaddr":6443420800,"@id":"RtlGetElementGenericTableAvl"}
 {"/rva":477040,"/size":144,"/vaddr":6442927984,"@id":"RtlInsertEntryHashTable"}
-{"/rva":1020540,"/size":140,"/vaddr":6443471484,"@id":"RtlpLogHeapSubSegmentAllocCached"}
+{"/rva":1020684,"/size":140,"/vaddr":6443471628,"@id":"RtlpLogHeapSubSegmentAllocCached"}
 {"/rva":608352,"/size":1920,"/vaddr":6443059296,"@id":"RtlpQueryExtendedInformationHeap"}
 {"/rva":1381528,"/size":0,"/vaddr":6443832472,"@id":"RtlpTpIoDllNotificationCookie"}
-{"/rva":1042644,"/size":180,"/vaddr":6443493588,"@id":"SbpResolveBasedOnName"}
+{"/rva":1042772,"/size":180,"/vaddr":6443493716,"@id":"SbpResolveBasedOnName"}
 {"/rva":539584,"/size":64,"/vaddr":6442990528,"@id":"TpWaitForJobNotification"}
 {"/rva":684656,"/size":32,"/vaddr":6443135600,"@id":"ZwCreateProfileEx"}
 {"/rva":640544,"/size":8,"/vaddr":6443091488,"@id":"__NLG_Return2"}

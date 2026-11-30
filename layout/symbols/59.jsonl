@@ -10,12 +10,12 @@
 {"/rva":77712,"/size":444,"/vaddr":6442528656,"@id":"LdrpLoadForwardedDll"}
 {"/rva":683408,"/size":0,"/vaddr":6443134352,"@id":"NtAreMappedFilesTheSame"}
 {"/rva":684048,"/size":0,"/vaddr":6443134992,"@id":"NtCreateEnclave"}
-{"/rva":983936,"/size":400,"/vaddr":6443434880,"@id":"RtlRemoteCall"}
+{"/rva":984064,"/size":400,"/vaddr":6443435008,"@id":"RtlRemoteCall"}
 {"/rva":79088,"/size":820,"/vaddr":6442530032,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/rva":417440,"/size":16,"/vaddr":6442868384,"@id":"RtlTryAcquireSRWLockExclusive"}
-{"/rva":978228,"/size":120,"/vaddr":6443429172,"@id":"RtlpGetCustomCultureData"}
+{"/rva":978356,"/size":120,"/vaddr":6443429300,"@id":"RtlpGetCustomCultureData"}
 {"/rva":482844,"/size":68,"/vaddr":6442933788,"@id":"RtlpGetLegacyContextLength"}
-{"/rva":928912,"/size":32,"/vaddr":6443379856,"@id":"RtlpHeapFatalExceptionFilter"}
+{"/rva":929040,"/size":32,"/vaddr":6443379984,"@id":"RtlpHeapFatalExceptionFilter"}
 {"/rva":286876,"/size":100,"/vaddr":6442737820,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/rva":1181128,"/size":0,"/vaddr":6443632072,"@id":"RtlpRestrictedMapping"}
 {"/rva":1380280,"/size":0,"/vaddr":6443831224,"@id":"RtlpUnloadEventTraceEx"}

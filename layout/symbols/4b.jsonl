@@ -15,12 +15,12 @@
 {"/rva":512256,"/size":32,"/vaddr":6442963200,"@id":"RtlQuerySystemTime"}
 {"/rva":482672,"/size":148,"/vaddr":6442933616,"@id":"RtlWow64GetCpuAreaInfo"}
 {"/rva":425016,"/size":56,"/vaddr":6442875960,"@id":"RtlpAtomMapAtomToHandleEntry"}
-{"/rva":1028936,"/size":40,"/vaddr":6443479880,"@id":"RtlpBreakPointHeap"}
+{"/rva":1029080,"/size":40,"/vaddr":6443480024,"@id":"RtlpBreakPointHeap"}
 {"/rva":163984,"/size":1516,"/vaddr":6442614928,"@id":"RtlpFindAndCommitPages"}
 {"/rva":336284,"/size":164,"/vaddr":6442787228,"@id":"RtlpHpLfhOwnerCleanup"}
 {"/rva":517932,"/size":32,"/vaddr":6442968876,"@id":"RtlpInitializeSecondLevelDir"}
 {"/rva":414960,"/size":336,"/vaddr":6442865904,"@id":"RtlpRemoveUserSubFromNameSub"}
-{"/rva":972408,"/size":568,"/vaddr":6443423352,"@id":"RtlpScanHeapAllocBlocks"}
+{"/rva":972536,"/size":568,"/vaddr":6443423480,"@id":"RtlpScanHeapAllocBlocks"}
 {"/rva":892048,"/size":224,"/vaddr":6443342992,"@id":"RtlpWnfMarkFailure"}
 {"/rva":1082304,"/size":0,"/vaddr":6443533248,"@id":"VrfcoreDllString"}
 {"/rva":683920,"/size":32,"/vaddr":6443134864,"@id":"ZwConnectPort"}

@@ -10,10 +10,10 @@
 {"/rva":683792,"/size":0,"/vaddr":6443134736,"@id":"NtCompareObjects"}
 {"/rva":1080104,"/size":0,"/vaddr":6443531048,"@id":"NtDllName"}
 {"/rva":433928,"/size":56,"/vaddr":6442884872,"@id":"RtlDoesFileExists_UEx"}
-{"/rva":1011732,"/size":40,"/vaddr":6443462676,"@id":"RtlIsAnyDebuggerPresent"}
+{"/rva":1011860,"/size":40,"/vaddr":6443462804,"@id":"RtlIsAnyDebuggerPresent"}
 {"/rva":422592,"/size":504,"/vaddr":6442873536,"@id":"RtlQueryAtomInAtomTable"}
-{"/rva":968544,"/size":176,"/vaddr":6443419488,"@id":"RtlQueryUmsThreadInformation"}
-{"/rva":920824,"/size":572,"/vaddr":6443371768,"@id":"RtlpCreateServerAcl"}
+{"/rva":968672,"/size":176,"/vaddr":6443419616,"@id":"RtlQueryUmsThreadInformation"}
+{"/rva":920860,"/size":672,"/vaddr":6443371804,"@id":"RtlpCreateServerAcl"}
 {"/rva":309256,"/size":144,"/vaddr":6442760200,"@id":"RtlpHpVsChunkSize"}
 {"/rva":351008,"/size":400,"/vaddr":6442801952,"@id":"RtlpValidateAsciiStd3AndLength"}
 {"/procedure_size":24,"/rva":712186,"/size":24,"/vaddr":6443163130,"@id":"TppPoolpReferenceGlobalPool$fin$0"}
@@ -23,4 +23,4 @@
 {"/rva":691280,"/size":32,"/vaddr":6443142224,"@id":"ZwSetHighWaitLowEventPair"}
 {"/rva":1108184,"/size":0,"/vaddr":6443559128,"@id":"__real@4010000000000000"}
 {"/rva":549072,"/size":12,"/vaddr":6443000016,"@id":"_matherr"}
-{"/rva":622928,"/size":0,"/vaddr":6443073872,"@id":"abs"}
+{"/rva":629232,"/size":0,"/vaddr":6443080176,"@id":"abs"}

@@ -9,7 +9,7 @@
 {"/rva":683632,"/size":0,"/vaddr":6443134576,"@id":"NtCommitComplete"}
 {"/rva":678336,"/size":16,"/vaddr":6443129280,"@id":"NtdllButtonWndProc_W"}
 {"/rva":1372352,"/size":0,"/vaddr":6443823296,"@id":"OemDefaultChar"}
-{"/rva":977760,"/size":96,"/vaddr":6443428704,"@id":"RtlGetConsoleSessionForegroundProcessId"}
+{"/rva":977888,"/size":96,"/vaddr":6443428832,"@id":"RtlGetConsoleSessionForegroundProcessId"}
 {"/rva":4704,"/size":216,"/vaddr":6442455648,"@id":"RtlLargeIntegerToChar"}
 {"/rva":871376,"/size":720,"/vaddr":6443322320,"@id":"RtlQuerySecurityObject"}
 {"/rva":561808,"/size":0,"/vaddr":6443012752,"@id":"RtlWow64CallFunction64"}
@@ -22,4 +22,4 @@
 {"/rva":688048,"/size":32,"/vaddr":6443138992,"@id":"ZwOpenResourceManager"}
 {"/rva":1104096,"/size":0,"/vaddr":6443555040,"@id":"__real@3fdca6be4c993b3c"}
 {"/procedure_size":44,"/rva":717978,"/size":44,"/vaddr":6443168922,"@id":"_ctrlfp$filt$0"}
-{"/rva":629008,"/size":16,"/vaddr":6443079952,"@id":"iswalpha"}
+{"/rva":628992,"/size":16,"/vaddr":6443079936,"@id":"iswalpha"}

@@ -12,9 +12,9 @@
 {"/rva":686672,"/size":0,"/vaddr":6443137616,"@id":"NtImpersonateAnonymousToken"}
 {"/rva":510880,"/size":516,"/vaddr":6442961824,"@id":"RtlAcquirePrivilege"}
 {"/rva":437248,"/size":144,"/vaddr":6442888192,"@id":"RtlSidDominatesForTrust"}
-{"/rva":1053908,"/size":1620,"/vaddr":6443504852,"@id":"RtlStackDbStackAdd"}
-{"/rva":980208,"/size":436,"/vaddr":6443431152,"@id":"RtlpGetNtProductTypeFromRegistry"}
-{"/procedure_size":339,"/rva":981756,"/size":339,"/vaddr":6443432700,"@id":"RtlpHeapTrkDumpStacks"}
+{"/rva":1054196,"/size":1620,"/vaddr":6443505140,"@id":"RtlStackDbStackAdd"}
+{"/rva":980336,"/size":436,"/vaddr":6443431280,"@id":"RtlpGetNtProductTypeFromRegistry"}
+{"/procedure_size":339,"/rva":981884,"/size":339,"/vaddr":6443432828,"@id":"RtlpHeapTrkDumpStacks"}
 {"/rva":465552,"/size":48,"/vaddr":6442916496,"@id":"RtlpHpSegVsAllocate"}
 {"/rva":548512,"/size":216,"/vaddr":6442999456,"@id":"RtlpRemoveVectoredHandler"}
 {"/rva":1381540,"/size":0,"/vaddr":6443832484,"@id":"RtlpShutdownProcessFlags"}
