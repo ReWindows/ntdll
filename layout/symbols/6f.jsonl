@@ -6,10 +6,10 @@
 {"/rva":993172,"/size":216,"/vaddr":6443444116,"@id":"RtlpGetUserLocaleName"}
 {"/rva":1415072,"/size":0,"/vaddr":6443866016,"@id":"RtlpIsFlushRequired"}
 {"/rva":1008176,"/size":412,"/vaddr":6443459120,"@id":"RtlpLogExceptionDispatch"}
-{"/rva":925632,"/size":217,"/vaddr":6443376576,"@id":"RtlpNotOwnerCriticalSection"}
+{"/rva":925440,"/size":217,"/vaddr":6443376384,"@id":"RtlpNotOwnerCriticalSection"}
 {"/rva":555020,"/size":756,"/vaddr":6443005964,"@id":"RtlpQueryPseudoEnvironmentVariable"}
 {"/rva":1058588,"/size":708,"/vaddr":6443509532,"@id":"RtlpSubSegmentDebugInitialize"}
 {"/rva":153940,"/size":96,"/vaddr":6442604884,"@id":"TppWaitpValidateWait"}
-{"/rva":886484,"/size":172,"/vaddr":6443337428,"@id":"WerpEscalationIsWMRSendStringSet"}
-{"/rva":1150576,"/size":0,"/vaddr":6443601520,"@id":"__imp_NtClose"}
+{"/rva":886292,"/size":172,"/vaddr":6443337236,"@id":"WerpEscalationIsWMRSendStringSet"}
+{"/rva":1150584,"/size":0,"/vaddr":6443601528,"@id":"__imp_NtClose"}
 {"/rva":600564,"/size":408,"/vaddr":6443051508,"@id":"_wchartodigit"}

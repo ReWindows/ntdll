@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":259852,"/size":236,"@id":"ApiSetpSearchForApiSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823520,"/size":8,"@id":"DbgUiConvertStateChangeStructureEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326132,"/size":348,"@id":"LdrpInitializeTls"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828436,"/size":240,"@id":"LdrpLogDbgPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828244,"/size":240,"@id":"LdrpLogDbgPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643456,"/size":32,"@id":"NtQueryInformationByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142256,"/size":288,"@id":"RtlCompareUnicodeStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1051892,"/size":30,"@id":"RtlDebugSetUserValueHeap$filt$0"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124504,"/size":456,"@id":"RtlpHpLfhSubsegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454924,"/size":528,"@id":"RtlpLoadLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652672,"/size":320,"@id":"RtlpUmsPrimaryContextWrap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971660,"/size":2180,"@id":"RtlpWalkHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971468,"/size":2180,"@id":"RtlpWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365952,"/size":240,"@id":"TpWaitForWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631028,"/size":8,"@id":"_flsbuf"}

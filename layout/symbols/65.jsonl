@@ -5,7 +5,7 @@
 {"/rva":1137912,"/size":0,"/vaddr":6443588856,"@id":"??_C@_0M@CDHNGIPM@?$CFu?4?$CFu?4?$CFu?4?$CFu?$AA@"}
 {"/rva":1204096,"/size":0,"/vaddr":6443655040,"@id":"??_C@_1BK@OFMFMHJP@?$AAV?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl?$AAA?$AAl?$AAl?$AAo?$AAc?$AA?$AA@"}
 {"/rva":1181824,"/size":0,"/vaddr":6443632768,"@id":"??_C@_1JE@LLECADPK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":871848,"/size":112,"/vaddr":6443322792,"@id":"AVrfpEnableHandleVerifier"}
+{"/rva":871656,"/size":112,"/vaddr":6443322600,"@id":"AVrfpEnableHandleVerifier"}
 {"/procedure_size":24,"/rva":1077903,"/size":24,"/vaddr":6443528847,"@id":"EtwpTraceUmMessage$fin$0"}
 {"/rva":514528,"/size":508,"/vaddr":6442965472,"@id":"LdrLoadAlternateResourceModule"}
 {"/rva":650592,"/size":0,"/vaddr":6443101536,"@id":"RcConsolidateFrames"}
@@ -18,7 +18,7 @@
 {"/rva":306688,"/size":52,"/vaddr":6442757632,"@id":"RtlpWnfMetaCallbackProc"}
 {"/rva":291128,"/size":96,"/vaddr":6442742072,"@id":"TpUnreserveTaskPost"}
 {"/rva":357152,"/size":96,"/vaddr":6442808096,"@id":"TppIopFree"}
-{"/rva":883740,"/size":60,"/vaddr":6443334684,"@id":"WerpFreeSid"}
+{"/rva":883548,"/size":60,"/vaddr":6443334492,"@id":"WerpFreeSid"}
 {"/rva":644544,"/size":32,"/vaddr":6443095488,"@id":"ZwRecoverResourceManager"}
 {"/rva":1503832,"/size":0,"/vaddr":6443954776,"@id":"g_LdrpWow64PrepareForDebuggerAttach"}
-{"/rva":589376,"/size":208,"/vaddr":6443040320,"@id":"strncmp"}
+{"/rva":589568,"/size":208,"/vaddr":6443040512,"@id":"strncmp"}

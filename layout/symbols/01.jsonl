@@ -12,7 +12,7 @@
 {"/rva":637856,"/size":0,"/vaddr":6443088800,"@id":"NtCancelSynchronousIoFile"}
 {"/rva":641856,"/size":0,"/vaddr":6443092800,"@id":"NtModifyBootEntry"}
 {"/rva":650592,"/size":432,"/vaddr":6443101536,"@id":"RcFrameConsolidation"}
-{"/rva":961904,"/size":337,"/vaddr":6443412848,"@id":"RtlCompactHeap"}
+{"/rva":961712,"/size":337,"/vaddr":6443412656,"@id":"RtlCompactHeap"}
 {"/procedure_size":30,"/rva":1052275,"/size":30,"/vaddr":6443503219,"@id":"RtlDebugSizeHeap$filt$0"}
 {"/rva":1052344,"/size":104,"/vaddr":6443503288,"@id":"RtlDebugWalkHeap"}
 {"/rva":649136,"/size":112,"/vaddr":6443100080,"@id":"RtlEnclaveCallDispatcher"}
@@ -26,10 +26,10 @@
 {"/rva":1044868,"/size":396,"/vaddr":6443495812,"@id":"RtlpHpTagContextGetTag"}
 {"/rva":475712,"/size":336,"/vaddr":6442926656,"@id":"RtlpHpVsSubsegmentCreate"}
 {"/rva":510364,"/size":164,"/vaddr":6442961308,"@id":"RtlpQueueWaitBlockToSRWLock"}
-{"/rva":934712,"/size":584,"/vaddr":6443385656,"@id":"RtlpValidRelativeAttribute"}
+{"/rva":934520,"/size":584,"/vaddr":6443385464,"@id":"RtlpValidRelativeAttribute"}
 {"/rva":9128,"/size":128,"/vaddr":6442460072,"@id":"TppETWCallbackDequeue"}
 {"/rva":637696,"/size":32,"/vaddr":6443088640,"@id":"ZwAreMappedFilesTheSame"}
 {"/rva":1025376,"/size":864,"/vaddr":6443476320,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/rva":1139384,"/size":0,"/vaddr":6443590328,"@id":"__real@3f9f2d2116f053f2"}
 {"/rva":571696,"/size":48,"/vaddr":6443022640,"@id":"ispunct"}
-{"/rva":584112,"/size":48,"/vaddr":6443035056,"@id":"iswctype"}
+{"/rva":584304,"/size":48,"/vaddr":6443035248,"@id":"iswctype"}

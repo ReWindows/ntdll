@@ -8,7 +8,7 @@
 {"/rva":1158936,"/size":0,"/vaddr":6443609880,"@id":"??_C@_1DG@ENGJHFDI@?$AAP?$AAR?$AAI?$AAV?$AAA?$AAT?$AAE?$AAN?$AAE?$AAT?$AAW?$AAO?$AAR?$AAK?$AAC?$AAL?$AAI?$AAE?$AAN?$AAT?$AAS?$AAE?$AAR?$AAV?$AAE?$AAR?$AA?$AA@"}
 {"/rva":1201240,"/size":0,"/vaddr":6443652184,"@id":"??_C@_1DO@MFJFCHAG@?$AAT?$AAr?$AAa?$AAc?$AAk?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AAR?$AAe?$AAl?$AAe?$AAa?$AAs?$AAe?$AAs?$AA?$AA@"}
 {"/rva":365864,"/size":88,"/vaddr":6442816808,"@id":"LdrpPinNodeRecurse"}
-{"/rva":828676,"/size":456,"/vaddr":6443279620,"@id":"LdrpTryAcquireLoaderLock"}
+{"/rva":828484,"/size":456,"/vaddr":6443279428,"@id":"LdrpTryAcquireLoaderLock"}
 {"/rva":645824,"/size":0,"/vaddr":6443096768,"@id":"NtSetHighEventPair"}
 {"/rva":645856,"/size":0,"/vaddr":6443096800,"@id":"NtSetHighWaitLowEventPair"}
 {"/rva":526576,"/size":68,"/vaddr":6442977520,"@id":"RtlEndEnumerationHashTable"}
@@ -23,4 +23,4 @@
 {"/rva":350048,"/size":112,"/vaddr":6442800992,"@id":"TpWaitForAlpcCompletion"}
 {"/rva":636512,"/size":32,"/vaddr":6443087456,"@id":"ZwAcquireProcessActivityReference"}
 {"/rva":646080,"/size":32,"/vaddr":6443097024,"@id":"ZwSetInformationSymbolicLink"}
-{"/rva":577552,"/size":48,"/vaddr":6443028496,"@id":"_wtoi"}
+{"/rva":577744,"/size":48,"/vaddr":6443028688,"@id":"_wtoi"}

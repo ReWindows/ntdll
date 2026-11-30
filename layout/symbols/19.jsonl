@@ -8,13 +8,13 @@
 {"/rva":638400,"/size":0,"/vaddr":6443089344,"@id":"NtCreateDirectoryObjectEx"}
 {"/rva":646240,"/size":0,"/vaddr":6443097184,"@id":"NtSetInformationWorkerFactory"}
 {"/rva":651184,"/size":48,"/vaddr":6443102128,"@id":"RtlCompareMemoryUlong"}
-{"/rva":935520,"/size":192,"/vaddr":6443386464,"@id":"RtlEmptyAtomTable"}
+{"/rva":935328,"/size":192,"/vaddr":6443386272,"@id":"RtlEmptyAtomTable"}
 {"/rva":525648,"/size":160,"/vaddr":6442976592,"@id":"RtlEqualString"}
-{"/rva":940160,"/size":64,"/vaddr":6443391104,"@id":"RtlFindLongestRunClear"}
+{"/rva":939968,"/size":64,"/vaddr":6443390912,"@id":"RtlFindLongestRunClear"}
 {"/rva":246176,"/size":136,"/vaddr":6442697120,"@id":"RtlGetFullPathName_UEx"}
-{"/rva":962336,"/size":128,"/vaddr":6443413280,"@id":"RtlGetProcessHeaps"}
+{"/rva":962144,"/size":128,"/vaddr":6443413088,"@id":"RtlGetProcessHeaps"}
 {"/rva":310688,"/size":80,"/vaddr":6442761632,"@id":"RtlSetEnvironmentVariable"}
-{"/rva":917792,"/size":144,"/vaddr":6443368736,"@id":"RtlSidEqualLevel"}
+{"/rva":917600,"/size":144,"/vaddr":6443368544,"@id":"RtlSidEqualLevel"}
 {"/procedure_size":109,"/rva":997116,"/size":109,"/vaddr":6443448060,"@id":"RtlpHeapTrkGenerateHashRandoms"}
 {"/rva":421192,"/size":312,"/vaddr":6442872136,"@id":"SwapSplayLinks"}
 {"/rva":352992,"/size":320,"/vaddr":6442803936,"@id":"TpSimpleTryPost"}

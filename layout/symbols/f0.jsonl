@@ -11,8 +11,8 @@
 {"/rva":260720,"/size":48,"/vaddr":6442711664,"@id":"RtlDosPathNameToNtPathName_U_WithStatus"}
 {"/rva":525216,"/size":64,"/vaddr":6442976160,"@id":"RtlFreeUserStack"}
 {"/rva":297200,"/size":16,"/vaddr":6442748144,"@id":"RtlWnfDllUnloadCallback"}
-{"/rva":976336,"/size":588,"/vaddr":6443427280,"@id":"RtlpCopyLegacyContextArm64"}
-{"/rva":923812,"/size":448,"/vaddr":6443374756,"@id":"RtlpFilterSacl"}
+{"/rva":976144,"/size":588,"/vaddr":6443427088,"@id":"RtlpCopyLegacyContextArm64"}
+{"/rva":923620,"/size":448,"/vaddr":6443374564,"@id":"RtlpFilterSacl"}
 {"/procedure_size":32,"/rva":661616,"/size":32,"/vaddr":6443112560,"@id":"RtlpReAllocateHeap$filt$0"}
 {"/rva":159808,"/size":912,"/vaddr":6442610752,"@id":"TppCallbackEpilog"}
 {"/rva":510640,"/size":64,"/vaddr":6442961584,"@id":"TppSimplepFree"}

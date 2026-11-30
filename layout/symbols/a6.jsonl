@@ -3,7 +3,7 @@
 {"/rva":1422688,"/size":0,"/vaddr":6443873632,"@id":"AVrfpVerifierLock"}
 {"/rva":1076980,"/size":92,"/vaddr":6443527924,"@id":"EtwpRegisterPrivateSession"}
 {"/rva":498672,"/size":96,"/vaddr":6442949616,"@id":"LdrDisableThreadCalloutsForDll"}
-{"/rva":837104,"/size":264,"/vaddr":6443288048,"@id":"LdrInitShimEngineDynamic"}
+{"/rva":836912,"/size":264,"/vaddr":6443287856,"@id":"LdrInitShimEngineDynamic"}
 {"/rva":294496,"/size":560,"/vaddr":6442745440,"@id":"LdrShutdownProcess"}
 {"/rva":245356,"/size":164,"/vaddr":6442696300,"@id":"LdrpAppendUnicodeStringToFilenameBuffer"}
 {"/rva":464800,"/size":44,"/vaddr":6442915744,"@id":"LdrpCondenseGraph"}
@@ -19,14 +19,14 @@
 {"/rva":223216,"/size":448,"/vaddr":6442674160,"@id":"RtlCultureNameToLCID"}
 {"/procedure_size":39,"/rva":1051922,"/size":39,"/vaddr":6443502866,"@id":"RtlDebugSetUserValueHeap$fin$1"}
 {"/rva":482832,"/size":304,"/vaddr":6442933776,"@id":"RtlSleepConditionVariableCS"}
-{"/rva":952880,"/size":176,"/vaddr":6443403824,"@id":"RtlpCompareConfigNodeWithSpec"}
+{"/rva":952688,"/size":176,"/vaddr":6443403632,"@id":"RtlpCompareConfigNodeWithSpec"}
 {"/rva":486288,"/size":448,"/vaddr":6442937232,"@id":"RtlpCreateNewDirectoryReference"}
 {"/rva":1431576,"/size":0,"/vaddr":6443882520,"@id":"RtlpHeapStackTraceLog"}
 {"/procedure_size":296,"/rva":995856,"/size":296,"/vaddr":6443446800,"@id":"RtlpHeapTrkAllocCacheAligned"}
 {"/rva":1034444,"/size":288,"/vaddr":6443485388,"@id":"RtlpHpStackTraceAddStack"}
 {"/rva":387592,"/size":156,"/vaddr":6442838536,"@id":"RtlpHpVaMgrRegionAllocate"}
 {"/rva":1018780,"/size":300,"/vaddr":6443469724,"@id":"RtlpMuiRegGetFallbackInstalledLanguageInfoByLangId"}
-{"/rva":893288,"/size":184,"/vaddr":6443344232,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
+{"/rva":893096,"/size":184,"/vaddr":6443344040,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
 {"/rva":354768,"/size":32,"/vaddr":6442805712,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/rva":423408,"/size":272,"/vaddr":6442874352,"@id":"TpCallbackIndependent"}
 {"/rva":9772,"/size":104,"/vaddr":6442460716,"@id":"TppETWTimerSetNtTimer"}

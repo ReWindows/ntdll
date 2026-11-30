@@ -11,11 +11,11 @@
 {"/rva":643584,"/size":0,"/vaddr":6443094528,"@id":"NtQueryInformationResourceManager"}
 {"/rva":647360,"/size":0,"/vaddr":6443098304,"@id":"NtThawTransactions"}
 {"/rva":1430104,"/size":0,"/vaddr":6443881048,"@id":"RtlCriticalSectionLock"}
-{"/rva":946576,"/size":320,"/vaddr":6443397520,"@id":"RtlQueryRegistryValueWithFallback"}
+{"/rva":946384,"/size":320,"/vaddr":6443397328,"@id":"RtlQueryRegistryValueWithFallback"}
 {"/rva":631872,"/size":128,"/vaddr":6443082816,"@id":"RtlRaiseStatus"}
 {"/rva":1067180,"/size":428,"/vaddr":6443518124,"@id":"RtlpHpOptIntoSegmentHeap"}
 {"/rva":1036196,"/size":112,"/vaddr":6443487140,"@id":"RtlpHpStackTraceConfig"}
-{"/rva":856496,"/size":880,"/vaddr":6443307440,"@id":"RtlpProcessReflectionStartup"}
+{"/rva":856304,"/size":880,"/vaddr":6443307248,"@id":"RtlpProcessReflectionStartup"}
 {"/rva":1115824,"/size":0,"/vaddr":6443566768,"@id":"RtlpTpWorkTaskCallbacks"}
 {"/rva":1014632,"/size":52,"/vaddr":6443465576,"@id":"RtlpTraceDatabaseFree"}
 {"/rva":637056,"/size":32,"/vaddr":6443088000,"@id":"ZwAlpcConnectPortEx"}

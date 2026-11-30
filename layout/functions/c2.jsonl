@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32736,"/size":80,"@id":"EtwUnregisterTraceGuids"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533024,"/size":24,"@id":"LdrSetDllManifestProber"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832464,"/size":404,"@id":"LdrpCheckComponentOnDemandEtwEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831080,"/size":408,"@id":"LdrpCorFixupImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843184,"/size":8251,"@id":"LdrpInitializeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832272,"/size":404,"@id":"LdrpCheckComponentOnDemandEtwEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830888,"/size":408,"@id":"LdrpCorFixupImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842992,"/size":8251,"@id":"LdrpInitializeProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635312,"/size":32,"@id":"NtAdjustPrivilegesToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636288,"/size":32,"@id":"NtSetValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632960,"/size":16,"@id":"NtdllDispatchMessage_A"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":526768,"/size":80,"@id":"RtlpGetLCIDFromLangInfoNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569600,"/size":32,"@id":"__raise_securityfailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606308,"/size":32,"@id":"_set_statfp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575768,"/size":232,"@id":"_vsnwprintf_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":577376,"/size":48,"@id":"_wcsupr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575960,"/size":232,"@id":"_vsnwprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":577568,"/size":48,"@id":"_wcsupr"}

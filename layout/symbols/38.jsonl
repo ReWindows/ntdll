@@ -2,7 +2,7 @@
 {"/rva":1181008,"/size":0,"/vaddr":6443631952,"@id":"??_C@_1BC@GIBDEHH@?$AAN?$AAo?$AAt?$AAe?$AAb?$AAo?$AAo?$AAk?$AA?$AA@"}
 {"/rva":1218320,"/size":0,"/vaddr":6443669264,"@id":"??_C@_1BG@GKLECEJI@?$AA?2?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4?$AA?2?$AA?$AA@"}
 {"/rva":1241296,"/size":0,"/vaddr":6443692240,"@id":"??_C@_1DM@IMCLLIIF@?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?$AA@"}
-{"/rva":872228,"/size":360,"/vaddr":6443323172,"@id":"AVrfpFindClosestThunkDuplicate"}
+{"/rva":872036,"/size":360,"/vaddr":6443322980,"@id":"AVrfpFindClosestThunkDuplicate"}
 {"/rva":33408,"/size":48,"/vaddr":6442484352,"@id":"EtwTraceMessage"}
 {"/rva":1430416,"/size":0,"/vaddr":6443881360,"@id":"EtwpRegisterTpInitOnce"}
 {"/rva":453680,"/size":132,"/vaddr":6442904624,"@id":"GetLCIDFromLangListNode"}
@@ -10,9 +10,9 @@
 {"/rva":634992,"/size":0,"/vaddr":6443085936,"@id":"NtOpenSection"}
 {"/rva":642944,"/size":0,"/vaddr":6443093888,"@id":"NtPrivilegeCheck"}
 {"/rva":1090944,"/size":256,"/vaddr":6443541888,"@id":"PsspCaptureImageInformation"}
-{"/procedure_size":16,"/rva":980432,"/size":16,"/vaddr":6443431376,"@id":"RtlDeleteUmsThreadContext$fin$0"}
+{"/procedure_size":16,"/rva":980240,"/size":16,"/vaddr":6443431184,"@id":"RtlDeleteUmsThreadContext$fin$0"}
 {"/rva":382016,"/size":548,"/vaddr":6442832960,"@id":"RtlDestroyHeap"}
-{"/rva":941568,"/size":48,"/vaddr":6443392512,"@id":"RtlNumberOfClearBitsInRange"}
+{"/rva":941376,"/size":48,"/vaddr":6443392320,"@id":"RtlNumberOfClearBitsInRange"}
 {"/rva":527328,"/size":96,"/vaddr":6442978272,"@id":"RtlStartRXact"}
 {"/rva":380376,"/size":112,"/vaddr":6442831320,"@id":"RtlStringCbPrintfA"}
 {"/rva":1503912,"/size":0,"/vaddr":6443954856,"@id":"RtlpDynamicFunctionTable"}
@@ -20,6 +20,6 @@
 {"/rva":1038040,"/size":496,"/vaddr":6443488984,"@id":"RtlpHpStackTraceSerializeRemote"}
 {"/rva":1041184,"/size":168,"/vaddr":6443492128,"@id":"RtlpLogHeapReallocateEvent"}
 {"/rva":1018576,"/size":52,"/vaddr":6443469520,"@id":"RtlpMuiRegCreateRegistryInfo"}
-{"/rva":957392,"/size":0,"/vaddr":6443408336,"@id":"RtlpSetPreferredUILanguages"}
+{"/rva":957200,"/size":0,"/vaddr":6443408144,"@id":"RtlpSetPreferredUILanguages"}
 {"/rva":640576,"/size":32,"/vaddr":6443091520,"@id":"ZwFreeUserPhysicalPages"}
 {"/rva":1503728,"/size":0,"/vaddr":6443954672,"@id":"g_pfnSE_GetProcAddressForCaller"}

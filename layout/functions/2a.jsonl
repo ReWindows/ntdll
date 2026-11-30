@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":647744,"/size":32,"@id":"NtUpdateWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1089480,"/size":340,"@id":"PsspCaptureIptTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422876,"/size":180,"@id":"RebalanceNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926992,"/size":384,"@id":"RtlAddCompoundAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926800,"/size":384,"@id":"RtlAddCompoundAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403236,"/size":572,"@id":"RtlCSparseBitmapFindBitSetCapped"}
-{"/cfg_edges":[],"/instructions":[],"/rva":944352,"/size":352,"@id":"RtlCreateBootStatusDataFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":944160,"/size":352,"@id":"RtlCreateBootStatusDataFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327984,"/size":464,"@id":"RtlFlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126688,"/size":496,"@id":"RtlpEnterCriticalSectionContended"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1033108,"/size":160,"@id":"RtlpHeapLogRangeRelease"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":668834,"/size":28,"@id":"TppPoolAddWorker$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663253,"/size":33,"@id":"TppWorkerThread$fin$9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571552,"/size":48,"@id":"isgraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589584,"/size":368,"@id":"strncpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589776,"/size":368,"@id":"strncpy"}

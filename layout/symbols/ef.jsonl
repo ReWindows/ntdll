@@ -6,7 +6,7 @@
 {"/rva":1195952,"/size":0,"/vaddr":6443646896,"@id":"??_C@_1KC@OALGIEOE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":648320,"/size":0,"/vaddr":6443099264,"@id":"ExpInterlockedFlushSList"}
 {"/rva":824656,"/size":16,"/vaddr":6443275600,"@id":"LdrCallEnclave"}
-{"/rva":906656,"/size":8,"/vaddr":6443357600,"@id":"LdrProcessRelocationBlockEx"}
+{"/rva":906464,"/size":8,"/vaddr":6443357408,"@id":"LdrProcessRelocationBlockEx"}
 {"/rva":271876,"/size":92,"/vaddr":6442722820,"@id":"LdrpIsSecurityEtwLoggingEnabled"}
 {"/rva":1430560,"/size":0,"/vaddr":6443881504,"@id":"LdrpVehLock"}
 {"/rva":1426272,"/size":0,"/vaddr":6443877216,"@id":"PebLdr"}
@@ -14,9 +14,9 @@
 {"/rva":392256,"/size":32,"/vaddr":6442843200,"@id":"RtlFlushHeaps"}
 {"/rva":822192,"/size":352,"/vaddr":6443273136,"@id":"RtlReadThreadProfilingData"}
 {"/rva":569184,"/size":128,"/vaddr":6443020128,"@id":"RtlResetNtUserPfn"}
-{"/rva":965488,"/size":304,"/vaddr":6443416432,"@id":"RtlValidateProcessHeaps"}
-{"/rva":965792,"/size":8,"/vaddr":6443416736,"@id":"RtlWalkHeap"}
-{"/rva":877632,"/size":48,"/vaddr":6443328576,"@id":"RtlWow64GetThreadContext"}
+{"/rva":965296,"/size":304,"/vaddr":6443416240,"@id":"RtlValidateProcessHeaps"}
+{"/rva":965600,"/size":8,"/vaddr":6443416544,"@id":"RtlWalkHeap"}
+{"/rva":877440,"/size":48,"/vaddr":6443328384,"@id":"RtlWow64GetThreadContext"}
 {"/rva":406484,"/size":100,"/vaddr":6442857428,"@id":"RtlpHpLargeAllocSetExtraPresent"}
 {"/rva":1070020,"/size":116,"/vaddr":6443520964,"@id":"RtlpHpLargeAllocationProtect"}
 {"/rva":567700,"/size":348,"/vaddr":6443018644,"@id":"RtlpLoadInstallLanguageFallback"}
@@ -27,4 +27,4 @@
 {"/rva":380576,"/size":0,"/vaddr":6442831520,"@id":"WinSqmCommonDatapointDelete"}
 {"/rva":644288,"/size":32,"/vaddr":6443095232,"@id":"ZwQueryTimerResolution"}
 {"/rva":1030760,"/size":316,"/vaddr":6443481704,"@id":"_RtlpMuiRegValidatePartialLanguage"}
-{"/rva":576192,"/size":128,"/vaddr":6443027136,"@id":"_wcslwr_s"}
+{"/rva":576384,"/size":128,"/vaddr":6443027328,"@id":"_wcslwr_s"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":409456,"/size":592,"@id":"CountUTF8ToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242784,"/size":184,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248160,"/size":480,"@id":"RtlFindActivationContextSectionGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":975040,"/size":32,"@id":"RtlGetExtendedFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":974848,"/size":32,"@id":"RtlGetExtendedFeaturesMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566496,"/size":416,"@id":"RtlInitializeRXact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265208,"/size":140,"@id":"RtlUnicodeStringCat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262884,"/size":128,"@id":"RtlUnicodeStringCopy"}
@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1003591,"/size":58,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184292,"/size":364,"@id":"SbpDetermineDllContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527056,"/size":144,"@id":"TppCritResetThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584944,"/size":224,"@id":"mbstowcs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":585136,"/size":224,"@id":"mbstowcs"}

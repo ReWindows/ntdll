@@ -6,8 +6,8 @@
 {"/rva":466672,"/size":96,"/vaddr":6442917616,"@id":"AlpcGetHeaderSize"}
 {"/rva":1077968,"/size":512,"/vaddr":6443528912,"@id":"EtwpUpdateUmLogger"}
 {"/rva":824912,"/size":128,"/vaddr":6443275856,"@id":"LdrDeleteEnclave"}
-{"/rva":900304,"/size":0,"/vaddr":6443351248,"@id":"LdrOpenImageFileOptionsKey"}
-{"/procedure_size":27,"/rva":898924,"/size":27,"/vaddr":6443349868,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
+{"/rva":900112,"/size":0,"/vaddr":6443351056,"@id":"LdrOpenImageFileOptionsKey"}
+{"/procedure_size":27,"/rva":898732,"/size":27,"/vaddr":6443349676,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
 {"/rva":1004576,"/size":40,"/vaddr":6443455520,"@id":"NormBuffer__LastStartBase"}
 {"/rva":645088,"/size":0,"/vaddr":6443096032,"@id":"NtResumeProcess"}
 {"/rva":646880,"/size":0,"/vaddr":6443097824,"@id":"NtSetWnfProcessNotificationEvent"}

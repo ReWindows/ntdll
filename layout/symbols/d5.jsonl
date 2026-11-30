@@ -8,7 +8,7 @@
 {"/rva":554656,"/size":256,"/vaddr":6443005600,"@id":"LdrFlushAlternateResourceModules"}
 {"/rva":641728,"/size":0,"/vaddr":6443092672,"@id":"NtManagePartition"}
 {"/rva":1088976,"/size":504,"/vaddr":6443539920,"@id":"PsspCaptureHandleTrace"}
-{"/rva":973840,"/size":528,"/vaddr":6443424784,"@id":"RtlCompareAltitudes"}
+{"/rva":973648,"/size":528,"/vaddr":6443424592,"@id":"RtlCompareAltitudes"}
 {"/rva":1068492,"/size":416,"/vaddr":6443519436,"@id":"RtlpHpLfhSubsegmentAllocateBlock"}
 {"/rva":1021476,"/size":32,"/vaddr":6443472420,"@id":"RtlpMuiRegGrowLanguageList"}
 {"/rva":1425080,"/size":0,"/vaddr":6443876024,"@id":"RtlpTimeoutDisable"}
@@ -21,4 +21,4 @@
 {"/rva":642720,"/size":32,"/vaddr":6443093664,"@id":"ZwOpenTransaction"}
 {"/rva":643616,"/size":32,"/vaddr":6443094560,"@id":"ZwQueryInformationTransaction"}
 {"/rva":572224,"/size":28,"/vaddr":6443023168,"@id":"_ultoa"}
-{"/rva":896576,"/size":32,"/vaddr":6443347520,"@id":"vDbgPrintExWithPrefix"}
+{"/rva":896384,"/size":32,"/vaddr":6443347328,"@id":"vDbgPrintExWithPrefix"}

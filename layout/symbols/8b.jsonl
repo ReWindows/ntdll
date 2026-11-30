@@ -14,14 +14,14 @@
 {"/rva":637920,"/size":0,"/vaddr":6443088864,"@id":"NtCancelWaitCompletionPacket"}
 {"/rva":644384,"/size":0,"/vaddr":6443095328,"@id":"NtQueueApcThreadEx"}
 {"/rva":632688,"/size":16,"/vaddr":6443083632,"@id":"NtdllListBoxWndProc_W"}
-{"/rva":928600,"/size":248,"/vaddr":6443379544,"@id":"RtlFindAceBySid"}
-{"/rva":916928,"/size":16,"/vaddr":6443367872,"@id":"RtlOwnerAcesPresent"}
+{"/rva":928408,"/size":248,"/vaddr":6443379352,"@id":"RtlFindAceBySid"}
+{"/rva":916736,"/size":16,"/vaddr":6443367680,"@id":"RtlOwnerAcesPresent"}
 {"/rva":525856,"/size":176,"/vaddr":6442976800,"@id":"RtlReleasePrivilege"}
 {"/rva":553584,"/size":384,"/vaddr":6443004528,"@id":"RtlSelfRelativeToAbsoluteSD2"}
 {"/rva":154944,"/size":100,"/vaddr":6442605888,"@id":"RtlSetThreadWorkOnBehalfTicket"}
 {"/rva":502320,"/size":80,"/vaddr":6442953264,"@id":"RtlValidateUnicodeString"}
 {"/rva":477324,"/size":228,"/vaddr":6442928268,"@id":"RtlpExtendLowFragHeapSegment"}
-{"/rva":945588,"/size":352,"/vaddr":6443396532,"@id":"RtlpGetBootStatusPathFromRegistry"}
+{"/rva":945396,"/size":352,"/vaddr":6443396340,"@id":"RtlpGetBootStatusPathFromRegistry"}
 {"/rva":201120,"/size":160,"/vaddr":6442652064,"@id":"RtlpGetSystemDefaultUILanguage"}
 {"/rva":391376,"/size":632,"/vaddr":6442842320,"@id":"RtlpHpHeapDestroy"}
 {"/rva":506368,"/size":48,"/vaddr":6442957312,"@id":"RtlpHpLfhSubsegmentSetOwner"}

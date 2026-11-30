@@ -7,12 +7,12 @@
 {"/rva":208160,"/size":148,"/vaddr":6442659104,"@id":"LdrFindResource_U"}
 {"/rva":1429408,"/size":0,"/vaddr":6443880352,"@id":"LdrpManifestProberRoutine"}
 {"/rva":644544,"/size":0,"/vaddr":6443095488,"@id":"NtRecoverResourceManager"}
-{"/rva":942768,"/size":304,"/vaddr":6443393712,"@id":"RtlAssert"}
+{"/rva":942576,"/size":304,"/vaddr":6443393520,"@id":"RtlAssert"}
 {"/rva":306916,"/size":156,"/vaddr":6442757860,"@id":"RtlQueryApplicationKeyOption"}
 {"/rva":539072,"/size":44,"/vaddr":6442990016,"@id":"RtlSetSystemBootStatus"}
 {"/rva":1430344,"/size":0,"/vaddr":6443881288,"@id":"RtlpHpTagInitVar"}
 {"/rva":1020548,"/size":280,"/vaddr":6443471492,"@id":"RtlpMuiRegGetInstalledLanguageInfoByIndex"}
-{"/rva":970312,"/size":232,"/vaddr":6443421256,"@id":"RtlpQueryMemoryUsageHeap"}
+{"/rva":970120,"/size":232,"/vaddr":6443421064,"@id":"RtlpQueryMemoryUsageHeap"}
 {"/rva":539116,"/size":80,"/vaddr":6442990060,"@id":"RtlpSystemBootStatusRequest"}
 {"/rva":636288,"/size":32,"/vaddr":6443087232,"@id":"ZwSetValueKey"}
-{"/rva":589984,"/size":176,"/vaddr":6443040928,"@id":"strpbrk"}
+{"/rva":590176,"/size":176,"/vaddr":6443041120,"@id":"strpbrk"}

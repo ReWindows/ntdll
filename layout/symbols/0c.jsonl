@@ -1,6 +1,6 @@
 {"/rva":1248808,"/size":0,"/vaddr":6443699752,"@id":"??_C@_0BE@BFJGGNKO@RtlSetUserFlagsHeap?$AA@"}
 {"/rva":1149104,"/size":0,"/vaddr":6443600048,"@id":"??_C@_0ED@FEOEIEEN@DllMain?5of?5MSCOREE?5?$CIor?5its?5depen@"}
-{"/rva":1251752,"/size":0,"/vaddr":6443702696,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
+{"/rva":1251736,"/size":0,"/vaddr":6443702680,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":1218488,"/size":0,"/vaddr":6443669432,"@id":"??_C@_1BC@PBPPGPAN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":1204328,"/size":0,"/vaddr":6443655272,"@id":"??_C@_1BM@IPPIJOJD@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAb?$AAu?$AAg?$AA?$AA@"}
 {"/rva":1129984,"/size":0,"/vaddr":6443580928,"@id":"??_C@_1BO@FFPNCKK@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?9?$AA?$CF?$AAu?$AA?$AA@"}
@@ -13,7 +13,7 @@
 {"/rva":638944,"/size":0,"/vaddr":6443089888,"@id":"NtCreatePrivateNamespace"}
 {"/rva":647808,"/size":0,"/vaddr":6443098752,"@id":"NtWaitForAlertByThreadId"}
 {"/rva":260672,"/size":48,"/vaddr":6442711616,"@id":"RtlIsDosDeviceName_U"}
-{"/rva":936048,"/size":96,"/vaddr":6443386992,"@id":"RtlResetMemoryBlockLookaside"}
+{"/rva":935856,"/size":96,"/vaddr":6443386800,"@id":"RtlResetMemoryBlockLookaside"}
 {"/rva":331968,"/size":156,"/vaddr":6442782912,"@id":"RtlSetBits"}
 {"/rva":449616,"/size":144,"/vaddr":6442900560,"@id":"RtlpComputeSearchPath"}
 {"/rva":225628,"/size":684,"/vaddr":6442676572,"@id":"RtlpGenerateInheritedAce"}
@@ -23,5 +23,5 @@
 {"/rva":462688,"/size":192,"/vaddr":6442913632,"@id":"SbAtomicCaptureContextGuid"}
 {"/rva":638304,"/size":32,"/vaddr":6443089248,"@id":"ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
 {"/rva":639776,"/size":32,"/vaddr":6443090720,"@id":"ZwDeleteKey"}
-{"/rva":577632,"/size":32,"/vaddr":6443028576,"@id":"_wtol"}
+{"/rva":577824,"/size":32,"/vaddr":6443028768,"@id":"_wtol"}
 {"/rva":1503760,"/size":0,"/vaddr":6443954704,"@id":"g_pfnSE_ShimDllLoaded"}

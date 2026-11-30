@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1077927,"/size":38,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266072,"/size":380,"@id":"LdrpAllocateModuleEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831952,"/size":288,"@id":"LdrpHandleUnprotectedDelayLoad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851828,"/size":468,"@id":"LdrpIsVerifierActivationFilterMatched"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836012,"/size":300,"@id":"LdrpLogVerifyAlternateResourceModuleWithServiceChecksumFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831760,"/size":288,"@id":"LdrpHandleUnprotectedDelayLoad"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851636,"/size":468,"@id":"LdrpIsVerifierActivationFilterMatched"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835820,"/size":300,"@id":"LdrpLogVerifyAlternateResourceModuleWithServiceChecksumFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638144,"/size":32,"@id":"NtCompareSigningLevels"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633840,"/size":32,"@id":"NtEnumerateValueKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643104,"/size":32,"@id":"NtPulseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647392,"/size":32,"@id":"NtTraceControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853480,"/size":40,"@id":"NtdllpReallocateStringRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853288,"/size":40,"@id":"NtdllpReallocateStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512608,"/size":28,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663596,"/size":43,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1048902,"/size":39,"@id":"RtlDebugFreeHeap$fin$1"}
