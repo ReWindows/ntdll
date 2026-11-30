@@ -4,7 +4,7 @@
 {"/rva":366796,"/size":980,"/vaddr":6442817740,"@id":"EvtIntReportEventWorker"}
 {"/rva":187000,"/size":288,"/vaddr":6442637944,"@id":"LdrpPrepareModuleForExecution"}
 {"/rva":691600,"/size":0,"/vaddr":6443142544,"@id":"NtQuerySystemEnvironmentValue"}
-{"/rva":1071008,"/size":136,"/vaddr":6443521952,"@id":"ResCCultureMapPopulate"}
+{"/rva":1071200,"/size":136,"/vaddr":6443522144,"@id":"ResCCultureMapPopulate"}
 {"/rva":387280,"/size":32,"/vaddr":6442838224,"@id":"RtlCreateEnvironment"}
 {"/rva":1086080,"/size":0,"/vaddr":6443537024,"@id":"RtlDecompressBufferProcs"}
 {"/rva":194400,"/size":268,"/vaddr":6442645344,"@id":"RtlInsertInvertedFunctionTable"}
@@ -17,7 +17,7 @@
 {"/rva":1083136,"/size":0,"/vaddr":6443534080,"@id":"TppSimplepCleanupGroupMemberVFuncs"}
 {"/rva":548112,"/size":0,"/vaddr":6442999056,"@id":"WinSqmSetDWORD64"}
 {"/rva":682624,"/size":32,"/vaddr":6443133568,"@id":"ZwOpenFile"}
-{"/rva":1063456,"/size":76,"/vaddr":6443514400,"@id":"_ResCloseHandle"}
+{"/rva":1063648,"/size":76,"/vaddr":6443514592,"@id":"_ResCloseHandle"}
 {"/rva":1112112,"/size":0,"/vaddr":6443563056,"@id":"__real@3dd0b4611a600000"}
 {"/rva":1108000,"/size":0,"/vaddr":6443558944,"@id":"__real@3ff921fb54442d18"}
 {"/rva":631184,"/size":32,"/vaddr":6443082128,"@id":"iswascii"}

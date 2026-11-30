@@ -15,9 +15,9 @@
 {"/rva":693520,"/size":0,"/vaddr":6443144464,"@id":"NtSetInformationToken"}
 {"/rva":553232,"/size":48,"/vaddr":6443004176,"@id":"RtlConvertExclusiveToShared"}
 {"/rva":1361424,"/size":0,"/vaddr":6443812368,"@id":"RtlCriticalSectionList"}
-{"/procedure_size":39,"/rva":1028022,"/size":39,"/vaddr":6443478966,"@id":"RtlDebugReAllocateHeap$fin$1"}
+{"/procedure_size":39,"/rva":1028006,"/size":39,"/vaddr":6443478950,"@id":"RtlDebugReAllocateHeap$fin$1"}
 {"/rva":176192,"/size":240,"/vaddr":6442627136,"@id":"RtlInitializeResource"}
-{"/rva":1049472,"/size":112,"/vaddr":6443500416,"@id":"RtlSparseBitmapCtxCleanup"}
+{"/rva":1049664,"/size":112,"/vaddr":6443500608,"@id":"RtlSparseBitmapCtxCleanup"}
 {"/rva":358268,"/size":140,"/vaddr":6442809212,"@id":"RtlStringCbCatW"}
 {"/rva":9440,"/size":120,"/vaddr":6442460384,"@id":"RtlTpETWCallbackDequeue"}
 {"/procedure_size":82,"/rva":712332,"/size":82,"/vaddr":6443163276,"@id":"RtlpReAllocateHeap$fin$5"}

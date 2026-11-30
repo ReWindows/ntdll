@@ -13,14 +13,14 @@
 {"/procedure_size":16,"/rva":968576,"/size":16,"/vaddr":6443419520,"@id":"RtlDeleteUmsThreadContext$fin$0"}
 {"/rva":335952,"/size":516,"/vaddr":6442786896,"@id":"RtlDestroyHeap"}
 {"/rva":935792,"/size":48,"/vaddr":6443386736,"@id":"RtlNumberOfClearBitsInRange"}
-{"/rva":1049584,"/size":48,"/vaddr":6443500528,"@id":"RtlSparseBitmapCtxClearBitsEx"}
+{"/rva":1049776,"/size":48,"/vaddr":6443500720,"@id":"RtlSparseBitmapCtxClearBitsEx"}
 {"/rva":538304,"/size":96,"/vaddr":6442989248,"@id":"RtlStartRXact"}
 {"/rva":535860,"/size":124,"/vaddr":6442986804,"@id":"RtlStringCbPrintfA"}
 {"/rva":1454712,"/size":0,"/vaddr":6443905656,"@id":"RtlpDynamicFunctionTable"}
 {"/rva":310904,"/size":120,"/vaddr":6442761848,"@id":"RtlpFindEntry"}
 {"/rva":320564,"/size":136,"/vaddr":6442771508,"@id":"RtlpHpCompact"}
 {"/rva":319212,"/size":732,"/vaddr":6442770156,"@id":"RtlpHpSegWalkHeap"}
-{"/rva":1018112,"/size":488,"/vaddr":6443469056,"@id":"RtlpHpStackTraceSerializeRemote"}
+{"/rva":1018096,"/size":488,"/vaddr":6443469040,"@id":"RtlpHpStackTraceSerializeRemote"}
 {"/rva":1000304,"/size":56,"/vaddr":6443451248,"@id":"RtlpMuiRegCreateRegistryInfo"}
 {"/rva":950000,"/size":0,"/vaddr":6443400944,"@id":"RtlpSetPreferredUILanguages"}
 {"/rva":688176,"/size":32,"/vaddr":6443139120,"@id":"ZwFreeUserPhysicalPages"}

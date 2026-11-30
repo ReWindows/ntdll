@@ -11,13 +11,13 @@
 {"/rva":1150992,"/size":0,"/vaddr":6443601936,"@id":"LeapYearDayToMonth"}
 {"/rva":527328,"/size":48,"/vaddr":6442978272,"@id":"RtlAddressInSectionTable"}
 {"/rva":1123216,"/size":0,"/vaddr":6443574160,"@id":"RtlCrc32Table"}
-{"/procedure_size":39,"/rva":1025700,"/size":39,"/vaddr":6443476644,"@id":"RtlDebugCreateTagHeap$fin$1"}
+{"/procedure_size":39,"/rva":1025684,"/size":39,"/vaddr":6443476628,"@id":"RtlDebugCreateTagHeap$fin$1"}
 {"/rva":500880,"/size":64,"/vaddr":6442951824,"@id":"RtlFreeSid"}
 {"/rva":56672,"/size":128,"/vaddr":6442507616,"@id":"RtlGetAppContainerSidType"}
 {"/rva":473664,"/size":144,"/vaddr":6442924608,"@id":"RtlPrefixString"}
 {"/rva":526912,"/size":416,"/vaddr":6442977856,"@id":"RtlQueryActivationContextApplicationSettings"}
 {"/procedure_size":27,"/rva":867062,"/size":27,"/vaddr":6443318006,"@id":"RtlQueryCriticalSectionOwner$fin$0"}
-{"/rva":1050048,"/size":224,"/vaddr":6443500992,"@id":"RtlSparseBitmapCtxMetadataForBit"}
+{"/rva":1050240,"/size":224,"/vaddr":6443501184,"@id":"RtlSparseBitmapCtxMetadataForBit"}
 {"/rva":992784,"/size":576,"/vaddr":6443443728,"@id":"RtlStdInitializeStackDatabase"}
 {"/rva":904000,"/size":80,"/vaddr":6443354944,"@id":"RtlValidProcessProtection"}
 {"/rva":1373828,"/size":0,"/vaddr":6443824772,"@id":"RtlpDiskSpeedPolicy"}
@@ -27,5 +27,5 @@
 {"/rva":689264,"/size":32,"/vaddr":6443140208,"@id":"ZwMakeTemporaryObject"}
 {"/rva":689616,"/size":32,"/vaddr":6443140560,"@id":"ZwOpenEventPair"}
 {"/rva":689904,"/size":32,"/vaddr":6443140848,"@id":"ZwOpenPartition"}
-{"/rva":1062740,"/size":168,"/vaddr":6443513684,"@id":"_ResCDupString"}
+{"/rva":1062932,"/size":168,"/vaddr":6443513876,"@id":"_ResCDupString"}
 {"/rva":859432,"/size":60,"/vaddr":6443310376,"@id":"_TlgCreateWsz"}
