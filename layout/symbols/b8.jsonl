@@ -5,10 +5,10 @@
 {"/rva":292576,"/size":48,"/vaddr":6442743520,"@id":"FindLabelEnd"}
 {"/rva":160196,"/size":320,"/vaddr":6442611140,"@id":"LdrInitSecurityCookie"}
 {"/rva":42952,"/size":392,"/vaddr":6442493896,"@id":"LdrpFindLoadedDllByName"}
-{"/rva":1466952,"/size":0,"/vaddr":6443917896,"@id":"LdrpImportRedirectionPresent"}
+{"/rva":1466920,"/size":0,"/vaddr":6443917864,"@id":"LdrpImportRedirectionPresent"}
 {"/rva":458184,"/size":420,"/vaddr":6442909128,"@id":"LdrpInitShimEngine"}
 {"/rva":863796,"/size":168,"/vaddr":6443314740,"@id":"LdrpInitializationFailure"}
-{"/rva":1470472,"/size":0,"/vaddr":6443921416,"@id":"LdrpReleaseActCtxW"}
+{"/rva":1470440,"/size":0,"/vaddr":6443921384,"@id":"LdrpReleaseActCtxW"}
 {"/rva":656912,"/size":0,"/vaddr":6443107856,"@id":"NtReadFileScatter"}
 {"/rva":670176,"/size":0,"/vaddr":6443121120,"@id":"NtWaitHighEventPair"}
 {"/rva":654864,"/size":16,"/vaddr":6443105808,"@id":"NtdllEditWndProc_W"}
@@ -21,7 +21,7 @@
 {"/rva":1151008,"/size":0,"/vaddr":6443601952,"@id":"RtlpDosPRNDevice"}
 {"/rva":995856,"/size":816,"/vaddr":6443446800,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/rva":419100,"/size":48,"/vaddr":6442870044,"@id":"RtlpHpLargeAllocSizeInternal"}
-{"/rva":1471464,"/size":0,"/vaddr":6443922408,"@id":"RtlpHpNullGUID"}
+{"/rva":1471432,"/size":0,"/vaddr":6443922376,"@id":"RtlpHpNullGUID"}
 {"/rva":531104,"/size":96,"/vaddr":6442982048,"@id":"RtlpUpdateUCRIndexRemove"}
 {"/rva":559848,"/size":72,"/vaddr":6443010792,"@id":"RtlpValidTrustSubjectContext"}
 {"/rva":182256,"/size":16,"/vaddr":6442633200,"@id":"TpSetTimer"}

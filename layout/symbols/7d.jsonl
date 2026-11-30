@@ -1,5 +1,5 @@
-{"/rva":1288056,"/size":0,"/vaddr":6443739000,"@id":"??_C@_0CK@PEJIGGFF@Just?5allocated?5block?5at?5?$CFp?5for?5?$CF@"}
-{"/rva":1240328,"/size":0,"/vaddr":6443691272,"@id":"??_C@_1BM@FKNDABPG@?$AAL?$AAa?$AAr?$AAg?$AAe?$AAP?$AAa?$AAg?$AAe?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
+{"/rva":1288072,"/size":0,"/vaddr":6443739016,"@id":"??_C@_0CK@PEJIGGFF@Just?5allocated?5block?5at?5?$CFp?5for?5?$CF@"}
+{"/rva":1240344,"/size":0,"/vaddr":6443691288,"@id":"??_C@_1BM@FKNDABPG@?$AAL?$AAa?$AAr?$AAg?$AAe?$AAP?$AAa?$AAg?$AAe?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
 {"/rva":1169992,"/size":0,"/vaddr":6443620936,"@id":"??_C@_1CM@FDDKAFMM@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?$AA@"}
 {"/rva":380048,"/size":200,"/vaddr":6442830992,"@id":"CsrAllocateCaptureBuffer"}
 {"/rva":134880,"/size":276,"/vaddr":6442585824,"@id":"EtwpCheckForPrivatePreEnable"}
@@ -12,10 +12,10 @@
 {"/rva":577360,"/size":192,"/vaddr":6443028304,"@id":"RtlCreateUserProcessEx"}
 {"/rva":651520,"/size":244,"/vaddr":6443102464,"@id":"RtlGetSystemTimeAndBias"}
 {"/rva":1037392,"/size":32,"/vaddr":6443488336,"@id":"RtlKnownExceptionFilter"}
-{"/rva":1471722,"/size":0,"/vaddr":6443922666,"@id":"RtlpCriticalSectionVerifier"}
-{"/rva":1471752,"/size":0,"/vaddr":6443922696,"@id":"RtlpExceptionLog2"}
+{"/rva":1471690,"/size":0,"/vaddr":6443922634,"@id":"RtlpCriticalSectionVerifier"}
+{"/rva":1471720,"/size":0,"/vaddr":6443922664,"@id":"RtlpExceptionLog2"}
 {"/rva":464756,"/size":256,"/vaddr":6442915700,"@id":"RtlpGetLengthWithoutLastPathElement"}
-{"/rva":1460336,"/size":0,"/vaddr":6443911280,"@id":"RtlpHeapInvalidBreakPoint"}
+{"/rva":1460225,"/size":0,"/vaddr":6443911169,"@id":"RtlpHeapInvalidBreakPoint"}
 {"/procedure_size":92,"/rva":685584,"/size":92,"/vaddr":6443136528,"@id":"RtlpHpFreeWithExceptionProtection$filt$0"}
 {"/rva":117296,"/size":444,"/vaddr":6442568240,"@id":"RtlpHpLfhSubsegmentDecommitPages"}
 {"/rva":1068308,"/size":392,"/vaddr":6443519252,"@id":"RtlpHpStackTraceAllocRemove"}

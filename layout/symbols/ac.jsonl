@@ -1,9 +1,9 @@
 {"/rva":1186432,"/size":0,"/vaddr":6443637376,"@id":"??_C@_07MJGMMFLJ@API?5set?$AA@"}
-{"/rva":1244832,"/size":0,"/vaddr":6443695776,"@id":"??_C@_0CM@JIGKAILN@AVRF?3?5Found?5duplicate?5for?5?$CI?$CFws?3?5@"}
-{"/rva":1281784,"/size":0,"/vaddr":6443732728,"@id":"??_C@_0CM@NFELFFEH@The?5resource?5is?5owned?5shared?5by?5@"}
+{"/rva":1244848,"/size":0,"/vaddr":6443695792,"@id":"??_C@_0CM@JIGKAILN@AVRF?3?5Found?5duplicate?5for?5?$CI?$CFws?3?5@"}
+{"/rva":1281800,"/size":0,"/vaddr":6443732744,"@id":"??_C@_0CM@NFELFFEH@The?5resource?5is?5owned?5shared?5by?5@"}
 {"/rva":1184256,"/size":0,"/vaddr":6443635200,"@id":"??_C@_0EJ@NDHFJHMH@Querying?5the?5known?5DLL?5directory@"}
-{"/rva":1248384,"/size":0,"/vaddr":6443699328,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CFl@"}
-{"/rva":1236832,"/size":0,"/vaddr":6443687776,"@id":"??_C@_0II@BCPNIILB@LdrResolveDelayLoadedAPI?3Unable?5@"}
+{"/rva":1248400,"/size":0,"/vaddr":6443699344,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CFl@"}
+{"/rva":1236848,"/size":0,"/vaddr":6443687792,"@id":"??_C@_0II@BCPNIILB@LdrResolveDelayLoadedAPI?3Unable?5@"}
 {"/rva":253104,"/size":544,"/vaddr":6442704048,"@id":"LdrRscIsTypeExist"}
 {"/rva":160516,"/size":192,"/vaddr":6442611460,"@id":"LdrpFetchAddressOfSecurityCookie"}
 {"/rva":462708,"/size":52,"/vaddr":6442913652,"@id":"LdrpFreeUnicodeString"}
@@ -13,10 +13,10 @@
 {"/rva":948432,"/size":208,"/vaddr":6443399376,"@id":"PfxRemovePrefix"}
 {"/procedure_size":149,"/rva":501476,"/size":149,"/vaddr":6442952420,"@id":"ReadUlongFromKey"}
 {"/procedure_size":84,"/rva":686954,"/size":84,"/vaddr":6443137898,"@id":"RtlRegisterWait$fin$1"}
-{"/rva":1460936,"/size":0,"/vaddr":6443911880,"@id":"RtlpDphInitFailureFlags"}
-{"/rva":1470564,"/size":0,"/vaddr":6443921508,"@id":"RtlpLockedMemoryZoneCount"}
+{"/rva":1460904,"/size":0,"/vaddr":6443911848,"@id":"RtlpDphInitFailureFlags"}
+{"/rva":1470532,"/size":0,"/vaddr":6443921476,"@id":"RtlpLockedMemoryZoneCount"}
 {"/procedure_size":32,"/rva":684350,"/size":32,"/vaddr":6443135294,"@id":"RtlpReAllocateHeap$filt$2"}
-{"/rva":1471600,"/size":0,"/vaddr":6443922544,"@id":"RtlpTestHookInit"}
+{"/rva":1471568,"/size":0,"/vaddr":6443922512,"@id":"RtlpTestHookInit"}
 {"/rva":1092360,"/size":91,"/vaddr":6443543304,"@id":"RtlpValidateLFHBlock"}
 {"/rva":1116160,"/size":176,"/vaddr":6443567104,"@id":"TppDirectUnposted"}
 {"/procedure_size":36,"/rva":347648,"/size":36,"/vaddr":6442798592,"@id":"ValidateStringParameter"}

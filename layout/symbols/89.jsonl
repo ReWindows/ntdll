@@ -1,11 +1,11 @@
 {"/rva":1180472,"/size":0,"/vaddr":6443631416,"@id":"??_C@_04EIAKFFMI@sqrt?$AA@"}
-{"/rva":1241896,"/size":0,"/vaddr":6443692840,"@id":"??_C@_0BO@EEABNODO@LdrpPrepareModuleForExecution?$AA@"}
-{"/rva":1287936,"/size":0,"/vaddr":6443738880,"@id":"??_C@_0CI@EKPJIMJA@May?5not?5destroy?5the?5process?5heap@"}
-{"/rva":1280608,"/size":0,"/vaddr":6443731552,"@id":"??_C@_0GG@JKGDHCN@Below?5is?5a?5list?5of?5potentially?5l@"}
+{"/rva":1241912,"/size":0,"/vaddr":6443692856,"@id":"??_C@_0BO@EEABNODO@LdrpPrepareModuleForExecution?$AA@"}
+{"/rva":1287952,"/size":0,"/vaddr":6443738896,"@id":"??_C@_0CI@EKPJIMJA@May?5not?5destroy?5the?5process?5heap@"}
+{"/rva":1280624,"/size":0,"/vaddr":6443731568,"@id":"??_C@_0GG@JKGDHCN@Below?5is?5a?5list?5of?5potentially?5l@"}
 {"/rva":1194640,"/size":0,"/vaddr":6443645584,"@id":"??_C@_1BK@DBDEIDLH@?$AAK?$AAE?$AAR?$AAN?$AAE?$AAL?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
-{"/rva":1284280,"/size":0,"/vaddr":6443735224,"@id":"??_C@_1DO@NJNPPJHL@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?9?$AAD?$AAi?$AAs?$AAa?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AA?$AA@"}
+{"/rva":1284296,"/size":0,"/vaddr":6443735240,"@id":"??_C@_1DO@NJNPPJHL@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?9?$AAD?$AAi?$AAs?$AAa?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AA?$AA@"}
 {"/rva":902276,"/size":56,"/vaddr":6443353220,"@id":"AVrfpIsVerifierProviderDll"}
-{"/rva":1463808,"/size":0,"/vaddr":6443914752,"@id":"AvrfpLoaderEntry"}
+{"/rva":1463776,"/size":0,"/vaddr":6443914720,"@id":"AvrfpLoaderEntry"}
 {"/rva":335280,"/size":208,"/vaddr":6442786224,"@id":"EtwpGetPrivateLoggerContextByName"}
 {"/rva":327140,"/size":192,"/vaddr":6442778084,"@id":"EtwpSendSessionNotification"}
 {"/rva":435648,"/size":276,"/vaddr":6442886592,"@id":"LdrQueryModuleInfoFromLdrEntry"}
@@ -16,7 +16,7 @@
 {"/rva":884288,"/size":0,"/vaddr":6443335232,"@id":"RtlCloneMemoryStream"}
 {"/rva":846064,"/size":48,"/vaddr":6443297008,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
 {"/rva":530816,"/size":156,"/vaddr":6442981760,"@id":"RtlpApplyLengthFunction"}
-{"/rva":1231568,"/size":0,"/vaddr":6443682512,"@id":"RtlpBitsClearTotal"}
+{"/rva":1231584,"/size":0,"/vaddr":6443682528,"@id":"RtlpBitsClearTotal"}
 {"/rva":1004212,"/size":144,"/vaddr":6443455156,"@id":"RtlpCopyExtendedContext"}
 {"/rva":975308,"/size":88,"/vaddr":6443426252,"@id":"RtlpGetBootStatusPath"}
 {"/rva":409772,"/size":252,"/vaddr":6442860716,"@id":"RtlpHpMetadataAlloc"}
@@ -24,9 +24,9 @@
 {"/rva":917528,"/size":176,"/vaddr":6443368472,"@id":"RtlpWnfETWEventCallback"}
 {"/procedure_size":37,"/rva":687286,"/size":37,"/vaddr":6443138230,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
 {"/rva":1118972,"/size":160,"/vaddr":6443569916,"@id":"TppETWTimerExpiration"}
-{"/rva":1471560,"/size":0,"/vaddr":6443922504,"@id":"TppPoolpSerializedPoolLock"}
+{"/rva":1471536,"/size":0,"/vaddr":6443922480,"@id":"TppPoolpSerializedPoolLock"}
 {"/rva":658000,"/size":32,"/vaddr":6443108944,"@id":"ZwProtectVirtualMemory"}
 {"/rva":666208,"/size":32,"/vaddr":6443117152,"@id":"ZwQueryPortInformationProcess"}
 {"/rva":666592,"/size":32,"/vaddr":6443117536,"@id":"ZwQueryWnfStateNameInformation"}
 {"/rva":597040,"/size":1872,"/vaddr":6443047984,"@id":"atan2"}
-{"/rva":1471720,"/size":0,"/vaddr":6443922664,"@id":"g_SxsTrackReleaseStacks"}
+{"/rva":1471688,"/size":0,"/vaddr":6443922632,"@id":"g_SxsTrackReleaseStacks"}

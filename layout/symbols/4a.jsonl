@@ -1,9 +1,9 @@
-{"/rva":1236448,"/size":0,"/vaddr":6443687392,"@id":"??_C@_0BK@DFNKGAHA@minkernel?2ntdll?2ldrddag?4c?$AA@"}
-{"/rva":1254192,"/size":0,"/vaddr":6443705136,"@id":"??_C@_0FH@PKKCIKPJ@SXS?3?5Attempt?5to?5probe?5known?5root@"}
-{"/rva":1259888,"/size":0,"/vaddr":6443710832,"@id":"??_C@_0HP@IHMEMGDO@?$CK?$CK?$CK?5ASSERT?5FAILED?3?5Input?5paramet@"}
-{"/rva":1259144,"/size":0,"/vaddr":6443710088,"@id":"??_C@_1BO@IJHFMHE@?$AAO?$AAs?$AAB?$AAo?$AAo?$AAt?$AAs?$AAt?$AAa?$AAt?$AAP?$AAa?$AAt?$AAh?$AA?$AA@"}
+{"/rva":1236464,"/size":0,"/vaddr":6443687408,"@id":"??_C@_0BK@DFNKGAHA@minkernel?2ntdll?2ldrddag?4c?$AA@"}
+{"/rva":1254208,"/size":0,"/vaddr":6443705152,"@id":"??_C@_0FH@PKKCIKPJ@SXS?3?5Attempt?5to?5probe?5known?5root@"}
+{"/rva":1259904,"/size":0,"/vaddr":6443710848,"@id":"??_C@_0HP@IHMEMGDO@?$CK?$CK?$CK?5ASSERT?5FAILED?3?5Input?5paramet@"}
+{"/rva":1259160,"/size":0,"/vaddr":6443710104,"@id":"??_C@_1BO@IJHFMHE@?$AAO?$AAs?$AAB?$AAo?$AAo?$AAt?$AAs?$AAt?$AAa?$AAt?$AAP?$AAa?$AAt?$AAh?$AA?$AA@"}
 {"/rva":1170520,"/size":0,"/vaddr":6443621464,"@id":"??_C@_1CC@GOIMJBIF@?$AAB?$AAa?$AAs?$AAe?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
-{"/rva":1243264,"/size":0,"/vaddr":6443694208,"@id":"??_C@_1EI@HAKPMFOI@?$AAC?$AAh?$AAe?$AAc?$AAk?$AAA?$AAl?$AAl?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AAE?$AAn?$AAa?$AAb@"}
+{"/rva":1243280,"/size":0,"/vaddr":6443694224,"@id":"??_C@_1EI@HAKPMFOI@?$AAC?$AAh?$AAe?$AAc?$AAk?$AAA?$AAl?$AAl?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AAE?$AAn?$AAa?$AAb@"}
 {"/rva":842384,"/size":32,"/vaddr":6443293328,"@id":"CsrCaptureTimeout"}
 {"/rva":846272,"/size":112,"/vaddr":6443297216,"@id":"DbgUiConnectToDbg"}
 {"/rva":257856,"/size":176,"/vaddr":6442708800,"@id":"LdrGetDllFullName"}
@@ -16,8 +16,8 @@
 {"/rva":1020448,"/size":20,"/vaddr":6443471392,"@id":"RtlGetCurrentPeb"}
 {"/procedure_size":25,"/rva":684048,"/size":25,"/vaddr":6443134992,"@id":"RtlImageNtHeaderEx$filt$0"}
 {"/rva":970880,"/size":184,"/vaddr":6443421824,"@id":"RtlInterlockedSetBitRun"}
-{"/rva":1471760,"/size":0,"/vaddr":6443922704,"@id":"RtlpHeapErrorHandlerThreshold"}
-{"/rva":1472600,"/size":0,"/vaddr":6443923544,"@id":"RtlpLeakHeapAddress"}
+{"/rva":1471728,"/size":0,"/vaddr":6443922672,"@id":"RtlpHeapErrorHandlerThreshold"}
+{"/rva":1472568,"/size":0,"/vaddr":6443923512,"@id":"RtlpLeakHeapAddress"}
 {"/rva":1074684,"/size":176,"/vaddr":6443525628,"@id":"RtlpLogHeapSubSegmentFree"}
 {"/rva":986748,"/size":468,"/vaddr":6443437692,"@id":"RtlpSetMachineUILanguagesImmediate"}
 {"/procedure_size":103,"/rva":688441,"/size":103,"/vaddr":6443139385,"@id":"RtlpTpWaitCallback$fin$0"}
