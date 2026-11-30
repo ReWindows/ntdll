@@ -4,6 +4,7 @@
 {"@id":"EtwNotificationRegister","symbol_ids":["EtwNotificationRegister"]}
 {"@id":"LdrpInitializeCriticalSectionExceptionGlobalMitigation","symbol_ids":["LdrpInitializeCriticalSectionExceptionGlobalMitigation"]}
 {"@id":"LdrpValidateUserCallTargetES","symbol_ids":["LdrpValidateUserCallTargetES"]}
+{"@id":"NpChangeThreadState","symbol_ids":["NpChangeThreadState"]}
 {"@id":"NtAllocateVirtualMemory","symbol_ids":["NtAllocateVirtualMemory","ZwAllocateVirtualMemory"]}
 {"@id":"NtPrepareEnlistment","symbol_ids":["NtPrepareEnlistment","ZwPrepareEnlistment"]}
 {"@id":"NtRaiseException","symbol_ids":["NtRaiseException","ZwRaiseException"]}
@@ -18,6 +19,7 @@
 {"@id":"RtlTlsSetValue","symbol_ids":["RtlTlsSetValue"]}
 {"@id":"RtlTraceDatabaseDestroy","symbol_ids":["RtlTraceDatabaseDestroy"]}
 {"@id":"RtlpEnclaveCallDispatchFilter","symbol_ids":["RtlpEnclaveCallDispatchFilter"]}
+{"@id":"RtlpHpPgFindBusyDescriptor","symbol_ids":["RtlpHpPgFindBusyDescriptor"]}
 {"@id":"RtlpSetHeapWalkEntryOverheadBytes","symbol_ids":["RtlpSetHeapWalkEntryOverheadBytes"]}
 {"@id":"SymCryptWipeAsm","symbol_ids":["SymCryptWipeAsm"]}
 {"@id":"TppWorkerpOuterExceptionFilter","symbol_ids":["TppWorkerpOuterExceptionFilter"]}

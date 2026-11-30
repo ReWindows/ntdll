@@ -8,12 +8,10 @@
 {"@id":"RtlTraceDatabaseFind","symbol_ids":["RtlTraceDatabaseFind"]}
 {"@id":"RtlTraceDatabaseUnlock","symbol_ids":["RtlTraceDatabaseUnlock"]}
 {"@id":"RtlWaitOnAddress","symbol_ids":["RtlWaitOnAddress"]}
-{"@id":"RtlpCopyLegacyContextArm","symbol_ids":["RtlpCopyLegacyContextArm"]}
 {"@id":"RtlpCopyRemoteDebugInformation","symbol_ids":["RtlpCopyRemoteDebugInformation"]}
 {"@id":"RtlpEnsureSegHeapLockedForWalk","symbol_ids":["RtlpEnsureSegHeapLockedForWalk"]}
 {"@id":"RtlpHpExtrasGet","symbol_ids":["RtlpHpExtrasGet"]}
 {"@id":"RtlpHpLfhSlotActiveSubsegmentReset","symbol_ids":["RtlpHpLfhSlotActiveSubsegmentReset"]}
-{"@id":"RtlpHpPgCleanupAllocationForCompaction","symbol_ids":["RtlpHpPgCleanupAllocationForCompaction"]}
 {"@id":"RtlpHpSegReportSegment","symbol_ids":["RtlpHpSegReportSegment"]}
 {"@id":"RtlpWow64ChangeThreadStateSuspend","symbol_ids":["RtlpWow64ChangeThreadStateSuspend"]}
 {"@id":"TppAllocAlpcCompletion","symbol_ids":["TppAllocAlpcCompletion"]}

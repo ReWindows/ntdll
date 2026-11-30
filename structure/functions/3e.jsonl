@@ -13,6 +13,7 @@
 {"@id":"RtlRegisterWait","symbol_ids":["RtlRegisterWait"]}
 {"@id":"RtlWow64GetProcessMachines","symbol_ids":["RtlWow64GetProcessMachines"]}
 {"@id":"RtlpAddDebugInfoToCriticalSection","symbol_ids":["RtlpAddDebugInfoToCriticalSection"]}
+{"@id":"RtlpHpPgContextLockUnlock","symbol_ids":["RtlpHpPgContextLockUnlock"]}
 {"@id":"RtlpInitializeLowFragHeap","symbol_ids":["RtlpInitializeLowFragHeap"]}
 {"@id":"RtlpNtEnumerateSubKey","symbol_ids":["RtlpNtEnumerateSubKey"]}
 {"@id":"RtlpProbeAssemblyStorageRootForAssembly","symbol_ids":["RtlpProbeAssemblyStorageRootForAssembly"]}

@@ -1,4 +1,5 @@
 {"@id":"??$RtlpAmd64GetContextGp@PEAU_CONTEXT@@@@YA_KPEAU_CONTEXT@@KPEBU_AMD64_UNWIND_PARAMS@@@Z","symbol_ids":["??$RtlpAmd64GetContextGp@PEAU_CONTEXT@@@@YA_KPEAU_CONTEXT@@KPEBU_AMD64_UNWIND_PARAMS@@@Z"]}
+{"@id":"??$RtlpxVirtualUnwindV3@VCDirectFnEnt@@VCDirectMemoryAccessors@@PEAU_CONTEXT_FOR_STACKWALK@@@@YAJK_KAEAVCDirectFnEnt@@PEAU_CONTEXT_FOR_STACKWALK@@PEAEPEAPEAXPEA_KPEAP6A?AW4_EXCEPTION_DISPOSITION@@PEAU_EXCEPTION_RECORD@@PEAXPEAU_CONTEXT@@7@ZPEAU_AMD64_UNWIND_PARAMS@@@Z","symbol_ids":["??$RtlpxVirtualUnwindV3@VCDirectFnEnt@@VCDirectMemoryAccessors@@PEAU_CONTEXT_FOR_STACKWALK@@@@YAJK_KAEAVCDirectFnEnt@@PEAU_CONTEXT_FOR_STACKWALK@@PEAEPEAPEAXPEA_KPEAP6A?AW4_EXCEPTION_DISPOSITION@@PEAU_EXCEPTION_RECORD@@PEAXPEAU_CONTEXT@@7@ZPEAU_AMD64_UNWIND_PARAMS@@@Z"]}
 {"@id":"LdrpEnclaveAddForwarderModules","symbol_ids":["LdrpEnclaveAddForwarderModules"]}
 {"@id":"LdrpReportError","symbol_ids":["LdrpReportError"]}
 {"@id":"NtAccessCheckByTypeAndAuditAlarm","symbol_ids":["NtAccessCheckByTypeAndAuditAlarm","ZwAccessCheckByTypeAndAuditAlarm"]}
@@ -13,6 +14,7 @@
 {"@id":"RtlpFcCallChangeCallbacks","symbol_ids":["RtlpFcCallChangeCallbacks"]}
 {"@id":"RtlpHeapExceptionFilter","symbol_ids":["RtlpHeapExceptionFilter"]}
 {"@id":"RtlpHpEnvAllocVA","symbol_ids":["RtlpHpEnvAllocVA"]}
+{"@id":"RtlpHpPgInsertBusyDescriptor","symbol_ids":["RtlpHpPgInsertBusyDescriptor"]}
 {"@id":"RtlpInsertFreeBlock","symbol_ids":["RtlpInsertFreeBlock"]}
 {"@id":"RtlpMuiRegCreateLanguageList","symbol_ids":["RtlpMuiRegCreateLanguageList"]}
 {"@id":"RtlpWow64ThunkEnvironmentTo64","symbol_ids":["RtlpWow64ThunkEnvironmentTo64"]}

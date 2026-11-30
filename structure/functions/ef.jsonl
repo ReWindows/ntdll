@@ -2,6 +2,7 @@
 {"@id":"LdrCallEnclave","symbol_ids":["LdrCallEnclave"]}
 {"@id":"LdrProcessRelocationBlockEx","symbol_ids":["LdrProcessRelocationBlockEx"]}
 {"@id":"LdrpIsSecurityEtwLoggingEnabled","symbol_ids":["LdrpIsSecurityEtwLoggingEnabled"]}
+{"@id":"NpQuerySystemInformationEx","symbol_ids":["NpQuerySystemInformationEx"]}
 {"@id":"RtlDebugDestroyHeap","symbol_ids":["RtlDebugDestroyHeap"]}
 {"@id":"RtlFlushHeaps","symbol_ids":["RtlFlushHeaps"]}
 {"@id":"RtlReadThreadProfilingData","symbol_ids":["RtlReadThreadProfilingData"]}
@@ -13,6 +14,7 @@
 {"@id":"RtlpEcReadPolicyState","symbol_ids":["RtlpEcReadPolicyState"]}
 {"@id":"RtlpHpLargeAllocSetExtraPresent","symbol_ids":["RtlpHpLargeAllocSetExtraPresent"]}
 {"@id":"RtlpHpLargeAllocationProtect","symbol_ids":["RtlpHpLargeAllocationProtect"]}
+{"@id":"RtlpHpPgContextCompact","symbol_ids":["RtlpHpPgContextCompact"]}
 {"@id":"RtlpLoadInstallLanguageFallback","symbol_ids":["RtlpLoadInstallLanguageFallback"]}
 {"@id":"SymCryptMd5AppendBlocks","symbol_ids":["SymCryptMd5AppendBlocks"]}
 {"@id":"TpWaitForIoCompletion","symbol_ids":["TpWaitForIoCompletion"]}

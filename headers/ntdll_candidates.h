@@ -6,3 +6,5 @@
 #include "windissect_vcalls.h"
 #include "windissect_calls.h"
 #include "windissect_abi.h"
+#include "utilities/CDirectFnEnt.h"
+#include "utilities/GsFailureOnError.h"
