@@ -1,0 +1,16 @@
+{"@id":"LdrCreateEnclave","symbol_ids":["LdrCreateEnclave"]}
+{"@id":"LdrpDispatchUserCallTarget","symbol_ids":["LdrpDispatchUserCallTarget"]}
+{"@id":"LdrpResValidateFileHandle","symbol_ids":["LdrpResValidateFileHandle"]}
+{"@id":"NtOpenEnlistment","symbol_ids":["NtOpenEnlistment","ZwOpenEnlistment"]}
+{"@id":"NtOpenPrivateNamespace","symbol_ids":["NtOpenPrivateNamespace","ZwOpenPrivateNamespace"]}
+{"@id":"RtlGetFunctionTableListHead","symbol_ids":["RtlGetFunctionTableListHead"]}
+{"@id":"RtlNewInstanceSecurityObject","symbol_ids":["RtlNewInstanceSecurityObject"]}
+{"@id":"RtlPinAtomInAtomTable","symbol_ids":["RtlPinAtomInAtomTable"]}
+{"@id":"RtlTimeFieldsToTime","symbol_ids":["RtlTimeFieldsToTime"]}
+{"@id":"RtlpHpLfhBucketUpdateAffinityMapping","symbol_ids":["RtlpHpLfhBucketUpdateAffinityMapping"]}
+{"@id":"TpAdjustBindingCount","symbol_ids":["TpAdjustBindingCount"]}
+{"@id":"TppWorkerThread$fin$2","symbol_ids":["TppWorkerThread$fin$2"]}
+{"@id":"__ascii_stricmp","symbol_ids":["__ascii_stricmp"]}
+{"@id":"_control87","symbol_ids":["_control87"]}
+{"@id":"_control87$filt$0","symbol_ids":["_control87$filt$0","_ctrlfp$filt$0"]}
+{"@id":"memmove_s","symbol_ids":["memmove_s"]}
