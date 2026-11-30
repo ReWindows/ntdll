@@ -11,9 +11,9 @@
 {"/procedure_size":29,"/rva":632791,"/size":29,"/vaddr":6443083735,"@id":"LdrpTouchThreadStack$filt$0"}
 {"/rva":604336,"/size":0,"/vaddr":6443055280,"@id":"NtRemoveIoCompletion"}
 {"/rva":382656,"/size":76,"/vaddr":6442833600,"@id":"RtlComputeCrc32"}
-{"/procedure_size":39,"/rva":970927,"/size":39,"/vaddr":6443421871,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
+{"/procedure_size":39,"/rva":970903,"/size":39,"/vaddr":6443421847,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
 {"/rva":392576,"/size":1424,"/vaddr":6442843520,"@id":"RtlDosSearchPath_Ustr"}
-{"/rva":989200,"/size":87,"/vaddr":6443440144,"@id":"RtlpHpSegGetDescriptorValidateSafe"}
+{"/rva":989192,"/size":87,"/vaddr":6443440136,"@id":"RtlpHpSegGetDescriptorValidateSafe"}
 {"/rva":35472,"/size":16,"/vaddr":6442486416,"@id":"RtlpHpSegLfhVsFree"}
 {"/rva":950816,"/size":1388,"/vaddr":6443401760,"@id":"RtlpMuiRegLoadLicInformation"}
 {"/rva":1161216,"/size":0,"/vaddr":6443612160,"@id":"RtlpUnwindOpSlotTable"}

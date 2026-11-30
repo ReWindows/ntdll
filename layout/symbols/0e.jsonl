@@ -9,7 +9,7 @@
 {"/rva":604224,"/size":0,"/vaddr":6443055168,"@id":"NtAcceptConnectPort"}
 {"/rva":605632,"/size":0,"/vaddr":6443056576,"@id":"NtQuerySystemTime"}
 {"/rva":605360,"/size":0,"/vaddr":6443056304,"@id":"NtQueryVolumeInformationFile"}
-{"/rva":1017364,"/size":104,"/vaddr":6443468308,"@id":"ResCHitsEntryHit"}
+{"/rva":1017212,"/size":104,"/vaddr":6443468156,"@id":"ResCHitsEntryHit"}
 {"/rva":410528,"/size":32,"/vaddr":6442861472,"@id":"RtlAbsoluteToSelfRelativeSD"}
 {"/rva":603200,"/size":80,"/vaddr":6443054144,"@id":"RtlGetCurrentProcessorNumberEx"}
 {"/procedure_size":8,"/rva":910633,"/size":8,"/vaddr":6443361577,"@id":"RtlGetNextUmsListItem$fin$0"}
@@ -17,7 +17,7 @@
 {"/rva":1071488,"/size":0,"/vaddr":6443522432,"@id":"RtlpBucketSizeIndexReuseThreshold"}
 {"/rva":875808,"/size":544,"/vaddr":6443326752,"@id":"RtlpConvertCultureNamesToLCIDs"}
 {"/rva":361700,"/size":32,"/vaddr":6442812644,"@id":"RtlpHpLargeLockAcquire"}
-{"/rva":989588,"/size":120,"/vaddr":6443440532,"@id":"RtlpHpSegReportPageRange"}
+{"/rva":989580,"/size":120,"/vaddr":6443440524,"@id":"RtlpHpSegReportPageRange"}
 {"/rva":298188,"/size":356,"/vaddr":6442749132,"@id":"RtlpMuiRegCreateAndLoadRegistryInfo"}
 {"/rva":401328,"/size":48,"/vaddr":6442852272,"@id":"RtlpNonNegativeDecrement"}
 {"/rva":354832,"/size":256,"/vaddr":6442805776,"@id":"RtlpResUltimateFallbackInfo"}

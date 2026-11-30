@@ -1,7 +1,7 @@
 {"/rva":12004,"/size":228,"/vaddr":6442462948,"@id":"EtwpFlushUmLogger"}
 {"/rva":1339024,"/size":0,"/vaddr":6443789968,"@id":"LdrpTopLevelDllBeingLoadedTeb"}
 {"/rva":610560,"/size":0,"/vaddr":6443061504,"@id":"NtSetSystemInformation"}
-{"/rva":971304,"/size":1315,"/vaddr":6443422248,"@id":"RtlDebugReAllocateHeap"}
+{"/rva":971280,"/size":1315,"/vaddr":6443422224,"@id":"RtlDebugReAllocateHeap"}
 {"/rva":271984,"/size":84,"/vaddr":6442722928,"@id":"RtlGetNtProductType"}
 {"/rva":496032,"/size":224,"/vaddr":6442946976,"@id":"RtlLockBootStatusData"}
 {"/rva":942352,"/size":128,"/vaddr":6443393296,"@id":"RtlTraceDatabaseFind"}
@@ -11,7 +11,7 @@
 {"/rva":803932,"/size":440,"/vaddr":6443254876,"@id":"RtlpCopyRemoteDebugInformation"}
 {"/rva":360084,"/size":140,"/vaddr":6442811028,"@id":"RtlpHpExtrasGet"}
 {"/rva":37420,"/size":180,"/vaddr":6442488364,"@id":"RtlpHpLfhCacheAddSubsegment"}
-{"/rva":989708,"/size":152,"/vaddr":6443440652,"@id":"RtlpHpSegReportSegment"}
+{"/rva":989700,"/size":152,"/vaddr":6443440644,"@id":"RtlpHpSegReportSegment"}
 {"/rva":1341168,"/size":0,"/vaddr":6443792112,"@id":"RtlpLFHKey"}
 {"/rva":504564,"/size":652,"/vaddr":6442955508,"@id":"TppAllocAlpcCompletion"}
 {"/rva":605824,"/size":16,"/vaddr":6443056768,"@id":"ZwAccessCheckByTypeResultListAndAuditAlarmByHandle"}
