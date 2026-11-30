@@ -1,0 +1,15 @@
+{"@id":"EtwpFindAndLockBufferForFlushing","symbol_ids":["EtwpFindAndLockBufferForFlushing"]}
+{"@id":"LdrpRemoveAlternateModuleCacheItem","symbol_ids":["LdrpRemoveAlternateModuleCacheItem"]}
+{"@id":"LdrpResCompareResourceNames","symbol_ids":["LdrpResCompareResourceNames"]}
+{"@id":"NtAlpcCreateSecurityContext","symbol_ids":["NtAlpcCreateSecurityContext","ZwAlpcCreateSecurityContext"]}
+{"@id":"NtAlpcDeleteSecurityContext","symbol_ids":["NtAlpcDeleteSecurityContext","ZwAlpcDeleteSecurityContext"]}
+{"@id":"NtLoadKey","symbol_ids":["NtLoadKey","ZwLoadKey"]}
+{"@id":"NtSetInformationEnlistment","symbol_ids":["NtSetInformationEnlistment","ZwSetInformationEnlistment"]}
+{"@id":"NtSetTimerEx","symbol_ids":["NtSetTimerEx","ZwSetTimerEx"]}
+{"@id":"NtdllDesktopWndProc_W","symbol_ids":["NtdllDesktopWndProc_W"]}
+{"@id":"RtlImpersonateSelf","symbol_ids":["RtlImpersonateSelf"]}
+{"@id":"RtlRestoreContext","symbol_ids":["RtlRestoreContext"]}
+{"@id":"RtlRestoreLastWin32Error","symbol_ids":["RtlRestoreLastWin32Error","RtlSetLastWin32Error"]}
+{"@id":"RtlpComputeMergedAcl2","symbol_ids":["RtlpComputeMergedAcl2"]}
+{"@id":"RtlpTpIoCallback","symbol_ids":["RtlpTpIoCallback"]}
+{"@id":"TpReleaseAlpcCompletion","symbol_ids":["TpReleaseAlpcCompletion"]}
