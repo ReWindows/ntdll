@@ -1,8 +1,8 @@
-{"/rva":1169928,"/size":0,"/vaddr":6443620872,"@id":"??_C@_0BA@KMLINNFI@Parameter3?3?5?$CFp?6?$AA@"}
-{"/rva":1163888,"/size":0,"/vaddr":6443614832,"@id":"??_C@_0BE@MOHFKBFM@No?5leaks?5detected?4?6?$AA@"}
-{"/rva":1169832,"/size":0,"/vaddr":6443620776,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatch@"}
-{"/rva":1130296,"/size":0,"/vaddr":6443581240,"@id":"??_C@_0CM@DJDFJEIG@AVRF?3?5skipped?5resnapping?5provide@"}
-{"/rva":1125840,"/size":0,"/vaddr":6443576784,"@id":"??_C@_0DP@BBOGONIA@Per?9DLL?5page?5heap?5is?5disabled?5si@"}
+{"/rva":1169944,"/size":0,"/vaddr":6443620888,"@id":"??_C@_0BA@KMLINNFI@Parameter3?3?5?$CFp?6?$AA@"}
+{"/rva":1163904,"/size":0,"/vaddr":6443614848,"@id":"??_C@_0BE@MOHFKBFM@No?5leaks?5detected?4?6?$AA@"}
+{"/rva":1169848,"/size":0,"/vaddr":6443620792,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatch@"}
+{"/rva":1130312,"/size":0,"/vaddr":6443581256,"@id":"??_C@_0CM@DJDFJEIG@AVRF?3?5skipped?5resnapping?5provide@"}
+{"/rva":1125856,"/size":0,"/vaddr":6443576800,"@id":"??_C@_0DP@BBOGONIA@Per?9DLL?5page?5heap?5is?5disabled?5si@"}
 {"/rva":1060320,"/size":0,"/vaddr":6443511264,"@id":"??_C@_1BA@ODCEJMMC@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AA?$CF?$AAC?$AA?3?$AA?$AA@"}
 {"/rva":1055504,"/size":0,"/vaddr":6443506448,"@id":"??_C@_1BC@CEEDJODG@?$AAC?$AAS?$AAR?$AAP?$AAO?$AAR?$AAT?$AA?$CB?$AA?$AA@"}
 {"/rva":1074688,"/size":0,"/vaddr":6443525632,"@id":"??_C@_1BI@GOFOEOMC@?$AAs?$AAv?$AAc?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
@@ -11,7 +11,7 @@
 {"/rva":676832,"/size":0,"/vaddr":6443127776,"@id":"NtQueryInformationProcess"}
 {"/rva":510480,"/size":356,"/vaddr":6442961424,"@id":"RtlDeleteGrowableFunctionTable"}
 {"/rva":300160,"/size":656,"/vaddr":6442751104,"@id":"RtlIpv6AddressToStringW"}
-{"/rva":1126256,"/size":0,"/vaddr":6443577200,"@id":"RtlNtdllName"}
+{"/rva":1126272,"/size":0,"/vaddr":6443577216,"@id":"RtlNtdllName"}
 {"/rva":489104,"/size":32,"/vaddr":6442940048,"@id":"RtlQuerySystemTime"}
 {"/rva":461072,"/size":148,"/vaddr":6442912016,"@id":"RtlWow64GetCpuAreaInfo"}
 {"/rva":278624,"/size":48,"/vaddr":6442729568,"@id":"RtlpAtomMapAtomToHandleEntry"}
@@ -22,7 +22,7 @@
 {"/rva":18544,"/size":328,"/vaddr":6442469488,"@id":"RtlpRemoveUserSubFromNameSub"}
 {"/rva":935976,"/size":580,"/vaddr":6443386920,"@id":"RtlpScanHeapAllocBlocks"}
 {"/rva":858320,"/size":224,"/vaddr":6443309264,"@id":"RtlpWnfMarkFailure"}
-{"/rva":1132104,"/size":0,"/vaddr":6443583048,"@id":"VrfcoreDllString"}
+{"/rva":1132120,"/size":0,"/vaddr":6443583064,"@id":"VrfcoreDllString"}
 {"/rva":680912,"/size":32,"/vaddr":6443131856,"@id":"ZwConnectPort"}
 {"/rva":1066160,"/size":0,"/vaddr":6443517104,"@id":"__real@3fc99992b9802d7d"}
 {"/rva":614080,"/size":48,"/vaddr":6443065024,"@id":"isupper"}
