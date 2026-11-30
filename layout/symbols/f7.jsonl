@@ -7,11 +7,11 @@
 {"/rva":273208,"/size":348,"/vaddr":6442724152,"@id":"EtwpSetProviderTraits"}
 {"/rva":920256,"/size":720,"/vaddr":6443371200,"@id":"LdrEnumResources"}
 {"/rva":540980,"/size":412,"/vaddr":6442991924,"@id":"LdrpGetModuleInfoFromVirtualMemory"}
-{"/rva":646736,"/size":0,"/vaddr":6443097680,"@id":"NtAlpcOpenSenderThread"}
-{"/rva":647504,"/size":0,"/vaddr":6443098448,"@id":"NtConnectPort"}
-{"/rva":642784,"/size":0,"/vaddr":6443093728,"@id":"NtReplyPort"}
-{"/rva":655856,"/size":0,"/vaddr":6443106800,"@id":"NtSetLowWaitHighEventPair"}
-{"/rva":642224,"/size":16,"/vaddr":6443093168,"@id":"NtdllButtonWndProcWorker"}
+{"/rva":646688,"/size":0,"/vaddr":6443097632,"@id":"NtAlpcOpenSenderThread"}
+{"/rva":647456,"/size":0,"/vaddr":6443098400,"@id":"NtConnectPort"}
+{"/rva":642736,"/size":0,"/vaddr":6443093680,"@id":"NtReplyPort"}
+{"/rva":655808,"/size":0,"/vaddr":6443106752,"@id":"NtSetLowWaitHighEventPair"}
+{"/rva":642176,"/size":16,"/vaddr":6443093120,"@id":"NtdllButtonWndProcWorker"}
 {"/procedure_size":48,"/rva":1137552,"/size":48,"/vaddr":6443588496,"@id":"PsspDumpObject_Event"}
 {"/rva":248144,"/size":48,"/vaddr":6442699088,"@id":"RtlCreateSecurityDescriptor"}
 {"/rva":489376,"/size":20,"/vaddr":6442940320,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
@@ -25,6 +25,6 @@
 {"/rva":1067592,"/size":308,"/vaddr":6443518536,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/rva":280444,"/size":92,"/vaddr":6442731388,"@id":"RtlpQueryPhysicalMemoryPolicy"}
 {"/rva":1059200,"/size":76,"/vaddr":6443510144,"@id":"RtlpTraceDatabaseAllocate"}
-{"/rva":652528,"/size":32,"/vaddr":6443103472,"@id":"ZwPulseEvent"}
-{"/rva":653200,"/size":32,"/vaddr":6443104144,"@id":"ZwQueryIoCompletion"}
+{"/rva":652480,"/size":32,"/vaddr":6443103424,"@id":"ZwPulseEvent"}
+{"/rva":653152,"/size":32,"/vaddr":6443104096,"@id":"ZwQueryIoCompletion"}
 {"/rva":1195608,"/size":0,"/vaddr":6443646552,"@id":"__real@3f977c24c7569abb"}

@@ -7,8 +7,8 @@
 {"/rva":895896,"/size":808,"/vaddr":6443346840,"@id":"AVrfpLoadAndInitializeProvider"}
 {"/rva":1167104,"/size":0,"/vaddr":6443618048,"@id":"LdrpCriticalLoaderFunctions"}
 {"/rva":130176,"/size":192,"/vaddr":6442581120,"@id":"LdrpFastpthReloadedDll"}
-{"/rva":655728,"/size":0,"/vaddr":6443106672,"@id":"NtSetIoCompletion"}
-{"/rva":655792,"/size":0,"/vaddr":6443106736,"@id":"NtSetLdtEntries"}
+{"/rva":655680,"/size":0,"/vaddr":6443106624,"@id":"NtSetIoCompletion"}
+{"/rva":655744,"/size":0,"/vaddr":6443106688,"@id":"NtSetLdtEntries"}
 {"/procedure_size":29,"/rva":680192,"/size":29,"/vaddr":6443131136,"@id":"RtlCheckHeldCriticalSections$fin$0"}
 {"/rva":873712,"/size":896,"/vaddr":6443324656,"@id":"RtlComputePrivatizedDllName_U"}
 {"/rva":532080,"/size":224,"/vaddr":6442983024,"@id":"RtlCreateBoundaryDescriptor"}
@@ -17,7 +17,7 @@
 {"/rva":288704,"/size":288,"/vaddr":6442739648,"@id":"RtlpGetMUIRedirectedFilePath"}
 {"/rva":911656,"/size":172,"/vaddr":6443362600,"@id":"RtlpWnfETWEventSubscribe"}
 {"/rva":566108,"/size":100,"/vaddr":6443017052,"@id":"TppQueueRemoveHead"}
-{"/rva":643744,"/size":32,"/vaddr":6443094688,"@id":"ZwUnmapViewOfSection"}
+{"/rva":643696,"/size":32,"/vaddr":6443094640,"@id":"ZwUnmapViewOfSection"}
 {"/rva":1244512,"/size":0,"/vaddr":6443695456,"@id":"_TraceLoggingMetadata"}
 {"/rva":1186416,"/size":0,"/vaddr":6443637360,"@id":"szDaylightStart"}
 {"/rva":621376,"/size":160,"/vaddr":6443072320,"@id":"wcscat_s"}

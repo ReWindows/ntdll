@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":273208,"/size":348,"@id":"EtwpSetProviderTraits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920256,"/size":720,"@id":"LdrEnumResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540980,"/size":412,"@id":"LdrpGetModuleInfoFromVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646736,"/size":32,"@id":"NtAlpcOpenSenderThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647504,"/size":32,"@id":"NtConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642784,"/size":32,"@id":"NtReplyPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655856,"/size":32,"@id":"NtSetLowWaitHighEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642224,"/size":16,"@id":"NtdllButtonWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646688,"/size":32,"@id":"NtAlpcOpenSenderThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647456,"/size":32,"@id":"NtConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642736,"/size":32,"@id":"NtReplyPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655808,"/size":32,"@id":"NtSetLowWaitHighEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642176,"/size":16,"@id":"NtdllButtonWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1137552,"/size":48,"@id":"PsspDumpObject_Event"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248144,"/size":48,"@id":"RtlCreateSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489376,"/size":20,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}

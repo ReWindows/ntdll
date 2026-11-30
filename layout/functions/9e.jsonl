@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":434752,"/size":80,"@id":"LdrFindEntryForAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845872,"/size":72,"@id":"LdrResolveDelayLoadsFromDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476852,"/size":156,"@id":"LdrpFindLoadedDllByMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648304,"/size":32,"@id":"NtCreateProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648976,"/size":32,"@id":"NtDebugContinue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650736,"/size":32,"@id":"NtLoadDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652784,"/size":32,"@id":"NtQueryEaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":643232,"/size":32,"@id":"NtWaitForMultipleObjects32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648256,"/size":32,"@id":"NtCreateProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648928,"/size":32,"@id":"NtDebugContinue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650688,"/size":32,"@id":"NtLoadDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652736,"/size":32,"@id":"NtQueryEaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643184,"/size":32,"@id":"NtWaitForMultipleObjects32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1142712,"/size":1384,"@id":"PsspDuplicateSnapshotLocalToRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422272,"/size":384,"@id":"RtlAddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423744,"/size":208,"@id":"RtlEnumerateEntryHashTable"}

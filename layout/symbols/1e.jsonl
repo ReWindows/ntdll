@@ -7,7 +7,7 @@
 {"/rva":933472,"/size":128,"/vaddr":6443384416,"@id":"LdrResFindResource"}
 {"/rva":218816,"/size":1296,"/vaddr":6442669760,"@id":"LdrpLoadResourceFromAlternativeModule"}
 {"/rva":1046956,"/size":72,"/vaddr":6443497900,"@id":"NormBuffer__RewindOutputCharacter"}
-{"/rva":646256,"/size":0,"/vaddr":6443097200,"@id":"NtAlpcConnectPort"}
+{"/rva":646208,"/size":0,"/vaddr":6443097152,"@id":"NtAlpcConnectPort"}
 {"/rva":558384,"/size":96,"/vaddr":6443009328,"@id":"RtlCapabilityCheckForSingleSessionSku"}
 {"/rva":516864,"/size":80,"/vaddr":6442967808,"@id":"RtlConvertSharedToExclusive"}
 {"/rva":116416,"/size":856,"/vaddr":6442567360,"@id":"RtlFindActivationContextSectionString"}
@@ -19,6 +19,6 @@
 {"/procedure_size":104,"/rva":438448,"/size":104,"/vaddr":6442889392,"@id":"RtlpSaveX87State"}
 {"/rva":1120944,"/size":336,"/vaddr":6443571888,"@id":"TpSetDefaultPoolMaxThreads"}
 {"/rva":545200,"/size":96,"/vaddr":6442996144,"@id":"TppTimerpStopCallbackGeneration"}
-{"/rva":647632,"/size":32,"/vaddr":6443098576,"@id":"ZwCreateCrossVmMutant"}
-{"/rva":1488668,"/size":0,"/vaddr":6443939612,"@id":"g_isErrorOriginProviderEnabled"}
+{"/rva":647584,"/size":32,"/vaddr":6443098528,"@id":"ZwCreateCrossVmMutant"}
+{"/rva":1488684,"/size":0,"/vaddr":6443939628,"@id":"g_isErrorOriginProviderEnabled"}
 {"/rva":636852,"/size":332,"/vaddr":6443087796,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

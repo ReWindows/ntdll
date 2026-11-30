@@ -1,7 +1,7 @@
 {"/rva":1262784,"/size":0,"/vaddr":6443713728,"@id":"??_C@_0ED@OGHCNIJK@SXS?3?5Activation?5context?5data?5at@"}
 {"/rva":1301008,"/size":0,"/vaddr":6443751952,"@id":"??_C@_0GD@NFJCCKFC@The?5stack?5trace?5should?5show?5the@"}
-{"/rva":651760,"/size":0,"/vaddr":6443102704,"@id":"NtOpenObjectAuditAlarm"}
-{"/rva":642352,"/size":16,"/vaddr":6443093296,"@id":"NtdllImeWndProcWorker"}
+{"/rva":651712,"/size":0,"/vaddr":6443102656,"@id":"NtOpenObjectAuditAlarm"}
+{"/rva":642304,"/size":16,"/vaddr":6443093248,"@id":"NtdllImeWndProcWorker"}
 {"/procedure_size":52,"/rva":1137744,"/size":52,"/vaddr":6443588688,"@id":"PsspDumpObject_Process"}
 {"/rva":1141204,"/size":300,"/vaddr":6443592148,"@id":"PsspWalkInfoClass_PSS_WALK_AUXILIARY_PAGES"}
 {"/rva":1011264,"/size":60,"/vaddr":6443462208,"@id":"RtlDeleteUmsCompletionList"}
@@ -10,11 +10,11 @@
 {"/rva":992676,"/size":332,"/vaddr":6443443620,"@id":"RtlLockHeapManagerForCloning"}
 {"/rva":874608,"/size":0,"/vaddr":6443325552,"@id":"RtlReadMemoryStream"}
 {"/procedure_size":85,"/rva":1009354,"/size":85,"/vaddr":6443460298,"@id":"RtlZeroHeap$fin$1"}
-{"/rva":658928,"/size":128,"/vaddr":6443109872,"@id":"RtlpCaptureContext"}
+{"/rva":658880,"/size":128,"/vaddr":6443109824,"@id":"RtlpCaptureContext"}
 {"/rva":26912,"/size":32,"/vaddr":6442477856,"@id":"RtlpFlushHeapsCallback"}
 {"/rva":134620,"/size":500,"/vaddr":6442585564,"@id":"RtlpFreeUserBlock"}
 {"/rva":466820,"/size":716,"/vaddr":6442917764,"@id":"RtlpGetActivationContextDataStorageMapAndRosterHeader"}
 {"/rva":1110568,"/size":156,"/vaddr":6443561512,"@id":"RtlpHpSegPageRangeSplit"}
 {"/rva":380804,"/size":92,"/vaddr":6442831748,"@id":"RtlpUnregisterLockedMemoryBlockLookaside"}
 {"/rva":1122208,"/size":64,"/vaddr":6443573152,"@id":"TpCallbackSendPendingAlpcMessage"}
-{"/rva":650032,"/size":32,"/vaddr":6443100976,"@id":"ZwFreezeTransactions"}
+{"/rva":649984,"/size":32,"/vaddr":6443100928,"@id":"ZwFreezeTransactions"}

@@ -8,10 +8,10 @@
 {"/procedure_size":46,"/rva":675873,"/size":46,"/vaddr":6443126817,"@id":"EtwpWriteToPrivateBuffers$filt$0"}
 {"/procedure_size":60,"/rva":674142,"/size":60,"/vaddr":6443125086,"@id":"LdrpCallTlsInitializers$filt$0"}
 {"/rva":306160,"/size":488,"/vaddr":6442757104,"@id":"LdrpResGetMappingSize"}
-{"/rva":649136,"/size":0,"/vaddr":6443100080,"@id":"NtDeleteKey"}
-{"/rva":653200,"/size":0,"/vaddr":6443104144,"@id":"NtQueryIoCompletion"}
-{"/rva":654928,"/size":0,"/vaddr":6443105872,"@id":"NtSetBootOptions"}
-{"/rva":641952,"/size":16,"/vaddr":6443092896,"@id":"NtdllImeWndProc_W"}
+{"/rva":649088,"/size":0,"/vaddr":6443100032,"@id":"NtDeleteKey"}
+{"/rva":653152,"/size":0,"/vaddr":6443104096,"@id":"NtQueryIoCompletion"}
+{"/rva":654880,"/size":0,"/vaddr":6443105824,"@id":"NtSetBootOptions"}
+{"/rva":641904,"/size":16,"/vaddr":6443092848,"@id":"NtdllImeWndProc_W"}
 {"/rva":903000,"/size":312,"/vaddr":6443353944,"@id":"ReportExceptionInternal"}
 {"/rva":937504,"/size":368,"/vaddr":6443388448,"@id":"RtlConsoleMultiByteToUnicodeN"}
 {"/rva":46512,"/size":332,"/vaddr":6442497456,"@id":"RtlDeregisterWaitEx"}
@@ -23,9 +23,9 @@
 {"/rva":1060292,"/size":540,"/vaddr":6443511236,"@id":"RtlpUnwindEpilogue"}
 {"/rva":474224,"/size":48,"/vaddr":6442925168,"@id":"RtlpValidateSDOffsetAndSize"}
 {"/rva":443168,"/size":0,"/vaddr":6442894112,"@id":"TppIopCallbackEpilog"}
-{"/rva":652336,"/size":32,"/vaddr":6443103280,"@id":"ZwPrivilegeCheck"}
-{"/rva":652944,"/size":32,"/vaddr":6443103888,"@id":"ZwQueryInformationJobObject"}
-{"/rva":656272,"/size":32,"/vaddr":6443107216,"@id":"ZwSetVolumeInformationFile"}
+{"/rva":652288,"/size":32,"/vaddr":6443103232,"@id":"ZwPrivilegeCheck"}
+{"/rva":652896,"/size":32,"/vaddr":6443103840,"@id":"ZwQueryInformationJobObject"}
+{"/rva":656224,"/size":32,"/vaddr":6443107168,"@id":"ZwSetVolumeInformationFile"}
 {"/rva":1195664,"/size":0,"/vaddr":6443646608,"@id":"__real@bfe5c28f5c28f5c3"}
 {"/rva":609128,"/size":104,"/vaddr":6443060072,"@id":"_handle_qnan1"}
 {"/rva":621680,"/size":288,"/vaddr":6443072624,"@id":"wcsncat_s"}

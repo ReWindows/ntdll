@@ -6,7 +6,7 @@
 {"/rva":95312,"/size":744,"/vaddr":6442546256,"@id":"LdrShutdownThread"}
 {"/rva":871044,"/size":816,"/vaddr":6443321988,"@id":"LdrpAddRedirectedFunction"}
 {"/rva":107796,"/size":440,"/vaddr":6442558740,"@id":"LdrpApplyFileNameRedirection"}
-{"/rva":647568,"/size":0,"/vaddr":6443098512,"@id":"NtConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
+{"/rva":647520,"/size":0,"/vaddr":6443098464,"@id":"NtConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
 {"/rva":489328,"/size":48,"/vaddr":6442940272,"@id":"RtlAddAccessAllowedAce"}
 {"/rva":501328,"/size":176,"/vaddr":6442952272,"@id":"RtlCreateMemoryZone"}
 {"/procedure_size":30,"/rva":680749,"/size":30,"/vaddr":6443131693,"@id":"RtlDeleteTimerQueueEx$fin$0"}
@@ -17,6 +17,6 @@
 {"/procedure_size":33,"/rva":915780,"/size":33,"/vaddr":6443366724,"@id":"RtlpPlaceActivationContextOnLiveList$fin$0"}
 {"/rva":397776,"/size":0,"/vaddr":6442848720,"@id":"RtlxUnicodeStringToAnsiSize"}
 {"/rva":548080,"/size":16,"/vaddr":6442999024,"@id":"SwitchedRtlGetVersion_WinBLUE"}
-{"/rva":643712,"/size":32,"/vaddr":6443094656,"@id":"ZwAccessCheckAndAuditAlarm"}
-{"/rva":647248,"/size":32,"/vaddr":6443098192,"@id":"ZwCommitRegistryTransaction"}
+{"/rva":643664,"/size":32,"/vaddr":6443094608,"@id":"ZwAccessCheckAndAuditAlarm"}
+{"/rva":647200,"/size":32,"/vaddr":6443098144,"@id":"ZwCommitRegistryTransaction"}
 {"/rva":599888,"/size":44,"/vaddr":6443050832,"@id":"_strtoi64"}

@@ -3,7 +3,7 @@
 {"/rva":1043504,"/size":52,"/vaddr":6443494448,"@id":"FindEmailAt"}
 {"/rva":1247608,"/size":0,"/vaddr":6443698552,"@id":"HeapSnapshotEnd"}
 {"/rva":82652,"/size":188,"/vaddr":6442533596,"@id":"LdrpGetImportDescriptorForSnap"}
-{"/rva":647312,"/size":0,"/vaddr":6443098256,"@id":"NtCompactKeys"}
+{"/rva":647264,"/size":0,"/vaddr":6443098208,"@id":"NtCompactKeys"}
 {"/procedure_size":27,"/rva":672912,"/size":27,"/vaddr":6443123856,"@id":"RtlDeleteCriticalSection$fin$0"}
 {"/rva":55072,"/size":560,"/vaddr":6442506016,"@id":"RtlIpv4StringToAddressW"}
 {"/rva":453632,"/size":176,"/vaddr":6442904576,"@id":"RtlUpdateProcessRegistryInfo"}
@@ -12,7 +12,7 @@
 {"/rva":1125964,"/size":365,"/vaddr":6443576908,"@id":"RtlpTpIoAlloc"}
 {"/rva":39752,"/size":104,"/vaddr":6442490696,"@id":"RtlpTpTimerRundown"}
 {"/rva":547264,"/size":144,"/vaddr":6442998208,"@id":"TppStopWaitCallbackGeneration"}
-{"/rva":654544,"/size":32,"/vaddr":6443105488,"@id":"ZwRevertContainerImpersonation"}
-{"/rva":656048,"/size":32,"/vaddr":6443106992,"@id":"ZwSetSystemPowerState"}
+{"/rva":654496,"/size":32,"/vaddr":6443105440,"@id":"ZwRevertContainerImpersonation"}
+{"/rva":656000,"/size":32,"/vaddr":6443106944,"@id":"ZwSetSystemPowerState"}
 {"/rva":615056,"/size":0,"/vaddr":6443066000,"@id":"_itoa_s"}
 {"/rva":1487312,"/size":0,"/vaddr":6443938256,"@id":"g_RegInfo"}

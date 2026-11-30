@@ -3,9 +3,9 @@
 {"/rva":1274368,"/size":0,"/vaddr":6443725312,"@id":"??_C@_1KM@IAIDLDJP@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":328576,"/size":16,"/vaddr":6442779520,"@id":"EtwEventUnregister"}
 {"/rva":476672,"/size":180,"/vaddr":6442927616,"@id":"LdrGetDllHandleByMapping"}
-{"/rva":653872,"/size":0,"/vaddr":6443104816,"@id":"NtRaiseHardError"}
-{"/rva":655408,"/size":0,"/vaddr":6443106352,"@id":"NtSetInformationJobObject"}
-{"/rva":657168,"/size":0,"/vaddr":6443108112,"@id":"NtUpdateWnfStateData"}
+{"/rva":653824,"/size":0,"/vaddr":6443104768,"@id":"NtRaiseHardError"}
+{"/rva":655360,"/size":0,"/vaddr":6443106304,"@id":"NtSetInformationJobObject"}
+{"/rva":657120,"/size":0,"/vaddr":6443108064,"@id":"NtUpdateWnfStateData"}
 {"/rva":1133200,"/size":348,"/vaddr":6443584144,"@id":"PsspCaptureIptTrace"}
 {"/procedure_size":75,"/rva":472872,"/size":75,"/vaddr":6442923816,"@id":"RTL_BINARY_ARRAY<RTLP_FLS_SLOT,8,4>::SetValue"}
 {"/rva":375928,"/size":188,"/vaddr":6442826872,"@id":"RebalanceNode"}
@@ -20,8 +20,8 @@
 {"/procedure_size":27,"/rva":1127392,"/size":27,"/vaddr":6443578336,"@id":"RtlpTpIoDllUnloaded$fin$0"}
 {"/procedure_size":28,"/rva":677368,"/size":28,"/vaddr":6443128312,"@id":"TppPoolAddWorker$fin$0"}
 {"/procedure_size":33,"/rva":676983,"/size":33,"/vaddr":6443127927,"@id":"TppWorkerThread$fin$9"}
-{"/rva":646704,"/size":32,"/vaddr":6443097648,"@id":"ZwAlpcOpenSenderProcess"}
-{"/rva":645296,"/size":32,"/vaddr":6443096240,"@id":"ZwWaitForMultipleObjects"}
+{"/rva":646656,"/size":32,"/vaddr":6443097600,"@id":"ZwAlpcOpenSenderProcess"}
+{"/rva":645248,"/size":32,"/vaddr":6443096192,"@id":"ZwWaitForMultipleObjects"}
 {"/rva":1195632,"/size":0,"/vaddr":6443646576,"@id":"__real@3fd7d50f6638564a"}
 {"/rva":1462064,"/size":0,"/vaddr":6443913008,"@id":"_matherr_flag"}
 {"/rva":576016,"/size":48,"/vaddr":6443026960,"@id":"isgraph"}

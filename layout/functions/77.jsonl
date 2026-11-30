@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":438560,"/size":252,"@id":"LdrpFindOrPrepareLoadingModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128324,"/size":88,"@id":"LdrpIncrementModuleLoadCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451832,"/size":808,"@id":"LdrpMergeNodes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645552,"/size":32,"@id":"NtAccessCheckByType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647856,"/size":32,"@id":"NtCreateIRTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648496,"/size":32,"@id":"NtCreateSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644192,"/size":32,"@id":"NtQueryTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641504,"/size":16,"@id":"NtdllTitleWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645504,"/size":32,"@id":"NtAccessCheckByType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647808,"/size":32,"@id":"NtCreateIRTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648448,"/size":32,"@id":"NtCreateSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644144,"/size":32,"@id":"NtQueryTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641456,"/size":16,"@id":"NtdllTitleWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495824,"/size":272,"@id":"RtlAdjustPrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507632,"/size":176,"@id":"RtlSidHashInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559392,"/size":736,"@id":"RtlpCreateUserProcess"}

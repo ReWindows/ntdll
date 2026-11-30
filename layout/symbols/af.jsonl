@@ -10,8 +10,8 @@
 {"/rva":133024,"/size":12,"/vaddr":6442583968,"@id":"LdrAccessResource"}
 {"/procedure_size":29,"/rva":675703,"/size":29,"/vaddr":6443126647,"@id":"LdrpAllocateTlsEntry$filt$0"}
 {"/rva":1165408,"/size":0,"/vaddr":6443616352,"@id":"LdrpMscoreeDllName"}
-{"/rva":645712,"/size":0,"/vaddr":6443096656,"@id":"NtAcquireProcessActivityReference"}
-{"/rva":649008,"/size":0,"/vaddr":6443099952,"@id":"NtDeleteAtom"}
+{"/rva":645664,"/size":0,"/vaddr":6443096608,"@id":"NtAcquireProcessActivityReference"}
+{"/rva":648960,"/size":0,"/vaddr":6443099904,"@id":"NtDeleteAtom"}
 {"/rva":1184368,"/size":0,"/vaddr":6443635312,"@id":"PrivateLoggerNotificationGuid"}
 {"/rva":546720,"/size":48,"/vaddr":6442997664,"@id":"RtlAddAccessDeniedAceEx"}
 {"/rva":232176,"/size":140,"/vaddr":6442683120,"@id":"RtlCreateUnicodeString"}
@@ -24,8 +24,8 @@
 {"/rva":1472312,"/size":0,"/vaddr":6443923256,"@id":"TelemetryEventThrottle"}
 {"/rva":72416,"/size":640,"/vaddr":6442523360,"@id":"TppTimerQueueExpiration"}
 {"/rva":50592,"/size":60,"/vaddr":6442501536,"@id":"TppTimerpFree"}
-{"/rva":642688,"/size":32,"/vaddr":6443093632,"@id":"ZwRemoveIoCompletion"}
-{"/rva":654352,"/size":32,"/vaddr":6443105296,"@id":"ZwReplyWaitReplyPort"}
-{"/rva":656944,"/size":32,"/vaddr":6443107888,"@id":"ZwUnloadKey"}
+{"/rva":642640,"/size":32,"/vaddr":6443093584,"@id":"ZwRemoveIoCompletion"}
+{"/rva":654304,"/size":32,"/vaddr":6443105248,"@id":"ZwReplyWaitReplyPort"}
+{"/rva":656896,"/size":32,"/vaddr":6443107840,"@id":"ZwUnloadKey"}
 {"/rva":1073216,"/size":464,"/vaddr":6443524160,"@id":"_RtlMuiRegAddLIPParent"}
 {"/rva":1475840,"/size":0,"/vaddr":6443926784,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUvgdUmgwooUwzbglmzUlyquivUznwGEUvgdmgwookOlyq@etwntdll"}

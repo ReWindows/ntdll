@@ -3,8 +3,8 @@
 {"/rva":1187088,"/size":0,"/vaddr":6443638032,"@id":"??_C@_19PBHPHAE@?$AA?$CF?$AA?$CF?$AA?$CF?$AAu@"}
 {"/rva":542976,"/size":0,"/vaddr":6442993920,"@id":"AlpcMaxAllowedMessageLength"}
 {"/rva":514384,"/size":176,"/vaddr":6442965328,"@id":"EtwpRegisterTpNotificationOnce"}
-{"/rva":642816,"/size":0,"/vaddr":6443093760,"@id":"NtSetInformationThread"}
-{"/rva":641648,"/size":16,"/vaddr":6443092592,"@id":"NtdllSwitchWindowProc_A"}
+{"/rva":642768,"/size":0,"/vaddr":6443093712,"@id":"NtSetInformationThread"}
+{"/rva":641600,"/size":16,"/vaddr":6443092544,"@id":"NtdllSwitchWindowProc_A"}
 {"/rva":541792,"/size":28,"/vaddr":6442992736,"@id":"RtlAllocateWnfSerializationGroup"}
 {"/rva":228832,"/size":192,"/vaddr":6442679776,"@id":"RtlEqualPrefixSid"}
 {"/rva":553232,"/size":180,"/vaddr":6443004176,"@id":"RtlFindUnicodeSubstring"}
@@ -16,9 +16,9 @@
 {"/rva":1163640,"/size":0,"/vaddr":6443614584,"@id":"TppSimplepTaskVFuncs"}
 {"/rva":338640,"/size":3104,"/vaddr":6442789584,"@id":"TppWorkerThread"}
 {"/rva":1072920,"/size":88,"/vaddr":6443523864,"@id":"ValidateRegistrLangType"}
-{"/rva":645936,"/size":32,"/vaddr":6443096880,"@id":"ZwAlertThread"}
-{"/rva":650544,"/size":32,"/vaddr":6443101488,"@id":"ZwInitializeNlsFiles"}
-{"/rva":1380704,"/size":0,"/vaddr":6443831648,"@id":"_setjmpexused"}
+{"/rva":645888,"/size":32,"/vaddr":6443096832,"@id":"ZwAlertThread"}
+{"/rva":650496,"/size":32,"/vaddr":6443101440,"@id":"ZwInitializeNlsFiles"}
+{"/rva":1380720,"/size":0,"/vaddr":6443831664,"@id":"_setjmpexused"}
 {"/rva":581376,"/size":48,"/vaddr":6443032320,"@id":"_wcstoi64"}
 {"/rva":585696,"/size":1056,"/vaddr":6443036640,"@id":"cos"}
 {"/rva":598800,"/size":64,"/vaddr":6443049744,"@id":"wcstoul"}

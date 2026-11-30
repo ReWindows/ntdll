@@ -1,10 +1,11 @@
 {"/rva":1296224,"/size":0,"/vaddr":6443747168,"@id":"??_C@_0BL@BPDEMIFC@DeCommitFreeBlockThreshold@"}
 {"/rva":1254584,"/size":0,"/vaddr":6443705528,"@id":"??_C@_0DC@DFDBKLK@VerifierActivationFilter?5found?0@"}
 {"/rva":1207696,"/size":0,"/vaddr":6443658640,"@id":"??_C@_1FG@IGGKDKML@?$AAU?$AAs?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAh?$AAe?$AAa?$AAp?$AAs?$AA?5?$AAd@"}
+{"/rva":1488584,"/size":0,"/vaddr":6443939528,"@id":"Feature_20H2_Rollback__private_reporting"}
 {"/rva":1460552,"/size":0,"/vaddr":6443911496,"@id":"LdrpDllNotificationLock_DEBUG"}
 {"/rva":1046184,"/size":80,"/vaddr":6443497128,"@id":"NormBuffer__LastStartBasePair"}
-{"/rva":645648,"/size":0,"/vaddr":6443096592,"@id":"NtAccessCheckByTypeResultListAndAuditAlarmByHandle"}
-{"/rva":649328,"/size":0,"/vaddr":6443100272,"@id":"NtDirectGraphicsCall"}
+{"/rva":645600,"/size":0,"/vaddr":6443096544,"@id":"NtAccessCheckByTypeResultListAndAuditAlarmByHandle"}
+{"/rva":649280,"/size":0,"/vaddr":6443100224,"@id":"NtDirectGraphicsCall"}
 {"/rva":923220,"/size":172,"/vaddr":6443374164,"@id":"RtlCalculateUserShadowStackSizes"}
 {"/rva":964384,"/size":16,"/vaddr":6443415328,"@id":"RtlClearBitEx"}
 {"/rva":367376,"/size":2048,"/vaddr":6442818320,"@id":"RtlCompressBufferXpressHuffStandard"}
@@ -22,6 +23,6 @@
 {"/procedure_size":143,"/rva":678920,"/size":143,"/vaddr":6443129864,"@id":"RtlpTpWorkCallback$fin$0"}
 {"/rva":569328,"/size":144,"/vaddr":6443020272,"@id":"RtlpWnfSetRetryTimer"}
 {"/rva":344772,"/size":124,"/vaddr":6442795716,"@id":"TppWorkerSwitchNode"}
-{"/rva":652208,"/size":32,"/vaddr":6443103152,"@id":"ZwPrePrepareComplete"}
-{"/rva":654224,"/size":32,"/vaddr":6443105168,"@id":"ZwRenameKey"}
+{"/rva":652160,"/size":32,"/vaddr":6443103104,"@id":"ZwPrePrepareComplete"}
+{"/rva":654176,"/size":32,"/vaddr":6443105120,"@id":"ZwRenameKey"}
 {"/rva":579120,"/size":108,"/vaddr":6443030064,"@id":"_strlwr_s"}

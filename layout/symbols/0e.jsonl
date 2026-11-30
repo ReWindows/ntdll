@@ -7,11 +7,11 @@
 {"/rva":893764,"/size":260,"/vaddr":6443344708,"@id":"AVrfpAppendCurrentUserSid"}
 {"/rva":1247464,"/size":0,"/vaddr":6443698408,"@id":"LdrFatalInitError"}
 {"/procedure_size":29,"/rva":680227,"/size":29,"/vaddr":6443131171,"@id":"LdrUnlockLoaderLock$filt$0"}
-{"/rva":642464,"/size":0,"/vaddr":6443093408,"@id":"NtAcceptConnectPort"}
-{"/rva":645280,"/size":0,"/vaddr":6443096224,"@id":"NtQuerySystemTime"}
-{"/rva":644736,"/size":0,"/vaddr":6443095680,"@id":"NtQueryVolumeInformationFile"}
+{"/rva":642416,"/size":0,"/vaddr":6443093360,"@id":"NtAcceptConnectPort"}
+{"/rva":645232,"/size":0,"/vaddr":6443096176,"@id":"NtQuerySystemTime"}
+{"/rva":644688,"/size":0,"/vaddr":6443095632,"@id":"NtQueryVolumeInformationFile"}
 {"/rva":446816,"/size":32,"/vaddr":6442897760,"@id":"RtlAbsoluteToSelfRelativeSD"}
-{"/rva":662000,"/size":112,"/vaddr":6443112944,"@id":"RtlGetCurrentProcessorNumberEx"}
+{"/rva":661952,"/size":112,"/vaddr":6443112896,"@id":"RtlGetCurrentProcessorNumberEx"}
 {"/procedure_size":8,"/rva":1012364,"/size":8,"/vaddr":6443463308,"@id":"RtlGetNextUmsListItem$fin$0"}
 {"/rva":994176,"/size":829,"/vaddr":6443445120,"@id":"RtlSetUserFlagsHeap"}
 {"/rva":1200400,"/size":0,"/vaddr":6443651344,"@id":"RtlpBucketSizeIndexReuseThreshold"}
@@ -25,8 +25,8 @@
 {"/rva":1163544,"/size":0,"/vaddr":6443614488,"@id":"TppDirectTaskVFuncs"}
 {"/rva":79456,"/size":164,"/vaddr":6442530400,"@id":"TppPHExtractMin"}
 {"/rva":370176,"/size":944,"/vaddr":6442821120,"@id":"XpressBuildHuffmanEncodings"}
-{"/rva":654448,"/size":32,"/vaddr":6443105392,"@id":"ZwResetWriteWatch"}
-{"/rva":643648,"/size":32,"/vaddr":6443094592,"@id":"ZwSetInformationFile"}
+{"/rva":654400,"/size":32,"/vaddr":6443105344,"@id":"ZwResetWriteWatch"}
+{"/rva":643600,"/size":32,"/vaddr":6443094544,"@id":"ZwSetInformationFile"}
 {"/rva":595792,"/size":720,"/vaddr":6443046736,"@id":"tan"}
 {"/rva":597040,"/size":112,"/vaddr":6443047984,"@id":"toupper"}
 {"/procedure_size":71,"/rva":602112,"/size":71,"/vaddr":6443053056,"@id":"write_char#3"}

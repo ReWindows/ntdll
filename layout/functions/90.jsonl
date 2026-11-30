@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":841296,"/size":168,"@id":"LdrpIssueEnclaveCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394360,"/size":240,"@id":"LdrpMapDllRetry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257916,"/size":184,"@id":"LdrpMultiSZCchLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651568,"/size":32,"@id":"NtOpenJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652944,"/size":32,"@id":"NtQueryInformationJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652976,"/size":32,"@id":"NtQueryInformationPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653072,"/size":32,"@id":"NtQueryInformationTransactionManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651520,"/size":32,"@id":"NtOpenJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652896,"/size":32,"@id":"NtQueryInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652928,"/size":32,"@id":"NtQueryInformationPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653024,"/size":32,"@id":"NtQueryInformationTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412368,"/size":320,"@id":"RtlAcquireResourceExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123608,"/size":1640,"@id":"RtlpDeCommitFreeBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1093460,"/size":76,"@id":"RtlpDestroyExecutionRequiredRequest"}

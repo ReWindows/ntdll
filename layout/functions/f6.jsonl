@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":839400,"/size":204,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516240,"/size":84,"@id":"LdrpCreateLoaderEvents"}
 {"/cfg_edges":[],"/instructions":[],"/rva":846116,"/size":152,"@id":"LdrpFindDelayloadedMethodInDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649712,"/size":32,"@id":"NtFilterTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650448,"/size":32,"@id":"NtImpersonateAnonymousToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649664,"/size":32,"@id":"NtFilterTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650400,"/size":32,"@id":"NtImpersonateAnonymousToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487536,"/size":540,"@id":"RtlAcquirePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422000,"/size":144,"@id":"RtlSidDominatesForTrust"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1148712,"/size":1496,"@id":"RtlStackDbStackAdd"}

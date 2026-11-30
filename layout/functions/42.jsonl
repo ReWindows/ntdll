@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1080208,"/size":20,"@id":"HeapCommitFailAvoidTriageRules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70736,"/size":44,"@id":"LdrGetDllPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":921652,"/size":361,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":646320,"/size":32,"@id":"NtAlpcCreatePort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653104,"/size":32,"@id":"NtQueryInformationWorkerFactory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646272,"/size":32,"@id":"NtAlpcCreatePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653056,"/size":32,"@id":"NtQueryInformationWorkerFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1140328,"/size":555,"@id":"PsspDumpThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524064,"/size":48,"@id":"RtlApplyRXactNoFlush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535664,"/size":80,"@id":"RtlQueryWnfMetaNotification"}

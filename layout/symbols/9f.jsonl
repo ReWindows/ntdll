@@ -5,10 +5,10 @@
 {"/rva":1232072,"/size":0,"/vaddr":6443683016,"@id":"??_C@_1BO@OJMGJFKJ@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAy?$AA?5?$AAO?$AAt?$AAh?$AAe?$AAr@"}
 {"/rva":1303368,"/size":0,"/vaddr":6443754312,"@id":"??_C@_1DM@IGILJILI@?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAD?$AAe?$AAb?$AAu?$AAg?$AAI?$AAn?$AAf?$AAo?$AAr@"}
 {"/rva":529320,"/size":96,"/vaddr":6442980264,"@id":"EtwpGetMaxLogger"}
-{"/rva":657632,"/size":0,"/vaddr":6443108576,"@id":"FirstEntrySList"}
+{"/rva":657584,"/size":0,"/vaddr":6443108528,"@id":"FirstEntrySList"}
 {"/rva":135920,"/size":260,"/vaddr":6442586864,"@id":"LdrpFindLoadedDllByNameLockHeld"}
-{"/rva":656656,"/size":0,"/vaddr":6443107600,"@id":"NtTerminateEnclave"}
-{"/rva":642048,"/size":16,"/vaddr":6443092992,"@id":"NtdllHkINLPCWPRETSTRUCT_W"}
+{"/rva":656608,"/size":0,"/vaddr":6443107552,"@id":"NtTerminateEnclave"}
+{"/rva":642000,"/size":16,"/vaddr":6443092944,"@id":"NtdllHkINLPCWPRETSTRUCT_W"}
 {"/procedure_size":569,"/rva":631724,"/size":569,"/vaddr":6443082668,"@id":"ReadString#2"}
 {"/rva":544576,"/size":96,"/vaddr":6442995520,"@id":"RtlDestroyMemoryBlockLookaside"}
 {"/rva":498832,"/size":48,"/vaddr":6442949776,"@id":"RtlGetControlSecurityDescriptor"}
@@ -23,8 +23,8 @@
 {"/rva":1569508,"/size":0,"/vaddr":6444020452,"@id":"RtlpProtectedPoliciesTotalCount"}
 {"/procedure_size":37,"/rva":676946,"/size":37,"/vaddr":6443127890,"@id":"TppWorkerThread$fin$7"}
 {"/rva":907280,"/size":100,"/vaddr":6443358224,"@id":"WerpCreateCompletionEvent"}
-{"/rva":650704,"/size":32,"/vaddr":6443101648,"@id":"ZwListenPort"}
-{"/rva":652176,"/size":32,"/vaddr":6443103120,"@id":"ZwPlugPlayControl"}
-{"/rva":653360,"/size":32,"/vaddr":6443104304,"@id":"ZwQueryOpenSubKeysEx"}
-{"/rva":644192,"/size":32,"/vaddr":6443095136,"@id":"ZwQueryTimer"}
+{"/rva":650656,"/size":32,"/vaddr":6443101600,"@id":"ZwListenPort"}
+{"/rva":652128,"/size":32,"/vaddr":6443103072,"@id":"ZwPlugPlayControl"}
+{"/rva":653312,"/size":32,"/vaddr":6443104256,"@id":"ZwQueryOpenSubKeysEx"}
+{"/rva":644144,"/size":32,"/vaddr":6443095088,"@id":"ZwQueryTimer"}
 {"/rva":1194192,"/size":0,"/vaddr":6443645136,"@id":"__real@3fe0000000000000"}

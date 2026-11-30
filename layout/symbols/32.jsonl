@@ -6,9 +6,9 @@
 {"/rva":1185616,"/size":0,"/vaddr":6443636560,"@id":"??_C@_1EE@ICPOECNJ@?$AAR?$AAt?$AAl?$AAp?$AAR?$AAe?$AAs?$AAU?$AAl?$AAt?$AAi?$AAm?$AAa?$AAt?$AAe@"}
 {"/rva":1115200,"/size":560,"/vaddr":6443566144,"@id":"EtwEventWriteString"}
 {"/rva":197620,"/size":524,"/vaddr":6442648564,"@id":"LdrpResolveProcedureAddress"}
-{"/rva":649936,"/size":0,"/vaddr":6443100880,"@id":"NtFlushWriteBuffer"}
-{"/rva":645152,"/size":0,"/vaddr":6443096096,"@id":"NtQueryEvent"}
-{"/rva":659056,"/size":192,"/vaddr":6443110000,"@id":"RtlCaptureContext"}
+{"/rva":649888,"/size":0,"/vaddr":6443100832,"@id":"NtFlushWriteBuffer"}
+{"/rva":645104,"/size":0,"/vaddr":6443096048,"@id":"NtQueryEvent"}
+{"/rva":659008,"/size":192,"/vaddr":6443109952,"@id":"RtlCaptureContext"}
 {"/rva":1005792,"/size":0,"/vaddr":6443456736,"@id":"RtlConstructCrossVmEventPath"}
 {"/rva":965536,"/size":768,"/vaddr":6443416480,"@id":"RtlFindClearBitsEx"}
 {"/rva":1006192,"/size":16,"/vaddr":6443457136,"@id":"RtlWeaklyEnumerateEntryHashTable"}
@@ -20,9 +20,9 @@
 {"/rva":534228,"/size":188,"/vaddr":6442985172,"@id":"RtlpUninitializeAssemblyStorageMap"}
 {"/rva":358232,"/size":64,"/vaddr":6442809176,"@id":"StringToGuidNoBrackets"}
 {"/procedure_size":24,"/rva":673402,"/size":24,"/vaddr":6443124346,"@id":"TppPoolpDereferenceGlobalPool$fin$0"}
-{"/rva":647088,"/size":32,"/vaddr":6443098032,"@id":"ZwCancelSynchronousIoFile"}
-{"/rva":647536,"/size":32,"/vaddr":6443098480,"@id":"ZwContinueEx"}
-{"/rva":648720,"/size":32,"/vaddr":6443099664,"@id":"ZwCreateTransaction"}
-{"/rva":649360,"/size":32,"/vaddr":6443100304,"@id":"ZwDisableLastKnownGood"}
+{"/rva":647040,"/size":32,"/vaddr":6443097984,"@id":"ZwCancelSynchronousIoFile"}
+{"/rva":647488,"/size":32,"/vaddr":6443098432,"@id":"ZwContinueEx"}
+{"/rva":648672,"/size":32,"/vaddr":6443099616,"@id":"ZwCreateTransaction"}
+{"/rva":649312,"/size":32,"/vaddr":6443100256,"@id":"ZwDisableLastKnownGood"}
 {"/rva":1194320,"/size":0,"/vaddr":6443645264,"@id":"__real@3e5ae600b42fdfa7"}
 {"/rva":594736,"/size":48,"/vaddr":6443045680,"@id":"strrchr"}
