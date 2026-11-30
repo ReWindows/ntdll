@@ -1,8 +1,8 @@
 {"/rva":1202448,"/size":0,"/vaddr":6443653392,"@id":"??_C@_0EE@GJNIHOMM@ZwAllocateVirtualMemory?5failed?5?$CF@"}
 {"/rva":1123080,"/size":0,"/vaddr":6443574024,"@id":"??_C@_1CE@PJKAPEDB@?$AAS?$AAa?$AAf?$AAe?$AAD?$AAl?$AAl?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
 {"/rva":1095136,"/size":0,"/vaddr":6443546080,"@id":"??_C@_1IC@DEDEABDL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAH?$AAA?$AAR?$AAD?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAD?$AAE?$AAS?$AAC?$AAR@"}
-{"/rva":876160,"/size":228,"/vaddr":6443327104,"@id":"AVrfCallAPILookupCallback"}
-{"/rva":877968,"/size":256,"/vaddr":6443328912,"@id":"AVrfpAppendCurrentUserSid"}
+{"/rva":875968,"/size":228,"/vaddr":6443326912,"@id":"AVrfCallAPILookupCallback"}
+{"/rva":877776,"/size":256,"/vaddr":6443328720,"@id":"AVrfpAppendCurrentUserSid"}
 {"/rva":1160296,"/size":0,"/vaddr":6443611240,"@id":"LdrFatalInitError"}
 {"/procedure_size":29,"/rva":710729,"/size":29,"/vaddr":6443161673,"@id":"LdrUnlockLoaderLock$filt$0"}
 {"/rva":679088,"/size":0,"/vaddr":6443130032,"@id":"NtAcceptConnectPort"}
@@ -11,10 +11,10 @@
 {"/rva":1047904,"/size":104,"/vaddr":6443498848,"@id":"ResCHitsEntryHit"}
 {"/rva":456960,"/size":32,"/vaddr":6442907904,"@id":"RtlAbsoluteToSelfRelativeSD"}
 {"/rva":678032,"/size":80,"/vaddr":6443128976,"@id":"RtlGetCurrentProcessorNumberEx"}
-{"/procedure_size":8,"/rva":968729,"/size":8,"/vaddr":6443419673,"@id":"RtlGetNextUmsListItem$fin$0"}
-{"/rva":954928,"/size":862,"/vaddr":6443405872,"@id":"RtlSetUserFlagsHeap"}
+{"/procedure_size":8,"/rva":968537,"/size":8,"/vaddr":6443419481,"@id":"RtlGetNextUmsListItem$fin$0"}
+{"/rva":954736,"/size":862,"/vaddr":6443405680,"@id":"RtlSetUserFlagsHeap"}
 {"/rva":1117296,"/size":0,"/vaddr":6443568240,"@id":"RtlpBucketSizeIndexReuseThreshold"}
-{"/rva":944208,"/size":544,"/vaddr":6443395152,"@id":"RtlpConvertCultureNamesToLCIDs"}
+{"/rva":944016,"/size":544,"/vaddr":6443394960,"@id":"RtlpConvertCultureNamesToLCIDs"}
 {"/rva":324564,"/size":44,"/vaddr":6442775508,"@id":"RtlpHpLargeLockAcquire"}
 {"/rva":1023508,"/size":120,"/vaddr":6443474452,"@id":"RtlpHpSegReportPageRange"}
 {"/rva":459948,"/size":356,"/vaddr":6442910892,"@id":"RtlpMuiRegCreateAndLoadRegistryInfo"}

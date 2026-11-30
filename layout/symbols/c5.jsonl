@@ -10,13 +10,13 @@
 {"/rva":251152,"/size":1416,"/vaddr":6442702096,"@id":"RtlQueryInformationActivationContext"}
 {"/rva":465632,"/size":40,"/vaddr":6442916576,"@id":"RtlSetCurrentTransaction"}
 {"/procedure_size":55,"/rva":714208,"/size":55,"/vaddr":6443165152,"@id":"RtlUnicodeStringToOemString$fin$0"}
-{"/rva":930416,"/size":263,"/vaddr":6443381360,"@id":"RtlUpcaseUnicodeStringToCountedOemString"}
+{"/rva":930224,"/size":263,"/vaddr":6443381168,"@id":"RtlUpcaseUnicodeStringToCountedOemString"}
 {"/rva":266640,"/size":48,"/vaddr":6442717584,"@id":"RtlpHeapGenerateRandomValue64"}
-{"/rva":958796,"/size":516,"/vaddr":6443409740,"@id":"RtlpHeapPerformCrossProcessQuery"}
+{"/rva":958604,"/size":516,"/vaddr":6443409548,"@id":"RtlpHeapPerformCrossProcessQuery"}
 {"/rva":70448,"/size":128,"/vaddr":6442521392,"@id":"RtlpLangNameInMultiSzString"}
-{"/rva":938776,"/size":744,"/vaddr":6443389720,"@id":"RtlpSetTimeZoneInformationWorker"}
+{"/rva":938584,"/size":744,"/vaddr":6443389528,"@id":"RtlpSetTimeZoneInformationWorker"}
 {"/procedure_size":146,"/rva":711408,"/size":146,"/vaddr":6443162352,"@id":"RtlpTpWorkCallback$fin$0"}
-{"/rva":892844,"/size":148,"/vaddr":6443343788,"@id":"RtlpWnfSetRetryTimer"}
+{"/rva":892652,"/size":148,"/vaddr":6443343596,"@id":"RtlpWnfSetRetryTimer"}
 {"/rva":688352,"/size":32,"/vaddr":6443139296,"@id":"ZwPrePrepareComplete"}
 {"/rva":690240,"/size":32,"/vaddr":6443141184,"@id":"ZwRenameKey"}
 {"/rva":620128,"/size":108,"/vaddr":6443071072,"@id":"_strlwr_s"}

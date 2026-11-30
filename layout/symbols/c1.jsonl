@@ -7,9 +7,9 @@
 {"/rva":690816,"/size":0,"/vaddr":6443141760,"@id":"NtSaveMergedKeys"}
 {"/rva":102508,"/size":76,"/vaddr":6442553452,"@id":"RtlpFindFirstActivationContextSection"}
 {"/rva":260288,"/size":440,"/vaddr":6442711232,"@id":"RtlpIsDuplicateAce"}
-{"/rva":971856,"/size":372,"/vaddr":6443422800,"@id":"RtlpLeakCallbackRoutine"}
+{"/rva":971664,"/size":372,"/vaddr":6443422608,"@id":"RtlpLeakCallbackRoutine"}
 {"/rva":1446560,"/size":0,"/vaddr":6443897504,"@id":"RtlpProtectedPoliciesActiveCount"}
-{"/rva":892088,"/size":136,"/vaddr":6443343032,"@id":"RtlpWnfETWEventUnsubscribe"}
+{"/rva":891896,"/size":136,"/vaddr":6443342840,"@id":"RtlpWnfETWEventUnsubscribe"}
 {"/rva":680304,"/size":32,"/vaddr":6443131248,"@id":"ZwMapViewOfSection"}
 {"/rva":1108400,"/size":0,"/vaddr":6443559344,"@id":"__real@bfc5555555555555"}
 {"/rva":701408,"/size":32,"/vaddr":6443152352,"@id":"setjmp"}

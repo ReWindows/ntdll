@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1059876,"/size":536,"@id":"BaseGetNamedObjectDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182944,"/size":864,"@id":"LdrRemoveLoadAsDataTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858208,"/size":336,"@id":"LdrpLogFatalUserCallbackException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858016,"/size":336,"@id":"LdrpLogFatalUserCallbackException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47268,"/size":316,"@id":"LdrpProcessDetachNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193820,"/size":96,"@id":"LdrpSignalModuleMapped"}
 {"/cfg_edges":[],"/instructions":[],"/rva":987828,"/size":120,"@id":"NormBuffer__ReplaceLastStartBase"}
@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":678960,"/size":16,"@id":"NtdllStaticWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490272,"/size":108,"@id":"RtlClearThreadWorkOnBehalfTicket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":100,"@id":"RtlDestroyMemoryZone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":954352,"/size":112,"@id":"RtlMultipleFreeHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886656,"/size":798,"@id":"RtlReportExceptionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":954160,"/size":112,"@id":"RtlMultipleFreeHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886464,"/size":798,"@id":"RtlReportExceptionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577232,"/size":208,"@id":"RtlSendMsgToSm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710577,"/size":79,"@id":"RtlSetUserValueHeap$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":895296,"/size":120,"@id":"RtlZombifyActivationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895104,"/size":120,"@id":"RtlZombifyActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570260,"/size":212,"@id":"RtlpCopyXStateChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1016752,"/size":388,"@id":"RtlpHpStackTraceHeapSerialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450420,"/size":108,"@id":"RtlpHpVsFreeChunkRemove"}

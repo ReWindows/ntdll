@@ -14,11 +14,11 @@
 {"/rva":516432,"/size":148,"/vaddr":6442967376,"@id":"RtlGetElementGenericTable"}
 {"/rva":540816,"/size":320,"/vaddr":6442991760,"@id":"RtlGetProductInfo"}
 {"/rva":205552,"/size":64,"/vaddr":6442656496,"@id":"RtlWalkFrameChain"}
-{"/rva":885440,"/size":508,"/vaddr":6443336384,"@id":"RtlWow64SuspendThreadEx"}
+{"/rva":885248,"/size":508,"/vaddr":6443336192,"@id":"RtlWow64SuspendThreadEx"}
 {"/rva":78648,"/size":456,"/vaddr":6442529592,"@id":"RtlpFilterandReplaceConsoleLanguages"}
 {"/rva":978736,"/size":92,"/vaddr":6443429680,"@id":"RtlpGetFileSize"}
-{"/rva":959668,"/size":1176,"/vaddr":6443410612,"@id":"RtlpQueryExtendedHeapInformation"}
-{"/rva":894648,"/size":192,"/vaddr":6443345592,"@id":"RtlpSignalSystemDirsModification"}
+{"/rva":959476,"/size":1176,"/vaddr":6443410420,"@id":"RtlpQueryExtendedHeapInformation"}
+{"/rva":894456,"/size":192,"/vaddr":6443345400,"@id":"RtlpSignalSystemDirsModification"}
 {"/rva":980756,"/size":120,"/vaddr":6443431700,"@id":"RtlpSiloGetNtProductType"}
 {"/procedure_size":33,"/rva":709461,"/size":33,"/vaddr":6443160405,"@id":"TppWorkerThread$filt$4"}
 {"/rva":48964,"/size":60,"/vaddr":6442499908,"@id":"ValidatePointer"}

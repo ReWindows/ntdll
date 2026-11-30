@@ -2,7 +2,7 @@
 {"/rva":1176688,"/size":0,"/vaddr":6443627632,"@id":"??_C@_0FJ@FMMKKICE@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5asked?5to?5use?5@"}
 {"/rva":1373216,"/size":0,"/vaddr":6443824160,"@id":"AVrfpVerifierLock"}
 {"/rva":512912,"/size":84,"/vaddr":6442963856,"@id":"LdrDisableThreadCalloutsForDll"}
-{"/rva":859696,"/size":260,"/vaddr":6443310640,"@id":"LdrInitShimEngineDynamic"}
+{"/rva":859504,"/size":260,"/vaddr":6443310448,"@id":"LdrInitShimEngineDynamic"}
 {"/rva":27600,"/size":624,"/vaddr":6442478544,"@id":"LdrShutdownProcess"}
 {"/rva":100632,"/size":144,"/vaddr":6442551576,"@id":"LdrpAppendUnicodeStringToFilenameBuffer"}
 {"/rva":474740,"/size":52,"/vaddr":6442925684,"@id":"LdrpCondenseGraph"}
@@ -24,7 +24,7 @@
 {"/procedure_size":327,"/rva":585552,"/size":327,"/vaddr":6443036496,"@id":"RtlpHeapTrkAllocCacheAligned"}
 {"/rva":1015332,"/size":208,"/vaddr":6443466276,"@id":"RtlpHpStackTraceAddStack"}
 {"/rva":999832,"/size":368,"/vaddr":6443450776,"@id":"RtlpMuiRegGetFallbackInstalledLanguageInfoByLangId"}
-{"/rva":897444,"/size":188,"/vaddr":6443348388,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
+{"/rva":897252,"/size":188,"/vaddr":6443348196,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
 {"/rva":409120,"/size":48,"/vaddr":6442860064,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/rva":412592,"/size":336,"/vaddr":6442863536,"@id":"TpCallbackIndependent"}
 {"/rva":5816,"/size":96,"/vaddr":6442456760,"@id":"TppETWTimerSetNtTimer"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":881480,"/size":88,"@id":"AVrfpSetProcessVerifierOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881288,"/size":88,"@id":"AVrfpSetProcessVerifierOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547648,"/size":64,"@id":"EtwGetTraceLoggerHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373408,"/size":88,"@id":"EtwLogTraceEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181728,"/size":376,"@id":"LdrpGetDataModulePath"}
@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":986884,"/size":212,"@id":"NormBuffer__Insert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690496,"/size":32,"@id":"NtRestoreKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496688,"/size":16,"@id":"RtlCopyLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915312,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915120,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716745,"/size":18,"@id":"RtlCreateUserStack$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1027364,"/size":383,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111248,"/size":1260,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896032,"/size":48,"@id":"RtlIsActivationContextActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895840,"/size":48,"@id":"RtlIsActivationContextActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":992032,"/size":64,"@id":"RtlStdDeleteStackDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971376,"/size":148,"@id":"RtlpGetHeapBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971184,"/size":148,"@id":"RtlpGetHeapBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014512,"/size":128,"@id":"RtlpHeapLogRangeCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521020,"/size":76,"@id":"RtlpHpSegHeapAddSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1020380,"/size":132,"@id":"RtlpLogHeapSubSegmentActivate"}

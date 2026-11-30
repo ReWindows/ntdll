@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":679952,"/size":32,"@id":"NtCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681808,"/size":32,"@id":"NtWriteRequestData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071396,"/size":164,"@id":"ResCDirectoryCreateAndPopulate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":923936,"/size":380,"@id":"RtlAddScopedPolicyIDAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923744,"/size":380,"@id":"RtlAddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522240,"/size":64,"@id":"RtlGetOwnerSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851200,"/size":520,"@id":"RtlNtPathNameToDosPathName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":955896,"/size":296,"@id":"RtlUnlockHeapManagerForCloning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955704,"/size":296,"@id":"RtlUnlockHeapManagerForCloning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584064,"/size":154,"@id":"RtlpHeapTrkDereferenceStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267032,"/size":96,"@id":"RtlpHpSegUpdateCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971788,"/size":68,"@id":"RtlpInitializeMap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":971596,"/size":68,"@id":"RtlpInitializeMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1001008,"/size":392,"@id":"RtlpMuiRegGetFallbackLanguageInfoByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697952,"/size":32,"@id":"XSaveCHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634224,"/size":432,"@id":"strncat"}

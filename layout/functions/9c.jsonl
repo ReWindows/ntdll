@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":878224,"/size":276,"@id":"AVrfpChainDuplicateVerificationLayers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878032,"/size":276,"@id":"AVrfpChainDuplicateVerificationLayers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366368,"/size":288,"@id":"EtwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54224,"/size":592,"@id":"LdrpUnloadNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688800,"/size":32,"@id":"NtQueryDriverEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688864,"/size":32,"@id":"NtQueryFullAttributesFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915552,"/size":32,"@id":"RtlEqualLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915360,"/size":32,"@id":"RtlEqualLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381260,"/size":320,"@id":"RtlInitializeHeapManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543496,"/size":1144,"@id":"RtlpComputeCrcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310928,"/size":1184,"@id":"RtlpGrowBlockInPlace"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":291984,"/size":1680,"@id":"RtlpHpFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308948,"/size":324,"@id":"RtlpHpLfhBucketAddSubsegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520036,"/size":340,"@id":"RtlpHpLfhContextInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":959632,"/size":36,"@id":"RtlpLockUlockAllHeapsCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":959440,"/size":36,"@id":"RtlpLockUlockAllHeapsCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412928,"/size":64,"@id":"TpAlpcUnregisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660096,"/size":704,"@id":"_wsplitpath_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622880,"/size":32,"@id":"_wtoi64"}

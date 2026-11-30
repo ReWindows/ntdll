@@ -8,9 +8,9 @@
 {"/rva":686112,"/size":0,"/vaddr":6443137056,"@id":"NtFlushProcessWriteBuffers"}
 {"/rva":681648,"/size":0,"/vaddr":6443132592,"@id":"NtResumeThread"}
 {"/rva":691200,"/size":0,"/vaddr":6443142144,"@id":"NtSetDriverEntryOrder"}
-{"/rva":936992,"/size":16,"/vaddr":6443387936,"@id":"RtlBarrierForDelete"}
+{"/rva":936800,"/size":16,"/vaddr":6443387744,"@id":"RtlBarrierForDelete"}
 {"/procedure_size":39,"/rva":1028569,"/size":39,"/vaddr":6443479513,"@id":"RtlDebugSizeHeap$fin$1"}
-{"/rva":974752,"/size":336,"/vaddr":6443425696,"@id":"RtlEthernetStringToAddressA"}
+{"/rva":974560,"/size":336,"/vaddr":6443425504,"@id":"RtlEthernetStringToAddressA"}
 {"/rva":71088,"/size":68,"/vaddr":6442522032,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":493456,"/size":288,"/vaddr":6442944400,"@id":"RtlSidHashLookup"}
 {"/rva":1381624,"/size":0,"/vaddr":6443832568,"@id":"RtlpGlobalTagHeap"}

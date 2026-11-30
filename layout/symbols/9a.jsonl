@@ -8,10 +8,10 @@
 {"/rva":685632,"/size":0,"/vaddr":6443136576,"@id":"NtDisplayString"}
 {"/rva":687072,"/size":0,"/vaddr":6443138016,"@id":"NtLoadKey2"}
 {"/rva":1048612,"/size":220,"/vaddr":6443499556,"@id":"ResCSegmentFree"}
-{"/rva":869952,"/size":864,"/vaddr":6443320896,"@id":"RtlCheckSandboxedToken"}
+{"/rva":869760,"/size":864,"/vaddr":6443320704,"@id":"RtlCheckSandboxedToken"}
 {"/rva":323996,"/size":480,"/vaddr":6442774940,"@id":"RtlpHpLargeAlloc"}
 {"/rva":357396,"/size":1012,"/vaddr":6442808340,"@id":"RtlpQueryRegistryValues"}
-{"/rva":973280,"/size":360,"/vaddr":6443424224,"@id":"RtlpScanProcessVirtualMemory"}
+{"/rva":973088,"/size":360,"/vaddr":6443424032,"@id":"RtlpScanProcessVirtualMemory"}
 {"/rva":16948,"/size":444,"/vaddr":6442467892,"@id":"RtlpValidOwnerSubjectContext"}
 {"/rva":244528,"/size":96,"/vaddr":6442695472,"@id":"TpStartAsyncIoOperation"}
 {"/rva":679024,"/size":32,"/vaddr":6443129968,"@id":"ZwAccessCheck"}

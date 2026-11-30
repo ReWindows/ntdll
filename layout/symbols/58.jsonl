@@ -3,12 +3,12 @@
 {"/rva":1096440,"/size":0,"/vaddr":6443547384,"@id":"??_C@_0CP@NMPFABLH@Tag?5?$CF04x?5?$CI?$CFws?$CJ?5size?5incorrect?5?$CI?$CF@"}
 {"/rva":1114816,"/size":0,"/vaddr":6443565760,"@id":"??_C@_0DO@PNDPHKOL@LdrpPreprocessDllName?5for?5DLL?5?$CFw@"}
 {"/rva":1125056,"/size":0,"/vaddr":6443576000,"@id":"??_C@_17KMAOGHDG@?$AAL?$AAP?$AAT?$AA?$AA@"}
-{"/rva":856656,"/size":116,"/vaddr":6443307600,"@id":"LdrpEventAddUnicodeString"}
+{"/rva":856464,"/size":116,"/vaddr":6443307408,"@id":"LdrpEventAddUnicodeString"}
 {"/rva":545424,"/size":96,"/vaddr":6442996368,"@id":"LdrpQueueDeferredTlsData"}
 {"/rva":687552,"/size":0,"/vaddr":6443138496,"@id":"NtNotifyChangeMultipleKeys"}
 {"/rva":680144,"/size":0,"/vaddr":6443131088,"@id":"NtQueryVirtualMemory"}
 {"/rva":679008,"/size":16,"/vaddr":6443129952,"@id":"NtdllCtfHookProcWorker"}
-{"/rva":868496,"/size":272,"/vaddr":6443319440,"@id":"RtlCompleteProcessCloning"}
+{"/rva":868304,"/size":272,"/vaddr":6443319248,"@id":"RtlCompleteProcessCloning"}
 {"/rva":422384,"/size":16,"/vaddr":6442873328,"@id":"RtlCreateAtomTable"}
 {"/rva":1032272,"/size":560,"/vaddr":6443483216,"@id":"RtlDecompressFragmentLZNT1"}
 {"/rva":553648,"/size":112,"/vaddr":6443004592,"@id":"RtlInitNlsTables"}
@@ -17,7 +17,7 @@
 {"/rva":456992,"/size":332,"/vaddr":6442907936,"@id":"RtlMakeSelfRelativeSD"}
 {"/rva":528032,"/size":152,"/vaddr":6442978976,"@id":"RtlTimeToElapsedTimeFields"}
 {"/rva":4608,"/size":96,"/vaddr":6442455552,"@id":"RtlpIsLFHZoneAllocation"}
-{"/rva":927656,"/size":116,"/vaddr":6443378600,"@id":"RtlpValidAttributeAce"}
+{"/rva":927464,"/size":116,"/vaddr":6443378408,"@id":"RtlpValidAttributeAce"}
 {"/rva":557456,"/size":96,"/vaddr":6443008400,"@id":"TpSetPoolThreadBasePriority"}
 {"/rva":679696,"/size":32,"/vaddr":6443130640,"@id":"ZwQueryDefaultLocale"}
 {"/rva":1064828,"/size":168,"/vaddr":6443515772,"@id":"_ResFindClose"}

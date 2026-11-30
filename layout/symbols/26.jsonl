@@ -4,7 +4,7 @@
 {"/rva":586304,"/size":76,"/vaddr":6443037248,"@id":"RtlAddAccessAllowedObjectAce"}
 {"/rva":423660,"/size":532,"/vaddr":6442874604,"@id":"RtlAddAtomToAtomTableEx"}
 {"/rva":331696,"/size":44,"/vaddr":6442782640,"@id":"RtlClearAllBits"}
-{"/rva":903848,"/size":152,"/vaddr":6443354792,"@id":"RtlOpenModernAppOptionsKey"}
+{"/rva":903656,"/size":152,"/vaddr":6443354600,"@id":"RtlOpenModernAppOptionsKey"}
 {"/rva":538192,"/size":304,"/vaddr":6442989136,"@id":"RtlWow64IsWowGuestMachineSupported"}
 {"/rva":423112,"/size":128,"/vaddr":6442874056,"@id":"RtlpFreeAllAtom"}
 {"/rva":981264,"/size":176,"/vaddr":6443432208,"@id":"RtlpGuardIsSuppressedImageRva"}
@@ -17,4 +17,4 @@
 {"/rva":622944,"/size":16,"/vaddr":6443073888,"@id":"labs"}
 {"/rva":352888,"/size":1384,"/vaddr":6442803832,"@id":"punycode_decode"}
 {"/rva":661888,"/size":240,"/vaddr":6443112832,"@id":"strncpy_s"}
-{"/procedure_size":420,"/rva":894840,"/size":420,"/vaddr":6443345784,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}
+{"/procedure_size":420,"/rva":894648,"/size":420,"/vaddr":6443345592,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}
