@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":661968,"/size":32,"@id":"NtLoadEnclaveData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655296,"/size":32,"@id":"NtOpenThreadTokenEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653920,"/size":32,"@id":"NtWaitForSingleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967600,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062928,"/size":40,"@id":"RtlpHpStackDbFreeRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1009188,"/size":168,"@id":"RtlpInitializeLeakDetection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067820,"/size":744,"@id":"RtlpLocateRelatedBlocks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1018576,"/size":636,"@id":"RtlpOpenAndMapCustomCultureFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967952,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063280,"/size":40,"@id":"RtlpHpStackDbFreeRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1009540,"/size":168,"@id":"RtlpInitializeLeakDetection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068172,"/size":744,"@id":"RtlpLocateRelatedBlocks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018928,"/size":636,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387100,"/size":80,"@id":"RtlpWaitCouldDeadlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202416,"/size":80,"@id":"TpSetPoolMaxThreadsSoftLimit"}

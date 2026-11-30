@@ -1,5 +1,5 @@
 {"/rva":1281104,"/size":0,"/vaddr":6443732048,"@id":"??_C@_0DC@LNNEIMKJ@Last?5known?5valid?5blocks?3?5before?5@"}
-{"/rva":1240608,"/size":0,"/vaddr":6443691552,"@id":"??_C@_0EA@MOIDJOKE@AVRF?3?5exception?5raised?5in?5provid@"}
+{"/rva":1240720,"/size":0,"/vaddr":6443691664,"@id":"??_C@_0EA@MOIDJOKE@AVRF?3?5exception?5raised?5in?5provid@"}
 {"/rva":327936,"/size":928,"/vaddr":6442778880,"@id":"EtwDeliverDataBlock"}
 {"/rva":327616,"/size":320,"/vaddr":6442778560,"@id":"EtwpNotificationThread"}
 {"/rva":560480,"/size":20,"/vaddr":6443011424,"@id":"LdrQueryModuleInfoLocalLoaderUnlock"}
@@ -12,13 +12,13 @@
 {"/rva":655520,"/size":0,"/vaddr":6443106464,"@id":"RtlGetNativeSystemInformation"}
 {"/rva":477712,"/size":0,"/vaddr":6442928656,"@id":"RtlInitializeConditionVariable"}
 {"/rva":454096,"/size":816,"/vaddr":6442905040,"@id":"RtlInstallFunctionTableCallback"}
-{"/rva":1025824,"/size":96,"/vaddr":6443476768,"@id":"RtlIsPartialPlaceholderFileHandle"}
-{"/rva":926816,"/size":2368,"/vaddr":6443377760,"@id":"RtlQueryImageMitigationPolicy"}
+{"/rva":1026176,"/size":96,"/vaddr":6443477120,"@id":"RtlIsPartialPlaceholderFileHandle"}
+{"/rva":926864,"/size":2528,"/vaddr":6443377808,"@id":"RtlQueryImageMitigationPolicy"}
 {"/rva":186176,"/size":140,"/vaddr":6442637120,"@id":"RtlReleaseActivationContext"}
-{"/rva":1043820,"/size":152,"/vaddr":6443494764,"@id":"RtlpHasMachineUILock"}
-{"/rva":1049112,"/size":116,"/vaddr":6443500056,"@id":"RtlpMuiRegGetString"}
+{"/rva":1044172,"/size":152,"/vaddr":6443495116,"@id":"RtlpHasMachineUILock"}
+{"/rva":1049464,"/size":116,"/vaddr":6443500408,"@id":"RtlpMuiRegGetString"}
 {"/rva":431988,"/size":588,"/vaddr":6442882932,"@id":"RtlpTimeToTimeFieldsNoLeapSeconds"}
-{"/rva":1228800,"/size":0,"/vaddr":6443679744,"@id":"UserDiagnosticGuid"}
+{"/rva":1228912,"/size":0,"/vaddr":6443679856,"@id":"UserDiagnosticGuid"}
 {"/rva":674192,"/size":32,"/vaddr":6443125136,"@id":"XSaveSHelper"}
 {"/rva":656160,"/size":32,"/vaddr":6443107104,"@id":"ZwCreateSection"}
 {"/rva":662832,"/size":32,"/vaddr":6443113776,"@id":"ZwOpenKeyTransacted"}

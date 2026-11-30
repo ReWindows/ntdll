@@ -5,13 +5,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":655040,"/size":32,"@id":"NtSetInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40704,"/size":396,"@id":"RtlAcquireSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489424,"/size":624,"@id":"RtlCreateUserStack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1012256,"/size":288,"@id":"RtlIpv6AddressToStringExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1012608,"/size":288,"@id":"RtlIpv6AddressToStringExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40512,"/size":192,"@id":"RtlReleaseSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547056,"/size":80,"@id":"RtlSetControlSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427856,"/size":32,"@id":"RtlTryAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469544,"/size":88,"@id":"RtlpDereferenceAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1008856,"/size":76,"@id":"RtlpGetBlockInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":980184,"/size":340,"@id":"RtlpGetCompleteLanguageFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1009208,"/size":76,"@id":"RtlpGetBlockInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":980536,"/size":340,"@id":"RtlpGetCompleteLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311280,"/size":100,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169388,"/size":148,"@id":"TppCritSetThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606720,"/size":192,"@id":"strcpy"}

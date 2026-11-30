@@ -1,7 +1,7 @@
 {"/rva":1280736,"/size":0,"/vaddr":6443731680,"@id":"??_C@_0BM@MCBFAPEC@heap_failure_block_not_busy?$AA@"}
-{"/rva":1235120,"/size":0,"/vaddr":6443686064,"@id":"??_C@_0DH@IDGIBBJA@Calling?5KernelbasePostInit?5faile@"}
-{"/rva":1230032,"/size":0,"/vaddr":6443680976,"@id":"??_C@_0DM@OGNHJPFC@Failed?5to?5find?5export?5?$CFs?$CB?$CFs?5?$CIOrd@"}
-{"/rva":1245024,"/size":0,"/vaddr":6443695968,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return_@"}
+{"/rva":1235232,"/size":0,"/vaddr":6443686176,"@id":"??_C@_0DH@IDGIBBJA@Calling?5KernelbasePostInit?5faile@"}
+{"/rva":1230144,"/size":0,"/vaddr":6443681088,"@id":"??_C@_0DM@OGNHJPFC@Failed?5to?5find?5export?5?$CFs?$CB?$CFs?5?$CIOrd@"}
+{"/rva":1245136,"/size":0,"/vaddr":6443696080,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return_@"}
 {"/rva":521576,"/size":168,"/vaddr":6442972520,"@id":"LdrpGetFileDriverStoreRoot"}
 {"/rva":1462232,"/size":0,"/vaddr":6443913176,"@id":"LdrpPageSize"}
 {"/rva":658192,"/size":0,"/vaddr":6443109136,"@id":"NtAlpcSendWaitReceivePort"}
@@ -10,11 +10,11 @@
 {"/rva":565200,"/size":48,"/vaddr":6443016144,"@id":"PssNtFreeWalkMarker"}
 {"/procedure_size":386,"/rva":625700,"/size":386,"/vaddr":6443076644,"@id":"ReadStringDelimited#1"}
 {"/rva":556416,"/size":336,"/vaddr":6443007360,"@id":"RtlAddProcessTrustLabelAce"}
-{"/rva":1005120,"/size":210,"/vaddr":6443456064,"@id":"RtlCreateUmsThreadContext"}
-{"/rva":1116256,"/size":16,"/vaddr":6443567200,"@id":"RtlDeleteTimerQueue"}
+{"/rva":1005472,"/size":210,"/vaddr":6443456416,"@id":"RtlCreateUmsThreadContext"}
+{"/rva":1116608,"/size":16,"/vaddr":6443567552,"@id":"RtlDeleteTimerQueue"}
 {"/rva":421168,"/size":128,"/vaddr":6442872112,"@id":"RtlGetCurrentUmsThread"}
 {"/rva":581904,"/size":96,"/vaddr":6443032848,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
-{"/rva":884592,"/size":304,"/vaddr":6443335536,"@id":"RtlPrepareForProcessCloning"}
+{"/rva":884640,"/size":304,"/vaddr":6443335584,"@id":"RtlPrepareForProcessCloning"}
 {"/procedure_size":114,"/rva":323528,"/size":114,"/vaddr":6442774472,"@id":"RtlStringCopyWorkerW#1"}
 {"/rva":356208,"/size":152,"/vaddr":6442807152,"@id":"RtlpGetDirPath"}
 {"/rva":87212,"/size":192,"/vaddr":6442538156,"@id":"RtlpHpSegDescriptorValidate"}

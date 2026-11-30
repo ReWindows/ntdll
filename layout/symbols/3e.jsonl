@@ -1,10 +1,10 @@
 {"/rva":1178736,"/size":0,"/vaddr":6443629680,"@id":"??_C@_04ODHECPBC@fabs?$AA@"}
 {"/rva":1174904,"/size":0,"/vaddr":6443625848,"@id":"??_C@_05KNGEOGJB@atan2?$AA@"}
 {"/rva":1278960,"/size":0,"/vaddr":6443729904,"@id":"??_C@_0FC@EAFCLJDE@If?5this?5bug?5ends?5up?5in?5the?5shipp@"}
-{"/rva":1213536,"/size":0,"/vaddr":6443664480,"@id":"??_C@_1BA@NGJEKKJM@?$AAM?$AAe?$AAd?$AAi?$AAc?$AAa?$AAl?$AA?$AA@"}
+{"/rva":1213648,"/size":0,"/vaddr":6443664592,"@id":"??_C@_1BA@NGJEKKJM@?$AAM?$AAe?$AAd?$AAi?$AAc?$AAa?$AAl?$AA?$AA@"}
 {"/rva":1285872,"/size":0,"/vaddr":6443736816,"@id":"??_C@_1BA@NPJPKIM@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd?$AA?$AA@"}
-{"/rva":1229336,"/size":0,"/vaddr":6443680280,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":1192400,"/size":0,"/vaddr":6443643344,"@id":"??_C@_1CA@DAHKLIGG@?$AAP?$AAI?$AAC?$AAT?$AAU?$AAR?$AAE?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
+{"/rva":1229448,"/size":0,"/vaddr":6443680392,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":1192512,"/size":0,"/vaddr":6443643456,"@id":"??_C@_1CA@DAHKLIGG@?$AAP?$AAI?$AAC?$AAT?$AAU?$AAR?$AAE?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
 {"/rva":1466368,"/size":0,"/vaddr":6443917312,"@id":"?CookieValue@?1??RtlpGetCookieValue@@9@9"}
 {"/rva":333248,"/size":92,"/vaddr":6442784192,"@id":"EtwpAddProviderTrackingInfo"}
 {"/rva":313808,"/size":84,"/vaddr":6442764752,"@id":"EtwpSynchronizeWithLogger"}
@@ -13,7 +13,7 @@
 {"/rva":537008,"/size":32,"/vaddr":6442987952,"@id":"LdrpTargetCompare"}
 {"/rva":662544,"/size":0,"/vaddr":6443113488,"@id":"NtNotifyChangeDirectoryFileEx"}
 {"/rva":654144,"/size":0,"/vaddr":6443105088,"@id":"NtReplyWaitReceivePort"}
-{"/procedure_size":121,"/rva":1124336,"/size":121,"/vaddr":6443575280,"@id":"PsspDumpObject_Mutant"}
+{"/procedure_size":121,"/rva":1124688,"/size":121,"/vaddr":6443575632,"@id":"PsspDumpObject_Mutant"}
 {"/procedure_size":388,"/rva":639900,"/size":388,"/vaddr":6443090844,"@id":"ReadStringDelimited#2"}
 {"/rva":573200,"/size":176,"/vaddr":6443024144,"@id":"RtlApplyRXact"}
 {"/rva":572016,"/size":16,"/vaddr":6443022960,"@id":"RtlEqualComputerName"}

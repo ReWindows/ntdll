@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":530320,"/size":148,"@id":"LdrUnlockLoaderLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40068,"/size":444,"@id":"LdrpGetFromMUIMemCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862428,"/size":1092,"@id":"LdrpInitializeApplicationVerifierPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876588,"/size":228,"@id":"LdrpPayloadRestrictionMitigationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876628,"/size":228,"@id":"LdrpPayloadRestrictionMitigationsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657616,"/size":32,"@id":"NtAlpcConnectPortEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658608,"/size":32,"@id":"NtCommitTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664432,"/size":32,"@id":"NtQueryMultipleValueKey"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":653056,"/size":16,"@id":"NtdllSwitchWindowProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535856,"/size":384,"@id":"RtlAddAttributeActionToRXact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455696,"/size":512,"@id":"RtlAddGrowableFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884192,"/size":112,"@id":"RtlCreateProcessParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":999888,"/size":152,"@id":"RtlDecompressFragment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884240,"/size":112,"@id":"RtlCreateProcessParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1000240,"/size":152,"@id":"RtlDecompressFragment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584192,"/size":208,"@id":"RtlSetCurrentEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399244,"/size":60,"@id":"RtlpHpStackTraceHeapDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403476,"/size":84,"@id":"RtlpPerformHeapMaintenance"}
