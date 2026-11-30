@@ -1,4 +1,5 @@
 {"@id":"LdrpDetectDetour","symbol_ids":["LdrpDetectDetour"]}
+{"@id":"NtAcquireCrossVmMutant","symbol_ids":["NtAcquireCrossVmMutant","ZwAcquireCrossVmMutant"]}
 {"@id":"NtAlpcDeleteSectionView","symbol_ids":["NtAlpcDeleteSectionView","ZwAlpcDeleteSectionView"]}
 {"@id":"NtCreateTransaction","symbol_ids":["NtCreateTransaction","ZwCreateTransaction"]}
 {"@id":"NtGetCompleteWnfStateSubscription","symbol_ids":["NtGetCompleteWnfStateSubscription","ZwGetCompleteWnfStateSubscription"]}
@@ -18,4 +19,3 @@
 {"@id":"RtlpMuiRegResizeLanguageConfigList","symbol_ids":["RtlpMuiRegResizeLanguageConfigList"]}
 {"@id":"RtlpWalkHeapInternal","symbol_ids":["RtlpWalkHeapInternal"]}
 {"@id":"TpDbgDumpHeapUsage","symbol_ids":["TpDbgDumpHeapUsage"]}
-{"@id":"TppIsWorkerThread","symbol_ids":["TppIsWorkerThread"]}

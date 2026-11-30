@@ -1,4 +1,3 @@
-{"@id":"??0RTLP_FLS_CALLBACK_ENTRY@@QEAA@XZ","symbol_ids":["??0RTLP_FLS_CALLBACK_ENTRY@@QEAA@XZ"]}
 {"@id":"LdrpValidateUserCallTarget","symbol_ids":["LdrpValidateUserCallTarget"]}
 {"@id":"NtCreateWorkerFactory","symbol_ids":["NtCreateWorkerFactory","ZwCreateWorkerFactory"]}
 {"@id":"NtLockFile","symbol_ids":["NtLockFile","ZwLockFile"]}
@@ -12,4 +11,5 @@
 {"@id":"RtlIsParentOfChildAppContainer","symbol_ids":["RtlIsParentOfChildAppContainer"]}
 {"@id":"RtlpGetDefaultsSubjectContext","symbol_ids":["RtlpGetDefaultsSubjectContext"]}
 {"@id":"RtlpReAllocateHeap$filt$3","symbol_ids":["RtlpReAllocateHeap$filt$3"]}
+{"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"]}
 {"@id":"_RtlpMuiRegValidateInstalled","symbol_ids":["_RtlpMuiRegValidateInstalled"]}

@@ -5,6 +5,7 @@
 {"@id":"LdrpInitialize","symbol_ids":["LdrpInitialize"]}
 {"@id":"NtCommitEnlistment","symbol_ids":["NtCommitEnlistment","ZwCommitEnlistment"]}
 {"@id":"RtlHpQuerySegmentHeapRoutine","symbol_ids":["RtlHpQuerySegmentHeapRoutine"]}
+{"@id":"RtlQueryAllFeatureConfigurations","symbol_ids":["RtlQueryAllFeatureConfigurations"]}
 {"@id":"RtlSetProcessPlaceholderCompatibilityMode","symbol_ids":["RtlSetProcessPlaceholderCompatibilityMode"]}
 {"@id":"RtlUnicodeToMultiByteN","symbol_ids":["RtlUnicodeToMultiByteN"]}
 {"@id":"RtlpHandleInvalidUserCallTarget","symbol_ids":["RtlpHandleInvalidUserCallTarget"]}

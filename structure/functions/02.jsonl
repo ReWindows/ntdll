@@ -1,4 +1,5 @@
 {"@id":"LdrpDoDebuggerBreak","symbol_ids":["LdrpDoDebuggerBreak"]}
+{"@id":"NtPssCaptureVaSpaceBulk","symbol_ids":["NtPssCaptureVaSpaceBulk","ZwPssCaptureVaSpaceBulk"]}
 {"@id":"NtSetInformationTransactionManager","symbol_ids":["NtSetInformationTransactionManager","ZwSetInformationTransactionManager"]}
 {"@id":"PsspDumpObject_Semaphore","symbol_ids":["PsspDumpObject_Semaphore"]}
 {"@id":"ReadStringDelimited","symbol_ids":["ReadStringDelimited"]}
@@ -11,10 +12,12 @@
 {"@id":"RtlLookupElementGenericTable","symbol_ids":["RtlLookupElementGenericTable"]}
 {"@id":"RtlStackTraceHashFunction","symbol_ids":["RtlStackTraceHashFunction"]}
 {"@id":"RtlpCreateHeapEncoding","symbol_ids":["RtlpCreateHeapEncoding"]}
+{"@id":"RtlpFcBufferManagerUpdateBuffers","symbol_ids":["RtlpFcBufferManagerUpdateBuffers"]}
 {"@id":"RtlpInitializeThreadActivationContextStack","symbol_ids":["RtlpInitializeThreadActivationContextStack"]}
 {"@id":"RtlpUpdateTEBLanguage","symbol_ids":["RtlpUpdateTEBLanguage"]}
 {"@id":"SHATransform","symbol_ids":["SHATransform"]}
 {"@id":"TpCallbackSendAlpcMessageOnCompletion","symbol_ids":["TpCallbackSendAlpcMessageOnCompletion"]}
 {"@id":"_RtlpMuiRegInitPartialLanguage","symbol_ids":["_RtlpMuiRegInitPartialLanguage"]}
 {"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
 {"@id":"strtok_s","symbol_ids":["strtok_s"]}

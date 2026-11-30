@@ -1,13 +1,13 @@
 {"@id":"AVrfpSetProcessVerifierOptions","symbol_ids":["AVrfpSetProcessVerifierOptions"]}
 {"@id":"EtwGetTraceLoggerHandle","symbol_ids":["EtwGetTraceLoggerHandle"]}
 {"@id":"EtwLogTraceEvent","symbol_ids":["EtwLogTraceEvent"]}
-{"@id":"IsLanguageOverlayBlockedByPolicy","symbol_ids":["IsLanguageOverlayBlockedByPolicy"]}
 {"@id":"LdrControlFlowGuardEnforced","symbol_ids":["LdrControlFlowGuardEnforced"]}
 {"@id":"LdrpGetDataModulePath","symbol_ids":["LdrpGetDataModulePath"]}
 {"@id":"LdrpResGetResourceDirectory","symbol_ids":["LdrpResGetResourceDirectory"]}
 {"@id":"MD4Update","symbol_ids":["MD4Update"]}
 {"@id":"NormBuffer__Insert","symbol_ids":["NormBuffer__Insert"]}
 {"@id":"NtRestoreKey","symbol_ids":["NtRestoreKey","ZwRestoreKey"]}
+{"@id":"RtlAreBitsClearEx","symbol_ids":["RtlAreBitsClearEx"]}
 {"@id":"RtlCopyLuid","symbol_ids":["RtlCopyLuid"]}
 {"@id":"RtlCopyLuidAndAttributesArray","symbol_ids":["RtlCopyLuidAndAttributesArray"]}
 {"@id":"RtlCreateUserStack$filt$0","symbol_ids":["RtlCreateUserStack$filt$0"]}
@@ -19,5 +19,6 @@
 {"@id":"RtlpHeapLogRangeCreate","symbol_ids":["RtlpHeapLogRangeCreate"]}
 {"@id":"RtlpHpSegHeapAddSegment","symbol_ids":["RtlpHpSegHeapAddSegment"]}
 {"@id":"RtlpLogHeapSubSegmentActivate","symbol_ids":["RtlpLogHeapSubSegmentActivate"]}
+{"@id":"RtlpUnwindPrologue","symbol_ids":["RtlpUnwindPrologue"]}
 {"@id":"RtlpValidateHeapHeaders","symbol_ids":["RtlpValidateHeapHeaders"]}
 {"@id":"TppETWTimerSet","symbol_ids":["TppETWTimerSet"]}

@@ -3,10 +3,10 @@
 {"@id":"LdrpCheckComponentOnDemandEtwEvent","symbol_ids":["LdrpCheckComponentOnDemandEtwEvent"]}
 {"@id":"LdrpCorFixupImage","symbol_ids":["LdrpCorFixupImage"]}
 {"@id":"LdrpInitializeProcess","symbol_ids":["LdrpInitializeProcess"]}
-{"@id":"LdrpReleaseDllPath","symbol_ids":["LdrpReleaseDllPath"]}
 {"@id":"NtAdjustPrivilegesToken","symbol_ids":["NtAdjustPrivilegesToken","ZwAdjustPrivilegesToken"]}
 {"@id":"NtSetValueKey","symbol_ids":["NtSetValueKey","ZwSetValueKey"]}
 {"@id":"NtdllDispatchMessage_A","symbol_ids":["NtdllDispatchMessage_A"]}
+{"@id":"RtlClearBitsEx","symbol_ids":["RtlClearBitsEx"]}
 {"@id":"RtlDefaultNpAcl","symbol_ids":["RtlDefaultNpAcl"]}
 {"@id":"RtlpComputeExePath","symbol_ids":["RtlpComputeExePath"]}
 {"@id":"RtlpGetLCIDFromLangInfoNode","symbol_ids":["RtlpGetLCIDFromLangInfoNode"]}

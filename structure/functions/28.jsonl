@@ -1,10 +1,12 @@
 {"@id":"?RtlpFlsClonePrepare@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z","symbol_ids":["?RtlpFlsClonePrepare@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z"]}
 {"@id":"LdrpGetLoadAsEntry$fin$0","symbol_ids":["LdrpGetLoadAsEntry$fin$0"]}
+{"@id":"LdrpLockTlsDelayedReclaimTable","symbol_ids":["LdrpLockTlsDelayedReclaimTable"]}
 {"@id":"NtAccessCheckByTypeResultList","symbol_ids":["NtAccessCheckByTypeResultList","ZwAccessCheckByTypeResultList"]}
 {"@id":"NtAlpcDisconnectPort","symbol_ids":["NtAlpcDisconnectPort","ZwAlpcDisconnectPort"]}
 {"@id":"NtOpenSemaphore","symbol_ids":["NtOpenSemaphore","ZwOpenSemaphore"]}
 {"@id":"NtQuerySecurityObject","symbol_ids":["NtQuerySecurityObject","ZwQuerySecurityObject"]}
 {"@id":"RtlDosLongPathNameToRelativeNtPathName_U_WithStatus","symbol_ids":["RtlDosLongPathNameToRelativeNtPathName_U_WithStatus"]}
+{"@id":"RtlFindSetBitsAndClearEx","symbol_ids":["RtlFindSetBitsAndClearEx"]}
 {"@id":"RtlGetThreadPreferredUILanguages","symbol_ids":["RtlGetThreadPreferredUILanguages"]}
 {"@id":"RtlpGetPolicyValueForSystemCapability","symbol_ids":["RtlpGetPolicyValueForSystemCapability"]}
 {"@id":"TpIsTimerSet","symbol_ids":["TpIsTimerSet"]}

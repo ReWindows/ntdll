@@ -6,6 +6,7 @@
 {"@id":"NtQueryAttributesFile","symbol_ids":["NtQueryAttributesFile","ZwQueryAttributesFile"]}
 {"@id":"NtWaitLowEventPair","symbol_ids":["NtWaitLowEventPair","ZwWaitLowEventPair"]}
 {"@id":"RtlGetUnloadEventTrace","symbol_ids":["RtlGetUnloadEventTrace"]}
+{"@id":"RtlSetFeatureConfigurations","symbol_ids":["RtlSetFeatureConfigurations"]}
 {"@id":"RtlUpperString","symbol_ids":["RtlUpperString"]}
 {"@id":"RtlpGetLocaleDataKey","symbol_ids":["RtlpGetLocaleDataKey"]}
 {"@id":"RtlpHpLfhBucketUpdateStats","symbol_ids":["RtlpHpLfhBucketUpdateStats"]}

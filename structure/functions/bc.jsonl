@@ -5,6 +5,7 @@
 {"@id":"NtDeleteWnfStateData","symbol_ids":["NtDeleteWnfStateData","ZwDeleteWnfStateData"]}
 {"@id":"NtSetInformationProcess","symbol_ids":["NtSetInformationProcess","ZwSetInformationProcess"]}
 {"@id":"NtTranslateFilePath","symbol_ids":["NtTranslateFilePath","ZwTranslateFilePath"]}
+{"@id":"RtlDisownModuleHeapAllocation","symbol_ids":["RtlDisownModuleHeapAllocation"]}
 {"@id":"RtlpAttachThreadToUmsCompletionList","symbol_ids":["RtlpAttachThreadToUmsCompletionList"]}
 {"@id":"RtlpHpSegMgrCommit","symbol_ids":["RtlpHpSegMgrCommit"]}
 {"@id":"RtlpHpVaMgrCtxQuery","symbol_ids":["RtlpHpVaMgrCtxQuery"]}
