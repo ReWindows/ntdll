@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":896160,"/size":96,"@id":"AlpcUnregisterCompletionListWorkerThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896608,"/size":96,"@id":"AlpcUnregisterCompletionListWorkerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537788,"/size":184,"@id":"EtwpPreEnableEventApiCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648528,"/size":80,"@id":"KiUserCallForwarder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663952,"/size":26,"@id":"LdrpInitializeThread$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648832,"/size":80,"@id":"KiUserCallForwarder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664208,"/size":26,"@id":"LdrpInitializeThread$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179164,"/size":476,"@id":"LdrpMapDllWithSectionHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645696,"/size":32,"@id":"NtSetDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646000,"/size":32,"@id":"NtSetDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538272,"/size":32,"@id":"RtlFindMostSignificantBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":945008,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":995024,"/size":928,"@id":"RtlHeapTrkInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":945504,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":995328,"/size":928,"@id":"RtlHeapTrkInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7856,"/size":132,"@id":"RtlIsNormalizedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205008,"/size":96,"@id":"RtlSetOwnerSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433504,"/size":128,"@id":"RtlWow64GetCurrentCpuArea"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":483296,"/size":328,"@id":"RtlpTpTimerCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348280,"/size":88,"@id":"RtlpTpTimerQueueRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363728,"/size":252,"@id":"TpAllocTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1082128,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665904,"/size":76,"@id":"TpSimpleTryPost$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1082432,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666160,"/size":76,"@id":"TpSimpleTryPost$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594392,"/size":56,"@id":"wcstolX"}

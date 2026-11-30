@@ -10,13 +10,13 @@
 {"/rva":231748,"/size":140,"/vaddr":6442682692,"@id":"LdrpBuildForwarderLink"}
 {"/rva":152308,"/size":88,"/vaddr":6442603252,"@id":"LdrpLogDllStateEx2"}
 {"/rva":522976,"/size":32,"/vaddr":6442973920,"@id":"LdrpTargetCompare"}
-{"/rva":641952,"/size":0,"/vaddr":6443092896,"@id":"NtNotifyChangeDirectoryFileEx"}
-{"/rva":633584,"/size":0,"/vaddr":6443084528,"@id":"NtReplyWaitReceivePort"}
-{"/procedure_size":121,"/rva":1093440,"/size":121,"/vaddr":6443544384,"@id":"PsspDumpObject_Mutant"}
+{"/rva":642256,"/size":0,"/vaddr":6443093200,"@id":"NtNotifyChangeDirectoryFileEx"}
+{"/rva":633888,"/size":0,"/vaddr":6443084832,"@id":"NtReplyWaitReceivePort"}
+{"/procedure_size":121,"/rva":1093744,"/size":121,"/vaddr":6443544688,"@id":"PsspDumpObject_Mutant"}
 {"/procedure_size":375,"/rva":607156,"/size":375,"/vaddr":6443058100,"@id":"ReadStringDelimited#2"}
-{"/rva":915760,"/size":176,"/vaddr":6443366704,"@id":"RtlApplyRXact"}
-{"/rva":936224,"/size":16,"/vaddr":6443387168,"@id":"RtlEqualComputerName"}
-{"/rva":660096,"/size":0,"/vaddr":6443111040,"@id":"RtlMoveMemory"}
+{"/rva":916256,"/size":176,"/vaddr":6443367200,"@id":"RtlApplyRXact"}
+{"/rva":936720,"/size":16,"/vaddr":6443387664,"@id":"RtlEqualComputerName"}
+{"/rva":660352,"/size":0,"/vaddr":6443111296,"@id":"RtlMoveMemory"}
 {"/rva":295056,"/size":368,"/vaddr":6442746000,"@id":"RtlProcessFlsData"}
 {"/rva":362048,"/size":628,"/vaddr":6442812992,"@id":"RtlRegisterWait"}
 {"/rva":507840,"/size":304,"/vaddr":6442958784,"@id":"RtlWow64GetProcessMachines"}
@@ -27,5 +27,5 @@
 {"/rva":322000,"/size":712,"/vaddr":6442772944,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}
 {"/rva":364528,"/size":80,"/vaddr":6442815472,"@id":"TpTimerOutstandingCallbackCount"}
 {"/rva":352896,"/size":96,"/vaddr":6442803840,"@id":"TppJobpFree"}
-{"/rva":635120,"/size":32,"/vaddr":6443086064,"@id":"ZwCloseObjectAuditAlarm"}
-{"/rva":641888,"/size":32,"/vaddr":6443092832,"@id":"ZwModifyDriverEntry"}
+{"/rva":635424,"/size":32,"/vaddr":6443086368,"@id":"ZwCloseObjectAuditAlarm"}
+{"/rva":642192,"/size":32,"/vaddr":6443093136,"@id":"ZwModifyDriverEntry"}
