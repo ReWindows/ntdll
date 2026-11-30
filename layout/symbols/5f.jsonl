@@ -6,7 +6,7 @@
 {"/rva":1191192,"/size":0,"/vaddr":6443642136,"@id":"??_C@_1BG@HDCFKACD@?$AAS?$AAc?$AAh?$AAe?$AAm?$AAa?$AAE?$AAx?$AAt?$AA?9@"}
 {"/rva":838720,"/size":272,"/vaddr":6443289664,"@id":"LdrCreateEnclave"}
 {"/rva":576816,"/size":80,"/vaddr":6443027760,"@id":"LdrpDispatchUserCallTarget"}
-{"/rva":1492088,"/size":0,"/vaddr":6443943032,"@id":"LdrpInitCompleteEvent"}
+{"/rva":1492120,"/size":0,"/vaddr":6443943064,"@id":"LdrpInitCompleteEvent"}
 {"/rva":937564,"/size":92,"/vaddr":6443388508,"@id":"LdrpResValidateFileHandle"}
 {"/rva":653712,"/size":0,"/vaddr":6443104656,"@id":"NtOpenEnlistment"}
 {"/rva":654064,"/size":0,"/vaddr":6443105008,"@id":"NtOpenPrivateNamespace"}
@@ -15,9 +15,9 @@
 {"/rva":962880,"/size":192,"/vaddr":6443413824,"@id":"RtlPinAtomInAtomTable"}
 {"/rva":378256,"/size":16,"/vaddr":6442829200,"@id":"RtlTimeFieldsToTime"}
 {"/rva":519728,"/size":432,"/vaddr":6442970672,"@id":"RtlpHpLfhBucketUpdateAffinityMapping"}
-{"/rva":1487840,"/size":0,"/vaddr":6443938784,"@id":"RtlpModernAppKey"}
-{"/rva":1486377,"/size":0,"/vaddr":6443937321,"@id":"RtlpRaiseExceptionOnPossibleDeadlock"}
-{"/rva":1485896,"/size":0,"/vaddr":6443936840,"@id":"RtlpValidateHeapTagsEnable"}
+{"/rva":1487872,"/size":0,"/vaddr":6443938816,"@id":"RtlpModernAppKey"}
+{"/rva":1486409,"/size":0,"/vaddr":6443937353,"@id":"RtlpRaiseExceptionOnPossibleDeadlock"}
+{"/rva":1485928,"/size":0,"/vaddr":6443936872,"@id":"RtlpValidateHeapTagsEnable"}
 {"/rva":68096,"/size":96,"/vaddr":6442519040,"@id":"TpAdjustBindingCount"}
 {"/rva":654224,"/size":32,"/vaddr":6443105168,"@id":"ZwOpenSession"}
 {"/rva":580768,"/size":80,"/vaddr":6443031712,"@id":"__ascii_stricmp"}

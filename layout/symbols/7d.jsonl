@@ -12,10 +12,10 @@
 {"/rva":642048,"/size":256,"/vaddr":6443092992,"@id":"RtlGetSystemTimeAndBias"}
 {"/rva":1050912,"/size":32,"/vaddr":6443501856,"@id":"RtlKnownExceptionFilter"}
 {"/rva":370960,"/size":208,"/vaddr":6442821904,"@id":"RtlUTF8StringToUnicodeString"}
-{"/rva":1496912,"/size":0,"/vaddr":6443947856,"@id":"RtlpCriticalSectionVerifier"}
-{"/rva":1496944,"/size":0,"/vaddr":6443947888,"@id":"RtlpExceptionLog2"}
+{"/rva":1496944,"/size":0,"/vaddr":6443947888,"@id":"RtlpCriticalSectionVerifier"}
+{"/rva":1496976,"/size":0,"/vaddr":6443947920,"@id":"RtlpExceptionLog2"}
 {"/rva":493812,"/size":256,"/vaddr":6442944756,"@id":"RtlpGetLengthWithoutLastPathElement"}
-{"/rva":1485897,"/size":0,"/vaddr":6443936841,"@id":"RtlpHeapInvalidBreakPoint"}
+{"/rva":1485929,"/size":0,"/vaddr":6443936873,"@id":"RtlpHeapInvalidBreakPoint"}
 {"/procedure_size":74,"/rva":677184,"/size":74,"/vaddr":6443128128,"@id":"RtlpHpFreeWithExceptionProtection$filt$0"}
 {"/rva":1085020,"/size":356,"/vaddr":6443535964,"@id":"RtlpHpStackTraceAllocRemove"}
 {"/rva":1029868,"/size":1412,"/vaddr":6443480812,"@id":"RtlpIsNameInExpressionPrivate"}

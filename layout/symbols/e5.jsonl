@@ -1,13 +1,13 @@
-{"/rva":1310296,"/size":0,"/vaddr":6443761240,"@id":"??_C@_08FANNBIHM@?4sb_data@"}
+{"/rva":1310248,"/size":0,"/vaddr":6443761192,"@id":"??_C@_08FANNBIHM@?4sb_data@"}
 {"/rva":1275136,"/size":0,"/vaddr":6443726080,"@id":"??_C@_0FP@HCNMCLFE@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?5Assemb@"}
 {"/rva":1269840,"/size":0,"/vaddr":6443720784,"@id":"??_C@_0GG@EFMLCHKL@SXS?3?5?$CFs?$CI?$CJ?5passed?5string?5section@"}
-{"/rva":1306128,"/size":0,"/vaddr":6443757072,"@id":"??_C@_1EE@KPGOFIJN@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
+{"/rva":1306096,"/size":0,"/vaddr":6443757040,"@id":"??_C@_1EE@KPGOFIJN@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
 {"/rva":1117696,"/size":256,"/vaddr":6443568640,"@id":"EtwpDemuxUmTraceHandle"}
 {"/rva":919088,"/size":128,"/vaddr":6443370032,"@id":"ImportTablepInsertModuleSorted"}
-{"/rva":1497008,"/size":0,"/vaddr":6443947952,"@id":"LdrpCODScenarioLock"}
+{"/rva":1497040,"/size":0,"/vaddr":6443947984,"@id":"LdrpCODScenarioLock"}
 {"/rva":842008,"/size":468,"/vaddr":6443292952,"@id":"LdrpLoadEnclaveModule"}
-{"/rva":1492136,"/size":0,"/vaddr":6443943080,"@id":"LdrpSystemDllBase"}
-{"/rva":1496864,"/size":0,"/vaddr":6443947808,"@id":"NlsAnsiToUnicodeData"}
+{"/rva":1492168,"/size":0,"/vaddr":6443943112,"@id":"LdrpSystemDllBase"}
+{"/rva":1496896,"/size":0,"/vaddr":6443947840,"@id":"NlsAnsiToUnicodeData"}
 {"/rva":1132672,"/size":249,"/vaddr":6443583616,"@id":"PssNtValidateDescriptor"}
 {"/rva":53008,"/size":432,"/vaddr":6442503952,"@id":"RtlCanonicalizeDomainName"}
 {"/rva":877680,"/size":656,"/vaddr":6443328624,"@id":"RtlCloneUserProcess"}
@@ -20,7 +20,7 @@
 {"/rva":958640,"/size":880,"/vaddr":6443409584,"@id":"RtlpConvertAbsoluteToRelativeSecurityAttribute"}
 {"/rva":972324,"/size":460,"/vaddr":6443423268,"@id":"RtlpCopyBitMapTailToHead"}
 {"/rva":141824,"/size":428,"/vaddr":6442592768,"@id":"RtlpHpSegPageRangeHandleCommit"}
-{"/rva":1498008,"/size":0,"/vaddr":6443948952,"@id":"RtlpLeaksCount"}
+{"/rva":1498040,"/size":0,"/vaddr":6443948984,"@id":"RtlpLeaksCount"}
 {"/procedure_size":27,"/rva":681263,"/size":27,"/vaddr":6443132207,"@id":"TpSetDefaultPoolStackInformation$fin$0"}
 {"/rva":644960,"/size":32,"/vaddr":6443095904,"@id":"ZwReplyWaitReceivePort"}
 {"/rva":1193968,"/size":0,"/vaddr":6443644912,"@id":"__real@3fe921fb54442d18"}

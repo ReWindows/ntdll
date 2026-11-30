@@ -6,7 +6,7 @@
 {"/rva":293792,"/size":176,"/vaddr":6442744736,"@id":"BuildOverlayFilePath"}
 {"/rva":659792,"/size":16,"/vaddr":6443110736,"@id":"DbgUserBreakPoint"}
 {"/rva":325140,"/size":532,"/vaddr":6442776084,"@id":"EtwpFreeLoggerContext"}
-{"/rva":1494240,"/size":0,"/vaddr":6443945184,"@id":"HotPatchSpareGlobal7"}
+{"/rva":1494272,"/size":0,"/vaddr":6443945216,"@id":"HotPatchSpareGlobal7"}
 {"/procedure_size":24,"/rva":675055,"/size":24,"/vaddr":6443125999,"@id":"LdrResolveDelayLoadedAPI$fin$0"}
 {"/procedure_size":27,"/rva":680885,"/size":27,"/vaddr":6443131829,"@id":"LdrUnloadAlternateResourceModuleEx$fin$0"}
 {"/rva":935544,"/size":180,"/vaddr":6443386488,"@id":"LdrpResReadFile"}
@@ -26,7 +26,7 @@
 {"/rva":651504,"/size":32,"/vaddr":6443102448,"@id":"ZwDeleteWnfStateData"}
 {"/rva":645344,"/size":32,"/vaddr":6443096288,"@id":"ZwQueryValueKey"}
 {"/rva":658192,"/size":32,"/vaddr":6443109136,"@id":"ZwSetSecurityObject"}
-{"/rva":1311184,"/size":0,"/vaddr":6443762128,"@id":"__xmm@00000000000000010000000000000001"}
+{"/rva":1311136,"/size":0,"/vaddr":6443762080,"@id":"__xmm@00000000000000010000000000000001"}
 {"/rva":547040,"/size":32,"/vaddr":6442997984,"@id":"_errno"}
 {"/rva":583968,"/size":128,"/vaddr":6443034912,"@id":"_wcsupr_s"}
 {"/procedure_size":73,"/rva":626956,"/size":73,"/vaddr":6443077900,"@id":"write_char"}

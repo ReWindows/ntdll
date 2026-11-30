@@ -8,9 +8,9 @@
 {"/rva":932864,"/size":48,"/vaddr":6443383808,"@id":"LdrProcessRelocationBlock"}
 {"/rva":839944,"/size":204,"/vaddr":6443290888,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/rva":518976,"/size":84,"/vaddr":6442969920,"@id":"LdrpCreateLoaderEvents"}
-{"/rva":1493960,"/size":0,"/vaddr":6443944904,"@id":"LdrpCurrentDllInitializer"}
+{"/rva":1493992,"/size":0,"/vaddr":6443944936,"@id":"LdrpCurrentDllInitializer"}
 {"/rva":846660,"/size":152,"/vaddr":6443297604,"@id":"LdrpFindDelayloadedMethodInDescriptor"}
-{"/rva":1496264,"/size":0,"/vaddr":6443947208,"@id":"LdrpMappingInfoIndex"}
+{"/rva":1496296,"/size":0,"/vaddr":6443947240,"@id":"LdrpMappingInfoIndex"}
 {"/rva":651952,"/size":0,"/vaddr":6443102896,"@id":"NtFilterTokenEx"}
 {"/rva":652688,"/size":0,"/vaddr":6443103632,"@id":"NtImpersonateAnonymousToken"}
 {"/rva":491952,"/size":540,"/vaddr":6442942896,"@id":"RtlAcquirePrivilege"}
@@ -20,7 +20,7 @@
 {"/procedure_size":332,"/rva":1040856,"/size":332,"/vaddr":6443491800,"@id":"RtlpHeapTrkDumpStacks"}
 {"/rva":492912,"/size":24,"/vaddr":6442943856,"@id":"RtlpHpSegVsAllocate"}
 {"/rva":534688,"/size":480,"/vaddr":6442985632,"@id":"RtlpRemoveVectoredHandler"}
-{"/rva":1496920,"/size":0,"/vaddr":6443947864,"@id":"RtlpShutdownProcessFlags"}
+{"/rva":1496952,"/size":0,"/vaddr":6443947896,"@id":"RtlpShutdownProcessFlags"}
 {"/rva":49696,"/size":80,"/vaddr":6442500640,"@id":"TppFreeWait"}
 {"/rva":656848,"/size":32,"/vaddr":6443107792,"@id":"ZwRollbackComplete"}
 {"/rva":657168,"/size":32,"/vaddr":6443108112,"@id":"ZwSetBootEntryOrder"}

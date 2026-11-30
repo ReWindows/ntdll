@@ -12,10 +12,10 @@
 {"/rva":558080,"/size":16,"/vaddr":6443009024,"@id":"RtlZeroMemory"}
 {"/rva":61028,"/size":112,"/vaddr":6442511972,"@id":"RtlpHpHeapValidateProtection"}
 {"/rva":1055080,"/size":32,"/vaddr":6443506024,"@id":"RtlpStdLockAcquire"}
-{"/rva":1498048,"/size":0,"/vaddr":6443948992,"@id":"RtlpValidateHeapHdrsEnable"}
+{"/rva":1498080,"/size":0,"/vaddr":6443949024,"@id":"RtlpValidateHeapHdrsEnable"}
 {"/rva":1027440,"/size":1952,"/vaddr":6443478384,"@id":"RtlpValidateHeapSegment"}
 {"/rva":501360,"/size":112,"/vaddr":6442952304,"@id":"TpWaitForAlpcCompletion"}
 {"/rva":647920,"/size":32,"/vaddr":6443098864,"@id":"ZwAcquireProcessActivityReference"}
 {"/rva":657776,"/size":32,"/vaddr":6443108720,"@id":"ZwSetInformationSymbolicLink"}
 {"/rva":584096,"/size":48,"/vaddr":6443035040,"@id":"_wtoi"}
-{"/rva":1497072,"/size":0,"/vaddr":6443948016,"@id":"g_wil_details_pfnFeatureLoggingHook"}
+{"/rva":1497104,"/size":0,"/vaddr":6443948048,"@id":"g_wil_details_pfnFeatureLoggingHook"}
