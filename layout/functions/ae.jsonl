@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":740924,"/size":52,"@id":"Normalization__GuessCharCountBySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139296,"/size":728,"@id":"RtlDebugFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268928,"/size":144,"@id":"RtlLookupFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1171820,"/size":496,"@id":"RtlpCopyLegacyContextAmd64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1171772,"/size":496,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057632,"/size":60,"@id":"RtlpFcChangeRegistrationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638032,"/size":360,"@id":"RtlpHpSegSegmentAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427952,"/size":3504,"@id":"RtlpHpVsChunkSplit"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1491392,"/size":128,"@id":"ScpCfgValidateUserCallTargetES_Fptr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316192,"/size":768,"@id":"TppTimerpExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322752,"/size":2032,"@id":"TppWorkCallbackPrologRelease"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1473959,"/size":33,"@id":"TppWorkerThread$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1255840,"/size":176,"@id":"WerReportExceptionWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1222288,"/size":16,"@id":"_get_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1474727,"/size":33,"@id":"TppWorkerThread$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1255792,"/size":176,"@id":"WerReportExceptionWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1222240,"/size":16,"@id":"_get_fpsr"}

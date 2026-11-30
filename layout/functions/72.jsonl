@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1130352,"/size":196,"@id":"AVrfDllUnloadNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476784,"/size":64,"@id":"DbgPrintEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1475696,"/size":36,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476464,"/size":36,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231696,"/size":448,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593536,"/size":256,"@id":"LdrpLogNewDllLoadInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1446848,"/size":32,"@id":"NtCommitRegistryTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450976,"/size":32,"@id":"NtMapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1459072,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1447648,"/size":32,"@id":"NtCommitRegistryTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451776,"/size":32,"@id":"NtMapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1459872,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464384,"/size":5680,"@id":"RtlGetFullPathName_Ustr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1079008,"/size":32,"@id":"RtlGetTokenNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20176,"/size":2376,"@id":"RtlSetEnvironmentVar"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":991668,"/size":60,"@id":"RtlpEstimateAllocatedSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1136928,"/size":128,"@id":"RtlpGetEntireXStateAreaLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411296,"/size":124,"@id":"RtlpHpLfhThreadDataInitializeSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1247296,"/size":33,"@id":"RtlpWow64SuspendThreadWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1247248,"/size":33,"@id":"RtlpWow64SuspendThreadWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":928032,"/size":98,"@id":"_SafeAllocBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1222784,"/size":28,"@id":"_ultoa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1222736,"/size":28,"@id":"_ultoa_s"}

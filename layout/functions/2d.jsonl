@@ -1,15 +1,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1008348,"/size":96,"@id":"LdrpInitializeSnapsBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1433080,"/size":199,"@id":"LdrpMapCleanModuleView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1433880,"/size":199,"@id":"LdrpMapCleanModuleView"}
 {"/cfg_edges":[],"/instructions":[],"/rva":918380,"/size":368,"@id":"LdrpRelocateImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212652,"/size":484,"@id":"LdrpUnsuppressAddressTakenIat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741116,"/size":2188,"@id":"Normalization__NormalizeCharacter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1446208,"/size":32,"@id":"NtAlpcImpersonateClientOfPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448192,"/size":32,"@id":"NtCreateSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450240,"/size":32,"@id":"NtImpersonateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1442064,"/size":32,"@id":"NtReadFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1447008,"/size":32,"@id":"NtAlpcImpersonateClientOfPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448992,"/size":32,"@id":"NtCreateSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451040,"/size":32,"@id":"NtImpersonateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1442864,"/size":32,"@id":"NtReadFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529456,"/size":44,"@id":"RtlFreeAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":992400,"/size":192,"@id":"RtlInterlockedClearBitRunEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1175280,"/size":128,"@id":"RtlpCaptureContext2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1175232,"/size":128,"@id":"RtlpCaptureContext2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":857200,"/size":64,"@id":"RtlpFcWnfCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":864856,"/size":424,"@id":"RtlpHpSegLargeRangeAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663680,"/size":384,"@id":"RtlpHpTagQueryHeapsRemote"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":580032,"/size":48,"@id":"SbGetCurrentSwitchContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313344,"/size":736,"@id":"TppWaitCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316960,"/size":80,"@id":"TppWorkpFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1469056,"/size":128,"@id":"__memset_spec_ermsb_repmovsb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1469824,"/size":128,"@id":"__memset_spec_ermsb_repmovsb"}

@@ -4,9 +4,9 @@
 {"/rva":1107664,"/size":32,"/vaddr":6443558608,"@id":"AlpcUnregisterCompletionList"}
 {"/rva":691696,"/size":1276,"/vaddr":6443142640,"@id":"EtwpInitLoggerContext"}
 {"/rva":119072,"/size":896,"/vaddr":6442570016,"@id":"EtwpTraceUmEvent"}
-{"/procedure_size":26,"/rva":1478913,"/size":26,"/vaddr":6443929857,"@id":"LdrShutdownThread$fin$1"}
-{"/rva":1249508,"/size":76,"/vaddr":6443700452,"@id":"LdrpEnclaveFreeModule"}
-{"/rva":1905744,"/size":0,"/vaddr":6444356688,"@id":"LdrpForkConditionVariable"}
+{"/procedure_size":26,"/rva":1479681,"/size":26,"/vaddr":6443930625,"@id":"LdrShutdownThread$fin$1"}
+{"/rva":1249460,"/size":76,"/vaddr":6443700404,"@id":"LdrpEnclaveFreeModule"}
+{"/rva":1905720,"/size":0,"/vaddr":6444356664,"@id":"LdrpForkConditionVariable"}
 {"/rva":714840,"/size":216,"/vaddr":6443165784,"@id":"LdrpInitializationComplete"}
 {"/rva":1071340,"/size":252,"/vaddr":6443522284,"@id":"LdrpValidateIntegrityContinuity"}
 {"/rva":770928,"/size":672,"/vaddr":6443221872,"@id":"PssNtQuerySnapshot"}
@@ -21,8 +21,8 @@
 {"/rva":22596,"/size":44,"/vaddr":6442473540,"@id":"RtlpAllocationSize"}
 {"/rva":132508,"/size":596,"/vaddr":6442583452,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":35472,"/size":616,"/vaddr":6442486416,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":1161844,"/size":52,"/vaddr":6443612788,"@id":"RtlpGetHeapInterceptorIndex"}
-{"/rva":1156772,"/size":332,"/vaddr":6443607716,"@id":"RtlpHpVsContextHandleContention"}
+{"/rva":1161796,"/size":52,"/vaddr":6443612740,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":1156724,"/size":332,"/vaddr":6443607668,"@id":"RtlpHpVsContextHandleContention"}
 {"/rva":1076784,"/size":0,"/vaddr":6443527728,"@id":"SwitchedRtlGetVersion_Current"}
-{"/procedure_size":30,"/rva":1476604,"/size":30,"/vaddr":6443927548,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/rva":1162356,"/size":332,"/vaddr":6443613300,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/procedure_size":30,"/rva":1477372,"/size":30,"/vaddr":6443928316,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/rva":1162308,"/size":332,"/vaddr":6443613252,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}

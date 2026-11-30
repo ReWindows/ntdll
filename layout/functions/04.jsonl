@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":691440,"/size":256,"@id":"EtwpGetNextAvailableLoggerId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1264008,"/size":48,"@id":"Feature_DriverSetup_ReofferFingerprinting_v2__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1264940,"/size":48,"@id":"Feature_DriverSetup_ReofferFingerprinting_v2__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22640,"/size":23,"@id":"FreeMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588832,"/size":960,"@id":"LdrpCompleteMapModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77536,"/size":1152,"@id":"LdrpLangFallbackListAppendNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450400,"/size":32,"@id":"NtIsSystemResumeAutomatic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450752,"/size":32,"@id":"NtLockRegistryKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1456608,"/size":32,"@id":"NtSubscribeWnfStateChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451200,"/size":32,"@id":"NtIsSystemResumeAutomatic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451552,"/size":32,"@id":"NtLockRegistryKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1457408,"/size":32,"@id":"NtSubscribeWnfStateChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769564,"/size":781,"@id":"PsspWalkHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842144,"/size":336,"@id":"RtlCreateServiceSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916160,"/size":144,"@id":"RtlImageRvaToVa"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":780976,"/size":64,"@id":"RtlSetSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":967396,"/size":76,"@id":"RtlpUnwindOpSlots"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491520,"/size":64,"@id":"ScpCfgHandleInvalidCallTarget_Fptr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1476740,"/size":28,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1477508,"/size":28,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553344,"/size":160,"@id":"TppETWTimerCancelled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1183968,"/size":96,"@id":"_wcsset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1183920,"/size":96,"@id":"_wcsset_s"}

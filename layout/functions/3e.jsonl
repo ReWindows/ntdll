@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":895120,"/size":468,"@id":"LdrpBuildForwarderLink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24612,"/size":316,"@id":"LdrpLogDllStateEx2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1107184,"/size":26,"@id":"LdrpTargetCompare"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1451136,"/size":32,"@id":"NtNotifyChangeDirectoryFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1442224,"/size":32,"@id":"NtReplyWaitReceivePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451936,"/size":32,"@id":"NtNotifyChangeDirectoryFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1443024,"/size":32,"@id":"NtReplyWaitReceivePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1068256,"/size":122,"@id":"PsspDumpObject_Mutant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1239636,"/size":419,"@id":"ReadStringDelimited#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1239588,"/size":419,"@id":"ReadStringDelimited#2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1054352,"/size":224,"@id":"RtlApplyRXact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1287248,"/size":16,"@id":"RtlEqualComputerName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1288112,"/size":16,"@id":"RtlEqualComputerName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":970496,"/size":40,"@id":"RtlProcessFlsData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567264,"/size":944,"@id":"RtlRegisterWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509344,"/size":480,"@id":"RtlWow64GetProcessMachines"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":941328,"/size":224,"@id":"RtlpInitializeLowFragHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":983344,"/size":272,"@id":"RtlpNtEnumerateSubKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16428,"/size":1172,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1415892,"/size":244,"@id":"SymCryptHashAppendInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1416756,"/size":244,"@id":"SymCryptHashAppendInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554528,"/size":160,"@id":"TpTimerOutstandingCallbackCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749744,"/size":96,"@id":"TppJobpFree"}

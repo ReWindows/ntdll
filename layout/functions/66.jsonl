@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1443472,"/size":32,"@id":"NtEnumerateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449376,"/size":32,"@id":"NtExtendSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1454208,"/size":32,"@id":"NtRenameTransactionManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1456768,"/size":32,"@id":"NtTerminateJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1478270,"/size":26,"@id":"RtlDeregisterWaitEx$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1444272,"/size":32,"@id":"NtEnumerateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1450176,"/size":32,"@id":"NtExtendSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1455008,"/size":32,"@id":"NtRenameTransactionManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1457568,"/size":32,"@id":"NtTerminateJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479038,"/size":26,"@id":"RtlDeregisterWaitEx$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1008912,"/size":32,"@id":"RtlLogStackTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1335504,"/size":96,"@id":"RtlRcuReadUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1336368,"/size":96,"@id":"RtlRcuReadUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191728,"/size":96,"@id":"RtlUnsubscribeWnfStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":984576,"/size":80,"@id":"RtlpGetStackTraceAddressEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360644,"/size":652,"@id":"RtlpHpFreeHeapSlow"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":410976,"/size":320,"@id":"RtlpHpLfhSubsegmentConstructCommitState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1487424,"/size":64,"@id":"ScpCfgHandleInvalidCallTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1113456,"/size":16,"@id":"WinSqmStartSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1393240,"/size":119,"@id":"bi_flush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202688,"/size":288,"@id":"wcslen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1394104,"/size":119,"@id":"bi_flush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1202640,"/size":288,"@id":"wcslen"}

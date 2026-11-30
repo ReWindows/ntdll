@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1261228,"/size":912,"@id":"ApiSetpResolveHost"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1261752,"/size":1016,"@id":"ApiSetpResolveHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487520,"/size":336,"@id":"LdrpGetRcConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1471712,"/size":57,"@id":"LdrpHandleProtectedDelayload$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1472480,"/size":57,"@id":"LdrpHandleProtectedDelayload$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1111740,"/size":180,"@id":"LdrpMapDllPatchImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963552,"/size":120,"@id":"LdrpThreadTokenSetMainThreadToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1453824,"/size":32,"@id":"NtReadOnlyEnlistment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1444992,"/size":32,"@id":"NtSetTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1477769,"/size":76,"@id":"RtlCreateTimer$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1454624,"/size":32,"@id":"NtReadOnlyEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1445792,"/size":32,"@id":"NtSetTimer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1478537,"/size":76,"@id":"RtlCreateTimer$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1097392,"/size":112,"@id":"RtlDestroyHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901680,"/size":48,"@id":"RtlGetEnabledExtendedFeatures"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639076,"/size":392,"@id":"RtlpCSparseBitmapPageCommit"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":385036,"/size":324,"@id":"RtlpHpVsSubsegmentWalk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833044,"/size":444,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":893440,"/size":512,"@id":"RtlpSetupExtendedBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1329616,"/size":32,"@id":"UserDiagnosticProviderCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1349444,"/size":380,"@id":"_RtlpRemovePendingDeleteLanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1330480,"/size":32,"@id":"UserDiagnosticProviderCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1350308,"/size":380,"@id":"_RtlpRemovePendingDeleteLanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522800,"/size":116,"@id":"_StartPathWithLongPathPrefixIfNeeded"}

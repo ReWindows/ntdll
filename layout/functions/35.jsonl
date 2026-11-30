@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1418128,"/size":80,"@id":"EtwCreateTraceInstanceId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1418992,"/size":80,"@id":"EtwCreateTraceInstanceId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93440,"/size":1392,"@id":"InitializeTEBUserLangList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1445632,"/size":32,"@id":"NtAllocateUserPhysicalPagesEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1444112,"/size":32,"@id":"NtYieldExecution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1441616,"/size":16,"@id":"NtdllMDIActivateDlgProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1322696,"/size":252,"@id":"RtlDebugQueryTagHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1446432,"/size":32,"@id":"NtAllocateUserPhysicalPagesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1444912,"/size":32,"@id":"NtYieldExecution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1442416,"/size":16,"@id":"NtdllMDIActivateDlgProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1323560,"/size":252,"@id":"RtlDebugQueryTagHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839136,"/size":1472,"@id":"RtlDecompressBufferXpressHuff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161696,"/size":528,"@id":"RtlDeleteFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":971552,"/size":928,"@id":"RtlFindSetBitsEx"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1010436,"/size":120,"@id":"RtlpGetModifiedProcessCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409648,"/size":656,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":933920,"/size":560,"@id":"RtlpHpLfhPrivateSlotListCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1472624,"/size":21,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1473392,"/size":21,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273152,"/size":1088,"@id":"RtlpWalkFrameChain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1212736,"/size":16,"@id":"_controlfp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1223520,"/size":32,"@id":"_ui64tow_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1189248,"/size":166,"@id":"cos_piby4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1212688,"/size":16,"@id":"_controlfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1223472,"/size":32,"@id":"_ui64tow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1189200,"/size":166,"@id":"cos_piby4"}

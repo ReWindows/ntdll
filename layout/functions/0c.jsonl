@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1482322,"/size":94,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1483090,"/size":94,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579040,"/size":208,"@id":"LdrpLogDllState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":881608,"/size":184,"@id":"LdrpReleaseTlsEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1442032,"/size":32,"@id":"NtCallbackReturn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1447968,"/size":32,"@id":"NtCreatePrivateNamespace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1457312,"/size":32,"@id":"NtWaitForAlertByThreadId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1442832,"/size":32,"@id":"NtCallbackReturn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448768,"/size":32,"@id":"NtCreatePrivateNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1458112,"/size":32,"@id":"NtWaitForAlertByThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916384,"/size":80,"@id":"RtlIsDosDeviceName_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1287056,"/size":96,"@id":"RtlResetMemoryBlockLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1287920,"/size":96,"@id":"RtlResetMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207968,"/size":168,"@id":"RtlSetBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1310600,"/size":112,"@id":"RtlpAcquireDescriptorPseudoGlobalLockEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1311464,"/size":112,"@id":"RtlpAcquireDescriptorPseudoGlobalLockEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1072560,"/size":192,"@id":"RtlpComputeSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801728,"/size":1200,"@id":"RtlpGenerateInheritedAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534340,"/size":404,"@id":"RtlpGetDynamicTimeZoneInfoHandle"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":876480,"/size":192,"@id":"RtlpHpLfhContextTlsCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435888,"/size":992,"@id":"RtlpHpSegPageRangeCoalesce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1499776,"/size":48,"@id":"ScpCfgICallHandler_ES"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1185040,"/size":32,"@id":"_wtol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1184992,"/size":32,"@id":"_wtol"}
