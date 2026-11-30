@@ -2,7 +2,7 @@
 {"/rva":378076,"/size":596,"/vaddr":6442829020,"@id":"CountUTF8ToUnicode"}
 {"/rva":262480,"/size":188,"/vaddr":6442713424,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/rva":283360,"/size":496,"/vaddr":6442734304,"@id":"RtlFindActivationContextSectionGuid"}
-{"/rva":1056880,"/size":32,"/vaddr":6443507824,"@id":"RtlGetExtendedFeaturesMask"}
+{"/rva":1057280,"/size":32,"/vaddr":6443508224,"@id":"RtlGetExtendedFeaturesMask"}
 {"/rva":600784,"/size":416,"/vaddr":6443051728,"@id":"RtlInitializeRXact"}
 {"/rva":439120,"/size":144,"/vaddr":6442890064,"@id":"RtlUnicodeStringCat"}
 {"/rva":439264,"/size":136,"/vaddr":6442890208,"@id":"RtlUnicodeStringCopy"}
@@ -10,9 +10,9 @@
 {"/rva":559344,"/size":48,"/vaddr":6443010288,"@id":"RtlpGetCurrentProcessorNumberUninitialized"}
 {"/rva":1293712,"/size":0,"/vaddr":6443744656,"@id":"RtlpRunTable"}
 {"/rva":1568840,"/size":0,"/vaddr":6444019784,"@id":"RtlpTpIoTree"}
-{"/procedure_size":58,"/rva":1083826,"/size":58,"/vaddr":6443534770,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
+{"/procedure_size":58,"/rva":1084226,"/size":58,"/vaddr":6443535170,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/rva":324232,"/size":376,"/vaddr":6442775176,"@id":"SbpDetermineDllContext"}
 {"/rva":551512,"/size":168,"/vaddr":6443002456,"@id":"TppCritResetThread"}
-{"/rva":675824,"/size":32,"/vaddr":6443126768,"@id":"ZwAlpcRevokeSecurityContext"}
-{"/rva":672384,"/size":32,"/vaddr":6443123328,"@id":"ZwImpersonateClientOfPort"}
+{"/rva":675920,"/size":32,"/vaddr":6443126864,"@id":"ZwAlpcRevokeSecurityContext"}
+{"/rva":672480,"/size":32,"/vaddr":6443123424,"@id":"ZwImpersonateClientOfPort"}
 {"/rva":620480,"/size":224,"/vaddr":6443071424,"@id":"mbstowcs"}
