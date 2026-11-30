@@ -3320,7 +3320,7 @@ inline constexpr FieldLayout fields[] = {
     {"_KPRCB", "PPNxPagedLookasideList", 4530U, 2304ULL, false},
     {"_KPRCB", "PPNPagedLookasideList", 4530U, 5376ULL, false},
     {"_KPRCB", "PPPagedLookasideList", 4530U, 8448ULL, false},
-    {"_KPRCB", "PrcbPad20", 35U, 11520ULL, false},
+    {"_KPRCB", "MsrIa32TsxCtrl", 35U, 11520ULL, false},
     {"_KPRCB", "DeferredReadyListHead", 4342U, 11528ULL, false},
     {"_KPRCB", "MmPageFaultCount", 4121U, 11536ULL, false},
     {"_KPRCB", "MmCopyOnWriteCount", 4121U, 11540ULL, false},

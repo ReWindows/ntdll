@@ -1,8 +1,8 @@
-{"/rva":1147256,"/size":0,"/vaddr":6443598200,"@id":"??_C@_04EHEDPDJG@modf?$AA@"}
-{"/rva":1198376,"/size":0,"/vaddr":6443649320,"@id":"??_C@_0BD@GNGEMOED@LdrpResolveDllName?$AA@"}
-{"/rva":1247392,"/size":0,"/vaddr":6443698336,"@id":"??_C@_0BG@GBCAKBDD@ProcessHeapsListIndex?$AA@"}
-{"/rva":1196400,"/size":0,"/vaddr":6443647344,"@id":"??_C@_1BI@OIAFNAHG@?$AAv?$AAe?$AAr?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":1195616,"/size":0,"/vaddr":6443646560,"@id":"DeprecatedDll"}
+{"/rva":1147512,"/size":0,"/vaddr":6443598456,"@id":"??_C@_04EHEDPDJG@modf?$AA@"}
+{"/rva":1198632,"/size":0,"/vaddr":6443649576,"@id":"??_C@_0BD@GNGEMOED@LdrpResolveDllName?$AA@"}
+{"/rva":1247648,"/size":0,"/vaddr":6443698592,"@id":"??_C@_0BG@GBCAKBDD@ProcessHeapsListIndex?$AA@"}
+{"/rva":1196656,"/size":0,"/vaddr":6443647600,"@id":"??_C@_1BI@OIAFNAHG@?$AAv?$AAe?$AAr?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":1195872,"/size":0,"/vaddr":6443646816,"@id":"DeprecatedDll"}
 {"/rva":29760,"/size":64,"/vaddr":6442480704,"@id":"EtwEventWriteTransfer"}
 {"/rva":439440,"/size":140,"/vaddr":6442890384,"@id":"LdrpFreeLoadContextOfNode"}
 {"/rva":439392,"/size":48,"/vaddr":6442890336,"@id":"LdrpFreeReplacedModule"}
@@ -13,7 +13,7 @@
 {"/rva":646208,"/size":0,"/vaddr":6443097152,"@id":"NtSetInformationVirtualMemory"}
 {"/rva":647520,"/size":0,"/vaddr":6443098464,"@id":"NtUnloadKey"}
 {"/rva":647840,"/size":0,"/vaddr":6443098784,"@id":"NtWaitForDebugEvent"}
-{"/rva":915184,"/size":288,"/vaddr":6443366128,"@id":"PfxInsertPrefix"}
+{"/rva":915248,"/size":288,"/vaddr":6443366192,"@id":"PfxInsertPrefix"}
 {"/rva":441440,"/size":272,"/vaddr":6442892384,"@id":"RtlAllocateAndInitializeSid"}
 {"/rva":481640,"/size":120,"/vaddr":6442932584,"@id":"RtlGuardCheckImageBase"}
 {"/rva":527424,"/size":208,"/vaddr":6442978368,"@id":"RtlSetEnvironmentStrings"}
@@ -21,7 +21,7 @@
 {"/rva":1420032,"/size":0,"/vaddr":6443870976,"@id":"RtlpProtectedHeapsListBuffer"}
 {"/rva":539196,"/size":100,"/vaddr":6442990140,"@id":"RtlpQueryDiskSpeedPolicy"}
 {"/rva":303664,"/size":1112,"/vaddr":6442754608,"@id":"RtlpWnfWalkUserSubscriptionList"}
-{"/procedure_size":29,"/rva":666540,"/size":29,"/vaddr":6443117484,"@id":"TpAllocPoolInternal$fin$0"}
+{"/procedure_size":29,"/rva":666604,"/size":29,"/vaddr":6443117548,"@id":"TpAllocPoolInternal$fin$0"}
 {"/rva":518288,"/size":268,"/vaddr":6442969232,"@id":"TppPoolpFree"}
 {"/rva":1426184,"/size":0,"/vaddr":6443877128,"@id":"UseCOR"}
 {"/rva":637440,"/size":32,"/vaddr":6443088384,"@id":"ZwAlpcImpersonateClientOfPort"}
