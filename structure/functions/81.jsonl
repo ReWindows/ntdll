@@ -1,0 +1,13 @@
+{"@id":"AcquireDebugPrivilege","symbol_ids":["AcquireDebugPrivilege"]}
+{"@id":"LdrRelocateImageWithBias","symbol_ids":["LdrRelocateImageWithBias"]}
+{"@id":"LdrpGetShimEngineInterface","symbol_ids":["LdrpGetShimEngineInterface"]}
+{"@id":"NtAllocateUuids","symbol_ids":["NtAllocateUuids","ZwAllocateUuids"]}
+{"@id":"NtUnlockFile","symbol_ids":["NtUnlockFile","ZwUnlockFile"]}
+{"@id":"RtlCopyUnicodeString","symbol_ids":["RtlCopyUnicodeString"]}
+{"@id":"RtlCreateUserFiberShadowStack","symbol_ids":["RtlCreateUserFiberShadowStack"]}
+{"@id":"RtlGetFeatureTogglesChangeToken","symbol_ids":["RtlGetFeatureTogglesChangeToken"]}
+{"@id":"RtlpBase64Encode","symbol_ids":["RtlpBase64Encode"]}
+{"@id":"RtlpUpcaseUnicodeStringPrivate","symbol_ids":["RtlpUpcaseUnicodeStringPrivate"]}
+{"@id":"TpAllocPoolInternal","symbol_ids":["TpAllocPoolInternal"]}
+{"@id":"_set_errno_from_matherr","symbol_ids":["_set_errno_from_matherr"]}
+{"@id":"write_multi_char#1","symbol_ids":["write_multi_char"]}
