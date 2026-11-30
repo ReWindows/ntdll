@@ -1,12 +1,12 @@
 {"/rva":1118552,"/size":0,"/vaddr":6443569496,"@id":"??_C@_0BG@LHCPLDFO@LdrpInitializeDllPath?$AA@"}
 {"/rva":1107568,"/size":0,"/vaddr":6443558512,"@id":"??_C@_0BH@IDCMGDMD@User32?5init?5not?5called?$AA@"}
-{"/rva":1184256,"/size":0,"/vaddr":6443635200,"@id":"??_C@_0BK@BGLOJGHF@RtlGetAssemblyStorageRoot?$AA@"}
-{"/rva":1212008,"/size":0,"/vaddr":6443662952,"@id":"??_C@_0BN@KBHNCJCM@heap_failure_buffer_underrun?$AA@"}
-{"/rva":1207104,"/size":0,"/vaddr":6443658048,"@id":"??_C@_0CE@JCGDDJJF@Unable?5to?5allocate?5page?5descript@"}
-{"/rva":1208824,"/size":0,"/vaddr":6443659768,"@id":"??_C@_0CN@JLGEEMNK@The?5critical?5section?5is?5owned?5by@"}
-{"/rva":1213352,"/size":0,"/vaddr":6443664296,"@id":"??_C@_0DG@BIBPEJPF@Free?5Heap?5block?5?$CFp?5modified?5at?5?$CF@"}
+{"/rva":1184288,"/size":0,"/vaddr":6443635232,"@id":"??_C@_0BK@BGLOJGHF@RtlGetAssemblyStorageRoot?$AA@"}
+{"/rva":1212040,"/size":0,"/vaddr":6443662984,"@id":"??_C@_0BN@KBHNCJCM@heap_failure_buffer_underrun?$AA@"}
+{"/rva":1207136,"/size":0,"/vaddr":6443658080,"@id":"??_C@_0CE@JCGDDJJF@Unable?5to?5allocate?5page?5descript@"}
+{"/rva":1208856,"/size":0,"/vaddr":6443659800,"@id":"??_C@_0CN@JLGEEMNK@The?5critical?5section?5is?5owned?5by@"}
+{"/rva":1213384,"/size":0,"/vaddr":6443664328,"@id":"??_C@_0DG@BIBPEJPF@Free?5Heap?5block?5?$CFp?5modified?5at?5?$CF@"}
 {"/rva":1100200,"/size":0,"/vaddr":6443551144,"@id":"??_C@_0DM@PGDNJJIE@Heap?5block?5at?5?$CFp?5modified?5at?5?$CFp?5@"}
-{"/rva":1181504,"/size":0,"/vaddr":6443632448,"@id":"??_C@_0EB@KIOPJLPB@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5invali@"}
+{"/rva":1181536,"/size":0,"/vaddr":6443632480,"@id":"??_C@_0EB@KIOPJLPB@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5invali@"}
 {"/rva":1100600,"/size":0,"/vaddr":6443551544,"@id":"??_C@_0M@BBFBOFBP@RtlFreeHeap?$AA@"}
 {"/rva":1102336,"/size":0,"/vaddr":6443553280,"@id":"??_C@_1BA@NOKOJJED@?$AAA?$AAp?$AAi?$AAP?$AAo?$AAr?$AAt?$AA?$AA@"}
 {"/rva":695570,"/size":0,"/vaddr":6443146514,"@id":"DbgBreakPointWithStatusEnd"}
@@ -20,7 +20,7 @@
 {"/rva":392356,"/size":92,"/vaddr":6442843300,"@id":"RtlpGetBlockSizeEx"}
 {"/rva":338116,"/size":108,"/vaddr":6442789060,"@id":"RtlpHpLfhSubsegmentFree"}
 {"/rva":168720,"/size":84,"/vaddr":6442619664,"@id":"RtlpHpSegAllocSize"}
-{"/rva":1019416,"/size":140,"/vaddr":6443470360,"@id":"RtlpLogHeapCommit"}
+{"/rva":1019400,"/size":140,"/vaddr":6443470344,"@id":"RtlpLogHeapCommit"}
 {"/rva":1389704,"/size":0,"/vaddr":6443840648,"@id":"RtlpTpIoRegisteredLock"}
 {"/rva":548540,"/size":84,"/vaddr":6442999484,"@id":"TpPoolReferenceExistingGlobalPool"}
 {"/rva":1041520,"/size":88,"/vaddr":6443492464,"@id":"TppETWPoolClose"}

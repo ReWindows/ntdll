@@ -1,7 +1,7 @@
 {"/rva":1115572,"/size":0,"/vaddr":6443566516,"@id":"??_C@_06OJHGLDPL@?$CInull?$CJ?$AA@"}
-{"/rva":1176880,"/size":0,"/vaddr":6443627824,"@id":"??_C@_0EP@JCEOKMJK@SXS?3?5Activation?5context?5data?5at?5@"}
-{"/rva":1128960,"/size":0,"/vaddr":6443579904,"@id":"??_C@_1CK@HDNFKEDH@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAE?$AAT?$AAC?$AAL?$AAI?$AAE?$AAN?$AAT?$AAS?$AAE?$AAR?$AAV?$AAE?$AAR?$AA?$AA@"}
-{"/rva":1211008,"/size":0,"/vaddr":6443661952,"@id":"??_C@_1KC@FOBDNNHK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1176912,"/size":0,"/vaddr":6443627856,"@id":"??_C@_0EP@JCEOKMJK@SXS?3?5Activation?5context?5data?5at?5@"}
+{"/rva":1128976,"/size":0,"/vaddr":6443579920,"@id":"??_C@_1CK@HDNFKEDH@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAE?$AAT?$AAC?$AAL?$AAI?$AAE?$AAN?$AAT?$AAS?$AAE?$AAR?$AAV?$AAE?$AAR?$AA?$AA@"}
+{"/rva":1211040,"/size":0,"/vaddr":6443661984,"@id":"??_C@_1KC@FOBDNNHK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":369536,"/size":208,"/vaddr":6442820480,"@id":"EtwTraceMessageVa"}
 {"/rva":696064,"/size":0,"/vaddr":6443147008,"@id":"KiUserApcDispatch"}
 {"/rva":689984,"/size":0,"/vaddr":6443140928,"@id":"NtOpenPartition"}
@@ -10,10 +10,10 @@
 {"/rva":333244,"/size":220,"/vaddr":6442784188,"@id":"RtlSparseBitmapCtxAllocateArray"}
 {"/procedure_size":30,"/rva":712496,"/size":30,"/vaddr":6443163440,"@id":"RtlpHpAllocWithExceptionProtection$filt$0"}
 {"/rva":312224,"/size":116,"/vaddr":6442763168,"@id":"RtlpHpLfhSubsegmentDecBlockCounts"}
-{"/rva":1017912,"/size":432,"/vaddr":6443468856,"@id":"RtlpInitializeStackTraceLog"}
+{"/rva":1017896,"/size":432,"/vaddr":6443468840,"@id":"RtlpInitializeStackTraceLog"}
 {"/rva":695680,"/size":64,"/vaddr":6443146624,"@id":"RtlpInterlockedPopEntrySList"}
 {"/rva":279788,"/size":128,"/vaddr":6442730732,"@id":"RtlpLfhBucketUsageUpdate"}
-{"/rva":1019860,"/size":140,"/vaddr":6443470804,"@id":"RtlpLogHeapDecommit"}
+{"/rva":1019844,"/size":140,"/vaddr":6443470788,"@id":"RtlpLogHeapDecommit"}
 {"/rva":135632,"/size":4320,"/vaddr":6442586576,"@id":"RtlpReAllocateHeap"}
 {"/rva":526740,"/size":92,"/vaddr":6442977684,"@id":"RtlpSearchFunctionTable"}
 {"/rva":48984,"/size":120,"/vaddr":6442499928,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe"}

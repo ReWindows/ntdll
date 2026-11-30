@@ -1,6 +1,6 @@
-{"/rva":1207488,"/size":0,"/vaddr":6443658432,"@id":"??_C@_0BF@DFCHPNNC@?3?3ffff?30?3?$CFu?4?$CFu?4?$CFu?4?$CFu?$AA@"}
-{"/rva":1180528,"/size":0,"/vaddr":6443631472,"@id":"??_C@_0GD@HNPBCIKP@SXS?3?5?$CFs?$CI?$CJ?5received?5invalid?5sub?9i@"}
-{"/rva":1207976,"/size":0,"/vaddr":6443658920,"@id":"??_C@_1DG@IPEDDMBI@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?2?$AA?$AA@"}
+{"/rva":1207520,"/size":0,"/vaddr":6443658464,"@id":"??_C@_0BF@DFCHPNNC@?3?3ffff?30?3?$CFu?4?$CFu?4?$CFu?4?$CFu?$AA@"}
+{"/rva":1180560,"/size":0,"/vaddr":6443631504,"@id":"??_C@_0GD@HNPBCIKP@SXS?3?5?$CFs?$CI?$CJ?5received?5invalid?5sub?9i@"}
+{"/rva":1208008,"/size":0,"/vaddr":6443658952,"@id":"??_C@_1DG@IPEDDMBI@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?2?$AA?$AA@"}
 {"/rva":102464,"/size":104,"/vaddr":6442553408,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":1385088,"/size":0,"/vaddr":6443836032,"@id":"LdrpWorkQueueLock"}
 {"/rva":692768,"/size":0,"/vaddr":6443143712,"@id":"NtRollforwardTransactionManager"}
@@ -10,10 +10,10 @@
 {"/rva":168016,"/size":540,"/vaddr":6442618960,"@id":"RtlSetUserValueHeap"}
 {"/procedure_size":30,"/rva":1014378,"/size":30,"/vaddr":6443465322,"@id":"RtlpAnalyzeHeapFailure$filt$0"}
 {"/rva":893432,"/size":152,"/vaddr":6443344376,"@id":"RtlpEnsureTailingSlashAndAddToList"}
-{"/rva":1031060,"/size":96,"/vaddr":6443482004,"@id":"RtlpHpLargeAllocReport"}
+{"/rva":1031044,"/size":96,"/vaddr":6443481988,"@id":"RtlpHpLargeAllocReport"}
 {"/rva":695808,"/size":48,"/vaddr":6443146752,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":586272,"/size":112,"/vaddr":6443037216,"@id":"RtlpSetHeapDebuggingInformation"}
-{"/rva":1389592,"/size":0,"/vaddr":6443840536,"@id":"TppPoolpGlobalPoolLock"}
+{"/rva":1389584,"/size":0,"/vaddr":6443840528,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1111992,"/size":0,"/vaddr":6443562936,"@id":"__real@3fc99999999643a3"}
 {"/rva":659248,"/size":48,"/vaddr":6443110192,"@id":"_itow_s"}
 {"/rva":663296,"/size":96,"/vaddr":6443114240,"@id":"sscanf_s"}

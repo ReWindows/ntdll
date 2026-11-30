@@ -1,6 +1,6 @@
-{"/rva":1212984,"/size":0,"/vaddr":6443663928,"@id":"??_C@_0DK@GIBJEKFG@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
+{"/rva":1213016,"/size":0,"/vaddr":6443663960,"@id":"??_C@_0DK@GIBJEKFG@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
 {"/rva":1117056,"/size":0,"/vaddr":6443568000,"@id":"??_C@_0EC@NBKEJDEG@Allocating?5a?5buffer?5to?5hold?5the?5@"}
-{"/rva":1150408,"/size":0,"/vaddr":6443601352,"@id":"??_C@_1CA@PLFMBJBN@?$AAH?$AAo?$AAm?$AAe?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
+{"/rva":1150424,"/size":0,"/vaddr":6443601368,"@id":"??_C@_1CA@PLFMBJBN@?$AAH?$AAo?$AAm?$AAe?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1382400,"/size":0,"/vaddr":6443833344,"@id":"AVrfpCurrentUserKeyPath"}
 {"/rva":1383720,"/size":0,"/vaddr":6443834664,"@id":"AVrfpVerifierFlags"}
 {"/rva":1116000,"/size":0,"/vaddr":6443566944,"@id":"AeSbCallEvent"}
@@ -12,8 +12,8 @@
 {"/rva":689472,"/size":0,"/vaddr":6443140416,"@id":"NtModifyBootEntry"}
 {"/rva":697696,"/size":416,"/vaddr":6443148640,"@id":"RcFrameConsolidation"}
 {"/rva":592464,"/size":324,"/vaddr":6443043408,"@id":"RtlCompactHeap"}
-{"/procedure_size":30,"/rva":1028555,"/size":30,"/vaddr":6443479499,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/rva":1028632,"/size":104,"/vaddr":6443479576,"@id":"RtlDebugWalkHeap"}
+{"/procedure_size":30,"/rva":1028539,"/size":30,"/vaddr":6443479483,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/rva":1028616,"/size":104,"/vaddr":6443479560,"@id":"RtlDebugWalkHeap"}
 {"/rva":288496,"/size":2208,"/vaddr":6442739440,"@id":"RtlFreeHeap"}
 {"/rva":575232,"/size":32,"/vaddr":6443026176,"@id":"RtlFreeOemString"}
 {"/rva":202368,"/size":0,"/vaddr":6442653312,"@id":"RtlImageRvaToSection"}
@@ -31,4 +31,4 @@
 {"/rva":1005552,"/size":872,"/vaddr":6443456496,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/rva":1107896,"/size":0,"/vaddr":6443558840,"@id":"__real@3f9f2d2116f053f2"}
 {"/rva":619200,"/size":48,"/vaddr":6443070144,"@id":"ispunct"}
-{"/rva":631264,"/size":48,"/vaddr":6443082208,"@id":"iswctype"}
+{"/rva":631456,"/size":48,"/vaddr":6443082400,"@id":"iswctype"}

@@ -1,8 +1,8 @@
-{"/rva":1206776,"/size":0,"/vaddr":6443657720,"@id":"??_C@_0BD@NIMLHKID@?$CIUCRBlock?5?$CB?$DN?5NULL?$CJ?$AA@"}
-{"/rva":1187496,"/size":0,"/vaddr":6443638440,"@id":"??_C@_0BN@BPEILKGA@VirtualQuery?5Failed?50x?$CFp?5?$CFx?6?$AA@"}
+{"/rva":1206808,"/size":0,"/vaddr":6443657752,"@id":"??_C@_0BD@NIMLHKID@?$CIUCRBlock?5?$CB?$DN?5NULL?$CJ?$AA@"}
+{"/rva":1187528,"/size":0,"/vaddr":6443638472,"@id":"??_C@_0BN@BPEILKGA@VirtualQuery?5Failed?50x?$CFp?5?$CFx?6?$AA@"}
 {"/rva":1098952,"/size":0,"/vaddr":6443549896,"@id":"??_C@_17JCBKHJFJ@?$AAM?$AAU?$AAI?$AA?$AA@"}
-{"/rva":1149824,"/size":0,"/vaddr":6443600768,"@id":"??_C@_1CI@BHEEPMLA@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAH?$AAo?$AAl?$AAo?$AAg?$AAr?$AAa?$AAp?$AAh?$AAi?$AAc?$AA?$AA@"}
-{"/rva":1164704,"/size":0,"/vaddr":6443615648,"@id":"??_C@_1DK@LFAIJJDD@?$AAC?$AA?3?$AA?2?$AAd?$AAa?$AAt?$AAa?$AA?2?$AAp?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAs?$AA?2?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAa?$AAp?$AAp?$AAs?$AA?$AA@"}
+{"/rva":1149840,"/size":0,"/vaddr":6443600784,"@id":"??_C@_1CI@BHEEPMLA@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAH?$AAo?$AAl?$AAo?$AAg?$AAr?$AAa?$AAp?$AAh?$AAi?$AAc?$AA?$AA@"}
+{"/rva":1164736,"/size":0,"/vaddr":6443615680,"@id":"??_C@_1DK@LFAIJJDD@?$AAC?$AA?3?$AA?2?$AAd?$AAa?$AAt?$AAa?$AA?2?$AAp?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAs?$AA?2?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAa?$AAp?$AAp?$AAs?$AA?$AA@"}
 {"/rva":175312,"/size":320,"/vaddr":6442626256,"@id":"EtwpEventApiCallback"}
 {"/rva":373248,"/size":84,"/vaddr":6442824192,"@id":"EtwpReleasePrivateBuffers"}
 {"/rva":686240,"/size":0,"/vaddr":6443137184,"@id":"NtCreateIoCompletion"}
@@ -12,7 +12,7 @@
 {"/rva":185772,"/size":276,"/vaddr":6442636716,"@id":"RtlpAddHeapToUnprotectedList"}
 {"/rva":257156,"/size":28,"/vaddr":6442708100,"@id":"RtlpHpSegFreeRangeCompare"}
 {"/rva":70780,"/size":92,"/vaddr":6442521724,"@id":"RtlpIsALicensedLIPLanguage"}
-{"/rva":1020268,"/size":128,"/vaddr":6443471212,"@id":"RtlpLogHeapReuseThresholdActivate"}
+{"/rva":1020252,"/size":128,"/vaddr":6443471196,"@id":"RtlpLogHeapReuseThresholdActivate"}
 {"/rva":700208,"/size":96,"/vaddr":6443151152,"@id":"RtlpUnwindHandler"}
 {"/rva":483756,"/size":244,"/vaddr":6442934700,"@id":"RtlpWakeSRWLock"}
 {"/rva":29968,"/size":96,"/vaddr":6442480912,"@id":"SbCleanupTrace"}
@@ -23,4 +23,4 @@
 {"/rva":642616,"/size":64,"/vaddr":6443093560,"@id":"__except_validate_context_record"}
 {"/rva":620864,"/size":176,"/vaddr":6443071808,"@id":"_snprintf"}
 {"/rva":620144,"/size":32,"/vaddr":6443071088,"@id":"_ui64tow"}
-{"/rva":635664,"/size":48,"/vaddr":6443086608,"@id":"strchr"}
+{"/rva":635856,"/size":48,"/vaddr":6443086800,"@id":"strchr"}

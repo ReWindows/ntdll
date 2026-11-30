@@ -1,6 +1,6 @@
-{"/rva":1127320,"/size":0,"/vaddr":6443578264,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8?$AA6?$AA?$CJ?$AA?$AA@"}
-{"/rva":1162176,"/size":0,"/vaddr":6443613120,"@id":"??_C@_1DI@LIJHLCLN@?$AAK?$AAe?$AAe?$AAp?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AAs?$AAA?$AAl?$AAi?$AAv?$AAe?$AA?$AA@"}
-{"/rva":1207760,"/size":0,"/vaddr":6443658704,"@id":"??_C@_1II@NNAIOKFM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1127336,"/size":0,"/vaddr":6443578280,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8?$AA6?$AA?$CJ?$AA?$AA@"}
+{"/rva":1162208,"/size":0,"/vaddr":6443613152,"@id":"??_C@_1DI@LIJHLCLN@?$AAK?$AAe?$AAe?$AAp?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AAs?$AAA?$AAl?$AAi?$AAv?$AAe?$AA?$AA@"}
+{"/rva":1207792,"/size":0,"/vaddr":6443658736,"@id":"??_C@_1II@NNAIOKFM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":447120,"/size":48,"/vaddr":6442898064,"@id":"LdrQueryProcessModuleInformation"}
 {"/rva":855152,"/size":96,"/vaddr":6443306096,"@id":"LdrVerifyImageMatchesChecksum"}
 {"/rva":193364,"/size":248,"/vaddr":6442644308,"@id":"LdrpMapViewOfSection"}
@@ -15,7 +15,7 @@
 {"/rva":445296,"/size":208,"/vaddr":6442896240,"@id":"RtlUnicodeStringToOemString"}
 {"/rva":508200,"/size":104,"/vaddr":6442959144,"@id":"RtlpFunctionAddressTableEntry"}
 {"/rva":51952,"/size":320,"/vaddr":6442502896,"@id":"RtlpGetCachedPath"}
-{"/rva":1015184,"/size":164,"/vaddr":6443466128,"@id":"RtlpHpStackDbInitialize"}
+{"/rva":1015168,"/size":164,"/vaddr":6443466112,"@id":"RtlpHpStackDbInitialize"}
 {"/rva":999672,"/size":160,"/vaddr":6443450616,"@id":"RtlpMuiRegCreateStringPool"}
 {"/rva":895636,"/size":106,"/vaddr":6443346580,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/rva":132624,"/size":64,"/vaddr":6442583568,"@id":"TppWorkCallbackEpilog"}
@@ -23,4 +23,4 @@
 {"/rva":551008,"/size":0,"/vaddr":6443001952,"@id":"WinSqmCheckEscalationSetDWORD"}
 {"/rva":681680,"/size":32,"/vaddr":6443132624,"@id":"ZwEnumerateValueKey"}
 {"/rva":690752,"/size":32,"/vaddr":6443141696,"@id":"ZwQueryBootOptions"}
-{"/rva":629248,"/size":1096,"/vaddr":6443080192,"@id":"sin"}
+{"/rva":629440,"/size":1096,"/vaddr":6443080384,"@id":"sin"}
