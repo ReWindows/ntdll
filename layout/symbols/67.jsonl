@@ -1,5 +1,5 @@
 {"/rva":1274160,"/size":0,"/vaddr":6443725104,"@id":"??_C@_0FB@ECDIMNE@SXS?3?5Storage?5resolution?5failed?5@"}
-{"/rva":1310568,"/size":0,"/vaddr":6443761512,"@id":"??_C@_1BA@NMDNJJOO@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
+{"/rva":1310472,"/size":0,"/vaddr":6443761416,"@id":"??_C@_1BA@NMDNJJOO@?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs@"}
 {"/rva":275348,"/size":208,"/vaddr":6442726292,"@id":"EtwpFindGuidEntry"}
 {"/rva":5884,"/size":400,"/vaddr":6442456828,"@id":"EtwpReceiveReplyDataBlock"}
 {"/procedure_size":40,"/rva":679950,"/size":40,"/vaddr":6443130894,"@id":"LdrEnumerateLoadedModules$fin$0"}
@@ -8,7 +8,7 @@
 {"/rva":576896,"/size":96,"/vaddr":6443027840,"@id":"LdrpDispatchUserCallTargetES"}
 {"/rva":856140,"/size":3572,"/vaddr":6443307084,"@id":"LdrpInitializeExecutionOptions"}
 {"/rva":488876,"/size":500,"/vaddr":6442939820,"@id":"LdrpQuerySxSMUIFile"}
-{"/rva":1497936,"/size":0,"/vaddr":6443948880,"@id":"NlsUnicodeToMbAnsiData"}
+{"/rva":1497968,"/size":0,"/vaddr":6443948912,"@id":"NlsUnicodeToMbAnsiData"}
 {"/rva":649840,"/size":0,"/vaddr":6443100784,"@id":"NtCreateCrossVmEvent"}
 {"/rva":657360,"/size":0,"/vaddr":6443108304,"@id":"NtSetDefaultHardErrorPort"}
 {"/rva":643792,"/size":16,"/vaddr":6443094736,"@id":"NtdllDefWindowProc_A"}
@@ -34,5 +34,5 @@
 {"/rva":406048,"/size":116,"/vaddr":6442856992,"@id":"TppInitializeTimerQueue"}
 {"/rva":644800,"/size":32,"/vaddr":6443095744,"@id":"ZwReadFile"}
 {"/rva":644928,"/size":32,"/vaddr":6443095872,"@id":"ZwReleaseSemaphore"}
-{"/rva":1306816,"/size":0,"/vaddr":6443757760,"@id":"ulInvalidTypes"}
+{"/rva":1306792,"/size":0,"/vaddr":6443757736,"@id":"ulInvalidTypes"}
 {"/rva":641160,"/size":436,"/vaddr":6443092104,"@id":"wil_details_StagingConfig_QueryFeatureState"}

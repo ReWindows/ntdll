@@ -1,5 +1,5 @@
 {"/rva":1256928,"/size":0,"/vaddr":6443707872,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule@"}
-{"/rva":1306992,"/size":0,"/vaddr":6443757936,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corr@"}
+{"/rva":1307088,"/size":0,"/vaddr":6443758032,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corr@"}
 {"/rva":898512,"/size":192,"/vaddr":6443349456,"@id":"AVrfpVerifierStopInitialize"}
 {"/rva":85632,"/size":260,"/vaddr":6442536576,"@id":"LdrpFindDllActivationContext"}
 {"/rva":363692,"/size":304,"/vaddr":6442814636,"@id":"LdrpVerifyAlternateResourceModuleEx"}
@@ -13,7 +13,7 @@
 {"/procedure_size":94,"/rva":435120,"/size":94,"/vaddr":6442886064,"@id":"RtlWideCharArrayCopyWorker"}
 {"/rva":280552,"/size":484,"/vaddr":6442731496,"@id":"RtlpCreateLowFragHeap"}
 {"/rva":240500,"/size":160,"/vaddr":6442691444,"@id":"RtlpMuiRegGetOrAddString"}
-{"/rva":1492032,"/size":0,"/vaddr":6443942976,"@id":"TlsBitMap"}
+{"/rva":1492064,"/size":0,"/vaddr":6443943008,"@id":"TlsBitMap"}
 {"/procedure_size":56,"/rva":683032,"/size":56,"/vaddr":6443133976,"@id":"TppAlpcpFree$fin$0"}
 {"/rva":656112,"/size":32,"/vaddr":6443107056,"@id":"ZwRaiseException"}
 {"/rva":658576,"/size":32,"/vaddr":6443109520,"@id":"ZwSetWnfProcessNotificationEvent"}

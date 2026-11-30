@@ -3,13 +3,13 @@
 {"/rva":1236120,"/size":0,"/vaddr":6443687064,"@id":"??_C@_1CA@HFHJBLGP@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAX?$AAB?$AAo?$AAx?$AAS?$AAR?$AAA@"}
 {"/rva":1185296,"/size":0,"/vaddr":6443636240,"@id":"??_C@_1CA@OFGCFIP@?$AAO?$AAv?$AAe?$AAr?$AAl?$AAa?$AAy?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAs@"}
 {"/rva":1236720,"/size":0,"/vaddr":6443687664,"@id":"??_C@_1CI@MKBKMNBL@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAi?$AAn?$AAg?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa@"}
-{"/rva":1249376,"/size":0,"/vaddr":6443700320,"@id":"??_C@_1IO@JJHFBHII@?$AAR?$AAe?$AAt?$AAu?$AAr?$AAn?$AA?5?$AAc?$AAo?$AAr?$AAr?$AAe?$AAc?$AAt?$AA?5@"}
+{"/rva":1249472,"/size":0,"/vaddr":6443700416,"@id":"??_C@_1IO@JJHFBHII@?$AAR?$AAe?$AAt?$AAu?$AAr?$AAn?$AA?5?$AAc?$AAo?$AAr?$AAr?$AAe?$AAc?$AAt?$AA?5@"}
 {"/rva":916336,"/size":56,"/vaddr":6443367280,"@id":"ARRAY_FITS"}
-{"/rva":1494072,"/size":0,"/vaddr":6443945016,"@id":"CsrReadOnlySharedMemorySize"}
+{"/rva":1494104,"/size":0,"/vaddr":6443945048,"@id":"CsrReadOnlySharedMemorySize"}
 {"/rva":920144,"/size":16,"/vaddr":6443371088,"@id":"DbgSetDebugFilterState"}
 {"/rva":274496,"/size":304,"/vaddr":6442725440,"@id":"EtwNotificationRegister"}
 {"/rva":660304,"/size":144,"/vaddr":6443111248,"@id":"KiUserApcDispatcher"}
-{"/rva":1491984,"/size":0,"/vaddr":6443942928,"@id":"LdrpEnforceIntegrityContinuity"}
+{"/rva":1492016,"/size":0,"/vaddr":6443942960,"@id":"LdrpEnforceIntegrityContinuity"}
 {"/rva":855948,"/size":192,"/vaddr":6443306892,"@id":"LdrpInitializeCriticalSectionExceptionGlobalMitigation"}
 {"/rva":576736,"/size":80,"/vaddr":6443027680,"@id":"LdrpValidateUserCallTargetES"}
 {"/rva":645376,"/size":0,"/vaddr":6443096320,"@id":"NtAllocateVirtualMemory"}
@@ -24,7 +24,7 @@
 {"/rva":334000,"/size":32,"/vaddr":6442784944,"@id":"RtlSetLastWin32ErrorAndNtStatusFromNtStatus"}
 {"/rva":1059280,"/size":128,"/vaddr":6443510224,"@id":"RtlTraceDatabaseDestroy"}
 {"/rva":576432,"/size":32,"/vaddr":6443027376,"@id":"RtlpEnclaveCallDispatchFilter"}
-{"/rva":1512720,"/size":0,"/vaddr":6443963664,"@id":"TppCleanupGroupMemberpNoPoolListLock"}
+{"/rva":1512752,"/size":0,"/vaddr":6443963696,"@id":"TppCleanupGroupMemberpNoPoolListLock"}
 {"/rva":1126124,"/size":100,"/vaddr":6443577068,"@id":"TppWorkerpOuterExceptionFilter"}
 {"/rva":1199392,"/size":0,"/vaddr":6443650336,"@id":"__real@3fb55555555554e6"}
 {"/rva":590368,"/size":16,"/vaddr":6443041312,"@id":"iswdigit"}
