@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":924752,"/size":96,"@id":"AlpcGetHeaderSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924768,"/size":96,"@id":"AlpcGetHeaderSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307028,"/size":536,"@id":"EtwpUpdateUmLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1282176,"/size":244,"@id":"LdrDeleteEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1051936,"/size":32,"@id":"LdrOpenImageFileOptionsKey"}
@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1195748,"/size":44,"@id":"NormBuffer__LastStartBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1479968,"/size":32,"@id":"NtResumeProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1481856,"/size":32,"@id":"NtSetWnfProcessNotificationEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639952,"/size":160,"@id":"OpenGlobalizationUserSettingsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729712,"/size":32,"@id":"RtlAcquirePebLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639968,"/size":160,"@id":"OpenGlobalizationUserSettingsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729728,"/size":32,"@id":"RtlAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1508293,"/size":30,"@id":"RtlDebugWalkHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1081008,"/size":176,"@id":"RtlRunEncodeUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":564996,"/size":172,"@id":"RtlpDecrementWnfSerializationGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705088,"/size":464,"@id":"RtlpGetDefaultTrustSubjectContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565012,"/size":172,"@id":"RtlpDecrementWnfSerializationGroup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705104,"/size":464,"@id":"RtlpGetDefaultTrustSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212612,"/size":84,"@id":"RtlpHpVsSubsegmentCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1448360,"/size":180,"@id":"RtlpQueryDiskWriteConstraintPolicyByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1280008,"/size":552,"@id":"RtlpWow64SuspendProcess"}

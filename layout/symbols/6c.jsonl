@@ -1,5 +1,5 @@
-{"/rva":1710048,"/size":0,"/vaddr":6444160992,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule@"}
-{"/rva":1690568,"/size":0,"/vaddr":6444141512,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corr@"}
+{"/rva":1710112,"/size":0,"/vaddr":6444161056,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule@"}
+{"/rva":1690616,"/size":0,"/vaddr":6444141560,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corr@"}
 {"/rva":1663624,"/size":0,"/vaddr":6444114568,"@id":"??_C@_1BO@DBGCLBJA@?$AAG?$AAa?$AAm?$AAi?$AAn?$AAg?$AA?5?$AAC?$AAo?$AAn?$AAs?$AAo?$AAl?$AAe@"}
 {"/rva":1193348,"/size":188,"/vaddr":6443644292,"@id":"AVrfpVerifierStopInitialize"}
 {"/rva":75272,"/size":360,"/vaddr":6442526216,"@id":"LdrpVerifyAlternateResourceModuleEx"}
@@ -7,12 +7,12 @@
 {"/rva":1475648,"/size":0,"/vaddr":6443926592,"@id":"NtGetWriteWatch"}
 {"/rva":1031424,"/size":80,"/vaddr":6443482368,"@id":"RtlAbortRXact"}
 {"/rva":327736,"/size":344,"/vaddr":6442778680,"@id":"RtlDebugSetUserValueHeap"}
-{"/rva":881328,"/size":992,"/vaddr":6443332272,"@id":"RtlDecompressBufferXpressLz"}
-{"/rva":956816,"/size":608,"/vaddr":6443407760,"@id":"RtlSelfRelativeToAbsoluteSD"}
+{"/rva":881344,"/size":992,"/vaddr":6443332288,"@id":"RtlDecompressBufferXpressLz"}
+{"/rva":956832,"/size":608,"/vaddr":6443407776,"@id":"RtlSelfRelativeToAbsoluteSD"}
 {"/rva":1310384,"/size":128,"/vaddr":6443761328,"@id":"RtlTryConvertSRWLockSharedToExclusiveOrRelease"}
 {"/rva":28348,"/size":648,"/vaddr":6442479292,"@id":"RtlpCreateLowFragHeap"}
 {"/rva":1362300,"/size":68,"/vaddr":6443813244,"@id":"RtlpFeatureConfigurationClonePrepare"}
-{"/rva":668320,"/size":592,"/vaddr":6443119264,"@id":"RtlpMuiRegGetOrAddString"}
+{"/rva":668336,"/size":592,"/vaddr":6443119280,"@id":"RtlpMuiRegGetOrAddString"}
 {"/procedure_size":56,"/rva":1504894,"/size":56,"/vaddr":6443955838,"@id":"TppAlpcpFree$fin$0"}
 {"/rva":1479264,"/size":32,"/vaddr":6443930208,"@id":"ZwRaiseException"}
 {"/rva":1481856,"/size":32,"/vaddr":6443932800,"@id":"ZwSetWnfProcessNotificationEvent"}

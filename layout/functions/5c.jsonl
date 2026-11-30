@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1292216,"/size":296,"@id":"ApiSetpGetExtensionNameKeyInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":558528,"/size":256,"@id":"LdrpEnableUMGLTracingStateSync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":558544,"/size":256,"@id":"LdrpEnableUMGLTracingStateSync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110048,"/size":1136,"@id":"LdrpInitializeThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469872,"/size":32,"@id":"NtIsProcessInJob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1468880,"/size":32,"@id":"NtOpenProcessTokenEx"}
@@ -7,15 +7,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":364192,"/size":128,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19776,"/size":240,"@id":"RtlConvertDeviceFamilyInfoToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1203632,"/size":224,"@id":"RtlDeNormalizeProcessParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":920080,"/size":160,"@id":"RtlDosPathNameToRelativeNtPathName_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893344,"/size":288,"@id":"RtlGUIDFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":914224,"/size":332,"@id":"RtlIntegerToChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":920096,"/size":160,"@id":"RtlDosPathNameToRelativeNtPathName_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893360,"/size":288,"@id":"RtlGUIDFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914240,"/size":332,"@id":"RtlIntegerToChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1065040,"/size":12,"@id":"RtlInterlockedPushListSListEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1338384,"/size":96,"@id":"RtlQueryQosForWobTicket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1457840,"/size":36,"@id":"RtlWow64LogMessageInEventLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":994512,"/size":32,"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":994528,"/size":32,"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1184960,"/size":64,"@id":"RtlpHpGCTimerCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449600,"/size":352,"@id":"RtlpHpHeapExtendContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449616,"/size":352,"@id":"RtlpHpHeapExtendContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1189728,"/size":96,"@id":"SymCryptMd5Result"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1211040,"/size":48,"@id":"isspace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1224576,"/size":160,"@id":"memchr"}

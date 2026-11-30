@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":933856,"/size":256,"@id":"LdrpDetectDetour"}
+{"/cfg_edges":[],"/instructions":[],"/rva":933872,"/size":256,"@id":"LdrpDetectDetour"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1470624,"/size":32,"@id":"NtAcquireCrossVmMutant"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1471552,"/size":32,"@id":"NtAlpcDeleteSectionView"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1473952,"/size":32,"@id":"NtCreateTransaction"}
@@ -12,14 +12,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1324480,"/size":48,"@id":"RtlDeleteBarrier"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118432,"/size":256,"@id":"RtlEnterCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1359220,"/size":28,"@id":"RtlImageNtHeaderEx_ExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1003424,"/size":240,"@id":"RtlIncrementCorrelationVector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":569888,"/size":256,"@id":"RtlQueryPerformanceCounter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675136,"/size":192,"@id":"RtlReplaceSystemDirectoryInPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1003440,"/size":240,"@id":"RtlIncrementCorrelationVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":569904,"/size":256,"@id":"RtlQueryPerformanceCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675152,"/size":192,"@id":"RtlReplaceSystemDirectoryInPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1340848,"/size":40,"@id":"RtlValidateProcessHeapsCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1024912,"/size":28,"@id":"RtlWow64GetEquivalentMachineCHPE"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1462388,"/size":92,"@id":"RtlpImageNtHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392736,"/size":96,"@id":"RtlpWalkHeapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1520256,"/size":48,"@id":"ScpCfgICallHandler_Nop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1441408,"/size":188,"@id":"TpDbgDumpHeapUsage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827008,"/size":320,"@id":"TppIsWorkerThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827024,"/size":320,"@id":"TppIsWorkerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1391392,"/size":1104,"@id":"Xp10BuildHuffmanEncodings"}

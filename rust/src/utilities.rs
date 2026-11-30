@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Method | PDB Internal | ABI __cdecl | ?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z
 pub unsafe fn RTL_BINARY_ARRAY_struct_RTLP_FLS_CALLBACK_ENTRY__8__4_ChunkAllocate(p0: *mut ::core::ffi::c_void, p1: u32) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x6fa2c);
+    let address = crate::resolve(0x6fa3c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0, p1)
@@ -17,7 +17,7 @@ pub unsafe fn RTL_BINARY_ARRAY_struct_RTLP_FLS_CALLBACK_ENTRY__8__4_ChunkAllocat
 
 /// Method | PDB Internal | ABI __cdecl | ?SlotFree@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAXPEAU1@K@Z
 pub unsafe fn RTL_BINARY_ARRAY_struct_RTLP_FLS_CALLBACK_ENTRY__8__4_SlotFree(p0: *mut ::core::ffi::c_void, p1: u32) -> () {
-    let address = crate::resolve(0xc9bc8);
+    let address = crate::resolve(0xc9bd8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void, u32) -> () = ::core::mem::transmute(address);
     f(p0, p1)
@@ -25,7 +25,7 @@ pub unsafe fn RTL_BINARY_ARRAY_struct_RTLP_FLS_CALLBACK_ENTRY__8__4_SlotFree(p0:
 
 /// Method | PDB Internal | ABI __cdecl | ?Cleanup@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAXPEAU1@@Z
 pub unsafe fn RTL_BINARY_ARRAY_struct_RTLP_FLS_SLOT__8__4_Cleanup(p0: *mut ::core::ffi::c_void) -> () {
-    let address = crate::resolve(0xca9b0);
+    let address = crate::resolve(0xca9c0);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> () = ::core::mem::transmute(address);
     f(p0)

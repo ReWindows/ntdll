@@ -10,11 +10,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1481728,"/size":32,"@id":"NtSetTimerEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466480,"/size":16,"@id":"NtdllDesktopWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1385816,"/size":264,"@id":"RtlDecompressBufferDeflateInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1004448,"/size":16,"@id":"RtlImpersonateSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1004464,"/size":16,"@id":"RtlImpersonateSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1304076,"/size":132,"@id":"RtlIsValidAntiTamperAppSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1207888,"/size":912,"@id":"RtlRestoreContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":597392,"/size":80,"@id":"RtlRestoreLastWin32Error"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1007280,"/size":128,"@id":"RtlWow64GetSharedInfoProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723012,"/size":812,"@id":"RtlpComputeMergedAcl2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":955440,"/size":496,"@id":"RtlpTpIoCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798208,"/size":172,"@id":"TpReleaseAlpcCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597408,"/size":80,"@id":"RtlRestoreLastWin32Error"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1007296,"/size":128,"@id":"RtlWow64GetSharedInfoProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723028,"/size":812,"@id":"RtlpComputeMergedAcl2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":955456,"/size":496,"@id":"RtlpTpIoCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798224,"/size":172,"@id":"TpReleaseAlpcCompletion"}

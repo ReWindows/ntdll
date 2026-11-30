@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1474048,"/size":32,"@id":"NtCreateWaitCompletionPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475296,"/size":32,"@id":"NtGetCachedSigningLevel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1479136,"/size":32,"@id":"NtQueryWnfStateData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863568,"/size":112,"@id":"RtlOemToUnicodeN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863584,"/size":112,"@id":"RtlOemToUnicodeN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402208,"/size":368,"@id":"RtlWakeConditionVariable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497584,"/size":896,"@id":"RtlpWnfProcessCurrentDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796880,"/size":800,"@id":"TpReleaseCleanupGroupMembers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497600,"/size":896,"@id":"RtlpWnfProcessCurrentDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796896,"/size":800,"@id":"TpReleaseCleanupGroupMembers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1214040,"/size":104,"@id":"__ascii_strnicmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1206136,"/size":272,"@id":"_invalid_parameter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1230560,"/size":160,"@id":"strcspn"}

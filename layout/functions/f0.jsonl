@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1291692,"/size":84,"@id":"ApiSetResolveToHostA_V7"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1455508,"/size":188,"@id":"LdrpLoadCustomNtdllWithSectionHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":533224,"/size":484,"@id":"LdrpRedirectDelayloadFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533240,"/size":484,"@id":"LdrpRedirectDelayloadFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1466336,"/size":32,"@id":"NpSuspendThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475264,"/size":32,"@id":"NtFreezeTransactions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1477568,"/size":32,"@id":"NtPrePrepareEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1482784,"/size":32,"@id":"NtVdmControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1276752,"/size":384,"@id":"RtlAppxIsFileOwnedByTrustedInstaller"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1134880,"/size":420,"@id":"RtlDecompressBufferLZNT1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896384,"/size":144,"@id":"RtlDosPathNameToNtPathName_U_WithStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896400,"/size":144,"@id":"RtlDosPathNameToNtPathName_U_WithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1051104,"/size":64,"@id":"RtlFreeUserStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1503302,"/size":23,"@id":"RtlQueryWnfStateDataWithExplicitScope$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1096000,"/size":16,"@id":"RtlWnfDllUnloadCallback"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1500033,"/size":32,"@id":"RtlpReAllocateHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1524288,"/size":64,"@id":"ScpCfgHandleInvalidCallTarget_ES"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154016,"/size":1440,"@id":"TppCallbackEpilog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479120,"/size":64,"@id":"TppSimplepFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479136,"/size":64,"@id":"TppSimplepFree"}

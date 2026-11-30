@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":300800,"/size":844,"@id":"LdrRemoveLoadAsDataTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1460384,"/size":380,"@id":"LdrpLogFatalUserCallbackException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":950736,"/size":80,"@id":"LdrpOpenKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519400,"/size":366,"@id":"LdrpProcessDetachNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921504,"/size":108,"@id":"LdrpSignalModuleMapped"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792996,"/size":128,"@id":"NormBuffer__ReplaceLastStartBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":950752,"/size":80,"@id":"LdrpOpenKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519416,"/size":366,"@id":"LdrpProcessDetachNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921520,"/size":108,"@id":"LdrpSignalModuleMapped"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793012,"/size":128,"@id":"NormBuffer__ReplaceLastStartBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1471360,"/size":32,"@id":"NtAlpcCreatePortSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1467248,"/size":16,"@id":"NtdllStaticWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":921312,"/size":104,"@id":"RtlClearThreadWorkOnBehalfTicket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":921328,"/size":104,"@id":"RtlClearThreadWorkOnBehalfTicket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070400,"/size":112,"@id":"RtlDestroyMemoryZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1339904,"/size":112,"@id":"RtlMultipleFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1346400,"/size":192,"@id":"RtlQueryPointerMapping"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1080000,"/size":176,"@id":"RtlSendMsgToSm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1499691,"/size":82,"@id":"RtlSetUserValueHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1289424,"/size":128,"@id":"RtlZombifyActivationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":890088,"/size":648,"@id":"RtlpCopyXStateChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":890104,"/size":648,"@id":"RtlpCopyXStateChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1381792,"/size":504,"@id":"RtlpHpStackTraceHeapSerialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224672,"/size":224,"@id":"RtlpHpVsFreeChunkRemove"}

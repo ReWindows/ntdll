@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1467632,"/size":32,"@id":"NtRemoveIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1067040,"/size":16,"@id":"RtlComputeCrc32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1499340,"/size":39,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864608,"/size":288,"@id":"RtlDelayExecution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864624,"/size":288,"@id":"RtlDelayExecution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71696,"/size":2344,"@id":"RtlDosSearchPath_Ustr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436036,"/size":232,"@id":"RtlHpInitializeHeapManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436052,"/size":232,"@id":"RtlHpInitializeHeapManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214304,"/size":192,"@id":"RtlpHpSegLfhVsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350832,"/size":96,"@id":"RtlpHpStackLoggingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624340,"/size":1388,"@id":"RtlpMuiRegLoadLicInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513352,"/size":92,"@id":"TpDereferenceGlobalPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624356,"/size":1388,"@id":"RtlpMuiRegLoadLicInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513368,"/size":92,"@id":"TpDereferenceGlobalPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1210016,"/size":464,"@id":"__C_specific_handler"}
