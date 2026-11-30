@@ -1,5 +1,6 @@
 {"@id":"LdrpThumbProcessRelocation","symbol_ids":["LdrpThumbProcessRelocation"]}
 {"@id":"NtCompleteConnectPort","symbol_ids":["NtCompleteConnectPort","ZwCompleteConnectPort"]}
+{"@id":"RtlAreLongPathsEnabled","symbol_ids":["RtlAreLongPathsEnabled"]}
 {"@id":"RtlDetectHeapLeaks","symbol_ids":["RtlDetectHeapLeaks"]}
 {"@id":"RtlDosSearchPath_U","symbol_ids":["RtlDosSearchPath_U"]}
 {"@id":"RtlLocateExtendedFeature","symbol_ids":["RtlLocateExtendedFeature"]}
@@ -10,4 +11,3 @@
 {"@id":"RtlpHpSegPageRangeCalcCommitRegion","symbol_ids":["RtlpHpSegPageRangeCalcCommitRegion"]}
 {"@id":"RtlpMuiRegGetLangInfoIndex","symbol_ids":["RtlpMuiRegGetLangInfoIndex"]}
 {"@id":"RtlpResolveAssemblyStorageMapEntry","symbol_ids":["RtlpResolveAssemblyStorageMapEntry"]}
-{"@id":"TppWaitTimerExpiration","symbol_ids":["TppWaitTimerExpiration"]}

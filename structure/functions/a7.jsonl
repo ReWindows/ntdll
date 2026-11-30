@@ -1,5 +1,7 @@
 {"@id":"EtwpAddInstanceIdToLogFileName","symbol_ids":["EtwpAddInstanceIdToLogFileName"]}
 {"@id":"ExpInterlockedPopEntrySList","symbol_ids":["ExpInterlockedPopEntrySList","RtlInterlockedPopEntrySList","RtlpInterlockedPopEntrySList"]}
+{"@id":"LdrpBuildSystem32FileName","symbol_ids":["LdrpBuildSystem32FileName"]}
+{"@id":"LdrpLogDelayLoadTrigger","symbol_ids":["LdrpLogDelayLoadTrigger"]}
 {"@id":"NtGetDevicePowerState","symbol_ids":["NtGetDevicePowerState","ZwGetDevicePowerState"]}
 {"@id":"PssNtDuplicateSnapshot","symbol_ids":["PssNtDuplicateSnapshot"]}
 {"@id":"RtlDeleteSecurityObject","symbol_ids":["RtlDeleteSecurityObject"]}

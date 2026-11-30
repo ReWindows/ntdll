@@ -7,6 +7,7 @@
 {"@id":"Normalization__GetLastChar","symbol_ids":["Normalization__GetLastChar"]}
 {"@id":"NtAlpcCreatePortSection","symbol_ids":["NtAlpcCreatePortSection","ZwAlpcCreatePortSection"]}
 {"@id":"NtdllStaticWndProcWorker","symbol_ids":["NtdllStaticWndProcWorker"]}
+{"@id":"RtlClearThreadWorkOnBehalfTicket","symbol_ids":["RtlClearThreadWorkOnBehalfTicket"]}
 {"@id":"RtlDestroyMemoryZone","symbol_ids":["RtlDestroyMemoryZone"]}
 {"@id":"RtlMultipleFreeHeap","symbol_ids":["RtlMultipleFreeHeap"]}
 {"@id":"RtlReportExceptionEx","symbol_ids":["RtlReportExceptionEx"]}
@@ -14,6 +15,7 @@
 {"@id":"RtlSetUserValueHeap$fin$0","symbol_ids":["RtlSetUserValueHeap$fin$0"]}
 {"@id":"RtlZombifyActivationContext","symbol_ids":["RtlZombifyActivationContext"]}
 {"@id":"RtlpCopyXStateChunk","symbol_ids":["RtlpCopyXStateChunk"]}
+{"@id":"RtlpHpStackTraceHeapSerialize","symbol_ids":["RtlpHpStackTraceHeapSerialize"]}
 {"@id":"RtlpHpVsFreeChunkRemove","symbol_ids":["RtlpHpVsFreeChunkRemove"]}
 {"@id":"RtlpTryAcquireSubSegmentLock","symbol_ids":["RtlpTryAcquireSubSegmentLock"]}
 {"@id":"_ResCOpenMapping","symbol_ids":["_ResCOpenMapping"]}

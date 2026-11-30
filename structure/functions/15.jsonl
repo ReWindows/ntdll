@@ -2,6 +2,7 @@
 {"@id":"ImportTablepHashCanonicalLists","symbol_ids":["ImportTablepHashCanonicalLists"]}
 {"@id":"Normalization__Normalize","symbol_ids":["Normalization__Normalize"]}
 {"@id":"NtGetTickCount","symbol_ids":["NtGetTickCount","RtlGetTickCount"]}
+{"@id":"NtRollbackRegistryTransaction","symbol_ids":["NtRollbackRegistryTransaction","ZwRollbackRegistryTransaction"]}
 {"@id":"RtlBarrier","symbol_ids":["RtlBarrier"]}
 {"@id":"RtlCompressBufferXpressLz","symbol_ids":["RtlCompressBufferXpressLz"]}
 {"@id":"RtlIsGenericTableEmpty","symbol_ids":["RtlIsGenericTableEmpty"]}
@@ -11,5 +12,6 @@
 {"@id":"RtlpHpHeapUnlock","symbol_ids":["RtlpHpHeapUnlock"]}
 {"@id":"RtlpHpTagContextAllocateTag","symbol_ids":["RtlpHpTagContextAllocateTag"]}
 {"@id":"RtlpIsALicensedRegularLanguage","symbol_ids":["RtlpIsALicensedRegularLanguage"]}
+{"@id":"RtlpStackDbSegmentFindOrCreate","symbol_ids":["RtlpStackDbSegmentFindOrCreate"]}
 {"@id":"TppCritSetThread$fin$2","symbol_ids":["TppCritSetThread$fin$2"]}
 {"@id":"_fgetwc_nolock","symbol_ids":["_fgetwc_nolock"]}

@@ -7,11 +7,12 @@
 {"@id":"RtlDeleteUmsThreadContext$fin$0","symbol_ids":["RtlDeleteUmsThreadContext$fin$0"]}
 {"@id":"RtlDestroyHeap","symbol_ids":["RtlDestroyHeap"]}
 {"@id":"RtlNumberOfClearBitsInRange","symbol_ids":["RtlNumberOfClearBitsInRange"]}
+{"@id":"RtlSparseBitmapCtxClearBitsEx","symbol_ids":["RtlSparseBitmapCtxClearBitsEx"]}
 {"@id":"RtlStartRXact","symbol_ids":["RtlStartRXact"]}
 {"@id":"RtlStringCbPrintfA","symbol_ids":["RtlStringCbPrintfA"]}
 {"@id":"RtlpFindEntry","symbol_ids":["RtlpFindEntry"]}
 {"@id":"RtlpHpCompact","symbol_ids":["RtlpHpCompact"]}
 {"@id":"RtlpHpSegWalkHeap","symbol_ids":["RtlpHpSegWalkHeap"]}
+{"@id":"RtlpHpStackTraceSerializeRemote","symbol_ids":["RtlpHpStackTraceSerializeRemote"]}
 {"@id":"RtlpMuiRegCreateRegistryInfo","symbol_ids":["RtlpMuiRegCreateRegistryInfo"]}
 {"@id":"RtlpSetPreferredUILanguages","symbol_ids":["RtlpSetPreferredUILanguages","RtlpSetUserPreferredUILanguages"]}
-{"@id":"TppWorkerThread$fin$0","symbol_ids":["TppWorkerThread$fin$0"]}

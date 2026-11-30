@@ -2,11 +2,12 @@
 {"@id":"NtAllocateLocallyUniqueId","symbol_ids":["NtAllocateLocallyUniqueId","ZwAllocateLocallyUniqueId"]}
 {"@id":"NtReplacePartitionUnit","symbol_ids":["NtReplacePartitionUnit","ZwReplacePartitionUnit"]}
 {"@id":"NtSetTimerResolution","symbol_ids":["NtSetTimerResolution","ZwSetTimerResolution"]}
+{"@id":"RtlCheckBootStatusIntegrity","symbol_ids":["RtlCheckBootStatusIntegrity"]}
 {"@id":"RtlCompressBufferXpressHuffMax","symbol_ids":["RtlCompressBufferXpressHuffMax"]}
+{"@id":"RtlGetThreadWorkOnBehalfTicket","symbol_ids":["RtlGetThreadWorkOnBehalfTicket"]}
 {"@id":"RtlInsertElementGenericTable","symbol_ids":["RtlInsertElementGenericTable"]}
 {"@id":"RtlIsValidHandle","symbol_ids":["RtlIsValidHandle"]}
 {"@id":"RtlpCompareActivationContextStringSectionEntryByPseudoKey","symbol_ids":["RtlpCompareActivationContextStringSectionEntryByPseudoKey"]}
-{"@id":"RtlpControlFlowGuardEnforced","symbol_ids":["RtlpControlFlowGuardEnforced"]}
 {"@id":"RtlpDosPathNameToRelativeNtPathName_U","symbol_ids":["RtlpDosPathNameToRelativeNtPathName_U"]}
 {"@id":"RtlpFreeHeapInternal","symbol_ids":["RtlpFreeHeapInternal"]}
 {"@id":"RtlpHeapFindListLookupEntry","symbol_ids":["RtlpHeapFindListLookupEntry"]}

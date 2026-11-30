@@ -2,6 +2,7 @@
 {"@id":"NtCreateWorkerFactory","symbol_ids":["NtCreateWorkerFactory","ZwCreateWorkerFactory"]}
 {"@id":"NtLockFile","symbol_ids":["NtLockFile","ZwLockFile"]}
 {"@id":"NtQueryMutant","symbol_ids":["NtQueryMutant","ZwQueryMutant"]}
+{"@id":"NtSetCachedSigningLevel2","symbol_ids":["NtSetCachedSigningLevel2","ZwSetCachedSigningLevel2"]}
 {"@id":"NtSetContextThread","symbol_ids":["NtSetContextThread","ZwSetContextThread"]}
 {"@id":"NtdllMDIClientWndProc_W","symbol_ids":["NtdllMDIClientWndProc_W"]}
 {"@id":"RtlDosPathNameToRelativeNtPathName","symbol_ids":["RtlDosPathNameToRelativeNtPathName"]}

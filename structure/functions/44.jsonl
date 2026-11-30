@@ -3,9 +3,11 @@
 {"@id":"NtRevertContainerImpersonation","symbol_ids":["NtRevertContainerImpersonation","ZwRevertContainerImpersonation"]}
 {"@id":"RtlConvertToAutoInheritSecurityObject","symbol_ids":["RtlConvertToAutoInheritSecurityObject"]}
 {"@id":"RtlFreeThreadActivationContextStack","symbol_ids":["RtlFreeThreadActivationContextStack"]}
+{"@id":"RtlSparseBitmapCtxPrepareBits","symbol_ids":["RtlSparseBitmapCtxPrepareBits"]}
 {"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion","symbol_ids":["RtlUnsubscribeWnfNotificationWaitForCompletion"]}
 {"@id":"RtlpHpLargeAllocGetMetadata","symbol_ids":["RtlpHpLargeAllocGetMetadata"]}
 {"@id":"RtlpHpSizeHeapInternal","symbol_ids":["RtlpHpSizeHeapInternal"]}
+{"@id":"RtlpHpStackDbAllocRoutine","symbol_ids":["RtlpHpStackDbAllocRoutine"]}
 {"@id":"RtlpNormalizeStringWorker","symbol_ids":["RtlpNormalizeStringWorker"]}
 {"@id":"ShipAssertGetBufferInfo","symbol_ids":["ShipAssertGetBufferInfo"]}
 {"@id":"TppCallbackPerformDeferredWork","symbol_ids":["TppCallbackPerformDeferredWork"]}

@@ -4,6 +4,7 @@
 {"@id":"LdrLoadAlternateResourceModuleEx$fin$0","symbol_ids":["LdrLoadAlternateResourceModuleEx$fin$0"]}
 {"@id":"LdrpAppendAnsiStringToFilenameBuffer","symbol_ids":["LdrpAppendAnsiStringToFilenameBuffer"]}
 {"@id":"LdrpLogNewDllLoadInternal","symbol_ids":["LdrpLogNewDllLoadInternal"]}
+{"@id":"NtCommitRegistryTransaction","symbol_ids":["NtCommitRegistryTransaction","ZwCommitRegistryTransaction"]}
 {"@id":"NtMapUserPhysicalPages","symbol_ids":["NtMapUserPhysicalPages","ZwMapUserPhysicalPages"]}
 {"@id":"RtlCopyMemoryNonTemporal","symbol_ids":["RtlCopyMemoryNonTemporal"]}
 {"@id":"RtlGetFullPathName_Ustr","symbol_ids":["RtlGetFullPathName_Ustr"]}

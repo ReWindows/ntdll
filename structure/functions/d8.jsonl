@@ -7,7 +7,9 @@
 {"@id":"NtFreezeRegistry","symbol_ids":["NtFreezeRegistry","ZwFreezeRegistry"]}
 {"@id":"RtlAddAccessDeniedAce","symbol_ids":["RtlAddAccessDeniedAce"]}
 {"@id":"RtlDowncaseUnicodeString","symbol_ids":["RtlDowncaseUnicodeString"]}
+{"@id":"RtlGetSuiteMask","symbol_ids":["RtlGetSuiteMask"]}
 {"@id":"RtlIsCriticalSectionLocked","symbol_ids":["RtlIsCriticalSectionLocked"]}
+{"@id":"RtlSparseBitmapCtxInitialize","symbol_ids":["RtlSparseBitmapCtxInitialize"]}
 {"@id":"RtlValidateHeap","symbol_ids":["RtlValidateHeap"]}
 {"@id":"RtlpHpLfhBucketInitialize","symbol_ids":["RtlpHpLfhBucketInitialize"]}
 {"@id":"RtlpQueryCriticalSectionOwnerInformation","symbol_ids":["RtlpQueryCriticalSectionOwnerInformation"]}

@@ -2,6 +2,7 @@
 {"@id":"EtwpValidateLoggerInfo","symbol_ids":["EtwpValidateLoggerInfo"]}
 {"@id":"IsHangulLV","symbol_ids":["IsHangulLV"]}
 {"@id":"NtCreateEventPair","symbol_ids":["NtCreateEventPair","ZwCreateEventPair"]}
+{"@id":"NtCreateRegistryTransaction","symbol_ids":["NtCreateRegistryTransaction","ZwCreateRegistryTransaction"]}
 {"@id":"NtOpenProcess","symbol_ids":["NtOpenProcess","ZwOpenProcess"]}
 {"@id":"NtTestAlert","symbol_ids":["NtTestAlert","ZwTestAlert"]}
 {"@id":"ResourceEntryBinarySearch","symbol_ids":["ResourceEntryBinarySearch"]}

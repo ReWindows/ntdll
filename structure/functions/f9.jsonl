@@ -3,6 +3,7 @@
 {"@id":"LdrpFindTlsEntry","symbol_ids":["LdrpFindTlsEntry"]}
 {"@id":"LdrpInitializeDllPath","symbol_ids":["LdrpInitializeDllPath"]}
 {"@id":"NtMakeTemporaryObject","symbol_ids":["NtMakeTemporaryObject","ZwMakeTemporaryObject"]}
+{"@id":"NtOpenRegistryTransaction","symbol_ids":["NtOpenRegistryTransaction","ZwOpenRegistryTransaction"]}
 {"@id":"RtlDebugAllocateHeap$fin$1","symbol_ids":["RtlDebugAllocateHeap$fin$1"]}
 {"@id":"RtlDeleteCriticalSection","symbol_ids":["RtlDeleteCriticalSection"]}
 {"@id":"RtlMultiAppendUnicodeStringBuffer","symbol_ids":["RtlMultiAppendUnicodeStringBuffer"]}

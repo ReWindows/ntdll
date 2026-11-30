@@ -5,6 +5,7 @@
 {"@id":"NtdllDispatchHook_W","symbol_ids":["NtdllDispatchHook_W"]}
 {"@id":"RtlQueryProcessModuleInformation","symbol_ids":["RtlQueryProcessModuleInformation"]}
 {"@id":"RtlpAddHeapToUnprotectedList","symbol_ids":["RtlpAddHeapToUnprotectedList"]}
+{"@id":"RtlpHpSegFreeRangeCompare","symbol_ids":["RtlpHpSegFreeRangeCompare"]}
 {"@id":"RtlpIsALicensedLIPLanguage","symbol_ids":["RtlpIsALicensedLIPLanguage"]}
 {"@id":"RtlpLogHeapReuseThresholdActivate","symbol_ids":["RtlpLogHeapReuseThresholdActivate"]}
 {"@id":"RtlpUnwindHandler","symbol_ids":["RtlpUnwindHandler"]}
@@ -12,6 +13,7 @@
 {"@id":"SbCleanupTrace","symbol_ids":["SbCleanupTrace"]}
 {"@id":"TpAllocIoCompletion$fin$1","symbol_ids":["TpAllocIoCompletion$fin$1"]}
 {"@id":"_TlgKeywordOn","symbol_ids":["_TlgKeywordOn"]}
+{"@id":"__except_validate_context_record","symbol_ids":["__except_validate_context_record"]}
 {"@id":"_snprintf","symbol_ids":["_snprintf"]}
 {"@id":"_ui64tow","symbol_ids":["_ui64tow"]}
 {"@id":"strchr","symbol_ids":["strchr"]}
