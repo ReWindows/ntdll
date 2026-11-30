@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1180164,"/size":300,"@id":"AVrfpChainDuplicateVerificationLayers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1180260,"/size":300,"@id":"AVrfpChainDuplicateVerificationLayers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402864,"/size":664,"@id":"EtwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535832,"/size":68,"@id":"GetGlobalizationUserModelType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615968,"/size":704,"@id":"LdrpUnloadNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452032,"/size":32,"@id":"NtAlertMultipleThreadByThreadId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1459232,"/size":32,"@id":"NtQueryDriverEntryOrder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1459296,"/size":32,"@id":"NtQueryFullAttributesFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1281568,"/size":32,"@id":"RtlEqualLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452192,"/size":32,"@id":"NtAlertMultipleThreadByThreadId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1459392,"/size":32,"@id":"NtQueryDriverEntryOrder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1459456,"/size":32,"@id":"NtQueryFullAttributesFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1281664,"/size":32,"@id":"RtlEqualLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1152700,"/size":484,"@id":"RtlInitializeHeapManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1023520,"/size":1200,"@id":"RtlpComputeCrcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":152624,"/size":1776,"@id":"RtlpGrowBlockInPlace"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":862244,"/size":372,"@id":"RtlpHpLfhContextInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563344,"/size":48,"@id":"RtlpLockUlockAllHeapsCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":893024,"/size":64,"@id":"TpAlpcUnregisterCompletionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1233952,"/size":704,"@id":"_wsplitpath_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1192512,"/size":32,"@id":"_wtoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1198688,"/size":16,"@id":"iswxdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1234048,"/size":704,"@id":"_wsplitpath_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1192608,"/size":32,"@id":"_wtoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1198784,"/size":16,"@id":"iswxdigit"}

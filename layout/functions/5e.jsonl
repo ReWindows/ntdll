@@ -1,7 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":408912,"/size":240,"@id":"EtwpGetPrivateLoggerContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1428948,"/size":20,"@id":"Feature_3078821176__private_IsEnabledFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":748400,"/size":16,"@id":"LdrQueryModuleInfoLocalLoaderLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1458912,"/size":32,"@id":"NtPropagationComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461472,"/size":32,"@id":"NtSerializeBoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1459072,"/size":32,"@id":"NtPropagationComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1461632,"/size":32,"@id":"NtSerializeBoot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315808,"/size":480,"@id":"RtlGuardCheckLongJumpTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":963360,"/size":224,"@id":"RtlLengthSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175856,"/size":112,"@id":"RtlLengthSidAsUnicodeString"}
@@ -15,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1018560,"/size":140,"@id":"TpDisassociateCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440416,"/size":192,"@id":"TpSetPoolThreadCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462464,"/size":96,"@id":"TppCompleteThreadData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1229928,"/size":12,"@id":"_filbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1230024,"/size":12,"@id":"_filbuf"}

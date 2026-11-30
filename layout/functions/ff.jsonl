@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":846512,"/size":272,"@id":"EtwEventEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1479408,"/size":27,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1479536,"/size":27,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647216,"/size":1568,"@id":"LdrResGetRCConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":997116,"/size":116,"@id":"LdrpCompareServiceChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1453216,"/size":32,"@id":"NtCallEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1455488,"/size":32,"@id":"NtDeleteDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1457472,"/size":32,"@id":"NtMakePermanentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449904,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461216,"/size":32,"@id":"NtRollbackEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1453376,"/size":32,"@id":"NtCallEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1455648,"/size":32,"@id":"NtDeleteDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1457632,"/size":32,"@id":"NtMakePermanentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1450064,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1461376,"/size":32,"@id":"NtRollbackEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1013264,"/size":224,"@id":"RtlAreBitsSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1364288,"/size":112,"@id":"RtlCompressBufferXp10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1364384,"/size":112,"@id":"RtlCompressBufferXp10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692816,"/size":160,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":929808,"/size":112,"@id":"RtlSetDaclSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632720,"/size":548,"@id":"RtlWaitForWnfMetaNotification"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":598344,"/size":196,"@id":"RtlpLogHeapContractEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587516,"/size":340,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661060,"/size":476,"@id":"_RtlpMuiRegAddNeutralLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1187120,"/size":32,"@id":"_ultow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1187216,"/size":32,"@id":"_ultow"}

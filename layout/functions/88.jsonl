@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512072,"/size":116,"@id":"EtwpAddEventToBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1394916,"/size":96,"@id":"LZ4_compress_HC_extStateHC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1453728,"/size":32,"@id":"NtCompressKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449264,"/size":32,"@id":"NtQueryValueKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461056,"/size":32,"@id":"NtResetWriteWatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1463136,"/size":32,"@id":"NtSinglePhaseReject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1156996,"/size":1832,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1395012,"/size":96,"@id":"LZ4_compress_HC_extStateHC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1453888,"/size":32,"@id":"NtCompressKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449424,"/size":32,"@id":"NtQueryValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1461216,"/size":32,"@id":"NtResetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1463296,"/size":32,"@id":"NtSinglePhaseReject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1157052,"/size":1872,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922432,"/size":32,"@id":"RtlDllShutdownInProgress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435968,"/size":708,"@id":"RtlpGetDeviceFamilyInfoEnum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627984,"/size":48,"@id":"RtlpGuardIsSuppressedAddress"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":696752,"/size":896,"@id":"RtlpQueryEnvironmentHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634028,"/size":476,"@id":"RtlpSubscribeWnfStateChangeNotificationInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31168,"/size":784,"@id":"SbUpdateSwitchContextBasedOnDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1353072,"/size":1096,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1353168,"/size":1096,"@id":"_RtlpMuiRegPopulateBaseLanguages"}

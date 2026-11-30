@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1129792,"/size":32,"@id":"AlpcUnregisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412736,"/size":1280,"@id":"EtwpInitLoggerContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552688,"/size":896,"@id":"EtwpTraceUmEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1484020,"/size":26,"@id":"LdrShutdownThread$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1257012,"/size":76,"@id":"LdrpEnclaveFreeModule"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1484148,"/size":26,"@id":"LdrShutdownThread$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1257108,"/size":76,"@id":"LdrpEnclaveFreeModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766520,"/size":216,"@id":"LdrpInitializationComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1094372,"/size":252,"@id":"LdrpValidateIntegrityContinuity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837632,"/size":672,"@id":"PssNtQuerySnapshot"}
@@ -18,7 +18,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":687268,"/size":32,"@id":"RtlpAllocationSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562748,"/size":596,"@id":"RtlpCheckBusyBlockTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700096,"/size":616,"@id":"RtlpCheckRelativeDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1169348,"/size":52,"@id":"RtlpGetHeapInterceptorIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1164276,"/size":332,"@id":"RtlpHpVsContextHandleContention"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1487025,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1169860,"/size":332,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1169444,"/size":52,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1164372,"/size":332,"@id":"RtlpHpVsContextHandleContention"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1487153,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1169956,"/size":332,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}

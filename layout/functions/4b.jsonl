@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1027920,"/size":224,"@id":"LdrpAllocateSchedulerSharedData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1457824,"/size":32,"@id":"NtNotifyChangeKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1457920,"/size":32,"@id":"NtOpenCpuPartition"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449328,"/size":32,"@id":"NtQueryInformationProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1377344,"/size":1520,"@id":"RtlDecompressBufferLz4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1457984,"/size":32,"@id":"NtNotifyChangeKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1458080,"/size":32,"@id":"NtOpenCpuPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449488,"/size":32,"@id":"NtQueryInformationProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1377440,"/size":1520,"@id":"RtlDecompressBufferLz4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":950800,"/size":416,"@id":"RtlDeleteGrowableFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787808,"/size":768,"@id":"RtlIpv6AddressToStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":982336,"/size":32,"@id":"RtlQuerySystemTime"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":937164,"/size":36,"@id":"RtlpInitializeSecondLevelDir"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634504,"/size":456,"@id":"RtlpRemoveUserSubFromNameSub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564324,"/size":460,"@id":"RtlpScanHeapAllocBlocks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1168328,"/size":216,"@id":"RtlpWnfMarkFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1175308,"/size":84,"@id":"TpSetDefaultPoolCpuSets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1168424,"/size":216,"@id":"RtlpWnfMarkFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1175404,"/size":84,"@id":"TpSetDefaultPoolCpuSets"}
 {"/cfg_edges":[],"/instructions":[],"/rva":747520,"/size":464,"@id":"UpcaseUnicodeToUTF8NHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1186384,"/size":48,"@id":"isupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1186480,"/size":48,"@id":"isupper"}

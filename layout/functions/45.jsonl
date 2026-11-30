@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1031976,"/size":424,"@id":"LdrpInitializeImportRedirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1018176,"/size":96,"@id":"LdrpPinNodeRecurse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627172,"/size":512,"@id":"LdrpTryAcquireLoaderLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461888,"/size":32,"@id":"NtSetHighEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461920,"/size":32,"@id":"NtSetHighWaitLowEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1462048,"/size":32,"@id":"NtSetHighEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1462080,"/size":32,"@id":"NtSetHighWaitLowEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392272,"/size":592,"@id":"ProviderHandleInsert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1021312,"/size":80,"@id":"RtlEndEnumerationHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595648,"/size":480,"@id":"RtlQueryHeapInformation"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":875824,"/size":144,"@id":"RtlpHpHeapValidateProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328008,"/size":32,"@id":"RtlpStdLockAcquire"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570420,"/size":2024,"@id":"RtlpValidateHeapSegment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1417652,"/size":4648,"@id":"SymCryptSha256AppendBlocks_ul1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1417748,"/size":4648,"@id":"SymCryptSha256AppendBlocks_ul1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":895184,"/size":112,"@id":"TpWaitForAlpcCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1192464,"/size":48,"@id":"_wtoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1192560,"/size":48,"@id":"_wtoi"}

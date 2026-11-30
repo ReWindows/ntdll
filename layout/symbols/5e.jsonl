@@ -6,10 +6,11 @@
 {"/rva":1683984,"/size":0,"/vaddr":6444134928,"@id":"??_C@_1BBA@OHHIPMLA@?$AA?$CB?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?$AA?$AAC?$AAS?$AAR?$AAS?$AAS?$AA?5@"}
 {"/rva":1685536,"/size":0,"/vaddr":6444136480,"@id":"??_C@_1BG@NFNOPJFD@?$AAS?$AAP?$AAP?$AAs?$AAv?$AAc?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":408912,"/size":240,"/vaddr":6442859856,"@id":"EtwpGetPrivateLoggerContext"}
+{"/rva":1428948,"/size":20,"/vaddr":6443879892,"@id":"Feature_3078821176__private_IsEnabledFallback"}
 {"/rva":748400,"/size":16,"/vaddr":6443199344,"@id":"LdrQueryModuleInfoLocalLoaderLock"}
 {"/rva":1638944,"/size":0,"/vaddr":6444089888,"@id":"LoaderFatalErrorProc"}
-{"/rva":1458912,"/size":0,"/vaddr":6443909856,"@id":"NtPropagationComplete"}
-{"/rva":1461472,"/size":0,"/vaddr":6443912416,"@id":"NtSerializeBoot"}
+{"/rva":1459072,"/size":0,"/vaddr":6443910016,"@id":"NtPropagationComplete"}
+{"/rva":1461632,"/size":0,"/vaddr":6443912576,"@id":"NtSerializeBoot"}
 {"/rva":315808,"/size":480,"/vaddr":6442766752,"@id":"RtlGuardCheckLongJumpTarget"}
 {"/rva":963360,"/size":224,"/vaddr":6443414304,"@id":"RtlLengthSecurityDescriptor"}
 {"/rva":175856,"/size":112,"/vaddr":6442626800,"@id":"RtlLengthSidAsUnicodeString"}
@@ -19,10 +20,10 @@
 {"/rva":985688,"/size":56,"/vaddr":6443436632,"@id":"RtlpIsContinuationContextMachineFrameEntry"}
 {"/rva":1081776,"/size":400,"/vaddr":6443532720,"@id":"RtlpLoadMachineUIByPolicy"}
 {"/rva":563736,"/size":152,"/vaddr":6443014680,"@id":"RtlpReleaseDescriptorPseudoGlobalLock"}
-{"/rva":1909592,"/size":0,"/vaddr":6444360536,"@id":"RtlpSystem32Dirs"}
+{"/rva":1909616,"/size":0,"/vaddr":6444360560,"@id":"RtlpSystem32Dirs"}
 {"/rva":995736,"/size":168,"/vaddr":6443446680,"@id":"RtlpWnfETWEventPublish"}
 {"/rva":1018560,"/size":140,"/vaddr":6443469504,"@id":"TpDisassociateCallback"}
 {"/rva":440416,"/size":192,"/vaddr":6442891360,"@id":"TpSetPoolThreadCpuSets"}
 {"/rva":462464,"/size":96,"/vaddr":6442913408,"@id":"TppCompleteThreadData"}
-{"/rva":1229928,"/size":12,"/vaddr":6443680872,"@id":"_filbuf"}
+{"/rva":1230024,"/size":12,"/vaddr":6443680968,"@id":"_filbuf"}
 {"/rva":1893856,"/size":0,"/vaddr":6444344800,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
