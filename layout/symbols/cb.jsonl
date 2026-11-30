@@ -6,8 +6,8 @@
 {"/rva":1244448,"/size":0,"/vaddr":6443695392,"@id":"??_C@_0FD@FEKMFNNA@?$CB?$CIaskd?4Flags?5?$CG?5ACTIVATION_CONTE@"}
 {"/rva":1152496,"/size":0,"/vaddr":6443603440,"@id":"?KeyPath@?1??RtlpGetLocaleDataKey@@9@9"}
 {"/rva":1104112,"/size":340,"/vaddr":6443555056,"@id":"EtwpQueryUmLogger"}
-{"/rva":644848,"/size":0,"/vaddr":6443095792,"@id":"NtCreatePartition"}
-{"/rva":645008,"/size":0,"/vaddr":6443095952,"@id":"NtCreateProfileEx"}
+{"/rva":644832,"/size":0,"/vaddr":6443095776,"@id":"NtCreatePartition"}
+{"/rva":644992,"/size":0,"/vaddr":6443095936,"@id":"NtCreateProfileEx"}
 {"/procedure_size":38,"/rva":675681,"/size":38,"/vaddr":6443126625,"@id":"RtlDuplicateUnicodeString$fin$0"}
 {"/rva":322840,"/size":144,"/vaddr":6442773784,"@id":"RtlpHpLfhContextCompact"}
 {"/rva":1136408,"/size":100,"/vaddr":6443587352,"@id":"RtlpStackDbRefCountIncrement"}
@@ -16,4 +16,4 @@
 {"/rva":1149032,"/size":0,"/vaddr":6443599976,"@id":"TppJobpCleanupGroupMemberVFuncs"}
 {"/procedure_size":26,"/rva":671481,"/size":26,"/vaddr":6443122425,"@id":"TppWorkerThread$filt$11"}
 {"/rva":1243336,"/size":0,"/vaddr":6443694280,"@id":"WNF_WER_SERVICE_START"}
-{"/rva":647216,"/size":32,"/vaddr":6443098160,"@id":"ZwInitiatePowerAction"}
+{"/rva":647200,"/size":32,"/vaddr":6443098144,"@id":"ZwInitiatePowerAction"}

@@ -10,7 +10,7 @@
 {"/rva":1118064,"/size":248,"/vaddr":6443569008,"@id":"PssNtValidateDescriptor"}
 {"/rva":175888,"/size":432,"/vaddr":6442626832,"@id":"RtlCanonicalizeDomainName"}
 {"/rva":878976,"/size":688,"/vaddr":6443329920,"@id":"RtlCloneUserProcess"}
-{"/rva":526384,"/size":144,"/vaddr":6442977328,"@id":"RtlCompressBuffer"}
+{"/rva":526368,"/size":144,"/vaddr":6442977312,"@id":"RtlCompressBuffer"}
 {"/rva":876368,"/size":0,"/vaddr":6443327312,"@id":"RtlCopyMemoryStreamTo"}
 {"/rva":1007024,"/size":320,"/vaddr":6443457968,"@id":"RtlEthernetStringToAddressW"}
 {"/rva":934960,"/size":112,"/vaddr":6443385904,"@id":"RtlLocalTimeToSystemTime"}
@@ -21,6 +21,6 @@
 {"/rva":292648,"/size":428,"/vaddr":6442743592,"@id":"RtlpHpSegPageRangeHandleCommit"}
 {"/rva":1468824,"/size":0,"/vaddr":6443919768,"@id":"RtlpLeaksCount"}
 {"/procedure_size":27,"/rva":676543,"/size":27,"/vaddr":6443127487,"@id":"TpSetDefaultPoolStackInformation$fin$0"}
-{"/rva":639520,"/size":32,"/vaddr":6443090464,"@id":"ZwReplyWaitReceivePort"}
+{"/rva":639504,"/size":32,"/vaddr":6443090448,"@id":"ZwReplyWaitReceivePort"}
 {"/rva":1172976,"/size":0,"/vaddr":6443623920,"@id":"__real@3fe921fb54442d18"}
-{"/rva":597056,"/size":48,"/vaddr":6443048000,"@id":"towlower"}
+{"/rva":597040,"/size":48,"/vaddr":6443047984,"@id":"towlower"}

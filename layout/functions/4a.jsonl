@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":839728,"/size":112,"@id":"DbgUiConnectToDbg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79392,"/size":172,"@id":"LdrGetDllFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116368,"/size":1328,"@id":"LdrpSnapModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642896,"/size":32,"@id":"NtAlpcAcceptConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650352,"/size":32,"@id":"NtQueryWnfStateNameInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":557392,"/size":72,"@id":"RtlAddActionToRXact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":541408,"/size":16,"@id":"RtlDeregisterWait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642880,"/size":32,"@id":"NtAlpcAcceptConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650336,"/size":32,"@id":"NtQueryWnfStateNameInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":557376,"/size":72,"@id":"RtlAddActionToRXact"}
+{"/cfg_edges":[],"/instructions":[],"/rva":541392,"/size":16,"@id":"RtlDeregisterWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1010752,"/size":20,"@id":"RtlGetCurrentPeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668272,"/size":25,"@id":"RtlImageNtHeaderEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958560,"/size":184,"@id":"RtlInterlockedSetBitRun"}
