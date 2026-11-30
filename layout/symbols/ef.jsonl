@@ -7,7 +7,7 @@
 {"/rva":836400,"/size":12,"/vaddr":6443287344,"@id":"LdrProcessRelocationBlockEx"}
 {"/rva":273232,"/size":28,"/vaddr":6442724176,"@id":"LdrpIsSecurityEtwLoggingEnabled"}
 {"/rva":1335744,"/size":0,"/vaddr":6443786688,"@id":"PebLdr"}
-{"/rva":969572,"/size":192,"/vaddr":6443420516,"@id":"RtlDebugDestroyHeap"}
+{"/rva":969548,"/size":192,"/vaddr":6443420492,"@id":"RtlDebugDestroyHeap"}
 {"/rva":38096,"/size":24,"/vaddr":6442489040,"@id":"RtlFlushHeaps"}
 {"/rva":769552,"/size":352,"/vaddr":6443220496,"@id":"RtlReadThreadProfilingData"}
 {"/rva":540192,"/size":128,"/vaddr":6442991136,"@id":"RtlResetNtUserPfn"}
@@ -15,7 +15,7 @@
 {"/rva":887808,"/size":16,"/vaddr":6443338752,"@id":"RtlWalkHeap"}
 {"/rva":816048,"/size":48,"/vaddr":6443266992,"@id":"RtlWow64GetThreadContext"}
 {"/rva":9368,"/size":84,"/vaddr":6442460312,"@id":"RtlpHpLargeAllocSetExtraPresent"}
-{"/rva":985352,"/size":124,"/vaddr":6443436296,"@id":"RtlpHpLargeAllocationProtect"}
+{"/rva":985320,"/size":136,"/vaddr":6443436264,"@id":"RtlpHpLargeAllocationProtect"}
 {"/rva":530740,"/size":348,"/vaddr":6442981684,"@id":"RtlpLoadInstallLanguageFallback"}
 {"/rva":1345120,"/size":0,"/vaddr":6443796064,"@id":"RtlpPreviousStartAddress"}
 {"/rva":330684,"/size":292,"/vaddr":6442781628,"@id":"SHA256Final"}

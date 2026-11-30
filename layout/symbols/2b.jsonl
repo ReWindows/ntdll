@@ -11,7 +11,7 @@
 {"/rva":1082784,"/size":0,"/vaddr":6443533728,"@id":"LeapYearDayToMonth"}
 {"/rva":95248,"/size":48,"/vaddr":6442546192,"@id":"RtlAddressInSectionTable"}
 {"/rva":1074336,"/size":0,"/vaddr":6443525280,"@id":"RtlCrc32Table"}
-{"/procedure_size":39,"/rva":969524,"/size":39,"/vaddr":6443420468,"@id":"RtlDebugCreateTagHeap$fin$1"}
+{"/procedure_size":39,"/rva":969500,"/size":39,"/vaddr":6443420444,"@id":"RtlDebugCreateTagHeap$fin$1"}
 {"/rva":449984,"/size":64,"/vaddr":6442900928,"@id":"RtlFreeSid"}
 {"/rva":305040,"/size":128,"/vaddr":6442755984,"@id":"RtlGetAppContainerSidType"}
 {"/rva":414416,"/size":144,"/vaddr":6442865360,"@id":"RtlPrefixString"}
@@ -26,4 +26,4 @@
 {"/rva":608256,"/size":16,"/vaddr":6443059200,"@id":"ZwMakeTemporaryObject"}
 {"/rva":608432,"/size":16,"/vaddr":6443059376,"@id":"ZwOpenEventPair"}
 {"/rva":608576,"/size":16,"/vaddr":6443059520,"@id":"ZwOpenPartition"}
-{"/rva":1022008,"/size":168,"/vaddr":6443472952,"@id":"_ResCDupString"}
+{"/rva":1021856,"/size":168,"/vaddr":6443472800,"@id":"_ResCDupString"}

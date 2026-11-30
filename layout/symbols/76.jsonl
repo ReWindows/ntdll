@@ -12,10 +12,10 @@
 {"/rva":608912,"/size":0,"/vaddr":6443059856,"@id":"NtPulseEvent"}
 {"/rva":610944,"/size":0,"/vaddr":6443061888,"@id":"NtTraceControl"}
 {"/rva":791032,"/size":32,"/vaddr":6443241976,"@id":"NtdllpReallocateStringRoutine"}
-{"/rva":1020824,"/size":172,"/vaddr":6443471768,"@id":"ResCRequestInitMutex"}
+{"/rva":1020672,"/size":172,"/vaddr":6443471616,"@id":"ResCRequestInitMutex"}
 {"/rva":446128,"/size":32,"/vaddr":6442897072,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":626773,"/size":43,"/vaddr":6443077717,"@id":"RtlCreateUnicodeString$fin$0"}
-{"/procedure_size":39,"/rva":970499,"/size":39,"/vaddr":6443421443,"@id":"RtlDebugFreeHeap$fin$1"}
+{"/procedure_size":39,"/rva":970475,"/size":39,"/vaddr":6443421419,"@id":"RtlDebugFreeHeap$fin$1"}
 {"/rva":422608,"/size":80,"/vaddr":6442873552,"@id":"RtlEncodePointer"}
 {"/rva":462036,"/size":28,"/vaddr":6442912980,"@id":"RtlULongLongSub"}
 {"/rva":280476,"/size":116,"/vaddr":6442731420,"@id":"RtlUnlockProcessHeapOnProcessTerminate"}

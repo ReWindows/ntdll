@@ -16,7 +16,7 @@
 {"/rva":848224,"/size":48,"/vaddr":6443299168,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/rva":816096,"/size":416,"/vaddr":6443267040,"@id":"RtlWow64GetThreadSelectorEntry"}
 {"/rva":171920,"/size":32,"/vaddr":6442622864,"@id":"RtlpFreeEnvBlock"}
-{"/rva":985960,"/size":64,"/vaddr":6443436904,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/rva":985952,"/size":64,"/vaddr":6443436896,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":342960,"/size":56,"/vaddr":6442793904,"@id":"RtlpInitializeActivationContextStackFrameList"}
 {"/rva":432804,"/size":268,"/vaddr":6442883748,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/rva":219860,"/size":408,"/vaddr":6442670804,"@id":"RtlpWaitOnCriticalSection"}

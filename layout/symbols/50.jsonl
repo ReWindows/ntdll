@@ -11,7 +11,7 @@
 {"/rva":932596,"/size":120,"/vaddr":6443383540,"@id":"Normalization__CanCombineWithStartFirstPair"}
 {"/rva":846000,"/size":32,"/vaddr":6443296944,"@id":"PfxInitialize"}
 {"/rva":846800,"/size":192,"/vaddr":6443297744,"@id":"RtlCopySidAndAttributesArray"}
-{"/procedure_size":30,"/rva":969494,"/size":30,"/vaddr":6443420438,"@id":"RtlDebugCreateTagHeap$filt$0"}
+{"/procedure_size":30,"/rva":969470,"/size":30,"/vaddr":6443420414,"@id":"RtlDebugCreateTagHeap$filt$0"}
 {"/rva":358144,"/size":116,"/vaddr":6442809088,"@id":"RtlDetermineDosPathNameType_U"}
 {"/procedure_size":278,"/rva":118248,"/size":278,"/vaddr":6442569192,"@id":"RtlGetNeutralFallback"}
 {"/rva":423040,"/size":288,"/vaddr":6442873984,"@id":"RtlInitializeExtendedContext"}
@@ -22,6 +22,6 @@
 {"/rva":15172,"/size":88,"/vaddr":6442466116,"@id":"RtlpHpSegSegmentInitialize"}
 {"/rva":945348,"/size":216,"/vaddr":6443396292,"@id":"RtlpMuiRegAddLanguageByName"}
 {"/rva":609984,"/size":16,"/vaddr":6443060928,"@id":"ZwSecureConnectPort"}
-{"/rva":1022252,"/size":304,"/vaddr":6443473196,"@id":"_ResCLoadFixedSize"}
+{"/rva":1022100,"/size":304,"/vaddr":6443473044,"@id":"_ResCLoadFixedSize"}
 {"/rva":577280,"/size":260,"/vaddr":6443028224,"@id":"_pow_special"}
 {"/rva":586112,"/size":48,"/vaddr":6443037056,"@id":"sprintf_s"}

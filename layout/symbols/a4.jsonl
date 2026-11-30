@@ -10,7 +10,7 @@
 {"/rva":609600,"/size":0,"/vaddr":6443060544,"@id":"NtRegisterProtocolAddressInformation"}
 {"/rva":611088,"/size":0,"/vaddr":6443062032,"@id":"NtUnmapViewOfSectionEx"}
 {"/rva":603600,"/size":16,"/vaddr":6443054544,"@id":"NtdllDialogWndProc_A"}
-{"/rva":970544,"/size":353,"/vaddr":6443421488,"@id":"RtlDebugGetUserInfoHeap"}
+{"/rva":970520,"/size":353,"/vaddr":6443421464,"@id":"RtlDebugGetUserInfoHeap"}
 {"/rva":447472,"/size":256,"/vaddr":6442898416,"@id":"RtlDnsHostNameToComputerName"}
 {"/rva":538928,"/size":64,"/vaddr":6442989872,"@id":"RtlEraseUnicodeString"}
 {"/procedure_size":29,"/rva":632901,"/size":29,"/vaddr":6443083845,"@id":"RtlSetIoCompletionCallback$fin$0"}
