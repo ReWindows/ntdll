@@ -1,3 +1,4 @@
+{"@id":"LdrpInitializeImportRedirection","symbol_ids":["LdrpInitializeImportRedirection"]}
 {"@id":"LdrpPinNodeRecurse","symbol_ids":["LdrpPinNodeRecurse"]}
 {"@id":"LdrpTryAcquireLoaderLock","symbol_ids":["LdrpTryAcquireLoaderLock"]}
 {"@id":"NtSetHighEventPair","symbol_ids":["NtSetHighEventPair","ZwSetHighEventPair"]}
@@ -6,6 +7,7 @@
 {"@id":"RtlQueryHeapInformation","symbol_ids":["RtlQueryHeapInformation"]}
 {"@id":"RtlQueryWnfStateData$filt$0","symbol_ids":["RtlQueryWnfStateData$filt$0"]}
 {"@id":"RtlUnicodeToOemN","symbol_ids":["RtlUnicodeToOemN"]}
+{"@id":"RtlUserFiberStart","symbol_ids":["RtlUserFiberStart"]}
 {"@id":"RtlZeroMemory","symbol_ids":["RtlZeroMemory"]}
 {"@id":"RtlpHpHeapValidateProtection","symbol_ids":["RtlpHpHeapValidateProtection"]}
 {"@id":"RtlpStdLockAcquire","symbol_ids":["RtlpStdLockAcquire"]}

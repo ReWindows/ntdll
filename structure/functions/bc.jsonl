@@ -6,6 +6,8 @@
 {"@id":"NtSetInformationProcess","symbol_ids":["NtSetInformationProcess","ZwSetInformationProcess"]}
 {"@id":"NtTranslateFilePath","symbol_ids":["NtTranslateFilePath","ZwTranslateFilePath"]}
 {"@id":"RtlpAttachThreadToUmsCompletionList","symbol_ids":["RtlpAttachThreadToUmsCompletionList"]}
+{"@id":"RtlpHpSegMgrCommit","symbol_ids":["RtlpHpSegMgrCommit"]}
+{"@id":"RtlpHpVaMgrCtxQuery","symbol_ids":["RtlpHpVaMgrCtxQuery"]}
 {"@id":"RtlpNewSecurityObject","symbol_ids":["RtlpNewSecurityObject"]}
 {"@id":"RtlpTpIoDllLoaded","symbol_ids":["RtlpTpIoDllLoaded"]}
 {"@id":"StringCchPrintfW","symbol_ids":["StringCchPrintfW"]}

@@ -4,6 +4,7 @@
 {"@id":"NtDisplayString","symbol_ids":["NtDisplayString","ZwDisplayString"]}
 {"@id":"NtLoadKey2","symbol_ids":["NtLoadKey2","ZwLoadKey2"]}
 {"@id":"RtlCheckSandboxedToken","symbol_ids":["RtlCheckSandboxedToken"]}
+{"@id":"RtlpGetMUIRedirectedFilePathInternal","symbol_ids":["RtlpGetMUIRedirectedFilePathInternal"]}
 {"@id":"RtlpHpLargeAlloc","symbol_ids":["RtlpHpLargeAlloc"]}
 {"@id":"RtlpHpStackTraceAllocFindMapping","symbol_ids":["RtlpHpStackTraceAllocFindMapping"]}
 {"@id":"RtlpQueryRegistryValues","symbol_ids":["RtlpQueryRegistryValues"]}

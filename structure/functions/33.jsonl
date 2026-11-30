@@ -1,8 +1,10 @@
 {"@id":"CloseGlobalizationUserSettingsKey","symbol_ids":["CloseGlobalizationUserSettingsKey"]}
+{"@id":"LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry","symbol_ids":["LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry"]}
 {"@id":"NtSetIntervalProfile","symbol_ids":["NtSetIntervalProfile","ZwSetIntervalProfile"]}
 {"@id":"RtlCompareMemory","symbol_ids":["RtlCompareMemory"]}
 {"@id":"RtlDeCommitDebugInfo","symbol_ids":["RtlDeCommitDebugInfo"]}
 {"@id":"RtlFormatMessageEx","symbol_ids":["RtlFormatMessageEx"]}
+{"@id":"RtlInitializeExtendedContext2","symbol_ids":["RtlInitializeExtendedContext2"]}
 {"@id":"RtlQueryProcessBackTraceInformation","symbol_ids":["RtlQueryProcessBackTraceInformation"]}
 {"@id":"RtlRemoveInvertedFunctionTable","symbol_ids":["RtlRemoveInvertedFunctionTable"]}
 {"@id":"RtlRestoreSystemBootStatusDefaults","symbol_ids":["RtlRestoreSystemBootStatusDefaults"]}

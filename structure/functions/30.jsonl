@@ -2,7 +2,7 @@
 {"@id":"EtwGetTraceEnableFlags","symbol_ids":["EtwGetTraceEnableFlags"]}
 {"@id":"EtwRegisterTraceGuidsA","symbol_ids":["EtwRegisterTraceGuidsA"]}
 {"@id":"EtwpDereferenceUmGuidEntry","symbol_ids":["EtwpDereferenceUmGuidEntry"]}
-{"@id":"InitializeSListHead","symbol_ids":["InitializeSListHead"]}
+{"@id":"InitializeSListHead","symbol_ids":["InitializeSListHead","RtlInitializeSListHead"]}
 {"@id":"LdrAddRefDll","symbol_ids":["LdrAddRefDll"]}
 {"@id":"LdrUnloadAlternateResourceModule","symbol_ids":["LdrUnloadAlternateResourceModule"]}
 {"@id":"LdrpConstructModernAppKeyName","symbol_ids":["LdrpConstructModernAppKeyName"]}

@@ -1,6 +1,7 @@
 {"@id":"LdrProcessRelocationBlock","symbol_ids":["LdrProcessRelocationBlock"]}
 {"@id":"LdrpCleanupEnclaveLoadState","symbol_ids":["LdrpCleanupEnclaveLoadState"]}
 {"@id":"LdrpCreateLoaderEvents","symbol_ids":["LdrpCreateLoaderEvents"]}
+{"@id":"LdrpFindDelayloadedMethodInDescriptor","symbol_ids":["LdrpFindDelayloadedMethodInDescriptor"]}
 {"@id":"NtFilterTokenEx","symbol_ids":["NtFilterTokenEx","ZwFilterTokenEx"]}
 {"@id":"NtImpersonateAnonymousToken","symbol_ids":["NtImpersonateAnonymousToken","ZwImpersonateAnonymousToken"]}
 {"@id":"RtlAcquirePrivilege","symbol_ids":["RtlAcquirePrivilege"]}

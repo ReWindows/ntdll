@@ -1,5 +1,6 @@
 {"@id":"EtwEventUnregister","symbol_ids":["EtwEventUnregister"]}
 {"@id":"LdrGetDllHandleByMapping","symbol_ids":["LdrGetDllHandleByMapping"]}
+{"@id":"LdrpInitializeEnclaves","symbol_ids":["LdrpInitializeEnclaves"]}
 {"@id":"NtRaiseHardError","symbol_ids":["NtRaiseHardError","ZwRaiseHardError"]}
 {"@id":"NtSetInformationJobObject","symbol_ids":["NtSetInformationJobObject","ZwSetInformationJobObject"]}
 {"@id":"NtUpdateWnfStateData","symbol_ids":["NtUpdateWnfStateData","ZwUpdateWnfStateData"]}
