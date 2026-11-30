@@ -11,10 +11,10 @@
 {"/rva":502864,"/size":112,"/vaddr":6442953808,"@id":"RtlNewSecurityObjectEx"}
 {"/rva":282416,"/size":196,"/vaddr":6442733360,"@id":"RtlQueryWnfStateData"}
 {"/rva":290644,"/size":444,"/vaddr":6442741588,"@id":"RtlpFindRegTziForCurrentYear"}
-{"/rva":665440,"/size":32,"/vaddr":6443116384,"@id":"RtlpLoadPrimaryDbgRegWrap"}
+{"/rva":665504,"/size":32,"/vaddr":6443116448,"@id":"RtlpLoadPrimaryDbgRegWrap"}
 {"/rva":461376,"/size":288,"/vaddr":6442912320,"@id":"TpSetDefaultPoolStackInformation"}
-{"/rva":648784,"/size":32,"/vaddr":6443099728,"@id":"ZwAlpcDeleteSecurityContext"}
-{"/rva":654736,"/size":32,"/vaddr":6443105680,"@id":"ZwPssCaptureVaSpaceBulk"}
-{"/rva":655088,"/size":32,"/vaddr":6443106032,"@id":"ZwQueryInformationAtom"}
+{"/rva":648848,"/size":32,"/vaddr":6443099792,"@id":"ZwAlpcDeleteSecurityContext"}
+{"/rva":654800,"/size":32,"/vaddr":6443105744,"@id":"ZwPssCaptureVaSpaceBulk"}
+{"/rva":655152,"/size":32,"/vaddr":6443106096,"@id":"ZwQueryInformationAtom"}
 {"/rva":616538,"/size":26,"/vaddr":6443067482,"@id":"_fclrf"}
 {"/rva":1189256,"/size":0,"/vaddr":6443640200,"@id":"szBias"}
