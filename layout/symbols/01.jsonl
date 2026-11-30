@@ -11,11 +11,11 @@
 {"/procedure_size":34,"/rva":684975,"/size":34,"/vaddr":6443135919,"@id":"LdrpInitializeThread$fin$2"}
 {"/rva":657744,"/size":0,"/vaddr":6443108688,"@id":"NtCancelSynchronousIoFile"}
 {"/rva":661776,"/size":0,"/vaddr":6443112720,"@id":"NtModifyBootEntry"}
-{"/rva":670896,"/size":464,"/vaddr":6443121840,"@id":"RcFrameConsolidation"}
+{"/rva":670928,"/size":464,"/vaddr":6443121872,"@id":"RcFrameConsolidation"}
 {"/rva":571888,"/size":308,"/vaddr":6443022832,"@id":"RtlCompactHeap"}
 {"/procedure_size":30,"/rva":1083123,"/size":30,"/vaddr":6443534067,"@id":"RtlDebugSizeHeap$filt$0"}
 {"/rva":1083200,"/size":104,"/vaddr":6443534144,"@id":"RtlDebugWalkHeap"}
-{"/rva":669056,"/size":112,"/vaddr":6443120000,"@id":"RtlEnclaveCallDispatcher"}
+{"/rva":669088,"/size":112,"/vaddr":6443120032,"@id":"RtlEnclaveCallDispatcher"}
 {"/rva":74880,"/size":1488,"/vaddr":6442525824,"@id":"RtlFreeHeap"}
 {"/rva":577088,"/size":32,"/vaddr":6443028032,"@id":"RtlFreeOemString"}
 {"/rva":196912,"/size":0,"/vaddr":6442647856,"@id":"RtlImageRvaToSection"}

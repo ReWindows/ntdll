@@ -1992,6 +1992,8 @@ extern "C" {
 // Export: ZwWaitHighEventPair (ABI unverified)
 // Export: NtWaitLowEventPair (ABI unverified)
 // Export: ZwWaitLowEventPair (ABI unverified)
+// Export: NtLoadKey3 (ABI unverified)
+// Export: ZwLoadKey3 (ABI unverified)
 // Export: DbgBreakPoint (ABI unverified)
 // Export: DbgUserBreakPoint (ABI unverified)
 // Export: FirstEntrySList (ABI unverified)

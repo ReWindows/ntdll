@@ -3,7 +3,7 @@
 {"/rva":660016,"/size":0,"/vaddr":6443110960,"@id":"NtEnumerateBootEntries"}
 {"/rva":666480,"/size":0,"/vaddr":6443117424,"@id":"NtSetSystemEnvironmentValueEx"}
 {"/rva":466288,"/size":0,"/vaddr":6442917232,"@id":"NtdllpFreeStringRoutine"}
-{"/rva":669168,"/size":224,"/vaddr":6443120112,"@id":"RtlCallEnclave"}
+{"/rva":669200,"/size":224,"/vaddr":6443120144,"@id":"RtlCallEnclave"}
 {"/procedure_size":70,"/rva":682844,"/size":70,"/vaddr":6443133788,"@id":"RtlGetUserInfoHeap$fin$1"}
 {"/rva":563712,"/size":140,"/vaddr":6443014656,"@id":"RtlUnlockCurrentThread"}
 {"/rva":98400,"/size":476,"/vaddr":6442549344,"@id":"RtlpHpSegFree"}
