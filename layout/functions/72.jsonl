@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":937984,"/size":212,"@id":"AVrfDllUnloadNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":938048,"/size":212,"@id":"AVrfDllUnloadNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342224,"/size":64,"@id":"DbgPrintEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337992,"/size":88,"@id":"EtwpGetKmRegHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691335,"/size":36,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691399,"/size":36,"@id":"LdrLoadAlternateResourceModuleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102356,"/size":152,"@id":"LdrpAppendAnsiStringToFilenameBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717870,"/size":274,"@id":"LdrpLogNewDllLoadInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663968,"/size":32,"@id":"NtCommitRegistryTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668096,"/size":32,"@id":"NtMapUserPhysicalPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678544,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717934,"/size":274,"@id":"LdrpLogNewDllLoadInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664032,"/size":32,"@id":"NtCommitRegistryTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668160,"/size":32,"@id":"NtMapUserPhysicalPages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678608,"/size":288,"@id":"RtlCopyMemoryNonTemporal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114880,"/size":2912,"@id":"RtlGetFullPathName_Ustr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558064,"/size":28,"@id":"RtlGetTokenNamedObjectPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85008,"/size":2248,"@id":"RtlSetEnvironmentVar"}
@@ -14,6 +14,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":570560,"/size":64,"@id":"RtlpEstimateAllocatedSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563728,"/size":16,"@id":"RtlpFcNoopCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347908,"/size":96,"@id":"RtlpGetEntireXStateAreaLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":949696,"/size":33,"@id":"RtlpWow64SuspendThreadWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":949760,"/size":33,"@id":"RtlpWow64SuspendThreadWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74404,"/size":113,"@id":"_SafeAllocBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":628688,"/size":28,"@id":"_ultoa_s"}
