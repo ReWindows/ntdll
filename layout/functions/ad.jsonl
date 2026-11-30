@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1204360,"/size":340,"@id":"EtwpAddDebugInfoEvents"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1139292,"/size":132,"@id":"GetUCBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204504,"/size":340,"@id":"EtwpAddDebugInfoEvents"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139420,"/size":132,"@id":"GetUCBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331668,"/size":108,"@id":"LdrpReleaseLoaderLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665872,"/size":32,"@id":"NtDeleteFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065888,"/size":192,"@id":"RtlDeregisterSecureMemoryCacheCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665936,"/size":32,"@id":"NtDeleteFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066016,"/size":192,"@id":"RtlDeregisterSecureMemoryCacheCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":532496,"/size":52,"@id":"RtlInitializeHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81160,"/size":104,"@id":"RtlStringCbCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289140,"/size":312,"@id":"RtlpDecommitBlock"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270880,"/size":576,"@id":"RtlpReAllocateHeapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390484,"/size":108,"@id":"StringCbPrintfW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546384,"/size":556,"@id":"TpReleasePool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700210,"/size":48,"@id":"TppCritSetThread$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700274,"/size":48,"@id":"TppCritSetThread$fin$1"}
