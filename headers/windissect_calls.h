@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1717725672U || rva >= image_size) return nullptr;
+if (live_timestamp != 1722576572U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ac0bb5d91dcb97afa491d8f56ee6cbadd945b8faa6b60e86ae6d32a6838d903e"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "003f3516a6d872a281d7e9800688f4069e0359ab46206de86399a287de49ddc7"; }
 
 // RVA 0xACA70; ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_SbFilterProcedure_RTL(void* p0) {
@@ -43,66 +43,66 @@ namespace windissect_calls { inline constexpr const char* expected_binary_sha256
     return target(p0);
 }
 
-// RVA 0xDB3DC; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0xDB31C; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA32__unsigned_long__-2147483648(void* p0, void* p1, void* p2, const void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, void*, const void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDB31CU)));
+    return target(p0, p1, p2, p3);
+}
+
+// RVA 0xDB3DC; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA64__uint64_t__0(void* p0, void* p1, void* p2, const void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, const void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDB3DCU)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0xDB49C; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA64__uint64_t__0(void* p0, void* p1, void* p2, const void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDB49CU)));
-    return target(p0, p1, p2, p3);
+// RVA 0xFF6A0; ??$InitStack@H@@YAHPEAPEAXI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_InitStack_int(void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF6A0U)));
+    return target(p0, p1);
 }
 
-// RVA 0xFF6A0; ??$RecurseValidate@PEAU_RESCDIRECTORY@@@@YAHPEAU_RESCDIRECTORY@@HPEAE@Z; PDB internal.
+// RVA 0xFF6A0; ??$InitStack@I@@YAHPEAPEAXI@Z; PDB internal.
+[[nodiscard]] inline std::int32_t global_InitStack_unsigned_int(void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF6A0U)));
+    return target(p0, p1);
+}
+
+// RVA 0xFF738; ??$RecurseValidate@PEAU_RESCDIRECTORY@@@@YAHPEAU_RESCDIRECTORY@@HPEAE@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RecurseValidate_struct__RESCDIRECTORY(void* p0, std::int32_t p1, void* p2) {
     using Fn = std::int32_t (*)(void*, std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF6A0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF738U)));
     return target(p0, p1, p2);
 }
 
-// RVA 0xFF880; ??$StackPush@H@@YAHHPEAX@Z; PDB internal.
+// RVA 0xFF918; ??$StackPush@H@@YAHHPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StackPush_int(std::int32_t p0, void* p1) {
     using Fn = std::int32_t (*)(std::int32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF880U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF918U)));
     return target(p0, p1);
 }
 
-// RVA 0xFF880; ??$StackPush@I@@YAHIPEAX@Z; PDB internal.
+// RVA 0xFF918; ??$StackPush@I@@YAHIPEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_StackPush_unsigned_int(std::uint32_t p0, void* p1) {
     using Fn = std::int32_t (*)(std::uint32_t, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF880U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF918U)));
     return target(p0, p1);
 }
 
-// RVA 0xFF948; ??$Validate@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@@@YAHPEAU_RESCDIRECTORY@@@Z; PDB internal.
+// RVA 0xFF9E0; ??$Validate@PEAU_RESCDIRECTORY@@PEAU_RESCDENTRY@@@@YAHPEAU_RESCDIRECTORY@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_Validate_struct__RESCDIRECTORY____struct__RESCDENTRY(void* p0) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF948U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xFF9E0U)));
     return target(p0);
 }
 
-// RVA 0x1057F4; ??$InitStack@H@@YAHPEAPEAXI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_InitStack_int(void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1057F4U)));
-    return target(p0, p1);
-}
-
-// RVA 0x1057F4; ??$InitStack@I@@YAHPEAPEAXI@Z; PDB internal.
-[[nodiscard]] inline std::int32_t global_InitStack_unsigned_int(void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x1057F4U)));
-    return target(p0, p1);
-}
-
-// RVA 0x10588C; ??$ReleaseStack@I@@YAXPEAX@Z; PDB internal.
+// RVA 0x105894; ??$ReleaseStack@I@@YAXPEAX@Z; PDB internal.
 inline void global_ReleaseStack_unsigned_int(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x10588CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x105894U)));
     target(p0);
 }
 

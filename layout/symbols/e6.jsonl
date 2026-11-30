@@ -3,11 +3,11 @@
 {"/rva":1120384,"/size":0,"/vaddr":6443571328,"@id":"??_C@_1CE@IHKHGEAG@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAt?$AAh?$AAr?$AAe?$AAs?$AAh?$AAo?$AAl?$AAd?$AA?$AA@"}
 {"/rva":1098048,"/size":0,"/vaddr":6443548992,"@id":"??_C@_1DI@CNCPGFIN@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":365472,"/size":216,"/vaddr":6442816416,"@id":"EtwNotificationUnregister"}
-{"/rva":685504,"/size":0,"/vaddr":6443136448,"@id":"NtCreateNamedPipeFile"}
-{"/rva":693152,"/size":0,"/vaddr":6443144096,"@id":"NtSetSystemTime"}
-{"/rva":679824,"/size":16,"/vaddr":6443130768,"@id":"NtdllDispatchDefWindowProc_W"}
+{"/rva":685488,"/size":0,"/vaddr":6443136432,"@id":"NtCreateNamedPipeFile"}
+{"/rva":693136,"/size":0,"/vaddr":6443144080,"@id":"NtSetSystemTime"}
+{"/rva":679808,"/size":16,"/vaddr":6443130752,"@id":"NtdllDispatchDefWindowProc_W"}
 {"/rva":611328,"/size":944,"/vaddr":6443062272,"@id":"ResCGetIndexedName"}
-{"/rva":963184,"/size":32,"/vaddr":6443414128,"@id":"RtlCopyExtendedContext"}
+{"/rva":962992,"/size":32,"/vaddr":6443413936,"@id":"RtlCopyExtendedContext"}
 {"/rva":36944,"/size":64,"/vaddr":6442487888,"@id":"RtlGetSearchPath"}
 {"/rva":26400,"/size":172,"/vaddr":6442477344,"@id":"RtlReportException"}
 {"/rva":535952,"/size":576,"/vaddr":6442986896,"@id":"RtlSetProtectedPolicy"}
@@ -16,6 +16,6 @@
 {"/rva":102584,"/size":344,"/vaddr":6442553528,"@id":"RtlpQueryEnvironmentCache"}
 {"/rva":1034420,"/size":176,"/vaddr":6443485364,"@id":"RtlpSaveUmsDebugRegisterState"}
 {"/rva":1041108,"/size":98,"/vaddr":6443492052,"@id":"TppRaiseInvalidParameter"}
-{"/rva":693184,"/size":32,"/vaddr":6443144128,"@id":"ZwSetThreadExecutionState"}
-{"/rva":678992,"/size":48,"/vaddr":6443129936,"@id":"_frnd"}
+{"/rva":693168,"/size":32,"/vaddr":6443144112,"@id":"ZwSetThreadExecutionState"}
+{"/rva":678976,"/size":48,"/vaddr":6443129920,"@id":"_frnd"}
 {"/rva":1446376,"/size":0,"/vaddr":6443897320,"@id":"g_pfnSE_DllUnloaded"}

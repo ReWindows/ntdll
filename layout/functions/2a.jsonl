@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":365456,"/size":16,"@id":"EtwEventUnregister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491792,"/size":176,"@id":"LdrGetDllHandleByMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690944,"/size":32,"@id":"NtRaiseHardError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692480,"/size":32,"@id":"NtSetInformationJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694208,"/size":32,"@id":"NtUpdateWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690928,"/size":32,"@id":"NtRaiseHardError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692464,"/size":32,"@id":"NtSetInformationJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694192,"/size":32,"@id":"NtUpdateWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475104,"/size":196,"@id":"RebalanceNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613244,"/size":628,"@id":"ResCRuntimeGetResourceDataEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":922656,"/size":368,"@id":"RtlAddCompoundAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937760,"/size":352,"@id":"RtlCreateBootStatusDataFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":922464,"/size":368,"@id":"RtlAddCompoundAce"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937568,"/size":352,"@id":"RtlCreateBootStatusDataFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327232,"/size":480,"@id":"RtlFlsAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104504,"/size":424,"@id":"RtlpEnterCriticalSectionContended"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014688,"/size":132,"@id":"RtlpHeapLogRangeRelease"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":717441,"/size":28,"@id":"TppPoolAddWorker$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711023,"/size":36,"@id":"TppWorkerThread$fin$9"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618048,"/size":48,"@id":"isgraph"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636096,"/size":368,"@id":"strncpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635904,"/size":368,"@id":"strncpy"}

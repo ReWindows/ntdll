@@ -9,15 +9,15 @@
 {"/rva":1376064,"/size":0,"/vaddr":6443827008,"@id":"LdrpLargePageDllKeyHandle"}
 {"/rva":1372368,"/size":0,"/vaddr":6443823312,"@id":"NlsMbOemCodePageTag"}
 {"/rva":1353264,"/size":0,"/vaddr":6443804208,"@id":"NormalizationListHead"}
-{"/rva":688736,"/size":0,"/vaddr":6443139680,"@id":"NtOpenIoCompletion"}
-{"/rva":691200,"/size":0,"/vaddr":6443142144,"@id":"NtReleaseWorkerFactoryWorker"}
-{"/rva":679248,"/size":16,"/vaddr":6443130192,"@id":"NtdllMenuWndProc_W"}
-{"/rva":884432,"/size":164,"/vaddr":6443335376,"@id":"RtlApplicationVerifierStop"}
+{"/rva":688720,"/size":0,"/vaddr":6443139664,"@id":"NtOpenIoCompletion"}
+{"/rva":691184,"/size":0,"/vaddr":6443142128,"@id":"NtReleaseWorkerFactoryWorker"}
+{"/rva":679232,"/size":16,"/vaddr":6443130176,"@id":"NtdllMenuWndProc_W"}
+{"/rva":884240,"/size":164,"/vaddr":6443335184,"@id":"RtlApplicationVerifierStop"}
 {"/rva":214624,"/size":2432,"/vaddr":6442665568,"@id":"RtlDispatchException"}
 {"/rva":175784,"/size":56,"/vaddr":6442626728,"@id":"RtlLogStackBackTraceEx"}
 {"/rva":384368,"/size":388,"/vaddr":6442835312,"@id":"RtlQueryPackageClaims"}
 {"/rva":58832,"/size":64,"/vaddr":6442509776,"@id":"RtlReleaseRelativeName"}
-{"/rva":1053000,"/size":956,"/vaddr":6443503944,"@id":"RtlStackDbContextSerialize"}
+{"/rva":1053160,"/size":956,"/vaddr":6443504104,"@id":"RtlStackDbContextSerialize"}
 {"/rva":243724,"/size":32,"/vaddr":6442694668,"@id":"RtlpHpSegLockRelease"}
 {"/rva":1370464,"/size":0,"/vaddr":6443821408,"@id":"RtlpLowFragHeapRandomData"}
 {"/rva":501456,"/size":20,"/vaddr":6442952400,"@id":"RtlpSearchProtectedPolicyEntry"}
@@ -25,5 +25,5 @@
 {"/rva":557008,"/size":48,"/vaddr":6443007952,"@id":"RtlxOemStringToUnicodeSize"}
 {"/procedure_size":28,"/rva":717267,"/size":28,"/vaddr":6443168211,"@id":"TppCleanupGroupRemoveMember$fin$0"}
 {"/rva":1041512,"/size":92,"/vaddr":6443492456,"@id":"TppETWPoolThreadMin"}
-{"/rva":693536,"/size":32,"/vaddr":6443144480,"@id":"ZwStartProfile"}
+{"/rva":693520,"/size":32,"/vaddr":6443144464,"@id":"ZwStartProfile"}
 {"/rva":1368992,"/size":0,"/vaddr":6443819936,"@id":"__@@_PchSym_@00@nrmpvimvoUgsivzwklloUxlnkzgUwzbglmzUlyquivUznwGEUgkxlnkzgOlyq@tpcompat"}

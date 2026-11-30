@@ -1,8 +1,8 @@
 {"/rva":1095744,"/size":0,"/vaddr":6443546688,"@id":"??_C@_0CP@JAFLHHOF@RTL?3?5ERROR_MR_MID_NOT_FOUND?5is?5b@"}
 {"/rva":1169408,"/size":0,"/vaddr":6443620352,"@id":"??_C@_0DC@BMCLHNHH@AVRF?3?5provider?5?$CFws?5did?5not?5initi@"}
 {"/rva":515272,"/size":904,"/vaddr":6442966216,"@id":"LdrpGetShimEngineInterface"}
-{"/rva":683712,"/size":0,"/vaddr":6443134656,"@id":"NtAllocateUuids"}
-{"/rva":694080,"/size":0,"/vaddr":6443145024,"@id":"NtUnlockFile"}
+{"/rva":683696,"/size":0,"/vaddr":6443134640,"@id":"NtAllocateUuids"}
+{"/rva":694064,"/size":0,"/vaddr":6443145008,"@id":"NtUnlockFile"}
 {"/rva":85696,"/size":128,"/vaddr":6442536640,"@id":"RtlCopyUnicodeString"}
 {"/rva":991328,"/size":460,"/vaddr":6443442272,"@id":"RtlpLogExceptionHandler"}
 {"/rva":985956,"/size":241,"/vaddr":6443436900,"@id":"RtlpUpcaseUnicodeStringPrivate"}
@@ -10,4 +10,4 @@
 {"/rva":1115624,"/size":0,"/vaddr":6443566568,"@id":"__imp_ZwQueryValueKey"}
 {"/rva":1109264,"/size":0,"/vaddr":6443560208,"@id":"__real@3f89999999865ede"}
 {"/rva":652340,"/size":52,"/vaddr":6443103284,"@id":"_set_errno_from_matherr"}
-{"/procedure_size":81,"/rva":667588,"/size":81,"/vaddr":6443118532,"@id":"write_multi_char#1"}
+{"/procedure_size":81,"/rva":667572,"/size":81,"/vaddr":6443118516,"@id":"write_multi_char#1"}

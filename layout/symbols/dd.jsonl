@@ -4,8 +4,8 @@
 {"/rva":1379072,"/size":0,"/vaddr":6443830016,"@id":"CsrPortMemoryRemoteDelta"}
 {"/rva":193916,"/size":68,"/vaddr":6442644860,"@id":"LdrpGenRandom"}
 {"/procedure_size":29,"/rva":709856,"/size":29,"/vaddr":6443160800,"@id":"LdrpLoadDependentModule$fin$0"}
-{"/rva":679328,"/size":16,"/vaddr":6443130272,"@id":"NtdllMessageWindowProc_A"}
-{"/rva":968000,"/size":154,"/vaddr":6443418944,"@id":"RtlEnterUmsSchedulingMode"}
+{"/rva":679312,"/size":16,"/vaddr":6443130256,"@id":"NtdllMessageWindowProc_A"}
+{"/rva":967808,"/size":154,"/vaddr":6443418752,"@id":"RtlEnterUmsSchedulingMode"}
 {"/procedure_size":30,"/rva":716812,"/size":30,"/vaddr":6443167756,"@id":"RtlGetUserInfoHeap$filt$0"}
 {"/rva":429872,"/size":912,"/vaddr":6442880816,"@id":"RtlpAssemblyStorageMapResolutionDefaultCallback"}
 {"/rva":532488,"/size":40,"/vaddr":6442983432,"@id":"RtlpComputeBackupIndex"}
@@ -16,5 +16,5 @@
 {"/rva":14416,"/size":2148,"/vaddr":6442465360,"@id":"RtlpSetSecurityObject"}
 {"/rva":418740,"/size":56,"/vaddr":6442869684,"@id":"RtlpWaitOnAddressWakeEntireList"}
 {"/rva":1146656,"/size":0,"/vaddr":6443597600,"@id":"SecondsToStartOf1980"}
-{"/rva":687136,"/size":32,"/vaddr":6443138080,"@id":"ZwFlushKey"}
-{"/rva":689216,"/size":32,"/vaddr":6443140160,"@id":"ZwOpenSymbolicLinkObject"}
+{"/rva":687120,"/size":32,"/vaddr":6443138064,"@id":"ZwFlushKey"}
+{"/rva":689200,"/size":32,"/vaddr":6443140144,"@id":"ZwOpenSymbolicLinkObject"}

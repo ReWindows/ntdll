@@ -7,11 +7,11 @@
 {"/rva":516176,"/size":40,"/vaddr":6442967120,"@id":"LdrGetProcedureAddressEx"}
 {"/rva":519064,"/size":104,"/vaddr":6442970008,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/rva":439744,"/size":208,"/vaddr":6442890688,"@id":"MD5Final"}
-{"/rva":689280,"/size":0,"/vaddr":6443140224,"@id":"NtOpenTimer"}
-{"/rva":680624,"/size":0,"/vaddr":6443131568,"@id":"NtQueryInformationFile"}
-{"/rva":682288,"/size":0,"/vaddr":6443133232,"@id":"NtQueueApcThread"}
-{"/rva":693952,"/size":0,"/vaddr":6443144896,"@id":"NtUnloadDriver"}
-{"/rva":681936,"/size":0,"/vaddr":6443132880,"@id":"NtWriteVirtualMemory"}
+{"/rva":689264,"/size":0,"/vaddr":6443140208,"@id":"NtOpenTimer"}
+{"/rva":680608,"/size":0,"/vaddr":6443131552,"@id":"NtQueryInformationFile"}
+{"/rva":682272,"/size":0,"/vaddr":6443133216,"@id":"NtQueueApcThread"}
+{"/rva":693936,"/size":0,"/vaddr":6443144880,"@id":"NtUnloadDriver"}
+{"/rva":681920,"/size":0,"/vaddr":6443132864,"@id":"NtWriteVirtualMemory"}
 {"/rva":1043496,"/size":288,"/vaddr":6443494440,"@id":"ResCCloseRuntimeView"}
 {"/rva":105056,"/size":144,"/vaddr":6442556000,"@id":"RtlLeaveCriticalSection"}
 {"/rva":28592,"/size":352,"/vaddr":6442479536,"@id":"RtlReportSilentProcessExit"}
@@ -19,6 +19,6 @@
 {"/rva":528496,"/size":288,"/vaddr":6442979440,"@id":"RtlpNtQueryValueKey"}
 {"/rva":182392,"/size":360,"/vaddr":6442633336,"@id":"RtlpRemoveHeapFromUnprotectedList"}
 {"/rva":1372576,"/size":0,"/vaddr":6443823520,"@id":"RtlpSearchPath"}
-{"/rva":659824,"/size":64,"/vaddr":6443110768,"@id":"_snwscanf_s"}
+{"/rva":659808,"/size":64,"/vaddr":6443110752,"@id":"_snwscanf_s"}
 {"/rva":1446424,"/size":0,"/vaddr":6443897368,"@id":"g_pfnSE_LdrResolveDllName"}
 {"/rva":617904,"/size":48,"/vaddr":6443068848,"@id":"isalpha"}

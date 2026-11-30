@@ -5,8 +5,8 @@
 {"/rva":848752,"/size":320,"/vaddr":6443299696,"@id":"LdrpAppxGetRemediationRegistryKey"}
 {"/rva":523092,"/size":156,"/vaddr":6442974036,"@id":"LdrpSectionTableFromVirtualAddress"}
 {"/rva":1094880,"/size":0,"/vaddr":6443545824,"@id":"M_strAceIdnPrefix"}
-{"/rva":686816,"/size":0,"/vaddr":6443137760,"@id":"NtEnumerateDriverEntries"}
-{"/rva":679696,"/size":16,"/vaddr":6443130640,"@id":"NtdllGhostWndProc_W"}
+{"/rva":686800,"/size":0,"/vaddr":6443137744,"@id":"NtEnumerateDriverEntries"}
+{"/rva":679680,"/size":16,"/vaddr":6443130624,"@id":"NtdllGhostWndProc_W"}
 {"/rva":565520,"/size":24,"/vaddr":6443016464,"@id":"RtlKnownExceptionFilter"}
 {"/rva":1381560,"/size":0,"/vaddr":6443832504,"@id":"RtlpCriticalSectionVerifier"}
 {"/rva":1381568,"/size":0,"/vaddr":6443832512,"@id":"RtlpExceptionLog2"}
@@ -14,10 +14,10 @@
 {"/rva":1369681,"/size":0,"/vaddr":6443820625,"@id":"RtlpHeapInvalidBreakPoint"}
 {"/procedure_size":30,"/rva":713376,"/size":30,"/vaddr":6443164320,"@id":"RtlpHpFreeWithExceptionProtection$filt$0"}
 {"/rva":308764,"/size":532,"/vaddr":6442759708,"@id":"RtlpHpLfhSubsegmentDecommitPages"}
-{"/rva":1016204,"/size":500,"/vaddr":6443467148,"@id":"RtlpHpStackTraceAllocRemove"}
+{"/rva":1016188,"/size":500,"/vaddr":6443467132,"@id":"RtlpHpStackTraceAllocRemove"}
 {"/rva":984644,"/size":1312,"/vaddr":6443435588,"@id":"RtlpIsNameInExpressionPrivate"}
 {"/rva":425628,"/size":44,"/vaddr":6442876572,"@id":"RtlpLockAtomTable"}
-{"/procedure_size":30,"/rva":678773,"/size":30,"/vaddr":6443129717,"@id":"RtlpLogHeapFailure$filt$0"}
+{"/procedure_size":30,"/rva":678757,"/size":30,"/vaddr":6443129701,"@id":"RtlpLogHeapFailure$filt$0"}
 {"/rva":466232,"/size":44,"/vaddr":6442917176,"@id":"RtlpMuiRegFreeStringPool"}
 {"/rva":456584,"/size":360,"/vaddr":6442907528,"@id":"RtlpTreeDoubleRotateNodes"}
 {"/rva":410160,"/size":184,"/vaddr":6442861104,"@id":"TpReleaseWait"}

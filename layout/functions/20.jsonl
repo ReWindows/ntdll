@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":399972,"/size":620,"@id":"CountUTF8ToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1072480,"/size":153,"@id":"ResCSegmentPopulate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072496,"/size":153,"@id":"ResCSegmentPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90128,"/size":196,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105360,"/size":468,"@id":"RtlFindActivationContextSectionGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558640,"/size":28,"@id":"RtlGetExtendedFeaturesMask"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":986197,"/size":64,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188324,"/size":356,"@id":"SbpDetermineDllContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549396,"/size":156,"@id":"TppCritResetThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":631296,"/size":208,"@id":"mbstowcs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631104,"/size":208,"@id":"mbstowcs"}

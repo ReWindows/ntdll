@@ -2,10 +2,10 @@
 {"/rva":1113488,"/size":0,"/vaddr":6443564432,"@id":"??_C@_0EH@EKJPBJHH@Allocating?5a?5data?5table?5entry?5fo@"}
 {"/rva":1170560,"/size":0,"/vaddr":6443621504,"@id":"??_C@_1JI@IDAENJPE@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC@"}
 {"/rva":478736,"/size":436,"/vaddr":6442929680,"@id":"CsrClientConnectToServer"}
-{"/rva":898644,"/size":0,"/vaddr":6443349588,"@id":"ImportTablepInsertFunctionSorted"}
-{"/rva":681232,"/size":0,"/vaddr":6443132176,"@id":"NtOpenThreadToken"}
-{"/rva":694048,"/size":0,"/vaddr":6443144992,"@id":"NtUnloadKeyEx"}
-{"/rva":679728,"/size":16,"/vaddr":6443130672,"@id":"NtdllHkINLPCWPSTRUCT_W"}
+{"/rva":898452,"/size":0,"/vaddr":6443349396,"@id":"ImportTablepInsertFunctionSorted"}
+{"/rva":681216,"/size":0,"/vaddr":6443132160,"@id":"NtOpenThreadToken"}
+{"/rva":694032,"/size":0,"/vaddr":6443144976,"@id":"NtUnloadKeyEx"}
+{"/rva":679712,"/size":16,"/vaddr":6443130656,"@id":"NtdllHkINLPCWPSTRUCT_W"}
 {"/procedure_size":26,"/rva":714623,"/size":26,"/vaddr":6443165567,"@id":"RtlCreateTimerQueue$fin$0"}
 {"/rva":486352,"/size":16,"/vaddr":6442937296,"@id":"RtlInterlockedFlushSList"}
 {"/rva":384256,"/size":112,"/vaddr":6442835200,"@id":"RtlQueryPackageIdentityEx"}
@@ -14,7 +14,7 @@
 {"/rva":401536,"/size":576,"/vaddr":6442852480,"@id":"RtlTimeToTimeFields"}
 {"/rva":47056,"/size":212,"/vaddr":6442498000,"@id":"RtlpComputeDllPath"}
 {"/rva":269228,"/size":584,"/vaddr":6442720172,"@id":"RtlpHpLfhSubsegmentCreate"}
-{"/rva":1022768,"/size":404,"/vaddr":6443473712,"@id":"RtlpHpProtectHeap"}
+{"/rva":1022752,"/size":404,"/vaddr":6443473696,"@id":"RtlpHpProtectHeap"}
 {"/rva":430840,"/size":296,"/vaddr":6442881784,"@id":"RtlpInsertAssemblyStorageMapEntry"}
 {"/rva":481608,"/size":168,"/vaddr":6442932552,"@id":"TpInitializePackage"}
 {"/rva":130592,"/size":1168,"/vaddr":6442581536,"@id":"TppPrepareDirectParams"}
@@ -22,6 +22,6 @@
 {"/rva":1368996,"/size":0,"/vaddr":6443819940,"@id":"__@@_PchSym_@00@nrmpvimvoUgsivzwklloUmgwooUwzbglmzUlyquivUznwGEUgkkOlyq@tp"}
 {"/rva":654448,"/size":2316,"/vaddr":6443105392,"@id":"_input_l"}
 {"/rva":618560,"/size":48,"/vaddr":6443069504,"@id":"_itoa"}
-{"/rva":634016,"/size":272,"/vaddr":6443084960,"@id":"sqrt"}
+{"/rva":633824,"/size":272,"/vaddr":6443084768,"@id":"sqrt"}
 {"/procedure_size":461,"/rva":638480,"/size":461,"/vaddr":6443089424,"@id":"tan_piby4"}
-{"/rva":664320,"/size":272,"/vaddr":6443115264,"@id":"wcsncpy_s"}
+{"/rva":664304,"/size":272,"/vaddr":6443115248,"@id":"wcsncpy_s"}

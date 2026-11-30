@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553856,"/size":144,"@id":"LdrpResReportResourceAccessInternalInitOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227096,"/size":1892,"@id":"LdrpResSearchResourceMappedFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715672,"/size":27,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684672,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690880,"/size":32,"@id":"NtQueueApcThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679568,"/size":16,"@id":"NtdllListBoxWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924252,"/size":244,"@id":"RtlFindAceBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684656,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690864,"/size":32,"@id":"NtQueueApcThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679552,"/size":16,"@id":"NtdllListBoxWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924060,"/size":244,"@id":"RtlFindAceBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585440,"/size":16,"@id":"RtlOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554128,"/size":176,"@id":"RtlReleasePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457024,"/size":352,"@id":"RtlSelfRelativeToAbsoluteSD2"}
@@ -22,4 +22,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492112,"/size":112,"@id":"TpReleaseIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717732,"/size":31,"@id":"TppCritSetThread$fin$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1039504,"/size":112,"@id":"TppIopCancelPendingCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662560,"/size":144,"@id":"strcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662544,"/size":144,"@id":"strcpy_s"}

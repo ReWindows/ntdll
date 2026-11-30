@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":463972,"/size":40,"@id":"CloseGlobalizationUserSettingsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692768,"/size":32,"@id":"NtSetIntervalProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697120,"/size":128,"@id":"RtlCompareMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":872224,"/size":16,"@id":"RtlDeCommitDebugInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692752,"/size":32,"@id":"NtSetIntervalProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697104,"/size":128,"@id":"RtlCompareMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872032,"/size":16,"@id":"RtlDeCommitDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377808,"/size":1472,"@id":"RtlFormatMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":872240,"/size":357,"@id":"RtlQueryProcessBackTraceInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872048,"/size":357,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501476,"/size":204,"@id":"RtlRemoveInvertedFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443400,"/size":156,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589904,"/size":332,"@id":"RtlpTpIoLookup"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354960,"/size":60,"@id":"ValidateStd3Range"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011604,"/size":75,"@id":"_SafeReallocBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641672,"/size":72,"@id":"__except_validate_jump_buffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658304,"/size":48,"@id":"_ltow_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677696,"/size":172,"@id":"_ungetwc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663904,"/size":144,"@id":"wcscpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658288,"/size":48,"@id":"_ltow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677692,"/size":172,"@id":"_ungetwc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663888,"/size":144,"@id":"wcscpy_s"}
