@@ -13,10 +13,10 @@
 {"/rva":564208,"/size":48,"/vaddr":6443015152,"@id":"RtlClearBit"}
 {"/rva":1066472,"/size":756,"/vaddr":6443517416,"@id":"RtlDebugCreateHeap"}
 {"/rva":1043872,"/size":548,"/vaddr":6443494816,"@id":"RtlpExtendedHeapInformationWorkerThread"}
-{"/rva":1106544,"/size":16,"/vaddr":6443557488,"@id":"RtlpGetStackTraceAddress"}
+{"/rva":1106608,"/size":16,"/vaddr":6443557552,"@id":"RtlpGetStackTraceAddress"}
 {"/rva":1676352,"/size":0,"/vaddr":6444127296,"@id":"RtlpUnwindHistoryTable"}
-{"/rva":1181804,"/size":2408,"/vaddr":6443632748,"@id":"RtlpXfgTlLogFailure"}
-{"/rva":1203244,"/size":164,"/vaddr":6443654188,"@id":"TppExceptionFilter"}
+{"/rva":1181868,"/size":2408,"/vaddr":6443632812,"@id":"RtlpXfgTlLogFailure"}
+{"/rva":1203308,"/size":164,"/vaddr":6443654252,"@id":"TppExceptionFilter"}
 {"/rva":648968,"/size":260,"/vaddr":6443099912,"@id":"TppQueryMaximumGroupCount"}
 {"/rva":1691656,"/size":0,"/vaddr":6444142600,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":587472,"/size":48,"/vaddr":6443038416,"@id":"_itow"}

@@ -12,9 +12,9 @@
 {"/rva":1589264,"/size":0,"/vaddr":6444040208,"@id":"LdrpSaferIsDllAllowedRoutine"}
 {"/rva":998816,"/size":528,"/vaddr":6443449760,"@id":"RtlAddAccessFilterAce"}
 {"/rva":667280,"/size":0,"/vaddr":6443118224,"@id":"RtlEnclaveCallDispatch"}
-{"/rva":1084320,"/size":128,"/vaddr":6443535264,"@id":"RtlGetNonVolatileToken"}
+{"/rva":1084384,"/size":128,"/vaddr":6443535328,"@id":"RtlGetNonVolatileToken"}
 {"/rva":1008032,"/size":0,"/vaddr":6443458976,"@id":"RtlInitStringEx"}
-{"/rva":1096960,"/size":304,"/vaddr":6443547904,"@id":"RtlInitializeContext"}
+{"/rva":1097024,"/size":304,"/vaddr":6443547968,"@id":"RtlInitializeContext"}
 {"/rva":528096,"/size":448,"/vaddr":6442979040,"@id":"RtlIpv6AddressToStringA"}
 {"/rva":975132,"/size":148,"/vaddr":6443426076,"@id":"RtlpDeleteEmptyImageFileOptionsKey"}
 {"/rva":716800,"/size":220,"/vaddr":6443167744,"@id":"RtlpInitializeLowFragHeapManager"}

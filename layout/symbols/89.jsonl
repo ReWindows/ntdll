@@ -22,8 +22,8 @@
 {"/procedure_size":66,"/rva":711040,"/size":66,"/vaddr":6443161984,"@id":"RtlpQueryReadVirtualMemory"}
 {"/rva":954000,"/size":200,"/vaddr":6443404944,"@id":"RtlpWnfETWEventCallback"}
 {"/procedure_size":37,"/rva":684215,"/size":37,"/vaddr":6443135159,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
-{"/rva":1205308,"/size":160,"/vaddr":6443656252,"@id":"TppETWTimerExpiration"}
-{"/rva":1593904,"/size":0,"/vaddr":6444044848,"@id":"TppPoolpSerializedPoolLock"}
+{"/rva":1205372,"/size":160,"/vaddr":6443656316,"@id":"TppETWTimerExpiration"}
+{"/rva":1593912,"/size":0,"/vaddr":6444044856,"@id":"TppPoolpSerializedPoolLock"}
 {"/rva":653120,"/size":32,"/vaddr":6443104064,"@id":"ZwProtectVirtualMemory"}
 {"/rva":661904,"/size":32,"/vaddr":6443112848,"@id":"ZwQueryPortInformationProcess"}
 {"/rva":662288,"/size":32,"/vaddr":6443113232,"@id":"ZwQueryWnfStateNameInformation"}

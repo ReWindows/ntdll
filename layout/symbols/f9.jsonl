@@ -1,7 +1,7 @@
 {"/rva":1367832,"/size":0,"/vaddr":6443818776,"@id":"??_C@_0P@LAOBGIKK@LdrpSnapModule@"}
 {"/rva":1298808,"/size":0,"/vaddr":6443749752,"@id":"??_C@_1BO@FFALCFOG@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAE?$AAT?$AAC?$AAL?$AAI?$AAE?$AAN?$AAT@"}
-{"/rva":1098440,"/size":52,"/vaddr":6443549384,"@id":"ComposeHangulLVT"}
-{"/rva":1226728,"/size":392,"/vaddr":6443677672,"@id":"GetProcessIptTraceSize"}
+{"/rva":1098504,"/size":52,"/vaddr":6443549448,"@id":"ComposeHangulLVT"}
+{"/rva":1226792,"/size":392,"/vaddr":6443677736,"@id":"GetProcessIptTraceSize"}
 {"/procedure_size":159,"/rva":17612,"/size":159,"/vaddr":6442468556,"@id":"LdrpDoPostSnapWork"}
 {"/rva":168764,"/size":52,"/vaddr":6442619708,"@id":"LdrpFindTlsEntry"}
 {"/rva":976844,"/size":144,"/vaddr":6443427788,"@id":"LdrpGenericProcessRelocation"}
@@ -15,9 +15,9 @@
 {"/rva":990000,"/size":136,"/vaddr":6443440944,"@id":"RtlSidIsHigherLevel"}
 {"/procedure_size":122,"/rva":895968,"/size":122,"/vaddr":6443346912,"@id":"RtlStringVPrintfWorkerA"}
 {"/rva":287044,"/size":52,"/vaddr":6442737988,"@id":"RtlpGetHeapProtection"}
-{"/procedure_size":107,"/rva":1083820,"/size":107,"/vaddr":6443534764,"@id":"RtlpGetLastContiguosBase64Position"}
-{"/rva":1145224,"/size":124,"/vaddr":6443596168,"@id":"RtlpLogHeapUnlockEvent"}
-{"/rva":1118284,"/size":332,"/vaddr":6443569228,"@id":"RtlpMuiRegConfigListAddLanguage"}
+{"/procedure_size":107,"/rva":1083872,"/size":107,"/vaddr":6443534816,"@id":"RtlpGetLastContiguosBase64Position"}
+{"/rva":1145288,"/size":124,"/vaddr":6443596232,"@id":"RtlpLogHeapUnlockEvent"}
+{"/rva":1118348,"/size":332,"/vaddr":6443569292,"@id":"RtlpMuiRegConfigListAddLanguage"}
 {"/rva":364096,"/size":268,"/vaddr":6442815040,"@id":"RtlpTimeFieldsToTime"}
 {"/rva":206544,"/size":272,"/vaddr":6442657488,"@id":"TpSetTimerEx"}
 {"/rva":655664,"/size":32,"/vaddr":6443106608,"@id":"ZwCompleteConnectPort"}

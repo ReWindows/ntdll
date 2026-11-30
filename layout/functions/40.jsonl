@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561248,"/size":32,"@id":"AlpcGetOutstandingCompletionListMessageCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917304,"/size":257,"@id":"LdrpCheckPagesForTampering"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558488,"/size":168,"@id":"LdrpGetImageSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098788,"/size":152,"@id":"NormBuffer__GetLastChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098852,"/size":152,"@id":"NormBuffer__GetLastChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654640,"/size":32,"@id":"NtAlpcDeletePortSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654672,"/size":32,"@id":"NtAlpcDeleteResourceReserve"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663312,"/size":32,"@id":"NtSaveKey"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433680,"/size":1664,"@id":"RtlpComputePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392044,"/size":228,"@id":"RtlpFlushHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96924,"/size":504,"@id":"RtlpInheritAcl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1144728,"/size":176,"@id":"RtlpLogHeapSubSegmentFreeCached"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1144792,"/size":176,"@id":"RtlpLogHeapSubSegmentFreeCached"}
 {"/cfg_edges":[],"/instructions":[],"/rva":626352,"/size":48,"@id":"_getbuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631264,"/size":80,"@id":"vsprintf_s"}

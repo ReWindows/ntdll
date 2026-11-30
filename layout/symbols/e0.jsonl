@@ -1,5 +1,5 @@
 {"/rva":1378408,"/size":0,"/vaddr":6443829352,"@id":"??_C@_0CB@GEMHLFII@RtlpInitializeAssemblyStorageMa@"}
-{"/rva":1413080,"/size":0,"/vaddr":6443864024,"@id":"??_C@_1CE@GCKIPCGP@?$AAA?$AAl?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAe?$AAC?$AAo?$AAd?$AAe?$AAP?$AAa@"}
+{"/rva":1413064,"/size":0,"/vaddr":6443864008,"@id":"??_C@_1CE@GCKIPCGP@?$AAA?$AAl?$AAt?$AAe?$AAr?$AAn?$AAa?$AAt?$AAe?$AAC?$AAo?$AAd?$AAe?$AAP?$AAa@"}
 {"/rva":493216,"/size":432,"/vaddr":6442944160,"@id":"LdrpInitializePolicy"}
 {"/rva":1249432,"/size":0,"/vaddr":6443700376,"@id":"LdrpKernelbaseDllName"}
 {"/rva":149424,"/size":448,"/vaddr":6442600368,"@id":"LdrpLoadDependentModuleA"}
@@ -7,8 +7,8 @@
 {"/rva":653024,"/size":0,"/vaddr":6443103968,"@id":"NtCreateProcessEx"}
 {"/rva":661936,"/size":0,"/vaddr":6443112880,"@id":"NtQueryQuotaInformationFile"}
 {"/rva":650432,"/size":16,"/vaddr":6443101376,"@id":"NtdllDialogWndProcWorker"}
-{"/procedure_size":96,"/rva":1218048,"/size":96,"/vaddr":6443668992,"@id":"PsspDumpObject_Section"}
-{"/procedure_size":97,"/rva":1212784,"/size":97,"/vaddr":6443663728,"@id":"PsspSampleCounters"}
+{"/procedure_size":96,"/rva":1218112,"/size":96,"/vaddr":6443669056,"@id":"PsspDumpObject_Section"}
+{"/procedure_size":97,"/rva":1212848,"/size":97,"/vaddr":6443663792,"@id":"PsspSampleCounters"}
 {"/procedure_size":18,"/rva":692490,"/size":18,"/vaddr":6443143434,"@id":"RtlCreateUserStack$filt$1"}
 {"/procedure_size":34,"/rva":1069816,"/size":34,"/vaddr":6443520760,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
 {"/rva":1059872,"/size":0,"/vaddr":6443510816,"@id":"RtlDeleteUmsThreadContext"}
@@ -17,7 +17,7 @@
 {"/rva":334368,"/size":256,"/vaddr":6442785312,"@id":"RtlLockModuleSection"}
 {"/rva":491152,"/size":160,"/vaddr":6442942096,"@id":"RtlQueryInformationAcl"}
 {"/rva":4896,"/size":416,"/vaddr":6442455840,"@id":"RtlQueryProcessDebugInformation"}
-{"/rva":1108464,"/size":16,"/vaddr":6443559408,"@id":"RtlUnsubscribeFromFeatureUsageNotifications"}
+{"/rva":1108528,"/size":16,"/vaddr":6443559472,"@id":"RtlUnsubscribeFromFeatureUsageNotifications"}
 {"/procedure_size":221,"/rva":693071,"/size":221,"/vaddr":6443144015,"@id":"RtlValidateHeap$fin$1"}
 {"/rva":170236,"/size":68,"/vaddr":6442621180,"@id":"RtlpCheckHeapSignature"}
 {"/rva":992948,"/size":1316,"/vaddr":6443443892,"@id":"RtlpConvertToAutoInheritSecurityObject"}
@@ -26,12 +26,12 @@
 {"/rva":288092,"/size":84,"/vaddr":6442739036,"@id":"RtlpGetFreeBlockInsidePageBoundaries"}
 {"/rva":42632,"/size":392,"/vaddr":6442493576,"@id":"RtlpGetRegistryHandle"}
 {"/rva":14688,"/size":316,"/vaddr":6442465632,"@id":"RtlpHashStringToAtom"}
-{"/rva":1144904,"/size":192,"/vaddr":6443595848,"@id":"RtlpLogHeapSubSegmentInitialize"}
+{"/rva":1144968,"/size":192,"/vaddr":6443595912,"@id":"RtlpLogHeapSubSegmentInitialize"}
 {"/rva":958396,"/size":270,"/vaddr":6443409340,"@id":"RtlpMoveActCtxToFreeList"}
 {"/rva":398892,"/size":148,"/vaddr":6442849836,"@id":"RtlpRunOnceWaitForInit"}
 {"/rva":36616,"/size":80,"/vaddr":6442487560,"@id":"RtlpValidateKeyTrust"}
 {"/rva":1567296,"/size":0,"/vaddr":6444018240,"@id":"ShowSnaps"}
 {"/procedure_size":37,"/rva":688371,"/size":37,"/vaddr":6443139315,"@id":"TppIopExecuteCallback$fin$0"}
-{"/rva":1594116,"/size":0,"/vaddr":6444045060,"@id":"TppPoolpGlobalPoolMaxThreads"}
+{"/rva":1594112,"/size":0,"/vaddr":6444045056,"@id":"TppPoolpGlobalPoolMaxThreads"}
 {"/rva":656944,"/size":32,"/vaddr":6443107888,"@id":"ZwCreateThreadStateChange"}
 {"/rva":652512,"/size":32,"/vaddr":6443103456,"@id":"ZwQueryAttributesFile"}

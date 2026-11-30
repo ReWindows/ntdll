@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":662928,"/size":32,"@id":"NtReplyWaitReplyPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665008,"/size":32,"@id":"NtShutdownWorkerFactory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650352,"/size":16,"@id":"NtdllFilteredProcessRedirectingWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1217092,"/size":748,"@id":"PsspCaptureHandleInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1217156,"/size":748,"@id":"PsspCaptureHandleInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577008,"/size":80,"@id":"RtlAddAuditAccessAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575120,"/size":16,"@id":"RtlCreateHashTableEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098028,"/size":196,"@id":"RtlReportCriticalFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098092,"/size":196,"@id":"RtlReportCriticalFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1022096,"/size":68,"@id":"RtlUnlockBootStatusData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489864,"/size":408,"@id":"RtlpCallVectoredHandlers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121152,"/size":128,"@id":"RtlpFindActivationContextSection_CheckParameters"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":408500,"/size":400,"@id":"RtlpHpLargeFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86576,"/size":160,"@id":"RtlpNlsCompareLocaleNames"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307648,"/size":96,"@id":"TpSetPoolWorkerThreadIdleTimeout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1173704,"/size":108,"@id":"Xp10ScatteredBitBufferReadBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1173768,"/size":108,"@id":"Xp10ScatteredBitBufferReadBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608896,"/size":80,"@id":"wcsncpy"}

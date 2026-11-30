@@ -3,12 +3,12 @@
 {"/rva":1381944,"/size":0,"/vaddr":6443832888,"@id":"??_C@_1M@EOBHHNKJ@?$AAO?$AAE?$AAM?$AAC?$AAP@"}
 {"/rva":468944,"/size":88,"/vaddr":6442919888,"@id":"AlpcGetHeaderSize"}
 {"/rva":1594208,"/size":0,"/vaddr":6444045152,"@id":"CastGuardTelemetryInitRunOnce"}
-{"/rva":1198708,"/size":500,"/vaddr":6443649652,"@id":"EtwpUpdateUmLogger"}
+{"/rva":1198772,"/size":500,"/vaddr":6443649716,"@id":"EtwpUpdateUmLogger"}
 {"/rva":179688,"/size":56,"/vaddr":6442630632,"@id":"LdrControlFlowGuardXfgEnabled"}
 {"/rva":878272,"/size":144,"/vaddr":6443329216,"@id":"LdrDeleteEnclave"}
 {"/rva":967536,"/size":0,"/vaddr":6443418480,"@id":"LdrOpenImageFileOptionsKey"}
 {"/procedure_size":27,"/rva":966078,"/size":27,"/vaddr":6443417022,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
-{"/rva":1099324,"/size":44,"/vaddr":6443550268,"@id":"NormBuffer__LastStartBase"}
+{"/rva":1099388,"/size":44,"/vaddr":6443550332,"@id":"NormBuffer__LastStartBase"}
 {"/rva":663088,"/size":0,"/vaddr":6443114032,"@id":"NtResumeProcess"}
 {"/rva":664944,"/size":0,"/vaddr":6443115888,"@id":"NtSetWnfProcessNotificationEvent"}
 {"/rva":49780,"/size":108,"/vaddr":6442500724,"@id":"OpenGlobalizationUserSettingsKey"}
@@ -18,7 +18,7 @@
 {"/rva":327096,"/size":148,"/vaddr":6442778040,"@id":"RtlpDecrementWnfSerializationGroup"}
 {"/rva":427928,"/size":360,"/vaddr":6442878872,"@id":"RtlpGetDefaultTrustSubjectContext"}
 {"/rva":422180,"/size":172,"/vaddr":6442873124,"@id":"RtlpHpVsSubsegmentCleanup"}
-{"/rva":1227744,"/size":164,"/vaddr":6443678688,"@id":"RtlpQueryDiskWriteConstraintPolicyByHandle"}
+{"/rva":1227808,"/size":164,"/vaddr":6443678752,"@id":"RtlpQueryDiskWriteConstraintPolicyByHandle"}
 {"/rva":944280,"/size":504,"/vaddr":6443395224,"@id":"RtlpWow64SuspendProcess"}
 {"/rva":1294128,"/size":0,"/vaddr":6443745072,"@id":"SessionNotificationGuid"}
 {"/rva":1565912,"/size":0,"/vaddr":6444016856,"@id":"TppPoolpList"}

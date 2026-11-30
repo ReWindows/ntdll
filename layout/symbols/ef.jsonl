@@ -20,7 +20,7 @@
 {"/rva":943728,"/size":48,"/vaddr":6443394672,"@id":"RtlWow64GetThreadContext"}
 {"/rva":1676016,"/size":0,"/vaddr":6444126960,"@id":"RtlpDynamicFunctionTableTreeMax"}
 {"/rva":555932,"/size":180,"/vaddr":6443006876,"@id":"RtlpHpLargeAllocSetExtraPresent"}
-{"/rva":1188160,"/size":124,"/vaddr":6443639104,"@id":"RtlpHpLargeAllocationProtect"}
+{"/rva":1188224,"/size":124,"/vaddr":6443639168,"@id":"RtlpHpLargeAllocationProtect"}
 {"/rva":581000,"/size":344,"/vaddr":6443031944,"@id":"RtlpLoadInstallLanguageFallback"}
 {"/rva":1595744,"/size":0,"/vaddr":6444046688,"@id":"RtlpPreviousStartAddress"}
 {"/rva":58796,"/size":308,"/vaddr":6442509740,"@id":"SHA256Final"}
@@ -28,6 +28,6 @@
 {"/rva":515116,"/size":68,"/vaddr":6442966060,"@id":"TppCallbackCheckThreadBeforeCallback"}
 {"/rva":953296,"/size":0,"/vaddr":6443404240,"@id":"WinSqmCommonDatapointDelete"}
 {"/rva":662224,"/size":32,"/vaddr":6443113168,"@id":"ZwQueryTimerResolution"}
-{"/rva":1133176,"/size":316,"/vaddr":6443584120,"@id":"_RtlpMuiRegValidatePartialLanguage"}
+{"/rva":1133240,"/size":316,"/vaddr":6443584184,"@id":"_RtlpMuiRegValidatePartialLanguage"}
 {"/rva":1691664,"/size":0,"/vaddr":6444142608,"@id":"__guard_xfg_dispatch_icall_fptr"}
 {"/rva":591616,"/size":128,"/vaddr":6443042560,"@id":"_wcslwr_s"}

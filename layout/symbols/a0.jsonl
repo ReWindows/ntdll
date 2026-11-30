@@ -4,12 +4,12 @@
 {"/rva":561360,"/size":32,"/vaddr":6443012304,"@id":"AlpcUnregisterCompletionList"}
 {"/rva":383500,"/size":420,"/vaddr":6442834444,"@id":"EtwpCreateFile"}
 {"/rva":375256,"/size":856,"/vaddr":6442826200,"@id":"EtwpInitLoggerContext"}
-{"/rva":1197796,"/size":842,"/vaddr":6443648740,"@id":"EtwpTraceUmEvent"}
+{"/rva":1197860,"/size":842,"/vaddr":6443648804,"@id":"EtwpTraceUmEvent"}
 {"/procedure_size":29,"/rva":683664,"/size":29,"/vaddr":6443134608,"@id":"LdrShutdownThread$fin$1"}
 {"/rva":1593520,"/size":0,"/vaddr":6444044464,"@id":"LdrpForkConditionVariable"}
 {"/rva":475120,"/size":96,"/vaddr":6442926064,"@id":"LdrpInitializationComplete"}
 {"/rva":558256,"/size":112,"/vaddr":6443009200,"@id":"LdrpValidateIntegrityContinuity"}
-{"/rva":1211472,"/size":688,"/vaddr":6443662416,"@id":"PssNtQuerySnapshot"}
+{"/rva":1211536,"/size":688,"/vaddr":6443662480,"@id":"PssNtQuerySnapshot"}
 {"/rva":392272,"/size":288,"/vaddr":6442843216,"@id":"RtlAcquireResourceShared"}
 {"/rva":469456,"/size":164,"/vaddr":6442920400,"@id":"RtlCharToInteger"}
 {"/rva":402848,"/size":160,"/vaddr":6442853792,"@id":"RtlDeleteElementGenericTable"}
@@ -20,7 +20,7 @@
 {"/rva":536416,"/size":48,"/vaddr":6442987360,"@id":"RtlSetBit"}
 {"/rva":1058344,"/size":568,"/vaddr":6443509288,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":356920,"/size":392,"/vaddr":6442807864,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":1135128,"/size":48,"/vaddr":6443586072,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":1135192,"/size":48,"/vaddr":6443586136,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":551424,"/size":0,"/vaddr":6443002368,"@id":"SwitchedRtlGetVersion_Current"}
 {"/procedure_size":30,"/rva":689509,"/size":30,"/vaddr":6443140453,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/rva":1175088,"/size":312,"/vaddr":6443626032,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/rva":1175152,"/size":312,"/vaddr":6443626096,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}

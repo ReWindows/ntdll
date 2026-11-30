@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":663664,"/size":32,"@id":"NtSetDefaultHardErrorPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665168,"/size":32,"@id":"NtSubmitIoRing"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649744,"/size":16,"@id":"NtdllDefWindowProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1179492,"/size":1740,"@id":"RtlCompressBufferXpressLzStandard"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1179556,"/size":1740,"@id":"RtlCompressBufferXpressLzStandard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056480,"/size":32,"@id":"RtlCrc64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090352,"/size":116,"@id":"RtlGuardGrantSuppressedCallAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090416,"/size":116,"@id":"RtlGuardGrantSuppressedCallAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57136,"/size":176,"@id":"RtlIdnToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580880,"/size":120,"@id":"RtlSetProcessIsCritical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041063,"/size":34,"@id":"RtlSetUserFlagsHeap$filt$0"}
@@ -25,8 +25,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1053440,"/size":32,"@id":"RtlpComparePropertyEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565696,"/size":128,"@id":"RtlpDupTebLanguageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502652,"/size":196,"@id":"RtlpLocateActivationContextSectionForQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1227460,"/size":180,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1227524,"/size":180,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682695,"/size":22,"@id":"RtlpWalkFrameChain$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689539,"/size":60,"@id":"TpReleaseCleanupGroupMembers$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203760,"/size":168,"@id":"TppETWCallbackCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203824,"/size":168,"@id":"TppETWCallbackCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314116,"/size":116,"@id":"TppInitializeTimerQueue"}

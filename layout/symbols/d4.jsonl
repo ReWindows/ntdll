@@ -4,7 +4,7 @@
 {"/rva":1279152,"/size":0,"/vaddr":6443730096,"@id":"??_C@_1IE@CPEFALAA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":985060,"/size":416,"/vaddr":6443436004,"@id":"CompareNamesCaseSensitive"}
 {"/rva":877920,"/size":32,"/vaddr":6443328864,"@id":"DbgUiStopDebugging"}
-{"/rva":1226380,"/size":348,"/vaddr":6443677324,"@id":"GetProcessIptTrace"}
+{"/rva":1226444,"/size":348,"/vaddr":6443677388,"@id":"GetProcessIptTrace"}
 {"/rva":67520,"/size":456,"/vaddr":6442518464,"@id":"LdrpCheckForRetryLoading"}
 {"/rva":300028,"/size":852,"/vaddr":6442750972,"@id":"RtlpActivateLowFragmentationHeap"}
 {"/rva":291668,"/size":404,"/vaddr":6442742612,"@id":"RtlpPopulateListIndex"}
@@ -12,7 +12,7 @@
 {"/rva":1047816,"/size":724,"/vaddr":6443498760,"@id":"RtlpUnlockHeapManagerForCloning"}
 {"/rva":511696,"/size":128,"/vaddr":6442962640,"@id":"SbGetContextDetailsByVersion"}
 {"/procedure_size":33,"/rva":684025,"/size":33,"/vaddr":6443134969,"@id":"TpSimpleTryPost$fin$0"}
-{"/rva":1593920,"/size":0,"/vaddr":6444044864,"@id":"TppPoolpGlobalPool"}
+{"/rva":1593928,"/size":0,"/vaddr":6444044872,"@id":"TppPoolpGlobalPool"}
 {"/rva":652704,"/size":32,"/vaddr":6443103648,"@id":"ZwContinue"}
 {"/rva":656912,"/size":32,"/vaddr":6443107856,"@id":"ZwCreateThreadEx"}
 {"/rva":661264,"/size":32,"/vaddr":6443112208,"@id":"ZwQueryFullAttributesFile"}

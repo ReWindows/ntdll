@@ -10,7 +10,7 @@
 {"/rva":460300,"/size":128,"/vaddr":6442911244,"@id":"LdrLogNewDataDllLoad"}
 {"/rva":1676288,"/size":0,"/vaddr":6444127232,"@id":"LdrpMrdataUnprotected"}
 {"/rva":658736,"/size":0,"/vaddr":6443109680,"@id":"NtGetNlsSectionPtr"}
-{"/procedure_size":553,"/rva":1218304,"/size":553,"/vaddr":6443669248,"@id":"PsspHandleDumper"}
+{"/procedure_size":553,"/rva":1218368,"/size":553,"/vaddr":6443669312,"@id":"PsspHandleDumper"}
 {"/rva":998704,"/size":112,"/vaddr":6443449648,"@id":"RtlAddAccessDeniedObjectAce"}
 {"/rva":477856,"/size":292,"/vaddr":6442928800,"@id":"RtlGetAssemblyStorageRoot"}
 {"/rva":345632,"/size":240,"/vaddr":6442796576,"@id":"RtlGetExtendedContextLength2"}
@@ -18,10 +18,10 @@
 {"/rva":535696,"/size":80,"/vaddr":6442986640,"@id":"RtlIpv4AddressToStringA"}
 {"/rva":1042220,"/size":548,"/vaddr":6443493164,"@id":"RtlpCoalesceHeap"}
 {"/rva":421684,"/size":96,"/vaddr":6442872628,"@id":"RtlpHpVaMgrCtxAllocatorDereference"}
-{"/rva":1190876,"/size":460,"/vaddr":6443641820,"@id":"RtlpHpVsChunkDecommit"}
+{"/rva":1190940,"/size":460,"/vaddr":6443641884,"@id":"RtlpHpVsChunkDecommit"}
 {"/rva":371456,"/size":144,"/vaddr":6442822400,"@id":"TpCheckTerminateWorker"}
 {"/rva":323484,"/size":452,"/vaddr":6442774428,"@id":"TppCleanupGroupMemberCallbackProlog"}
-{"/rva":1203704,"/size":36,"/vaddr":6443654648,"@id":"TppReportExceptionFilter"}
+{"/rva":1203768,"/size":36,"/vaddr":6443654712,"@id":"TppReportExceptionFilter"}
 {"/rva":1284128,"/size":0,"/vaddr":6443735072,"@id":"__real@3ba3198a2e037073"}
 {"/rva":583456,"/size":36,"/vaddr":6443034400,"@id":"__security_check_cookie"}
 {"/rva":1237992,"/size":164,"/vaddr":6443688936,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

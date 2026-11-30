@@ -12,7 +12,7 @@
 {"/rva":89800,"/size":336,"/vaddr":6442540744,"@id":"LdrpLangFallbackListFindNode"}
 {"/rva":158704,"/size":5912,"/vaddr":6442609648,"@id":"LdrpSearchResourceSection_U"}
 {"/rva":647904,"/size":32,"/vaddr":6443098848,"@id":"NtdllRunOnceInitMuiCrits"}
-{"/procedure_size":139,"/rva":1212409,"/size":139,"/vaddr":6443663353,"@id":"PssNtValidateDescriptor$filt$0"}
+{"/procedure_size":139,"/rva":1212473,"/size":139,"/vaddr":6443663417,"@id":"PssNtValidateDescriptor$filt$0"}
 {"/rva":211104,"/size":144,"/vaddr":6442662048,"@id":"RtlBackoff"}
 {"/rva":404656,"/size":96,"/vaddr":6442855600,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
 {"/rva":1054464,"/size":16,"/vaddr":6443505408,"@id":"RtlInitWeakEnumerationHashTable"}
@@ -24,7 +24,7 @@
 {"/rva":418856,"/size":224,"/vaddr":6442869800,"@id":"RtlpHpVsContextInitialize"}
 {"/rva":1567200,"/size":0,"/vaddr":6444018144,"@id":"RtlpSecMemListHead"}
 {"/rva":133504,"/size":1696,"/vaddr":6442584448,"@id":"RtlpxVirtualUnwind"}
-{"/rva":1208644,"/size":168,"/vaddr":6443659588,"@id":"SbpParseFuncName"}
+{"/rva":1208708,"/size":168,"/vaddr":6443659652,"@id":"SbpParseFuncName"}
 {"/procedure_size":82,"/rva":689348,"/size":82,"/vaddr":6443140292,"@id":"TpAllocWork$fin$0"}
 {"/rva":214772,"/size":44,"/vaddr":6442665716,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":896112,"/size":40,"/vaddr":6443347056,"@id":"VsmEnclaveTelemetryInitOnce"}

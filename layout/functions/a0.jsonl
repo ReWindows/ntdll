@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":561360,"/size":32,"@id":"AlpcUnregisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383500,"/size":420,"@id":"EtwpCreateFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375256,"/size":856,"@id":"EtwpInitLoggerContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1197796,"/size":842,"@id":"EtwpTraceUmEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1197860,"/size":842,"@id":"EtwpTraceUmEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683664,"/size":29,"@id":"LdrShutdownThread$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475120,"/size":96,"@id":"LdrpInitializationComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558256,"/size":112,"@id":"LdrpValidateIntegrityContinuity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1211472,"/size":688,"@id":"PssNtQuerySnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1211536,"/size":688,"@id":"PssNtQuerySnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392272,"/size":288,"@id":"RtlAcquireResourceShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469456,"/size":164,"@id":"RtlCharToInteger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402848,"/size":160,"@id":"RtlDeleteElementGenericTable"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":536416,"/size":48,"@id":"RtlSetBit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1058344,"/size":568,"@id":"RtlpCheckBusyBlockTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356920,"/size":392,"@id":"RtlpCheckRelativeDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135128,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135192,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551424,"/size":16,"@id":"SwitchedRtlGetVersion_Current"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689509,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1175088,"/size":312,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1175152,"/size":312,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
