@@ -1,0 +1,17 @@
+{"@id":"LdrpInitializeThread","symbol_ids":["LdrpInitializeThread"]}
+{"@id":"NtIsProcessInJob","symbol_ids":["NtIsProcessInJob","ZwIsProcessInJob"]}
+{"@id":"NtOpenProcessTokenEx","symbol_ids":["NtOpenProcessTokenEx","ZwOpenProcessTokenEx"]}
+{"@id":"PsspHandleStreamSizeCalculator","symbol_ids":["PsspHandleStreamSizeCalculator"]}
+{"@id":"RtlConvertDeviceFamilyInfoToString","symbol_ids":["RtlConvertDeviceFamilyInfoToString"]}
+{"@id":"RtlDeNormalizeProcessParams","symbol_ids":["RtlDeNormalizeProcessParams"]}
+{"@id":"RtlDosPathNameToRelativeNtPathName_U","symbol_ids":["RtlDosPathNameToRelativeNtPathName_U"]}
+{"@id":"RtlGUIDFromString","symbol_ids":["RtlGUIDFromString"]}
+{"@id":"RtlIntegerToChar","symbol_ids":["RtlIntegerToChar"]}
+{"@id":"RtlInterlockedPushListSListEx","symbol_ids":["RtlInterlockedPushListSListEx"]}
+{"@id":"RtlWow64LogMessageInEventLogger","symbol_ids":["RtlWow64LogMessageInEventLogger"]}
+{"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid","symbol_ids":["RtlpCompareActivationContextGuidSectionEntryByGuid","RtlpCompareProtectedPolicyEntry","RtlpSearchProtectedPolicyEntry"]}
+{"@id":"RtlpMuiRegResizeLanguages","symbol_ids":["RtlpMuiRegResizeLanguages"]}
+{"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList","symbol_ids":["RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"]}
+{"@id":"RtlpUnlockFlsCallbackVector","symbol_ids":["RtlpUnlockFlsCallbackVector"]}
+{"@id":"isspace","symbol_ids":["isspace"]}
+{"@id":"memchr","symbol_ids":["memchr"]}
