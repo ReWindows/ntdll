@@ -2,8 +2,8 @@
 {"/rva":1031976,"/size":424,"/vaddr":6443482920,"@id":"LdrpInitializeImportRedirection"}
 {"/rva":1018176,"/size":96,"/vaddr":6443469120,"@id":"LdrpPinNodeRecurse"}
 {"/rva":627172,"/size":512,"/vaddr":6443078116,"@id":"LdrpTryAcquireLoaderLock"}
-{"/rva":1461888,"/size":0,"/vaddr":6443912832,"@id":"NtSetHighEventPair"}
-{"/rva":1461920,"/size":0,"/vaddr":6443912864,"@id":"NtSetHighWaitLowEventPair"}
+{"/rva":1462048,"/size":0,"/vaddr":6443912992,"@id":"NtSetHighEventPair"}
+{"/rva":1462080,"/size":0,"/vaddr":6443913024,"@id":"NtSetHighWaitLowEventPair"}
 {"/rva":392272,"/size":592,"/vaddr":6442843216,"@id":"ProviderHandleInsert"}
 {"/rva":1021312,"/size":80,"/vaddr":6443472256,"@id":"RtlEndEnumerationHashTable"}
 {"/rva":595648,"/size":480,"/vaddr":6443046592,"@id":"RtlQueryHeapInformation"}
@@ -15,9 +15,9 @@
 {"/rva":328008,"/size":32,"/vaddr":6442778952,"@id":"RtlpStdLockAcquire"}
 {"/rva":1894240,"/size":0,"/vaddr":6444345184,"@id":"RtlpValidateHeapHdrsEnable"}
 {"/rva":570420,"/size":2024,"/vaddr":6443021364,"@id":"RtlpValidateHeapSegment"}
-{"/rva":1417652,"/size":4648,"/vaddr":6443868596,"@id":"SymCryptSha256AppendBlocks_ul1"}
+{"/rva":1417748,"/size":4648,"/vaddr":6443868692,"@id":"SymCryptSha256AppendBlocks_ul1"}
 {"/rva":895184,"/size":112,"/vaddr":6443346128,"@id":"TpWaitForAlpcCompletion"}
-{"/rva":1451840,"/size":32,"/vaddr":6443902784,"@id":"ZwAcquireProcessActivityReference"}
-{"/rva":1462208,"/size":32,"/vaddr":6443913152,"@id":"ZwSetInformationSymbolicLink"}
-{"/rva":1192464,"/size":48,"/vaddr":6443643408,"@id":"_wtoi"}
+{"/rva":1452000,"/size":32,"/vaddr":6443902944,"@id":"ZwAcquireProcessActivityReference"}
+{"/rva":1462368,"/size":32,"/vaddr":6443913312,"@id":"ZwSetInformationSymbolicLink"}
+{"/rva":1192560,"/size":48,"/vaddr":6443643504,"@id":"_wtoi"}
 {"/rva":1893864,"/size":0,"/vaddr":6444344808,"@id":"g_wil_details_pfnFeatureLoggingHook"}

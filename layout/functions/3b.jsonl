@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":917552,"/size":512,"@id":"ApiSetpSearchForApiSetHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1490217,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1490345,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":865812,"/size":64,"@id":"EtwpFreeStreamIndexMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932208,"/size":340,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111248,"/size":400,"@id":"LdrpFindLoadedDllByAddress"}
@@ -8,14 +8,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203936,"/size":64,"@id":"RtlCreateAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783424,"/size":576,"@id":"RtlCutoverTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818480,"/size":176,"@id":"RtlDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1282208,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1282304,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":988292,"/size":44,"@id":"RtlULongLongMult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361232,"/size":236,"@id":"RtlpHpLargeAllocSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703580,"/size":356,"@id":"RtlpInitCodePageTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1288624,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1288720,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344660,"/size":196,"@id":"RtlpUpdateUCRIndexInsert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631548,"/size":112,"@id":"SetAssertBufferPtrinPeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":897168,"/size":160,"@id":"TppIopValidateIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1335568,"/size":196,"@id":"__ft_marker_array_record_impression"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1189856,"/size":28,"@id":"_vscprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1390128,"/size":1596,"@id":"deflate_slow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1335664,"/size":196,"@id":"__ft_marker_array_record_impression"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1189952,"/size":28,"@id":"_vscprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1390224,"/size":1596,"@id":"deflate_slow"}

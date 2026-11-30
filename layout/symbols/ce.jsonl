@@ -4,14 +4,14 @@
 {"/rva":326112,"/size":544,"/vaddr":6442777056,"@id":"LdrpAcquireTlsIndex"}
 {"/rva":991472,"/size":76,"/vaddr":6443442416,"@id":"LdrpCodeAuthzCheckDllAllowedSrpV2"}
 {"/rva":688240,"/size":304,"/vaddr":6443139184,"@id":"LdrpComputeLazyDllPath"}
-{"/rva":1911040,"/size":0,"/vaddr":6444361984,"@id":"LdrpIsSecureProcess"}
+{"/rva":1911104,"/size":0,"/vaddr":6444362048,"@id":"LdrpIsSecureProcess"}
 {"/rva":1550760,"/size":0,"/vaddr":6444001704,"@id":"NullGuid"}
 {"/rva":684752,"/size":32,"/vaddr":6443135696,"@id":"RtlDestroyEnvironment"}
 {"/rva":1101056,"/size":24,"/vaddr":6443552000,"@id":"RtlFindLeastSignificantBit"}
-{"/rva":1324768,"/size":80,"/vaddr":6443775712,"@id":"RtlInitStrongEnumerationHashTable"}
+{"/rva":1324864,"/size":80,"/vaddr":6443775808,"@id":"RtlInitStrongEnumerationHashTable"}
 {"/rva":1005216,"/size":20,"/vaddr":6443456160,"@id":"RtlIsPartialPlaceholder"}
 {"/rva":93808,"/size":432,"/vaddr":6442544752,"@id":"RtlMultiByteToUnicodeN"}
-{"/rva":1340752,"/size":584,"/vaddr":6443791696,"@id":"RtlRaiseCustomSystemEventTrigger"}
+{"/rva":1340848,"/size":584,"/vaddr":6443791792,"@id":"RtlRaiseCustomSystemEventTrigger"}
 {"/rva":913088,"/size":80,"/vaddr":6443364032,"@id":"RtlSectionTableFromVirtualAddress"}
 {"/rva":782356,"/size":180,"/vaddr":6443233300,"@id":"RtlSetHeapDebuggingInformation"}
 {"/rva":217648,"/size":416,"/vaddr":6442668592,"@id":"RtlpFlsDataCleanup"}
@@ -19,7 +19,7 @@
 {"/rva":275984,"/size":1376,"/vaddr":6442726928,"@id":"RtlpIsDosDeviceName_Ustr"}
 {"/rva":1894008,"/size":0,"/vaddr":6444344952,"@id":"RtlpLockedMemoryBlockLookasideCount"}
 {"/rva":446008,"/size":72,"/vaddr":6442896952,"@id":"RtlpTpResumeImpersonation"}
-{"/procedure_size":33,"/rva":1254208,"/size":33,"/vaddr":6443705152,"@id":"RtlpWow64SuspendLocalProcess"}
+{"/procedure_size":33,"/rva":1254304,"/size":33,"/vaddr":6443705248,"@id":"RtlpWow64SuspendLocalProcess"}
 {"/rva":581920,"/size":604,"/vaddr":6443032864,"@id":"SendMessageToWERService"}
 {"/rva":1001764,"/size":92,"/vaddr":6443452708,"@id":"TppPoolRemoveWorker"}
-{"/rva":1462272,"/size":32,"/vaddr":6443913216,"@id":"ZwSetInformationTransaction"}
+{"/rva":1462432,"/size":32,"/vaddr":6443913376,"@id":"ZwSetInformationTransaction"}

@@ -11,8 +11,8 @@
 {"/rva":1801664,"/size":0,"/vaddr":6444252608,"@id":"Feature_TestLoc1Perf__private_descriptor"}
 {"/rva":304976,"/size":576,"/vaddr":6442755920,"@id":"LdrAddLoadAsDataTable"}
 {"/rva":27836,"/size":360,"/vaddr":6442478780,"@id":"LdrpLoadContextReplaceModule"}
-{"/rva":1449872,"/size":0,"/vaddr":6443900816,"@id":"NtUnmapViewOfSection"}
-{"/rva":1447984,"/size":16,"/vaddr":6443898928,"@id":"NtdllMDIClientWndProc_A"}
+{"/rva":1450032,"/size":0,"/vaddr":6443900976,"@id":"NtUnmapViewOfSection"}
+{"/rva":1448144,"/size":16,"/vaddr":6443899088,"@id":"NtdllMDIClientWndProc_A"}
 {"/rva":835068,"/size":444,"/vaddr":6443286012,"@id":"PsspCaptureProcessInformation"}
 {"/rva":840376,"/size":260,"/vaddr":6443291320,"@id":"PsspCaptureVaSpaceInformation"}
 {"/rva":959344,"/size":68,"/vaddr":6443410288,"@id":"RealSuccessor"}
@@ -23,7 +23,7 @@
 {"/rva":963664,"/size":0,"/vaddr":6443414608,"@id":"RtlInitializeSRWLock"}
 {"/rva":964048,"/size":132,"/vaddr":6443414992,"@id":"RtlNotifyFeatureUsage"}
 {"/rva":1026000,"/size":16,"/vaddr":6443476944,"@id":"RtlStringFromGUID"}
-{"/rva":1339248,"/size":32,"/vaddr":6443790192,"@id":"RtlUnhandledExceptionFilter"}
+{"/rva":1339344,"/size":32,"/vaddr":6443790288,"@id":"RtlUnhandledExceptionFilter"}
 {"/rva":746224,"/size":352,"/vaddr":6443197168,"@id":"RtlUnicodeToCustomCPN"}
 {"/rva":936940,"/size":52,"/vaddr":6443387884,"@id":"RtlpAllocateSecondLevelDir"}
 {"/rva":670432,"/size":64,"/vaddr":6443121376,"@id":"RtlpFreeTraverseNodes"}
@@ -33,8 +33,8 @@
 {"/rva":816880,"/size":560,"/vaddr":6443267824,"@id":"TpAllocIoCompletion"}
 {"/rva":490096,"/size":2112,"/vaddr":6442941040,"@id":"TppAlpcpExecuteCallback"}
 {"/rva":1909408,"/size":0,"/vaddr":6444360352,"@id":"TppPoolpListLock"}
-{"/rva":1452416,"/size":32,"/vaddr":6443903360,"@id":"ZwAlpcCancelMessage"}
-{"/rva":1452928,"/size":32,"/vaddr":6443903872,"@id":"ZwAlpcOpenSenderThread"}
-{"/rva":1454560,"/size":32,"/vaddr":6443905504,"@id":"ZwCreatePartition"}
+{"/rva":1452576,"/size":32,"/vaddr":6443903520,"@id":"ZwAlpcCancelMessage"}
+{"/rva":1453088,"/size":32,"/vaddr":6443904032,"@id":"ZwAlpcOpenSenderThread"}
+{"/rva":1454720,"/size":32,"/vaddr":6443905664,"@id":"ZwCreatePartition"}
 {"/rva":1620232,"/size":0,"/vaddr":6444071176,"@id":"__real@3fef730bd281f69b"}
 {"/rva":1624304,"/size":0,"/vaddr":6444075248,"@id":"__real@c010000000000000"}
