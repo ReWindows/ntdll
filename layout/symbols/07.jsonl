@@ -4,11 +4,11 @@
 {"/rva":1236480,"/size":0,"/vaddr":6443687424,"@id":"??_C@_1BG@EMGCODKE@?$AAC?$AAF?$AAG?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":1252600,"/size":0,"/vaddr":6443703544,"@id":"??_C@_1CK@NNOGONOF@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAM?$AAa?$AAp?$AAF?$AAi?$AAl?$AAe?$AA?5?$AAE?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":920592,"/size":64,"/vaddr":6443371536,"@id":"ARRAY_FITS"}
-{"/rva":1465144,"/size":0,"/vaddr":6443916088,"@id":"CsrReadOnlySharedMemorySize"}
+{"/rva":1465112,"/size":0,"/vaddr":6443916056,"@id":"CsrReadOnlySharedMemorySize"}
 {"/rva":924832,"/size":16,"/vaddr":6443375776,"@id":"DbgSetDebugFilterState"}
 {"/rva":134320,"/size":300,"/vaddr":6442585264,"@id":"EtwNotificationRegister"}
 {"/rva":670704,"/size":128,"/vaddr":6443121648,"@id":"KiUserApcDispatcher"}
-{"/rva":1463024,"/size":0,"/vaddr":6443913968,"@id":"LdrpEnforceIntegrityContinuity"}
+{"/rva":1462992,"/size":0,"/vaddr":6443913936,"@id":"LdrpEnforceIntegrityContinuity"}
 {"/rva":863392,"/size":192,"/vaddr":6443314336,"@id":"LdrpInitializeCriticalSectionExceptionGlobalMitigation"}
 {"/rva":590368,"/size":80,"/vaddr":6443041312,"@id":"LdrpValidateUserCallTargetES"}
 {"/rva":656064,"/size":0,"/vaddr":6443107008,"@id":"NtAllocateVirtualMemory"}
@@ -23,7 +23,7 @@
 {"/rva":322880,"/size":32,"/vaddr":6442773824,"@id":"RtlSetLastWin32ErrorAndNtStatusFromNtStatus"}
 {"/rva":1042672,"/size":128,"/vaddr":6443493616,"@id":"RtlTraceDatabaseDestroy"}
 {"/rva":590064,"/size":32,"/vaddr":6443041008,"@id":"RtlpEnclaveCallDispatchFilter"}
-{"/rva":1481160,"/size":0,"/vaddr":6443932104,"@id":"TppCleanupGroupMemberpNoPoolListLock"}
+{"/rva":1481128,"/size":0,"/vaddr":6443932072,"@id":"TppCleanupGroupMemberpNoPoolListLock"}
 {"/rva":1118228,"/size":92,"/vaddr":6443569172,"@id":"TppWorkerpOuterExceptionFilter"}
 {"/rva":860576,"/size":0,"/vaddr":6443311520,"@id":"_TlgDefineProvider_annotation__TlgRtlpHpTraceLoggingProviderProv"}
 {"/rva":1176096,"/size":0,"/vaddr":6443627040,"@id":"__real@3fb55555555554e6"}

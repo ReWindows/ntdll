@@ -4,7 +4,7 @@
 {"/rva":1277264,"/size":0,"/vaddr":6443728208,"@id":"??_C@_1DG@IPEDDMBI@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAi?$AAz?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?2?$AA?$AA@"}
 {"/rva":394636,"/size":104,"/vaddr":6442845580,"@id":"LdrpChangeMrdataProtection"}
 {"/rva":847312,"/size":224,"/vaddr":6443298256,"@id":"LdrpCreatePendingEnclaveModule"}
-{"/rva":1462944,"/size":0,"/vaddr":6443913888,"@id":"LdrpWorkQueueLock"}
+{"/rva":1462912,"/size":0,"/vaddr":6443913856,"@id":"LdrpWorkQueueLock"}
 {"/rva":667376,"/size":0,"/vaddr":6443118320,"@id":"NtRollforwardTransactionManager"}
 {"/rva":216496,"/size":1644,"/vaddr":6442667440,"@id":"RtlGetFileMUIPath"}
 {"/rva":176912,"/size":656,"/vaddr":6442627856,"@id":"RtlGetFullPathName_UstrEx"}
@@ -16,7 +16,7 @@
 {"/rva":292224,"/size":376,"/vaddr":6442743168,"@id":"RtlpIdnToUnicodeWorker"}
 {"/rva":670448,"/size":48,"/vaddr":6443121392,"@id":"RtlpInterlockedFlushSList"}
 {"/rva":998016,"/size":208,"/vaddr":6443448960,"@id":"RtlpSetHeapDebuggingInformation"}
-{"/rva":1467480,"/size":0,"/vaddr":6443918424,"@id":"TppPoolpGlobalPoolLock"}
+{"/rva":1467456,"/size":0,"/vaddr":6443918400,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1174712,"/size":0,"/vaddr":6443625656,"@id":"__real@3fc99999999643a3"}
 {"/rva":631408,"/size":0,"/vaddr":6443082352,"@id":"_itow_s"}
 {"/rva":635408,"/size":96,"/vaddr":6443086352,"@id":"sscanf_s"}

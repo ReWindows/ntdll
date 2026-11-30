@@ -2,9 +2,9 @@
 {"/rva":1284144,"/size":0,"/vaddr":6443735088,"@id":"??_C@_0CO@CCGGHLHH@About?5to?5reallocate?5block?5at?5?$CFp?5@"}
 {"/rva":1232608,"/size":0,"/vaddr":6443683552,"@id":"??_C@_0P@OLCMBEMN@LdrpMergeNodes?$AA@"}
 {"/rva":847536,"/size":220,"/vaddr":6443298480,"@id":"LdrpCreateSoftwareEnclave"}
-{"/rva":1462000,"/size":0,"/vaddr":6443912944,"@id":"LdrpKnownDllPath"}
+{"/rva":1461968,"/size":0,"/vaddr":6443912912,"@id":"LdrpKnownDllPath"}
 {"/procedure_size":136,"/rva":692372,"/size":136,"/vaddr":6443143316,"@id":"LdrpProtectedCopyMemory$filt$0"}
-{"/rva":1462896,"/size":0,"/vaddr":6443913840,"@id":"LdrpRetryQueue"}
+{"/rva":1462864,"/size":0,"/vaddr":6443913808,"@id":"LdrpRetryQueue"}
 {"/rva":586912,"/size":132,"/vaddr":6443037856,"@id":"LdrpSetModuleSigningLevel"}
 {"/rva":661072,"/size":0,"/vaddr":6443112016,"@id":"NtCreateProfile"}
 {"/rva":667216,"/size":0,"/vaddr":6443118160,"@id":"NtRevertContainerImpersonation"}
@@ -14,7 +14,7 @@
 {"/procedure_size":10,"/rva":1044564,"/size":10,"/vaddr":6443495508,"@id":"RtlWow64PushCrossProcessWork$filt$0"}
 {"/rva":412464,"/size":80,"/vaddr":6442863408,"@id":"RtlpHpCheckAllocationSizeLimit"}
 {"/rva":419100,"/size":96,"/vaddr":6442870044,"@id":"RtlpHpLargeAllocGetMetadata"}
-{"/rva":1455232,"/size":0,"/vaddr":6443906176,"@id":"RtlpHpLfhPerfFlags"}
+{"/rva":1455228,"/size":0,"/vaddr":6443906172,"@id":"RtlpHpLfhPerfFlags"}
 {"/rva":373392,"/size":176,"/vaddr":6442824336,"@id":"RtlpHpSizeHeapInternal"}
 {"/rva":1064960,"/size":48,"/vaddr":6443515904,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/rva":539216,"/size":136,"/vaddr":6442990160,"@id":"RtlpNormalizeStringWorker"}

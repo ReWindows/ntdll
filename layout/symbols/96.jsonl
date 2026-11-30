@@ -2,7 +2,7 @@
 {"/rva":1238392,"/size":0,"/vaddr":6443689336,"@id":"??_C@_0BJ@EIFJOLID@minkernel?2ntdll?2ldrtls?4c?$AA@"}
 {"/rva":936460,"/size":212,"/vaddr":6443387404,"@id":"LdrpArmProcessRelocation"}
 {"/rva":926392,"/size":568,"/vaddr":6443377336,"@id":"LdrpCnvrtShortToLongFileName"}
-{"/rva":1463328,"/size":0,"/vaddr":6443914272,"@id":"LdrpHeap"}
+{"/rva":1463296,"/size":0,"/vaddr":6443914240,"@id":"LdrpHeap"}
 {"/rva":164904,"/size":760,"/vaddr":6442615848,"@id":"LdrpInitializeNode"}
 {"/rva":1231232,"/size":0,"/vaddr":6443682176,"@id":"LoaderFatalErrorThread"}
 {"/rva":661968,"/size":0,"/vaddr":6443112912,"@id":"NtDeleteValueKey"}
@@ -13,7 +13,7 @@
 {"/rva":258816,"/size":136,"/vaddr":6442709760,"@id":"RtlpCreateProcessRegistryInfo"}
 {"/rva":431572,"/size":156,"/vaddr":6442882516,"@id":"RtlpIsSubSegmentReuseThresholdExceeded"}
 {"/rva":1217480,"/size":0,"/vaddr":6443668424,"@id":"SecondsToStartOf1970"}
-{"/rva":1467576,"/size":0,"/vaddr":6443918520,"@id":"VSMEnclaveProvidersRegistered"}
+{"/rva":1467544,"/size":0,"/vaddr":6443918488,"@id":"VSMEnclaveProvidersRegistered"}
 {"/rva":657216,"/size":32,"/vaddr":6443108160,"@id":"ZwDuplicateObject"}
 {"/rva":663376,"/size":32,"/vaddr":6443114320,"@id":"ZwIsUILanguageComitted"}
 {"/rva":663920,"/size":32,"/vaddr":6443114864,"@id":"ZwMapViewOfSectionEx"}

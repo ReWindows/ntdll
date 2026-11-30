@@ -1,6 +1,6 @@
 {"/rva":1192792,"/size":0,"/vaddr":6443643736,"@id":"??_C@_0BJ@MOOIFPKM@Wow64PrepareForException?$AA@"}
 {"/rva":1245184,"/size":0,"/vaddr":6443696128,"@id":"??_C@_0DB@IPHPAHEM@RtlpFindActivationContextSection@"}
-{"/rva":1286304,"/size":0,"/vaddr":6443737248,"@id":"??_C@_0EA@IBEMPMJI@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5retu@"}
+{"/rva":1286480,"/size":0,"/vaddr":6443737424,"@id":"??_C@_0EA@IBEMPMJI@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5retu@"}
 {"/rva":1241632,"/size":0,"/vaddr":6443692576,"@id":"??_C@_0EH@KHJLEPEI@AVRF?3?5Failed?5to?5find?5?$GAVerifierSt@"}
 {"/rva":1248224,"/size":0,"/vaddr":6443699168,"@id":"??_C@_0EJ@DLPKGGLO@SXS?3?5?$CFs?$CI?$CJ?5?9?5caller?5passed?5nonzer@"}
 {"/rva":1245488,"/size":0,"/vaddr":6443696432,"@id":"??_C@_0GI@PNODLECP@RtlFindActivationContextSectionS@"}
@@ -9,7 +9,7 @@
 {"/rva":1255536,"/size":0,"/vaddr":6443706480,"@id":"??_C@_1DK@EOBOFKDB@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"CsrpHeapCommitRoutine"}
 {"/rva":549184,"/size":288,"/vaddr":6443000128,"@id":"EtwpShutdownPrivateLoggers"}
-{"/rva":1462184,"/size":0,"/vaddr":6443913128,"@id":"LdrpImageEntry"}
+{"/rva":1462152,"/size":0,"/vaddr":6443913096,"@id":"LdrpImageEntry"}
 {"/rva":174360,"/size":648,"/vaddr":6442625304,"@id":"LdrpMapResourceFile"}
 {"/rva":159628,"/size":496,"/vaddr":6442610572,"@id":"LdrpProcessMappedModule"}
 {"/rva":1540840,"/size":0,"/vaddr":6443991784,"@id":"LdrpUnalignedUserCallTargetBitMap"}
@@ -22,7 +22,7 @@
 {"/rva":568176,"/size":184,"/vaddr":6443019120,"@id":"RtlLookupFirstMatchingElementGenericTableAvl"}
 {"/rva":931264,"/size":3728,"/vaddr":6443382208,"@id":"RtlSetImageMitigationPolicy"}
 {"/rva":214300,"/size":660,"/vaddr":6442665244,"@id":"RtlpFileIsWin32WithRCManifest"}
-{"/rva":1456144,"/size":0,"/vaddr":6443907088,"@id":"RtlpHpEnvHandle"}
+{"/rva":1456112,"/size":0,"/vaddr":6443907056,"@id":"RtlpHpEnvHandle"}
 {"/rva":405864,"/size":72,"/vaddr":6442856808,"@id":"RtlpInitializeLfhRandomDataArray"}
 {"/rva":161208,"/size":228,"/vaddr":6442612152,"@id":"RtlpInsertInvertedFunctionTableEntry"}
 {"/rva":998588,"/size":516,"/vaddr":6443449532,"@id":"RtlpUpdateTagEntry"}
