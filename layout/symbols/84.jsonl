@@ -13,9 +13,9 @@
 {"/procedure_size":30,"/rva":675124,"/size":30,"/vaddr":6443126068,"@id":"RtlValidateHeap$filt$0"}
 {"/rva":1092512,"/size":80,"/vaddr":6443543456,"@id":"RtlpHpLfhContextLockUnlock"}
 {"/rva":1457088,"/size":0,"/vaddr":6443908032,"@id":"RtlpLeakList"}
-{"/rva":1467272,"/size":0,"/vaddr":6443918216,"@id":"RtlpLockedSectionListLock"}
+{"/rva":1467256,"/size":0,"/vaddr":6443918200,"@id":"RtlpLockedSectionListLock"}
 {"/rva":1062356,"/size":172,"/vaddr":6443513300,"@id":"RtlpLogHeapExtendEvent"}
-{"/rva":1467280,"/size":0,"/vaddr":6443918224,"@id":"RtlpProtectedPoliciesSRWLock"}
+{"/rva":1467264,"/size":0,"/vaddr":6443918208,"@id":"RtlpProtectedPoliciesSRWLock"}
 {"/rva":29732,"/size":252,"/vaddr":6442480676,"@id":"RtlpWaitOnAddress"}
 {"/rva":1114348,"/size":260,"/vaddr":6443565292,"@id":"SbpLookup"}
 {"/rva":642320,"/size":32,"/vaddr":6443093264,"@id":"ZwAccessCheckByType"}
