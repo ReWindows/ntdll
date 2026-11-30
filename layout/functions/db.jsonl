@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":485232,"/size":360,"@id":"EtwpAllocateTraceBufferPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611504,"/size":64,"@id":"ExpInterlockedPushEntrySList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485248,"/size":360,"@id":"EtwpAllocateTraceBufferPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611520,"/size":64,"@id":"ExpInterlockedPushEntrySList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":773104,"/size":16,"@id":"LdrGetFailureData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":605216,"/size":16,"@id":"NtOpenEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611024,"/size":16,"@id":"NtUnloadKey2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603856,"/size":16,"@id":"NtdllHkINLPCWPRETSTRUCT_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603456,"/size":16,"@id":"NtdllMessageWindowProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474320,"/size":64,"@id":"RtlInitializeGenericTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605232,"/size":16,"@id":"NtOpenEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611040,"/size":16,"@id":"NtUnloadKey2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603872,"/size":16,"@id":"NtdllHkINLPCWPRETSTRUCT_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603472,"/size":16,"@id":"NtdllMessageWindowProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474336,"/size":64,"@id":"RtlInitializeGenericTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316832,"/size":72,"@id":"RtlMapGenericMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795888,"/size":309,"@id":"RtlQueryCriticalSectionOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161744,"/size":552,"@id":"RtlRbInsertNodeEx"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293328,"/size":44,"@id":"RtlpMuiRegFreeLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":896288,"/size":70,"@id":"RtlpSetUserFlagsHeapInternal$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268856,"/size":104,"@id":"SbGetContextDetailsByGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592584,"/size":2272,"@id":"_input_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565348,"/size":300,"@id":"bsearch_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592600,"/size":2272,"@id":"_input_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565364,"/size":300,"@id":"bsearch_s"}
