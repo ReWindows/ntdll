@@ -4,8 +4,8 @@
 {"/rva":1169064,"/size":0,"/vaddr":6443620008,"@id":"??_C@_1BI@BLOGEHMP@?$AAa?$AAp?$AAp?$AAh?$AAe?$AAl?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1188216,"/size":0,"/vaddr":6443639160,"@id":"??_C@_1DG@GJHPOFBG@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAR?$AAt?$AAl?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AA8?$AA?$AA@"}
 {"/rva":1191328,"/size":0,"/vaddr":6443642272,"@id":"??_C@_1DI@KIKALOEO@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?9?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?9?$AAC?$AAa?$AAp?$AAa?$AAb?$AAi?$AAl?$AAi?$AAt?$AAy?$AA?9?$AA?$AA@"}
-{"/rva":665024,"/size":0,"/vaddr":6443115968,"@id":"NtSaveKeyEx"}
-{"/rva":652208,"/size":16,"/vaddr":6443103152,"@id":"NtdllComboBoxWndProc_W"}
+{"/rva":665040,"/size":0,"/vaddr":6443115984,"@id":"NtSaveKeyEx"}
+{"/rva":652224,"/size":16,"/vaddr":6443103168,"@id":"NtdllComboBoxWndProc_W"}
 {"/rva":1127624,"/size":860,"/vaddr":6443578568,"@id":"PsspCaptureThreadInformation"}
 {"/rva":158032,"/size":12,"/vaddr":6442608976,"@id":"RtlAddAtomToAtomTable"}
 {"/procedure_size":39,"/rva":691156,"/size":39,"/vaddr":6443142100,"@id":"RtlCompactHeap$fin$1"}
@@ -18,5 +18,5 @@
 {"/procedure_size":119,"/rva":1023336,"/size":119,"/vaddr":6443474280,"@id":"RtlpHeapTrkFindStack"}
 {"/rva":200616,"/size":344,"/vaddr":6442651560,"@id":"RtlpSetProcUserMachineLangList"}
 {"/rva":472076,"/size":368,"/vaddr":6442923020,"@id":"SbpUpdateCache"}
-{"/rva":662016,"/size":32,"/vaddr":6443112960,"@id":"ZwOpenMutant"}
-{"/rva":666272,"/size":32,"/vaddr":6443117216,"@id":"ZwSetSystemInformation"}
+{"/rva":662032,"/size":32,"/vaddr":6443112976,"@id":"ZwOpenMutant"}
+{"/rva":666288,"/size":32,"/vaddr":6443117232,"@id":"ZwSetSystemInformation"}

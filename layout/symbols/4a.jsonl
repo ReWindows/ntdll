@@ -8,8 +8,8 @@
 {"/rva":846448,"/size":112,"/vaddr":6443297392,"@id":"DbgUiConnectToDbg"}
 {"/rva":214784,"/size":176,"/vaddr":6442665728,"@id":"LdrGetDllFullName"}
 {"/rva":29104,"/size":2304,"/vaddr":6442480048,"@id":"LdrpSnapModule"}
-{"/rva":656608,"/size":0,"/vaddr":6443107552,"@id":"NtAlpcAcceptConnectPort"}
-{"/rva":664032,"/size":0,"/vaddr":6443114976,"@id":"NtQueryWnfStateNameInformation"}
+{"/rva":656624,"/size":0,"/vaddr":6443107568,"@id":"NtAlpcAcceptConnectPort"}
+{"/rva":664048,"/size":0,"/vaddr":6443114992,"@id":"NtQueryWnfStateNameInformation"}
 {"/rva":569392,"/size":124,"/vaddr":6443020336,"@id":"RtlAddActionToRXact"}
 {"/rva":558736,"/size":16,"/vaddr":6443009680,"@id":"RtlDeregisterWait"}
 {"/rva":524080,"/size":144,"/vaddr":6442975024,"@id":"RtlDispatchAPC"}
@@ -23,8 +23,8 @@
 {"/procedure_size":103,"/rva":689049,"/size":103,"/vaddr":6443139993,"@id":"RtlpTpWaitCallback$fin$0"}
 {"/rva":382348,"/size":2724,"/vaddr":6442833292,"@id":"SHA256Transform"}
 {"/rva":190372,"/size":128,"/vaddr":6442641316,"@id":"TpReserveTaskPost"}
-{"/rva":659232,"/size":32,"/vaddr":6443110176,"@id":"ZwCreateWorkerFactory"}
-{"/rva":665472,"/size":32,"/vaddr":6443116416,"@id":"ZwSetEaFile"}
+{"/rva":659248,"/size":32,"/vaddr":6443110192,"@id":"ZwCreateWorkerFactory"}
+{"/rva":665488,"/size":32,"/vaddr":6443116432,"@id":"ZwSetEaFile"}
 {"/rva":1059072,"/size":160,"/vaddr":6443510016,"@id":"_RtlpMuiRegValidateAndGetInstallFallbackBase"}
 {"/procedure_size":27,"/rva":919403,"/size":27,"/vaddr":6443370347,"@id":"`sxsisol_ExpandEnvironmentStrings_UEx'::`1'::fin$0"}
 {"/procedure_size":1018,"/rva":304216,"/size":1018,"/vaddr":6442755160,"@id":"sxsisol_SearchActCtxForDllName"}

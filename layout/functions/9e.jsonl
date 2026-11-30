@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":855104,"/size":68,"@id":"LdrResolveDelayLoadsFromDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168204,"/size":80,"@id":"LdrpComputeTlsSizeAndAlignment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482480,"/size":132,"@id":"LdrpFindLoadedDllByMapping"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658624,"/size":32,"@id":"NtCreateProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659296,"/size":32,"@id":"NtDebugContinue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661024,"/size":32,"@id":"NtLoadDriver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663040,"/size":32,"@id":"NtQueryEaFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653712,"/size":32,"@id":"NtWaitForMultipleObjects32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658640,"/size":32,"@id":"NtCreateProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659312,"/size":32,"@id":"NtDebugContinue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661040,"/size":32,"@id":"NtLoadDriver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663056,"/size":32,"@id":"NtQueryEaFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653728,"/size":32,"@id":"NtWaitForMultipleObjects32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1129364,"/size":1396,"@id":"PsspDuplicateSnapshotLocalToRemote"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433152,"/size":384,"@id":"RtlAddMandatoryAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429024,"/size":192,"@id":"RtlEnumerateEntryHashTable"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":978976,"/size":336,"@id":"RtlpAutoCompleteLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456904,"/size":48,"@id":"TppItePush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":911440,"/size":364,"@id":"WerpCreateCrashDataSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590064,"/size":48,"@id":"isxdigit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618784,"/size":133,"@id":"write_string#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590080,"/size":48,"@id":"isxdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618800,"/size":133,"@id":"write_string#1"}

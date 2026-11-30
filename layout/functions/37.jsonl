@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1107088,"/size":202,"@id":"EtwEnumerateProcessRegGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656224,"/size":32,"@id":"NtAddBootEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659168,"/size":32,"@id":"NtCreateWaitablePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656240,"/size":32,"@id":"NtAddBootEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659184,"/size":32,"@id":"NtCreateWaitablePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412508,"/size":68,"@id":"RealPredecessor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546080,"/size":52,"@id":"RtlCompressWorkSpaceSizeXpressHuff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":974080,"/size":32,"@id":"RtlGetNtGlobalFlags"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":586064,"/size":272,"@id":"RtlpSysVolTakeOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334736,"/size":200,"@id":"RtlpWakeSingle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184416,"/size":248,"@id":"_RtlpMuiRegAddNeutralToInstalled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624508,"/size":36,"@id":"_clrfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624524,"/size":36,"@id":"_clrfp"}

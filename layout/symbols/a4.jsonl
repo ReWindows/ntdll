@@ -7,10 +7,10 @@
 {"/rva":849800,"/size":192,"/vaddr":6443300744,"@id":"LdrpEnclaveAddDelayloadModules"}
 {"/rva":425704,"/size":60,"/vaddr":6442876648,"@id":"LdrpHandlePendingModuleReplaced"}
 {"/rva":266304,"/size":148,"/vaddr":6442717248,"@id":"LdrpSendDllNotifications"}
-{"/rva":660256,"/size":0,"/vaddr":6443111200,"@id":"NtFreeUserPhysicalPages"}
-{"/rva":664288,"/size":0,"/vaddr":6443115232,"@id":"NtRegisterProtocolAddressInformation"}
-{"/rva":667360,"/size":0,"/vaddr":6443118304,"@id":"NtUnmapViewOfSectionEx"}
-{"/rva":652256,"/size":16,"/vaddr":6443103200,"@id":"NtdllDialogWndProc_A"}
+{"/rva":660272,"/size":0,"/vaddr":6443111216,"@id":"NtFreeUserPhysicalPages"}
+{"/rva":664304,"/size":0,"/vaddr":6443115248,"@id":"NtRegisterProtocolAddressInformation"}
+{"/rva":667376,"/size":0,"/vaddr":6443118320,"@id":"NtUnmapViewOfSectionEx"}
+{"/rva":652272,"/size":16,"/vaddr":6443103216,"@id":"NtdllDialogWndProc_A"}
 {"/rva":1079504,"/size":344,"/vaddr":6443530448,"@id":"RtlDebugGetUserInfoHeap"}
 {"/rva":405504,"/size":256,"/vaddr":6442856448,"@id":"RtlDnsHostNameToComputerName"}
 {"/rva":555216,"/size":64,"/vaddr":6443006160,"@id":"RtlEraseUnicodeString"}
@@ -22,8 +22,8 @@
 {"/rva":983028,"/size":108,"/vaddr":6443433972,"@id":"RtlpMuiRegGetLanginfoTypeNSpec"}
 {"/rva":560720,"/size":16,"/vaddr":6443011664,"@id":"RtlpTargetCompare"}
 {"/procedure_size":34,"/rva":690079,"/size":34,"/vaddr":6443141023,"@id":"TpReleasePool$fin$0"}
-{"/rva":658560,"/size":32,"/vaddr":6443109504,"@id":"ZwCreatePort"}
-{"/rva":662528,"/size":32,"/vaddr":6443113472,"@id":"ZwPrePrepareEnlistment"}
+{"/rva":658576,"/size":32,"/vaddr":6443109520,"@id":"ZwCreatePort"}
+{"/rva":662544,"/size":32,"/vaddr":6443113488,"@id":"ZwPrePrepareEnlistment"}
 {"/rva":1175168,"/size":0,"/vaddr":6443626112,"@id":"__real@3f81111111110bb3"}
-{"/rva":590192,"/size":32,"/vaddr":6443041136,"@id":"atol"}
-{"/rva":607168,"/size":192,"/vaddr":6443058112,"@id":"strlen"}
+{"/rva":590208,"/size":32,"/vaddr":6443041152,"@id":"atol"}
+{"/rva":607184,"/size":192,"/vaddr":6443058128,"@id":"strlen"}

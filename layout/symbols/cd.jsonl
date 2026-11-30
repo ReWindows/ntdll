@@ -11,8 +11,8 @@
 {"/rva":576776,"/size":120,"/vaddr":6443027720,"@id":"EtwpTrackRegBinaryInfo"}
 {"/rva":1466328,"/size":0,"/vaddr":6443917272,"@id":"LdrpCreateActCtxLanguageW"}
 {"/rva":1462880,"/size":0,"/vaddr":6443913824,"@id":"LdrpWorkCompleteEvent"}
-{"/rva":657216,"/size":0,"/vaddr":6443108160,"@id":"NtAlpcQueryInformationMessage"}
-{"/rva":660576,"/size":0,"/vaddr":6443111520,"@id":"NtGetNextProcess"}
+{"/rva":657232,"/size":0,"/vaddr":6443108176,"@id":"NtAlpcQueryInformationMessage"}
+{"/rva":660592,"/size":0,"/vaddr":6443111536,"@id":"NtGetNextProcess"}
 {"/rva":1037080,"/size":104,"/vaddr":6443488024,"@id":"RtlControlStackTraceDataBase"}
 {"/rva":528996,"/size":140,"/vaddr":6442979940,"@id":"RtlInitializeHeapGC"}
 {"/rva":474536,"/size":288,"/vaddr":6442925480,"@id":"RtlpFreeActivationContextStackFrame"}
@@ -20,4 +20,4 @@
 {"/rva":482612,"/size":348,"/vaddr":6442933556,"@id":"RtlpOpenImageFileOptionsKeyEx"}
 {"/rva":267048,"/size":40,"/vaddr":6442717992,"@id":"SbGetContextDetailsById"}
 {"/rva":913380,"/size":892,"/vaddr":6443364324,"@id":"WerEscalationLazyInit"}
-{"/rva":635120,"/size":96,"/vaddr":6443086064,"@id":"swscanf_s"}
+{"/rva":635136,"/size":96,"/vaddr":6443086080,"@id":"swscanf_s"}

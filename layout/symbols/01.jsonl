@@ -1,4 +1,4 @@
-{"/rva":1284224,"/size":0,"/vaddr":6443735168,"@id":"??_C@_0DK@GIBJEKFG@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
+{"/rva":1284288,"/size":0,"/vaddr":6443735232,"@id":"??_C@_0DK@GIBJEKFG@Just?5reallocated?5block?5at?5?$CFp?5to?5@"}
 {"/rva":1233968,"/size":0,"/vaddr":6443684912,"@id":"??_C@_0EC@NBKEJDEG@Allocating?5a?5buffer?5to?5hold?5the?5@"}
 {"/rva":1213112,"/size":0,"/vaddr":6443664056,"@id":"??_C@_1CA@PLFMBJBN@?$AAH?$AAo?$AAm?$AAe?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":1166512,"/size":0,"/vaddr":6443617456,"@id":"??_C@_1DC@JGKFLOCH@?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$AA@"}
@@ -9,13 +9,13 @@
 {"/rva":283356,"/size":260,"/vaddr":6442734300,"@id":"LdrpGetDelayloadExportDll"}
 {"/rva":197324,"/size":116,"/vaddr":6442648268,"@id":"LdrpInitMuiCrits"}
 {"/procedure_size":34,"/rva":684719,"/size":34,"/vaddr":6443135663,"@id":"LdrpInitializeThread$fin$2"}
-{"/rva":657504,"/size":0,"/vaddr":6443108448,"@id":"NtCancelSynchronousIoFile"}
-{"/rva":661536,"/size":0,"/vaddr":6443112480,"@id":"NtModifyBootEntry"}
-{"/rva":670656,"/size":464,"/vaddr":6443121600,"@id":"RcFrameConsolidation"}
+{"/rva":657520,"/size":0,"/vaddr":6443108464,"@id":"NtCancelSynchronousIoFile"}
+{"/rva":661552,"/size":0,"/vaddr":6443112496,"@id":"NtModifyBootEntry"}
+{"/rva":670672,"/size":464,"/vaddr":6443121616,"@id":"RcFrameConsolidation"}
 {"/rva":571872,"/size":308,"/vaddr":6443022816,"@id":"RtlCompactHeap"}
 {"/procedure_size":30,"/rva":1082867,"/size":30,"/vaddr":6443533811,"@id":"RtlDebugSizeHeap$filt$0"}
 {"/rva":1082944,"/size":104,"/vaddr":6443533888,"@id":"RtlDebugWalkHeap"}
-{"/rva":668816,"/size":112,"/vaddr":6443119760,"@id":"RtlEnclaveCallDispatcher"}
+{"/rva":668832,"/size":112,"/vaddr":6443119776,"@id":"RtlEnclaveCallDispatcher"}
 {"/rva":74880,"/size":1488,"/vaddr":6442525824,"@id":"RtlFreeHeap"}
 {"/rva":577072,"/size":32,"/vaddr":6443028016,"@id":"RtlFreeOemString"}
 {"/rva":196912,"/size":0,"/vaddr":6442647856,"@id":"RtlImageRvaToSection"}
@@ -28,8 +28,8 @@
 {"/rva":512744,"/size":168,"/vaddr":6442963688,"@id":"RtlpQueueWaitBlockToSRWLock"}
 {"/rva":962672,"/size":608,"/vaddr":6443413616,"@id":"RtlpValidRelativeAttribute"}
 {"/rva":1115272,"/size":156,"/vaddr":6443566216,"@id":"TppETWCallbackDequeue"}
-{"/rva":657344,"/size":32,"/vaddr":6443108288,"@id":"ZwAreMappedFilesTheSame"}
+{"/rva":657360,"/size":32,"/vaddr":6443108304,"@id":"ZwAreMappedFilesTheSame"}
 {"/rva":1055360,"/size":872,"/vaddr":6443506304,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/rva":1170872,"/size":0,"/vaddr":6443621816,"@id":"__real@3f9f2d2116f053f2"}
-{"/rva":589920,"/size":48,"/vaddr":6443040864,"@id":"ispunct"}
-{"/rva":602528,"/size":48,"/vaddr":6443053472,"@id":"iswctype"}
+{"/rva":589936,"/size":48,"/vaddr":6443040880,"@id":"ispunct"}
+{"/rva":602544,"/size":48,"/vaddr":6443053488,"@id":"iswctype"}

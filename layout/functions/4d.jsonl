@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":547864,"/size":24,"@id":"LdrpCheckPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164048,"/size":356,"@id":"LdrpInitializeTls"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851704,"/size":248,"@id":"LdrpLogDbgPrint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663136,"/size":32,"@id":"NtQueryInformationByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663152,"/size":32,"@id":"NtQueryInformationByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":278944,"/size":288,"@id":"RtlCompareUnicodeStrings"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1082480,"/size":30,"@id":"RtlDebugSetUserValueHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":96,"@id":"RtlGetAce"}
@@ -17,7 +17,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":535112,"/size":104,"@id":"RtlpCreateDeferredCriticalSectionEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118172,"/size":600,"@id":"RtlpHpLfhSubsegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185776,"/size":528,"@id":"RtlpLoadLanguageConfigList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672800,"/size":320,"@id":"RtlpUmsPrimaryContextWrap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672816,"/size":320,"@id":"RtlpUmsPrimaryContextWrap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":998512,"/size":2208,"@id":"RtlpWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512912,"/size":240,"@id":"TpWaitForWait"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613824,"/size":16,"@id":"_flsbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613840,"/size":16,"@id":"_flsbuf"}

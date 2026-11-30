@@ -16,7 +16,7 @@
 {"/rva":937344,"/size":372,"/vaddr":6443388288,"@id":"LdrpResFileSize"}
 {"/rva":1462248,"/size":0,"/vaddr":6443913192,"@id":"LdrpSaferIsDllAllowedRoutine"}
 {"/rva":956016,"/size":544,"/vaddr":6443406960,"@id":"RtlAddAccessFilterAce"}
-{"/rva":668816,"/size":0,"/vaddr":6443119760,"@id":"RtlEnclaveCallDispatch"}
+{"/rva":668832,"/size":0,"/vaddr":6443119776,"@id":"RtlEnclaveCallDispatch"}
 {"/rva":1015488,"/size":112,"/vaddr":6443466432,"@id":"RtlGetNonVolatileToken"}
 {"/rva":965808,"/size":16,"/vaddr":6443416752,"@id":"RtlInitStringEx"}
 {"/rva":1026592,"/size":304,"/vaddr":6443477536,"@id":"RtlInitializeContext"}
@@ -25,9 +25,9 @@
 {"/rva":1088996,"/size":216,"/vaddr":6443539940,"@id":"RtlpInitializeLowFragHeapManager"}
 {"/rva":892384,"/size":272,"/vaddr":6443343328,"@id":"RtlpQueryProcessEnumHeapsRoutine"}
 {"/rva":576084,"/size":496,"/vaddr":6443027028,"@id":"RtlpSysVolCheckOwnerAndSecurity"}
-{"/rva":656448,"/size":32,"/vaddr":6443107392,"@id":"ZwAllocateLocallyUniqueId"}
-{"/rva":655872,"/size":32,"/vaddr":6443106816,"@id":"ZwTraceEvent"}
+{"/rva":656464,"/size":32,"/vaddr":6443107408,"@id":"ZwAllocateLocallyUniqueId"}
+{"/rva":655888,"/size":32,"/vaddr":6443106832,"@id":"ZwTraceEvent"}
 {"/rva":1176296,"/size":0,"/vaddr":6443627240,"@id":"__real@3e6efa39ef35793c"}
-{"/rva":628656,"/size":168,"/vaddr":6443079600,"@id":"_ungetc_nolock"}
-{"/rva":602320,"/size":16,"/vaddr":6443053264,"@id":"iswalnum"}
-{"/rva":602400,"/size":16,"/vaddr":6443053344,"@id":"iswgraph"}
+{"/rva":628672,"/size":168,"/vaddr":6443079616,"@id":"_ungetc_nolock"}
+{"/rva":602336,"/size":16,"/vaddr":6443053280,"@id":"iswalnum"}
+{"/rva":602416,"/size":16,"/vaddr":6443053360,"@id":"iswgraph"}

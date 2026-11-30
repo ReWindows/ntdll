@@ -1,4 +1,4 @@
-{"/rva":1282904,"/size":0,"/vaddr":6443733848,"@id":"??_C@_0L@JMAFPJMA@ForceFlags?$AA@"}
+{"/rva":1282872,"/size":0,"/vaddr":6443733816,"@id":"??_C@_0L@JMAFPJMA@ForceFlags?$AA@"}
 {"/rva":1279752,"/size":0,"/vaddr":6443730696,"@id":"??_C@_1BM@EEIHICMO@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAU?$AAI?$AAL?$AAo?$AAc?$AAk?$AA?$AA@"}
 {"/rva":402816,"/size":228,"/vaddr":6442853760,"@id":"EtwEventWriteEndScenario"}
 {"/rva":353192,"/size":72,"/vaddr":6442804136,"@id":"EtwpFreeRegistration"}
@@ -7,12 +7,12 @@
 {"/rva":850864,"/size":156,"/vaddr":6443301808,"@id":"LdrpIssueEnclaveCall"}
 {"/rva":524656,"/size":240,"/vaddr":6442975600,"@id":"LdrpMapDllRetry"}
 {"/rva":195540,"/size":188,"/vaddr":6442646484,"@id":"LdrpMultiSZCchLength"}
-{"/rva":661856,"/size":0,"/vaddr":6443112800,"@id":"NtOpenJobObject"}
-{"/rva":663200,"/size":0,"/vaddr":6443114144,"@id":"NtQueryInformationJobObject"}
-{"/rva":663232,"/size":0,"/vaddr":6443114176,"@id":"NtQueryInformationPort"}
-{"/rva":663328,"/size":0,"/vaddr":6443114272,"@id":"NtQueryInformationTransactionManager"}
+{"/rva":661872,"/size":0,"/vaddr":6443112816,"@id":"NtOpenJobObject"}
+{"/rva":663216,"/size":0,"/vaddr":6443114160,"@id":"NtQueryInformationJobObject"}
+{"/rva":663248,"/size":0,"/vaddr":6443114192,"@id":"NtQueryInformationPort"}
+{"/rva":663344,"/size":0,"/vaddr":6443114288,"@id":"NtQueryInformationTransactionManager"}
 {"/rva":424816,"/size":272,"/vaddr":6442875760,"@id":"RtlAcquireResourceExclusive"}
-{"/rva":667872,"/size":0,"/vaddr":6443118816,"@id":"RtlInterlockedPopEntrySList"}
+{"/rva":667888,"/size":0,"/vaddr":6443118832,"@id":"RtlInterlockedPopEntrySList"}
 {"/rva":92196,"/size":1644,"/vaddr":6442543140,"@id":"RtlpDeCommitFreeBlock"}
 {"/rva":1075300,"/size":76,"/vaddr":6443526244,"@id":"RtlpDestroyExecutionRequiredRequest"}
 {"/rva":429956,"/size":428,"/vaddr":6442880900,"@id":"RtlpDetermineDosPathNameType4"}
@@ -21,7 +21,7 @@
 {"/rva":1463056,"/size":0,"/vaddr":6443914000,"@id":"RtlpUnhandledExceptionFilter"}
 {"/rva":480512,"/size":224,"/vaddr":6442931456,"@id":"TppSimplepExecuteCallback"}
 {"/procedure_size":283,"/rva":686039,"/size":283,"/vaddr":6443136983,"@id":"TppWorkerThread$fin$8"}
-{"/rva":655728,"/size":32,"/vaddr":6443106672,"@id":"ZwAccessCheckByTypeAndAuditAlarm"}
-{"/rva":661952,"/size":32,"/vaddr":6443112896,"@id":"ZwOpenKeyTransactedEx"}
+{"/rva":655744,"/size":32,"/vaddr":6443106688,"@id":"ZwAccessCheckByTypeAndAuditAlarm"}
+{"/rva":661968,"/size":32,"/vaddr":6443112912,"@id":"ZwOpenKeyTransactedEx"}
 {"/rva":1170920,"/size":0,"/vaddr":6443621864,"@id":"__real@3fddac670561bb4f"}
-{"/rva":636064,"/size":272,"/vaddr":6443087008,"@id":"wcstok_s"}
+{"/rva":636080,"/size":272,"/vaddr":6443087024,"@id":"wcstok_s"}

@@ -7,8 +7,8 @@
 {"/rva":472832,"/size":84,"/vaddr":6442923776,"@id":"EtwEventSetInformation"}
 {"/procedure_size":24,"/rva":686978,"/size":24,"/vaddr":6443137922,"@id":"EtwpRelogEvent$fin$0"}
 {"/rva":1151408,"/size":0,"/vaddr":6443602352,"@id":"LdrpSuppressedExportOverrideList"}
-{"/rva":660416,"/size":0,"/vaddr":6443111360,"@id":"NtGetContextThread"}
-{"/rva":655536,"/size":0,"/vaddr":6443106480,"@id":"NtTerminateThread"}
+{"/rva":660432,"/size":0,"/vaddr":6443111376,"@id":"NtGetContextThread"}
+{"/rva":655552,"/size":0,"/vaddr":6443106496,"@id":"NtTerminateThread"}
 {"/rva":568944,"/size":128,"/vaddr":6443019888,"@id":"RtlAreBitsClear"}
 {"/rva":946544,"/size":32,"/vaddr":6443397488,"@id":"RtlCheckTokenMembership"}
 {"/rva":1077120,"/size":262,"/vaddr":6443528064,"@id":"RtlDebugCompactHeap"}
@@ -19,6 +19,6 @@
 {"/rva":500924,"/size":324,"/vaddr":6442951868,"@id":"RtlpSetSegmentInfo"}
 {"/procedure_size":65,"/rva":687427,"/size":65,"/vaddr":6443138371,"@id":"TpSimpleTryPost$fin$2"}
 {"/rva":532332,"/size":68,"/vaddr":6442983276,"@id":"TppDestroyTimerSubQueue"}
-{"/rva":656096,"/size":32,"/vaddr":6443107040,"@id":"ZwAccessCheckByTypeResultListAndAuditAlarm"}
-{"/rva":657888,"/size":32,"/vaddr":6443108832,"@id":"ZwCompressKey"}
-{"/rva":660800,"/size":32,"/vaddr":6443111744,"@id":"ZwInitializeEnclave"}
+{"/rva":656112,"/size":32,"/vaddr":6443107056,"@id":"ZwAccessCheckByTypeResultListAndAuditAlarm"}
+{"/rva":657904,"/size":32,"/vaddr":6443108848,"@id":"ZwCompressKey"}
+{"/rva":660816,"/size":32,"/vaddr":6443111760,"@id":"ZwInitializeEnclave"}

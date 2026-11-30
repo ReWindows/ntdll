@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225888,"/size":384,"@id":"LdrResolveDelayLoadedAPI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659968,"/size":32,"@id":"NtFilterToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663840,"/size":32,"@id":"NtQuerySymbolicLinkObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666368,"/size":32,"@id":"NtSetThreadExecutionState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659984,"/size":32,"@id":"NtFilterToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663856,"/size":32,"@id":"NtQuerySymbolicLinkObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666384,"/size":32,"@id":"NtSetThreadExecutionState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560672,"/size":16,"@id":"RtlDecompressFragmentNS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028434,"/size":50,"@id":"RtlIsNameInUnUpcasedExpression$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1098180,"/size":320,"@id":"RtlpHpHeapProtect"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":550064,"/size":112,"@id":"TppAlpcpFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486260,"/size":100,"@id":"TppCleanupGroupRemoveMember"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1116812,"/size":124,"@id":"TppETWTimerExpirationBegin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":592800,"/size":32,"@id":"_strcmpi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":592816,"/size":32,"@id":"_strcmpi"}

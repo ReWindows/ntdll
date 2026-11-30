@@ -4,7 +4,7 @@
 {"/rva":925824,"/size":32,"/vaddr":6443376768,"@id":"LdrFindResourceDirectory_U"}
 {"/rva":881096,"/size":108,"/vaddr":6443332040,"@id":"LdrpCompareRedirectedFunction"}
 {"/rva":546132,"/size":116,"/vaddr":6442997076,"@id":"LdrpInitializePerUserWindowsDirectory"}
-{"/rva":667392,"/size":0,"/vaddr":6443118336,"@id":"NtUnsubscribeWnfStateChange"}
+{"/rva":667408,"/size":0,"/vaddr":6443118352,"@id":"NtUnsubscribeWnfStateChange"}
 {"/rva":519600,"/size":112,"/vaddr":6442970544,"@id":"RtlCreateTagHeap"}
 {"/rva":1013152,"/size":136,"/vaddr":6443464096,"@id":"RtlFlushNonVolatileMemory"}
 {"/rva":520128,"/size":176,"/vaddr":6442971072,"@id":"RtlRegisterThreadWithCsrss"}
@@ -16,7 +16,7 @@
 {"/rva":456568,"/size":336,"/vaddr":6442907512,"@id":"TppBarrierAdjust"}
 {"/rva":1116020,"/size":124,"/vaddr":6443566964,"@id":"TppETWPoolCreate"}
 {"/rva":915280,"/size":32,"/vaddr":6443366224,"@id":"WinSqmGetInstrumentationProperty"}
-{"/rva":655968,"/size":32,"/vaddr":6443106912,"@id":"ZwCancelTimer"}
-{"/rva":658112,"/size":32,"/vaddr":6443109056,"@id":"ZwCreateEnlistment"}
+{"/rva":655984,"/size":32,"/vaddr":6443106928,"@id":"ZwCancelTimer"}
+{"/rva":658128,"/size":32,"/vaddr":6443109072,"@id":"ZwCreateEnlistment"}
 {"/rva":1057112,"/size":832,"/vaddr":6443508056,"@id":"_RtlpMuiRegLoadInstalled"}
-{"/rva":635024,"/size":96,"/vaddr":6443085968,"@id":"vswprintf_s"}
+{"/rva":635040,"/size":96,"/vaddr":6443085984,"@id":"vswprintf_s"}

@@ -1,4 +1,4 @@
-{"/rva":1284448,"/size":0,"/vaddr":6443735392,"@id":"??_C@_0BE@BFJGGNKO@RtlSetUserFlagsHeap?$AA@"}
+{"/rva":1284488,"/size":0,"/vaddr":6443735432,"@id":"??_C@_0BE@BFJGGNKO@RtlSetUserFlagsHeap?$AA@"}
 {"/rva":1234624,"/size":0,"/vaddr":6443685568,"@id":"??_C@_0ED@FEOEIEEN@DllMain?5of?5MSCOREE?5?$CIor?5its?5depen@"}
 {"/rva":1163808,"/size":0,"/vaddr":6443614752,"@id":"??_C@_1BC@HIBBLOLI@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?$AA@"}
 {"/rva":1254136,"/size":0,"/vaddr":6443705080,"@id":"??_C@_1BC@PBPPGPAN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
@@ -9,9 +9,9 @@
 {"/procedure_size":86,"/rva":691357,"/size":86,"/vaddr":6443142301,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
 {"/rva":301052,"/size":116,"/vaddr":6442751996,"@id":"LdrpLogDllState"}
 {"/rva":523740,"/size":180,"/vaddr":6442974684,"@id":"LdrpReleaseTlsEntry"}
-{"/rva":653040,"/size":0,"/vaddr":6443103984,"@id":"NtCallbackReturn"}
-{"/rva":658592,"/size":0,"/vaddr":6443109536,"@id":"NtCreatePrivateNamespace"}
-{"/rva":667488,"/size":0,"/vaddr":6443118432,"@id":"NtWaitForAlertByThreadId"}
+{"/rva":653056,"/size":0,"/vaddr":6443104000,"@id":"NtCallbackReturn"}
+{"/rva":658608,"/size":0,"/vaddr":6443109552,"@id":"NtCreatePrivateNamespace"}
+{"/rva":667504,"/size":0,"/vaddr":6443118448,"@id":"NtWaitForAlertByThreadId"}
 {"/rva":496656,"/size":48,"/vaddr":6442947600,"@id":"RtlIsDosDeviceName_U"}
 {"/rva":963504,"/size":96,"/vaddr":6443414448,"@id":"RtlResetMemoryBlockLookaside"}
 {"/rva":170720,"/size":164,"/vaddr":6442621664,"@id":"RtlSetBits"}
@@ -21,7 +21,7 @@
 {"/rva":582304,"/size":288,"/vaddr":6443033248,"@id":"RtlpGetVolumeHandle"}
 {"/rva":350724,"/size":752,"/vaddr":6442801668,"@id":"RtlpHpSegPageRangeCoalesce"}
 {"/rva":472504,"/size":180,"/vaddr":6442923448,"@id":"SbAtomicCaptureContextGuid"}
-{"/rva":657952,"/size":32,"/vaddr":6443108896,"@id":"ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
-{"/rva":659456,"/size":32,"/vaddr":6443110400,"@id":"ZwDeleteKey"}
-{"/rva":596112,"/size":32,"/vaddr":6443047056,"@id":"_wtol"}
+{"/rva":657968,"/size":32,"/vaddr":6443108912,"@id":"ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
+{"/rva":659472,"/size":32,"/vaddr":6443110416,"@id":"ZwDeleteKey"}
+{"/rva":596128,"/size":32,"/vaddr":6443047072,"@id":"_wtol"}
 {"/rva":1540624,"/size":0,"/vaddr":6443991568,"@id":"g_pfnSE_ShimDllLoaded"}

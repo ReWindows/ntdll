@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288572,"/size":564,"@id":"LdrpInitializeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655408,"/size":32,"@id":"NtIsProcessInJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654416,"/size":32,"@id":"NtOpenProcessTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655424,"/size":32,"@id":"NtIsProcessInJob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654432,"/size":32,"@id":"NtOpenProcessTokenEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1126816,"/size":106,"@id":"PsspHandleStreamSizeCalculator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139368,"/size":132,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487312,"/size":224,"@id":"RtlConvertDeviceFamilyInfoToString"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1053036,"/size":100,"@id":"RtlpMuiRegResizeLanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215848,"/size":192,"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887048,"/size":136,"@id":"RtlpUnlockFlsCallbackVector"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589968,"/size":48,"@id":"isspace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603584,"/size":48,"@id":"memchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589984,"/size":48,"@id":"isspace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603600,"/size":48,"@id":"memchr"}

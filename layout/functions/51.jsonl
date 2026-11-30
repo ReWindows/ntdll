@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433596,"/size":280,"@id":"EtwpShutdownPrivateLoggers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265168,"/size":648,"@id":"LdrpMapResourceFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312104,"/size":496,"@id":"LdrpProcessMappedModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661504,"/size":32,"@id":"NtMapViewOfSectionEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639264,"/size":419,"@id":"ReadString#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661520,"/size":32,"@id":"NtMapViewOfSectionEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639280,"/size":419,"@id":"ReadString#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946528,"/size":16,"@id":"RtlAreAnyAccessesGranted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308112,"/size":608,"@id":"RtlFindCharInUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214960,"/size":272,"@id":"RtlFormatCurrentUserKeyPath"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122500,"/size":72,"@id":"RtlpInitializeLfhRandomDataArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313544,"/size":228,"@id":"RtlpInsertInvertedFunctionTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":997996,"/size":516,"@id":"RtlpUpdateTagEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679888,"/size":256,"@id":"__longjmp_internal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624744,"/size":56,"@id":"_mbstrlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679904,"/size":256,"@id":"__longjmp_internal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624760,"/size":56,"@id":"_mbstrlen"}

@@ -1,13 +1,13 @@
 {"/rva":1175044,"/size":0,"/vaddr":6443625988,"@id":"??_C@_03LALBNOCG@cos?$AA@"}
 {"/rva":1243896,"/size":0,"/vaddr":6443694840,"@id":"??_C@_0CN@BFKOPFCA@SXS?3?5?$CFs?$CI?$CJ?5called?5with?5invalid?5fl@"}
-{"/rva":1285416,"/size":0,"/vaddr":6443736360,"@id":"??_C@_0CP@NMPFABLH@Tag?5?$CF04x?5?$CI?$CFws?$CJ?5size?5incorrect?5?$CI?$CF@"}
+{"/rva":1285456,"/size":0,"/vaddr":6443736400,"@id":"??_C@_0CP@NMPFABLH@Tag?5?$CF04x?5?$CI?$CFws?$CJ?5size?5incorrect?5?$CI?$CF@"}
 {"/rva":1179832,"/size":0,"/vaddr":6443630776,"@id":"??_C@_0DO@PNDPHKOL@LdrpPreprocessDllName?5for?5DLL?5?$CFw@"}
 {"/rva":1192360,"/size":0,"/vaddr":6443643304,"@id":"??_C@_17KMAOGHDG@?$AAL?$AAP?$AAT?$AA?$AA@"}
 {"/rva":856700,"/size":112,"/vaddr":6443307644,"@id":"LdrpEventAddUnicodeString"}
 {"/rva":170884,"/size":108,"/vaddr":6442621828,"@id":"LdrpQueueDeferredTlsData"}
-{"/rva":661696,"/size":0,"/vaddr":6443112640,"@id":"NtNotifyChangeMultipleKeys"}
-{"/rva":654000,"/size":0,"/vaddr":6443104944,"@id":"NtQueryVirtualMemory"}
-{"/rva":652864,"/size":16,"/vaddr":6443103808,"@id":"NtdllCtfHookProcWorker"}
+{"/rva":661712,"/size":0,"/vaddr":6443112656,"@id":"NtNotifyChangeMultipleKeys"}
+{"/rva":654016,"/size":0,"/vaddr":6443104960,"@id":"NtQueryVirtualMemory"}
+{"/rva":652880,"/size":16,"/vaddr":6443103824,"@id":"NtdllCtfHookProcWorker"}
 {"/rva":885632,"/size":272,"/vaddr":6443336576,"@id":"RtlCompleteProcessCloning"}
 {"/rva":157008,"/size":16,"/vaddr":6442607952,"@id":"RtlCreateAtomTable"}
 {"/rva":1092400,"/size":612,"/vaddr":6443543344,"@id":"RtlDecompressFragmentLZNT1"}
@@ -20,7 +20,7 @@
 {"/rva":1089212,"/size":88,"/vaddr":6443540156,"@id":"RtlpIsLFHZoneAllocation"}
 {"/rva":962304,"/size":116,"/vaddr":6443413248,"@id":"RtlpValidAttributeAce"}
 {"/rva":558656,"/size":80,"/vaddr":6443009600,"@id":"TpSetPoolThreadBasePriority"}
-{"/rva":653552,"/size":32,"/vaddr":6443104496,"@id":"ZwQueryDefaultLocale"}
+{"/rva":653568,"/size":32,"/vaddr":6443104512,"@id":"ZwQueryDefaultLocale"}
 {"/rva":1176304,"/size":0,"/vaddr":6443627248,"@id":"__real@3f3c8034c85dfff0"}
 {"/rva":1467768,"/size":0,"/vaddr":6443918712,"@id":"g_SxsLiveActivationContexts"}
-{"/rva":633792,"/size":160,"/vaddr":6443084736,"@id":"strcat_s"}
+{"/rva":633808,"/size":160,"/vaddr":6443084752,"@id":"strcat_s"}

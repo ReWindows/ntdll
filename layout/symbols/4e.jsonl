@@ -11,7 +11,7 @@
 {"/rva":937716,"/size":884,"/vaddr":6443388660,"@id":"LdrpResMapFile"}
 {"/rva":938780,"/size":1796,"/vaddr":6443389724,"@id":"LdrpResSearchResourceHandle"}
 {"/rva":1458920,"/size":0,"/vaddr":6443909864,"@id":"LoadAsDataTable"}
-{"/rva":659840,"/size":0,"/vaddr":6443110784,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
+{"/rva":659856,"/size":0,"/vaddr":6443110800,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
 {"/rva":222384,"/size":176,"/vaddr":6442673328,"@id":"RtlAppendUnicodeToString"}
 {"/rva":417472,"/size":160,"/vaddr":6442868416,"@id":"RtlLookupElementGenericTableAvl"}
 {"/rva":146608,"/size":76,"/vaddr":6442597552,"@id":"RtlSubscribeWnfStateChangeNotification"}
@@ -20,4 +20,4 @@
 {"/procedure_size":30,"/rva":1102260,"/size":30,"/vaddr":6443553204,"@id":"RtlpHpSegGetDescriptorValidateSafe$filt$0"}
 {"/rva":56352,"/size":3680,"/vaddr":6442507296,"@id":"RtlpLowFragHeapAllocFromContext"}
 {"/rva":680192,"/size":832,"/vaddr":6443131136,"@id":"memmove"}
-{"/procedure_size":118,"/rva":590400,"/size":118,"/vaddr":6443041344,"@id":"x64toa"}
+{"/procedure_size":118,"/rva":590416,"/size":118,"/vaddr":6443041360,"@id":"x64toa"}

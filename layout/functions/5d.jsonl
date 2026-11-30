@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442008,"/size":116,"@id":"EtwpAllocateUmGuidEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437028,"/size":44,"@id":"EtwpWaitForBufferReferenceCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310588,"/size":68,"@id":"LdrpDependencyExist"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655312,"/size":32,"@id":"NtApphelpCacheControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659104,"/size":32,"@id":"NtCreateUserProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655328,"/size":32,"@id":"NtApphelpCacheControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659120,"/size":32,"@id":"NtCreateUserProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1097612,"/size":92,"@id":"RtlHpHeapManagerStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281680,"/size":32,"@id":"RtlIsCriticalSectionLockedByThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457120,"/size":48,"@id":"RtlPushFrame"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":508156,"/size":132,"@id":"RtlpHpLfhBucketAllocateSlot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1113652,"/size":188,"@id":"TppAdjustRunningThreadGoal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685841,"/size":33,"@id":"TppWorkerThread$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593200,"/size":112,"@id":"_strupr_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":593776,"/size":32,"@id":"_vscwprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":611072,"/size":16,"@id":"towupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593216,"/size":112,"@id":"_strupr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593792,"/size":32,"@id":"_vscwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611088,"/size":16,"@id":"towupper"}

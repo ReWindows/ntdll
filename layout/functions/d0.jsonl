@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":539584,"/size":80,"@id":"LdrProcessInitializationComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300176,"/size":432,"@id":"LdrpPreprocessDllName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1030344,"/size":148,"@id":"NormBuffer__AppendAndSortDecomposed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654704,"/size":32,"@id":"NtFsControlFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666176,"/size":32,"@id":"NtSetSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654720,"/size":32,"@id":"NtFsControlFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666192,"/size":32,"@id":"NtSetSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465216,"/size":360,"@id":"RtlCreateActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555072,"/size":16,"@id":"RtlGetLongestNtPathLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189392,"/size":528,"@id":"RtlGetSystemPreferredUILanguages"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341120,"/size":20,"@id":"RtlpHpSegLfhAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":935016,"/size":512,"@id":"RtlpIsEmptyImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529544,"/size":104,"@id":"TppJobpValidateJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590144,"/size":48,"@id":"atoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590160,"/size":48,"@id":"atoi"}

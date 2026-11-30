@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":189224,"/size":40,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":861404,"/size":224,"@id":"LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665952,"/size":32,"@id":"NtSetIntervalProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671152,"/size":128,"@id":"RtlCompareMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665968,"/size":32,"@id":"NtSetIntervalProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671168,"/size":128,"@id":"RtlCompareMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888768,"/size":16,"@id":"RtlDeCommitDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369104,"/size":1724,"@id":"RtlFormatMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33616,"/size":420,"@id":"RtlInitializeExtendedContext2"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":416840,"/size":268,"@id":"TppPoolUpdateNodeRelation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1026500,"/size":60,"@id":"ValidateStd3Range"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1061528,"/size":85,"@id":"_SafeReallocBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613128,"/size":72,"@id":"__except_validate_jump_buffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649024,"/size":168,"@id":"_ungetwc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635376,"/size":144,"@id":"wcscpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613144,"/size":72,"@id":"__except_validate_jump_buffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649040,"/size":168,"@id":"_ungetwc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635392,"/size":144,"@id":"wcscpy_s"}

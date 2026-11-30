@@ -3,8 +3,8 @@
 {"/rva":553256,"/size":248,"/vaddr":6443004200,"@id":"LdrRelocateImageWithBias"}
 {"/rva":521956,"/size":828,"/vaddr":6442972900,"@id":"LdrpGetShimEngineInterface"}
 {"/rva":1463072,"/size":0,"/vaddr":6443914016,"@id":"LdrpSuppressedExportOverrideListPtr"}
-{"/rva":656544,"/size":0,"/vaddr":6443107488,"@id":"NtAllocateUuids"}
-{"/rva":667296,"/size":0,"/vaddr":6443118240,"@id":"NtUnlockFile"}
+{"/rva":656560,"/size":0,"/vaddr":6443107504,"@id":"NtAllocateUuids"}
+{"/rva":667312,"/size":0,"/vaddr":6443118256,"@id":"NtUnlockFile"}
 {"/rva":222256,"/size":128,"/vaddr":6442673200,"@id":"RtlCopyUnicodeString"}
 {"/procedure_size":210,"/rva":558244,"/size":210,"/vaddr":6443009188,"@id":"RtlpBase64Encode"}
 {"/rva":1036620,"/size":460,"/vaddr":6443487564,"@id":"RtlpLogExceptionHandler"}
@@ -12,5 +12,5 @@
 {"/rva":415332,"/size":1128,"/vaddr":6442866276,"@id":"TpAllocPoolInternal"}
 {"/rva":1182080,"/size":0,"/vaddr":6443633024,"@id":"__imp_ZwQueryValueKey"}
 {"/rva":1176336,"/size":0,"/vaddr":6443627280,"@id":"__real@3f89999999865ede"}
-{"/rva":623792,"/size":52,"/vaddr":6443074736,"@id":"_set_errno_from_matherr"}
-{"/procedure_size":81,"/rva":639064,"/size":81,"/vaddr":6443090008,"@id":"write_multi_char#1"}
+{"/rva":623808,"/size":52,"/vaddr":6443074752,"@id":"_set_errno_from_matherr"}
+{"/procedure_size":81,"/rva":639080,"/size":81,"/vaddr":6443090024,"@id":"write_multi_char#1"}

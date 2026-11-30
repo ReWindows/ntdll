@@ -1,5 +1,5 @@
-{"/rva":1283168,"/size":0,"/vaddr":6443734112,"@id":"??_C@_0BA@OMHBDFIN@MaximumTagIndex?$AA@"}
-{"/rva":1280496,"/size":0,"/vaddr":6443731440,"@id":"??_C@_0BF@BAOFEOOI@heap_failure_unknown?$AA@"}
+{"/rva":1283128,"/size":0,"/vaddr":6443734072,"@id":"??_C@_0BA@OMHBDFIN@MaximumTagIndex?$AA@"}
+{"/rva":1280448,"/size":0,"/vaddr":6443731392,"@id":"??_C@_0BF@BAOFEOOI@heap_failure_unknown?$AA@"}
 {"/rva":1236840,"/size":0,"/vaddr":6443687784,"@id":"??_C@_0BF@GGGOKJKP@LdrpMinimalMapModule?$AA@"}
 {"/rva":1179064,"/size":0,"/vaddr":6443630008,"@id":"??_C@_0BK@IODOFKLI@minkernel?2ntdll?2ldrfind?4c?$AA@"}
 {"/rva":1244208,"/size":0,"/vaddr":6443695152,"@id":"??_C@_0FF@CJICNIOA@SXS?1RTL?3?5Activation?5context?5data@"}
@@ -9,8 +9,8 @@
 {"/rva":436500,"/size":528,"/vaddr":6442887444,"@id":"EtwpFlushBuffer"}
 {"/rva":414368,"/size":256,"/vaddr":6442865312,"@id":"LdrpEnableParallelLoading"}
 {"/rva":856964,"/size":692,"/vaddr":6443307908,"@id":"LdrpLogEtwDllSearchResults"}
-{"/rva":665728,"/size":0,"/vaddr":6443116672,"@id":"NtSetInformationResourceManager"}
-{"/rva":651936,"/size":16,"/vaddr":6443102880,"@id":"NtdllScrollBarWndProc_A"}
+{"/rva":665744,"/size":0,"/vaddr":6443116688,"@id":"NtSetInformationResourceManager"}
+{"/rva":651952,"/size":16,"/vaddr":6443102896,"@id":"NtdllScrollBarWndProc_A"}
 {"/rva":844880,"/size":112,"/vaddr":6443295824,"@id":"RtlDisableThreadProfiling"}
 {"/rva":479136,"/size":224,"/vaddr":6442930080,"@id":"RtlRunOnceComplete"}
 {"/rva":1037904,"/size":96,"/vaddr":6443488848,"@id":"RtlStdLogStackTrace"}
@@ -20,9 +20,9 @@
 {"/rva":491272,"/size":196,"/vaddr":6442942216,"@id":"RtlpQueryInformationActivationContextCompatibilityInformation"}
 {"/rva":1167056,"/size":0,"/vaddr":6443618000,"@id":"SystemTraceControlGuid"}
 {"/rva":914272,"/size":176,"/vaddr":6443365216,"@id":"WerReportSQMEvent"}
-{"/rva":656480,"/size":32,"/vaddr":6443107424,"@id":"ZwAllocateReserveObject"}
-{"/rva":659104,"/size":32,"/vaddr":6443110048,"@id":"ZwCreateUserProcess"}
-{"/rva":664160,"/size":32,"/vaddr":6443115104,"@id":"ZwReadOnlyEnlistment"}
-{"/rva":673120,"/size":96,"/vaddr":6443124064,"@id":"_alloca_probe"}
+{"/rva":656496,"/size":32,"/vaddr":6443107440,"@id":"ZwAllocateReserveObject"}
+{"/rva":659120,"/size":32,"/vaddr":6443110064,"@id":"ZwCreateUserProcess"}
+{"/rva":664176,"/size":32,"/vaddr":6443115120,"@id":"ZwReadOnlyEnlistment"}
+{"/rva":673136,"/size":96,"/vaddr":6443124080,"@id":"_alloca_probe"}
 {"/rva":1257296,"/size":0,"/vaddr":6443708240,"@id":"crc64Map32_"}
-{"/rva":605760,"/size":144,"/vaddr":6443056704,"@id":"sprintf"}
+{"/rva":605776,"/size":144,"/vaddr":6443056720,"@id":"sprintf"}

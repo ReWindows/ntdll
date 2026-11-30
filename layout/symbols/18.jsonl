@@ -3,9 +3,9 @@
 {"/rva":1179224,"/size":0,"/vaddr":6443630168,"@id":"??_C@_0BP@ONAGLLLA@LdrpFindOrPrepareLoadingModule?$AA@"}
 {"/rva":1239968,"/size":0,"/vaddr":6443690912,"@id":"??_C@_0CI@LPNKPMNF@AVRF?3?5?9?$CK?9?5final?5list?5of?5provider@"}
 {"/rva":373148,"/size":308,"/vaddr":6442824092,"@id":"EtwpRelogEvent"}
-{"/rva":656448,"/size":0,"/vaddr":6443107392,"@id":"NtAllocateLocallyUniqueId"}
-{"/rva":664576,"/size":0,"/vaddr":6443115520,"@id":"NtReplacePartitionUnit"}
-{"/rva":666464,"/size":0,"/vaddr":6443117408,"@id":"NtSetTimerResolution"}
+{"/rva":656464,"/size":0,"/vaddr":6443107408,"@id":"NtAllocateLocallyUniqueId"}
+{"/rva":664592,"/size":0,"/vaddr":6443115536,"@id":"NtReplacePartitionUnit"}
+{"/rva":666480,"/size":0,"/vaddr":6443117424,"@id":"NtSetTimerResolution"}
 {"/rva":971408,"/size":352,"/vaddr":6443422352,"@id":"RtlCheckBootStatusIntegrity"}
 {"/rva":1093012,"/size":1652,"/vaddr":6443543956,"@id":"RtlCompressBufferXpressHuffMax"}
 {"/rva":466304,"/size":116,"/vaddr":6442917248,"@id":"RtlGetThreadWorkOnBehalfTicket"}
@@ -24,6 +24,6 @@
 {"/rva":198900,"/size":140,"/vaddr":6442649844,"@id":"RtlpMuiRegDupLanguageList"}
 {"/rva":468048,"/size":104,"/vaddr":6442918992,"@id":"TpCallbackMayRunLong"}
 {"/rva":1152136,"/size":0,"/vaddr":6443603080,"@id":"VerifierDllString"}
-{"/rva":656960,"/size":32,"/vaddr":6443107904,"@id":"ZwAlpcDeleteSectionView"}
-{"/rva":661280,"/size":32,"/vaddr":6443112224,"@id":"ZwLockVirtualMemory"}
-{"/rva":667616,"/size":32,"/vaddr":6443118560,"@id":"ZwWaitHighEventPair"}
+{"/rva":656976,"/size":32,"/vaddr":6443107920,"@id":"ZwAlpcDeleteSectionView"}
+{"/rva":661296,"/size":32,"/vaddr":6443112240,"@id":"ZwLockVirtualMemory"}
+{"/rva":667632,"/size":32,"/vaddr":6443118576,"@id":"ZwWaitHighEventPair"}

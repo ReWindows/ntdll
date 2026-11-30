@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441120,"/size":308,"@id":"EtwpGetNextRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168396,"/size":332,"@id":"LdrpAllocateTlsEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658848,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660128,"/size":32,"@id":"NtFlushKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658864,"/size":32,"@id":"NtCreateSymbolicLinkObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660144,"/size":32,"@id":"NtFlushKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420160,"/size":192,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687060,"/size":55,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429408,"/size":96,"@id":"RtlQueryUnbiasedInterruptTime"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13880,"/size":36,"@id":"RtlpPopUserShadowStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1137352,"/size":132,"@id":"RtlpStackDbEntryCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567740,"/size":100,"@id":"TppAreNodeWorkersSteadyState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632144,"/size":96,"@id":"_strset_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642516,"/size":288,"@id":"_swoutput_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":603856,"/size":928,"@id":"qsort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632160,"/size":96,"@id":"_strset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642532,"/size":288,"@id":"_swoutput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603872,"/size":928,"@id":"qsort"}

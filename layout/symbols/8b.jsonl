@@ -11,9 +11,9 @@
 {"/rva":550176,"/size":64,"/vaddr":6443001120,"@id":"LdrpResReportResourceAccessInternalInitOnce"}
 {"/rva":172020,"/size":1804,"/vaddr":6442622964,"@id":"LdrpResSearchResourceMappedFile"}
 {"/procedure_size":27,"/rva":683998,"/size":27,"/vaddr":6443134942,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
-{"/rva":657568,"/size":0,"/vaddr":6443108512,"@id":"NtCancelWaitCompletionPacket"}
-{"/rva":664064,"/size":0,"/vaddr":6443115008,"@id":"NtQueueApcThreadEx"}
-{"/rva":652336,"/size":16,"/vaddr":6443103280,"@id":"NtdllListBoxWndProc_W"}
+{"/rva":657584,"/size":0,"/vaddr":6443108528,"@id":"NtCancelWaitCompletionPacket"}
+{"/rva":664080,"/size":0,"/vaddr":6443115024,"@id":"NtQueueApcThreadEx"}
+{"/rva":652352,"/size":16,"/vaddr":6443103296,"@id":"NtdllListBoxWndProc_W"}
 {"/rva":958164,"/size":252,"/vaddr":6443409108,"@id":"RtlFindAceBySid"}
 {"/rva":567840,"/size":16,"/vaddr":6443018784,"@id":"RtlOwnerAcesPresent"}
 {"/rva":542064,"/size":172,"/vaddr":6442993008,"@id":"RtlReleasePrivilege"}
@@ -29,4 +29,4 @@
 {"/rva":525872,"/size":96,"/vaddr":6442976816,"@id":"TpReleaseIoCompletion"}
 {"/procedure_size":31,"/rva":684178,"/size":31,"/vaddr":6443135122,"@id":"TppCritSetThread$fin$3"}
 {"/rva":1113136,"/size":144,"/vaddr":6443564080,"@id":"TppIopCancelPendingCallbacks"}
-{"/rva":633952,"/size":144,"/vaddr":6443084896,"@id":"strcpy_s"}
+{"/rva":633968,"/size":144,"/vaddr":6443084912,"@id":"strcpy_s"}

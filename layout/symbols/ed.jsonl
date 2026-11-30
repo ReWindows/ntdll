@@ -1,14 +1,14 @@
-{"/rva":1280672,"/size":0,"/vaddr":6443731616,"@id":"??_C@_0BM@MCBFAPEC@heap_failure_block_not_busy?$AA@"}
+{"/rva":1280736,"/size":0,"/vaddr":6443731680,"@id":"??_C@_0BM@MCBFAPEC@heap_failure_block_not_busy?$AA@"}
 {"/rva":1235088,"/size":0,"/vaddr":6443686032,"@id":"??_C@_0DH@IDGIBBJA@Calling?5KernelbasePostInit?5faile@"}
 {"/rva":1229696,"/size":0,"/vaddr":6443680640,"@id":"??_C@_0DM@OGNHJPFC@Failed?5to?5find?5export?5?$CFs?$CB?$CFs?5?$CIOrd@"}
 {"/rva":1244992,"/size":0,"/vaddr":6443695936,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return_@"}
 {"/rva":513512,"/size":168,"/vaddr":6442964456,"@id":"LdrpGetFileDriverStoreRoot"}
 {"/rva":1462232,"/size":0,"/vaddr":6443913176,"@id":"LdrpPageSize"}
-{"/rva":657280,"/size":0,"/vaddr":6443108224,"@id":"NtAlpcSendWaitReceivePort"}
-{"/rva":654800,"/size":0,"/vaddr":6443105744,"@id":"NtDuplicateObject"}
-{"/rva":660064,"/size":0,"/vaddr":6443111008,"@id":"NtFlushInstallUILanguage"}
+{"/rva":657296,"/size":0,"/vaddr":6443108240,"@id":"NtAlpcSendWaitReceivePort"}
+{"/rva":654816,"/size":0,"/vaddr":6443105760,"@id":"NtDuplicateObject"}
+{"/rva":660080,"/size":0,"/vaddr":6443111024,"@id":"NtFlushInstallUILanguage"}
 {"/rva":565040,"/size":48,"/vaddr":6443015984,"@id":"PssNtFreeWalkMarker"}
-{"/procedure_size":386,"/rva":625524,"/size":386,"/vaddr":6443076468,"@id":"ReadStringDelimited#1"}
+{"/procedure_size":386,"/rva":625540,"/size":386,"/vaddr":6443076484,"@id":"ReadStringDelimited#1"}
 {"/rva":557120,"/size":336,"/vaddr":6443008064,"@id":"RtlAddProcessTrustLabelAce"}
 {"/rva":1006608,"/size":210,"/vaddr":6443457552,"@id":"RtlCreateUmsThreadContext"}
 {"/rva":1117664,"/size":16,"/vaddr":6443568608,"@id":"RtlDeleteTimerQueue"}
@@ -20,5 +20,5 @@
 {"/rva":97532,"/size":192,"/vaddr":6442548476,"@id":"RtlpHpSegDescriptorValidate"}
 {"/rva":134676,"/size":660,"/vaddr":6442585620,"@id":"RtlpHpSegWalk"}
 {"/procedure_size":66,"/rva":685288,"/size":66,"/vaddr":6443136232,"@id":"RtlpTpTimerCallback$fin$0"}
-{"/rva":654384,"/size":32,"/vaddr":6443105328,"@id":"ZwOpenThreadTokenEx"}
-{"/rva":628200,"/size":32,"/vaddr":6443079144,"@id":"_get_printf_count_output"}
+{"/rva":654400,"/size":32,"/vaddr":6443105344,"@id":"ZwOpenThreadTokenEx"}
+{"/rva":628216,"/size":32,"/vaddr":6443079160,"@id":"_get_printf_count_output"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":894624,"/size":228,"@id":"AVrfCallAPILookupCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":898188,"/size":268,"@id":"AVrfpAppendCurrentUserSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689973,"/size":29,"@id":"LdrUnlockLoaderLock$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652944,"/size":32,"@id":"NtAcceptConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655760,"/size":16,"@id":"NtQuerySystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655216,"/size":32,"@id":"NtQueryVolumeInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652960,"/size":32,"@id":"NtAcceptConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655776,"/size":16,"@id":"NtQuerySystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655232,"/size":32,"@id":"NtQueryVolumeInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457792,"/size":32,"@id":"RtlAbsoluteToSelfRelativeSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671712,"/size":112,"@id":"RtlGetCurrentProcessorNumberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671728,"/size":112,"@id":"RtlGetCurrentProcessorNumberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1007978,"/size":8,"@id":"RtlGetNextUmsListItem$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":991488,"/size":838,"@id":"RtlSetUserFlagsHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":980608,"/size":528,"@id":"RtlpConvertCultureNamesToLCIDs"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1137760,"/size":168,"@id":"RtlpStackDbEntryIsEqual"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338388,"/size":164,"@id":"TppPHExtractMin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400328,"/size":888,"@id":"XpressBuildHuffmanEncodings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609664,"/size":720,"@id":"tan"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610912,"/size":112,"@id":"toupper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645084,"/size":73,"@id":"write_char#3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609680,"/size":720,"@id":"tan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610928,"/size":112,"@id":"toupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645100,"/size":73,"@id":"write_char#3"}

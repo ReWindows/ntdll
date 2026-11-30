@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441428,"/size":268,"@id":"EtwpFindRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449652,"/size":364,"@id":"EtwpGetTimeZoneInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576776,"/size":120,"@id":"EtwpTrackRegBinaryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657216,"/size":32,"@id":"NtAlpcQueryInformationMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660576,"/size":32,"@id":"NtGetNextProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657232,"/size":32,"@id":"NtAlpcQueryInformationMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660592,"/size":32,"@id":"NtGetNextProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1037080,"/size":104,"@id":"RtlControlStackTraceDataBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528996,"/size":140,"@id":"RtlInitializeHeapGC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474536,"/size":288,"@id":"RtlpFreeActivationContextStackFrame"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":482612,"/size":348,"@id":"RtlpOpenImageFileOptionsKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267048,"/size":40,"@id":"SbGetContextDetailsById"}
 {"/cfg_edges":[],"/instructions":[],"/rva":913380,"/size":892,"@id":"WerEscalationLazyInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635120,"/size":96,"@id":"swscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635136,"/size":96,"@id":"swscanf_s"}

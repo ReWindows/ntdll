@@ -1,8 +1,8 @@
 {"/rva":1192032,"/size":0,"/vaddr":6443642976,"@id":"??_C@_1BK@GPANBIPD@?$AAM?$AAU?$AAS?$AAI?$AAC?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY?$AA?$AA@"}
 {"/rva":558048,"/size":80,"/vaddr":6443008992,"@id":"EtwEventWriteFull"}
 {"/rva":1015776,"/size":236,"/vaddr":6443466720,"@id":"GetNextWchar"}
-{"/rva":658016,"/size":0,"/vaddr":6443108960,"@id":"NtCreateDirectoryObject"}
-{"/rva":658400,"/size":0,"/vaddr":6443109344,"@id":"NtCreateMailslotFile"}
+{"/rva":658032,"/size":0,"/vaddr":6443108976,"@id":"NtCreateDirectoryObject"}
+{"/rva":658416,"/size":0,"/vaddr":6443109360,"@id":"NtCreateMailslotFile"}
 {"/rva":894576,"/size":32,"/vaddr":6443345520,"@id":"RtlAddVectoredContinueHandler"}
 {"/rva":411104,"/size":64,"/vaddr":6442862048,"@id":"RtlDeleteElementGenericTableAvl"}
 {"/rva":1008000,"/size":96,"/vaddr":6443458944,"@id":"RtlGetUmsCompletionListEvent"}
@@ -19,8 +19,8 @@
 {"/rva":892144,"/size":240,"/vaddr":6443343088,"@id":"RtlpQueryProcessDebugInformationRemote"}
 {"/rva":1011648,"/size":124,"/vaddr":6443462592,"@id":"RtlpReadProcessHeaps"}
 {"/procedure_size":39,"/rva":685465,"/size":39,"/vaddr":6443136409,"@id":"TppWorkInitialize$fin$0"}
-{"/rva":656896,"/size":32,"/vaddr":6443107840,"@id":"ZwAlpcDeletePortSection"}
-{"/rva":661024,"/size":32,"/vaddr":6443111968,"@id":"ZwLoadDriver"}
-{"/rva":662752,"/size":32,"/vaddr":6443113696,"@id":"ZwPropagationFailed"}
+{"/rva":656912,"/size":32,"/vaddr":6443107856,"@id":"ZwAlpcDeletePortSection"}
+{"/rva":661040,"/size":32,"/vaddr":6443111984,"@id":"ZwLoadDriver"}
+{"/rva":662768,"/size":32,"/vaddr":6443113712,"@id":"ZwPropagationFailed"}
 {"/rva":1175160,"/size":0,"/vaddr":6443626104,"@id":"__real@3f56c16c16c16967"}
-{"/rva":602432,"/size":16,"/vaddr":6443053376,"@id":"iswprint"}
+{"/rva":602448,"/size":16,"/vaddr":6443053392,"@id":"iswprint"}

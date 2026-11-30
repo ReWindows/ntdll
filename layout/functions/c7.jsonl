@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1108240,"/size":420,"@id":"EtwTraceEventInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691298,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280008,"/size":220,"@id":"LdrpInitializeGraphRecurse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662400,"/size":32,"@id":"NtOpenTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653552,"/size":32,"@id":"NtQueryDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662416,"/size":32,"@id":"NtOpenTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653568,"/size":32,"@id":"NtQueryDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397488,"/size":96,"@id":"RtlCompressBufferXpressHuff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006320,"/size":218,"@id":"RtlCreateUmsCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689929,"/size":38,"@id":"RtlDispatchAPC$fin$0"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1102992,"/size":368,"@id":"RtlpHpSegMgrCommitInitiate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1115428,"/size":156,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1119268,"/size":108,"@id":"StringCchCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590224,"/size":64,"@id":"_i64toa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590640,"/size":64,"@id":"_i64tow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590240,"/size":64,"@id":"_i64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590656,"/size":64,"@id":"_i64tow"}
