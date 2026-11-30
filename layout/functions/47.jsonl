@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":379420,"/size":164,"@id":"EtwpDequeueFreeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679968,"/size":32,"@id":"NtCreateKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681824,"/size":32,"@id":"NtWriteRequestData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1071460,"/size":164,"@id":"ResCDirectoryCreateAndPopulate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071452,"/size":164,"@id":"ResCDirectoryCreateAndPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923808,"/size":380,"@id":"RtlAddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522240,"/size":64,"@id":"RtlGetOwnerSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851264,"/size":520,"@id":"RtlNtPathNameToDosPathName"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":971660,"/size":68,"@id":"RtlpInitializeMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1001072,"/size":392,"@id":"RtlpMuiRegGetFallbackLanguageInfoByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697968,"/size":32,"@id":"XSaveCHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634416,"/size":432,"@id":"strncat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634224,"/size":432,"@id":"strncat"}

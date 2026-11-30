@@ -14,7 +14,7 @@
 {"/rva":400896,"/size":576,"/vaddr":6442851840,"@id":"RtlTimeToTimeFields"}
 {"/rva":47056,"/size":212,"/vaddr":6442498000,"@id":"RtlpComputeDllPath"}
 {"/rva":268588,"/size":584,"/vaddr":6442719532,"@id":"RtlpHpLfhSubsegmentCreate"}
-{"/rva":1022896,"/size":404,"/vaddr":6443473840,"@id":"RtlpHpProtectHeap"}
+{"/rva":1022880,"/size":404,"/vaddr":6443473824,"@id":"RtlpHpProtectHeap"}
 {"/rva":429800,"/size":296,"/vaddr":6442880744,"@id":"RtlpInsertAssemblyStorageMapEntry"}
 {"/rva":480568,"/size":168,"/vaddr":6442931512,"@id":"TpInitializePackage"}
 {"/rva":130592,"/size":1168,"/vaddr":6442581536,"@id":"TppPrepareDirectParams"}
@@ -22,6 +22,6 @@
 {"/rva":1368996,"/size":0,"/vaddr":6443819940,"@id":"__@@_PchSym_@00@nrmpvimvoUgsivzwklloUmgwooUwzbglmzUlyquivUznwGEUgkkOlyq@tp"}
 {"/rva":653408,"/size":2316,"/vaddr":6443104352,"@id":"_input_l"}
 {"/rva":617520,"/size":48,"/vaddr":6443068464,"@id":"_itoa"}
-{"/rva":632976,"/size":272,"/vaddr":6443083920,"@id":"sqrt"}
+{"/rva":632784,"/size":272,"/vaddr":6443083728,"@id":"sqrt"}
 {"/procedure_size":461,"/rva":637440,"/size":461,"/vaddr":6443088384,"@id":"tan_piby4"}
 {"/rva":663280,"/size":272,"/vaddr":6443114224,"@id":"wcsncpy_s"}

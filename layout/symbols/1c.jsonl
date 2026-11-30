@@ -12,7 +12,7 @@
 {"/rva":678128,"/size":16,"/vaddr":6443129072,"@id":"NtdllScrollBarWndProc_A"}
 {"/rva":849696,"/size":112,"/vaddr":6443300640,"@id":"RtlDisableThreadProfiling"}
 {"/rva":173952,"/size":236,"/vaddr":6442624896,"@id":"RtlRunOnceComplete"}
-{"/rva":1050592,"/size":356,"/vaddr":6443501536,"@id":"RtlSparseBitmapEnumerateBitmap"}
+{"/rva":1050432,"/size":356,"/vaddr":6443501376,"@id":"RtlSparseBitmapEnumerateBitmap"}
 {"/rva":992736,"/size":96,"/vaddr":6443443680,"@id":"RtlStdLogStackTrace"}
 {"/rva":527968,"/size":64,"/vaddr":6442978912,"@id":"RtlTimeToSecondsSince1980"}
 {"/rva":51408,"/size":340,"/vaddr":6442502352,"@id":"RtlpComputeDllPathWithOptions"}
@@ -25,4 +25,4 @@
 {"/rva":689936,"/size":32,"/vaddr":6443140880,"@id":"ZwReadOnlyEnlistment"}
 {"/rva":697872,"/size":96,"/vaddr":6443148816,"@id":"_alloca_probe"}
 {"/rva":1183728,"/size":0,"/vaddr":6443634672,"@id":"crc64Map32_"}
-{"/rva":632816,"/size":160,"/vaddr":6443083760,"@id":"sprintf"}
+{"/rva":632624,"/size":160,"/vaddr":6443083568,"@id":"sprintf"}

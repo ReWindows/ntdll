@@ -5,14 +5,14 @@
 {"/rva":692880,"/size":0,"/vaddr":6443143824,"@id":"NtUmsThreadYield"}
 {"/rva":98416,"/size":128,"/vaddr":6442549360,"@id":"RtlAnsiCharToUnicodeChar"}
 {"/rva":26224,"/size":176,"/vaddr":6442477168,"@id":"RtlSetSearchPathMode"}
-{"/rva":1048896,"/size":16,"/vaddr":6443499840,"@id":"RtlSparseBitmapCtxAreAllClear"}
+{"/rva":1048736,"/size":16,"/vaddr":6443499680,"@id":"RtlSparseBitmapCtxAreAllClear"}
 {"/rva":1077712,"/size":0,"/vaddr":6443528656,"@id":"RtlpDosDevicesPrefix"}
 {"/rva":109692,"/size":404,"/vaddr":6442560636,"@id":"RtlpFindNextActivationContextSection"}
 {"/rva":494524,"/size":140,"/vaddr":6442945468,"@id":"RtlpReferenceCurrentDirectory"}
 {"/rva":324656,"/size":180,"/vaddr":6442775600,"@id":"RtlpSparseBitmapCtxPrepareRanges"}
 {"/rva":34396,"/size":180,"/vaddr":6442485340,"@id":"SignalStartWerSvc"}
 {"/rva":1078224,"/size":0,"/vaddr":6443529168,"@id":"TppWorkpCleanupGroupMemberVFuncs"}
-{"/rva":1065060,"/size":1040,"/vaddr":6443516004,"@id":"_ResFindFirstFileExW"}
+{"/rva":1064900,"/size":1040,"/vaddr":6443515844,"@id":"_ResFindFirstFileExW"}
 {"/rva":1104016,"/size":0,"/vaddr":6443554960,"@id":"__real@3c7007887af0cbbc"}
 {"/rva":1108392,"/size":0,"/vaddr":6443559336,"@id":"__real@411e848000000000"}
 {"/procedure_size":81,"/rva":643564,"/size":81,"/vaddr":6443094508,"@id":"write_multi_char"}

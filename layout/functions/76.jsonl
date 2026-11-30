@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":688656,"/size":32,"@id":"NtPulseEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692816,"/size":32,"@id":"NtTraceControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863044,"/size":32,"@id":"NtdllpReallocateStringRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061060,"/size":172,"@id":"ResCRequestInitMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060900,"/size":172,"@id":"ResCRequestInitMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531664,"/size":32,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712809,"/size":43,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713240,"/size":39,"@id":"RtlDebugFreeHeap$fin$1"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217056,"/size":2724,"@id":"RtlUnwindEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169468,"/size":156,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328184,"/size":568,"@id":"RtlpHpAllocateHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1050948,"/size":180,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1050788,"/size":180,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1040736,"/size":64,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}

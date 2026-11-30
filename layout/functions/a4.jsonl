@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":690064,"/size":32,"@id":"NtRegisterProtocolAddressInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693104,"/size":32,"@id":"NtUnmapViewOfSectionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678448,"/size":16,"@id":"NtdllDialogWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1025316,"/size":344,"@id":"RtlDebugGetUserInfoHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025300,"/size":344,"@id":"RtlDebugGetUserInfoHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506928,"/size":256,"@id":"RtlDnsHostNameToComputerName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586784,"/size":64,"@id":"RtlEraseUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717618,"/size":29,"@id":"RtlSetIoCompletionCallback$fin$0"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":706144,"/size":16,"@id":"RtlpTargetCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716886,"/size":34,"@id":"TpReleasePool$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617424,"/size":32,"@id":"atol"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634224,"/size":192,"@id":"strlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634032,"/size":192,"@id":"strlen"}

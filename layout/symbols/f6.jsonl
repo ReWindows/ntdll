@@ -12,7 +12,7 @@
 {"/rva":686704,"/size":0,"/vaddr":6443137648,"@id":"NtImpersonateAnonymousToken"}
 {"/rva":510896,"/size":516,"/vaddr":6442961840,"@id":"RtlAcquirePrivilege"}
 {"/rva":437264,"/size":144,"/vaddr":6442888208,"@id":"RtlSidDominatesForTrust"}
-{"/rva":1054244,"/size":1620,"/vaddr":6443505188,"@id":"RtlStackDbStackAdd"}
+{"/rva":1054084,"/size":1620,"/vaddr":6443505028,"@id":"RtlStackDbStackAdd"}
 {"/rva":980384,"/size":436,"/vaddr":6443431328,"@id":"RtlpGetNtProductTypeFromRegistry"}
 {"/procedure_size":339,"/rva":981932,"/size":339,"/vaddr":6443432876,"@id":"RtlpHeapTrkDumpStacks"}
 {"/rva":465568,"/size":48,"/vaddr":6442916512,"@id":"RtlpHpSegVsAllocate"}

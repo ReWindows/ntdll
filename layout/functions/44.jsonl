@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":690576,"/size":32,"@id":"NtRevertContainerImpersonation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870688,"/size":16,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487552,"/size":64,"@id":"RtlFreeThreadActivationContextStack"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1050112,"/size":128,"@id":"RtlSparseBitmapCtxPrepareBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1049952,"/size":128,"@id":"RtlSparseBitmapCtxPrepareBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414848,"/size":96,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324476,"/size":56,"@id":"RtlpHpLargeAllocGetMetadata"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332812,"/size":100,"@id":"RtlpHpSizeHeapInternal"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":888944,"/size":48,"@id":"ShipAssertGetBufferInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547800,"/size":40,"@id":"TppCallbackPerformDeferredWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657968,"/size":320,"@id":"_makepath_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621568,"/size":80,"@id":"_wcslwr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621376,"/size":80,"@id":"_wcslwr"}

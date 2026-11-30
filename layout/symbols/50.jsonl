@@ -12,7 +12,7 @@
 {"/rva":989216,"/size":120,"/vaddr":6443440160,"@id":"Normalization__CanCombineWithStartFirstPair"}
 {"/rva":914464,"/size":32,"/vaddr":6443365408,"@id":"PfxInitialize"}
 {"/rva":915232,"/size":192,"/vaddr":6443366176,"@id":"RtlCopySidAndAttributesArray"}
-{"/procedure_size":30,"/rva":1025046,"/size":30,"/vaddr":6443475990,"@id":"RtlDebugCreateTagHeap$filt$0"}
+{"/procedure_size":30,"/rva":1025030,"/size":30,"/vaddr":6443475974,"@id":"RtlDebugCreateTagHeap$filt$0"}
 {"/rva":37504,"/size":116,"/vaddr":6442488448,"@id":"RtlDetermineDosPathNameType_U"}
 {"/procedure_size":278,"/rva":257980,"/size":278,"/vaddr":6442708924,"@id":"RtlGetNeutralFallback"}
 {"/rva":482144,"/size":288,"/vaddr":6442933088,"@id":"RtlInitializeExtendedContext"}
@@ -23,6 +23,6 @@
 {"/rva":521096,"/size":88,"/vaddr":6442972040,"@id":"RtlpHpSegSegmentInitialize"}
 {"/rva":999028,"/size":216,"/vaddr":6443449972,"@id":"RtlpMuiRegAddLanguageByName"}
 {"/rva":690864,"/size":32,"/vaddr":6443141808,"@id":"ZwSecureConnectPort"}
-{"/rva":1062488,"/size":304,"/vaddr":6443513432,"@id":"_ResCLoadFixedSize"}
+{"/rva":1062328,"/size":304,"/vaddr":6443513272,"@id":"_ResCLoadFixedSize"}
 {"/rva":652304,"/size":260,"/vaddr":6443103248,"@id":"_pow_special"}
 {"/rva":661136,"/size":48,"/vaddr":6443112080,"@id":"sprintf_s"}

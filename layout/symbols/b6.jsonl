@@ -6,8 +6,8 @@
 {"/rva":593956,"/size":908,"/vaddr":6443044900,"@id":"RtlDebugAllocateHeap"}
 {"/rva":521600,"/size":16,"/vaddr":6442972544,"@id":"RtlIdentifierAuthoritySid"}
 {"/rva":314192,"/size":144,"/vaddr":6442765136,"@id":"RtlpFindUCREntry"}
-{"/rva":1021308,"/size":872,"/vaddr":6443472252,"@id":"RtlpPrintErrorInformation"}
-{"/rva":1051620,"/size":936,"/vaddr":6443502564,"@id":"RtlpSparseBitmapCtxFindRunsFromRange"}
+{"/rva":1021292,"/size":872,"/vaddr":6443472236,"@id":"RtlpPrintErrorInformation"}
+{"/rva":1051460,"/size":936,"/vaddr":6443502404,"@id":"RtlpSparseBitmapCtxFindRunsFromRange"}
 {"/rva":888656,"/size":249,"/vaddr":6443339600,"@id":"ShipAssert"}
 {"/rva":888992,"/size":0,"/vaddr":6443339936,"@id":"ShipAssertMsgA"}
 {"/procedure_size":24,"/rva":712274,"/size":24,"/vaddr":6443163218,"@id":"TppPoolpReferenceGlobalPool$fin$1"}
@@ -16,4 +16,4 @@
 {"/rva":686000,"/size":32,"/vaddr":6443136944,"@id":"ZwFlushBuffersFileEx"}
 {"/rva":692656,"/size":32,"/vaddr":6443143600,"@id":"ZwSystemDebugControl"}
 {"/rva":1108232,"/size":0,"/vaddr":6443559176,"@id":"__real@0000000000000000"}
-{"/rva":631744,"/size":848,"/vaddr":6443082688,"@id":"qsort_s"}
+{"/rva":631552,"/size":848,"/vaddr":6443082496,"@id":"qsort_s"}

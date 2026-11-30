@@ -11,7 +11,7 @@
 {"/rva":933552,"/size":320,"/vaddr":6443384496,"@id":"RtlFindNextForwardRunClearCapped"}
 {"/rva":953344,"/size":448,"/vaddr":6443404288,"@id":"RtlIoEncodeMemIoResource"}
 {"/rva":359968,"/size":128,"/vaddr":6442810912,"@id":"RtlNormalizeString"}
-{"/rva":1049328,"/size":16,"/vaddr":6443500272,"@id":"RtlSparseBitmapCtxFindNextBitSet"}
+{"/rva":1049168,"/size":16,"/vaddr":6443500112,"@id":"RtlSparseBitmapCtxFindNextBitSet"}
 {"/procedure_size":125,"/rva":384716,"/size":125,"/vaddr":6442835660,"@id":"RtlStringVPrintfWorkerW"}
 {"/rva":1011888,"/size":20,"/vaddr":6443462832,"@id":"RtlpDebugPageHeapDestroy"}
 {"/rva":1002372,"/size":244,"/vaddr":6443453316,"@id":"RtlpMuiRegGetOrAddLangInfo"}
@@ -21,5 +21,5 @@
 {"/rva":685136,"/size":32,"/vaddr":6443136080,"@id":"ZwCreateWaitablePort"}
 {"/rva":687056,"/size":32,"/vaddr":6443138000,"@id":"ZwLoadKey"}
 {"/rva":658496,"/size":64,"/vaddr":6443109440,"@id":"_snscanf_s"}
-{"/rva":621052,"/size":180,"/vaddr":6443071996,"@id":"_vsnprintf_l"}
+{"/rva":620860,"/size":180,"/vaddr":6443071804,"@id":"_vsnprintf_l"}
 {"/rva":1207168,"/size":0,"/vaddr":6443658112,"@id":"szDynamicDaylightDisabled"}

@@ -13,9 +13,9 @@
 {"/rva":938384,"/size":32,"/vaddr":6443389328,"@id":"RtlGetNtGlobalFlags"}
 {"/rva":320064,"/size":64,"/vaddr":6442771008,"@id":"RtlTryEnterCriticalSection"}
 {"/rva":329220,"/size":32,"/vaddr":6442780164,"@id":"RtlpHpLargeLockAcquireShared"}
-{"/rva":1019252,"/size":128,"/vaddr":6443470196,"@id":"RtlpLogHeapAffinitySlotAssign"}
+{"/rva":1019236,"/size":128,"/vaddr":6443470180,"@id":"RtlpLogHeapAffinitySlotAssign"}
 {"/rva":457324,"/size":372,"/vaddr":6442908268,"@id":"RtlpQuerySecurityDescriptor"}
-{"/rva":1052556,"/size":632,"/vaddr":6443503500,"@id":"RtlpSparseBitmapCtxFindRunsInternal"}
+{"/rva":1052396,"/size":632,"/vaddr":6443503340,"@id":"RtlpSparseBitmapCtxFindRunsInternal"}
 {"/rva":569064,"/size":264,"/vaddr":6443020008,"@id":"RtlpSysVolTakeOwnership"}
 {"/rva":403060,"/size":324,"/vaddr":6442854004,"@id":"RtlpWakeSingle"}
 {"/rva":546160,"/size":0,"/vaddr":6442997104,"@id":"WinSqmAddToAverageDWORD"}

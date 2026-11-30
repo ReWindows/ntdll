@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":682256,"/size":32,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681056,"/size":32,"@id":"NtReadVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691472,"/size":32,"@id":"NtSetInformationKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029050,"/size":30,"@id":"RtlDebugZeroHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029034,"/size":30,"@id":"RtlDebugZeroHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13104,"/size":200,"@id":"RtlGetAppContainerParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269904,"/size":224,"@id":"RtlRunOnceBeginInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":941388,"/size":72,"@id":"RtlStringCchCopyW"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":716739,"/size":26,"@id":"TppCritSetThread$fin$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248968,"/size":160,"@id":"TppInitializeTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539768,"/size":248,"@id":"TppJobpRundownJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626048,"/size":288,"@id":"ceil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625856,"/size":288,"@id":"ceil"}
 {"/cfg_edges":[],"/instructions":[],"/rva":616816,"/size":48,"@id":"isalnum"}

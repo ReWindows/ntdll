@@ -12,7 +12,7 @@
 {"/rva":688656,"/size":0,"/vaddr":6443139600,"@id":"NtPulseEvent"}
 {"/rva":692816,"/size":0,"/vaddr":6443143760,"@id":"NtTraceControl"}
 {"/rva":863044,"/size":32,"/vaddr":6443313988,"@id":"NtdllpReallocateStringRoutine"}
-{"/rva":1061060,"/size":172,"/vaddr":6443512004,"@id":"ResCRequestInitMutex"}
+{"/rva":1060900,"/size":172,"/vaddr":6443511844,"@id":"ResCRequestInitMutex"}
 {"/rva":531664,"/size":32,"/vaddr":6442982608,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":712809,"/size":43,"/vaddr":6443163753,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/procedure_size":39,"/rva":713240,"/size":39,"/vaddr":6443164184,"@id":"RtlDebugFreeHeap$fin$1"}
@@ -23,7 +23,7 @@
 {"/rva":169468,"/size":156,"/vaddr":6442620412,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/rva":328184,"/size":568,"/vaddr":6442779128,"@id":"RtlpHpAllocateHeap"}
 {"/rva":1380400,"/size":0,"/vaddr":6443831344,"@id":"RtlpNumberOfProtectedHeaps"}
-{"/rva":1050948,"/size":180,"/vaddr":6443501892,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
+{"/rva":1050788,"/size":180,"/vaddr":6443501732,"@id":"RtlpSparseBitmapCtxAppendNextRangeToRun"}
 {"/rva":1040736,"/size":64,"/vaddr":6443491680,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
 {"/rva":683600,"/size":32,"/vaddr":6443134544,"@id":"ZwCancelTimer2"}
 {"/rva":687152,"/size":32,"/vaddr":6443138096,"@id":"ZwLockFile"}

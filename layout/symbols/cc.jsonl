@@ -15,7 +15,7 @@
 {"/rva":443376,"/size":208,"/vaddr":6442894320,"@id":"RtlUnicodeStringToOemString"}
 {"/rva":506280,"/size":104,"/vaddr":6442957224,"@id":"RtlpFunctionAddressTableEntry"}
 {"/rva":51088,"/size":320,"/vaddr":6442502032,"@id":"RtlpGetCachedPath"}
-{"/rva":1015248,"/size":164,"/vaddr":6443466192,"@id":"RtlpHpStackDbInitialize"}
+{"/rva":1015232,"/size":164,"/vaddr":6443466176,"@id":"RtlpHpStackDbInitialize"}
 {"/rva":999736,"/size":160,"/vaddr":6443450680,"@id":"RtlpMuiRegCreateStringPool"}
 {"/rva":895748,"/size":106,"/vaddr":6443346692,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/rva":131760,"/size":64,"/vaddr":6442582704,"@id":"TppWorkCallbackEpilog"}
@@ -23,4 +23,4 @@
 {"/rva":549088,"/size":0,"/vaddr":6443000032,"@id":"WinSqmCheckEscalationSetDWORD"}
 {"/rva":679648,"/size":32,"/vaddr":6443130592,"@id":"ZwEnumerateValueKey"}
 {"/rva":688720,"/size":32,"/vaddr":6443139664,"@id":"ZwQueryBootOptions"}
-{"/rva":627392,"/size":1096,"/vaddr":6443078336,"@id":"sin"}
+{"/rva":627200,"/size":1096,"/vaddr":6443078144,"@id":"sin"}

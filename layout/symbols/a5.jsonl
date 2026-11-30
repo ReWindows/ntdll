@@ -5,7 +5,7 @@
 {"/rva":879216,"/size":108,"/vaddr":6443330160,"@id":"AVrfpEnableHeapVerifier"}
 {"/rva":522700,"/size":144,"/vaddr":6442973644,"@id":"LdrpAddNodeServiceTag"}
 {"/procedure_size":27,"/rva":712304,"/size":27,"/vaddr":6443163248,"@id":"LdrpGetFromMUIMemCache$fin$0"}
-{"/rva":1048072,"/size":244,"/vaddr":6443499016,"@id":"ResCHitsFree"}
+{"/rva":1047920,"/size":244,"/vaddr":6443498864,"@id":"ResCHitsFree"}
 {"/rva":511792,"/size":96,"/vaddr":6442962736,"@id":"RtlGetSaclSecurityDescriptor"}
 {"/rva":383536,"/size":80,"/vaddr":6442834480,"@id":"RtlQueryPackageIdentity"}
 {"/rva":969472,"/size":48,"/vaddr":6443420416,"@id":"RtlSubtreeSuccessor"}
@@ -21,6 +21,6 @@
 {"/rva":1104088,"/size":0,"/vaddr":6443555032,"@id":"__real@3fdb2cb05bf9beff"}
 {"/rva":656144,"/size":10,"/vaddr":6443107088,"@id":"_set_fpsr"}
 {"/rva":701264,"/size":160,"/vaddr":6443152208,"@id":"_setjmp"}
-{"/rva":622160,"/size":52,"/vaddr":6443073104,"@id":"_wcstoui64"}
+{"/rva":621968,"/size":52,"/vaddr":6443072912,"@id":"_wcstoui64"}
 {"/rva":1078272,"/size":0,"/vaddr":6443529216,"@id":"g_SbModuleTable_RTL"}
-{"/rva":635888,"/size":96,"/vaddr":6443086832,"@id":"strstr"}
+{"/rva":635696,"/size":96,"/vaddr":6443086640,"@id":"strstr"}

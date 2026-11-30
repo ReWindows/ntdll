@@ -9,7 +9,7 @@
 {"/rva":212032,"/size":2320,"/vaddr":6442662976,"@id":"LdrpSnapModule"}
 {"/rva":682704,"/size":0,"/vaddr":6443133648,"@id":"NtAlpcAcceptConnectPort"}
 {"/rva":689808,"/size":0,"/vaddr":6443140752,"@id":"NtQueryWnfStateNameInformation"}
-{"/rva":1048316,"/size":108,"/vaddr":6443499260,"@id":"ResCKeHitsOpenMapping"}
+{"/rva":1048164,"/size":108,"/vaddr":6443499108,"@id":"ResCKeHitsOpenMapping"}
 {"/rva":549360,"/size":128,"/vaddr":6443000304,"@id":"RtlAddActionToRXact"}
 {"/rva":408672,"/size":16,"/vaddr":6442859616,"@id":"RtlDeregisterWait"}
 {"/rva":547216,"/size":140,"/vaddr":6442998160,"@id":"RtlDispatchAPC"}
@@ -19,7 +19,7 @@
 {"/rva":1380472,"/size":0,"/vaddr":6443831416,"@id":"RtlpHeapErrorHandlerThreshold"}
 {"/rva":258460,"/size":84,"/vaddr":6442709404,"@id":"RtlpHpLfhSubsegmentSetUnusedBytes"}
 {"/rva":1385440,"/size":0,"/vaddr":6443836384,"@id":"RtlpLeakHeapAddress"}
-{"/rva":1020872,"/size":140,"/vaddr":6443471816,"@id":"RtlpLogHeapSubSegmentFree"}
+{"/rva":1020856,"/size":140,"/vaddr":6443471800,"@id":"RtlpLogHeapSubSegmentFree"}
 {"/rva":948700,"/size":484,"/vaddr":6443399644,"@id":"RtlpSetMachineUILanguagesImmediate"}
 {"/procedure_size":100,"/rva":716277,"/size":100,"/vaddr":6443167221,"@id":"RtlpTpWaitCallback$fin$0"}
 {"/rva":37880,"/size":2764,"/vaddr":6442488824,"@id":"SHA256Transform"}

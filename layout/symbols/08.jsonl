@@ -4,7 +4,7 @@
 {"/rva":188680,"/size":132,"/vaddr":6442639624,"@id":"LdrpNotifyLoadOfGraph"}
 {"/rva":680928,"/size":0,"/vaddr":6443131872,"@id":"NtCloseObjectAuditAlarm"}
 {"/rva":692368,"/size":0,"/vaddr":6443143312,"@id":"NtShutdownSystem"}
-{"/rva":1068648,"/size":996,"/vaddr":6443519592,"@id":"ResCGetName"}
+{"/rva":1068488,"/size":996,"/vaddr":6443519432,"@id":"ResCGetName"}
 {"/rva":472160,"/size":352,"/vaddr":6442923104,"@id":"RtlAddAce"}
 {"/rva":253120,"/size":336,"/vaddr":6442704064,"@id":"RtlpConsoleFallbackNameFromLocaleName"}
 {"/rva":978524,"/size":276,"/vaddr":6443429468,"@id":"RtlpGetCustomCultureDataFromFile"}
@@ -14,5 +14,5 @@
 {"/rva":549088,"/size":0,"/vaddr":6443000032,"@id":"WinSqmCheckEscalationAddToStreamEx"}
 {"/rva":1108096,"/size":0,"/vaddr":6443559040,"@id":"__real@3e45798ee2308c3a"}
 {"/rva":1112024,"/size":0,"/vaddr":6443562968,"@id":"_d_max"}
-{"/rva":621232,"/size":28,"/vaddr":6443072176,"@id":"_vsnwprintf"}
+{"/rva":621040,"/size":28,"/vaddr":6443071984,"@id":"_vsnwprintf"}
 {"/rva":674052,"/size":2516,"/vaddr":6443124996,"@id":"_winput_s"}

@@ -16,7 +16,7 @@
 {"/rva":568624,"/size":440,"/vaddr":6443019568,"@id":"RtlExpandHashTable"}
 {"/rva":931888,"/size":848,"/vaddr":6443382832,"@id":"RtlFindClearBits"}
 {"/rva":559120,"/size":32,"/vaddr":6443010064,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/rva":1049136,"/size":192,"/vaddr":6443500080,"@id":"RtlSparseBitmapCtxCountBitsSet"}
+{"/rva":1048976,"/size":192,"/vaddr":6443499920,"@id":"RtlSparseBitmapCtxCountBitsSet"}
 {"/procedure_size":92,"/rva":442648,"/size":92,"/vaddr":6442893592,"@id":"RtlWideCharArrayCopyStringWorker#1"}
 {"/rva":318944,"/size":132,"/vaddr":6442769888,"@id":"RtlpHpLfhCacheEmpty"}
 {"/rva":591312,"/size":64,"/vaddr":6443042256,"@id":"RtlpNtCreateKey"}
@@ -26,7 +26,7 @@
 {"/procedure_size":149,"/rva":708061,"/size":149,"/vaddr":6443159005,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
 {"/rva":681440,"/size":32,"/vaddr":6443132384,"@id":"ZwFlushBuffersFile"}
 {"/rva":688592,"/size":32,"/vaddr":6443139536,"@id":"ZwPropagationComplete"}
-{"/rva":1063648,"/size":300,"/vaddr":6443514592,"@id":"_ResCreateFileMapping"}
-{"/rva":1067632,"/size":188,"/vaddr":6443518576,"@id":"_ResReadFile"}
+{"/rva":1063488,"/size":300,"/vaddr":6443514432,"@id":"_ResCreateFileMapping"}
+{"/rva":1067472,"/size":188,"/vaddr":6443518416,"@id":"_ResReadFile"}
 {"/rva":669860,"/size":100,"/vaddr":6443120804,"@id":"_sinput_s"}
 {"/procedure_size":322,"/rva":13304,"/size":322,"/vaddr":6442464248,"@id":"sxsisol_RespectDotLocal"}
