@@ -9,10 +9,10 @@
 {"/rva":1277132,"/size":0,"/vaddr":6443728076,"@id":"??_C@_15IDAJILIG@?$AAh?$AAc?$AA?$AA@"}
 {"/rva":1165848,"/size":0,"/vaddr":6443616792,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1168768,"/size":0,"/vaddr":6443619712,"@id":"GuidFormat"}
-{"/rva":875616,"/size":204,"/vaddr":6443326560,"@id":"LdrpIsSubstringFound"}
+{"/rva":875872,"/size":204,"/vaddr":6443326816,"@id":"LdrpIsSubstringFound"}
 {"/rva":463276,"/size":88,"/vaddr":6442914220,"@id":"LdrpLogError"}
-{"/rva":662672,"/size":0,"/vaddr":6443113616,"@id":"NtOpenMutant"}
-{"/rva":667984,"/size":0,"/vaddr":6443118928,"@id":"NtUnlockVirtualMemory"}
+{"/rva":662928,"/size":0,"/vaddr":6443113872,"@id":"NtOpenMutant"}
+{"/rva":668240,"/size":0,"/vaddr":6443119184,"@id":"NtUnlockVirtualMemory"}
 {"/rva":565248,"/size":344,"/vaddr":6443016192,"@id":"RtlCopyContext"}
 {"/rva":389648,"/size":3376,"/vaddr":6442840592,"@id":"RtlCreateHeap"}
 {"/rva":573376,"/size":480,"/vaddr":6443024320,"@id":"RtlExpandHashTable"}
@@ -23,8 +23,8 @@
 {"/rva":189464,"/size":136,"/vaddr":6442640408,"@id":"RtlpQueryInformationActivationContextBasicInformation"}
 {"/rva":558128,"/size":84,"/vaddr":6443009072,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":200896,"/size":112,"/vaddr":6442651840,"@id":"TpCancelAsyncIoOperation"}
-{"/procedure_size":149,"/rva":688412,"/size":149,"/vaddr":6443139356,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
-{"/rva":655936,"/size":32,"/vaddr":6443106880,"@id":"ZwFlushBuffersFile"}
-{"/rva":663376,"/size":32,"/vaddr":6443114320,"@id":"ZwPropagationComplete"}
+{"/procedure_size":149,"/rva":688668,"/size":149,"/vaddr":6443139612,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
+{"/rva":656192,"/size":32,"/vaddr":6443107136,"@id":"ZwFlushBuffersFile"}
+{"/rva":663632,"/size":32,"/vaddr":6443114576,"@id":"ZwPropagationComplete"}
 {"/rva":642764,"/size":104,"/vaddr":6443093708,"@id":"_sinput_s"}
 {"/procedure_size":190,"/rva":10844,"/size":190,"/vaddr":6442461788,"@id":"sxsisol_RespectDotLocal"}
