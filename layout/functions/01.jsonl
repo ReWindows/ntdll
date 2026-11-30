@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":660144,"/size":32,"@id":"NtCancelSynchronousIoFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664112,"/size":32,"@id":"NtModifyBootEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590704,"/size":292,"@id":"RtlCompactHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067663,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067732,"/size":104,"@id":"RtlDebugWalkHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067567,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067636,"/size":104,"@id":"RtlDebugWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257216,"/size":1536,"@id":"RtlFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569040,"/size":32,"@id":"RtlFreeOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170448,"/size":60,"@id":"RtlImageRvaToSection"}
@@ -14,11 +14,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431920,"/size":112,"@id":"RtlTryAcquireSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522876,"/size":116,"@id":"RtlpAddHeapToProtectedList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469892,"/size":60,"@id":"RtlpGetChainHead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059280,"/size":396,"@id":"RtlpHpTagContextGetTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059184,"/size":396,"@id":"RtlpHpTagContextGetTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493900,"/size":324,"@id":"RtlpHpVsSubsegmentCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482816,"/size":192,"@id":"RtlpQueueWaitBlockToSRWLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":951800,"/size":584,"@id":"RtlpValidRelativeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951704,"/size":584,"@id":"RtlpValidRelativeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6880,"/size":128,"@id":"TppETWCallbackDequeue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1039760,"/size":864,"@id":"_RtlpMuiRegAddBaseLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1039664,"/size":864,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595136,"/size":48,"@id":"ispunct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607696,"/size":48,"@id":"iswctype"}

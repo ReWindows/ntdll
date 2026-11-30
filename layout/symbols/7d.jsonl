@@ -1,5 +1,5 @@
-{"/rva":1260072,"/size":0,"/vaddr":6443711016,"@id":"??_C@_0CK@PEJIGGFF@Just?5allocated?5block?5at?5?$CFp?5for?5?$CF@"}
-{"/rva":1213112,"/size":0,"/vaddr":6443664056,"@id":"??_C@_1BM@FKNDABPG@?$AAL?$AAa?$AAr?$AAg?$AAe?$AAP?$AAa?$AAg?$AAe?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
+{"/rva":1260056,"/size":0,"/vaddr":6443711000,"@id":"??_C@_0CK@PEJIGGFF@Just?5allocated?5block?5at?5?$CFp?5for?5?$CF@"}
+{"/rva":1213096,"/size":0,"/vaddr":6443664040,"@id":"??_C@_1BM@FKNDABPG@?$AAL?$AAa?$AAr?$AAg?$AAe?$AAP?$AAa?$AAg?$AAe?$AAD?$AAL?$AAL?$AAs?$AA?$AA@"}
 {"/rva":1142504,"/size":0,"/vaddr":6443593448,"@id":"??_C@_1CM@FDDKAFMM@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?$AA@"}
 {"/rva":19264,"/size":208,"/vaddr":6442470208,"@id":"CsrAllocateCaptureBuffer"}
 {"/rva":223704,"/size":364,"/vaddr":6442674648,"@id":"EtwpCheckForPrivatePreEnable"}
@@ -17,11 +17,11 @@
 {"/rva":1431184,"/size":0,"/vaddr":6443882128,"@id":"RtlpHeapInvalidBreakPoint"}
 {"/procedure_size":92,"/rva":689376,"/size":92,"/vaddr":6443140320,"@id":"RtlpHpFreeWithExceptionProtection$filt$0"}
 {"/rva":389500,"/size":164,"/vaddr":6442840444,"@id":"RtlpHpLfhSubsegmentDecommitPages"}
-{"/rva":1049664,"/size":328,"/vaddr":6443500608,"@id":"RtlpHpStackTraceAllocRemove"}
-{"/rva":1017340,"/size":1312,"/vaddr":6443468284,"@id":"RtlpIsNameInExpressionPrivate"}
+{"/rva":1049568,"/size":328,"/vaddr":6443500512,"@id":"RtlpHpStackTraceAllocRemove"}
+{"/rva":1017244,"/size":1312,"/vaddr":6443468188,"@id":"RtlpIsNameInExpressionPrivate"}
 {"/rva":461648,"/size":40,"/vaddr":6442912592,"@id":"RtlpLockAtomTable"}
 {"/procedure_size":30,"/rva":654429,"/size":30,"/vaddr":6443105373,"@id":"RtlpLogHeapFailure$filt$0"}
-{"/rva":1056272,"/size":116,"/vaddr":6443507216,"@id":"RtlpLogHeapValidateEvent"}
+{"/rva":1056176,"/size":116,"/vaddr":6443507120,"@id":"RtlpLogHeapValidateEvent"}
 {"/rva":17452,"/size":52,"/vaddr":6442468396,"@id":"RtlpMuiRegFreeStringPool"}
 {"/rva":475268,"/size":364,"/vaddr":6442926212,"@id":"RtlpTreeDoubleRotateNodes"}
 {"/rva":72608,"/size":180,"/vaddr":6442523552,"@id":"TpReleaseWait"}

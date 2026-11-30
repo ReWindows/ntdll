@@ -1,9 +1,9 @@
-{"/rva":1208992,"/size":0,"/vaddr":6443659936,"@id":"??_C@_0EB@LPFJLIAB@Initializing?5a?5shim?5dependency?5?$CC@"}
+{"/rva":1211248,"/size":0,"/vaddr":6443662192,"@id":"??_C@_0EB@LPFJLIAB@Initializing?5a?5shim?5dependency?5?$CC@"}
 {"/rva":1146520,"/size":0,"/vaddr":6443597464,"@id":"??_C@_1BE@MCHPLFCF@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
-{"/rva":1207648,"/size":0,"/vaddr":6443658592,"@id":"??_C@_1CO@MHPIJHGD@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAn?$AAt?$AAr?$AAy?$AA?$AA@"}
-{"/rva":1218512,"/size":0,"/vaddr":6443669456,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1209904,"/size":0,"/vaddr":6443660848,"@id":"??_C@_1CO@MHPIJHGD@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAn?$AAt?$AAr?$AAy?$AA?$AA@"}
+{"/rva":1218496,"/size":0,"/vaddr":6443669440,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":1146568,"/size":0,"/vaddr":6443597512,"@id":"??_C@_1O@GBFINDKL@?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?$AA@"}
-{"/rva":1088544,"/size":96,"/vaddr":6443539488,"@id":"EtwpFindAndLockBufferForFlushing"}
+{"/rva":1088448,"/size":96,"/vaddr":6443539392,"@id":"EtwpFindAndLockBufferForFlushing"}
 {"/rva":83144,"/size":116,"/vaddr":6442534088,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/rva":127956,"/size":364,"/vaddr":6442578900,"@id":"LdrpResCompareResourceNames"}
 {"/rva":659504,"/size":0,"/vaddr":6443110448,"@id":"NtAlpcCreateSecurityContext"}
@@ -19,7 +19,7 @@
 {"/rva":586704,"/size":120,"/vaddr":6443037648,"@id":"RtlWow64GetSharedInfoProcess"}
 {"/rva":1430592,"/size":0,"/vaddr":6443881536,"@id":"RtlpAffinityState"}
 {"/rva":585536,"/size":508,"/vaddr":6443036480,"@id":"RtlpComputeMergedAcl2"}
-{"/rva":1094448,"/size":328,"/vaddr":6443545392,"@id":"RtlpTpIoCallback"}
+{"/rva":1094352,"/size":328,"/vaddr":6443545296,"@id":"RtlpTpIoCallback"}
 {"/rva":80352,"/size":112,"/vaddr":6442531296,"@id":"TpReleaseAlpcCompletion"}
 {"/rva":1126712,"/size":0,"/vaddr":6443577656,"@id":"TppTimerpTaskVFuncs"}
 {"/rva":663056,"/size":32,"/vaddr":6443114000,"@id":"ZwGetCurrentProcessorNumber"}

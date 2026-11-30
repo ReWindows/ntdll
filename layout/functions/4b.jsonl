@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512816,"/size":32,"@id":"RtlQuerySystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448352,"/size":160,"@id":"RtlWow64GetCpuAreaInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461688,"/size":56,"@id":"RtlpAtomMapAtomToHandleEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068152,"/size":32,"@id":"RtlpBreakPointHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1068056,"/size":32,"@id":"RtlpBreakPointHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292184,"/size":940,"@id":"RtlpFindAndCommitPages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402540,"/size":156,"@id":"RtlpHpLfhOwnerCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16448,"/size":188,"@id":"RtlpHpSegContextInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507836,"/size":24,"@id":"RtlpInitializeSecondLevelDir"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41712,"/size":368,"@id":"RtlpRemoveUserSubFromNameSub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1000696,"/size":560,"@id":"RtlpScanHeapAllocBlocks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":909108,"/size":220,"@id":"RtlpWnfMarkFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1000600,"/size":560,"@id":"RtlpScanHeapAllocBlocks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":909012,"/size":220,"@id":"RtlpWnfMarkFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595232,"/size":48,"@id":"isupper"}

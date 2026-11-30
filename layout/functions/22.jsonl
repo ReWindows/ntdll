@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":917216,"/size":96,"@id":"AlpcUnregisterCompletionListWorkerThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917120,"/size":96,"@id":"AlpcUnregisterCompletionListWorkerThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555220,"/size":188,"@id":"EtwpPreEnableEventApiCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670752,"/size":80,"@id":"KiUserCallForwarder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688013,"/size":26,"@id":"LdrpInitializeThread$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139436,"/size":476,"@id":"LdrpMapDllWithSectionHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667952,"/size":32,"@id":"NtSetDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":558432,"/size":32,"@id":"RtlFindMostSignificantBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961360,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1010688,"/size":928,"@id":"RtlHeapTrkInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961264,"/size":32,"@id":"RtlGetSystemBootStatusEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010592,"/size":928,"@id":"RtlHeapTrkInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6336,"/size":132,"@id":"RtlIsNormalizedString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357504,"/size":96,"@id":"RtlSetOwnerSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448224,"/size":128,"@id":"RtlWow64GetCurrentCpuArea"}
@@ -15,6 +15,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48480,"/size":324,"@id":"RtlpTpTimerCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87136,"/size":80,"@id":"RtlpTpTimerQueueRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51248,"/size":256,"@id":"TpAllocTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1092800,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1092704,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691328,"/size":76,"@id":"TpSimpleTryPost$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617720,"/size":56,"@id":"wcstolX"}
