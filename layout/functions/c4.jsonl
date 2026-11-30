@@ -1,14 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":470512,"/size":88,"@id":"AlpcGetHeaderSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470576,"/size":88,"@id":"AlpcGetHeaderSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1201188,"/size":500,"@id":"EtwpUpdateUmLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180968,"/size":56,"@id":"LdrControlFlowGuardXfgEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":881968,"/size":144,"@id":"LdrDeleteEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":969712,"/size":24,"@id":"LdrOpenImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":968246,"/size":27,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1101804,"/size":44,"@id":"NormBuffer__LastStartBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668832,"/size":32,"@id":"NtResumeProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670688,"/size":32,"@id":"NtSetWnfProcessNotificationEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668864,"/size":32,"@id":"NtResumeProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670720,"/size":32,"@id":"NtSetWnfProcessNotificationEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50852,"/size":108,"@id":"OpenGlobalizationUserSettingsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524496,"/size":32,"@id":"RtlAcquirePebLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524560,"/size":32,"@id":"RtlAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1077329,"/size":30,"@id":"RtlDebugWalkHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":992032,"/size":176,"@id":"RtlRunEncodeUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328376,"/size":148,"@id":"RtlpDecrementWnfSerializationGroup"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":423688,"/size":172,"@id":"RtlpHpVsSubsegmentCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1230224,"/size":164,"@id":"RtlpQueryDiskWriteConstraintPolicyByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":946440,"/size":504,"@id":"RtlpWow64SuspendProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588304,"/size":48,"@id":"iscntrl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618032,"/size":73,"@id":"write_char#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588368,"/size":48,"@id":"iscntrl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618096,"/size":73,"@id":"write_char#1"}

@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":552736,"/size":76,"@id":"EtwEventWriteFull"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552800,"/size":76,"@id":"EtwEventWriteFull"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1087092,"/size":236,"@id":"GetNextWchar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661728,"/size":32,"@id":"NtCreateDirectoryObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662144,"/size":32,"@id":"NtCreateMailslotFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661760,"/size":32,"@id":"NtCreateDirectoryObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662176,"/size":32,"@id":"NtCreateMailslotFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717520,"/size":32,"@id":"RtlAddVectoredContinueHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437488,"/size":64,"@id":"RtlDeleteElementGenericTableAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1062368,"/size":16,"@id":"RtlGetUmsCompletionListEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484432,"/size":844,"@id":"RtlGetUserInfoHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484496,"/size":844,"@id":"RtlGetUserInfoHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446592,"/size":112,"@id":"RtlInitEnumerationHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442832,"/size":44,"@id":"RtlIsCurrentProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304552,"/size":196,"@id":"RtlpExtendListLookup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1064352,"/size":100,"@id":"RtlpGetMemoryFlag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587504,"/size":64,"@id":"RtlpHeapZeroFastString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587568,"/size":64,"@id":"RtlpHeapZeroFastString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1138972,"/size":180,"@id":"RtlpHpRaiseFatalLimitError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407940,"/size":104,"@id":"RtlpHpTagDestroyHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1091348,"/size":244,"@id":"RtlpIsCustomLocale"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1065420,"/size":124,"@id":"RtlpReadProcessHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690047,"/size":39,"@id":"TppWorkInitialize$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1177224,"/size":84,"@id":"Xp10ScatteredNextBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601456,"/size":32,"@id":"iswprint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601520,"/size":32,"@id":"iswprint"}

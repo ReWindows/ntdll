@@ -1,5 +1,5 @@
 {"/rva":1275896,"/size":0,"/vaddr":6443726840,"@id":"??_C@_0BJ@IBPGLFND@minkernel?2ntdll?2ldrapi?4c@"}
-{"/rva":1419608,"/size":0,"/vaddr":6443870552,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
+{"/rva":1419672,"/size":0,"/vaddr":6443870616,"@id":"??_C@_0CB@GLGOFBN@heap_failure_lfh_bitmap_mismatc@"}
 {"/rva":1373680,"/size":0,"/vaddr":6443824624,"@id":"??_C@_0FK@DNJHCCOK@Function?5?$CFs?5raised?5exception?50x@"}
 {"/rva":1380672,"/size":0,"/vaddr":6443831616,"@id":"??_C@_0FO@OFLDABFF@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
 {"/rva":1374336,"/size":0,"/vaddr":6443825280,"@id":"??_C@_0N@OGEMJOHI@ReportEventW@"}
@@ -9,11 +9,11 @@
 {"/rva":186208,"/size":48,"/vaddr":6442637152,"@id":"LdrpCfgDispatchRoutineCallback"}
 {"/rva":177944,"/size":192,"/vaddr":6442628888,"@id":"LdrpFetchAddressOfSecurityCookie"}
 {"/rva":69864,"/size":72,"/vaddr":6442520808,"@id":"LdrpFreeUnicodeString"}
-{"/rva":519348,"/size":172,"/vaddr":6442970292,"@id":"LdrpLogRelativePathWithAlteredSearchError"}
-{"/rva":664512,"/size":0,"/vaddr":6443115456,"@id":"NtGetNotificationResourceManager"}
-{"/rva":655904,"/size":16,"/vaddr":6443106848,"@id":"NtdllHkINLPCWPSTRUCT_A"}
+{"/rva":519412,"/size":172,"/vaddr":6442970356,"@id":"LdrpLogRelativePathWithAlteredSearchError"}
+{"/rva":664544,"/size":0,"/vaddr":6443115488,"@id":"NtGetNotificationResourceManager"}
+{"/rva":655936,"/size":16,"/vaddr":6443106880,"@id":"NtdllHkINLPCWPSTRUCT_A"}
 {"/rva":988592,"/size":208,"/vaddr":6443439536,"@id":"PfxRemovePrefix"}
-{"/procedure_size":148,"/rva":493668,"/size":148,"/vaddr":6442944612,"@id":"ReadUlongFromKey"}
+{"/procedure_size":148,"/rva":493732,"/size":148,"/vaddr":6442944676,"@id":"ReadUlongFromKey"}
 {"/rva":1054160,"/size":336,"/vaddr":6443505104,"@id":"RtlCompareExchangePointerMapping"}
 {"/procedure_size":85,"/rva":693878,"/size":85,"/vaddr":6443144822,"@id":"RtlRegisterWait$fin$1"}
 {"/rva":1592840,"/size":0,"/vaddr":6444043784,"@id":"RtlpDphInitFailureFlags"}
@@ -24,7 +24,7 @@
 {"/rva":1204944,"/size":176,"/vaddr":6443655888,"@id":"TppDirectUnposted"}
 {"/procedure_size":48,"/rva":361280,"/size":48,"/vaddr":6442812224,"@id":"ValidateStringParameter"}
 {"/rva":353824,"/size":752,"/vaddr":6442804768,"@id":"XpressDoHuffmanPass"}
-{"/rva":664704,"/size":32,"/vaddr":6443115648,"@id":"ZwInitializeRegistry"}
+{"/rva":664736,"/size":32,"/vaddr":6443115680,"@id":"ZwInitializeRegistry"}
 {"/rva":1289376,"/size":0,"/vaddr":6443740320,"@id":"__newctype"}
 {"/rva":1288048,"/size":0,"/vaddr":6443738992,"@id":"__real@3f2a01a019e83e5c"}
-{"/rva":642432,"/size":2448,"/vaddr":6443093376,"@id":"_woutput_s"}
+{"/rva":642496,"/size":2448,"/vaddr":6443093440,"@id":"_woutput_s"}

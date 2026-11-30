@@ -3,15 +3,15 @@
 {"/rva":1375064,"/size":0,"/vaddr":6443826008,"@id":"??_C@_0CP@DCGNIHIC@AVRF?3?5Cannot?5load?5?$CFws?5from?5arbi@"}
 {"/rva":1296208,"/size":0,"/vaddr":6443747152,"@id":"??_C@_19LJDFFCJJ@?$AA?$CF?$AAs?$AA?$CF?$AAs@"}
 {"/rva":1330120,"/size":0,"/vaddr":6443781064,"@id":"??_C@_1O@MGHFGOKO@?$AAG?$AAa?$AAm?$AAi?$AAn?$AAg@"}
-{"/rva":658416,"/size":0,"/vaddr":6443109360,"@id":"NtDuplicateToken"}
-{"/rva":655584,"/size":16,"/vaddr":6443106528,"@id":"NtdllButtonWndProc_A"}
+{"/rva":658448,"/size":0,"/vaddr":6443109392,"@id":"NtDuplicateToken"}
+{"/rva":655616,"/size":16,"/vaddr":6443106560,"@id":"NtdllButtonWndProc_A"}
 {"/rva":248576,"/size":128,"/vaddr":6442699520,"@id":"RtlAllocateHeap"}
 {"/procedure_size":34,"/rva":1039923,"/size":34,"/vaddr":6443490867,"@id":"RtlCompactHeap$filt$0"}
 {"/rva":1257624,"/size":0,"/vaddr":6443708568,"@id":"RtlCompressBufferProcs"}
 {"/rva":11696,"/size":704,"/vaddr":6442462640,"@id":"RtlFindSetBits"}
-{"/rva":513488,"/size":64,"/vaddr":6442964432,"@id":"RtlGetNextEntryHashTable"}
+{"/rva":513552,"/size":64,"/vaddr":6442964496,"@id":"RtlGetNextEntryHashTable"}
 {"/rva":1092932,"/size":48,"/vaddr":6443543876,"@id":"RtlGuardIsExportSuppressedAddress"}
-{"/rva":652612,"/size":188,"/vaddr":6443103556,"@id":"RtlpEtcGetDwordFromPersistedState"}
+{"/rva":652644,"/size":188,"/vaddr":6443103588,"@id":"RtlpEtcGetDwordFromPersistedState"}
 {"/rva":1141920,"/size":92,"/vaddr":6443592864,"@id":"RtlpHpStackTraceHeapDisable"}
 {"/rva":41696,"/size":532,"/vaddr":6442492640,"@id":"RtlpMuiRegFreeRegistryInfo"}
 {"/rva":1136544,"/size":64,"/vaddr":6443587488,"@id":"RtlpNtSetValueKey"}
@@ -19,4 +19,4 @@
 {"/rva":952256,"/size":228,"/vaddr":6443403200,"@id":"WerpWaitForCrashReporting"}
 {"/rva":1256360,"/size":0,"/vaddr":6443707304,"@id":"__initiallocalestructinfo"}
 {"/rva":1310544,"/size":0,"/vaddr":6443761488,"@id":"crc32Map32_"}
-{"/rva":605984,"/size":192,"/vaddr":6443056928,"@id":"strcmp"}
+{"/rva":606048,"/size":192,"/vaddr":6443056992,"@id":"strcmp"}

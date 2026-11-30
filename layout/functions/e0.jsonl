@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":494784,"/size":432,"@id":"LdrpInitializePolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494848,"/size":432,"@id":"LdrpInitializePolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150704,"/size":448,"@id":"LdrpLoadDependentModuleA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658768,"/size":32,"@id":"NtCreateProcessEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667680,"/size":32,"@id":"NtQueryQuotaInformationFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656176,"/size":16,"@id":"NtdllDialogWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658800,"/size":32,"@id":"NtCreateProcessEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667712,"/size":32,"@id":"NtQueryQuotaInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656208,"/size":16,"@id":"NtdllDialogWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1220528,"/size":96,"@id":"PsspDumpObject_Section"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1215264,"/size":97,"@id":"PsspSampleCounters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698250,"/size":18,"@id":"RtlCreateUserStack$filt$1"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82608,"/size":80,"@id":"RtlIsCapabilitySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39712,"/size":44,"@id":"RtlIsMultiSessionSku"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335648,"/size":256,"@id":"RtlLockModuleSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492720,"/size":160,"@id":"RtlQueryInformationAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492784,"/size":160,"@id":"RtlQueryInformationAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":416,"@id":"RtlQueryProcessDebugInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1110944,"/size":16,"@id":"RtlUnsubscribeFromFeatureUsageNotifications"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698831,"/size":221,"@id":"RtlValidateHeap$fin$1"}

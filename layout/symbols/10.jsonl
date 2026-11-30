@@ -5,8 +5,8 @@
 {"/rva":8412,"/size":168,"/vaddr":6442459356,"@id":"EtwpGetUmProcessImageInfo"}
 {"/procedure_size":27,"/rva":699097,"/size":27,"/vaddr":6443150041,"@id":"LdrFlushAlternateResourceModules$fin$0"}
 {"/rva":1331888,"/size":0,"/vaddr":6443782832,"@id":"NormalYearDaysPrecedingMonth"}
-{"/rva":655424,"/size":16,"/vaddr":6443106368,"@id":"NtdllMenuWndProc_A"}
-{"/rva":579440,"/size":112,"/vaddr":6443030384,"@id":"RtlDeleteRegistryValue"}
+{"/rva":655456,"/size":16,"/vaddr":6443106400,"@id":"NtdllMenuWndProc_A"}
+{"/rva":579504,"/size":112,"/vaddr":6443030448,"@id":"RtlDeleteRegistryValue"}
 {"/rva":171584,"/size":136,"/vaddr":6442622528,"@id":"RtlLockHeap"}
 {"/rva":89288,"/size":120,"/vaddr":6442540232,"@id":"RtlStringCchLengthW"}
 {"/rva":1005088,"/size":1324,"/vaddr":6443456032,"@id":"RtlpConvertRelativeToAbsoluteSecurityAttribute"}
@@ -16,8 +16,8 @@
 {"/rva":953248,"/size":12,"/vaddr":6443404192,"@id":"ShipAssertMsgW"}
 {"/rva":208824,"/size":444,"/vaddr":6442659768,"@id":"TppCleanupGroupMemberDestroy"}
 {"/rva":1176620,"/size":516,"/vaddr":6443627564,"@id":"Xp10ScatteredCopyBits"}
-{"/rva":661696,"/size":32,"/vaddr":6443112640,"@id":"ZwCreateDebugObject"}
-{"/rva":670976,"/size":32,"/vaddr":6443121920,"@id":"ZwSuspendProcess"}
-{"/rva":588736,"/size":32,"/vaddr":6443039680,"@id":"_atoi64"}
-{"/rva":592332,"/size":96,"/vaddr":6443043276,"@id":"_vscprintf_helper"}
+{"/rva":661728,"/size":32,"/vaddr":6443112672,"@id":"ZwCreateDebugObject"}
+{"/rva":671008,"/size":32,"/vaddr":6443121952,"@id":"ZwSuspendProcess"}
+{"/rva":588800,"/size":32,"/vaddr":6443039744,"@id":"_atoi64"}
+{"/rva":592396,"/size":96,"/vaddr":6443043340,"@id":"_vscprintf_helper"}
 {"/rva":1308496,"/size":0,"/vaddr":6443759440,"@id":"crc32Map1_"}

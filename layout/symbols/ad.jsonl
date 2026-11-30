@@ -3,13 +3,13 @@
 {"/rva":1201688,"/size":340,"/vaddr":6443652632,"@id":"EtwpAddDebugInfoEvents"}
 {"/rva":1136620,"/size":132,"/vaddr":6443587564,"@id":"GetUCBytes"}
 {"/rva":331588,"/size":108,"/vaddr":6442782532,"@id":"LdrpReleaseLoaderLock"}
-{"/rva":663232,"/size":0,"/vaddr":6443114176,"@id":"NtDeleteFile"}
+{"/rva":663264,"/size":0,"/vaddr":6443114208,"@id":"NtDeleteFile"}
 {"/rva":1063248,"/size":192,"/vaddr":6443514192,"@id":"RtlDeregisterSecureMemoryCacheCallback"}
-{"/rva":532352,"/size":52,"/vaddr":6442983296,"@id":"RtlInitializeHandleTable"}
+{"/rva":532416,"/size":52,"/vaddr":6442983360,"@id":"RtlInitializeHandleTable"}
 {"/rva":81128,"/size":104,"/vaddr":6442532072,"@id":"RtlStringCbCopyW"}
 {"/rva":289060,"/size":312,"/vaddr":6442740004,"@id":"RtlpDecommitBlock"}
-{"/rva":653156,"/size":232,"/vaddr":6443104100,"@id":"RtlpGetPersistedRegistryLocation"}
+{"/rva":653188,"/size":232,"/vaddr":6443104132,"@id":"RtlpGetPersistedRegistryLocation"}
 {"/rva":270800,"/size":576,"/vaddr":6442721744,"@id":"RtlpReAllocateHeapInternal"}
 {"/rva":390404,"/size":108,"/vaddr":6442841348,"@id":"StringCbPrintfW"}
-{"/rva":546240,"/size":556,"/vaddr":6442997184,"@id":"TpReleasePool"}
+{"/rva":546304,"/size":556,"/vaddr":6442997248,"@id":"TpReleasePool"}
 {"/procedure_size":48,"/rva":697586,"/size":48,"/vaddr":6443148530,"@id":"TppCritSetThread$fin$1"}

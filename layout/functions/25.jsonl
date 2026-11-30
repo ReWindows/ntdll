@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":518320,"/size":240,"@id":"AlpcFreeCompletionListMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518384,"/size":240,"@id":"AlpcFreeCompletionListMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105328,"/size":288,"@id":"ApiSetResolveToHost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1100872,"/size":48,"@id":"ComposeHangulLV"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477856,"/size":256,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554768,"/size":176,"@id":"EtwEventWriteNoRegistration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477920,"/size":256,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554832,"/size":176,"@id":"EtwEventWriteNoRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888072,"/size":975,"@id":"LdrQueryProcessModuleInformationEx2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":905272,"/size":152,"@id":"LdrpInitializeNlsInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174068,"/size":532,"@id":"LdrpResolveDllName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565308,"/size":100,"@id":"NormBuffer__AppendEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662112,"/size":32,"@id":"NtCreateLowBoxToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565372,"/size":100,"@id":"NormBuffer__AppendEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662144,"/size":32,"@id":"NtCreateLowBoxToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1223960,"/size":180,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1157872,"/size":272,"@id":"RtlCompressBufferLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67552,"/size":64,"@id":"RtlEqualSid"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":933196,"/size":272,"@id":"RtlpQueryProcessMachine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1206720,"/size":156,"@id":"RtlpTpETWCallbackStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1177308,"/size":132,"@id":"Xp10ScatteredReadBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629660,"/size":325,"@id":"xtow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629724,"/size":325,"@id":"xtow_s"}

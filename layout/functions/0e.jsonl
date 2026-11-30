@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":694334,"/size":29,"@id":"LdrUnlockLoaderLock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":892256,"/size":704,"@id":"LdrpCgLogFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":889984,"/size":432,"@id":"LdrpQueryCurrentPatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656368,"/size":32,"@id":"NtAcceptConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659184,"/size":16,"@id":"NtQuerySystemTime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658640,"/size":32,"@id":"NtQueryVolumeInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656400,"/size":32,"@id":"NtAcceptConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659216,"/size":16,"@id":"NtQuerySystemTime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658672,"/size":32,"@id":"NtQueryVolumeInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445856,"/size":32,"@id":"RtlAbsoluteToSelfRelativeSD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676448,"/size":112,"@id":"RtlGetCurrentProcessorNumberEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676480,"/size":112,"@id":"RtlGetCurrentProcessorNumberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1042432,"/size":1031,"@id":"RtlSetUserFlagsHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1029872,"/size":528,"@id":"RtlpConvertCultureNamesToLCIDs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1241176,"/size":108,"@id":"RtlpFcQueryAllFeatureConfigurationsFromBufferSet"}
@@ -19,6 +19,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202252,"/size":164,"@id":"TppPHExtractMin"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1177440,"/size":128,"@id":"Xp10SortHuffmanSymbols"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354576,"/size":944,"@id":"XpressBuildHuffmanEncodings"}
-{"/cfg_edges":[],"/instructions":[],"/rva":608928,"/size":712,"@id":"tan"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610176,"/size":112,"@id":"toupper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644880,"/size":64,"@id":"write_char#3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608992,"/size":712,"@id":"tan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610240,"/size":112,"@id":"toupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644944,"/size":64,"@id":"write_char#3"}

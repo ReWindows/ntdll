@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":892208,"/size":48,"@id":"CastGuardTelemetryInitOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":687785,"/size":27,"@id":"LdrpGetLoadAsEntry$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920732,"/size":72,"@id":"LdrpLockTlsDelayedReclaimTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659488,"/size":32,"@id":"NtAccessCheckByTypeResultList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660512,"/size":32,"@id":"NtAlpcDisconnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666144,"/size":32,"@id":"NtOpenSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":667744,"/size":32,"@id":"NtQuerySecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659520,"/size":32,"@id":"NtAccessCheckByTypeResultList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660544,"/size":32,"@id":"NtAlpcDisconnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666176,"/size":32,"@id":"NtOpenSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667776,"/size":32,"@id":"NtQuerySecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":877216,"/size":48,"@id":"RtlDosLongPathNameToRelativeNtPathName_U_WithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1016704,"/size":912,"@id":"RtlFindSetBitsAndClearEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72432,"/size":1676,"@id":"RtlGetThreadPreferredUILanguages"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203376,"/size":64,"@id":"TpIsTimerSet"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215352,"/size":120,"@id":"TppTimerpValidateTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1175836,"/size":348,"@id":"Xp10ReadMtfHeader"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638388,"/size":244,"@id":"_soutput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638452,"/size":244,"@id":"_soutput_s"}

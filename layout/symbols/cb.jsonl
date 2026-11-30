@@ -1,5 +1,5 @@
 {"/rva":1282288,"/size":0,"/vaddr":6443733232,"@id":"??_C@_02MOLJINC@?3?3@"}
-{"/rva":1419360,"/size":0,"/vaddr":6443870304,"@id":"??_C@_0BM@KBPKEJM@heap_failure_buffer_overrun@"}
+{"/rva":1419288,"/size":0,"/vaddr":6443870232,"@id":"??_C@_0BM@KBPKEJM@heap_failure_buffer_overrun@"}
 {"/rva":1387808,"/size":0,"/vaddr":6443838752,"@id":"??_C@_0BO@POGOFHC@?5NumberOfWaitingShared?5?$DN?5?$CFlx?6@"}
 {"/rva":1371048,"/size":0,"/vaddr":6443821992,"@id":"??_C@_0DE@PKMNOJFL@Failed?5to?5allocated?5memory?5for?5@"}
 {"/rva":1374744,"/size":0,"/vaddr":6443825688,"@id":"??_C@_0DP@PIHFAALA@AVRF?3?5?$CFws?3?5pid?50x?$CFX?3?5flags?50x?$CFX@"}
@@ -7,8 +7,8 @@
 {"/rva":1260304,"/size":0,"/vaddr":6443711248,"@id":"?KeyPath@?1??RtlpGetLocaleDataKey@@9@9"}
 {"/rva":389384,"/size":312,"/vaddr":6442840328,"@id":"EtwpQueryUmLogger"}
 {"/rva":186256,"/size":44,"/vaddr":6442637200,"@id":"LdrpCfgCheckRoutineCallback"}
-{"/rva":662272,"/size":0,"/vaddr":6443113216,"@id":"NtCreatePartition"}
-{"/rva":662464,"/size":0,"/vaddr":6443113408,"@id":"NtCreateProfileEx"}
+{"/rva":662304,"/size":0,"/vaddr":6443113248,"@id":"NtCreatePartition"}
+{"/rva":662496,"/size":0,"/vaddr":6443113440,"@id":"NtCreateProfileEx"}
 {"/procedure_size":38,"/rva":697745,"/size":38,"/vaddr":6443148689,"@id":"RtlDuplicateUnicodeString$fin$0"}
 {"/rva":392388,"/size":144,"/vaddr":6442843332,"@id":"RtlpHpLfhContextCompact"}
 {"/rva":1234216,"/size":100,"/vaddr":6443685160,"@id":"RtlpStackDbRefCountIncrement"}
@@ -17,8 +17,8 @@
 {"/rva":1254688,"/size":0,"/vaddr":6443705632,"@id":"TppJobpCleanupGroupMemberVFuncs"}
 {"/procedure_size":26,"/rva":691081,"/size":26,"/vaddr":6443142025,"@id":"TppWorkerThread$filt$11"}
 {"/rva":1376920,"/size":0,"/vaddr":6443827864,"@id":"WNF_WER_SERVICE_START"}
-{"/rva":661088,"/size":32,"/vaddr":6443112032,"@id":"ZwChangeProcessState"}
-{"/rva":664736,"/size":32,"/vaddr":6443115680,"@id":"ZwInitiatePowerAction"}
+{"/rva":661120,"/size":32,"/vaddr":6443112064,"@id":"ZwChangeProcessState"}
+{"/rva":664768,"/size":32,"/vaddr":6443115712,"@id":"ZwInitiatePowerAction"}
 {"/rva":1238352,"/size":112,"/vaddr":6443689296,"@id":"_BuildStandardOverlayFilePath"}
 {"/rva":726756,"/size":158,"/vaddr":6443177700,"@id":"_GetOverlayPackagePathFromKey"}
 {"/rva":726914,"/size":126,"/vaddr":6443177858,"@id":"_GetOverlayPackageTypeFromKey"}

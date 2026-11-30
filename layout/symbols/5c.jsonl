@@ -4,11 +4,11 @@
 {"/rva":1367352,"/size":0,"/vaddr":6443818296,"@id":"AeSbContextUpdateEvent"}
 {"/rva":165896,"/size":600,"/vaddr":6442616840,"@id":"LdrpInitializeThread"}
 {"/rva":1573728,"/size":0,"/vaddr":6444024672,"@id":"LdrpLoaderLock"}
-{"/rva":658832,"/size":0,"/vaddr":6443109776,"@id":"NtIsProcessInJob"}
-{"/rva":657840,"/size":0,"/vaddr":6443108784,"@id":"NtOpenProcessTokenEx"}
+{"/rva":658864,"/size":0,"/vaddr":6443109808,"@id":"NtIsProcessInJob"}
+{"/rva":657872,"/size":0,"/vaddr":6443108816,"@id":"NtOpenProcessTokenEx"}
 {"/procedure_size":107,"/rva":1221360,"/size":107,"/vaddr":6443672304,"@id":"PsspHandleStreamSizeCalculator"}
 {"/rva":409048,"/size":128,"/vaddr":6442859992,"@id":"RtlCSparseBitmapBitmaskRead"}
-{"/rva":492880,"/size":224,"/vaddr":6442943824,"@id":"RtlConvertDeviceFamilyInfoToString"}
+{"/rva":492944,"/size":224,"/vaddr":6442943888,"@id":"RtlConvertDeviceFamilyInfoToString"}
 {"/rva":926000,"/size":224,"/vaddr":6443376944,"@id":"RtlDeNormalizeProcessParams"}
 {"/rva":34784,"/size":48,"/vaddr":6442485728,"@id":"RtlDosPathNameToRelativeNtPathName_U"}
 {"/rva":453424,"/size":224,"/vaddr":6442904368,"@id":"RtlGUIDFromString"}
@@ -21,6 +21,6 @@
 {"/rva":1128016,"/size":100,"/vaddr":6443578960,"@id":"RtlpMuiRegResizeLanguages"}
 {"/rva":74972,"/size":192,"/vaddr":6442525916,"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"}
 {"/rva":1586896,"/size":0,"/vaddr":6444037840,"@id":"RtlpUnloadEventTraceExNumber"}
-{"/rva":543344,"/size":0,"/vaddr":6442994288,"@id":"WinSqmSetDWORD"}
-{"/rva":588592,"/size":48,"/vaddr":6443039536,"@id":"isspace"}
-{"/rva":602640,"/size":64,"/vaddr":6443053584,"@id":"memchr"}
+{"/rva":543408,"/size":0,"/vaddr":6442994352,"@id":"WinSqmSetDWORD"}
+{"/rva":588656,"/size":48,"/vaddr":6443039600,"@id":"isspace"}
+{"/rva":602704,"/size":64,"/vaddr":6443053648,"@id":"memchr"}

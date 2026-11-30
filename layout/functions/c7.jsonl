@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1197760,"/size":416,"@id":"EtwTraceEventInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699232,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447404,"/size":200,"@id":"LdrpInitializeGraphRecurse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476280,"/size":164,"@id":"LdrpInitializeInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476344,"/size":164,"@id":"LdrpInitializeInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":895572,"/size":588,"@id":"LdrpLogEtwHotPatchStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661664,"/size":32,"@id":"NtCreateCrossVmMutant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666304,"/size":32,"@id":"NtOpenTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656976,"/size":32,"@id":"NtQueryDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661696,"/size":32,"@id":"NtCreateCrossVmMutant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666336,"/size":32,"@id":"NtOpenTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657008,"/size":32,"@id":"NtQueryDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351632,"/size":112,"@id":"RtlCompressBufferXpressHuff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1062224,"/size":16,"@id":"RtlCreateUmsCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697789,"/size":38,"@id":"RtlDispatchAPC$fin$0"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1191564,"/size":380,"@id":"RtlpHpSegMgrCommitInitiate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1206564,"/size":156,"@id":"RtlpTpETWCallbackEnqueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1211480,"/size":120,"@id":"StringCchCopyNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":588848,"/size":64,"@id":"_i64toa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589376,"/size":64,"@id":"_i64tow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588912,"/size":64,"@id":"_i64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589440,"/size":64,"@id":"_i64tow"}
