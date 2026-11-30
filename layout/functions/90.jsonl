@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":332752,"/size":240,"@id":"EtwEventWriteEndScenario"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340664,"/size":60,"@id":"EtwpFreeRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668650,"/size":29,"@id":"LdrpInitializeThread$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668714,"/size":29,"@id":"LdrpInitializeThread$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345024,"/size":316,"@id":"LdrpIsReparsePoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844240,"/size":168,"@id":"LdrpIssueEnclaveCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844304,"/size":168,"@id":"LdrpIssueEnclaveCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459096,"/size":240,"@id":"LdrpMapDllRetry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61108,"/size":184,"@id":"LdrpMultiSZCchLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648160,"/size":32,"@id":"NtOpenJobObject"}
@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":649632,"/size":32,"@id":"NtQueryInformationTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390688,"/size":320,"@id":"RtlAcquireResourceExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281540,"/size":1668,"@id":"RtlpDeCommitFreeBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066500,"/size":76,"@id":"RtlpDestroyExecutionRequiredRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066564,"/size":76,"@id":"RtlpDestroyExecutionRequiredRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486036,"/size":428,"@id":"RtlpDetermineDosPathNameType4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24288,"/size":48,"@id":"RtlpInitializeLangRegistryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200188,"/size":128,"@id":"RtlpTpRevertCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208368,"/size":412,"@id":"TppSimplepExecuteCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671015,"/size":283,"@id":"TppWorkerThread$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671079,"/size":283,"@id":"TppWorkerThread$fin$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622128,"/size":272,"@id":"wcstok_s"}

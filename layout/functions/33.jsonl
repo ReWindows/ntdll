@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":854524,"/size":224,"@id":"LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854588,"/size":224,"@id":"LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652256,"/size":32,"@id":"NtSetIntervalProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657456,"/size":128,"@id":"RtlCompareMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881920,"/size":16,"@id":"RtlDeCommitDebugInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657488,"/size":128,"@id":"RtlCompareMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881984,"/size":16,"@id":"RtlDeCommitDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334048,"/size":1776,"@id":"RtlFormatMessageEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125664,"/size":420,"@id":"RtlInitializeExtendedContext2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881936,"/size":354,"@id":"RtlQueryProcessBackTraceInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882000,"/size":354,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457820,"/size":52,"@id":"RtlRemoveInvertedFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962784,"/size":64,"@id":"RtlRestoreSystemBootStatusDefaults"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962848,"/size":64,"@id":"RtlRestoreSystemBootStatusDefaults"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436084,"/size":156,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280552,"/size":456,"@id":"RtlpHpSegSizeInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470284,"/size":104,"@id":"RtlpOpenBaseImageFileOptionsKeyEx"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":514672,"/size":484,"@id":"TpAllocJobNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405024,"/size":268,"@id":"TppPoolUpdateNodeRelation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526180,"/size":60,"@id":"ValidateStd3Range"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1052980,"/size":77,"@id":"_SafeReallocBlob"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1053044,"/size":77,"@id":"_SafeReallocBlob"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599144,"/size":72,"@id":"__except_validate_jump_buffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635436,"/size":180,"@id":"_ungetwc_nolock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621440,"/size":144,"@id":"wcscpy_s"}

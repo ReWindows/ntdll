@@ -11,12 +11,12 @@
 {"/rva":649184,"/size":0,"/vaddr":6443100128,"@id":"NtQueryBootOptions"}
 {"/rva":652608,"/size":0,"/vaddr":6443103552,"@id":"NtSetSystemPowerState"}
 {"/rva":560848,"/size":32,"/vaddr":6443011792,"@id":"RtlCompressWorkSpaceSizeXpressLz"}
-{"/rva":1008880,"/size":1168,"/vaddr":6443459824,"@id":"RtlGenerate8dot3Name"}
+{"/rva":1008944,"/size":1168,"/vaddr":6443459888,"@id":"RtlGenerate8dot3Name"}
 {"/rva":59160,"/size":168,"/vaddr":6442510104,"@id":"RtlpApplyAclToObject"}
 {"/rva":637264,"/size":756,"/vaddr":6443088208,"@id":"RtlpHpVsContextGrowInPlace"}
 {"/rva":1150928,"/size":0,"/vaddr":6443601872,"@id":"RtlpMemoryZoneCriticalRoutines"}
 {"/rva":421036,"/size":164,"/vaddr":6442871980,"@id":"RtlpPopulateContext"}
-{"/procedure_size":27,"/rva":676823,"/size":27,"/vaddr":6443127767,"@id":"TppPoolpFree$fin$0"}
+{"/procedure_size":27,"/rva":676887,"/size":27,"/vaddr":6443127831,"@id":"TppPoolpFree$fin$0"}
 {"/rva":438824,"/size":88,"/vaddr":6442889768,"@id":"WerpPathTail"}
 {"/rva":542484,"/size":28,"/vaddr":6442993428,"@id":"Wow64LdrpInitialize"}
 {"/rva":653056,"/size":32,"/vaddr":6443104000,"@id":"ZwStopProfile"}

@@ -2,7 +2,7 @@
 {"/rva":1284152,"/size":0,"/vaddr":6443735096,"@id":"??_C@_0O@CPHFHPH@SegmentCommit@"}
 {"/rva":1190920,"/size":0,"/vaddr":6443641864,"@id":"??_C@_19EJGOEFGP@?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":1195136,"/size":0,"/vaddr":6443646080,"@id":"??_C@_1BA@NGJEKKJM@?$AAM?$AAe?$AAd?$AAi?$AAc?$AAa?$AAl@"}
-{"/rva":1288072,"/size":0,"/vaddr":6443739016,"@id":"??_C@_1M@JJBFPLJB@?$AAE?$AAv?$AAe?$AAn?$AAt@"}
+{"/rva":1288056,"/size":0,"/vaddr":6443739000,"@id":"??_C@_1M@JJBFPLJB@?$AAE?$AAv?$AAe?$AAn?$AAt@"}
 {"/rva":1461928,"/size":0,"/vaddr":6443912872,"@id":"AVrfpVerifierStopMessageFunction"}
 {"/rva":17972,"/size":232,"/vaddr":6442468916,"@id":"EtwpGetNextAvailableLoggerId"}
 {"/rva":173036,"/size":356,"/vaddr":6442623980,"@id":"LdrpCompleteMapModule"}
@@ -10,14 +10,14 @@
 {"/rva":647232,"/size":0,"/vaddr":6443098176,"@id":"NtIsSystemResumeAutomatic"}
 {"/rva":647552,"/size":0,"/vaddr":6443098496,"@id":"NtLockRegistryKey"}
 {"/rva":653088,"/size":0,"/vaddr":6443104032,"@id":"NtSubscribeWnfStateChange"}
-{"/procedure_size":687,"/rva":1124192,"/size":687,"/vaddr":6443575136,"@id":"PsspWalkHandleTable"}
+{"/procedure_size":687,"/rva":1124256,"/size":687,"/vaddr":6443575200,"@id":"PsspWalkHandleTable"}
 {"/rva":46128,"/size":288,"/vaddr":6442497072,"@id":"RtlCreateServiceSid"}
 {"/rva":543520,"/size":112,"/vaddr":6442994464,"@id":"RtlImageRvaToVa"}
 {"/rva":480432,"/size":32,"/vaddr":6442931376,"@id":"RtlReleasePebLock"}
 {"/rva":503568,"/size":48,"/vaddr":6442954512,"@id":"RtlSetSecurityObject"}
 {"/rva":533356,"/size":68,"/vaddr":6442984300,"@id":"RtlpUnwindOpSlots"}
-{"/procedure_size":28,"/rva":674150,"/size":28,"/vaddr":6443125094,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
-{"/rva":1112092,"/size":128,"/vaddr":6443563036,"@id":"TppETWTimerCancelled"}
+{"/procedure_size":28,"/rva":674214,"/size":28,"/vaddr":6443125158,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
+{"/rva":1112156,"/size":128,"/vaddr":6443563100,"@id":"TppETWTimerCancelled"}
 {"/rva":647776,"/size":32,"/vaddr":6443098720,"@id":"ZwMapUserPhysicalPages"}
 {"/rva":650944,"/size":32,"/vaddr":6443101888,"@id":"ZwRequestPort"}
 {"/rva":1483560,"/size":0,"/vaddr":6443934504,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUzkkxlnkzgUxzxsvUrmgviuzxvUorynrmUlyquivUznwGEUxlnkzgxzxsvkOlyq@compatcachemin"}

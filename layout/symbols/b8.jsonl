@@ -17,13 +17,13 @@
 {"/rva":653920,"/size":0,"/vaddr":6443104864,"@id":"NtWaitHighEventPair"}
 {"/rva":638576,"/size":16,"/vaddr":6443089520,"@id":"NtdllEditWndProc_W"}
 {"/rva":207648,"/size":144,"/vaddr":6442658592,"@id":"RtlDeleteResource"}
-{"/procedure_size":29,"/rva":676921,"/size":29,"/vaddr":6443127865,"@id":"RtlDeleteTimerQueueEx$fin$1"}
+{"/procedure_size":29,"/rva":676985,"/size":29,"/vaddr":6443127929,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/rva":425248,"/size":188,"/vaddr":6442876192,"@id":"RtlFindMessage"}
 {"/rva":84032,"/size":308,"/vaddr":6442534976,"@id":"RtlIntegerToUnicode"}
-{"/procedure_size":58,"/rva":954156,"/size":58,"/vaddr":6443405100,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
-{"/rva":1034368,"/size":16,"/vaddr":6443485312,"@id":"RtlWakeAddressAllNoFence"}
+{"/procedure_size":58,"/rva":954220,"/size":58,"/vaddr":6443405164,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
+{"/rva":1034432,"/size":16,"/vaddr":6443485376,"@id":"RtlWakeAddressAllNoFence"}
 {"/rva":1146880,"/size":0,"/vaddr":6443597824,"@id":"RtlpDosPRNDevice"}
-{"/rva":983472,"/size":816,"/vaddr":6443434416,"@id":"RtlpExtendedHeapInformationGenerator"}
+{"/rva":983536,"/size":816,"/vaddr":6443434480,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/rva":538624,"/size":64,"/vaddr":6442989568,"@id":"RtlpHpLargeAllocSizeInternal"}
 {"/rva":1467384,"/size":0,"/vaddr":6443918328,"@id":"RtlpHpNullGUID"}
 {"/rva":524000,"/size":96,"/vaddr":6442974944,"@id":"RtlpUpdateUCRIndexRemove"}
