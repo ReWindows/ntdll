@@ -17,11 +17,11 @@
 {"/rva":683440,"/size":32,"/vaddr":6443134384,"@id":"ZwEnumerateBootEntries"}
 {"/rva":686992,"/size":32,"/vaddr":6443137936,"@id":"ZwQueryIntervalProfile"}
 {"/rva":690032,"/size":32,"/vaddr":6443140976,"@id":"ZwSetTimerResolution"}
-{"/rva":691298,"/size":0,"/vaddr":6443142242,"@id":"__guard_ss_verify_failure_r10"}
+{"/rva":691330,"/size":0,"/vaddr":6443142274,"@id":"__guard_ss_verify_failure_r10"}
 {"/rva":1147448,"/size":0,"/vaddr":6443598392,"@id":"__real@3dd0b4611a626331"}
 {"/rva":1143256,"/size":0,"/vaddr":6443594200,"@id":"__real@3fdb2cb05bf9beff"}
 {"/rva":654560,"/size":10,"/vaddr":6443105504,"@id":"_set_fpsr"}
-{"/rva":699440,"/size":160,"/vaddr":6443150384,"@id":"_setjmp"}
+{"/rva":699472,"/size":160,"/vaddr":6443150416,"@id":"_setjmp"}
 {"/rva":620880,"/size":44,"/vaddr":6443071824,"@id":"_wcstoui64"}
 {"/rva":1115680,"/size":0,"/vaddr":6443566624,"@id":"g_SbModuleTable_RTL"}
 {"/rva":634800,"/size":92,"/vaddr":6443085744,"@id":"strstr"}
