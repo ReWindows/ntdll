@@ -16,12 +16,12 @@
 {"/rva":1285592,"/size":0,"/vaddr":6443736536,"@id":"RtlBaseAceType"}
 {"/rva":556928,"/size":128,"/vaddr":6443007872,"@id":"RtlGetElementGenericTable"}
 {"/rva":525040,"/size":320,"/vaddr":6442975984,"@id":"RtlGetProductInfo"}
-{"/rva":989968,"/size":1152,"/vaddr":6443440912,"@id":"RtlNormalizeSecurityDescriptor"}
+{"/rva":989984,"/size":1152,"/vaddr":6443440928,"@id":"RtlNormalizeSecurityDescriptor"}
 {"/rva":522592,"/size":80,"/vaddr":6442973536,"@id":"RtlWalkFrameChain"}
 {"/rva":316516,"/size":444,"/vaddr":6442767460,"@id":"RtlpFilterandReplaceConsoleLanguages"}
-{"/rva":1088888,"/size":96,"/vaddr":6443539832,"@id":"RtlpGetFileSize"}
+{"/rva":1088904,"/size":96,"/vaddr":6443539848,"@id":"RtlpGetFileSize"}
 {"/rva":513160,"/size":376,"/vaddr":6442964104,"@id":"RtlpQueryExtendedHeapInformation"}
-{"/rva":961484,"/size":192,"/vaddr":6443412428,"@id":"RtlpSignalSystemDirsModification"}
+{"/rva":961500,"/size":192,"/vaddr":6443412444,"@id":"RtlpSignalSystemDirsModification"}
 {"/rva":601548,"/size":112,"/vaddr":6443052492,"@id":"RtlpWnfCalculateRetryTime"}
 {"/procedure_size":33,"/rva":700838,"/size":33,"/vaddr":6443151782,"@id":"TppWorkerThread$filt$4"}
 {"/rva":340444,"/size":64,"/vaddr":6442791388,"@id":"ValidatePointer"}

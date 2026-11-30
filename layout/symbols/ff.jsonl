@@ -12,14 +12,14 @@
 {"/rva":672080,"/size":0,"/vaddr":6443123024,"@id":"NtReplyWaitReceivePortEx"}
 {"/rva":683232,"/size":0,"/vaddr":6443134176,"@id":"NtRollbackEnlistment"}
 {"/rva":541120,"/size":64,"/vaddr":6442992064,"@id":"RtlAreBitsSet"}
-{"/rva":1153056,"/size":112,"/vaddr":6443604000,"@id":"RtlCompressBufferXp10"}
+{"/rva":1153072,"/size":112,"/vaddr":6443604016,"@id":"RtlCompressBufferXp10"}
 {"/rva":209088,"/size":128,"/vaddr":6442660032,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/rva":1543392,"/size":0,"/vaddr":6443994336,"@id":"RtlSecureMemorySystemRangeStart"}
 {"/rva":316960,"/size":112,"/vaddr":6442767904,"@id":"RtlSetDaclSecurityDescriptor"}
 {"/rva":882664,"/size":116,"/vaddr":6443333608,"@id":"RtlUnicodeStringCopyString"}
 {"/rva":366224,"/size":368,"/vaddr":6442817168,"@id":"RtlWaitForWnfMetaNotification"}
 {"/rva":187360,"/size":908,"/vaddr":6442638304,"@id":"RtlpHpReAllocateHeap"}
-{"/rva":1142740,"/size":184,"/vaddr":6443593684,"@id":"RtlpLogHeapContractEvent"}
+{"/rva":1142756,"/size":184,"/vaddr":6443593700,"@id":"RtlpLogHeapContractEvent"}
 {"/rva":1552120,"/size":0,"/vaddr":6444003064,"@id":"RtlpPerformanceCounterFrequency"}
 {"/rva":513536,"/size":176,"/vaddr":6442964480,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/rva":674048,"/size":32,"/vaddr":6443124992,"@id":"ZwAddAtomEx"}

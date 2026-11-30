@@ -9,13 +9,13 @@
 {"/rva":685856,"/size":0,"/vaddr":6443136800,"@id":"NtUpdateWnfStateData"}
 {"/rva":397312,"/size":96,"/vaddr":6442848256,"@id":"PsspCaptureIptTrace"}
 {"/rva":392912,"/size":188,"/vaddr":6442843856,"@id":"RebalanceNode"}
-{"/rva":1001088,"/size":368,"/vaddr":6443452032,"@id":"RtlAddCompoundAce"}
+{"/rva":1001104,"/size":368,"/vaddr":6443452048,"@id":"RtlAddCompoundAce"}
 {"/rva":359620,"/size":572,"/vaddr":6442810564,"@id":"RtlCSparseBitmapFindBitSetCapped"}
-{"/rva":1021184,"/size":416,"/vaddr":6443472128,"@id":"RtlCreateBootStatusDataFile"}
+{"/rva":1021200,"/size":416,"/vaddr":6443472144,"@id":"RtlCreateBootStatusDataFile"}
 {"/rva":503552,"/size":32,"/vaddr":6442954496,"@id":"RtlFlsAlloc"}
-{"/rva":926528,"/size":16,"/vaddr":6443377472,"@id":"RtlReadOutOfProcessMemoryStream"}
+{"/rva":926544,"/size":16,"/vaddr":6443377488,"@id":"RtlReadOutOfProcessMemoryStream"}
 {"/rva":239152,"/size":700,"/vaddr":6442690096,"@id":"RtlpEnterCriticalSectionContended"}
-{"/rva":1135428,"/size":152,"/vaddr":6443586372,"@id":"RtlpHeapLogRangeRelease"}
+{"/rva":1135444,"/size":152,"/vaddr":6443586388,"@id":"RtlpHeapLogRangeRelease"}
 {"/rva":1229472,"/size":0,"/vaddr":6443680416,"@id":"RtlpLegacyApplicationCapabilityNames"}
 {"/procedure_size":27,"/rva":727660,"/size":27,"/vaddr":6443178604,"@id":"RtlpTpIoDllUnloaded$fin$0"}
 {"/procedure_size":28,"/rva":700389,"/size":28,"/vaddr":6443151333,"@id":"TppPoolAddWorker$fin$0"}
