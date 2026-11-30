@@ -1,7 +1,7 @@
 {"/rva":1061512,"/size":0,"/vaddr":6443512456,"@id":"??_C@_04MLLJIGOK@atan?$AA@"}
 {"/rva":1095056,"/size":0,"/vaddr":6443546000,"@id":"??_C@_07NBCGADJA@Unknown?$AA@"}
 {"/rva":1056704,"/size":0,"/vaddr":6443507648,"@id":"??_C@_1HG@DLPFCGIL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
-{"/rva":441536,"/size":336,"/vaddr":6442892480,"@id":"RtlDuplicateUnicodeString"}
+{"/rva":441552,"/size":336,"/vaddr":6442892496,"@id":"RtlDuplicateUnicodeString"}
 {"/rva":364624,"/size":192,"/vaddr":6442815568,"@id":"RtlGetSystemTimePrecise"}
 {"/rva":841760,"/size":464,"/vaddr":6443292704,"@id":"RtlResetRtlTranslations"}
 {"/rva":823192,"/size":296,"/vaddr":6443274136,"@id":"RtlResetStackOverflow"}
@@ -9,13 +9,13 @@
 {"/rva":283472,"/size":624,"/vaddr":6442734416,"@id":"RtlVerifyVersionInfo"}
 {"/procedure_size":100,"/rva":825440,"/size":100,"/vaddr":6443276384,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/rva":318608,"/size":1084,"/vaddr":6442769552,"@id":"RtlpCombineAcls"}
-{"/rva":985604,"/size":128,"/vaddr":6443436548,"@id":"RtlpHpLargeWalkHeap"}
+{"/rva":985620,"/size":128,"/vaddr":6443436564,"@id":"RtlpHpLargeWalkHeap"}
 {"/rva":221380,"/size":352,"/vaddr":6442672324,"@id":"RtlpHpSegPageRangeShrink"}
-{"/rva":966688,"/size":92,"/vaddr":6443417632,"@id":"RtlpHpVirtSetUserFlagsHeap"}
+{"/rva":966704,"/size":92,"/vaddr":6443417648,"@id":"RtlpHpVirtSetUserFlagsHeap"}
 {"/rva":95112,"/size":136,"/vaddr":6442546056,"@id":"RtlpImageDirectoryEntryToData32"}
 {"/rva":817224,"/size":280,"/vaddr":6443268168,"@id":"RtlpWow64OpenThreadProcess"}
-{"/rva":615952,"/size":32,"/vaddr":6443066896,"@id":"XRestoreSHelper"}
-{"/rva":604224,"/size":16,"/vaddr":6443055168,"@id":"ZwAcceptConnectPort"}
-{"/rva":607968,"/size":16,"/vaddr":6443058912,"@id":"ZwGetWriteWatch"}
+{"/rva":615968,"/size":32,"/vaddr":6443066912,"@id":"XRestoreSHelper"}
+{"/rva":604240,"/size":16,"/vaddr":6443055184,"@id":"ZwAcceptConnectPort"}
+{"/rva":607984,"/size":16,"/vaddr":6443058928,"@id":"ZwGetWriteWatch"}
 {"/rva":1339044,"/size":0,"/vaddr":6443789988,"@id":"g_ShimsEnabled"}
 {"/rva":1326432,"/size":0,"/vaddr":6443777376,"@id":"g_SxsMaxDeadActivationContexts"}

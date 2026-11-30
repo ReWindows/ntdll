@@ -7,7 +7,7 @@
 {"/rva":267116,"/size":108,"/vaddr":6442718060,"@id":"LdrpDynamicShimModule"}
 {"/rva":1323224,"/size":0,"/vaddr":6443774168,"@id":"LdrpTlsList"}
 {"/rva":1050848,"/size":0,"/vaddr":6443501792,"@id":"MS_Windows_AeSwitchBack_Provider"}
-{"/rva":608864,"/size":0,"/vaddr":6443059808,"@id":"NtPrivilegedServiceAuditAlarm"}
+{"/rva":608880,"/size":0,"/vaddr":6443059824,"@id":"NtPrivilegedServiceAuditAlarm"}
 {"/rva":336912,"/size":440,"/vaddr":6442787856,"@id":"RtlAllocateHandle"}
 {"/rva":338836,"/size":204,"/vaddr":6442789780,"@id":"RtlCreateAtomTableEx"}
 {"/rva":334976,"/size":168,"/vaddr":6442785920,"@id":"RtlDeleteAtomFromAtomTable"}
@@ -16,12 +16,12 @@
 {"/rva":397232,"/size":144,"/vaddr":6442848176,"@id":"RtlInitializeCriticalSection"}
 {"/rva":886496,"/size":412,"/vaddr":6443337440,"@id":"RtlQueryTagHeap"}
 {"/rva":861248,"/size":263,"/vaddr":6443312192,"@id":"RtlUnicodeStringToCountedOemString"}
-{"/rva":438960,"/size":128,"/vaddr":6442889904,"@id":"RtlpCheckMuiMultiStringSafe"}
-{"/rva":491840,"/size":96,"/vaddr":6442942784,"@id":"RtlpUnlockStack"}
+{"/rva":438976,"/size":128,"/vaddr":6442889920,"@id":"RtlpCheckMuiMultiStringSafe"}
+{"/rva":491856,"/size":96,"/vaddr":6442942800,"@id":"RtlpUnlockStack"}
 {"/procedure_size":22,"/rva":625916,"/size":22,"/vaddr":6443076860,"@id":"TpCheckTerminateWorker$filt$0"}
 {"/rva":1345232,"/size":0,"/vaddr":6443796176,"@id":"TrkContext"}
-{"/rva":610528,"/size":16,"/vaddr":6443061472,"@id":"ZwSetSystemEnvironmentValue"}
-{"/rva":610736,"/size":16,"/vaddr":6443061680,"@id":"ZwShutdownWorkerFactory"}
-{"/procedure_size":38,"/rva":578328,"/size":38,"/vaddr":6443029272,"@id":"_inc"}
-{"/rva":566344,"/size":2124,"/vaddr":6443017288,"@id":"_output_l"}
+{"/rva":610544,"/size":16,"/vaddr":6443061488,"@id":"ZwSetSystemEnvironmentValue"}
+{"/rva":610752,"/size":16,"/vaddr":6443061696,"@id":"ZwShutdownWorkerFactory"}
+{"/procedure_size":38,"/rva":578344,"/size":38,"/vaddr":6443029288,"@id":"_inc"}
+{"/rva":566360,"/size":2124,"/vaddr":6443017304,"@id":"_output_l"}
 {"/rva":1339036,"/size":0,"/vaddr":6443789980,"@id":"g_ShimsLoading"}
