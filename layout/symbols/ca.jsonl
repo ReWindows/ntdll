@@ -6,8 +6,8 @@
 {"/rva":1280120,"/size":0,"/vaddr":6443731064,"@id":"??_C@_1DE@JIOMGOFI@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAN?$AAu?$AAm?$AAb?$AAe?$AAr?$AA?9?$AAA?$AAl?$AAl?$AAo?$AAw?$AAe?$AAd?$AA?$AA@"}
 {"/rva":1107624,"/size":68,"/vaddr":6443558568,"@id":"EtwpCheckForEnoughStackSpace"}
 {"/procedure_size":27,"/rva":682512,"/size":27,"/vaddr":6443133456,"@id":"LdrpGetFileSizeFromLoadAsDataTable$fin$0"}
-{"/rva":1461984,"/size":0,"/vaddr":6443912928,"@id":"LdrpLargePageDllKeyHandle"}
-{"/rva":1458832,"/size":0,"/vaddr":6443909776,"@id":"NlsMbOemCodePageTag"}
+{"/rva":1462016,"/size":0,"/vaddr":6443912960,"@id":"LdrpLargePageDllKeyHandle"}
+{"/rva":1458864,"/size":0,"/vaddr":6443909808,"@id":"NlsMbOemCodePageTag"}
 {"/rva":1439232,"/size":0,"/vaddr":6443890176,"@id":"NormalizationListHead"}
 {"/rva":662736,"/size":0,"/vaddr":6443113680,"@id":"NtOpenIoCompletion"}
 {"/rva":665296,"/size":0,"/vaddr":6443116240,"@id":"NtReleaseWorkerFactoryWorker"}
@@ -18,7 +18,7 @@
 {"/rva":475664,"/size":388,"/vaddr":6442926608,"@id":"RtlQueryPackageClaims"}
 {"/rva":214464,"/size":64,"/vaddr":6442665408,"@id":"RtlReleaseRelativeName"}
 {"/rva":1132992,"/size":820,"/vaddr":6443583936,"@id":"RtlStackDbContextSerialize"}
-{"/rva":1455296,"/size":0,"/vaddr":6443906240,"@id":"RtlpLowFragHeapRandomData"}
+{"/rva":1455328,"/size":0,"/vaddr":6443906272,"@id":"RtlpLowFragHeapRandomData"}
 {"/rva":972328,"/size":136,"/vaddr":6443423272,"@id":"RtlpRecordBootStatusData"}
 {"/rva":506240,"/size":32,"/vaddr":6442957184,"@id":"RtlpSearchProtectedPolicyEntry"}
 {"/rva":1146880,"/size":0,"/vaddr":6443597824,"@id":"RtlpSlashSlashDot"}

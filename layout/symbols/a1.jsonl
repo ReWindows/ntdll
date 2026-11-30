@@ -3,9 +3,9 @@
 {"/rva":1232176,"/size":0,"/vaddr":6443683120,"@id":"??_C@_0DI@JOMMGJCA@Loading?5the?5shim?5engine?5DLL?5fail@"}
 {"/rva":1248176,"/size":0,"/vaddr":6443699120,"@id":"??_C@_0EJ@LKKLPFHJ@SXS?3?5?$CFs?$CI?$CJ?5?9?5caller?5asked?5to?5use?5@"}
 {"/rva":1276016,"/size":0,"/vaddr":6443726960,"@id":"??_C@_0HE@LDFLNCMG@?$CI?$CIFreeBlock?9?$DOFlags?5?$CG?5HEAP_ENTRY_@"}
-{"/rva":1465128,"/size":0,"/vaddr":6443916072,"@id":"CsrPortHandle"}
+{"/rva":1465160,"/size":0,"/vaddr":6443916104,"@id":"CsrPortHandle"}
 {"/rva":554672,"/size":208,"/vaddr":6443005616,"@id":"LdrRegisterDllNotification"}
-{"/rva":1467032,"/size":0,"/vaddr":6443917976,"@id":"LdrpForkActiveLock"}
+{"/rva":1467064,"/size":0,"/vaddr":6443918008,"@id":"LdrpForkActiveLock"}
 {"/rva":514772,"/size":476,"/vaddr":6442965716,"@id":"LdrpResReportResourceAccessInternal"}
 {"/rva":652880,"/size":16,"/vaddr":6443103824,"@id":"NtdllTitleWndProc_A"}
 {"/rva":544624,"/size":64,"/vaddr":6442995568,"@id":"RtlContractHashTable"}
@@ -24,5 +24,5 @@
 {"/rva":1175184,"/size":0,"/vaddr":6443626128,"@id":"__real@3fc5555555555555"}
 {"/rva":622228,"/size":76,"/vaddr":6443073172,"@id":"_errcode"}
 {"/rva":622552,"/size":624,"/vaddr":6443073496,"@id":"_handle_exc"}
-{"/rva":1458956,"/size":0,"/vaddr":6443909900,"@id":"gMUICacheType"}
+{"/rva":1458988,"/size":0,"/vaddr":6443909932,"@id":"gMUICacheType"}
 {"/rva":1540664,"/size":0,"/vaddr":6443991608,"@id":"g_pfnSE_InitializeEngine"}

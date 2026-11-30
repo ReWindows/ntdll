@@ -1,7 +1,7 @@
 {"/rva":223480,"/size":376,"/vaddr":6442674424,"@id":"LdrpAcquireTlsIndex"}
 {"/rva":343168,"/size":192,"/vaddr":6442794112,"@id":"LdrpComputeLazyDllPath"}
-{"/rva":1463312,"/size":0,"/vaddr":6443914256,"@id":"LdrpIsSecureProcess"}
-{"/rva":1457696,"/size":0,"/vaddr":6443908640,"@id":"NlsLeadByteInfoTable"}
+{"/rva":1463344,"/size":0,"/vaddr":6443914288,"@id":"LdrpIsSecureProcess"}
+{"/rva":1457728,"/size":0,"/vaddr":6443908672,"@id":"NlsLeadByteInfoTable"}
 {"/rva":1184320,"/size":0,"/vaddr":6443635264,"@id":"NullGuid"}
 {"/rva":539824,"/size":0,"/vaddr":6442990768,"@id":"RtlDestroyEnvironment"}
 {"/rva":556208,"/size":32,"/vaddr":6443007152,"@id":"RtlFindLeastSignificantBit"}
@@ -14,7 +14,7 @@
 {"/rva":245664,"/size":28,"/vaddr":6442696608,"@id":"RtlULongAdd"}
 {"/rva":106432,"/size":5576,"/vaddr":6442557376,"@id":"RtlpFreeHeap"}
 {"/rva":58752,"/size":828,"/vaddr":6442509696,"@id":"RtlpIsDosDeviceName_Ustr"}
-{"/rva":1466400,"/size":0,"/vaddr":6443917344,"@id":"RtlpLockedMemoryBlockLookasideCount"}
+{"/rva":1466432,"/size":0,"/vaddr":6443917376,"@id":"RtlpLockedMemoryBlockLookasideCount"}
 {"/rva":179288,"/size":72,"/vaddr":6442630232,"@id":"RtlpTpResumeImpersonation"}
 {"/rva":908236,"/size":524,"/vaddr":6443359180,"@id":"SendMessageToWERService"}
 {"/procedure_size":72,"/rva":519496,"/size":72,"/vaddr":6442970440,"@id":"TimeToDaysAndFraction"}

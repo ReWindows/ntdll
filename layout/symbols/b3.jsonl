@@ -9,7 +9,7 @@
 {"/rva":847884,"/size":128,"/vaddr":6443298828,"@id":"LdrpDeleteEnclave"}
 {"/rva":39416,"/size":268,"/vaddr":6442490360,"@id":"LdrpDereferenceModule"}
 {"/rva":858052,"/size":352,"/vaddr":6443308996,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
-{"/rva":1466992,"/size":0,"/vaddr":6443917936,"@id":"LdrpPathLock"}
+{"/rva":1467024,"/size":0,"/vaddr":6443917968,"@id":"LdrpPathLock"}
 {"/rva":656512,"/size":0,"/vaddr":6443107456,"@id":"NtCreateFile"}
 {"/rva":667760,"/size":0,"/vaddr":6443118704,"@id":"NtSuspendThread"}
 {"/procedure_size":64,"/rva":684416,"/size":64,"/vaddr":6443135360,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
@@ -22,6 +22,6 @@
 {"/rva":417208,"/size":84,"/vaddr":6442868152,"@id":"RtlpHpQueryVA"}
 {"/rva":885240,"/size":96,"/vaddr":6443336184,"@id":"RtlpLockFlsCallbackVector"}
 {"/rva":1147184,"/size":0,"/vaddr":6443598128,"@id":"SlashSystem32SlashString"}
-{"/rva":1466480,"/size":0,"/vaddr":6443917424,"@id":"TppNumberNodes"}
+{"/rva":1466512,"/size":0,"/vaddr":6443917456,"@id":"TppNumberNodes"}
 {"/rva":654176,"/size":32,"/vaddr":6443105120,"@id":"ZwReplyPort"}
 {"/rva":1175176,"/size":0,"/vaddr":6443626120,"@id":"__real@3fa5555555555555"}
