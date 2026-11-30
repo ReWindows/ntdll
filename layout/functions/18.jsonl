@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1198884,"/size":463,"@id":"EtwpRelogEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":655456,"/size":32,"@id":"NtAllocateLocallyUniqueId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664192,"/size":32,"@id":"NtReplacePartitionUnit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666144,"/size":32,"@id":"NtSetTimerResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021904,"/size":352,"@id":"RtlCheckBootStatusIntegrity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1177356,"/size":1876,"@id":"RtlCompressBufferXpressHuffMax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1198916,"/size":463,"@id":"EtwpRelogEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655856,"/size":32,"@id":"NtAllocateLocallyUniqueId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664592,"/size":32,"@id":"NtReplacePartitionUnit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666544,"/size":32,"@id":"NtSetTimerResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021936,"/size":352,"@id":"RtlCheckBootStatusIntegrity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1177388,"/size":1876,"@id":"RtlCompressBufferXpressHuffMax"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516592,"/size":128,"@id":"RtlGetThreadWorkOnBehalfTicket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403024,"/size":112,"@id":"RtlInsertElementGenericTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15232,"/size":44,"@id":"RtlIsValidHandle"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":107756,"/size":104,"@id":"RtlpDosPathNameToRelativeNtPathName_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243312,"/size":2208,"@id":"RtlpFreeHeapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279888,"/size":676,"@id":"RtlpHeapFindListLookupEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":568208,"/size":208,"@id":"RtlpHpHeapReportCounters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568608,"/size":208,"@id":"RtlpHpHeapReportCounters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239440,"/size":732,"@id":"RtlpHpSizeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415844,"/size":68,"@id":"RtlpHpTaggableHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447260,"/size":228,"@id":"RtlpHpVsSubsegmentCommitPages"}

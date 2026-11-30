@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":951604,"/size":252,"@id":"GetShipAssertBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":951636,"/size":252,"@id":"GetShipAssertBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183292,"/size":196,"@id":"LdrpGenSecurityCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69176,"/size":456,"@id":"LdrpProcessWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":968100,"/size":216,"@id":"LdrpTraceLoadMUIDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663200,"/size":32,"@id":"NtQueryPortInformationProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":968132,"/size":216,"@id":"LdrpTraceLoadMUIDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663600,"/size":32,"@id":"NtQueryPortInformationProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422832,"/size":208,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109856,"/size":416,"@id":"RtlValidAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257088,"/size":8052,"@id":"RtlpAllocateHeap"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":421628,"/size":72,"@id":"RtlpHpTagContextFindFreeTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418552,"/size":152,"@id":"RtlpHpVaMgrCtxAllocatorReference"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465100,"/size":68,"@id":"RtlpHpVsChunkSetUnusedBytes"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1153156,"/size":1828,"@id":"RtlpLowFragHeapFlushCaches"}
-{"/cfg_edges":[],"/instructions":[],"/rva":931356,"/size":180,"@id":"RtlpQueryCriticalSectionOwner64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1153188,"/size":1828,"@id":"RtlpLowFragHeapFlushCaches"}
+{"/cfg_edges":[],"/instructions":[],"/rva":931388,"/size":180,"@id":"RtlpQueryCriticalSectionOwner64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313488,"/size":628,"@id":"RtlpTpWorkCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490784,"/size":384,"@id":"RtlpWow64SetContextOnAmd64"}
