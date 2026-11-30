@@ -11,9 +11,9 @@
 {"/rva":685120,"/size":0,"/vaddr":6443136064,"@id":"NtQueryDebugFilterState"}
 {"/rva":688672,"/size":0,"/vaddr":6443139616,"@id":"NtSetVolumeInformationFile"}
 {"/rva":676816,"/size":0,"/vaddr":6443127760,"@id":"NtTerminateProcess"}
-{"/rva":1071252,"/size":184,"/vaddr":6443522196,"@id":"ResCGetCultureID"}
+{"/rva":1071300,"/size":184,"/vaddr":6443522244,"@id":"ResCGetCultureID"}
 {"/rva":549312,"/size":352,"/vaddr":6443000256,"@id":"RtlGetSetBootStatusData"}
-{"/rva":901104,"/size":256,"/vaddr":6443352048,"@id":"RtlGrowFunctionTable"}
+{"/rva":901296,"/size":256,"/vaddr":6443352240,"@id":"RtlGrowFunctionTable"}
 {"/rva":72080,"/size":824,"/vaddr":6442523024,"@id":"RtlSwitchedVVI"}
 {"/rva":692913,"/size":0,"/vaddr":6443143857,"@id":"RtlpExecuteUmsThread"}
 {"/rva":137352,"/size":32,"/vaddr":6442588296,"@id":"RtlpInitAndCallLcidToCultureName"}

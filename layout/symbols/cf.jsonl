@@ -11,13 +11,13 @@
 {"/rva":849896,"/size":248,"/vaddr":6443300840,"@id":"LdrpAppxEtwIntegrityFailure"}
 {"/rva":110360,"/size":1072,"/vaddr":6442561304,"@id":"LdrpHandleTlsData"}
 {"/rva":1072376,"/size":436,"/vaddr":6443523320,"@id":"ResCDirectoryValidateEntries"}
-{"/rva":1068804,"/size":228,"/vaddr":6443519748,"@id":"ResCGetHighestConsecutiveCacheIndex"}
+{"/rva":1068852,"/size":228,"/vaddr":6443519796,"@id":"ResCGetHighestConsecutiveCacheIndex"}
 {"/rva":380240,"/size":304,"/vaddr":6442831184,"@id":"RtlCreateVirtualAccountSid"}
 {"/rva":500304,"/size":624,"/vaddr":6442951248,"@id":"RtlGetUserPreferredUILanguages"}
-{"/procedure_size":27,"/rva":873861,"/size":27,"/vaddr":6443324805,"@id":"RtlQueryProcessBackTraceInformation$fin$0"}
+{"/procedure_size":27,"/rva":874053,"/size":27,"/vaddr":6443324997,"@id":"RtlQueryProcessBackTraceInformation$fin$0"}
 {"/rva":1032092,"/size":88,"/vaddr":6443483036,"@id":"RtlSetLFHDebuggingInformation"}
 {"/rva":244640,"/size":496,"/vaddr":6442695584,"@id":"RtlSizeHeap"}
-{"/rva":918332,"/size":2060,"/vaddr":6443369276,"@id":"RtlpConvertAclToAutoInherit"}
+{"/rva":918524,"/size":2060,"/vaddr":6443369468,"@id":"RtlpConvertAclToAutoInherit"}
 {"/rva":1360880,"/size":0,"/vaddr":6443811824,"@id":"RtlpDebugPageHeapTable"}
 {"/rva":1081440,"/size":0,"/vaddr":6443532384,"@id":"RtlpDosCONINDevice"}
 {"/rva":78432,"/size":208,"/vaddr":6442529376,"@id":"RtlpTestHookInitialize"}

@@ -7,13 +7,13 @@
 {"/rva":520432,"/size":12,"/vaddr":6442971376,"@id":"RtlIdentifierAuthoritySid"}
 {"/rva":70892,"/size":144,"/vaddr":6442521836,"@id":"RtlpFindUCREntry"}
 {"/rva":1021884,"/size":872,"/vaddr":6443472828,"@id":"RtlpPrintErrorInformation"}
-{"/rva":1052004,"/size":936,"/vaddr":6443502948,"@id":"RtlpSparseBitmapCtxFindRunsFromRange"}
-{"/rva":889984,"/size":249,"/vaddr":6443340928,"@id":"ShipAssert"}
-{"/rva":890320,"/size":0,"/vaddr":6443341264,"@id":"ShipAssertMsgA"}
+{"/rva":1052052,"/size":936,"/vaddr":6443502996,"@id":"RtlpSparseBitmapCtxFindRunsFromRange"}
+{"/rva":890176,"/size":249,"/vaddr":6443341120,"@id":"ShipAssert"}
+{"/rva":890512,"/size":0,"/vaddr":6443341456,"@id":"ShipAssertMsgA"}
 {"/procedure_size":24,"/rva":709225,"/size":24,"/vaddr":6443160169,"@id":"TppPoolpReferenceGlobalPool$fin$1"}
 {"/rva":543040,"/size":0,"/vaddr":6442993984,"@id":"WinSqmIsOptedIn"}
 {"/rva":680576,"/size":32,"/vaddr":6443131520,"@id":"ZwCreateIoCompletion"}
 {"/rva":682368,"/size":32,"/vaddr":6443133312,"@id":"ZwFlushBuffersFileEx"}
 {"/rva":689024,"/size":32,"/vaddr":6443139968,"@id":"ZwSystemDebugControl"}
 {"/rva":1114376,"/size":0,"/vaddr":6443565320,"@id":"__real@0000000000000000"}
-{"/rva":628112,"/size":848,"/vaddr":6443079056,"@id":"qsort_s"}
+{"/rva":627920,"/size":848,"/vaddr":6443078864,"@id":"qsort_s"}

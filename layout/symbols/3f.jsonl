@@ -4,7 +4,7 @@
 {"/rva":1127232,"/size":0,"/vaddr":6443578176,"@id":"??_C@_1O@KHNIOJEM@?$AA_?$AA_?$AAC?$AAD?$AA_?$AA_?$AA?$AA@"}
 {"/rva":585616,"/size":544,"/vaddr":6443036560,"@id":"LdrAddDllDirectory"}
 {"/rva":850144,"/size":352,"/vaddr":6443301088,"@id":"LdrpAppxGetBinaryNameKeyInformation"}
-{"/rva":902280,"/size":180,"/vaddr":6443353224,"@id":"LdrpCMFAddToStanbyQueue"}
+{"/rva":902472,"/size":180,"/vaddr":6443353416,"@id":"LdrpCMFAddToStanbyQueue"}
 {"/rva":1385096,"/size":0,"/vaddr":6443836040,"@id":"LdrpWorkInProgress"}
 {"/rva":681472,"/size":0,"/vaddr":6443132416,"@id":"NtCreateWaitCompletionPacket"}
 {"/rva":682688,"/size":0,"/vaddr":6443133632,"@id":"NtGetCachedSigningLevel"}
@@ -18,4 +18,4 @@
 {"/rva":687488,"/size":32,"/vaddr":6443138432,"@id":"ZwSetDefaultHardErrorPort"}
 {"/rva":616604,"/size":84,"/vaddr":6443067548,"@id":"__ascii_strnicmp"}
 {"/rva":611720,"/size":216,"/vaddr":6443062664,"@id":"_invalid_parameter"}
-{"/rva":630416,"/size":176,"/vaddr":6443081360,"@id":"strcspn"}
+{"/rva":630224,"/size":176,"/vaddr":6443081168,"@id":"strcspn"}

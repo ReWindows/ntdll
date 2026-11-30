@@ -7,10 +7,10 @@
 {"/rva":689536,"/size":0,"/vaddr":6443140480,"@id":"NtUpdateWnfStateData"}
 {"/rva":476736,"/size":196,"/vaddr":6442927680,"@id":"RebalanceNode"}
 {"/rva":608572,"/size":628,"/vaddr":6443059516,"@id":"ResCRuntimeGetResourceDataEx"}
-{"/rva":923408,"/size":368,"/vaddr":6443374352,"@id":"RtlAddCompoundAce"}
-{"/rva":938512,"/size":352,"/vaddr":6443389456,"@id":"RtlCreateBootStatusDataFile"}
+{"/rva":923600,"/size":368,"/vaddr":6443374544,"@id":"RtlAddCompoundAce"}
+{"/rva":938704,"/size":352,"/vaddr":6443389648,"@id":"RtlCreateBootStatusDataFile"}
 {"/rva":112576,"/size":480,"/vaddr":6442563520,"@id":"RtlFlsAlloc"}
-{"/rva":865312,"/size":0,"/vaddr":6443316256,"@id":"RtlReadOutOfProcessMemoryStream"}
+{"/rva":865504,"/size":0,"/vaddr":6443316448,"@id":"RtlReadOutOfProcessMemoryStream"}
 {"/rva":198232,"/size":424,"/vaddr":6442649176,"@id":"RtlpEnterCriticalSectionContended"}
 {"/rva":1015416,"/size":132,"/vaddr":6443466360,"@id":"RtlpHeapLogRangeRelease"}
 {"/rva":1082784,"/size":0,"/vaddr":6443533728,"@id":"RtlpLegacyApplicationCapabilityNames"}
@@ -22,4 +22,4 @@
 {"/rva":1115760,"/size":0,"/vaddr":6443566704,"@id":"__real@3fd7d50f6638564a"}
 {"/rva":1363584,"/size":0,"/vaddr":6443814528,"@id":"_matherr_flag"}
 {"/rva":613376,"/size":48,"/vaddr":6443064320,"@id":"isgraph"}
-{"/rva":631424,"/size":368,"/vaddr":6443082368,"@id":"strncpy"}
+{"/rva":631232,"/size":368,"/vaddr":6443082176,"@id":"strncpy"}

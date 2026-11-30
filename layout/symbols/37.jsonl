@@ -10,12 +10,12 @@
 {"/rva":681504,"/size":0,"/vaddr":6443132448,"@id":"NtCreateWaitablePort"}
 {"/rva":477020,"/size":68,"/vaddr":6442927964,"@id":"RealPredecessor"}
 {"/rva":533600,"/size":64,"/vaddr":6442984544,"@id":"RtlCompressWorkSpaceSizeXpressHuff"}
-{"/rva":939200,"/size":32,"/vaddr":6443390144,"@id":"RtlGetNtGlobalFlags"}
+{"/rva":939392,"/size":32,"/vaddr":6443390336,"@id":"RtlGetNtGlobalFlags"}
 {"/rva":92144,"/size":64,"/vaddr":6442543088,"@id":"RtlTryEnterCriticalSection"}
 {"/rva":115300,"/size":44,"/vaddr":6442566244,"@id":"RtlpHpLargeLockAcquireShared"}
 {"/rva":1019828,"/size":128,"/vaddr":6443470772,"@id":"RtlpLogHeapAffinitySlotAssign"}
 {"/rva":466060,"/size":372,"/vaddr":6442917004,"@id":"RtlpQuerySecurityDescriptor"}
-{"/rva":1052940,"/size":632,"/vaddr":6443503884,"@id":"RtlpSparseBitmapCtxFindRunsInternal"}
+{"/rva":1052988,"/size":632,"/vaddr":6443503932,"@id":"RtlpSparseBitmapCtxFindRunsInternal"}
 {"/rva":565144,"/size":264,"/vaddr":6443016088,"@id":"RtlpSysVolTakeOwnership"}
 {"/rva":442228,"/size":324,"/vaddr":6442893172,"@id":"RtlpWakeSingle"}
 {"/rva":539664,"/size":0,"/vaddr":6442990608,"@id":"WinSqmAddToAverageDWORD"}

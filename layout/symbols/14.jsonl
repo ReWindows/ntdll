@@ -3,7 +3,7 @@
 {"/rva":1170464,"/size":0,"/vaddr":6443621408,"@id":"??_C@_0EK@DGKMIJBL@Locating?5export?5at?5ordinal?5?$CFd?5fo@"}
 {"/rva":1180976,"/size":0,"/vaddr":6443631920,"@id":"??_C@_0FB@PHECDDLC@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5asked?5to?5use?5@"}
 {"/rva":1096720,"/size":0,"/vaddr":6443547664,"@id":"??_C@_1EE@OJCENIPO@?$AA?$CF?$AAw?$AAs?$AA?2?$AA?$CF?$AAl?$AAd?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa?$AAm?$AAe?$AAd?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs@"}
-{"/procedure_size":69,"/rva":856479,"/size":69,"/vaddr":6443307423,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
+{"/procedure_size":69,"/rva":856671,"/size":69,"/vaddr":6443307615,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/rva":318456,"/size":248,"/vaddr":6442769400,"@id":"LdrpDecrementModuleLoadCountEx"}
 {"/rva":990544,"/size":124,"/vaddr":6443441488,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
 {"/rva":680704,"/size":0,"/vaddr":6443131648,"@id":"NtCreateKeyedEvent"}
@@ -14,9 +14,9 @@
 {"/rva":550848,"/size":0,"/vaddr":6443001792,"@id":"RtlOemStringToUnicodeSize"}
 {"/rva":538976,"/size":48,"/vaddr":6442989920,"@id":"RtlQueryInformationActiveActivationContext"}
 {"/rva":607600,"/size":972,"/vaddr":6443058544,"@id":"RtlQueryProcessHeapInformation"}
-{"/rva":917600,"/size":48,"/vaddr":6443368544,"@id":"RtlSetAttributesSecurityDescriptor"}
-{"/rva":1050160,"/size":336,"/vaddr":6443501104,"@id":"RtlSparseBitmapCtxOrBitmap"}
-{"/rva":886176,"/size":416,"/vaddr":6443337120,"@id":"RtlWow64GetThreadSelectorEntry"}
+{"/rva":917792,"/size":48,"/vaddr":6443368736,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/rva":1050208,"/size":336,"/vaddr":6443501152,"@id":"RtlSparseBitmapCtxOrBitmap"}
+{"/rva":886368,"/size":416,"/vaddr":6443337312,"@id":"RtlWow64GetThreadSelectorEntry"}
 {"/rva":53616,"/size":32,"/vaddr":6442504560,"@id":"RtlpFreeEnvBlock"}
 {"/rva":1032180,"/size":64,"/vaddr":6443483124,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":118672,"/size":56,"/vaddr":6442569616,"@id":"RtlpInitializeActivationContextStackFrameList"}

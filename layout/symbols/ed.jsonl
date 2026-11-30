@@ -8,11 +8,11 @@
 {"/rva":556640,"/size":48,"/vaddr":6443007584,"@id":"PssNtFreeWalkMarker"}
 {"/procedure_size":351,"/rva":663536,"/size":351,"/vaddr":6443114480,"@id":"ReadStringDelimited#1"}
 {"/rva":573520,"/size":320,"/vaddr":6443024464,"@id":"RtlAddProcessTrustLabelAce"}
-{"/rva":968144,"/size":202,"/vaddr":6443419088,"@id":"RtlCreateUmsThreadContext"}
+{"/rva":968336,"/size":202,"/vaddr":6443419280,"@id":"RtlCreateUmsThreadContext"}
 {"/rva":1042480,"/size":16,"/vaddr":6443493424,"@id":"RtlDeleteTimerQueue"}
 {"/rva":429520,"/size":128,"/vaddr":6442880464,"@id":"RtlGetCurrentUmsThread"}
 {"/rva":571488,"/size":96,"/vaddr":6443022432,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
-{"/rva":870336,"/size":288,"/vaddr":6443321280,"@id":"RtlPrepareForProcessCloning"}
+{"/rva":870528,"/size":288,"/vaddr":6443321472,"@id":"RtlPrepareForProcessCloning"}
 {"/procedure_size":108,"/rva":5700,"/size":108,"/vaddr":6442456644,"@id":"RtlStringCopyWorkerW#1"}
 {"/rva":482140,"/size":152,"/vaddr":6442933084,"@id":"RtlpGetDirPath"}
 {"/rva":277412,"/size":224,"/vaddr":6442728356,"@id":"RtlpHpSegDescriptorValidate"}

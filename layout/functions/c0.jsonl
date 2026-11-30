@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":882680,"/size":88,"@id":"AVrfpSetProcessVerifierOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882872,"/size":88,"@id":"AVrfpSetProcessVerifierOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541104,"/size":64,"@id":"EtwGetTraceLoggerHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395664,"/size":88,"@id":"EtwLogTraceEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122416,"/size":376,"@id":"LdrpGetDataModulePath"}
@@ -7,13 +7,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":987620,"/size":212,"@id":"NormBuffer__Insert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686880,"/size":32,"@id":"NtRestoreKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500272,"/size":16,"@id":"RtlCopyLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":916128,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":916320,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713096,"/size":18,"@id":"RtlCreateUserStack$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028020,"/size":383,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174128,"/size":1260,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":897232,"/size":48,"@id":"RtlIsActivationContextActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897424,"/size":48,"@id":"RtlIsActivationContextActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":992768,"/size":64,"@id":"RtlStdDeleteStackDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":971920,"/size":148,"@id":"RtlpGetHeapBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972112,"/size":148,"@id":"RtlpGetHeapBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1015176,"/size":128,"@id":"RtlpHeapLogRangeCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94636,"/size":76,"@id":"RtlpHpSegHeapAddSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1021036,"/size":132,"@id":"RtlpLogHeapSubSegmentActivate"}

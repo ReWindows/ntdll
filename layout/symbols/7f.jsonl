@@ -8,9 +8,9 @@
 {"/rva":539664,"/size":0,"/vaddr":6442990608,"@id":"LdrQueryModuleInfoLocalLoaderLock32"}
 {"/rva":680480,"/size":0,"/vaddr":6443131424,"@id":"NtCreateEnlistment"}
 {"/rva":677904,"/size":0,"/vaddr":6443128848,"@id":"NtCreateThread"}
-{"/rva":940208,"/size":256,"/vaddr":6443391152,"@id":"RtlConvertLCIDToString"}
+{"/rva":940400,"/size":256,"/vaddr":6443391344,"@id":"RtlConvertLCIDToString"}
 {"/rva":417696,"/size":1128,"/vaddr":6442868640,"@id":"RtlCreateProcessParametersEx"}
-{"/rva":914608,"/size":40,"/vaddr":6443365552,"@id":"RtlSecondsSince1980ToTime"}
+{"/rva":914800,"/size":40,"/vaddr":6443365744,"@id":"RtlSecondsSince1980ToTime"}
 {"/rva":441472,"/size":400,"/vaddr":6442892416,"@id":"RtlSleepConditionVariableSRW"}
 {"/rva":587184,"/size":160,"/vaddr":6443038128,"@id":"RtlWriteRegistryValue"}
 {"/rva":1373820,"/size":0,"/vaddr":6443824764,"@id":"RtlpHpAppCompatFlags"}

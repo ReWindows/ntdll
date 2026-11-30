@@ -14,13 +14,13 @@
 {"/rva":686624,"/size":0,"/vaddr":6443137568,"@id":"NtRenameKey"}
 {"/rva":686784,"/size":0,"/vaddr":6443137728,"@id":"NtRequestPort"}
 {"/rva":688864,"/size":0,"/vaddr":6443139808,"@id":"NtStartProfile"}
-{"/rva":968608,"/size":144,"/vaddr":6443419552,"@id":"RtlDequeueUmsCompletionListItems"}
+{"/rva":968800,"/size":144,"/vaddr":6443419744,"@id":"RtlDequeueUmsCompletionListItems"}
 {"/rva":539664,"/size":0,"/vaddr":6442990608,"@id":"RtlEndStrongEnumerationHashTable"}
 {"/procedure_size":75,"/rva":1012810,"/size":75,"/vaddr":6443463754,"@id":"RtlReportCriticalFailure$filt$0"}
 {"/rva":405872,"/size":352,"/vaddr":6442856816,"@id":"RtlpCreateUserThreadEx"}
 {"/rva":278028,"/size":280,"/vaddr":6442728972,"@id":"RtlpHpReallocMove"}
 {"/rva":1022756,"/size":452,"/vaddr":6443473700,"@id":"RtlpRegisterStackTrace"}
-{"/rva":948144,"/size":1372,"/vaddr":6443399088,"@id":"RtlpSetInstallLanguage"}
+{"/rva":948336,"/size":1372,"/vaddr":6443399280,"@id":"RtlpSetInstallLanguage"}
 {"/rva":1042324,"/size":140,"/vaddr":6443493268,"@id":"TppETWWorkerNodeSwitch"}
 {"/rva":539664,"/size":0,"/vaddr":6442990608,"@id":"WinSqmSetString"}
 {"/rva":679392,"/size":32,"/vaddr":6443130336,"@id":"ZwAlpcDeleteResourceReserve"}
@@ -28,4 +28,4 @@
 {"/rva":684128,"/size":32,"/vaddr":6443135072,"@id":"ZwOpenKeyEx"}
 {"/rva":1086928,"/size":0,"/vaddr":6443537872,"@id":"__guard_fids_table"}
 {"/rva":1454640,"/size":0,"/vaddr":6443905584,"@id":"g_pfnSE_DllLoaded"}
-{"/rva":632928,"/size":48,"/vaddr":6443083872,"@id":"strtol"}
+{"/rva":632736,"/size":48,"/vaddr":6443083680,"@id":"strtol"}

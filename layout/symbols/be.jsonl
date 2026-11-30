@@ -10,9 +10,9 @@
 {"/rva":684576,"/size":0,"/vaddr":6443135520,"@id":"NtOpenThread"}
 {"/rva":677584,"/size":0,"/vaddr":6443128528,"@id":"NtQueryDefaultUILanguage"}
 {"/rva":689664,"/size":0,"/vaddr":6443140608,"@id":"NtWaitForKeyedEvent"}
-{"/rva":938016,"/size":96,"/vaddr":6443388960,"@id":"RtlGetCallersAddress"}
+{"/rva":938208,"/size":96,"/vaddr":6443389152,"@id":"RtlGetCallersAddress"}
 {"/procedure_size":55,"/rva":712587,"/size":55,"/vaddr":6443163531,"@id":"RtlUpcaseUnicodeStringToOemString$fin$0"}
-{"/rva":917924,"/size":72,"/vaddr":6443368868,"@id":"RtlpCompareAces"}
+{"/rva":918116,"/size":72,"/vaddr":6443369060,"@id":"RtlpCompareAces"}
 {"/rva":467692,"/size":96,"/vaddr":6442918636,"@id":"RtlpHpTagContextUpdate"}
 {"/rva":151968,"/size":256,"/vaddr":6442602912,"@id":"RtlpMuiRegGetOrAddStringToPool"}
 {"/rva":335232,"/size":280,"/vaddr":6442786176,"@id":"RtlpWnfNotificationThread"}

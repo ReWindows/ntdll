@@ -7,7 +7,7 @@
 {"/rva":1172312,"/size":0,"/vaddr":6443623256,"@id":"??_C@_1CM@EGJJOBMC@?$AAW?$AAo?$AAw?$AA6?$AA4?$AA?5?$AAE?$AAm?$AAu?$AAl?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAL?$AAa?$AAy?$AAe?$AAr?$AA?$AA@"}
 {"/rva":406224,"/size":376,"/vaddr":6442857168,"@id":"EtwpAllocateTraceBufferPool"}
 {"/rva":690048,"/size":0,"/vaddr":6443140992,"@id":"ExpInterlockedPushEntrySList"}
-{"/rva":855456,"/size":16,"/vaddr":6443306400,"@id":"LdrGetFailureData"}
+{"/rva":855648,"/size":16,"/vaddr":6443306592,"@id":"LdrGetFailureData"}
 {"/rva":1083728,"/size":0,"/vaddr":6443534672,"@id":"NtDllUserStubs"}
 {"/rva":677456,"/size":0,"/vaddr":6443128400,"@id":"NtOpenEvent"}
 {"/rva":689344,"/size":0,"/vaddr":6443140288,"@id":"NtUnloadKey2"}
@@ -15,7 +15,7 @@
 {"/rva":674672,"/size":16,"/vaddr":6443125616,"@id":"NtdllMessageWindowProc_W"}
 {"/rva":516384,"/size":64,"/vaddr":6442967328,"@id":"RtlInitializeGenericTable"}
 {"/rva":360608,"/size":80,"/vaddr":6442811552,"@id":"RtlMapGenericMask"}
-{"/rva":868000,"/size":326,"/vaddr":6443318944,"@id":"RtlQueryCriticalSectionOwner"}
+{"/rva":868192,"/size":326,"/vaddr":6443319136,"@id":"RtlQueryCriticalSectionOwner"}
 {"/rva":199520,"/size":544,"/vaddr":6442650464,"@id":"RtlRbInsertNodeEx"}
 {"/procedure_size":92,"/rva":708176,"/size":92,"/vaddr":6443159120,"@id":"RtlpFreeHeap$fin$0"}
 {"/rva":1103840,"/size":0,"/vaddr":6443554784,"@id":"RtlpHpDefaultBrowserPackageName"}

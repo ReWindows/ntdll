@@ -12,13 +12,13 @@
 {"/rva":559532,"/size":120,"/vaddr":6443010476,"@id":"ResCDirectoryGetEntryIndexEx"}
 {"/rva":281936,"/size":392,"/vaddr":6442732880,"@id":"RtlAcquireSRWLockShared"}
 {"/rva":526992,"/size":584,"/vaddr":6442977936,"@id":"RtlCreateUserStack"}
-{"/rva":974880,"/size":304,"/vaddr":6443425824,"@id":"RtlIpv6AddressToStringExA"}
+{"/rva":975072,"/size":304,"/vaddr":6443426016,"@id":"RtlIpv6AddressToStringExA"}
 {"/rva":281712,"/size":224,"/vaddr":6442732656,"@id":"RtlReleaseSRWLockShared"}
 {"/rva":544272,"/size":68,"/vaddr":6442995216,"@id":"RtlSetControlSecurityDescriptor"}
 {"/rva":92112,"/size":32,"/vaddr":6442543056,"@id":"RtlTryAcquirePebLock"}
 {"/rva":450312,"/size":88,"/vaddr":6442901256,"@id":"RtlpDereferenceAtom"}
-{"/rva":971848,"/size":72,"/vaddr":6443422792,"@id":"RtlpGetBlockInfo"}
-{"/rva":945988,"/size":344,"/vaddr":6443396932,"@id":"RtlpGetCompleteLanguageFallback"}
+{"/rva":972040,"/size":72,"/vaddr":6443422984,"@id":"RtlpGetBlockInfo"}
+{"/rva":946180,"/size":344,"/vaddr":6443397124,"@id":"RtlpGetCompleteLanguageFallback"}
 {"/rva":1119664,"/size":0,"/vaddr":6443570608,"@id":"RtlpIntegerChars"}
 {"/rva":35624,"/size":100,"/vaddr":6442486568,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/rva":109640,"/size":40,"/vaddr":6442560584,"@id":"RtlpSparseBitmapCheckRangeArrayPage"}
@@ -27,5 +27,5 @@
 {"/rva":675952,"/size":32,"/vaddr":6443126896,"@id":"ZwQueryInformationFile"}
 {"/rva":1114528,"/size":0,"/vaddr":6443565472,"@id":"__real@3ff921fb54400000"}
 {"/rva":672920,"/size":16,"/vaddr":6443123864,"@id":"_flsbuf_s"}
-{"/rva":629984,"/size":192,"/vaddr":6443080928,"@id":"strcpy"}
+{"/rva":629792,"/size":192,"/vaddr":6443080736,"@id":"strcpy"}
 {"/rva":634688,"/size":64,"/vaddr":6443085632,"@id":"wcscat"}

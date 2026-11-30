@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":879424,"/size":276,"@id":"AVrfpChainDuplicateVerificationLayers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":879616,"/size":276,"@id":"AVrfpChainDuplicateVerificationLayers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388624,"/size":288,"@id":"EtwSendNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71128,"/size":556,"@id":"LdrpUnloadNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685184,"/size":32,"@id":"NtQueryDriverEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685248,"/size":32,"@id":"NtQueryFullAttributesFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":916368,"/size":32,"@id":"RtlEqualLuid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":916560,"/size":32,"@id":"RtlEqualLuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470448,"/size":320,"@id":"RtlInitializeHeapManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537832,"/size":1144,"@id":"RtlpComputeCrcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444616,"/size":1180,"@id":"RtlpGrowBlockInPlace"}
@@ -11,8 +11,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":249216,"/size":1680,"@id":"RtlpHpFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273776,"/size":324,"@id":"RtlpHpLfhBucketAddSubsegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89168,"/size":340,"@id":"RtlpHpLfhContextInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960320,"/size":36,"@id":"RtlpLockUlockAllHeapsCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":960512,"/size":36,"@id":"RtlpLockUlockAllHeapsCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344896,"/size":64,"@id":"TpAlpcUnregisterCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656480,"/size":704,"@id":"_wsplitpath_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619440,"/size":32,"@id":"_wtoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625712,"/size":16,"@id":"iswxdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619248,"/size":32,"@id":"_wtoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625520,"/size":16,"@id":"iswxdigit"}

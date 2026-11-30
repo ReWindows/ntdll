@@ -4,7 +4,7 @@
 {"/rva":582384,"/size":76,"/vaddr":6443033328,"@id":"RtlAddAccessAllowedObjectAce"}
 {"/rva":450412,"/size":532,"/vaddr":6442901356,"@id":"RtlAddAtomToAtomTableEx"}
 {"/rva":496576,"/size":44,"/vaddr":6442947520,"@id":"RtlClearAllBits"}
-{"/rva":904672,"/size":144,"/vaddr":6443355616,"@id":"RtlOpenModernAppOptionsKey"}
+{"/rva":904864,"/size":144,"/vaddr":6443355808,"@id":"RtlOpenModernAppOptionsKey"}
 {"/rva":533216,"/size":304,"/vaddr":6442984160,"@id":"RtlWow64IsWowGuestMachineSupported"}
 {"/rva":449864,"/size":128,"/vaddr":6442900808,"@id":"RtlpFreeAllAtom"}
 {"/rva":982008,"/size":168,"/vaddr":6443432952,"@id":"RtlpGuardIsSuppressedImageRva"}
@@ -14,7 +14,7 @@
 {"/rva":684928,"/size":32,"/vaddr":6443135872,"@id":"ZwPrivilegedServiceAuditAlarm"}
 {"/rva":689408,"/size":32,"/vaddr":6443140352,"@id":"ZwUnlockFile"}
 {"/rva":1470464,"/size":0,"/vaddr":6443921408,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":619504,"/size":16,"/vaddr":6443070448,"@id":"labs"}
+{"/rva":619312,"/size":16,"/vaddr":6443070256,"@id":"labs"}
 {"/rva":47832,"/size":1384,"/vaddr":6442498776,"@id":"punycode_decode"}
 {"/rva":658272,"/size":240,"/vaddr":6443109216,"@id":"strncpy_s"}
-{"/procedure_size":420,"/rva":896040,"/size":420,"/vaddr":6443346984,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}
+{"/procedure_size":420,"/rva":896232,"/size":420,"/vaddr":6443347176,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}

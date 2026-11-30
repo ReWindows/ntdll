@@ -10,7 +10,7 @@
 {"/rva":90912,"/size":256,"/vaddr":6442541856,"@id":"RtlDeleteCriticalSection"}
 {"/rva":484848,"/size":272,"/vaddr":6442935792,"@id":"RtlMultiAppendUnicodeStringBuffer"}
 {"/rva":519456,"/size":144,"/vaddr":6442970400,"@id":"RtlQueryImageFileExecutionOptions"}
-{"/rva":917792,"/size":132,"/vaddr":6443368736,"@id":"RtlSidIsHigherLevel"}
+{"/rva":917984,"/size":132,"/vaddr":6443368928,"@id":"RtlSidIsHigherLevel"}
 {"/rva":277636,"/size":152,"/vaddr":6442728580,"@id":"RtlpGetHeapProtection"}
 {"/rva":999916,"/size":340,"/vaddr":6443450860,"@id":"RtlpMuiRegConfigListAddLanguage"}
 {"/rva":419772,"/size":212,"/vaddr":6442870716,"@id":"RtlpWow64ThunkEnvironment32To64"}
@@ -19,4 +19,4 @@
 {"/rva":678096,"/size":32,"/vaddr":6443129040,"@id":"ZwReadRequestData"}
 {"/rva":688384,"/size":32,"/vaddr":6443139328,"@id":"ZwSetSystemEnvironmentValueEx"}
 {"/rva":613168,"/size":16,"/vaddr":6443064112,"@id":"__toascii"}
-{"/rva":629616,"/size":60,"/vaddr":6443080560,"@id":"sscanf"}
+{"/rva":629424,"/size":60,"/vaddr":6443080368,"@id":"sscanf"}

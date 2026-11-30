@@ -8,9 +8,9 @@
 {"/rva":682496,"/size":0,"/vaddr":6443133440,"@id":"NtFlushProcessWriteBuffers"}
 {"/rva":678032,"/size":0,"/vaddr":6443128976,"@id":"NtResumeThread"}
 {"/rva":687584,"/size":0,"/vaddr":6443138528,"@id":"NtSetDriverEntryOrder"}
-{"/rva":937680,"/size":16,"/vaddr":6443388624,"@id":"RtlBarrierForDelete"}
+{"/rva":937872,"/size":16,"/vaddr":6443388816,"@id":"RtlBarrierForDelete"}
 {"/procedure_size":39,"/rva":1029225,"/size":39,"/vaddr":6443480169,"@id":"RtlDebugSizeHeap$fin$1"}
-{"/rva":975296,"/size":336,"/vaddr":6443426240,"@id":"RtlEthernetStringToAddressA"}
+{"/rva":975488,"/size":336,"/vaddr":6443426432,"@id":"RtlEthernetStringToAddressA"}
 {"/rva":188448,"/size":68,"/vaddr":6442639392,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":497040,"/size":288,"/vaddr":6442947984,"@id":"RtlSidHashLookup"}
 {"/rva":1389800,"/size":0,"/vaddr":6443840744,"@id":"RtlpGlobalTagHeap"}
@@ -19,4 +19,4 @@
 {"/rva":34060,"/size":156,"/vaddr":6442485004,"@id":"RtlpMuiRegGetLanguageSpec"}
 {"/rva":109572,"/size":32,"/vaddr":6442560516,"@id":"RtlpSparseBitmapCtxUnlockShared"}
 {"/rva":677008,"/size":32,"/vaddr":6443127952,"@id":"ZwEnumerateKey"}
-{"/procedure_size":564,"/rva":632352,"/size":564,"/vaddr":6443083296,"@id":"strtoxlX"}
+{"/procedure_size":564,"/rva":632160,"/size":564,"/vaddr":6443083104,"@id":"strtoxlX"}

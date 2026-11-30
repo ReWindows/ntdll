@@ -1,5 +1,5 @@
 {"/rva":1149464,"/size":0,"/vaddr":6443600408,"@id":"??_C@_1CA@HFHJBLGP@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAX?$AAB?$AAo?$AAx?$AAS?$AAR?$AAA?$AA?$AA@"}
-{"/rva":882476,"/size":204,"/vaddr":6443333420,"@id":"AVrfpQueryProcessVerifierOptions"}
+{"/rva":882668,"/size":204,"/vaddr":6443333612,"@id":"AVrfpQueryProcessVerifierOptions"}
 {"/rva":368912,"/size":208,"/vaddr":6442819856,"@id":"A_SHAUpdate"}
 {"/rva":499620,"/size":476,"/vaddr":6442950564,"@id":"EtwpAddWinRtProviderToSession"}
 {"/rva":76116,"/size":316,"/vaddr":6442527060,"@id":"EtwpRegisterProvider"}
@@ -10,7 +10,7 @@
 {"/rva":1380512,"/size":0,"/vaddr":6443831456,"@id":"OemDefaultChar"}
 {"/rva":978608,"/size":96,"/vaddr":6443429552,"@id":"RtlGetConsoleSessionForegroundProcessId"}
 {"/rva":4704,"/size":216,"/vaddr":6442455648,"@id":"RtlLargeIntegerToChar"}
-{"/rva":872752,"/size":720,"/vaddr":6443323696,"@id":"RtlQuerySecurityObject"}
+{"/rva":872944,"/size":720,"/vaddr":6443323888,"@id":"RtlQuerySecurityObject"}
 {"/rva":557552,"/size":0,"/vaddr":6443008496,"@id":"RtlWow64CallFunction64"}
 {"/rva":582460,"/size":404,"/vaddr":6443033404,"@id":"RtlpAddKnownObjectAce"}
 {"/rva":1384096,"/size":0,"/vaddr":6443835040,"@id":"RtlpForceCSDebugInfoCreation"}
@@ -21,4 +21,4 @@
 {"/rva":684448,"/size":32,"/vaddr":6443135392,"@id":"ZwOpenResourceManager"}
 {"/rva":1110240,"/size":0,"/vaddr":6443561184,"@id":"__real@3fdca6be4c993b3c"}
 {"/procedure_size":44,"/rva":714444,"/size":44,"/vaddr":6443165388,"@id":"_ctrlfp$filt$0"}
-{"/rva":625584,"/size":16,"/vaddr":6443076528,"@id":"iswalpha"}
+{"/rva":625392,"/size":16,"/vaddr":6443076336,"@id":"iswalpha"}
