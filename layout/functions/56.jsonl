@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":887076,"/size":220,"@id":"LdrpEnclaveAddForwarderModules"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887140,"/size":220,"@id":"LdrpEnclaveAddForwarderModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49276,"/size":436,"@id":"LdrpReportError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661904,"/size":32,"@id":"NtAccessCheckByTypeAndAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665920,"/size":32,"@id":"NtDeleteBootEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668640,"/size":32,"@id":"NtOpenKeyedEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661968,"/size":32,"@id":"NtAccessCheckByTypeAndAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665984,"/size":32,"@id":"NtDeleteBootEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668704,"/size":32,"@id":"NtOpenKeyedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529264,"/size":48,"@id":"RtlAcquireReleaseSRWLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559568,"/size":64,"@id":"RtlGetSystemBootStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519712,"/size":16,"@id":"RtlInitializeBitMap"}
@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82644,"/size":44,"@id":"RtlpAllocateEnvBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398668,"/size":240,"@id":"RtlpCreateWnfUserSubscription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655520,"/size":124,"@id":"RtlpEtcGetDwordFromRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1189992,"/size":280,"@id":"RtlpHeapExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1190056,"/size":280,"@id":"RtlpHeapExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291956,"/size":328,"@id":"RtlpHpEnvAllocVA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280560,"/size":736,"@id":"RtlpInsertFreeBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74260,"/size":144,"@id":"RtlpMuiRegCreateLanguageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363756,"/size":212,"@id":"RtlpWow64ThunkEnvironmentTo64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674608,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674672,"/size":32,"@id":"_guard_dispatch_icall_nop"}
