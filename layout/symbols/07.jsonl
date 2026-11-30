@@ -20,12 +20,12 @@
 {"/rva":543504,"/size":48,"/vaddr":6442994448,"@id":"RtlConvertSRWLockExclusiveToShared"}
 {"/rva":426032,"/size":192,"/vaddr":6442876976,"@id":"RtlCopySecurityDescriptor"}
 {"/rva":379936,"/size":512,"/vaddr":6442830880,"@id":"RtlCreateEnvironmentEx"}
-{"/procedure_size":39,"/rva":980278,"/size":39,"/vaddr":6443431222,"@id":"RtlQueryTagHeap$fin$0"}
+{"/procedure_size":39,"/rva":980422,"/size":39,"/vaddr":6443431366,"@id":"RtlQueryTagHeap$fin$0"}
 {"/rva":343056,"/size":32,"/vaddr":6442794000,"@id":"RtlSetLastWin32ErrorAndNtStatusFromNtStatus"}
-{"/rva":1032592,"/size":128,"/vaddr":6443483536,"@id":"RtlTraceDatabaseDestroy"}
+{"/rva":1032736,"/size":128,"/vaddr":6443483680,"@id":"RtlTraceDatabaseDestroy"}
 {"/rva":577712,"/size":32,"/vaddr":6443028656,"@id":"RtlpEnclaveCallDispatchFilter"}
 {"/rva":1483568,"/size":0,"/vaddr":6443934512,"@id":"TppCleanupGroupMemberpNoPoolListLock"}
-{"/rva":1113000,"/size":104,"/vaddr":6443563944,"@id":"TppWorkerpOuterExceptionFilter"}
+{"/rva":1113144,"/size":104,"/vaddr":6443564088,"@id":"TppWorkerpOuterExceptionFilter"}
 {"/rva":855200,"/size":0,"/vaddr":6443306144,"@id":"_TlgDefineProvider_annotation__TlgRtlpHpTraceLoggingProviderProv"}
 {"/rva":1178400,"/size":0,"/vaddr":6443629344,"@id":"__real@3fb55555555554e6"}
 {"/rva":591648,"/size":16,"/vaddr":6443042592,"@id":"iswdigit"}

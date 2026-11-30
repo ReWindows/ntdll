@@ -4,14 +4,14 @@
 {"/rva":128080,"/size":160,"/vaddr":6442579024,"@id":"LdrImageDirectoryEntryToLoadConfig"}
 {"/rva":188104,"/size":732,"/vaddr":6442639048,"@id":"LdrpMapDllSearchPath"}
 {"/rva":655456,"/size":0,"/vaddr":6443106400,"@id":"NtSetInformationDebugObject"}
-{"/rva":944400,"/size":48,"/vaddr":6443395344,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
+{"/rva":944528,"/size":48,"/vaddr":6443395472,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
 {"/rva":10000,"/size":48,"/vaddr":6442460944,"@id":"RtlIsCurrentThread"}
 {"/rva":576832,"/size":56,"/vaddr":6443027776,"@id":"RtlRetrieveNtUserPfn"}
 {"/rva":485824,"/size":412,"/vaddr":6442936768,"@id":"RtlSetCurrentDirectory_U"}
 {"/rva":543472,"/size":32,"/vaddr":6442994416,"@id":"RtlTestBit"}
 {"/rva":486892,"/size":40,"/vaddr":6442937836,"@id":"RtlULongToUShort"}
 {"/rva":560680,"/size":288,"/vaddr":6443011624,"@id":"RtlpComputeMergedAcl"}
-{"/rva":993664,"/size":144,"/vaddr":6443444608,"@id":"RtlpCopyMappedMemoryEx_ExceptionFilter"}
+{"/rva":993808,"/size":144,"/vaddr":6443444752,"@id":"RtlpCopyMappedMemoryEx_ExceptionFilter"}
 {"/rva":1467560,"/size":0,"/vaddr":6443918504,"@id":"RtlpDiskSpeedInit"}
 {"/rva":1466432,"/size":0,"/vaddr":6443917376,"@id":"RtlpHpGCTimer"}
 {"/rva":1469008,"/size":0,"/vaddr":6443919952,"@id":"RtlpHpStackTraceLogInstance"}

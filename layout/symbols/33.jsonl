@@ -7,7 +7,7 @@
 {"/rva":125536,"/size":420,"/vaddr":6442576480,"@id":"RtlInitializeExtendedContext2"}
 {"/rva":881600,"/size":354,"/vaddr":6443332544,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/rva":459948,"/size":52,"/vaddr":6442910892,"@id":"RtlRemoveInvertedFunctionTable"}
-{"/rva":962496,"/size":64,"/vaddr":6443413440,"@id":"RtlRestoreSystemBootStatusDefaults"}
+{"/rva":962640,"/size":64,"/vaddr":6443413584,"@id":"RtlRestoreSystemBootStatusDefaults"}
 {"/rva":438212,"/size":156,"/vaddr":6442889156,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":281040,"/size":452,"/vaddr":6442731984,"@id":"RtlpHpSegSizeInternal"}
 {"/rva":473260,"/size":104,"/vaddr":6442924204,"@id":"RtlpOpenBaseImageFileOptionsKeyEx"}
@@ -18,7 +18,7 @@
 {"/rva":525408,"/size":0,"/vaddr":6442976352,"@id":"WinSqmEndSession"}
 {"/rva":648192,"/size":32,"/vaddr":6443099136,"@id":"ZwCreateKeyedEvent"}
 {"/rva":655264,"/size":32,"/vaddr":6443106208,"@id":"ZwSetDefaultUILanguage"}
-{"/procedure_size":77,"/rva":1052676,"/size":77,"/vaddr":6443503620,"@id":"_SafeReallocBlob"}
+{"/procedure_size":77,"/rva":1052820,"/size":77,"/vaddr":6443503764,"@id":"_SafeReallocBlob"}
 {"/rva":602376,"/size":72,"/vaddr":6443053320,"@id":"__except_validate_jump_buffer"}
 {"/rva":618992,"/size":48,"/vaddr":6443069936,"@id":"_ltow_s"}
 {"/rva":638668,"/size":180,"/vaddr":6443089612,"@id":"_ungetwc_nolock"}

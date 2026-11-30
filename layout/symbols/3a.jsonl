@@ -8,7 +8,7 @@
 {"/rva":639668,"/size":16,"/vaddr":6443090612,"@id":"?IsEmpty@RTLP_FLS_CALLBACK_ENTRY@@SA_NPEAU1@@Z"}
 {"/rva":654880,"/size":0,"/vaddr":6443105824,"@id":"NtSaveKeyEx"}
 {"/rva":642032,"/size":16,"/vaddr":6443092976,"@id":"NtdllComboBoxWndProc_W"}
-{"/rva":1124664,"/size":844,"/vaddr":6443575608,"@id":"PsspCaptureThreadInformation"}
+{"/rva":1124808,"/size":844,"/vaddr":6443575752,"@id":"PsspCaptureThreadInformation"}
 {"/rva":373696,"/size":12,"/vaddr":6442824640,"@id":"RtlAddAtomToAtomTable"}
 {"/procedure_size":39,"/rva":681167,"/size":39,"/vaddr":6443132111,"@id":"RtlCompactHeap$fin$1"}
 {"/rva":94656,"/size":424,"/vaddr":6442545600,"@id":"RtlExpandEnvironmentStrings"}
@@ -17,7 +17,7 @@
 {"/rva":61696,"/size":112,"/vaddr":6442512640,"@id":"RtlIsValidProcessTrustLabelSid"}
 {"/rva":400768,"/size":228,"/vaddr":6442851712,"@id":"RtlOemStringToUnicodeString"}
 {"/rva":28160,"/size":204,"/vaddr":6442479104,"@id":"RtlpDecRefWnfUserSubscription"}
-{"/procedure_size":119,"/rva":1015764,"/size":119,"/vaddr":6443466708,"@id":"RtlpHeapTrkFindStack"}
+{"/procedure_size":119,"/rva":1015908,"/size":119,"/vaddr":6443466852,"@id":"RtlpHeapTrkFindStack"}
 {"/rva":86476,"/size":332,"/vaddr":6442537420,"@id":"RtlpSetProcUserMachineLangList"}
 {"/rva":445844,"/size":368,"/vaddr":6442896788,"@id":"SbpUpdateCache"}
 {"/rva":651872,"/size":32,"/vaddr":6443102816,"@id":"ZwOpenMutant"}

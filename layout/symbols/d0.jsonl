@@ -9,7 +9,7 @@
 {"/rva":99856,"/size":140,"/vaddr":6442550800,"@id":"LdrIsResItemExist"}
 {"/rva":523344,"/size":0,"/vaddr":6442974288,"@id":"LdrProcessInitializationComplete"}
 {"/rva":152128,"/size":432,"/vaddr":6442603072,"@id":"LdrpPreprocessDllName"}
-{"/rva":1020476,"/size":148,"/vaddr":6443471420,"@id":"NormBuffer__AppendAndSortDecomposed"}
+{"/rva":1020620,"/size":148,"/vaddr":6443471564,"@id":"NormBuffer__AppendAndSortDecomposed"}
 {"/rva":644528,"/size":0,"/vaddr":6443095472,"@id":"NtFsControlFile"}
 {"/rva":656032,"/size":0,"/vaddr":6443106976,"@id":"NtSetSecurityObject"}
 {"/rva":466000,"/size":360,"/vaddr":6442916944,"@id":"RtlCreateActivationContext"}
@@ -18,7 +18,7 @@
 {"/rva":532864,"/size":184,"/vaddr":6442983808,"@id":"RtlLockCurrentThread"}
 {"/rva":430208,"/size":12,"/vaddr":6442881152,"@id":"RtlRunOnceInitialize"}
 {"/procedure_size":184,"/rva":844540,"/size":184,"/vaddr":6443295484,"@id":"RtlStringExHandleOtherFlagsW"}
-{"/rva":986552,"/size":360,"/vaddr":6443437496,"@id":"RtlpHpOverrideGCInterval"}
+{"/rva":986696,"/size":360,"/vaddr":6443437640,"@id":"RtlpHpOverrideGCInterval"}
 {"/rva":224480,"/size":168,"/vaddr":6442675424,"@id":"RtlpHpSegLfhAllocate"}
 {"/rva":924936,"/size":480,"/vaddr":6443375880,"@id":"RtlpIsEmptyImageFileOptionsKey"}
 {"/rva":1466488,"/size":0,"/vaddr":6443917432,"@id":"RtlpLowFragHeapGlobalFlags"}

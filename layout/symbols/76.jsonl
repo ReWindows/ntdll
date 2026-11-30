@@ -11,7 +11,7 @@
 {"/rva":872116,"/size":44,"/vaddr":6443323060,"@id":"NtdllpReallocateStringRoutine"}
 {"/rva":515040,"/size":48,"/vaddr":6442965984,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":672839,"/size":43,"/vaddr":6443123783,"@id":"RtlCreateUnicodeString$fin$0"}
-{"/procedure_size":39,"/rva":1070008,"/size":39,"/vaddr":6443520952,"@id":"RtlDebugFreeHeap$fin$1"}
+{"/procedure_size":39,"/rva":1070152,"/size":39,"/vaddr":6443521096,"@id":"RtlDebugFreeHeap$fin$1"}
 {"/rva":458272,"/size":48,"/vaddr":6442909216,"@id":"RtlEncodePointer"}
 {"/rva":362952,"/size":40,"/vaddr":6442813896,"@id":"RtlULongLongSub"}
 {"/rva":439776,"/size":128,"/vaddr":6442890720,"@id":"RtlUnlockProcessHeapOnProcessTerminate"}
@@ -19,7 +19,7 @@
 {"/rva":309092,"/size":156,"/vaddr":6442760036,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/rva":322268,"/size":276,"/vaddr":6442773212,"@id":"RtlpHpAllocateHeap"}
 {"/rva":1466440,"/size":0,"/vaddr":6443917384,"@id":"RtlpNumberOfProtectedHeaps"}
-{"/rva":1109696,"/size":64,"/vaddr":6443560640,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
+{"/rva":1109840,"/size":64,"/vaddr":6443560784,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
 {"/rva":647360,"/size":32,"/vaddr":6443098304,"@id":"ZwCancelTimer2"}
 {"/rva":651040,"/size":32,"/vaddr":6443101984,"@id":"ZwLockFile"}
 {"/rva":644912,"/size":32,"/vaddr":6443095856,"@id":"ZwQueueApcThread"}

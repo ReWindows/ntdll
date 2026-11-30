@@ -12,11 +12,11 @@
 {"/rva":482336,"/size":56,"/vaddr":6442933280,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/rva":525408,"/size":0,"/vaddr":6442976352,"@id":"RtlInitMemoryStream"}
 {"/rva":492896,"/size":256,"/vaddr":6442943840,"@id":"RtlNumberOfSetBits"}
-{"/rva":993840,"/size":1179,"/vaddr":6443444784,"@id":"RtlZeroHeap"}
+{"/rva":993984,"/size":1179,"/vaddr":6443444928,"@id":"RtlZeroHeap"}
 {"/rva":99128,"/size":388,"/vaddr":6442550072,"@id":"RtlpAllocateUserBlock"}
 {"/rva":541920,"/size":48,"/vaddr":6442992864,"@id":"RtlpCapChkTelemetryRunOnce"}
 {"/rva":306220,"/size":156,"/vaddr":6442757164,"@id":"RtlpDestroyHeapSegment"}
-{"/procedure_size":237,"/rva":1017156,"/size":237,"/vaddr":6443468100,"@id":"RtlpHeapTrkReportResult"}
+{"/procedure_size":237,"/rva":1017300,"/size":237,"/vaddr":6443468244,"@id":"RtlpHeapTrkReportResult"}
 {"/rva":1457048,"/size":0,"/vaddr":6443907992,"@id":"RtlpLeakHeap"}
 {"/rva":475260,"/size":148,"/vaddr":6442926204,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
 {"/rva":1457004,"/size":0,"/vaddr":6443907948,"@id":"RtlpWaitOnAddressSpinCycleCount"}

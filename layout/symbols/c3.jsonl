@@ -10,11 +10,11 @@
 {"/rva":138080,"/size":564,"/vaddr":6442589024,"@id":"LdrpSnapKernelBaseExtensions"}
 {"/rva":651456,"/size":0,"/vaddr":6443102400,"@id":"NtNotifyChangeDirectoryFile"}
 {"/rva":640272,"/size":16,"/vaddr":6443091216,"@id":"RtlClearBit"}
-{"/rva":1068024,"/size":756,"/vaddr":6443518968,"@id":"RtlDebugCreateHeap"}
-{"/rva":984272,"/size":548,"/vaddr":6443435216,"@id":"RtlpExtendedHeapInformationWorkerThread"}
-{"/rva":1028128,"/size":16,"/vaddr":6443479072,"@id":"RtlpGetStackTraceAddress"}
+{"/rva":1068168,"/size":756,"/vaddr":6443519112,"@id":"RtlDebugCreateHeap"}
+{"/rva":984416,"/size":548,"/vaddr":6443435360,"@id":"RtlpExtendedHeapInformationWorkerThread"}
+{"/rva":1028272,"/size":16,"/vaddr":6443479216,"@id":"RtlpGetStackTraceAddress"}
 {"/rva":1549328,"/size":0,"/vaddr":6444000272,"@id":"RtlpUnwindHistoryTable"}
-{"/rva":1109940,"/size":148,"/vaddr":6443560884,"@id":"TppExceptionFilter"}
+{"/rva":1110084,"/size":148,"/vaddr":6443561028,"@id":"TppExceptionFilter"}
 {"/rva":1182704,"/size":0,"/vaddr":6443633648,"@id":"__imp_ZwOpenKey"}
 {"/rva":580032,"/size":0,"/vaddr":6443030976,"@id":"_itow"}
 {"/rva":601824,"/size":48,"/vaddr":6443052768,"@id":"wcstol"}
