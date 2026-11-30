@@ -1704,7 +1704,7 @@ inline constexpr FieldLayout fields[] = {
     {"_EPROCESS", "ReserveFailLogged", 5005U, 1740ULL, false},
     {"_EPROCESS", "AddressPolicyFrozen", 5006U, 1740ULL, false},
     {"_EPROCESS", "RestrictIndirectBranchPrediction", 4999U, 1740ULL, false},
-    {"_EPROCESS", "MemoryDisambiguationDisable", 4934U, 1740ULL, false},
+    {"_EPROCESS", "SpeculativeStoreBypassDisable", 4934U, 1740ULL, false},
     {"_EPROCESS", "DeviceAsid", 18U, 1744ULL, false},
     {"_EPROCESS", "SvmData", 1539U, 1752ULL, false},
     {"_EPROCESS", "SvmProcessLock", 4869U, 1760ULL, false},
