@@ -13,10 +13,10 @@
 {"/rva":262884,"/size":128,"/vaddr":6442713828,"@id":"RtlUnicodeStringCopy"}
 {"/rva":317600,"/size":112,"/vaddr":6442768544,"@id":"RtlpAllocateAtomTableEntry"}
 {"/rva":1190512,"/size":0,"/vaddr":6443641456,"@id":"RtlpRunTable"}
-{"/rva":1444120,"/size":0,"/vaddr":6443895064,"@id":"RtlpTpIoTree"}
+{"/rva":1444136,"/size":0,"/vaddr":6443895080,"@id":"RtlpTpIoTree"}
 {"/procedure_size":58,"/rva":1003655,"/size":58,"/vaddr":6443454599,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/rva":184292,"/size":364,"/vaddr":6442635236,"@id":"SbpDetermineDllContext"}
 {"/rva":527056,"/size":144,"/vaddr":6442978000,"@id":"TppCritResetThread"}
 {"/rva":637600,"/size":32,"/vaddr":6443088544,"@id":"ZwAlpcRevokeSecurityContext"}
 {"/rva":634224,"/size":32,"/vaddr":6443085168,"@id":"ZwImpersonateClientOfPort"}
-{"/rva":585136,"/size":224,"/vaddr":6443036080,"@id":"mbstowcs"}
+{"/rva":584944,"/size":224,"/vaddr":6443035888,"@id":"mbstowcs"}
