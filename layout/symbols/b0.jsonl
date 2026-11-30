@@ -7,7 +7,7 @@
 {"/rva":845136,"/size":32,"/vaddr":6443296080,"@id":"DbgUiGetThreadDebugObject"}
 {"/rva":336984,"/size":284,"/vaddr":6442787928,"@id":"EtwpCreateRegGuidsContext"}
 {"/rva":140276,"/size":300,"/vaddr":6442591220,"@id":"LdrpLoadKnownDll"}
-{"/rva":1454728,"/size":0,"/vaddr":6443905672,"@id":"NlsOemToUnicodeData"}
+{"/rva":1454696,"/size":0,"/vaddr":6443905640,"@id":"NlsOemToUnicodeData"}
 {"/rva":659264,"/size":0,"/vaddr":6443110208,"@id":"NtCreateTimer"}
 {"/rva":661248,"/size":0,"/vaddr":6443112192,"@id":"NtInitiatePowerAction"}
 {"/rva":1011792,"/size":112,"/vaddr":6443462736,"@id":"RtlEthernetAddressToStringW"}
@@ -17,7 +17,7 @@
 {"/rva":266208,"/size":372,"/vaddr":6442717152,"@id":"RtlValidRelativeSecurityDescriptor"}
 {"/rva":398856,"/size":72,"/vaddr":6442849800,"@id":"RtlpAllocateDebugInfo"}
 {"/rva":213692,"/size":112,"/vaddr":6442664636,"@id":"RtlpCreateTraverseNodes"}
-{"/rva":1451496,"/size":0,"/vaddr":6443902440,"@id":"RtlpHpEnvEnableSimulatedLargePageCommit"}
+{"/rva":1451464,"/size":0,"/vaddr":6443902408,"@id":"RtlpHpEnvEnableSimulatedLargePageCommit"}
 {"/rva":972320,"/size":136,"/vaddr":6443423264,"@id":"RtlpQueryTimeZoneKeyNameRoutine"}
 {"/rva":1143312,"/size":0,"/vaddr":6443594256,"@id":"TppWaitpCleanupGroupMemberVFuncs"}
 {"/rva":660640,"/size":32,"/vaddr":6443111584,"@id":"ZwFreezeRegistry"}

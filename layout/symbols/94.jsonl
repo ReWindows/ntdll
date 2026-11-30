@@ -2,7 +2,7 @@
 {"/rva":141344,"/size":40,"/vaddr":6442592288,"@id":"LdrGetDllHandle"}
 {"/rva":258264,"/size":528,"/vaddr":6442709208,"@id":"LdrpConvertLangFallbackListToMultiSz"}
 {"/rva":553036,"/size":108,"/vaddr":6443003980,"@id":"LdrpLogDllRelocationEtwEvent"}
-{"/rva":1463440,"/size":0,"/vaddr":6443914384,"@id":"MuiCacheSWRLock"}
+{"/rva":1463408,"/size":0,"/vaddr":6443914352,"@id":"MuiCacheSWRLock"}
 {"/rva":657408,"/size":0,"/vaddr":6443108352,"@id":"NtAlpcImpersonateClientContainerOfPort"}
 {"/rva":655184,"/size":0,"/vaddr":6443106128,"@id":"NtQueryAttributesFile"}
 {"/rva":668000,"/size":0,"/vaddr":6443118944,"@id":"NtWaitLowEventPair"}
@@ -12,7 +12,7 @@
 {"/rva":410116,"/size":144,"/vaddr":6442861060,"@id":"RtlpHpLfhBucketUpdateStats"}
 {"/rva":86192,"/size":128,"/vaddr":6442537136,"@id":"RtlpHpSegLfhVsCommit"}
 {"/rva":409492,"/size":152,"/vaddr":6442860436,"@id":"RtlpHpVaMgrCtxAllocatorFind"}
-{"/rva":1463088,"/size":0,"/vaddr":6443914032,"@id":"RtlpMemoryBlockLookasideLock"}
+{"/rva":1463056,"/size":0,"/vaddr":6443914000,"@id":"RtlpMemoryBlockLookasideLock"}
 {"/rva":308000,"/size":240,"/vaddr":6442758944,"@id":"RtlpMuiRegLoadRegistryInfo"}
 {"/rva":196440,"/size":256,"/vaddr":6442647384,"@id":"SbpRetrieveCompatibilityManifest"}
 {"/rva":1224624,"/size":0,"/vaddr":6443675568,"@id":"UserLoaderGuid"}

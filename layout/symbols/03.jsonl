@@ -5,7 +5,7 @@
 {"/rva":378976,"/size":48,"/vaddr":6442829920,"@id":"CsrFreeCaptureBuffer"}
 {"/rva":320724,"/size":92,"/vaddr":6442771668,"@id":"EtwpRemoveRegistrationFromTable"}
 {"/rva":344652,"/size":268,"/vaddr":6442795596,"@id":"IsProgramFilesPath"}
-{"/rva":1463504,"/size":0,"/vaddr":6443914448,"@id":"LdrpAdvapi32DllHandle"}
+{"/rva":1463472,"/size":0,"/vaddr":6443914416,"@id":"LdrpAdvapi32DllHandle"}
 {"/rva":878612,"/size":196,"/vaddr":6443329556,"@id":"LdrpCheckRedirection"}
 {"/rva":133048,"/size":324,"/vaddr":6442583992,"@id":"LdrpInsertModuleToIndexLockHeld"}
 {"/rva":350364,"/size":544,"/vaddr":6442801308,"@id":"LdrpRecordUnloadEvent"}
@@ -22,7 +22,7 @@
 {"/rva":49952,"/size":144,"/vaddr":6442500896,"@id":"RtlReAllocateHeap"}
 {"/rva":360032,"/size":100,"/vaddr":6442810976,"@id":"RtlSetThreadErrorMode"}
 {"/rva":879984,"/size":0,"/vaddr":6443330928,"@id":"RtlStatMemoryStream"}
-{"/rva":1453088,"/size":0,"/vaddr":6443904032,"@id":"RtlpDefaultHeapDebuggingOptions"}
+{"/rva":1453056,"/size":0,"/vaddr":6443904000,"@id":"RtlpDefaultHeapDebuggingOptions"}
 {"/rva":1099840,"/size":188,"/vaddr":6443550784,"@id":"RtlpHpVaMgrCtxStart"}
 {"/rva":276652,"/size":980,"/vaddr":6442727596,"@id":"RtlpInheritAcl2"}
 {"/rva":245256,"/size":52,"/vaddr":6442696200,"@id":"RtlpMuiRegFreeLanguageList"}
