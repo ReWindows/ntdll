@@ -1,5 +1,5 @@
 {"/rva":1191964,"/size":0,"/vaddr":6443642908,"@id":"??_C@_02MOLJINC@?3?3@"}
-{"/rva":1306856,"/size":0,"/vaddr":6443757800,"@id":"??_C@_0BM@KBPKEJM@heap_failure_buffer_overrun@"}
+{"/rva":1306896,"/size":0,"/vaddr":6443757840,"@id":"??_C@_0BM@KBPKEJM@heap_failure_buffer_overrun@"}
 {"/rva":1276336,"/size":0,"/vaddr":6443727280,"@id":"??_C@_0BO@POGOFHC@?5NumberOfWaitingShared?5?$DN?5?$CFlx?6@"}
 {"/rva":1257736,"/size":0,"/vaddr":6443708680,"@id":"??_C@_0DE@PKMNOJFL@Failed?5to?5allocated?5memory?5for?5@"}
 {"/rva":1263160,"/size":0,"/vaddr":6443714104,"@id":"??_C@_0DP@PIHFAALA@AVRF?3?5?$CFws?3?5pid?50x?$CFX?3?5flags?50x?$CFX@"}
@@ -7,14 +7,14 @@
 {"/rva":1173600,"/size":0,"/vaddr":6443624544,"@id":"?KeyPath@?1??RtlpGetLocaleDataKey@@9@9"}
 {"/rva":362068,"/size":312,"/vaddr":6442813012,"@id":"EtwpQueryUmLogger"}
 {"/rva":1494160,"/size":0,"/vaddr":6443945104,"@id":"HotPatchSpareGlobal3"}
-{"/rva":648912,"/size":0,"/vaddr":6443099856,"@id":"NtCreatePartition"}
-{"/rva":649072,"/size":0,"/vaddr":6443100016,"@id":"NtCreateProfileEx"}
-{"/procedure_size":38,"/rva":680642,"/size":38,"/vaddr":6443131586,"@id":"RtlDuplicateUnicodeString$fin$0"}
+{"/rva":648464,"/size":0,"/vaddr":6443099408,"@id":"NtCreatePartition"}
+{"/rva":648624,"/size":0,"/vaddr":6443099568,"@id":"NtCreateProfileEx"}
+{"/procedure_size":38,"/rva":680194,"/size":38,"/vaddr":6443131138,"@id":"RtlDuplicateUnicodeString$fin$0"}
 {"/rva":28188,"/size":144,"/vaddr":6442479132,"@id":"RtlpHpLfhContextCompact"}
-{"/rva":1151684,"/size":100,"/vaddr":6443602628,"@id":"RtlpStackDbRefCountIncrement"}
+{"/rva":1151236,"/size":100,"/vaddr":6443602180,"@id":"RtlpStackDbRefCountIncrement"}
 {"/procedure_size":88,"/rva":358708,"/size":88,"/vaddr":6442809652,"@id":"StringCopyWorkerW"}
 {"/rva":135120,"/size":364,"/vaddr":6442586064,"@id":"TppIopExecuteCallback"}
 {"/rva":1169408,"/size":0,"/vaddr":6443620352,"@id":"TppJobpCleanupGroupMemberVFuncs"}
-{"/procedure_size":26,"/rva":677958,"/size":26,"/vaddr":6443128902,"@id":"TppWorkerThread$filt$11"}
+{"/procedure_size":26,"/rva":677510,"/size":26,"/vaddr":6443128454,"@id":"TppWorkerThread$filt$11"}
 {"/rva":1265336,"/size":0,"/vaddr":6443716280,"@id":"WNF_WER_SERVICE_START"}
-{"/rva":651312,"/size":32,"/vaddr":6443102256,"@id":"ZwInitiatePowerAction"}
+{"/rva":650864,"/size":32,"/vaddr":6443101808,"@id":"ZwInitiatePowerAction"}
