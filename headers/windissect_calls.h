@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1144722017U || rva >= image_size) return nullptr;
+if (live_timestamp != 1208392951U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "87c7f0dc0d58c7c6a79932502a0e31f67bb3d30ae8350cc74ff893bd02da9cd8"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "f68b6522f8654ecc774dc0c5ae7ee60f3c4d4246f88345ca5a10bae6eeec5b03"; }
 
 // RVA 0x68E24; ?RtlpFlsAlloc@@YAJPEAU_RTLP_FLS_CONTEXT@@PEAU_RTLP_FLS_THREAD_CONTEXT@@P6AXPEAX@ZPEAK@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_RtlpFlsAlloc(void* p0, void* p1, void* p2, void* p3) {
@@ -99,38 +99,38 @@ inline void RTL_BINARY_ARRAY_struct_RTLP_FLS_SLOT__8__4__Cleanup(void* p0) {
     return target(p0);
 }
 
-// RVA 0xDE2E8; ?RtlpFlsCloneComplete@@YAXPEAU_RTLP_FLS_CONTEXT@@K@Z; PDB internal.
+// RVA 0xDE3E8; ?RtlpFlsCloneComplete@@YAXPEAU_RTLP_FLS_CONTEXT@@K@Z; PDB internal.
 inline void global_RtlpFlsCloneComplete(void* p0, std::uint32_t p1) {
     using Fn = void (*)(void*, std::uint32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDE2E8U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDE3E8U)));
     target(p0, p1);
 }
 
-// RVA 0xDE390; ?RtlpFlsClonePrepare@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z; PDB internal.
+// RVA 0xDE490; ?RtlpFlsClonePrepare@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z; PDB internal.
 inline void global_RtlpFlsClonePrepare(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDE390U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDE490U)));
     target(p0);
 }
 
-// RVA 0xDE440; ?RtlpFlsInitialize@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z; PDB internal.
+// RVA 0xDE540; ?RtlpFlsInitialize@@YAXPEAU_RTLP_FLS_CONTEXT@@@Z; PDB internal.
 inline void global_RtlpFlsInitialize(void* p0) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDE440U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDE540U)));
     target(p0);
 }
 
-// RVA 0xDF290; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0xDF390; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA32@@K$0IAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA32__unsigned_long__-2147483648(void* p0, void* p1, void* p2, const void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDF290U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDF390U)));
     return target(p0, p1, p2, p3);
 }
 
-// RVA 0xDF350; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
+// RVA 0xDF450; ??$InsertModuleFunctions@U_IMAGE_THUNK_DATA64@@_K$0?IAAAAAAAAAAAAAAA@@@YAJPEAU_IMPORTTABLEP_IMPORTTABLEP_SORTED_LIST_ENTRY@@PEAXPEAU_IMAGE_NT_HEADERS64@@PEFAU_IMAGE_IMPORT_DESCRIPTOR@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_InsertModuleFunctions_struct__IMAGE_THUNK_DATA64__uint64_t__0(void* p0, void* p1, void* p2, const void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDF350U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0xDF450U)));
     return target(p0, p1, p2, p3);
 }
 

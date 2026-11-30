@@ -3,15 +3,15 @@
 {"/rva":1278144,"/size":0,"/vaddr":6443729088,"@id":"??_C@_1BC@DNCBBMLH@?$AA?$CF?$AA?$CF?$AA?$CF?$AAu?$AA?$CB?$AA?$CF?$AAs?$AA?$CB@"}
 {"/rva":128080,"/size":160,"/vaddr":6442579024,"@id":"LdrImageDirectoryEntryToLoadConfig"}
 {"/rva":188104,"/size":732,"/vaddr":6442639048,"@id":"LdrpMapDllSearchPath"}
-{"/rva":655184,"/size":0,"/vaddr":6443106128,"@id":"NtSetInformationDebugObject"}
-{"/rva":944096,"/size":48,"/vaddr":6443395040,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
+{"/rva":655456,"/size":0,"/vaddr":6443106400,"@id":"NtSetInformationDebugObject"}
+{"/rva":944400,"/size":48,"/vaddr":6443395344,"@id":"RtlEnableEarlyCriticalSectionEventCreation"}
 {"/rva":10000,"/size":48,"/vaddr":6442460944,"@id":"RtlIsCurrentThread"}
 {"/rva":576832,"/size":56,"/vaddr":6443027776,"@id":"RtlRetrieveNtUserPfn"}
 {"/rva":485824,"/size":412,"/vaddr":6442936768,"@id":"RtlSetCurrentDirectory_U"}
 {"/rva":543472,"/size":32,"/vaddr":6442994416,"@id":"RtlTestBit"}
 {"/rva":486892,"/size":40,"/vaddr":6442937836,"@id":"RtlULongToUShort"}
 {"/rva":560680,"/size":288,"/vaddr":6443011624,"@id":"RtlpComputeMergedAcl"}
-{"/rva":993360,"/size":144,"/vaddr":6443444304,"@id":"RtlpCopyMappedMemoryEx_ExceptionFilter"}
+{"/rva":993664,"/size":144,"/vaddr":6443444608,"@id":"RtlpCopyMappedMemoryEx_ExceptionFilter"}
 {"/rva":1467560,"/size":0,"/vaddr":6443918504,"@id":"RtlpDiskSpeedInit"}
 {"/rva":1466432,"/size":0,"/vaddr":6443917376,"@id":"RtlpHpGCTimer"}
 {"/rva":1469008,"/size":0,"/vaddr":6443919952,"@id":"RtlpHpStackTraceLogInstance"}
@@ -19,7 +19,7 @@
 {"/rva":1229440,"/size":0,"/vaddr":6443680384,"@id":"SetLastWin32ErrorEvent"}
 {"/rva":503352,"/size":88,"/vaddr":6442954296,"@id":"TppFreeDirectParamsCache"}
 {"/rva":226824,"/size":152,"/vaddr":6442677768,"@id":"TppWorkInitialize"}
-{"/rva":646352,"/size":32,"/vaddr":6443097296,"@id":"ZwAlpcCreateResourceReserve"}
+{"/rva":646624,"/size":32,"/vaddr":6443097568,"@id":"ZwAlpcCreateResourceReserve"}
 {"/rva":625632,"/size":2092,"/vaddr":6443076576,"@id":"_output_s"}
 {"/rva":591840,"/size":736,"/vaddr":6443042784,"@id":"log"}
 {"/rva":624272,"/size":48,"/vaddr":6443075216,"@id":"swprintf_s"}

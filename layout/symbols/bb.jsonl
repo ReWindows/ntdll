@@ -3,9 +3,9 @@
 {"/rva":1277104,"/size":0,"/vaddr":6443728048,"@id":"??_C@_0DM@PGDNJJIE@Heap?5block?5at?5?$CFp?5modified?5at?5?$CFp@"}
 {"/rva":1171112,"/size":0,"/vaddr":6443622056,"@id":"??_C@_17KEIPLBHK@?$AAU?$AAB?$AAR@"}
 {"/rva":502364,"/size":584,"/vaddr":6442953308,"@id":"LdrpCodeAuthzInitialize"}
-{"/rva":649680,"/size":0,"/vaddr":6443100624,"@id":"NtFlushInstructionCache"}
-{"/rva":651152,"/size":0,"/vaddr":6443102096,"@id":"NtModifyDriverEntry"}
-{"/procedure_size":33,"/rva":673901,"/size":33,"/vaddr":6443124845,"@id":"RtlCreateTimer$fin$0"}
+{"/rva":649952,"/size":0,"/vaddr":6443100896,"@id":"NtFlushInstructionCache"}
+{"/rva":651424,"/size":0,"/vaddr":6443102368,"@id":"NtModifyDriverEntry"}
+{"/procedure_size":33,"/rva":674157,"/size":33,"/vaddr":6443125101,"@id":"RtlCreateTimer$fin$0"}
 {"/rva":531024,"/size":48,"/vaddr":6442981968,"@id":"RtlDecodeSystemPointer"}
 {"/rva":448816,"/size":32,"/vaddr":6442899760,"@id":"RtlDeleteBoundaryDescriptor"}
 {"/rva":559856,"/size":180,"/vaddr":6443010800,"@id":"RtlDestroyAtomTable"}
@@ -17,9 +17,9 @@
 {"/rva":124448,"/size":924,"/vaddr":6442575392,"@id":"RtlpxLookupFunctionTable"}
 {"/rva":183840,"/size":496,"/vaddr":6442634784,"@id":"SbSelectProcedure"}
 {"/rva":446212,"/size":60,"/vaddr":6442897156,"@id":"SbpFindMatchingContext"}
-{"/rva":1111184,"/size":128,"/vaddr":6443562128,"@id":"TppETWPoolThreadMax"}
-{"/rva":647248,"/size":32,"/vaddr":6443098192,"@id":"ZwCommitTransaction"}
-{"/rva":655248,"/size":32,"/vaddr":6443106192,"@id":"ZwSetInformationJobObject"}
+{"/rva":1111488,"/size":128,"/vaddr":6443562432,"@id":"TppETWPoolThreadMax"}
+{"/rva":647520,"/size":32,"/vaddr":6443098464,"@id":"ZwCommitTransaction"}
+{"/rva":655520,"/size":32,"/vaddr":6443106464,"@id":"ZwSetInformationJobObject"}
 {"/rva":602288,"/size":16,"/vaddr":6443053232,"@id":"__NLG_Dispatch2"}
 {"/rva":1177056,"/size":0,"/vaddr":6443628000,"@id":"__real@4070000000000000"}
 {"/procedure_size":136,"/rva":580296,"/size":136,"/vaddr":6443031240,"@id":"xtow"}

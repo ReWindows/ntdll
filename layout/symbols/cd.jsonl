@@ -11,13 +11,13 @@
 {"/rva":526836,"/size":112,"/vaddr":6442977780,"@id":"EtwpTrackRegBinaryInfo"}
 {"/rva":1466360,"/size":0,"/vaddr":6443917304,"@id":"LdrpCreateActCtxLanguageW"}
 {"/rva":1462960,"/size":0,"/vaddr":6443913904,"@id":"LdrpWorkCompleteEvent"}
-{"/rva":646768,"/size":0,"/vaddr":6443097712,"@id":"NtAlpcQueryInformationMessage"}
-{"/rva":650160,"/size":0,"/vaddr":6443101104,"@id":"NtGetNextProcess"}
-{"/rva":1026616,"/size":104,"/vaddr":6443477560,"@id":"RtlControlStackTraceDataBase"}
+{"/rva":647040,"/size":0,"/vaddr":6443097984,"@id":"NtAlpcQueryInformationMessage"}
+{"/rva":650432,"/size":0,"/vaddr":6443101376,"@id":"NtGetNextProcess"}
+{"/rva":1026920,"/size":104,"/vaddr":6443477864,"@id":"RtlControlStackTraceDataBase"}
 {"/rva":515352,"/size":152,"/vaddr":6442966296,"@id":"RtlInitializeHeapGC"}
 {"/rva":454232,"/size":296,"/vaddr":6442905176,"@id":"RtlpFreeActivationContextStackFrame"}
 {"/rva":126492,"/size":52,"/vaddr":6442577436,"@id":"RtlpGetStackLimits"}
 {"/rva":472816,"/size":348,"/vaddr":6442923760,"@id":"RtlpOpenImageFileOptionsKeyEx"}
 {"/rva":183704,"/size":40,"/vaddr":6442634648,"@id":"SbGetContextDetailsById"}
-{"/rva":905168,"/size":928,"/vaddr":6443356112,"@id":"WerEscalationLazyInit"}
+{"/rva":905424,"/size":928,"/vaddr":6443356368,"@id":"WerEscalationLazyInit"}
 {"/rva":624416,"/size":96,"/vaddr":6443075360,"@id":"swscanf_s"}
