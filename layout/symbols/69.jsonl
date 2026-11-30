@@ -1,6 +1,6 @@
 {"/rva":1290392,"/size":0,"/vaddr":6443741336,"@id":"??_C@_0CL@KNADOGFE@DLL?5search?5path?5passed?5in?5exter@"}
 {"/rva":1375856,"/size":0,"/vaddr":6443826800,"@id":"??_C@_0HP@GMBLBKCE@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5inform@"}
-{"/rva":1298240,"/size":0,"/vaddr":6443749184,"@id":"??_C@_1BE@ENMIMNBJ@?$AAX?$AAB?$AAO?$AAX?$AA?3?$AA?1?$AA?1?$AAL?$AAI@"}
+{"/rva":1298256,"/size":0,"/vaddr":6443749200,"@id":"??_C@_1BE@ENMIMNBJ@?$AAX?$AAB?$AAO?$AAX?$AA?3?$AA?1?$AA?1?$AAL?$AAI@"}
 {"/rva":1366432,"/size":0,"/vaddr":6443817376,"@id":"??_C@_1BG@OGBFMEDC@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAF?$AAl?$AAa?$AAg@"}
 {"/rva":1273832,"/size":0,"/vaddr":6443724776,"@id":"??_C@_1BI@HJOCIGHC@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAI?$AAd@"}
 {"/rva":1270192,"/size":0,"/vaddr":6443721136,"@id":"??_C@_1CO@CCNEFJGB@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAC?$AAC?$AAo?$AAn?$AAf@"}
@@ -13,11 +13,11 @@
 {"/rva":343952,"/size":368,"/vaddr":6442794896,"@id":"RtlCopyContext"}
 {"/rva":293456,"/size":3220,"/vaddr":6442744400,"@id":"RtlCreateHeap"}
 {"/rva":561728,"/size":480,"/vaddr":6443012672,"@id":"RtlExpandHashTable"}
-{"/rva":1009808,"/size":848,"/vaddr":6443460752,"@id":"RtlFindClearBits"}
+{"/rva":1010032,"/size":848,"/vaddr":6443460976,"@id":"RtlFindClearBits"}
 {"/rva":557712,"/size":48,"/vaddr":6443008656,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/rva":1112560,"/size":288,"/vaddr":6443563504,"@id":"RtlUnicodeStringToUTF8String"}
+{"/rva":1112784,"/size":288,"/vaddr":6443563728,"@id":"RtlUnicodeStringToUTF8String"}
 {"/procedure_size":93,"/rva":425276,"/size":93,"/vaddr":6442876220,"@id":"RtlWideCharArrayCopyStringWorker#1"}
-{"/rva":1134048,"/size":64,"/vaddr":6443584992,"@id":"RtlpNtCreateKey"}
+{"/rva":1134272,"/size":64,"/vaddr":6443585216,"@id":"RtlpNtCreateKey"}
 {"/rva":335840,"/size":96,"/vaddr":6442786784,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":308608,"/size":100,"/vaddr":6442759552,"@id":"TpCancelAsyncIoOperation"}
 {"/procedure_size":149,"/rva":689758,"/size":149,"/vaddr":6443140702,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}

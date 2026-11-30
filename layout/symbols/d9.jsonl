@@ -1,6 +1,6 @@
 {"/rva":1373328,"/size":0,"/vaddr":6443824272,"@id":"??_C@_0EE@EBOBBOGH@SXS?3?5?$CFs?$CI?$CJ?5called?5with?5invalid?5c@"}
 {"/rva":1368752,"/size":0,"/vaddr":6443819696,"@id":"??_C@_1BI@DKGONIDA@?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$DO?$AA?$CF?$AA4?$AAu@"}
-{"/rva":1323608,"/size":0,"/vaddr":6443774552,"@id":"??_C@_1CE@KPCCEMAN@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAy?$AA?5?$AAH?$AAa?$AAn?$AAd?$AAh?$AAe@"}
+{"/rva":1323624,"/size":0,"/vaddr":6443774568,"@id":"??_C@_1CE@KPCCEMAN@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAy?$AA?5?$AAH?$AAa?$AAn?$AAd?$AAh?$AAe@"}
 {"/rva":1279456,"/size":0,"/vaddr":6443730400,"@id":"??_C@_1IA@LECPAJIF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1360600,"/size":0,"/vaddr":6443811544,"@id":"AppModelLibraryLoadFailureNgenBinary"}
 {"/procedure_size":52,"/rva":490656,"/size":52,"/vaddr":6442941600,"@id":"CompareVersions"}
@@ -13,7 +13,7 @@
 {"/rva":663504,"/size":0,"/vaddr":6443114448,"@id":"NtSetBootOptions"}
 {"/rva":650112,"/size":16,"/vaddr":6443101056,"@id":"NtdllImeWndProc_W"}
 {"/rva":945048,"/size":312,"/vaddr":6443395992,"@id":"ReportExceptionInternal"}
-{"/rva":982656,"/size":384,"/vaddr":6443433600,"@id":"RtlConsoleMultiByteToUnicodeN"}
+{"/rva":982880,"/size":384,"/vaddr":6443433824,"@id":"RtlConsoleMultiByteToUnicodeN"}
 {"/rva":312048,"/size":336,"/vaddr":6442762992,"@id":"RtlDeregisterWaitEx"}
 {"/rva":99136,"/size":80,"/vaddr":6442550080,"@id":"RtlInitUnicodeString"}
 {"/rva":564688,"/size":176,"/vaddr":6443015632,"@id":"RtlpDidUnicodeToOemWork"}
@@ -21,7 +21,7 @@
 {"/rva":240592,"/size":160,"/vaddr":6442691536,"@id":"RtlpHpFreeWithExceptionProtection"}
 {"/rva":581532,"/size":160,"/vaddr":6443032476,"@id":"RtlpHpLargeReAlloc"}
 {"/procedure_size":73,"/rva":690011,"/size":73,"/vaddr":6443140955,"@id":"RtlpQueryPseudoEnvironmentVariable$fin$0"}
-{"/rva":1113204,"/size":908,"/vaddr":6443564148,"@id":"RtlpUnwindEpilogue"}
+{"/rva":1113428,"/size":908,"/vaddr":6443564372,"@id":"RtlpUnwindEpilogue"}
 {"/rva":503872,"/size":48,"/vaddr":6442954816,"@id":"RtlpValidateSDOffsetAndSize"}
 {"/rva":510108,"/size":36,"/vaddr":6442961052,"@id":"RtlpVirtualPopShadowStack"}
 {"/rva":445856,"/size":0,"/vaddr":6442896800,"@id":"TppIopCallbackEpilog"}

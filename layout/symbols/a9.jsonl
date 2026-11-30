@@ -8,7 +8,7 @@
 {"/rva":86104,"/size":56,"/vaddr":6442537048,"@id":"NLS_UPCASE"}
 {"/rva":651744,"/size":0,"/vaddr":6443102688,"@id":"NtQueryInformationThread"}
 {"/rva":652000,"/size":0,"/vaddr":6443102944,"@id":"NtSetEventBoostPriority"}
-{"/procedure_size":215,"/rva":1070551,"/size":215,"/vaddr":6443521495,"@id":"RtlDebugQueryTagHeap$fin$1"}
+{"/procedure_size":215,"/rva":1070775,"/size":215,"/vaddr":6443521719,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/procedure_size":30,"/rva":687536,"/size":30,"/vaddr":6443138480,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/rva":538624,"/size":48,"/vaddr":6442989568,"@id":"RtlGetFullPathName_U"}
 {"/rva":192672,"/size":728,"/vaddr":6442643616,"@id":"RtlGetVersion"}
@@ -19,7 +19,7 @@
 {"/rva":422680,"/size":136,"/vaddr":6442873624,"@id":"RtlpHpLfhSubsegmentFindEmptyUnits"}
 {"/rva":410064,"/size":64,"/vaddr":6442861008,"@id":"RtlpHpMetadataFree"}
 {"/rva":582704,"/size":64,"/vaddr":6443033648,"@id":"UninitUser32Proc"}
-{"/rva":1293856,"/size":0,"/vaddr":6443744800,"@id":"XpressHighBitIndexTable"}
+{"/rva":1293872,"/size":0,"/vaddr":6443744816,"@id":"XpressHighBitIndexTable"}
 {"/rva":657040,"/size":32,"/vaddr":6443107984,"@id":"ZwCreateToken"}
 {"/rva":591856,"/size":160,"/vaddr":6443042800,"@id":"_wcsnset_s"}
 {"/rva":598752,"/size":240,"/vaddr":6443049696,"@id":"fabs"}

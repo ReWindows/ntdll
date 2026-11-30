@@ -3,9 +3,9 @@
 {"/rva":1410136,"/size":0,"/vaddr":6443861080,"@id":"??_C@_0BO@GHBLPFMO@?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X@"}
 {"/rva":1369640,"/size":0,"/vaddr":6443820584,"@id":"??_C@_0DE@MFELDNIC@AVRF?3?5cannot?5find?5an?5entry?5poin@"}
 {"/rva":1372544,"/size":0,"/vaddr":6443823488,"@id":"??_C@_0EB@KBDMMBIN@SXS?3?5Warning?3?5Activation?5contex@"}
-{"/rva":1324088,"/size":0,"/vaddr":6443775032,"@id":"??_C@_1BC@NMJDGMHN@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAO?$AAn?$AAe@"}
+{"/rva":1324104,"/size":0,"/vaddr":6443775048,"@id":"??_C@_1BC@NMJDGMHN@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAO?$AAn?$AAe@"}
 {"/rva":1361440,"/size":0,"/vaddr":6443812384,"@id":"??_C@_1BI@OIAFNAHG@?$AAv?$AAe?$AAr?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":976112,"/size":48,"/vaddr":6443427056,"@id":"LdrProcessRelocationBlock"}
+{"/rva":976336,"/size":48,"/vaddr":6443427280,"@id":"LdrProcessRelocationBlock"}
 {"/rva":879240,"/size":204,"/vaddr":6443330184,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/rva":377900,"/size":84,"/vaddr":6442828844,"@id":"LdrpCreateLoaderEvents"}
 {"/rva":1592008,"/size":0,"/vaddr":6444042952,"@id":"LdrpCurrentDllInitializer"}
@@ -14,11 +14,11 @@
 {"/rva":658096,"/size":0,"/vaddr":6443109040,"@id":"NtFilterTokenEx"}
 {"/rva":658832,"/size":0,"/vaddr":6443109776,"@id":"NtImpersonateAnonymousToken"}
 {"/rva":494928,"/size":536,"/vaddr":6442945872,"@id":"RtlAcquirePrivilege"}
-{"/rva":1157536,"/size":116,"/vaddr":6443608480,"@id":"RtlDecompressBufferXp10"}
+{"/rva":1157760,"/size":116,"/vaddr":6443608704,"@id":"RtlDecompressBufferXp10"}
 {"/rva":428288,"/size":144,"/vaddr":6442879232,"@id":"RtlSidDominatesForTrust"}
-{"/rva":1229348,"/size":1484,"/vaddr":6443680292,"@id":"RtlStackDbStackAdd"}
+{"/rva":1229572,"/size":1484,"/vaddr":6443680516,"@id":"RtlStackDbStackAdd"}
 {"/rva":567220,"/size":460,"/vaddr":6443018164,"@id":"RtlpGetNtProductTypeFromRegistry"}
-{"/procedure_size":333,"/rva":1093520,"/size":333,"/vaddr":6443544464,"@id":"RtlpHeapTrkDumpStacks"}
+{"/procedure_size":333,"/rva":1093744,"/size":333,"/vaddr":6443544688,"@id":"RtlpHeapTrkDumpStacks"}
 {"/rva":525904,"/size":32,"/vaddr":6442976848,"@id":"RtlpHpSegVsAllocate"}
 {"/rva":545840,"/size":464,"/vaddr":6442996784,"@id":"RtlpRemoveVectoredHandler"}
 {"/rva":1594064,"/size":0,"/vaddr":6444045008,"@id":"RtlpShutdownProcessFlags"}

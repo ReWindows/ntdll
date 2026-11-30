@@ -1,7 +1,7 @@
 {"/rva":1408976,"/size":0,"/vaddr":6443859920,"@id":"??_C@_0BA@HKHCLDPA@RtlQueryTagHeap@"}
 {"/rva":1408744,"/size":0,"/vaddr":6443859688,"@id":"??_C@_0M@BBFBOFBP@RtlFreeHeap@"}
 {"/rva":1383312,"/size":0,"/vaddr":6443834256,"@id":"??_C@_1BG@GIOECHMA@?$AA?2?$AAS?$AAy?$AAC?$AAH?$AAP?$AAE?$AA3?$AA2?$AA?2@"}
-{"/rva":1322896,"/size":0,"/vaddr":6443773840,"@id":"??_C@_1BK@LOPBGAIM@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAX?$AAb?$AAo?$AAx@"}
+{"/rva":1322912,"/size":0,"/vaddr":6443773856,"@id":"??_C@_1BK@LOPBGAIM@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAX?$AAb?$AAo?$AAx@"}
 {"/rva":184220,"/size":196,"/vaddr":6442635164,"@id":"LdrpDecrementNodeLoadCountLockHeld"}
 {"/rva":178308,"/size":140,"/vaddr":6442629252,"@id":"LdrpResolveDelayLoadDescriptor"}
 {"/rva":190480,"/size":356,"/vaddr":6442641424,"@id":"LdrpSendPostSnapNotifications"}
@@ -12,13 +12,13 @@
 {"/rva":662224,"/size":0,"/vaddr":6443113168,"@id":"NtQueryTimerResolution"}
 {"/rva":662352,"/size":0,"/vaddr":6443113296,"@id":"NtQueueApcThreadEx2"}
 {"/rva":478848,"/size":80,"/vaddr":6442929792,"@id":"RtlActivateActivationContext"}
-{"/rva":1006336,"/size":32,"/vaddr":6443457280,"@id":"RtlExtendMemoryBlockLookaside"}
+{"/rva":1006560,"/size":32,"/vaddr":6443457504,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/rva":475408,"/size":32,"/vaddr":6442926352,"@id":"RtlSubAuthoritySid"}
-{"/rva":1090736,"/size":276,"/vaddr":6443541680,"@id":"RtlpGetTargetRvaFlag"}
+{"/rva":1090960,"/size":276,"/vaddr":6443541904,"@id":"RtlpGetTargetRvaFlag"}
 {"/rva":493904,"/size":48,"/vaddr":6442944848,"@id":"RtlpInvalidatePathCache"}
 {"/rva":712500,"/size":428,"/vaddr":6443163444,"@id":"RtlpQueryNlsSystemCodePages"}
 {"/rva":559392,"/size":48,"/vaddr":6443010336,"@id":"TpAllocAlpcCompletion"}
-{"/rva":1202976,"/size":64,"/vaddr":6443653920,"@id":"TpCallbackReleaseMutexOnCompletion"}
+{"/rva":1203200,"/size":64,"/vaddr":6443654144,"@id":"TpCallbackReleaseMutexOnCompletion"}
 {"/rva":656848,"/size":32,"/vaddr":6443107792,"@id":"ZwCreateSemaphore"}
 {"/rva":679360,"/size":128,"/vaddr":6443130304,"@id":"__memset_repmovs"}
 {"/rva":590460,"/size":132,"/vaddr":6443041404,"@id":"_vsprintf_l"}

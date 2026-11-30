@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":662224,"/size":32,"@id":"NtQueryTimerResolution"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662352,"/size":32,"@id":"NtQueueApcThreadEx2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478848,"/size":80,"@id":"RtlActivateActivationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1006336,"/size":32,"@id":"RtlExtendMemoryBlockLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006560,"/size":32,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475408,"/size":32,"@id":"RtlSubAuthoritySid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1090736,"/size":276,"@id":"RtlpGetTargetRvaFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1090960,"/size":276,"@id":"RtlpGetTargetRvaFlag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":48,"@id":"RtlpInvalidatePathCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712500,"/size":428,"@id":"RtlpQueryNlsSystemCodePages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559392,"/size":48,"@id":"TpAllocAlpcCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202976,"/size":64,"@id":"TpCallbackReleaseMutexOnCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203200,"/size":64,"@id":"TpCallbackReleaseMutexOnCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679360,"/size":128,"@id":"__memset_repmovs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590460,"/size":132,"@id":"_vsprintf_l"}

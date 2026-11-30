@@ -1,6 +1,6 @@
 {"/rva":1380944,"/size":0,"/vaddr":6443831888,"@id":"??_C@_0DG@LIFCGBKB@RtlpGetActivationContextDataSto@"}
 {"/rva":1377952,"/size":0,"/vaddr":6443828896,"@id":"??_C@_0EP@FPIBOJBJ@SXS?3?5Attempt?5to?5get?5storage?5loc@"}
-{"/rva":1298088,"/size":0,"/vaddr":6443749032,"@id":"??_C@_1BA@BALFACEM@?$AAC?$AAO?$AAN?$AAO?$AAU?$AAT?$AA$@"}
+{"/rva":1298104,"/size":0,"/vaddr":6443749048,"@id":"??_C@_1BA@BALFACEM@?$AAC?$AAO?$AAN?$AAO?$AAU?$AAT?$AA$@"}
 {"/rva":1366040,"/size":0,"/vaddr":6443816984,"@id":"??_C@_1BK@DEKFNMIF@?$AAT?$AAr?$AAa?$AAc?$AAi?$AAn?$AAg?$AAF?$AAl?$AAa?$AAg?$AAs@"}
 {"/rva":581948,"/size":80,"/vaddr":6443032892,"@id":"AVrfDllLoadNotification"}
 {"/rva":935940,"/size":264,"/vaddr":6443386884,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
@@ -17,14 +17,14 @@
 {"/rva":489152,"/size":20,"/vaddr":6442940096,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
 {"/rva":179120,"/size":28,"/vaddr":6442630064,"@id":"RtlIsProcessorFeaturePresent"}
 {"/rva":928984,"/size":120,"/vaddr":6443379928,"@id":"RtlStringCbPrintfW"}
-{"/rva":1044756,"/size":244,"/vaddr":6443495700,"@id":"RtlpGetTagName"}
+{"/rva":1044980,"/size":244,"/vaddr":6443495924,"@id":"RtlpGetTagName"}
 {"/rva":384448,"/size":204,"/vaddr":6442835392,"@id":"RtlpGetTimeZoneInfoHandle"}
 {"/rva":1593656,"/size":0,"/vaddr":6444044600,"@id":"RtlpHpGCTimerScheduled"}
-{"/rva":1046880,"/size":332,"/vaddr":6443497824,"@id":"RtlpHpRemoteStackSerializeWriter"}
+{"/rva":1047104,"/size":332,"/vaddr":6443498048,"@id":"RtlpHpRemoteStackSerializeWriter"}
 {"/rva":432160,"/size":316,"/vaddr":6442883104,"@id":"RtlpHpVsFreeChunkInsert"}
-{"/rva":1121332,"/size":308,"/vaddr":6443572276,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
+{"/rva":1121556,"/size":308,"/vaddr":6443572500,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/rva":301020,"/size":100,"/vaddr":6442751964,"@id":"RtlpQueryPhysicalMemoryPolicy"}
-{"/rva":1111800,"/size":76,"/vaddr":6443562744,"@id":"RtlpTraceDatabaseAllocate"}
+{"/rva":1112024,"/size":76,"/vaddr":6443562968,"@id":"RtlpTraceDatabaseAllocate"}
 {"/rva":320880,"/size":56,"/vaddr":6442771824,"@id":"TpWorkOnBehalfSetTicket"}
 {"/rva":660976,"/size":32,"/vaddr":6443111920,"@id":"ZwPulseEvent"}
 {"/rva":661680,"/size":32,"/vaddr":6443112624,"@id":"ZwQueryIoCompletion"}

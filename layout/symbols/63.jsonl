@@ -1,6 +1,6 @@
 {"/rva":1276504,"/size":0,"/vaddr":6443727448,"@id":"??_C@_0BD@PNOCAGJO@LdrpInitializeNode@"}
 {"/rva":1368912,"/size":0,"/vaddr":6443819856,"@id":"??_C@_0DC@KNAANCLE@AVRF?3?5Verifier?5?4dlls?5must?5not?5h@"}
-{"/rva":1322704,"/size":0,"/vaddr":6443773648,"@id":"??_C@_1CE@DLJEHEL@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAU?$AAn?$AAi?$AAv?$AAe?$AAr?$AAs@"}
+{"/rva":1322720,"/size":0,"/vaddr":6443773664,"@id":"??_C@_1CE@DLJEHEL@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAU?$AAn?$AAi?$AAv?$AAe?$AAr?$AAs@"}
 {"/rva":1268952,"/size":0,"/vaddr":6443719896,"@id":"??_C@_1DE@ECFPHGNH@?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa@"}
 {"/rva":1279056,"/size":0,"/vaddr":6443730000,"@id":"??_C@_1M@PFFFELPH@?$AAW?$AAi?$AAn?$AAN?$AAt@"}
 {"/rva":504352,"/size":168,"/vaddr":6442955296,"@id":"EtwWriteUMSecurityEvent"}
@@ -15,14 +15,14 @@
 {"/rva":510656,"/size":96,"/vaddr":6442961600,"@id":"RtlSetAllBits"}
 {"/rva":928608,"/size":376,"/vaddr":6443379552,"@id":"RtlSetProcessDebugInformation"}
 {"/rva":403632,"/size":512,"/vaddr":6442854576,"@id":"RtlSplay"}
-{"/rva":1041768,"/size":452,"/vaddr":6443492712,"@id":"RtlpAllocateTags"}
+{"/rva":1041992,"/size":452,"/vaddr":6443492936,"@id":"RtlpAllocateTags"}
 {"/rva":1271592,"/size":0,"/vaddr":6443722536,"@id":"RtlpCheckTokenMembershipGenericMapping"}
 {"/rva":1584960,"/size":0,"/vaddr":6444035904,"@id":"RtlpHeapStopOn"}
 {"/rva":418232,"/size":304,"/vaddr":6442869176,"@id":"RtlpHpRegisterEnvironment"}
 {"/rva":100676,"/size":44,"/vaddr":6442551620,"@id":"RtlpIsUtf8Process"}
 {"/rva":325100,"/size":84,"/vaddr":6442776044,"@id":"RtlpTpWaitRundown"}
-{"/rva":1004560,"/size":376,"/vaddr":6443455504,"@id":"RtlpValidAttribute"}
-{"/rva":1005180,"/size":112,"/vaddr":6443456124,"@id":"RtlpValidCompoundAce"}
+{"/rva":1004784,"/size":376,"/vaddr":6443455728,"@id":"RtlpValidAttribute"}
+{"/rva":1005404,"/size":112,"/vaddr":6443456348,"@id":"RtlpValidCompoundAce"}
 {"/procedure_size":46,"/rva":686815,"/size":46,"/vaddr":6443137759,"@id":"TppAllocAlpcCompletion$fin$0"}
 {"/rva":656048,"/size":32,"/vaddr":6443106992,"@id":"ZwCreateEnclave"}
 {"/rva":658704,"/size":32,"/vaddr":6443109648,"@id":"ZwGetNextThread"}

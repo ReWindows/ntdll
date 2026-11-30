@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":655024,"/size":32,"@id":"NtAlpcSendWaitReceivePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652480,"/size":32,"@id":"NtDuplicateObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658160,"/size":32,"@id":"NtFlushInstallUILanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1211472,"/size":64,"@id":"PssNtFreeWalkMarker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1211696,"/size":64,"@id":"PssNtFreeWalkMarker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637396,"/size":346,"@id":"ReadStringDelimited#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425856,"/size":328,"@id":"RtlAddProcessTrustLabelAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059840,"/size":16,"@id":"RtlCreateUmsThreadContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1206512,"/size":16,"@id":"RtlDeleteTimerQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059920,"/size":32,"@id":"RtlGetCurrentUmsThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060064,"/size":16,"@id":"RtlCreateUmsThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1206736,"/size":16,"@id":"RtlDeleteTimerQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1060144,"/size":32,"@id":"RtlGetCurrentUmsThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557616,"/size":96,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647344,"/size":224,"@id":"RtlPrepareForProcessCloning"}
 {"/cfg_edges":[],"/instructions":[],"/rva":709782,"/size":116,"@id":"RtlStringCopyWorkerW#1"}

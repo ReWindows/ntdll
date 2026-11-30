@@ -1,4 +1,4 @@
-{"/rva":1298072,"/size":0,"/vaddr":6443749016,"@id":"??_C@_0BA@KKIPAJJE@Wow64ApcRoutine@"}
+{"/rva":1298088,"/size":0,"/vaddr":6443749032,"@id":"??_C@_0BA@KKIPAJJE@Wow64ApcRoutine@"}
 {"/rva":1370520,"/size":0,"/vaddr":6443821464,"@id":"??_C@_0DF@OPMKFJMM@AVRF?3?5failed?5to?5enable?5handle?5c@"}
 {"/rva":1407288,"/size":0,"/vaddr":6443858232,"@id":"??_C@_0L@JMAFPJMA@ForceFlags@"}
 {"/rva":582256,"/size":64,"/vaddr":6443033200,"@id":"EtwRegisterSecurityProvider"}
@@ -9,15 +9,15 @@
 {"/rva":474632,"/size":80,"/vaddr":6442925576,"@id":"LdrpInitialize"}
 {"/rva":655440,"/size":0,"/vaddr":6443106384,"@id":"NtCommitEnlistment"}
 {"/rva":1593008,"/size":0,"/vaddr":6444043952,"@id":"RtlCriticalSectionDebugSList"}
-{"/rva":1037984,"/size":240,"/vaddr":6443488928,"@id":"RtlHpQuerySegmentHeapRoutine"}
+{"/rva":1038208,"/size":240,"/vaddr":6443489152,"@id":"RtlHpQuerySegmentHeapRoutine"}
 {"/rva":461280,"/size":176,"/vaddr":6442912224,"@id":"RtlQueryAllFeatureConfigurations"}
 {"/rva":560896,"/size":64,"/vaddr":6443011840,"@id":"RtlSetProcessPlaceholderCompatibilityMode"}
 {"/rva":99264,"/size":80,"/vaddr":6442550208,"@id":"RtlUnicodeToMultiByteN"}
 {"/rva":1592384,"/size":0,"/vaddr":6444043328,"@id":"RtlpCurDirRef"}
-{"/rva":1091232,"/size":292,"/vaddr":6443542176,"@id":"RtlpHandleInvalidUserCallTarget"}
-{"/procedure_size":471,"/rva":1096236,"/size":471,"/vaddr":6443547180,"@id":"RtlpHeapTrkTrackStack"}
+{"/rva":1091456,"/size":292,"/vaddr":6443542400,"@id":"RtlpHandleInvalidUserCallTarget"}
+{"/procedure_size":471,"/rva":1096460,"/size":471,"/vaddr":6443547404,"@id":"RtlpHeapTrkTrackStack"}
 {"/rva":411384,"/size":128,"/vaddr":6442862328,"@id":"RtlpHpVaMgrRangeFree"}
-{"/rva":1125496,"/size":104,"/vaddr":6443576440,"@id":"RtlpMuiRegResizeLanguageList"}
+{"/rva":1125720,"/size":104,"/vaddr":6443576664,"@id":"RtlpMuiRegResizeLanguageList"}
 {"/rva":485776,"/size":96,"/vaddr":6442936720,"@id":"RtlpOpenBaseImageFileOptionsKey"}
 {"/rva":472692,"/size":204,"/vaddr":6442923636,"@id":"RtlxRemoveInvertedFunctionTable"}
 {"/rva":664240,"/size":32,"/vaddr":6443115184,"@id":"ZwSetInformationTransactionManager"}
