@@ -1,5 +1,5 @@
 {"/rva":1562304,"/size":0,"/vaddr":6444013248,"@id":"??_C@_0BM@KDCOCPEB@minkernel?2ldr?2ldrredirect?4c@"}
-{"/rva":1672200,"/size":0,"/vaddr":6444123144,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
+{"/rva":1672096,"/size":0,"/vaddr":6444123040,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption@"}
 {"/rva":1654784,"/size":0,"/vaddr":6444105728,"@id":"??_C@_0FE@NGCGCHAC@Number?5of?5free?5blocks?5in?5arena?5@"}
 {"/rva":1646320,"/size":0,"/vaddr":6444097264,"@id":"??_C@_1CA@NGLLFDHA@?$AAD?$AAi?$AAg?$AAi?$AAt?$AAa?$AAl?$AA?5?$AAS?$AAi?$AAg?$AAn?$AAa?$AAg?$AAe@"}
 {"/rva":1569560,"/size":0,"/vaddr":6444020504,"@id":"??_C@_1CE@EAPHGJBI@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8@"}
@@ -12,7 +12,7 @@
 {"/rva":492816,"/size":2624,"/vaddr":6442943760,"@id":"LdrpFindLoadedDllByName"}
 {"/rva":400536,"/size":568,"/vaddr":6442851480,"@id":"LdrpInitShimEngine"}
 {"/rva":404776,"/size":152,"/vaddr":6442855720,"@id":"LdrpInitializationFailure"}
-{"/rva":1913904,"/size":0,"/vaddr":6444364848,"@id":"LdrpReleaseActCtxW"}
+{"/rva":1913888,"/size":0,"/vaddr":6444364832,"@id":"LdrpReleaseActCtxW"}
 {"/rva":1450880,"/size":0,"/vaddr":6443901824,"@id":"NtReadFileScatter"}
 {"/rva":1464976,"/size":0,"/vaddr":6443915920,"@id":"NtWaitHighEventPair"}
 {"/rva":1448816,"/size":16,"/vaddr":6443899760,"@id":"NtdllEditWndProc_W"}
@@ -26,11 +26,11 @@
 {"/rva":1525416,"/size":0,"/vaddr":6443976360,"@id":"RtlpDosPRNDevice"}
 {"/rva":1335280,"/size":848,"/vaddr":6443786224,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/rva":250700,"/size":76,"/vaddr":6442701644,"@id":"RtlpFlsHeapFree"}
-{"/rva":1898696,"/size":0,"/vaddr":6444349640,"@id":"RtlpHpNullGUID"}
+{"/rva":1898688,"/size":0,"/vaddr":6444349632,"@id":"RtlpHpNullGUID"}
 {"/rva":298576,"/size":240,"/vaddr":6442749520,"@id":"RtlpUpdateUCRIndexRemove"}
 {"/rva":1895880,"/size":0,"/vaddr":6444346824,"@id":"RuntimeGlobal"}
 {"/rva":1035312,"/size":16,"/vaddr":6443486256,"@id":"TpSetTimer"}
 {"/rva":1460912,"/size":32,"/vaddr":6443911856,"@id":"ZwQuerySecurityObject"}
 {"/rva":1643000,"/size":0,"/vaddr":6444093944,"@id":"__real@3ff921fb50000000"}
 {"/rva":1641584,"/size":0,"/vaddr":6444092528,"@id":"_wctype"}
-{"/rva":1913720,"/size":0,"/vaddr":6444364664,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
+{"/rva":1913704,"/size":0,"/vaddr":6444364648,"@id":"g_MicrosoftTelemetryAssertsTriggeredList"}
