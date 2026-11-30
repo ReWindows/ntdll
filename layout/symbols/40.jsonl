@@ -8,7 +8,7 @@
 {"/rva":563404,"/size":276,"/vaddr":6443014348,"@id":"LdrpCheckPagesForTampering"}
 {"/rva":210796,"/size":220,"/vaddr":6442661740,"@id":"LdrpGetImageSize"}
 {"/rva":1472276,"/size":0,"/vaddr":6443923220,"@id":"LdrpPolicyBits"}
-{"/rva":1045444,"/size":152,"/vaddr":6443496388,"@id":"NormBuffer__GetLastChar"}
+{"/rva":1045636,"/size":152,"/vaddr":6443496580,"@id":"NormBuffer__GetLastChar"}
 {"/rva":646656,"/size":0,"/vaddr":6443097600,"@id":"NtAlpcDeletePortSection"}
 {"/rva":646688,"/size":0,"/vaddr":6443097632,"@id":"NtAlpcDeleteResourceReserve"}
 {"/rva":654912,"/size":0,"/vaddr":6443105856,"@id":"NtSaveKey"}
@@ -17,12 +17,12 @@
 {"/rva":942832,"/size":176,"/vaddr":6443393776,"@id":"RtlGetSessionProperties"}
 {"/rva":423952,"/size":112,"/vaddr":6442874896,"@id":"RtlStronglyEnumerateEntryHashTable"}
 {"/rva":458944,"/size":244,"/vaddr":6442909888,"@id":"RtlValidSecurityDescriptor"}
-{"/procedure_size":10,"/rva":1061080,"/size":10,"/vaddr":6443512024,"@id":"RtlWow64PopCrossProcessWorkFromFreeList$filt$0"}
-{"/procedure_size":10,"/rva":1061880,"/size":10,"/vaddr":6443512824,"@id":"RtlWow64RequestCrossProcessHeavyFlush$filt$0"}
+{"/procedure_size":10,"/rva":1061272,"/size":10,"/vaddr":6443512216,"@id":"RtlWow64PopCrossProcessWorkFromFreeList$filt$0"}
+{"/procedure_size":10,"/rva":1062072,"/size":10,"/vaddr":6443513016,"@id":"RtlWow64RequestCrossProcessHeavyFlush$filt$0"}
 {"/rva":444096,"/size":1700,"/vaddr":6442895040,"@id":"RtlpComputePath"}
 {"/rva":29056,"/size":100,"/vaddr":6442480000,"@id":"RtlpFlushHeap"}
 {"/rva":237216,"/size":500,"/vaddr":6442688160,"@id":"RtlpInheritAcl"}
-{"/rva":1090560,"/size":176,"/vaddr":6443541504,"@id":"RtlpLogHeapSubSegmentFreeCached"}
+{"/rva":1090752,"/size":176,"/vaddr":6443541696,"@id":"RtlpLogHeapSubSegmentFreeCached"}
 {"/rva":1504512,"/size":0,"/vaddr":6443955456,"@id":"RtlpTpIoTreeLock"}
 {"/rva":643056,"/size":32,"/vaddr":6443094000,"@id":"ZwClose"}
 {"/rva":647776,"/size":32,"/vaddr":6443098720,"@id":"ZwCreateCrossVmEvent"}

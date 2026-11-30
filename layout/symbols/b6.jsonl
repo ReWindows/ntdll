@@ -4,13 +4,13 @@
 {"/rva":1305216,"/size":0,"/vaddr":6443756160,"@id":"LZNT1Formats"}
 {"/rva":1483584,"/size":0,"/vaddr":6443934528,"@id":"LdrpActiveThreadCount"}
 {"/rva":655136,"/size":0,"/vaddr":6443106080,"@id":"NtSetCachedSigningLevel"}
-{"/rva":1017408,"/size":878,"/vaddr":6443468352,"@id":"RtlDebugAllocateHeap"}
+{"/rva":1017600,"/size":878,"/vaddr":6443468544,"@id":"RtlDebugAllocateHeap"}
 {"/rva":551624,"/size":248,"/vaddr":6443002568,"@id":"RtlFxToFnFrame"}
 {"/rva":496640,"/size":16,"/vaddr":6442947584,"@id":"RtlIdentifierAuthoritySid"}
 {"/rva":1477424,"/size":0,"/vaddr":6443928368,"@id":"RtlpCtPublishInProgress"}
 {"/rva":60308,"/size":148,"/vaddr":6442511252,"@id":"RtlpFindUCREntry"}
-{"/rva":1091176,"/size":124,"/vaddr":6443542120,"@id":"RtlpLogHeapWalkEvent"}
-{"/rva":1091300,"/size":900,"/vaddr":6443542244,"@id":"RtlpPrintErrorInformation"}
+{"/rva":1091368,"/size":124,"/vaddr":6443542312,"@id":"RtlpLogHeapWalkEvent"}
+{"/rva":1091492,"/size":900,"/vaddr":6443542436,"@id":"RtlpPrintErrorInformation"}
 {"/rva":908800,"/size":250,"/vaddr":6443359744,"@id":"ShipAssert"}
 {"/rva":909136,"/size":0,"/vaddr":6443360080,"@id":"ShipAssertMsgA"}
 {"/procedure_size":24,"/rva":673564,"/size":24,"/vaddr":6443124508,"@id":"TppPoolpReferenceGlobalPool$fin$1"}

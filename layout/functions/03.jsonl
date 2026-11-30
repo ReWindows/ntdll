@@ -10,12 +10,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":644720,"/size":32,"@id":"NtContinue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655936,"/size":32,"@id":"NtSetIoCompletionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608048,"/size":148,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":962544,"/size":16,"@id":"RtlDowncaseUnicodeChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1032160,"/size":32,"@id":"RtlFillMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966928,"/size":928,"@id":"RtlFindSetBitsAndClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962736,"/size":16,"@id":"RtlDowncaseUnicodeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1032352,"/size":32,"@id":"RtlFillMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967120,"/size":928,"@id":"RtlFindSetBitsAndClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144960,"/size":136,"@id":"RtlReAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316192,"/size":100,"@id":"RtlSetThreadErrorMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1108280,"/size":224,"@id":"RtlpHpVaMgrCtxStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108472,"/size":224,"@id":"RtlpHpVaMgrCtxStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237716,"/size":956,"@id":"RtlpInheritAcl2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133036,"/size":52,"@id":"RtlpMuiRegFreeLanguageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346508,"/size":44,"@id":"TppIteWakeWaiters"}

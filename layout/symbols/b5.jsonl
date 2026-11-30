@@ -11,10 +11,10 @@
 {"/rva":1472480,"/size":0,"/vaddr":6443923424,"@id":"RtlpClFlushSize"}
 {"/procedure_size":74,"/rva":675200,"/size":74,"/vaddr":6443126144,"@id":"RtlpHpAllocWithExceptionProtection$filt$0"}
 {"/rva":28864,"/size":192,"/vaddr":6442479808,"@id":"RtlpHpLfhSubsegmentDecBlockCounts"}
-{"/rva":1086876,"/size":432,"/vaddr":6443537820,"@id":"RtlpInitializeStackTraceLog"}
+{"/rva":1087068,"/size":432,"/vaddr":6443538012,"@id":"RtlpInitializeStackTraceLog"}
 {"/rva":657824,"/size":64,"/vaddr":6443108768,"@id":"RtlpInterlockedPopEntrySList"}
 {"/rva":136320,"/size":128,"/vaddr":6442587264,"@id":"RtlpLfhBucketUsageUpdate"}
-{"/rva":1088956,"/size":176,"/vaddr":6443539900,"@id":"RtlpLogHeapDecommit"}
+{"/rva":1089148,"/size":176,"/vaddr":6443540092,"@id":"RtlpLogHeapDecommit"}
 {"/rva":137700,"/size":3936,"/vaddr":6442588644,"@id":"RtlpReAllocateHeap"}
 {"/rva":437300,"/size":120,"/vaddr":6442888244,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe"}
 {"/rva":648032,"/size":32,"/vaddr":6443098976,"@id":"ZwCreateIRTimer"}

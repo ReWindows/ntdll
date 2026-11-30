@@ -15,10 +15,10 @@
 {"/rva":558496,"/size":464,"/vaddr":6443009440,"@id":"RtlExpandHashTable"}
 {"/rva":548432,"/size":784,"/vaddr":6442999376,"@id":"RtlFindClearBits"}
 {"/rva":546928,"/size":48,"/vaddr":6442997872,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/rva":1059760,"/size":256,"/vaddr":6443510704,"@id":"RtlUnicodeStringToUTF8String"}
+{"/rva":1059952,"/size":256,"/vaddr":6443510896,"@id":"RtlUnicodeStringToUTF8String"}
 {"/procedure_size":93,"/rva":429108,"/size":93,"/vaddr":6442880052,"@id":"RtlWideCharArrayCopyStringWorker#1"}
 {"/rva":9044,"/size":188,"/vaddr":6442459988,"@id":"RtlpHpLfhSubsegmentSizeBlock"}
-{"/rva":1079776,"/size":64,"/vaddr":6443530720,"@id":"RtlpNtCreateKey"}
+{"/rva":1079968,"/size":64,"/vaddr":6443530912,"@id":"RtlpNtCreateKey"}
 {"/rva":78892,"/size":148,"/vaddr":6442529836,"@id":"RtlpQueryInformationActivationContextBasicInformation"}
 {"/rva":496656,"/size":84,"/vaddr":6442947600,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":494288,"/size":100,"/vaddr":6442945232,"@id":"TpCancelAsyncIoOperation"}

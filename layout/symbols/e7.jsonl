@@ -11,14 +11,14 @@
 {"/rva":1232520,"/size":0,"/vaddr":6443683464,"@id":"Magic10000"}
 {"/rva":654240,"/size":0,"/vaddr":6443105184,"@id":"NtRegisterThreadTerminatePort"}
 {"/rva":642112,"/size":16,"/vaddr":6443093056,"@id":"NtdllImeWndProc_A"}
-{"/rva":1030944,"/size":112,"/vaddr":6443481888,"@id":"RtlEthernetAddressToStringA"}
+{"/rva":1031136,"/size":112,"/vaddr":6443482080,"@id":"RtlEthernetAddressToStringA"}
 {"/rva":566336,"/size":188,"/vaddr":6443017280,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/rva":532576,"/size":32,"/vaddr":6442983520,"@id":"RtlIsMultiUsersInSessionSku"}
 {"/rva":880208,"/size":304,"/vaddr":6443331152,"@id":"RtlNewSecurityGrantedAccess"}
 {"/rva":513168,"/size":112,"/vaddr":6442964112,"@id":"RtlSystemTimeToLocalTime"}
 {"/rva":464720,"/size":100,"/vaddr":6442915664,"@id":"RtlpGetLFHContext"}
-{"/rva":1094620,"/size":308,"/vaddr":6443545564,"@id":"RtlpHpTlLogVAChange"}
-{"/rva":1127100,"/size":116,"/vaddr":6443578044,"@id":"RtlpTpIoDllUnloaded"}
+{"/rva":1094812,"/size":308,"/vaddr":6443545756,"@id":"RtlpHpTlLogVAChange"}
+{"/rva":1127292,"/size":116,"/vaddr":6443578236,"@id":"RtlpTpIoDllUnloaded"}
 {"/rva":508588,"/size":84,"/vaddr":6442959532,"@id":"RtlpUpdateHeapRates"}
 {"/rva":457264,"/size":48,"/vaddr":6442908208,"@id":"TpSetPoolStackInformation"}
 {"/procedure_size":33,"/rva":676690,"/size":33,"/vaddr":6443127634,"@id":"TppWorkerThread$filt$2"}
