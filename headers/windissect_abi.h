@@ -2058,6 +2058,7 @@ inline constexpr FieldLayout fields[] = {
     {"_EPROCESS", "DynamicEHContinuationTargetsTree", 4459U, 2560ULL, false},
     {"_EPROCESS", "DynamicEHContinuationTargetsLock", 4954U, 2568ULL, false},
     {"_EPROCESS", "DynamicEnforcedCetCompatibleRanges", 5144U, 2576ULL, false},
+    {"_EPROCESS", "DisabledComponentFlags", 34U, 2592ULL, false},
     {"_EPROCESS_VALUES", "KernelTime", 35U, 0ULL, false},
     {"_EPROCESS_VALUES", "UserTime", 35U, 8ULL, false},
     {"_EPROCESS_VALUES", "ReadyTime", 35U, 16ULL, false},
