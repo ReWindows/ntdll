@@ -8,14 +8,14 @@
 {"/rva":1241936,"/size":0,"/vaddr":6443692880,"@id":"??_C@_1EE@NIHCKLHD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAE?$AAr?$AAr?$AAo?$AAr?$AAR?$AAe?$AAp?$AAo?$AAr?$AAt?$AAi?$AAn?$AAg?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AAP?$AAo?$AAr@"}
 {"/rva":485312,"/size":112,"/vaddr":6442936256,"@id":"EtwEventProviderEnabled"}
 {"/rva":1467368,"/size":0,"/vaddr":6443918312,"@id":"EtwpGuidEntryTable"}
-{"/rva":1110240,"/size":112,"/vaddr":6443561184,"@id":"EvtIntReportAuthzEventAndSourceAsync"}
+{"/rva":1110368,"/size":112,"/vaddr":6443561312,"@id":"EvtIntReportAuthzEventAndSourceAsync"}
 {"/rva":521892,"/size":84,"/vaddr":6442972836,"@id":"LdrpIsModuleUnderSystem32"}
 {"/rva":663248,"/size":0,"/vaddr":6443114192,"@id":"NtOpenThread"}
 {"/rva":655968,"/size":0,"/vaddr":6443106912,"@id":"NtQueryDefaultUILanguage"}
 {"/rva":668464,"/size":0,"/vaddr":6443119408,"@id":"NtWaitForKeyedEvent"}
-{"/rva":969248,"/size":96,"/vaddr":6443420192,"@id":"RtlGetCallersAddress"}
+{"/rva":969376,"/size":96,"/vaddr":6443420320,"@id":"RtlGetCallersAddress"}
 {"/procedure_size":55,"/rva":689727,"/size":55,"/vaddr":6443140671,"@id":"RtlUpcaseUnicodeStringToOemString$fin$0"}
-{"/rva":946916,"/size":76,"/vaddr":6443397860,"@id":"RtlpCompareAces"}
+{"/rva":946956,"/size":76,"/vaddr":6443397900,"@id":"RtlpCompareAces"}
 {"/rva":261592,"/size":184,"/vaddr":6442712536,"@id":"RtlpMuiRegGetOrAddStringToPool"}
 {"/rva":383344,"/size":280,"/vaddr":6442834288,"@id":"RtlpWnfNotificationThread"}
 {"/rva":660048,"/size":32,"/vaddr":6443110992,"@id":"ZwCreateWaitCompletionPacket"}

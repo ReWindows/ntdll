@@ -2,8 +2,8 @@
 {"/rva":1229736,"/size":0,"/vaddr":6443680680,"@id":"??_C@_1BE@MCHPLFCF@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":1230592,"/size":0,"/vaddr":6443681536,"@id":"??_C@_1CO@MHPIJHGD@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAn?$AAt?$AAr?$AAy?$AA?$AA@"}
 {"/rva":1242528,"/size":0,"/vaddr":6443693472,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":1107864,"/size":104,"/vaddr":6443558808,"@id":"EtwpFindAndLockBufferForFlushing"}
-{"/rva":1108624,"/size":212,"/vaddr":6443559568,"@id":"EtwpIncrementUmLoggerFile"}
+{"/rva":1107992,"/size":104,"/vaddr":6443558936,"@id":"EtwpFindAndLockBufferForFlushing"}
+{"/rva":1108752,"/size":212,"/vaddr":6443559696,"@id":"EtwpIncrementUmLoggerFile"}
 {"/rva":359404,"/size":112,"/vaddr":6442810348,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/rva":233784,"/size":360,"/vaddr":6442684728,"@id":"LdrpResCompareResourceNames"}
 {"/rva":657776,"/size":0,"/vaddr":6443108720,"@id":"NtAlpcCreateSecurityContext"}
@@ -19,8 +19,8 @@
 {"/rva":903616,"/size":128,"/vaddr":6443354560,"@id":"RtlWow64GetSharedInfoProcess"}
 {"/rva":1455584,"/size":0,"/vaddr":6443906528,"@id":"RtlpAffinityState"}
 {"/rva":569964,"/size":532,"/vaddr":6443020908,"@id":"RtlpComputeMergedAcl2"}
-{"/rva":1073824,"/size":12,"/vaddr":6443524768,"@id":"RtlpProtectInvertedFunctionTable"}
-{"/rva":1116160,"/size":332,"/vaddr":6443567104,"@id":"RtlpTpIoCallback"}
+{"/rva":1073952,"/size":12,"/vaddr":6443524896,"@id":"RtlpProtectInvertedFunctionTable"}
+{"/rva":1116288,"/size":332,"/vaddr":6443567232,"@id":"RtlpTpIoCallback"}
 {"/rva":206768,"/size":112,"/vaddr":6442657712,"@id":"TpReleaseAlpcCompletion"}
 {"/rva":1147488,"/size":0,"/vaddr":6443598432,"@id":"TppTimerpTaskVFuncs"}
 {"/rva":661360,"/size":32,"/vaddr":6443112304,"@id":"ZwGetCurrentProcessorNumber"}

@@ -8,10 +8,10 @@
 {"/rva":660528,"/size":0,"/vaddr":6443111472,"@id":"NtDeleteWnfStateName"}
 {"/rva":661616,"/size":0,"/vaddr":6443112560,"@id":"NtGetWriteWatch"}
 {"/rva":534576,"/size":68,"/vaddr":6442985520,"@id":"RtlAbortRXact"}
-{"/rva":1080624,"/size":328,"/vaddr":6443531568,"@id":"RtlDebugSetUserValueHeap"}
+{"/rva":1080752,"/size":328,"/vaddr":6443531696,"@id":"RtlDebugSetUserValueHeap"}
 {"/rva":479008,"/size":976,"/vaddr":6442929952,"@id":"RtlDecompressBufferXpressLz"}
 {"/rva":473680,"/size":432,"/vaddr":6442924624,"@id":"RtlSelfRelativeToAbsoluteSD"}
-{"/rva":952528,"/size":128,"/vaddr":6443403472,"@id":"RtlTryConvertSRWLockSharedToExclusiveOrRelease"}
+{"/rva":952656,"/size":128,"/vaddr":6443403600,"@id":"RtlTryConvertSRWLockSharedToExclusiveOrRelease"}
 {"/procedure_size":93,"/rva":451768,"/size":93,"/vaddr":6442902712,"@id":"RtlWideCharArrayCopyWorker"}
 {"/rva":389160,"/size":488,"/vaddr":6442840104,"@id":"RtlpCreateLowFragHeap"}
 {"/rva":245912,"/size":160,"/vaddr":6442696856,"@id":"RtlpMuiRegGetOrAddString"}

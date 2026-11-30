@@ -7,11 +7,11 @@
 {"/rva":522624,"/size":208,"/vaddr":6442973568,"@id":"RtlIpv6StringToAddressExA"}
 {"/rva":934976,"/size":624,"/vaddr":6443385920,"@id":"RtlQueryModuleInformation"}
 {"/procedure_size":27,"/rva":888423,"/size":27,"/vaddr":6443339367,"@id":"RtlQueryProcessHeapInformation$fin$0"}
-{"/rva":1008176,"/size":176,"/vaddr":6443459120,"@id":"RtlRegisterSecureMemoryCacheCallback"}
+{"/rva":1008304,"/size":176,"/vaddr":6443459248,"@id":"RtlRegisterSecureMemoryCacheCallback"}
 {"/rva":571008,"/size":336,"/vaddr":6443021952,"@id":"RtlSetIoCompletionCallback"}
 {"/rva":584400,"/size":80,"/vaddr":6443035344,"@id":"RtlTestProtectedAccess"}
 {"/rva":396252,"/size":80,"/vaddr":6442847196,"@id":"RtlpSecMemFreeVirtualMemory"}
-{"/rva":1037772,"/size":32,"/vaddr":6443488716,"@id":"RtlpStdLockRelease"}
+{"/rva":1037900,"/size":32,"/vaddr":6443488844,"@id":"RtlpStdLockRelease"}
 {"/rva":891332,"/size":1004,"/vaddr":6443342276,"@id":"RtlpValidateRemoteDebugInformation"}
 {"/rva":532928,"/size":128,"/vaddr":6442983872,"@id":"SbObtainTraceHandle"}
 {"/rva":658544,"/size":32,"/vaddr":6443109488,"@id":"ZwCommitEnlistment"}

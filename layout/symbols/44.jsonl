@@ -11,12 +11,12 @@
 {"/rva":885472,"/size":16,"/vaddr":6443336416,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/rva":483424,"/size":56,"/vaddr":6442934368,"@id":"RtlFreeThreadActivationContextStack"}
 {"/rva":382864,"/size":108,"/vaddr":6442833808,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
-{"/procedure_size":10,"/rva":1042356,"/size":10,"/vaddr":6443493300,"@id":"RtlWow64PushCrossProcessWork$filt$0"}
+{"/procedure_size":10,"/rva":1042484,"/size":10,"/vaddr":6443493428,"@id":"RtlWow64PushCrossProcessWork$filt$0"}
 {"/rva":410976,"/size":80,"/vaddr":6442861920,"@id":"RtlpHpCheckAllocationSizeLimit"}
 {"/rva":417612,"/size":96,"/vaddr":6442868556,"@id":"RtlpHpLargeAllocGetMetadata"}
 {"/rva":1455224,"/size":0,"/vaddr":6443906168,"@id":"RtlpHpLfhPerfFlags"}
 {"/rva":371904,"/size":176,"/vaddr":6442822848,"@id":"RtlpHpSizeHeapInternal"}
-{"/rva":1062752,"/size":48,"/vaddr":6443513696,"@id":"RtlpHpStackDbAllocRoutine"}
+{"/rva":1062880,"/size":48,"/vaddr":6443513824,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/rva":537968,"/size":136,"/vaddr":6442988912,"@id":"RtlpNormalizeStringWorker"}
 {"/rva":673574,"/size":0,"/vaddr":6443124518,"@id":"RtlpUmsExecuteYieldThreadEnd"}
 {"/rva":911248,"/size":48,"/vaddr":6443362192,"@id":"ShipAssertGetBufferInfo"}
