@@ -10,9 +10,9 @@
 {"/rva":571552,"/size":800,"/vaddr":6443022496,"@id":"RtlFindSetBits"}
 {"/rva":527328,"/size":64,"/vaddr":6442978272,"@id":"RtlGetNextEntryHashTable"}
 {"/rva":349132,"/size":44,"/vaddr":6442800076,"@id":"RtlGuardIsExportSuppressedAddress"}
-{"/procedure_size":10,"/rva":1034388,"/size":10,"/vaddr":6443485332,"@id":"RtlWow64PopAllCrossProcessWorkFromWorkList$filt$0"}
-{"/rva":1058208,"/size":92,"/vaddr":6443509152,"@id":"RtlpHpStackTraceHeapDisable"}
-{"/rva":1090128,"/size":100,"/vaddr":6443541072,"@id":"RtlpLoadUmsDebugRegisterState"}
+{"/procedure_size":10,"/rva":1034532,"/size":10,"/vaddr":6443485476,"@id":"RtlWow64PopAllCrossProcessWorkFromWorkList$filt$0"}
+{"/rva":1058352,"/size":92,"/vaddr":6443509296,"@id":"RtlpHpStackTraceHeapDisable"}
+{"/rva":1090272,"/size":100,"/vaddr":6443541216,"@id":"RtlpLoadUmsDebugRegisterState"}
 {"/rva":34832,"/size":528,"/vaddr":6442485776,"@id":"RtlpMuiRegFreeRegistryInfo"}
 {"/rva":564240,"/size":48,"/vaddr":6443015184,"@id":"RtlpNtSetValueKey"}
 {"/rva":202768,"/size":152,"/vaddr":6442653712,"@id":"TpReleaseTimer"}

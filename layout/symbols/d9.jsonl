@@ -18,9 +18,9 @@
 {"/rva":92832,"/size":80,"/vaddr":6442543776,"@id":"RtlInitUnicodeString"}
 {"/rva":400996,"/size":156,"/vaddr":6442851940,"@id":"RtlpDidUnicodeToOemWork"}
 {"/rva":264096,"/size":144,"/vaddr":6442715040,"@id":"RtlpHpFreeWithExceptionProtection"}
-{"/rva":1093216,"/size":876,"/vaddr":6443544160,"@id":"RtlpHpLargeReAlloc"}
+{"/rva":1093360,"/size":876,"/vaddr":6443544304,"@id":"RtlpHpLargeReAlloc"}
 {"/procedure_size":73,"/rva":681392,"/size":73,"/vaddr":6443132336,"@id":"RtlpQueryPseudoEnvironmentVariable$fin$0"}
-{"/rva":1029592,"/size":536,"/vaddr":6443480536,"@id":"RtlpUnwindEpilogue"}
+{"/rva":1029736,"/size":536,"/vaddr":6443480680,"@id":"RtlpUnwindEpilogue"}
 {"/rva":85204,"/size":44,"/vaddr":6442536148,"@id":"RtlpValidateSDOffsetAndSize"}
 {"/rva":429536,"/size":0,"/vaddr":6442880480,"@id":"TppIopCallbackEpilog"}
 {"/rva":652480,"/size":32,"/vaddr":6443103424,"@id":"ZwPrivilegeCheck"}

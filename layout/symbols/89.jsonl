@@ -15,13 +15,13 @@
 {"/rva":839184,"/size":48,"/vaddr":6443290128,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
 {"/rva":513840,"/size":160,"/vaddr":6442964784,"@id":"RtlpApplyLengthFunction"}
 {"/rva":1206960,"/size":0,"/vaddr":6443657904,"@id":"RtlpBitsClearTotal"}
-{"/rva":992052,"/size":144,"/vaddr":6443442996,"@id":"RtlpCopyExtendedContext"}
-{"/rva":962656,"/size":88,"/vaddr":6443413600,"@id":"RtlpGetBootStatusPath"}
+{"/rva":992196,"/size":144,"/vaddr":6443443140,"@id":"RtlpCopyExtendedContext"}
+{"/rva":962800,"/size":88,"/vaddr":6443413744,"@id":"RtlpGetBootStatusPath"}
 {"/rva":315296,"/size":252,"/vaddr":6442766240,"@id":"RtlpHpMetadataAlloc"}
 {"/procedure_size":65,"/rva":498672,"/size":65,"/vaddr":6442949616,"@id":"RtlpQueryReadVirtualMemory"}
 {"/rva":907416,"/size":176,"/vaddr":6443358360,"@id":"RtlpWnfETWEventCallback"}
 {"/procedure_size":37,"/rva":675277,"/size":37,"/vaddr":6443126221,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
-{"/rva":1111996,"/size":160,"/vaddr":6443562940,"@id":"TppETWTimerExpiration"}
+{"/rva":1112140,"/size":160,"/vaddr":6443563084,"@id":"TppETWTimerExpiration"}
 {"/rva":1467512,"/size":0,"/vaddr":6443918456,"@id":"TppPoolpSerializedPoolLock"}
 {"/rva":645264,"/size":32,"/vaddr":6443096208,"@id":"ZwProtectVirtualMemory"}
 {"/rva":653504,"/size":32,"/vaddr":6443104448,"@id":"ZwQueryPortInformationProcess"}

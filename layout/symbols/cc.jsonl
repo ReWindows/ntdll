@@ -10,12 +10,12 @@
 {"/rva":454912,"/size":460,"/vaddr":6442905856,"@id":"RtlCreateMemoryBlockLookaside"}
 {"/rva":1548954,"/size":0,"/vaddr":6443999898,"@id":"RtlGuardAllowSuppressedCalls"}
 {"/rva":544208,"/size":96,"/vaddr":6442995152,"@id":"RtlNumberOfSetBitsUlongPtr"}
-{"/rva":1032272,"/size":320,"/vaddr":6443483216,"@id":"RtlTraceDatabaseCreate"}
+{"/rva":1032416,"/size":320,"/vaddr":6443483360,"@id":"RtlTraceDatabaseCreate"}
 {"/rva":400576,"/size":192,"/vaddr":6442851520,"@id":"RtlUnicodeStringToOemString"}
 {"/rva":492092,"/size":92,"/vaddr":6442943036,"@id":"RtlpFunctionAddressTableEntry"}
 {"/rva":205304,"/size":312,"/vaddr":6442656248,"@id":"RtlpGetCachedPath"}
-{"/rva":1057760,"/size":208,"/vaddr":6443508704,"@id":"RtlpHpStackTraceEtwCallback"}
-{"/rva":1039208,"/size":156,"/vaddr":6443490152,"@id":"RtlpMuiRegCreateStringPool"}
+{"/rva":1057904,"/size":208,"/vaddr":6443508848,"@id":"RtlpHpStackTraceEtwCallback"}
+{"/rva":1039352,"/size":156,"/vaddr":6443490296,"@id":"RtlpMuiRegCreateStringPool"}
 {"/rva":912124,"/size":111,"/vaddr":6443363068,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/rva":423696,"/size":48,"/vaddr":6442874640,"@id":"TppWorkCallbackEpilog"}
 {"/rva":536512,"/size":0,"/vaddr":6442987456,"@id":"WinSqmCheckEscalationSetDWORD"}

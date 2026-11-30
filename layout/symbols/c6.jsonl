@@ -12,13 +12,13 @@
 {"/rva":643952,"/size":0,"/vaddr":6443094896,"@id":"NtSetInformationFile"}
 {"/rva":108864,"/size":432,"/vaddr":6442559808,"@id":"RtlAcquireSRWLockShared"}
 {"/rva":478592,"/size":592,"/vaddr":6442929536,"@id":"RtlCreateUserStack"}
-{"/rva":1006000,"/size":288,"/vaddr":6443456944,"@id":"RtlIpv6AddressToStringExA"}
+{"/rva":1006144,"/size":288,"/vaddr":6443457088,"@id":"RtlIpv6AddressToStringExA"}
 {"/rva":109296,"/size":188,"/vaddr":6442560240,"@id":"RtlReleaseSRWLockShared"}
 {"/rva":528064,"/size":80,"/vaddr":6442979008,"@id":"RtlSetControlSecurityDescriptor"}
 {"/rva":291152,"/size":24,"/vaddr":6442742096,"@id":"RtlTryAcquirePebLock"}
 {"/rva":373096,"/size":88,"/vaddr":6442824040,"@id":"RtlpDereferenceAtom"}
-{"/rva":1000488,"/size":76,"/vaddr":6443451432,"@id":"RtlpGetBlockInfo"}
-{"/rva":969976,"/size":340,"/vaddr":6443420920,"@id":"RtlpGetCompleteLanguageFallback"}
+{"/rva":1000632,"/size":76,"/vaddr":6443451576,"@id":"RtlpGetBlockInfo"}
+{"/rva":970120,"/size":340,"/vaddr":6443421064,"@id":"RtlpGetCompleteLanguageFallback"}
 {"/rva":1183344,"/size":0,"/vaddr":6443634288,"@id":"RtlpIntegerChars"}
 {"/rva":37728,"/size":100,"/vaddr":6442488672,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/rva":196828,"/size":156,"/vaddr":6442647772,"@id":"TppCritSetThread"}

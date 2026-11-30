@@ -5,10 +5,10 @@
 {"/rva":654400,"/size":0,"/vaddr":6443105344,"@id":"NtReplaceKey"}
 {"/procedure_size":39,"/rva":679720,"/size":39,"/vaddr":6443130664,"@id":"RtlCreateTagHeap$fin$0"}
 {"/rva":200304,"/size":628,"/vaddr":6442651248,"@id":"RtlCreateTimer"}
-{"/rva":1073044,"/size":311,"/vaddr":6443523988,"@id":"RtlDebugSizeHeap"}
+{"/rva":1073188,"/size":311,"/vaddr":6443524132,"@id":"RtlDebugSizeHeap"}
 {"/rva":375024,"/size":64,"/vaddr":6442825968,"@id":"RtlIsValidIndexHandle"}
 {"/rva":1468748,"/size":0,"/vaddr":6443919692,"@id":"RtlpCaptureActivationContextActivationStacks"}
-{"/rva":1092368,"/size":116,"/vaddr":6443543312,"@id":"RtlpHpLfhOwnerListLockUnlock"}
+{"/rva":1092512,"/size":116,"/vaddr":6443543456,"@id":"RtlpHpLfhOwnerListLockUnlock"}
 {"/rva":6600,"/size":628,"/vaddr":6442457544,"@id":"RtlpHpLfhSubsegmentWalk"}
 {"/rva":274708,"/size":44,"/vaddr":6442725652,"@id":"RtlpIsSubSegmentReuseable"}
 {"/rva":295944,"/size":160,"/vaddr":6442746888,"@id":"RtlpMoveHeapBetweenLists"}

@@ -15,12 +15,12 @@
 {"/rva":524672,"/size":144,"/vaddr":6442975616,"@id":"RtlQueryProtectedPolicy"}
 {"/rva":220208,"/size":80,"/vaddr":6442671152,"@id":"RtlReleaseSRWLockExclusive"}
 {"/rva":502064,"/size":64,"/vaddr":6442953008,"@id":"RtlTimeToSecondsSince1970"}
-{"/rva":983984,"/size":288,"/vaddr":6443434928,"@id":"RtlpExtendedHeapInformationWorkerCallback"}
-{"/rva":1092484,"/size":208,"/vaddr":6443543428,"@id":"RtlpHpLfhOwnerLockUnlock"}
+{"/rva":984128,"/size":288,"/vaddr":6443435072,"@id":"RtlpExtendedHeapInformationWorkerCallback"}
+{"/rva":1092628,"/size":208,"/vaddr":6443543572,"@id":"RtlpHpLfhOwnerLockUnlock"}
 {"/rva":486932,"/size":112,"/vaddr":6442937876,"@id":"RtlpInitCurrentDir"}
 {"/procedure_size":33,"/rva":912085,"/size":33,"/vaddr":6443363029,"@id":"RtlpMoveActCtxToFreeList$fin$0"}
 {"/procedure_size":28,"/rva":673067,"/size":28,"/vaddr":6443124011,"@id":"RtlpTpWaitCheckReset$fin$0"}
-{"/rva":1111744,"/size":124,"/vaddr":6443562688,"@id":"TppETWTimerCancelNtTimer"}
+{"/rva":1111888,"/size":124,"/vaddr":6443562832,"@id":"TppETWTimerCancelNtTimer"}
 {"/rva":1147920,"/size":0,"/vaddr":6443598864,"@id":"TppIopCleanupGroupMemberVFuncs"}
 {"/rva":1467528,"/size":0,"/vaddr":6443918472,"@id":"TppPoolpDefaultPoolCpuSetLock"}
 {"/rva":649184,"/size":32,"/vaddr":6443100128,"@id":"ZwDeleteAtom"}

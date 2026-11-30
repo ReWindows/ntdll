@@ -5,13 +5,13 @@
 {"/rva":1243248,"/size":0,"/vaddr":6443694192,"@id":"??_C@_1EE@NIHCKLHD@?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAE?$AAr?$AAr?$AAo?$AAr?$AAR?$AAe@"}
 {"/rva":309332,"/size":972,"/vaddr":6442760276,"@id":"CsrpConnectToServer"}
 {"/rva":654912,"/size":0,"/vaddr":6443105856,"@id":"NtSaveMergedKeys"}
-{"/procedure_size":10,"/rva":1034714,"/size":10,"/vaddr":6443485658,"@id":"RtlWow64PushCrossProcessWorkOntoFreeList$filt$0"}
+{"/procedure_size":10,"/rva":1034858,"/size":10,"/vaddr":6443485802,"@id":"RtlWow64PushCrossProcessWorkOntoFreeList$filt$0"}
 {"/rva":73600,"/size":424,"/vaddr":6442524544,"@id":"RtlpIsDuplicateAce"}
-{"/rva":1001056,"/size":376,"/vaddr":6443452000,"@id":"RtlpLeakCallbackRoutine"}
+{"/rva":1001200,"/size":376,"/vaddr":6443452144,"@id":"RtlpLeakCallbackRoutine"}
 {"/rva":1549024,"/size":0,"/vaddr":6443999968,"@id":"RtlpProtectedPoliciesActiveCount"}
 {"/rva":908052,"/size":172,"/vaddr":6443358996,"@id":"RtlpWnfETWEventUnsubscribe"}
 {"/rva":643984,"/size":32,"/vaddr":6443094928,"@id":"ZwMapViewOfSection"}
-{"/rva":1048460,"/size":636,"/vaddr":6443499404,"@id":"_RtlpMuiRegLoadInstalledFromKey"}
+{"/rva":1048604,"/size":636,"/vaddr":6443499548,"@id":"_RtlpMuiRegLoadInstalledFromKey"}
 {"/rva":1177264,"/size":0,"/vaddr":6443628208,"@id":"__real@bfc5555555555555"}
 {"/rva":666816,"/size":32,"/vaddr":6443117760,"@id":"setjmp"}
 {"/procedure_size":169,"/rva":528908,"/size":169,"/vaddr":6442979852,"@id":"sxsisol_FreeUnicodeStringBufferAroundUnicodeStrings_Success"}

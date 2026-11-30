@@ -7,7 +7,7 @@
 {"/rva":1165512,"/size":0,"/vaddr":6443616456,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":1189392,"/size":0,"/vaddr":6443640336,"@id":"??_C@_1IC@FCEANDLG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5@"}
 {"/rva":151948,"/size":180,"/vaddr":6442602892,"@id":"ApiSetpSearchForApiSetHost"}
-{"/procedure_size":35,"/rva":1100810,"/size":35,"/vaddr":6443551754,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/procedure_size":35,"/rva":1100954,"/size":35,"/vaddr":6443551898,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/rva":556420,"/size":64,"/vaddr":6443007364,"@id":"EtwpFreeStreamIndexMap"}
 {"/rva":538784,"/size":224,"/vaddr":6442989728,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/rva":347696,"/size":272,"/vaddr":6442798640,"@id":"LdrpFindLoadedDllByAddress"}
@@ -23,7 +23,7 @@
 {"/rva":1468880,"/size":0,"/vaddr":6443919824,"@id":"RtlpIsDrainRequired"}
 {"/rva":92684,"/size":148,"/vaddr":6442543628,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/rva":397204,"/size":76,"/vaddr":6442848148,"@id":"RtlpOptimizeConditionVariableWaitList"}
-{"/rva":946000,"/size":96,"/vaddr":6443396944,"@id":"RtlpUnWaitCriticalSection"}
+{"/rva":946128,"/size":96,"/vaddr":6443397072,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":299176,"/size":92,"/vaddr":6442750120,"@id":"RtlpUpdateUCRIndexInsert"}
 {"/rva":1457860,"/size":0,"/vaddr":6443908804,"@id":"SRWLockSpinCycleCount"}
 {"/rva":904696,"/size":120,"/vaddr":6443355640,"@id":"SetAssertBufferPtrinPeb"}

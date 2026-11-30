@@ -5,10 +5,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":853964,"/size":224,"@id":"LdrpLogVsmEnclaveLdrInitializeEnclaveTelemetry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647168,"/size":32,"@id":"NtAreMappedFilesTheSame"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647936,"/size":32,"@id":"NtCreateEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1019248,"/size":400,"@id":"RtlRemoteCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1019392,"/size":400,"@id":"RtlRemoteCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76304,"/size":828,"@id":"RtlSetThreadPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530640,"/size":16,"@id":"RtlTryAcquireSRWLockExclusive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1011040,"/size":120,"@id":"RtlpGetCustomCultureData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011184,"/size":120,"@id":"RtlpGetCustomCultureData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419796,"/size":48,"@id":"RtlpGetLegacyContextLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263700,"/size":124,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405184,"/size":112,"@id":"TpSetPoolMaxThreads"}

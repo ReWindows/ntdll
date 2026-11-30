@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1102620,"/size":33,"@id":"EtwpCheckForEnoughStackSpace$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1102764,"/size":33,"@id":"EtwpCheckForEnoughStackSpace$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":872228,"/size":212,"@id":"LdrpCaptureCriticalThunks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523228,"/size":68,"@id":"LdrpGetDelayloadAPIInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513644,"/size":80,"@id":"LdrpInitParallelLoadingSupport"}
@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24016,"/size":272,"@id":"RtlCleanUpTEBLangLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":882992,"/size":634,"@id":"RtlQueryProcessLockInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463544,"/size":384,"@id":"RtlpAllocateActivationContextStackFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066272,"/size":64,"@id":"RtlpFreeReadOnlyHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1059040,"/size":240,"@id":"RtlpHpStackTraceSerialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066416,"/size":64,"@id":"RtlpFreeReadOnlyHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059184,"/size":240,"@id":"RtlpHpStackTraceSerialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64256,"/size":124,"@id":"RtlpValidFilterAclSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591744,"/size":48,"@id":"_iswctype_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581264,"/size":144,"@id":"_splitpath"}

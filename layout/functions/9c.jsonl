@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":652864,"/size":32,"@id":"NtQueryDriverEntryOrder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652928,"/size":32,"@id":"NtQueryFullAttributesFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":936864,"/size":32,"@id":"RtlEqualLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":978804,"/size":496,"@id":"RtlInitializeHeapManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":978948,"/size":496,"@id":"RtlInitializeHeapManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":546896,"/size":1228,"@id":"RtlpComputeCrcInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280056,"/size":984,"@id":"RtlpGrowBlockInPlace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1017524,"/size":210,"@id":"RtlpHeapTrkTrackAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1017668,"/size":210,"@id":"RtlpHeapTrkTrackAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264240,"/size":800,"@id":"RtlpHpFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331320,"/size":112,"@id":"RtlpHpLfhBucketAddSubsegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312204,"/size":308,"@id":"RtlpHpLfhContextInitialize"}

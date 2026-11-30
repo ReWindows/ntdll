@@ -10,12 +10,12 @@
 {"/rva":461464,"/size":348,"/vaddr":6442912408,"@id":"LdrpLoadContextReplaceModule"}
 {"/rva":644048,"/size":0,"/vaddr":6443094992,"@id":"NtUnmapViewOfSection"}
 {"/rva":642176,"/size":16,"/vaddr":6443093120,"@id":"NtdllMDIClientWndProc_A"}
-{"/rva":1119420,"/size":420,"/vaddr":6443570364,"@id":"PsspCaptureProcessInformation"}
-{"/rva":1120752,"/size":1252,"/vaddr":6443571696,"@id":"PsspCaptureVaSpaceInformation"}
+{"/rva":1119564,"/size":420,"/vaddr":6443570508,"@id":"PsspCaptureProcessInformation"}
+{"/rva":1120896,"/size":1252,"/vaddr":6443571840,"@id":"PsspCaptureVaSpaceInformation"}
 {"/rva":422688,"/size":80,"/vaddr":6442873632,"@id":"RealSuccessor"}
 {"/rva":411312,"/size":112,"/vaddr":6442862256,"@id":"RtlEnumerateGenericTable"}
 {"/rva":141648,"/size":208,"/vaddr":6442592592,"@id":"RtlEqualUnicodeString"}
-{"/rva":999824,"/size":112,"/vaddr":6443450768,"@id":"RtlFlushSecureMemoryCache"}
+{"/rva":999968,"/size":112,"/vaddr":6443450912,"@id":"RtlFlushSecureMemoryCache"}
 {"/rva":506640,"/size":160,"/vaddr":6442957584,"@id":"RtlGetLocaleFileMappingAddress"}
 {"/rva":430208,"/size":0,"/vaddr":6442881152,"@id":"RtlInitializeSRWLock"}
 {"/rva":435360,"/size":16,"/vaddr":6442886304,"@id":"RtlStringFromGUID"}

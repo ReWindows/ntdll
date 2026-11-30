@@ -18,7 +18,7 @@
 {"/procedure_size":63,"/rva":677838,"/size":63,"/vaddr":6443128782,"@id":"LdrpInitializeNode$filt$1"}
 {"/rva":1466352,"/size":0,"/vaddr":6443917296,"@id":"LdrpUnloadIndex"}
 {"/rva":463248,"/size":296,"/vaddr":6442914192,"@id":"RtlActivateActivationContextEx"}
-{"/rva":1008460,"/size":116,"/vaddr":6443459404,"@id":"RtlComputeLfnChecksum"}
+{"/rva":1008604,"/size":116,"/vaddr":6443459548,"@id":"RtlComputeLfnChecksum"}
 {"/rva":476400,"/size":224,"/vaddr":6442927344,"@id":"RtlNtStatusToDosErrorNoTeb"}
 {"/rva":533936,"/size":16,"/vaddr":6442984880,"@id":"RtlNumberGenericTableElements"}
 {"/rva":438080,"/size":16,"/vaddr":6442889024,"@id":"RtlQueryDepthSList"}
@@ -26,6 +26,6 @@
 {"/rva":490176,"/size":96,"/vaddr":6442941120,"@id":"RtlpDeleteData"}
 {"/rva":509056,"/size":212,"/vaddr":6442960000,"@id":"RtlpInitializeWnf"}
 {"/rva":1148208,"/size":0,"/vaddr":6443599152,"@id":"RtlpTheEmptyActivationContextWrapped"}
-{"/rva":943832,"/size":360,"/vaddr":6443394776,"@id":"RtlpValidLabelSubjectContext"}
+{"/rva":943960,"/size":360,"/vaddr":6443394904,"@id":"RtlpValidLabelSubjectContext"}
 {"/rva":655744,"/size":32,"/vaddr":6443106688,"@id":"ZwSetInformationVirtualMemory"}
 {"/rva":592576,"/size":48,"/vaddr":6443043520,"@id":"longjmp"}
