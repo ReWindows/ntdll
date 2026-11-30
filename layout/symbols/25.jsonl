@@ -2,13 +2,13 @@
 {"/rva":1212152,"/size":0,"/vaddr":6443663096,"@id":"??_C@_0CG@DINOMLPC@LdrpInitializePerUserWindowsDire@"}
 {"/rva":1255184,"/size":0,"/vaddr":6443706128,"@id":"??_C@_1BA@PIHDMPBJ@?$AAC?$AAo?$AAm?$AAp?$AAa?$AAc?$AAt?$AA?$AA@"}
 {"/rva":1415888,"/size":0,"/vaddr":6443866832,"@id":"?dazSupported@?1??_control87@@9@9"}
-{"/rva":916272,"/size":272,"/vaddr":6443367216,"@id":"AlpcFreeCompletionListMessage"}
+{"/rva":916448,"/size":272,"/vaddr":6443367392,"@id":"AlpcFreeCompletionListMessage"}
 {"/rva":204028,"/size":272,"/vaddr":6442654972,"@id":"ApiSetResolveToHost"}
-{"/rva":1018908,"/size":40,"/vaddr":6443469852,"@id":"ComposeHangulLV"}
+{"/rva":1018892,"/size":40,"/vaddr":6443469836,"@id":"ComposeHangulLV"}
 {"/rva":18736,"/size":272,"/vaddr":6442469680,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
 {"/rva":555408,"/size":176,"/vaddr":6443006352,"@id":"EtwEventWriteNoRegistration"}
-{"/rva":856396,"/size":838,"/vaddr":6443307340,"@id":"LdrQueryProcessModuleInformationEx2"}
-{"/rva":868196,"/size":56,"/vaddr":6443319140,"@id":"LdrpInitializeNlsInfo"}
+{"/rva":856572,"/size":838,"/vaddr":6443307516,"@id":"LdrQueryProcessModuleInformationEx2"}
+{"/rva":868372,"/size":56,"/vaddr":6443319316,"@id":"LdrpInitializeNlsInfo"}
 {"/rva":318052,"/size":432,"/vaddr":6442768996,"@id":"LdrpResolveDllName"}
 {"/rva":526184,"/size":60,"/vaddr":6442977128,"@id":"NormBuffer__AppendEx"}
 {"/rva":661008,"/size":0,"/vaddr":6443111952,"@id":"NtCreateLowBoxToken"}
@@ -16,7 +16,7 @@
 {"/rva":577904,"/size":236,"/vaddr":6443028848,"@id":"RtlCompressBufferLZNT1"}
 {"/rva":377408,"/size":64,"/vaddr":6442828352,"@id":"RtlEqualSid"}
 {"/rva":142208,"/size":0,"/vaddr":6442593152,"@id":"RtlInitAnsiString"}
-{"/rva":879392,"/size":8,"/vaddr":6443330336,"@id":"RtlWriteMemoryStream"}
+{"/rva":879568,"/size":8,"/vaddr":6443330512,"@id":"RtlWriteMemoryStream"}
 {"/rva":214808,"/size":680,"/vaddr":6442665752,"@id":"RtlpFindUnicodeStringInSection"}
 {"/rva":558840,"/size":40,"/vaddr":6443009784,"@id":"RtlpLocateXStateChunk"}
 {"/rva":1146440,"/size":0,"/vaddr":6443597384,"@id":"RtlpTheEmptyActivationContextData"}

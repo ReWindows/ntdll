@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522992,"/size":140,"@id":"LdrUnlockLoaderLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170508,"/size":420,"@id":"LdrpGetFromMUIMemCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863548,"/size":1072,"@id":"LdrpInitializeApplicationVerifierPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":877248,"/size":224,"@id":"LdrpPayloadRestrictionMitigationsEnabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863724,"/size":1072,"@id":"LdrpInitializeApplicationVerifierPackage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877424,"/size":224,"@id":"LdrpPayloadRestrictionMitigationsEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659344,"/size":32,"@id":"NtAlpcConnectPortEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660336,"/size":32,"@id":"NtCommitTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666096,"/size":32,"@id":"NtQueryMultipleValueKey"}
@@ -10,11 +10,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":654848,"/size":16,"@id":"NtdllSwitchWindowProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549040,"/size":376,"@id":"RtlAddAttributeActionToRXact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474144,"/size":652,"@id":"RtlAddGrowableFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":882976,"/size":112,"@id":"RtlCreateProcessParameters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989984,"/size":144,"@id":"RtlDecompressFragment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883152,"/size":112,"@id":"RtlCreateProcessParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990160,"/size":144,"@id":"RtlDecompressFragment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573888,"/size":208,"@id":"RtlSetCurrentEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398312,"/size":72,"@id":"RtlpHpStackTraceHeapDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28068,"/size":76,"@id":"RtlpPerformHeapMaintenance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71952,"/size":108,"@id":"RtlpTpInitializeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530032,"/size":188,"@id":"TpAllocCleanupGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1113804,"/size":518,"@id":"_ResFindNextFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1113988,"/size":518,"@id":"_ResFindNextFileW"}

@@ -12,10 +12,10 @@
 {"/rva":139024,"/size":24,"/vaddr":6442589968,"@id":"RtlIsCriticalSectionLockedByThread"}
 {"/rva":456272,"/size":48,"/vaddr":6442907216,"@id":"RtlPushFrame"}
 {"/rva":848768,"/size":48,"/vaddr":6443299712,"@id":"RtlQueryThreadProfiling"}
-{"/rva":905424,"/size":832,"/vaddr":6443356368,"@id":"RtlReportSqmEscalation"}
+{"/rva":905600,"/size":832,"/vaddr":6443356544,"@id":"RtlReportSqmEscalation"}
 {"/rva":505632,"/size":224,"/vaddr":6442956576,"@id":"RtlUpcaseUnicodeToOemN"}
 {"/rva":1434352,"/size":0,"/vaddr":6443885296,"@id":"RtlpDynamicFunctionTableLock"}
-{"/rva":1092128,"/size":192,"/vaddr":6443543072,"@id":"TppAdjustRunningThreadGoal"}
+{"/rva":1092112,"/size":192,"/vaddr":6443543056,"@id":"TppAdjustRunningThreadGoal"}
 {"/rva":6624,"/size":128,"/vaddr":6442457568,"@id":"TppETWCallbackStop"}
 {"/rva":552304,"/size":0,"/vaddr":6443003248,"@id":"WinSqmEventEnabled"}
 {"/rva":552304,"/size":0,"/vaddr":6443003248,"@id":"WinSqmStartSqmOptinListener"}
@@ -23,5 +23,5 @@
 {"/rva":668176,"/size":32,"/vaddr":6443119120,"@id":"ZwSetInformationDebugObject"}
 {"/rva":668656,"/size":32,"/vaddr":6443119600,"@id":"ZwSetLowEventPair"}
 {"/rva":598400,"/size":112,"/vaddr":6443049344,"@id":"_strupr_s"}
-{"/rva":598976,"/size":32,"/vaddr":6443049920,"@id":"_vscwprintf"}
+{"/rva":598896,"/size":24,"/vaddr":6443049840,"@id":"_vscwprintf"}
 {"/rva":616192,"/size":16,"/vaddr":6443067136,"@id":"towupper"}

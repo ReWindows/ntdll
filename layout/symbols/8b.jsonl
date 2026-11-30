@@ -15,7 +15,7 @@
 {"/rva":660208,"/size":0,"/vaddr":6443111152,"@id":"NtCancelWaitCompletionPacket"}
 {"/rva":666640,"/size":0,"/vaddr":6443117584,"@id":"NtQueueApcThreadEx"}
 {"/rva":655040,"/size":16,"/vaddr":6443105984,"@id":"NtdllListBoxWndProc_W"}
-{"/rva":947268,"/size":252,"/vaddr":6443398212,"@id":"RtlFindAceBySid"}
+{"/rva":947444,"/size":252,"/vaddr":6443398388,"@id":"RtlFindAceBySid"}
 {"/rva":580528,"/size":12,"/vaddr":6443031472,"@id":"RtlOwnerAcesPresent"}
 {"/rva":545392,"/size":176,"/vaddr":6442996336,"@id":"RtlReleasePrivilege"}
 {"/rva":457168,"/size":352,"/vaddr":6442908112,"@id":"RtlSelfRelativeToAbsoluteSD2"}
@@ -27,5 +27,5 @@
 {"/rva":527784,"/size":40,"/vaddr":6442978728,"@id":"RtlpHpLfhSubsegmentSetOwner"}
 {"/rva":77280,"/size":88,"/vaddr":6442528224,"@id":"TpReleaseIoCompletion"}
 {"/procedure_size":31,"/rva":684529,"/size":31,"/vaddr":6443135473,"@id":"TppCritSetThread$fin$3"}
-{"/rva":1091616,"/size":144,"/vaddr":6443542560,"@id":"TppIopCancelPendingCallbacks"}
+{"/rva":1091600,"/size":144,"/vaddr":6443542544,"@id":"TppIopCancelPendingCallbacks"}
 {"/rva":638704,"/size":144,"/vaddr":6443089648,"@id":"strcpy_s"}

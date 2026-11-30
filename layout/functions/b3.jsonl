@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1108768,"/size":136,"@id":"BasepInitializeFindFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1108952,"/size":136,"@id":"BasepInitializeFindFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5464,"/size":60,"@id":"CfgAddressToBitState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92208,"/size":104,"@id":"EvtIntReportEventAndSourceAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853568,"/size":124,"@id":"LdrpDeleteEnclave"}
@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":584688,"/size":72,"@id":"ResCDirectoryGetSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":688144,"/size":64,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187424,"/size":424,"@id":"RtlDeriveCapabilitySidsFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673776,"/size":32,"@id":"RtlPrefetchMemoryNonTemporal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":943808,"/size":32,"@id":"RtlUpdateClonedSRWLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673808,"/size":32,"@id":"RtlPrefetchMemoryNonTemporal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":943984,"/size":32,"@id":"RtlUpdateClonedSRWLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683458,"/size":61,"@id":"RtlpActivateLowFragmentationHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512056,"/size":280,"@id":"RtlpCrackActivationContextStringSectionHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76052,"/size":268,"@id":"RtlpEnumProcessHeaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883984,"/size":88,"@id":"RtlpLockFlsCallbackVector"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884160,"/size":88,"@id":"RtlpLockFlsCallbackVector"}

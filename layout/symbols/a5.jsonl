@@ -2,13 +2,13 @@
 {"/rva":1213640,"/size":0,"/vaddr":6443664584,"@id":"??_C@_0BJ@IGKFNDIP@minkernel?2ntdll?2ldrmap?4c?$AA@"}
 {"/rva":1261728,"/size":0,"/vaddr":6443712672,"@id":"??_C@_0BN@KLOBBEB@Enabling?5heap?5debug?5options?6?$AA@"}
 {"/rva":1231272,"/size":0,"/vaddr":6443682216,"@id":"??_C@_1CM@NLNEHECD@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":896204,"/size":100,"/vaddr":6443347148,"@id":"AVrfpEnableHeapVerifier"}
+{"/rva":896380,"/size":100,"/vaddr":6443347324,"@id":"AVrfpEnableHeapVerifier"}
 {"/rva":509352,"/size":152,"/vaddr":6442960296,"@id":"LdrpAddNodeServiceTag"}
 {"/procedure_size":27,"/rva":687657,"/size":27,"/vaddr":6443138601,"@id":"LdrpGetFromMUIMemCache$fin$0"}
-{"/rva":1099616,"/size":240,"/vaddr":6443550560,"@id":"ResCHitsFree"}
+{"/rva":1099800,"/size":240,"/vaddr":6443550744,"@id":"ResCHitsFree"}
 {"/rva":509264,"/size":88,"/vaddr":6442960208,"@id":"RtlGetSaclSecurityDescriptor"}
 {"/rva":463248,"/size":80,"/vaddr":6442914192,"@id":"RtlQueryPackageIdentity"}
-{"/rva":997648,"/size":48,"/vaddr":6443448592,"@id":"RtlSubtreeSuccessor"}
+{"/rva":997824,"/size":48,"/vaddr":6443448768,"@id":"RtlSubtreeSuccessor"}
 {"/rva":579344,"/size":496,"/vaddr":6443030288,"@id":"RtlpCompareKnownObjectAces"}
 {"/procedure_size":35,"/rva":686356,"/size":35,"/vaddr":6443137300,"@id":"RtlpEnumProcessHeaps$fin$0"}
 {"/rva":1128144,"/size":0,"/vaddr":6443579088,"@id":"RtlpWin32NtRoot"}
@@ -20,7 +20,7 @@
 {"/rva":1156664,"/size":0,"/vaddr":6443607608,"@id":"__real@3dd0b4611a626331"}
 {"/rva":1152472,"/size":0,"/vaddr":6443603416,"@id":"__real@3fdb2cb05bf9beff"}
 {"/rva":633392,"/size":10,"/vaddr":6443084336,"@id":"_set_fpsr"}
-{"/rva":678640,"/size":160,"/vaddr":6443129584,"@id":"_setjmp"}
+{"/rva":678672,"/size":160,"/vaddr":6443129616,"@id":"_setjmp"}
 {"/rva":600320,"/size":44,"/vaddr":6443051264,"@id":"_wcstoui64"}
 {"/rva":1126544,"/size":0,"/vaddr":6443577488,"@id":"g_SbModuleTable_RTL"}
 {"/rva":614000,"/size":92,"/vaddr":6443064944,"@id":"strstr"}

@@ -8,14 +8,14 @@
 {"/rva":528784,"/size":0,"/vaddr":6442979728,"@id":"LdrQueryModuleInfoLocalLoaderLock32"}
 {"/rva":660752,"/size":0,"/vaddr":6443111696,"@id":"NtCreateEnlistment"}
 {"/rva":658048,"/size":0,"/vaddr":6443108992,"@id":"NtCreateThread"}
-{"/rva":963984,"/size":256,"/vaddr":6443414928,"@id":"RtlConvertLCIDToString"}
+{"/rva":964160,"/size":256,"/vaddr":6443415104,"@id":"RtlConvertLCIDToString"}
 {"/rva":438176,"/size":1212,"/vaddr":6442889120,"@id":"RtlCreateProcessParametersEx"}
-{"/rva":935104,"/size":32,"/vaddr":6443386048,"@id":"RtlSecondsSince1980ToTime"}
+{"/rva":935280,"/size":32,"/vaddr":6443386224,"@id":"RtlSecondsSince1980ToTime"}
 {"/rva":229600,"/size":412,"/vaddr":6442680544,"@id":"RtlSleepConditionVariableSRW"}
 {"/rva":575360,"/size":160,"/vaddr":6443026304,"@id":"RtlWriteRegistryValue"}
 {"/rva":1429024,"/size":0,"/vaddr":6443879968,"@id":"RtlpHpAppCompatFlags"}
 {"/rva":184572,"/size":340,"/vaddr":6442635516,"@id":"RtlpMuiRegTryToAppendLangId"}
-{"/rva":1100176,"/size":360,"/vaddr":6443551120,"@id":"RtlpQueryDiskSpacePolicy"}
+{"/rva":1100360,"/size":360,"/vaddr":6443551304,"@id":"RtlpQueryDiskSpacePolicy"}
 {"/rva":1443136,"/size":0,"/vaddr":6443894080,"@id":"SecurityCookieInitCount"}
 {"/rva":662160,"/size":32,"/vaddr":6443113104,"@id":"ZwDeleteValueKey"}
 {"/rva":658080,"/size":32,"/vaddr":6443109024,"@id":"ZwIsProcessInJob"}

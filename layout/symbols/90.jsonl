@@ -1,6 +1,6 @@
 {"/rva":1258960,"/size":0,"/vaddr":6443709904,"@id":"??_C@_0L@JMAFPJMA@ForceFlags?$AA@"}
 {"/rva":1255464,"/size":0,"/vaddr":6443706408,"@id":"??_C@_1BM@EEIHICMO@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAU?$AAI?$AAL?$AAo?$AAc?$AAk?$AA?$AA@"}
-{"/rva":1107748,"/size":144,"/vaddr":6443558692,"@id":"BaseFormatObjectAttributes"}
+{"/rva":1107932,"/size":144,"/vaddr":6443558876,"@id":"BaseFormatObjectAttributes"}
 {"/rva":426112,"/size":220,"/vaddr":6442877056,"@id":"EtwEventWriteEndScenario"}
 {"/rva":396412,"/size":56,"/vaddr":6442847356,"@id":"EtwpFreeRegistration"}
 {"/procedure_size":29,"/rva":688039,"/size":29,"/vaddr":6443138983,"@id":"LdrpInitializeThread$fin$1"}
@@ -13,9 +13,9 @@
 {"/rva":665808,"/size":0,"/vaddr":6443116752,"@id":"NtQueryInformationPort"}
 {"/rva":665904,"/size":0,"/vaddr":6443116848,"@id":"NtQueryInformationTransactionManager"}
 {"/rva":453152,"/size":272,"/vaddr":6442904096,"@id":"RtlAcquireResourceExclusive"}
-{"/rva":670448,"/size":0,"/vaddr":6443121392,"@id":"RtlInterlockedPopEntrySList"}
+{"/rva":670480,"/size":0,"/vaddr":6443121424,"@id":"RtlInterlockedPopEntrySList"}
 {"/rva":233356,"/size":2932,"/vaddr":6442684300,"@id":"RtlpDeCommitFreeBlock"}
-{"/rva":1059112,"/size":72,"/vaddr":6443510056,"@id":"RtlpDestroyExecutionRequiredRequest"}
+{"/rva":1059096,"/size":72,"/vaddr":6443510040,"@id":"RtlpDestroyExecutionRequiredRequest"}
 {"/rva":447096,"/size":408,"/vaddr":6442898040,"@id":"RtlpDetermineDosPathNameType4"}
 {"/rva":17328,"/size":48,"/vaddr":6442468272,"@id":"RtlpInitializeLangRegistryInfo"}
 {"/rva":72060,"/size":132,"/vaddr":6442523004,"@id":"RtlpTpRevertCapture"}
