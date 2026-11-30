@@ -7,7 +7,7 @@ unsafe extern "C" {
 
 /// CFunc | PDB Internal | ABI __cdecl | ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z
 pub unsafe fn SbFilterProcedure_RTL(p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x8bd20);
+    let address = crate::resolve(0x8bd10);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(p0)

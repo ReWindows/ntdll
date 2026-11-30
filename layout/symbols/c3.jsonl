@@ -5,11 +5,11 @@
 {"/rva":1244680,"/size":0,"/vaddr":6443695624,"@id":"??_C@_1CK@MPIDPHBP@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AAE?$AAx?$AAc?$AAl?$AAu?$AAd?$AAe?$AAd?$AAP?$AAr?$AAo?$AAc?$AAs?$AA?$AA@"}
 {"/rva":1426576,"/size":0,"/vaddr":6443877520,"@id":"AVrfpHandleTraces"}
 {"/rva":867192,"/size":536,"/vaddr":6443318136,"@id":"CsrpLocalSetupForSecureProcess"}
-{"/rva":692448,"/size":0,"/vaddr":6443143392,"@id":"KiUserExceptionDispatch"}
+{"/rva":692432,"/size":0,"/vaddr":6443143376,"@id":"KiUserExceptionDispatch"}
 {"/rva":1421024,"/size":0,"/vaddr":6443871968,"@id":"LdrpFailureData"}
 {"/rva":1202980,"/size":0,"/vaddr":6443653924,"@id":"LdrpLockMemoryPrivilege"}
-{"/rva":119496,"/size":564,"/vaddr":6442570440,"@id":"LdrpSnapKernelBaseExtensions"}
-{"/rva":685360,"/size":0,"/vaddr":6443136304,"@id":"NtNotifyChangeDirectoryFile"}
+{"/rva":119480,"/size":564,"/vaddr":6442570424,"@id":"LdrpSnapKernelBaseExtensions"}
+{"/rva":685344,"/size":0,"/vaddr":6443136288,"@id":"NtNotifyChangeDirectoryFile"}
 {"/rva":958688,"/size":16,"/vaddr":6443409632,"@id":"RtlClearBit"}
 {"/rva":1052856,"/size":748,"/vaddr":6443503800,"@id":"RtlDebugCreateHeap"}
 {"/rva":985152,"/size":492,"/vaddr":6443436096,"@id":"RtlpExtendedHeapInformationWorkerThread"}
@@ -17,5 +17,5 @@
 {"/rva":1487824,"/size":0,"/vaddr":6443938768,"@id":"RtlpUnwindHistoryTable"}
 {"/rva":1071392,"/size":60,"/vaddr":6443522336,"@id":"TppExceptionFilter"}
 {"/rva":1152120,"/size":0,"/vaddr":6443603064,"@id":"__imp_ZwOpenKey"}
-{"/rva":617168,"/size":48,"/vaddr":6443068112,"@id":"_itow"}
-{"/rva":639040,"/size":40,"/vaddr":6443089984,"@id":"wcstol"}
+{"/rva":617152,"/size":48,"/vaddr":6443068096,"@id":"_itow"}
+{"/rva":639024,"/size":40,"/vaddr":6443089968,"@id":"wcstol"}
