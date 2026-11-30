@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":320992,"/size":208,"@id":"EtwTraceMessageVa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670848,"/size":128,"@id":"KiUserApcDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663936,"/size":32,"@id":"NtManageHotPatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664640,"/size":32,"@id":"NtOpenPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670864,"/size":128,"@id":"KiUserApcDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663952,"/size":32,"@id":"NtManageHotPatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664656,"/size":32,"@id":"NtOpenPartition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":294144,"/size":912,"@id":"RtlCapabilityCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457088,"/size":96,"@id":"RtlEnumerateGenericTableWithoutSplayingAvl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456848,"/size":96,"@id":"RtlEnumerateGenericTableWithoutSplayingAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684688,"/size":74,"@id":"RtlpHpAllocWithExceptionProtection$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487296,"/size":192,"@id":"RtlpHpLfhSubsegmentDecBlockCounts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487056,"/size":192,"@id":"RtlpHpLfhSubsegmentDecBlockCounts"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1071132,"/size":432,"@id":"RtlpInitializeStackTraceLog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410388,"/size":128,"@id":"RtlpLfhBucketUsageUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1073248,"/size":172,"@id":"RtlpLogHeapDecommit"}
