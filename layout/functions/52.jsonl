@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":651424,"/size":32,"@id":"NtLoadEnclaveData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644528,"/size":32,"@id":"NtOpenThreadTokenEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643152,"/size":32,"@id":"NtWaitForSingleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970752,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061488,"/size":505,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1082816,"/size":40,"@id":"RtlpHpStackDbFreeRoutine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015192,"/size":172,"@id":"RtlpInitializeLeakDetection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1087532,"/size":736,"@id":"RtlpLocateRelatedBlocks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1037248,"/size":640,"@id":"RtlpOpenAndMapCustomCultureFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970960,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061696,"/size":505,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1083024,"/size":40,"@id":"RtlpHpStackDbFreeRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015400,"/size":172,"@id":"RtlpInitializeLeakDetection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1087740,"/size":736,"@id":"RtlpLocateRelatedBlocks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1037456,"/size":640,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":407744,"/size":80,"@id":"RtlpWaitCouldDeadlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528528,"/size":80,"@id":"TpSetPoolMaxThreadsSoftLimit"}

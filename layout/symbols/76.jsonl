@@ -1,5 +1,5 @@
-{"/rva":1481780,"/size":0,"/vaddr":6443932724,"@id":"ConditionVariableSpinCycleCount"}
-{"/procedure_size":38,"/rva":1118723,"/size":38,"/vaddr":6443569667,"@id":"EtwpTraceUmMessage$fin$1"}
+{"/rva":1485876,"/size":0,"/vaddr":6443936820,"@id":"ConditionVariableSpinCycleCount"}
+{"/procedure_size":38,"/rva":1118931,"/size":38,"/vaddr":6443569875,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/rva":439328,"/size":384,"/vaddr":6442890272,"@id":"LdrpAllocateModuleEntry"}
 {"/rva":556172,"/size":240,"/vaddr":6443007116,"@id":"LdrpHandleUnprotectedDelayLoad"}
 {"/rva":868784,"/size":476,"/vaddr":6443319728,"@id":"LdrpIsVerifierActivationFilterMatched"}
@@ -11,15 +11,15 @@
 {"/rva":870472,"/size":40,"/vaddr":6443321416,"@id":"NtdllpReallocateStringRoutine"}
 {"/rva":513584,"/size":48,"/vaddr":6442964528,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":676239,"/size":43,"/vaddr":6443127183,"@id":"RtlCreateUnicodeString$fin$0"}
-{"/procedure_size":39,"/rva":1020913,"/size":39,"/vaddr":6443471857,"@id":"RtlDebugFreeHeap$fin$1"}
+{"/procedure_size":39,"/rva":1021121,"/size":39,"/vaddr":6443472065,"@id":"RtlDebugFreeHeap$fin$1"}
 {"/rva":466704,"/size":48,"/vaddr":6442917648,"@id":"RtlEncodePointer"}
 {"/rva":306664,"/size":40,"/vaddr":6442757608,"@id":"RtlULongLongSub"}
 {"/rva":385200,"/size":128,"/vaddr":6442836144,"@id":"RtlUnlockProcessHeapOnProcessTerminate"}
 {"/rva":198144,"/size":1488,"/vaddr":6442649088,"@id":"RtlUnwindEx"}
 {"/rva":281708,"/size":156,"/vaddr":6442732652,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/rva":30572,"/size":272,"/vaddr":6442481516,"@id":"RtlpHpAllocateHeap"}
-{"/rva":1491456,"/size":0,"/vaddr":6443942400,"@id":"RtlpNumberOfProtectedHeaps"}
-{"/rva":1122192,"/size":64,"/vaddr":6443573136,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
+{"/rva":1495552,"/size":0,"/vaddr":6443946496,"@id":"RtlpNumberOfProtectedHeaps"}
+{"/rva":1122400,"/size":64,"/vaddr":6443573344,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
 {"/rva":646304,"/size":32,"/vaddr":6443097248,"@id":"ZwAcquireCrossVmMutant"}
 {"/rva":647744,"/size":32,"/vaddr":6443098688,"@id":"ZwCancelTimer2"}
 {"/rva":651552,"/size":32,"/vaddr":6443102496,"@id":"ZwLockFile"}

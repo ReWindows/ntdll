@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":868412,"/size":168,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62496,"/size":140,"@id":"LdrpQueueWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656192,"/size":32,"@id":"NtSetInformationSymbolicLink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1154772,"/size":298,"@id":"QueryRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1154980,"/size":298,"@id":"QueryRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":881920,"/size":64,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487296,"/size":256,"@id":"RtlNumberOfSetBits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1008192,"/size":1180,"@id":"RtlZeroHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008400,"/size":1180,"@id":"RtlZeroHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133664,"/size":416,"@id":"RtlpAllocateUserBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545968,"/size":48,"@id":"RtlpCapChkTelemetryRunOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39148,"/size":164,"@id":"RtlpDestroyHeapSegment"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1041940,"/size":235,"@id":"RtlpHeapTrkReportResult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1042148,"/size":235,"@id":"RtlpHeapTrkReportResult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382528,"/size":160,"@id":"RtlpRegisterLockedMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678981,"/size":235,"@id":"TpAllocPoolInternal$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617632,"/size":160,"@id":"_vsnprintf_s"}

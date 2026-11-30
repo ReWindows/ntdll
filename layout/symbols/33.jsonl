@@ -1,4 +1,4 @@
-{"/rva":1252136,"/size":0,"/vaddr":6443703080,"@id":"??_C@_1CO@FEOAEHKM@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP@"}
+{"/rva":1256232,"/size":0,"/vaddr":6443707176,"@id":"??_C@_1CO@FEOAEHKM@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP@"}
 {"/rva":851860,"/size":224,"/vaddr":6443302804,"@id":"LdrpLogVsmEnclaveLdrLoadEnclaveModuleTelemetry"}
 {"/rva":656384,"/size":0,"/vaddr":6443107328,"@id":"NtSetIntervalProfile"}
 {"/rva":661888,"/size":128,"/vaddr":6443112832,"@id":"RtlCompareMemory"}
@@ -7,18 +7,18 @@
 {"/rva":335856,"/size":332,"/vaddr":6442786800,"@id":"RtlInitializeExtendedContext2"}
 {"/rva":881984,"/size":355,"/vaddr":6443332928,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/rva":462276,"/size":52,"/vaddr":6442913220,"@id":"RtlRemoveInvertedFunctionTable"}
-{"/rva":974880,"/size":64,"/vaddr":6443425824,"@id":"RtlRestoreSystemBootStatusDefaults"}
+{"/rva":975088,"/size":64,"/vaddr":6443426032,"@id":"RtlRestoreSystemBootStatusDefaults"}
 {"/rva":429040,"/size":156,"/vaddr":6442879984,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":8900,"/size":144,"/vaddr":6442459844,"@id":"RtlpHpSegSizeInternal"}
 {"/rva":480360,"/size":104,"/vaddr":6442931304,"@id":"RtlpOpenBaseImageFileOptionsKeyEx"}
-{"/rva":1127476,"/size":322,"/vaddr":6443578420,"@id":"RtlpTpIoLookup"}
+{"/rva":1127684,"/size":322,"/vaddr":6443578628,"@id":"RtlpTpIoLookup"}
 {"/rva":521440,"/size":480,"/vaddr":6442972384,"@id":"TpAllocJobNotification"}
 {"/rva":401020,"/size":272,"/vaddr":6442851964,"@id":"TppPoolUpdateNodeRelation"}
 {"/rva":5108,"/size":60,"/vaddr":6442456052,"@id":"ValidateStd3Range"}
 {"/rva":524192,"/size":0,"/vaddr":6442975136,"@id":"WinSqmEndSession"}
 {"/rva":648672,"/size":32,"/vaddr":6443099616,"@id":"ZwCreateKeyedEvent"}
 {"/rva":655840,"/size":32,"/vaddr":6443106784,"@id":"ZwSetDefaultUILanguage"}
-{"/procedure_size":78,"/rva":1079908,"/size":78,"/vaddr":6443530852,"@id":"_SafeReallocBlob"}
+{"/procedure_size":78,"/rva":1080116,"/size":78,"/vaddr":6443531060,"@id":"_SafeReallocBlob"}
 {"/rva":599928,"/size":72,"/vaddr":6443050872,"@id":"__except_validate_jump_buffer"}
 {"/rva":616496,"/size":48,"/vaddr":6443067440,"@id":"_ltow_s"}
 {"/rva":636248,"/size":168,"/vaddr":6443087192,"@id":"_ungetwc_nolock"}
