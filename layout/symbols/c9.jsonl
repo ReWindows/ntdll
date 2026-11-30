@@ -4,7 +4,7 @@
 {"/rva":1156864,"/size":0,"/vaddr":6443607808,"@id":"??_C@_1BI@NENDCIAF@?$AAU?$AAn?$AAu?$AAs?$AAe?$AAd?$AAF?$AAi?$AAe?$AAl?$AAd?$AA?$AA@"}
 {"/rva":1182352,"/size":0,"/vaddr":6443633296,"@id":"??_C@_1CA@LAHCJKMK@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAy?$AA?5?$AAT?$AAa?$AAb?$AAl?$AAe?$AAt?$AA?$AA@"}
 {"/rva":1159568,"/size":0,"/vaddr":6443610512,"@id":"??_C@_1CC@OJNEDPCA@?$AAR?$AAE?$AAM?$AAO?$AAV?$AAA?$AAB?$AAL?$AAE?$AAS?$AAT?$AAO?$AAR?$AAA?$AAG?$AAE?$AA?$AA@"}
-{"/rva":691840,"/size":48,"/vaddr":6443142784,"@id":"KiUserApcHandler"}
+{"/rva":691872,"/size":48,"/vaddr":6443142816,"@id":"KiUserApcHandler"}
 {"/rva":988268,"/size":212,"/vaddr":6443439212,"@id":"LdrVerifyMappedImageMatchesChecksum"}
 {"/procedure_size":60,"/rva":704605,"/size":60,"/vaddr":6443155549,"@id":"LdrpProcessDetachNode$filt$0"}
 {"/rva":1421736,"/size":0,"/vaddr":6443872680,"@id":"LdrpStaticTlsBitmapVector"}
@@ -26,7 +26,7 @@
 {"/rva":1219504,"/size":0,"/vaddr":6443670448,"@id":"RtlpBitsClearAnywhere"}
 {"/rva":58900,"/size":168,"/vaddr":6442509844,"@id":"RtlpHeapAddListEntry"}
 {"/rva":1041072,"/size":116,"/vaddr":6443492016,"@id":"RtlpHpStackDbLogStackDbEnd"}
-{"/rva":694752,"/size":944,"/vaddr":6443145696,"@id":"RtlpUmsSwitchSequence"}
+{"/rva":694784,"/size":944,"/vaddr":6443145728,"@id":"RtlpUmsSwitchSequence"}
 {"/rva":96888,"/size":188,"/vaddr":6442547832,"@id":"TppGetCurrentThreadNumaNode"}
 {"/rva":679600,"/size":32,"/vaddr":6443130544,"@id":"ZwCancelIoFile"}
 {"/rva":684592,"/size":32,"/vaddr":6443135536,"@id":"ZwIsSystemResumeAutomatic"}
