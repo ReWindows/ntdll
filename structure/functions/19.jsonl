@@ -1,7 +1,6 @@
 {"@id":"Feature_Servicing_AutoBoostUsermodeHandleFixes__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_AutoBoostUsermodeHandleFixes__private_IsEnabledFallback"]}
 {"@id":"LdrpInsertModuleToIndex","symbol_ids":["LdrpInsertModuleToIndex"]}
 {"@id":"LdrpQueryInformationCurrentProcess","symbol_ids":["LdrpQueryInformationCurrentProcess"]}
-{"@id":"LdrpReleaseModuleDatatableLockShared","symbol_ids":["LdrpReleaseModuleDatatableLockShared"]}
 {"@id":"NtCreateDirectoryObjectEx","symbol_ids":["NtCreateDirectoryObjectEx","ZwCreateDirectoryObjectEx"]}
 {"@id":"NtSetInformationWorkerFactory","symbol_ids":["NtSetInformationWorkerFactory","ZwSetInformationWorkerFactory"]}
 {"@id":"RtlCompareMemoryUlong","symbol_ids":["RtlCompareMemoryUlong"]}
@@ -14,7 +13,6 @@
 {"@id":"RtlSetEnvironmentVariable","symbol_ids":["RtlSetEnvironmentVariable"]}
 {"@id":"RtlSidEqualLevel","symbol_ids":["RtlSidEqualLevel"]}
 {"@id":"RtlpFcAllocateChangeRegistration","symbol_ids":["RtlpFcAllocateChangeRegistration"]}
-{"@id":"RtlpFcQueryAllInternalFeatureConfigurationsFromBuffers","symbol_ids":["RtlpFcQueryAllInternalFeatureConfigurationsFromBuffers"]}
 {"@id":"SwapSplayLinks","symbol_ids":["SwapSplayLinks"]}
 {"@id":"TpSimpleTryPost","symbol_ids":["TpSimpleTryPost"]}
 {"@id":"TppDirectExecuteCallback","symbol_ids":["TppDirectExecuteCallback"]}
