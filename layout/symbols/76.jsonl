@@ -7,11 +7,11 @@
 {"/procedure_size":38,"/rva":712877,"/size":38,"/vaddr":6443163821,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/rva":62384,"/size":396,"/vaddr":6442513328,"@id":"LdrpAllocateModuleEntry"}
 {"/rva":502916,"/size":240,"/vaddr":6442953860,"@id":"LdrpHandleUnprotectedDelayLoad"}
-{"/rva":862408,"/size":472,"/vaddr":6443313352,"@id":"LdrpIsVerifierActivationFilterMatched"}
+{"/rva":862216,"/size":472,"/vaddr":6443313160,"@id":"LdrpIsVerifierActivationFilterMatched"}
 {"/rva":679632,"/size":0,"/vaddr":6443130576,"@id":"NtEnumerateValueKey"}
 {"/rva":688640,"/size":0,"/vaddr":6443139584,"@id":"NtPulseEvent"}
 {"/rva":692800,"/size":0,"/vaddr":6443143744,"@id":"NtTraceControl"}
-{"/rva":863172,"/size":32,"/vaddr":6443314116,"@id":"NtdllpReallocateStringRoutine"}
+{"/rva":862980,"/size":32,"/vaddr":6443313924,"@id":"NtdllpReallocateStringRoutine"}
 {"/rva":1060996,"/size":172,"/vaddr":6443511940,"@id":"ResCRequestInitMutex"}
 {"/rva":531664,"/size":32,"/vaddr":6442982608,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":43,"/rva":712745,"/size":43,"/vaddr":6443163689,"@id":"RtlCreateUnicodeString$fin$0"}

@@ -5,7 +5,7 @@
 {"/procedure_size":136,"/rva":714347,"/size":136,"/vaddr":6443165291,"@id":"LdrpProtectedCopyMemory$filt$0"}
 {"/rva":684640,"/size":0,"/vaddr":6443135584,"@id":"NtCreateProfile"}
 {"/rva":690560,"/size":0,"/vaddr":6443141504,"@id":"NtRevertContainerImpersonation"}
-{"/rva":870816,"/size":16,"/vaddr":6443321760,"@id":"RtlConvertToAutoInheritSecurityObject"}
+{"/rva":870624,"/size":16,"/vaddr":6443321568,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/rva":487552,"/size":64,"/vaddr":6442938496,"@id":"RtlFreeThreadActivationContextStack"}
 {"/rva":1050048,"/size":128,"/vaddr":6443500992,"@id":"RtlSparseBitmapCtxPrepareBits"}
 {"/rva":414848,"/size":96,"/vaddr":6442865792,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
@@ -14,7 +14,7 @@
 {"/rva":1015152,"/size":16,"/vaddr":6443466096,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/rva":360096,"/size":136,"/vaddr":6442811040,"@id":"RtlpNormalizeStringWorker"}
 {"/rva":697366,"/size":0,"/vaddr":6443148310,"@id":"RtlpUmsExecuteYieldThreadEnd"}
-{"/rva":889072,"/size":48,"/vaddr":6443340016,"@id":"ShipAssertGetBufferInfo"}
+{"/rva":888880,"/size":48,"/vaddr":6443339824,"@id":"ShipAssertGetBufferInfo"}
 {"/rva":547800,"/size":40,"/vaddr":6442998744,"@id":"TppCallbackPerformDeferredWork"}
 {"/rva":684288,"/size":32,"/vaddr":6443135232,"@id":"ZwCreateKeyTransacted"}
 {"/rva":688800,"/size":32,"/vaddr":6443139744,"@id":"ZwQueryDriverEntryOrder"}

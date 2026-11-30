@@ -1,4 +1,4 @@
-{"/rva":879452,"/size":172,"/vaddr":6443330396,"@id":"AVrfpEnableVerifierOptions"}
+{"/rva":879260,"/size":172,"/vaddr":6443330204,"@id":"AVrfpEnableVerifierOptions"}
 {"/rva":73264,"/size":40,"/vaddr":6442524208,"@id":"LdrGetDllHandle"}
 {"/rva":82524,"/size":512,"/vaddr":6442533468,"@id":"LdrpConvertLangFallbackListToMultiSz"}
 {"/rva":542872,"/size":104,"/vaddr":6442993816,"@id":"LdrpLogDllRelocationEtwEvent"}
@@ -6,8 +6,8 @@
 {"/rva":683136,"/size":0,"/vaddr":6443134080,"@id":"NtAlpcImpersonateClientContainerOfPort"}
 {"/rva":680976,"/size":0,"/vaddr":6443131920,"@id":"NtQueryAttributesFile"}
 {"/rva":693376,"/size":0,"/vaddr":6443144320,"@id":"NtWaitLowEventPair"}
-{"/rva":855488,"/size":16,"/vaddr":6443306432,"@id":"RtlGetUnloadEventTrace"}
-{"/rva":930976,"/size":96,"/vaddr":6443381920,"@id":"RtlUpperString"}
+{"/rva":855296,"/size":16,"/vaddr":6443306240,"@id":"RtlGetUnloadEventTrace"}
+{"/rva":930784,"/size":96,"/vaddr":6443381728,"@id":"RtlUpperString"}
 {"/rva":978828,"/size":172,"/vaddr":6443429772,"@id":"RtlpGetLocaleDataKey"}
 {"/rva":486092,"/size":148,"/vaddr":6442937036,"@id":"RtlpHpLfhBucketUpdateStats"}
 {"/rva":273984,"/size":104,"/vaddr":6442724928,"@id":"RtlpHpSegLfhVsCommit"}

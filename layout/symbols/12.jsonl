@@ -10,7 +10,7 @@
 {"/rva":678128,"/size":16,"/vaddr":6443129072,"@id":"NtdllScrollBarWndProc_W"}
 {"/rva":677984,"/size":48,"/vaddr":6443128928,"@id":"RtlGetCurrentProcessorNumber"}
 {"/rva":350336,"/size":36,"/vaddr":6442801280,"@id":"RtlIdnToAscii"}
-{"/procedure_size":27,"/rva":873357,"/size":27,"/vaddr":6443324301,"@id":"RtlQueryProcessLockInformation$fin$0"}
+{"/procedure_size":27,"/rva":873165,"/size":27,"/vaddr":6443324109,"@id":"RtlQueryProcessLockInformation$fin$0"}
 {"/rva":391536,"/size":816,"/vaddr":6442842480,"@id":"RtlUnicodeToUTF8N"}
 {"/rva":522432,"/size":268,"/vaddr":6442973376,"@id":"RtlUpcaseUnicodeToMultiByteN"}
 {"/rva":110096,"/size":368,"/vaddr":6442561040,"@id":"RtlpLocateActivationContextSection"}
@@ -18,7 +18,7 @@
 {"/rva":463712,"/size":276,"/vaddr":6442914656,"@id":"RtlpPopulateLanguageConfigList"}
 {"/rva":1056844,"/size":56,"/vaddr":6443507788,"@id":"RtlpStackDbSegmentComparitor"}
 {"/rva":1078960,"/size":0,"/vaddr":6443529904,"@id":"RtlpWin32NtRootSlash"}
-{"/rva":891736,"/size":108,"/vaddr":6443342680,"@id":"RtlpWnfETWEventNameSubRundown"}
+{"/rva":891544,"/size":108,"/vaddr":6443342488,"@id":"RtlpWnfETWEventNameSubRundown"}
 {"/procedure_size":27,"/rva":716963,"/size":27,"/vaddr":6443167907,"@id":"TpPoolReferenceExistingGlobalPool$fin$0"}
 {"/rva":1380496,"/size":0,"/vaddr":6443831440,"@id":"TppPoolpGlobalPoolStackSize"}
 {"/rva":591660,"/size":40,"/vaddr":6443042604,"@id":"TppWorkerpInnerExceptionFilter"}

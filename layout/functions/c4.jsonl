@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":485216,"/size":96,"@id":"AlpcGetHeaderSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1038360,"/size":500,"@id":"EtwpUpdateUmLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591760,"/size":20,"@id":"LdrOpenImageFileOptionsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":902549,"/size":27,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":902357,"/size":27,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":987312,"/size":48,"@id":"NormBuffer__LastStartBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690528,"/size":32,"@id":"NtResumeProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692320,"/size":32,"@id":"NtSetWnfProcessNotificationEvent"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":522208,"/size":32,"@id":"RtlAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1028720,"/size":30,"@id":"RtlDebugWalkHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587744,"/size":160,"@id":"RtlRunEncodeUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":899544,"/size":40,"@id":"RtlULongMult"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899352,"/size":40,"@id":"RtlULongMult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419752,"/size":152,"@id":"RtlpDecrementWnfSerializationGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436896,"/size":368,"@id":"RtlpGetDefaultTrustSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336464,"/size":148,"@id":"RtlpHpVsSubsegmentCleanup"}

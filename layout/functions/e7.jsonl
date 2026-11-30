@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":877552,"/size":152,"@id":"AVrfInternalHeapFreeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877360,"/size":152,"@id":"AVrfInternalHeapFreeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343384,"/size":184,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693808,"/size":80,"@id":"InterlockedPushListSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72656,"/size":272,"@id":"LdrLoadDll"}
@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":503156,"/size":200,"@id":"LdrpResolveDelayloadAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690080,"/size":32,"@id":"NtRegisterThreadTerminatePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678592,"/size":16,"@id":"NtdllImeWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":974032,"/size":112,"@id":"RtlEthernetAddressToStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":939776,"/size":256,"@id":"RtlGetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":973840,"/size":112,"@id":"RtlEthernetAddressToStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":939584,"/size":256,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562112,"/size":20,"@id":"RtlIsMultiUsersInSessionSku"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871232,"/size":320,"@id":"RtlNewSecurityGrantedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871040,"/size":320,"@id":"RtlNewSecurityGrantedAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539200,"/size":112,"@id":"RtlSystemTimeToLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166636,"/size":96,"@id":"RtlpGetLFHContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588108,"/size":116,"@id":"RtlpTpIoDllUnloaded"}

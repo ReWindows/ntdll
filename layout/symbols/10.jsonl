@@ -9,11 +9,11 @@
 {"/rva":580032,"/size":112,"/vaddr":6443030976,"@id":"RtlDeleteRegistryValue"}
 {"/rva":104288,"/size":144,"/vaddr":6442555232,"@id":"RtlLockHeap"}
 {"/rva":263660,"/size":100,"/vaddr":6442714604,"@id":"RtlStringCchLengthW"}
-{"/rva":925488,"/size":1308,"/vaddr":6443376432,"@id":"RtlpConvertRelativeToAbsoluteSecurityAttribute"}
+{"/rva":925296,"/size":1308,"/vaddr":6443376240,"@id":"RtlpConvertRelativeToAbsoluteSecurityAttribute"}
 {"/rva":272900,"/size":120,"/vaddr":6442723844,"@id":"RtlpInitUnicodeStringUsingBuffer"}
 {"/rva":463456,"/size":256,"/vaddr":6442914400,"@id":"RtlpLoadUserUIByPolicy"}
-{"/rva":972228,"/size":360,"/vaddr":6443423172,"@id":"RtlpPushPageDescriptor"}
-{"/rva":889120,"/size":12,"/vaddr":6443340064,"@id":"ShipAssertMsgW"}
+{"/rva":972036,"/size":360,"/vaddr":6443422980,"@id":"RtlpPushPageDescriptor"}
+{"/rva":888928,"/size":12,"/vaddr":6443339872,"@id":"ShipAssertMsgW"}
 {"/rva":241680,"/size":416,"/vaddr":6442692624,"@id":"TppCleanupGroupMemberDestroy"}
 {"/rva":683968,"/size":32,"/vaddr":6443134912,"@id":"ZwCreateDebugObject"}
 {"/rva":692576,"/size":32,"/vaddr":6443143520,"@id":"ZwSuspendProcess"}

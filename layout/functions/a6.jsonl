@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":512912,"/size":84,"@id":"LdrDisableThreadCalloutsForDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859696,"/size":260,"@id":"LdrInitShimEngineDynamic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859504,"/size":260,"@id":"LdrInitShimEngineDynamic"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27600,"/size":624,"@id":"LdrShutdownProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100632,"/size":144,"@id":"LdrpAppendUnicodeStringToFilenameBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474740,"/size":52,"@id":"LdrpCondenseGraph"}
@@ -20,7 +20,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585552,"/size":327,"@id":"RtlpHeapTrkAllocCacheAligned"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1015332,"/size":208,"@id":"RtlpHpStackTraceAddStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":999832,"/size":368,"@id":"RtlpMuiRegGetFallbackInstalledLanguageInfoByLangId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":897444,"/size":188,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897252,"/size":188,"@id":"RtlpQueryInformationActivationContextManifestResourceName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409120,"/size":48,"@id":"RtlpTpTimerFinalizationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412592,"/size":336,"@id":"TpCallbackIndependent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5816,"/size":96,"@id":"TppETWTimerSetNtTimer"}

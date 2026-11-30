@@ -9,7 +9,7 @@
 {"/rva":687328,"/size":0,"/vaddr":6443138272,"@id":"NtManagePartition"}
 {"/rva":558552,"/size":168,"/vaddr":6443009496,"@id":"PsspCaptureHandleTrace"}
 {"/rva":1044628,"/size":180,"/vaddr":6443495572,"@id":"ResCRuntimeGetCultureID"}
-{"/rva":962080,"/size":512,"/vaddr":6443413024,"@id":"RtlCompareAltitudes"}
+{"/rva":961888,"/size":512,"/vaddr":6443412832,"@id":"RtlCompareAltitudes"}
 {"/rva":267880,"/size":332,"/vaddr":6442718824,"@id":"RtlpHpLfhSubsegmentAllocateBlock"}
 {"/rva":1002668,"/size":40,"/vaddr":6443453612,"@id":"RtlpMuiRegGrowLanguageList"}
 {"/rva":1376024,"/size":0,"/vaddr":6443826968,"@id":"RtlpTimeoutDisable"}
@@ -24,4 +24,4 @@
 {"/rva":1062972,"/size":84,"/vaddr":6443513916,"@id":"_ResCompareString"}
 {"/rva":1063884,"/size":144,"/vaddr":6443514828,"@id":"_ResCreateMutex"}
 {"/rva":617712,"/size":32,"/vaddr":6443068656,"@id":"_ultoa"}
-{"/rva":899904,"/size":48,"/vaddr":6443350848,"@id":"vDbgPrintExWithPrefix"}
+{"/rva":899712,"/size":48,"/vaddr":6443350656,"@id":"vDbgPrintExWithPrefix"}

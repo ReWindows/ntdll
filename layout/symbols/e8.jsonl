@@ -11,13 +11,13 @@
 {"/rva":517696,"/size":24,"/vaddr":6442968640,"@id":"RtlCreateHashTable"}
 {"/rva":487840,"/size":264,"/vaddr":6442938784,"@id":"RtlDeactivateActivationContext"}
 {"/rva":990016,"/size":956,"/vaddr":6443440960,"@id":"RtlUnhandledExceptionFilter2"}
-{"/rva":911376,"/size":2080,"/vaddr":6443362320,"@id":"RtlUpcaseUnicodeToCustomCPN"}
-{"/procedure_size":97,"/rva":893496,"/size":97,"/vaddr":6443344440,"@id":"RtlpAddForwarderPath"}
+{"/rva":911184,"/size":2080,"/vaddr":6443362128,"@id":"RtlUpcaseUnicodeToCustomCPN"}
+{"/procedure_size":97,"/rva":893304,"/size":97,"/vaddr":6443344248,"@id":"RtlpAddForwarderPath"}
 {"/rva":1093800,"/size":0,"/vaddr":6443544744,"@id":"RtlpCheckTokenCapabilityGenericMapping"}
 {"/rva":324532,"/size":32,"/vaddr":6442775476,"@id":"RtlpHpLargeLockRelease"}
 {"/rva":335124,"/size":108,"/vaddr":6442786068,"@id":"RtlpHpPerHeapStackTraceCleanup"}
 {"/rva":470704,"/size":104,"/vaddr":6442921648,"@id":"RtlpHpTagReAllocateHeap"}
-{"/rva":893824,"/size":824,"/vaddr":6443344768,"@id":"RtlpLookupSafeCurDirList"}
+{"/rva":893632,"/size":824,"/vaddr":6443344576,"@id":"RtlpLookupSafeCurDirList"}
 {"/rva":384116,"/size":340,"/vaddr":6442835060,"@id":"RtlpQueryPackageIdentityAttributes"}
 {"/rva":697123,"/size":0,"/vaddr":6443148067,"@id":"RtlpUmsThreadYield"}
 {"/rva":65392,"/size":368,"/vaddr":6442516336,"@id":"RtlpWin32NtNameToNtPathName"}

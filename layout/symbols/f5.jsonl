@@ -9,8 +9,8 @@
 {"/rva":55592,"/size":124,"/vaddr":6442506536,"@id":"LdrpRemoveDataTableEntry"}
 {"/rva":688352,"/size":0,"/vaddr":6443139296,"@id":"NtPrePrepareComplete"}
 {"/rva":680752,"/size":0,"/vaddr":6443131696,"@id":"NtQuerySystemInformation"}
-{"/rva":914368,"/size":224,"/vaddr":6443365312,"@id":"PfxFindPrefix"}
-{"/procedure_size":30,"/rva":966452,"/size":30,"/vaddr":6443417396,"@id":"RtlZeroHeap$filt$0"}
+{"/rva":914176,"/size":224,"/vaddr":6443365120,"@id":"PfxFindPrefix"}
+{"/procedure_size":30,"/rva":966260,"/size":30,"/vaddr":6443417204,"@id":"RtlZeroHeap$filt$0"}
 {"/rva":1053124,"/size":100,"/vaddr":6443504068,"@id":"RtlpSparseBitmapRangeArrayCleanup"}
 {"/rva":417584,"/size":516,"/vaddr":6442868528,"@id":"RtlpWakeByAddress"}
 {"/rva":248392,"/size":504,"/vaddr":6442699336,"@id":"TpPostTask"}

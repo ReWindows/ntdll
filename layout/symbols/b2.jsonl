@@ -6,8 +6,8 @@
 {"/rva":995952,"/size":128,"/vaddr":6443446896,"@id":"RtlTraceDatabaseFind"}
 {"/rva":996128,"/size":32,"/vaddr":6443447072,"@id":"RtlTraceDatabaseUnlock"}
 {"/rva":414768,"/size":32,"/vaddr":6442865712,"@id":"RtlWaitOnAddress"}
-{"/rva":964168,"/size":340,"/vaddr":6443415112,"@id":"RtlpCopyLegacyContextArm"}
-{"/rva":873820,"/size":440,"/vaddr":6443324764,"@id":"RtlpCopyRemoteDebugInformation"}
+{"/rva":963976,"/size":340,"/vaddr":6443414920,"@id":"RtlpCopyLegacyContextArm"}
+{"/rva":873628,"/size":440,"/vaddr":6443324572,"@id":"RtlpCopyRemoteDebugInformation"}
 {"/rva":167692,"/size":164,"/vaddr":6442618636,"@id":"RtlpHpExtrasGet"}
 {"/rva":333404,"/size":148,"/vaddr":6442784348,"@id":"RtlpHpLfhCacheAddSubsegment"}
 {"/rva":329992,"/size":152,"/vaddr":6442780936,"@id":"RtlpHpSegReportSegment"}
@@ -18,4 +18,4 @@
 {"/rva":620336,"/size":80,"/vaddr":6443071280,"@id":"_strupr"}
 {"/rva":633264,"/size":160,"/vaddr":6443084208,"@id":"strcat"}
 {"/rva":636528,"/size":192,"/vaddr":6443087472,"@id":"swprintf"}
-{"/rva":899856,"/size":48,"/vaddr":6443350800,"@id":"vDbgPrintEx"}
+{"/rva":899664,"/size":48,"/vaddr":6443350608,"@id":"vDbgPrintEx"}

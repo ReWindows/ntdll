@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1047628,"/size":92,"@id":"ResCDirectoryGetSegmentName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716763,"/size":18,"@id":"RtlCreateUserStack$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1025580,"/size":30,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":967824,"/size":64,"@id":"RtlDeleteUmsThreadContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":967632,"/size":64,"@id":"RtlDeleteUmsThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":80,"@id":"RtlIsCapabilitySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465104,"/size":88,"@id":"RtlIsMultiSessionSku"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7584,"/size":256,"@id":"RtlLockModuleSection"}
@@ -15,14 +15,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445440,"/size":564,"@id":"RtlQueryProcessDebugInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715067,"/size":39,"@id":"RtlValidateHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104996,"/size":60,"@id":"RtlpCheckHeapSignature"}
-{"/cfg_edges":[],"/instructions":[],"/rva":919612,"/size":1424,"@id":"RtlpConvertToAutoInheritSecurityObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919420,"/size":1424,"@id":"RtlpConvertToAutoInheritSecurityObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309536,"/size":1012,"@id":"RtlpCreateSplitBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874260,"/size":48,"@id":"RtlpDeCommitQueryDebugInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874068,"/size":48,"@id":"RtlpDeCommitQueryDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166472,"/size":84,"@id":"RtlpGetFreeBlockInsidePageBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359628,"/size":340,"@id":"RtlpGetRegistryHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424512,"/size":304,"@id":"RtlpHashStringToAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1021072,"/size":156,"@id":"RtlpLogHeapSubSegmentInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":895564,"/size":270,"@id":"RtlpMoveActCtxToFreeList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895372,"/size":270,"@id":"RtlpMoveActCtxToFreeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555688,"/size":104,"@id":"RtlpRunOnceWaitForInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359556,"/size":72,"@id":"RtlpValidateKeyTrust"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711560,"/size":37,"@id":"TppIopExecuteCallback$fin$0"}

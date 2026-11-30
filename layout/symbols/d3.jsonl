@@ -5,7 +5,7 @@
 {"/rva":1094464,"/size":0,"/vaddr":6443545408,"@id":"??_C@_1EM@DNGKNMP@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAM?$AAa?$AAp?$AAp?$AAe?$AAd?$AAF?$AAi?$AAl?$AAe?$AA?5@"}
 {"/rva":693520,"/size":0,"/vaddr":6443144464,"@id":"DbgBreakPointWithStatus"}
 {"/rva":48240,"/size":68,"/vaddr":6442499184,"@id":"GetResourceDirectoryEntry"}
-{"/rva":908208,"/size":68,"/vaddr":6443359152,"@id":"LdrpResSetFilePointer"}
+{"/rva":908016,"/size":68,"/vaddr":6443358960,"@id":"LdrpResSetFilePointer"}
 {"/rva":679120,"/size":0,"/vaddr":6443130064,"@id":"NtMapUserPhysicalPagesScatter"}
 {"/rva":690016,"/size":0,"/vaddr":6443140960,"@id":"NtRecoverTransactionManager"}
 {"/rva":691840,"/size":0,"/vaddr":6443142784,"@id":"NtSetLowEventPair"}
@@ -20,7 +20,7 @@
 {"/rva":1050176,"/size":48,"/vaddr":6443501120,"@id":"RtlSparseBitmapCtxSetBitsEx"}
 {"/procedure_size":26,"/rva":713597,"/size":26,"/vaddr":6443164541,"@id":"RtlUpdateTimer$fin$1"}
 {"/rva":84356,"/size":316,"/vaddr":6442535300,"@id":"RtlpAddKnownAce"}
-{"/procedure_size":27,"/rva":867670,"/size":27,"/vaddr":6443318614,"@id":"RtlpPossibleDeadlock$filt$0"}
+{"/procedure_size":27,"/rva":867478,"/size":27,"/vaddr":6443318422,"@id":"RtlpPossibleDeadlock$filt$0"}
 {"/rva":1370944,"/size":0,"/vaddr":6443821888,"@id":"RtlpProcessHeapsListBuffer"}
 {"/procedure_size":29,"/rva":711702,"/size":29,"/vaddr":6443162646,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
 {"/rva":681456,"/size":32,"/vaddr":6443132400,"@id":"ZwApphelpCacheControl"}

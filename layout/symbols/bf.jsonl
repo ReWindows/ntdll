@@ -1,6 +1,6 @@
 {"/rva":1109568,"/size":0,"/vaddr":6443560512,"@id":"??_C@_03IIINPABG@tan?$AA@"}
 {"/rva":1167504,"/size":0,"/vaddr":6443618448,"@id":"??_C@_0CE@CGPKDFJK@Critical?5section?5debug?5info?5addr@"}
-{"/rva":855504,"/size":192,"/vaddr":6443306448,"@id":"LdrpDecrementNodeLoadCountLockHeld"}
+{"/rva":855312,"/size":192,"/vaddr":6443306256,"@id":"LdrpDecrementNodeLoadCountLockHeld"}
 {"/rva":192748,"/size":772,"/vaddr":6442643692,"@id":"LdrpMapImage"}
 {"/rva":201768,"/size":136,"/vaddr":6442652712,"@id":"LdrpResolveDelayLoadDescriptor"}
 {"/rva":188812,"/size":364,"/vaddr":6442639756,"@id":"LdrpSendPostSnapNotifications"}
@@ -9,7 +9,7 @@
 {"/rva":686784,"/size":0,"/vaddr":6443137728,"@id":"NtInitializeNlsFiles"}
 {"/rva":689728,"/size":0,"/vaddr":6443140672,"@id":"NtQueryTimerResolution"}
 {"/rva":427472,"/size":80,"/vaddr":6442878416,"@id":"RtlActivateActivationContext"}
-{"/rva":929248,"/size":16,"/vaddr":6443380192,"@id":"RtlExtendMemoryBlockLookaside"}
+{"/rva":929056,"/size":16,"/vaddr":6443380000,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/rva":468128,"/size":20,"/vaddr":6442919072,"@id":"RtlSubAuthoritySid"}
 {"/rva":35728,"/size":32,"/vaddr":6442486672,"@id":"RtlpInvalidatePathCache"}
 {"/rva":326000,"/size":36,"/vaddr":6442776944,"@id":"RtlpSparseBitmapCtxLockExclusive"}
