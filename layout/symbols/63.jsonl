@@ -1,11 +1,11 @@
-{"/rva":1256928,"/size":0,"/vaddr":6443707872,"@id":"??_C@_0BD@PNOCAGJO@LdrpInitializeNode@"}
+{"/rva":1256944,"/size":0,"/vaddr":6443707888,"@id":"??_C@_0BD@PNOCAGJO@LdrpInitializeNode@"}
 {"/rva":1198352,"/size":0,"/vaddr":6443649296,"@id":"??_C@_0CP@KJIIEJMD@Delaying?5execution?5failed?5with?5@"}
-{"/rva":1258912,"/size":0,"/vaddr":6443709856,"@id":"??_C@_0DC@KNAANCLE@AVRF?3?5Verifier?5?4dlls?5must?5not?5h@"}
+{"/rva":1258928,"/size":0,"/vaddr":6443709872,"@id":"??_C@_0DC@KNAANCLE@AVRF?3?5Verifier?5?4dlls?5must?5not?5h@"}
 {"/rva":1230720,"/size":0,"/vaddr":6443681664,"@id":"??_C@_1CE@DLJEHEL@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAU?$AAn?$AAi?$AAv?$AAe?$AAr?$AAs@"}
 {"/rva":1184632,"/size":0,"/vaddr":6443635576,"@id":"??_C@_1DE@ECFPHGNH@?$AA?2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAN?$AAa@"}
 {"/rva":1189224,"/size":0,"/vaddr":6443640168,"@id":"??_C@_1M@PFFFELPH@?$AAW?$AAi?$AAn?$AAN?$AAt@"}
 {"/rva":507456,"/size":176,"/vaddr":6442958400,"@id":"EtwWriteUMSecurityEvent"}
-{"/rva":1475884,"/size":0,"/vaddr":6443926828,"@id":"EtwpRegistrationCount"}
+{"/rva":1479980,"/size":0,"/vaddr":6443930924,"@id":"EtwpRegistrationCount"}
 {"/rva":646912,"/size":0,"/vaddr":6443097856,"@id":"NtAssignProcessToJobObject"}
 {"/rva":653088,"/size":0,"/vaddr":6443104032,"@id":"NtQueryInstallUILanguage"}
 {"/rva":314592,"/size":64,"/vaddr":6442765536,"@id":"RtlFreeHandle"}
@@ -15,7 +15,7 @@
 {"/rva":414448,"/size":528,"/vaddr":6442865392,"@id":"RtlSplay"}
 {"/rva":995744,"/size":452,"/vaddr":6443446688,"@id":"RtlpAllocateTags"}
 {"/rva":1183976,"/size":0,"/vaddr":6443634920,"@id":"RtlpCheckTokenMembershipGenericMapping"}
-{"/rva":1477728,"/size":0,"/vaddr":6443928672,"@id":"RtlpHeapStopOn"}
+{"/rva":1481824,"/size":0,"/vaddr":6443932768,"@id":"RtlpHeapStopOn"}
 {"/rva":31752,"/size":212,"/vaddr":6442482696,"@id":"RtlpHpRegisterEnvironment"}
 {"/rva":397740,"/size":36,"/vaddr":6442848684,"@id":"RtlpIsUtf8Process"}
 {"/rva":39592,"/size":76,"/vaddr":6442490536,"@id":"RtlpTpWaitRundown"}
@@ -28,4 +28,4 @@
 {"/rva":663424,"/size":0,"/vaddr":6443114368,"@id":"__chkstk"}
 {"/rva":624684,"/size":220,"/vaddr":6443075628,"@id":"_safecrt_wctomb_s"}
 {"/procedure_size":632,"/rva":578320,"/size":632,"/vaddr":6443029264,"@id":"_splitpath_helper"}
-{"/rva":1488800,"/size":0,"/vaddr":6443939744,"@id":"g_werEscalationData"}
+{"/rva":1492896,"/size":0,"/vaddr":6443943840,"@id":"g_werEscalationData"}

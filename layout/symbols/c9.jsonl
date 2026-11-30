@@ -1,10 +1,10 @@
-{"/rva":1301168,"/size":0,"/vaddr":6443752112,"@id":"??_C@_0CN@HKDICBKD@?5?$CK?$CK?$CK?5enter?5?4exr?5?$CFp?5for?5the?5exce@"}
+{"/rva":1301184,"/size":0,"/vaddr":6443752128,"@id":"??_C@_0CN@HKDICBKD@?5?$CK?$CK?$CK?5enter?5?4exr?5?$CFp?5for?5the?5exce@"}
 {"/rva":1231504,"/size":0,"/vaddr":6443682448,"@id":"??_C@_1BC@MFACJCFC@?$AAS?$AAt?$AAi?$AAc?$AAk?$AA?5?$AAP?$AAC@"}
-{"/rva":1255168,"/size":0,"/vaddr":6443706112,"@id":"??_C@_1BM@FKNDABPG@?$AAL?$AAa?$AAr?$AAg?$AAe?$AAP?$AAa?$AAg?$AAe?$AAD?$AAL?$AAL?$AAs@"}
+{"/rva":1255184,"/size":0,"/vaddr":6443706128,"@id":"??_C@_1BM@FKNDABPG@?$AAL?$AAa?$AAr?$AAg?$AAe?$AAP?$AAa?$AAg?$AAe?$AAD?$AAL?$AAL?$AAs@"}
 {"/rva":657856,"/size":48,"/vaddr":6443108800,"@id":"KiUserApcHandler"}
 {"/rva":1005596,"/size":196,"/vaddr":6443456540,"@id":"LdrVerifyMappedImageMatchesChecksum"}
 {"/procedure_size":60,"/rva":678542,"/size":60,"/vaddr":6443129486,"@id":"LdrpProcessDetachNode$filt$0"}
-{"/rva":1483592,"/size":0,"/vaddr":6443934536,"@id":"LdrpStaticTlsBitmapVector"}
+{"/rva":1487688,"/size":0,"/vaddr":6443938632,"@id":"LdrpStaticTlsBitmapVector"}
 {"/rva":1186808,"/size":0,"/vaddr":6443637752,"@id":"LoadFailure"}
 {"/rva":1113168,"/size":44,"/vaddr":6443564112,"@id":"MD4Init"}
 {"/rva":525872,"/size":48,"/vaddr":6442976816,"@id":"NormalizationList__Lookup"}
@@ -21,7 +21,7 @@
 {"/rva":992032,"/size":32,"/vaddr":6443442976,"@id":"RtlGetProcessHeapsCallback"}
 {"/rva":290640,"/size":544,"/vaddr":6442741584,"@id":"RtlLoadString"}
 {"/rva":975984,"/size":16,"/vaddr":6443426928,"@id":"RtlQueryDynamicTimeZoneInformation"}
-{"/rva":1273472,"/size":0,"/vaddr":6443724416,"@id":"RtlpBitsClearAnywhere"}
+{"/rva":1273488,"/size":0,"/vaddr":6443724432,"@id":"RtlpBitsClearAnywhere"}
 {"/rva":123308,"/size":176,"/vaddr":6442574252,"@id":"RtlpHeapAddListEntry"}
 {"/rva":1082808,"/size":124,"/vaddr":6443533752,"@id":"RtlpHpStackDbLogStackDbEnd"}
 {"/rva":662128,"/size":944,"/vaddr":6443113072,"@id":"RtlpUmsSwitchSequence"}
@@ -30,4 +30,4 @@
 {"/rva":650592,"/size":32,"/vaddr":6443101536,"@id":"ZwIsSystemResumeAutomatic"}
 {"/rva":606800,"/size":1232,"/vaddr":6443057744,"@id":"__remainder_piby2"}
 {"/rva":852680,"/size":0,"/vaddr":6443303624,"@id":"_tlgDefineProvider_annotation__TlgCentennialIssueTracker_TraceLoggingProviderProv"}
-{"/rva":1569312,"/size":0,"/vaddr":6444020256,"@id":"g_LdrpWow64LdrpInitialize"}
+{"/rva":1573408,"/size":0,"/vaddr":6444024352,"@id":"g_LdrpWow64LdrpInitialize"}

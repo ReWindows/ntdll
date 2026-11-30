@@ -1,5 +1,5 @@
-{"/rva":1296096,"/size":0,"/vaddr":6443747040,"@id":"??_C@_0BE@MOHFKBFM@No?5leaks?5detected?4?6@"}
-{"/rva":1258552,"/size":0,"/vaddr":6443709496,"@id":"??_C@_1BK@GAEMIDIL@?$AAA?$AAD?$AAV?$AAA?$AAP?$AAI?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
+{"/rva":1296112,"/size":0,"/vaddr":6443747056,"@id":"??_C@_0BE@MOHFKBFM@No?5leaks?5detected?4?6@"}
+{"/rva":1258568,"/size":0,"/vaddr":6443709512,"@id":"??_C@_1BK@GAEMIDIL@?$AAA?$AAD?$AAV?$AAA?$AAP?$AAI?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
 {"/rva":541600,"/size":192,"/vaddr":6442992544,"@id":"LdrGetKnownDllSectionHandle"}
 {"/rva":523968,"/size":0,"/vaddr":6442974912,"@id":"LdrQueryModuleInfoLocalLoaderLock32"}
 {"/rva":647488,"/size":0,"/vaddr":6443098432,"@id":"NtContinueEx"}
@@ -11,10 +11,10 @@
 {"/rva":941008,"/size":40,"/vaddr":6443391952,"@id":"RtlSecondsSince1980ToTime"}
 {"/rva":409328,"/size":464,"/vaddr":6442860272,"@id":"RtlSleepConditionVariableSRW"}
 {"/rva":567744,"/size":160,"/vaddr":6443018688,"@id":"RtlWriteRegistryValue"}
-{"/rva":1472316,"/size":0,"/vaddr":6443923260,"@id":"RtlpHpAppCompatFlags"}
+{"/rva":1476412,"/size":0,"/vaddr":6443927356,"@id":"RtlpHpAppCompatFlags"}
 {"/rva":223980,"/size":340,"/vaddr":6442674924,"@id":"RtlpMuiRegTryToAppendLangId"}
 {"/rva":1146600,"/size":340,"/vaddr":6443597544,"@id":"RtlpQueryDiskSpacePolicy"}
-{"/rva":1488780,"/size":0,"/vaddr":6443939724,"@id":"SecurityCookieInitCount"}
+{"/rva":1492876,"/size":0,"/vaddr":6443943820,"@id":"SecurityCookieInitCount"}
 {"/rva":649184,"/size":32,"/vaddr":6443100128,"@id":"ZwDeleteValueKey"}
 {"/rva":644880,"/size":32,"/vaddr":6443095824,"@id":"ZwIsProcessInJob"}
 {"/rva":652608,"/size":32,"/vaddr":6443103552,"@id":"ZwQueryDebugFilterState"}

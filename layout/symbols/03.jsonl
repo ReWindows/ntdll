@@ -1,14 +1,14 @@
-{"/rva":1264864,"/size":0,"/vaddr":6443715808,"@id":"??_C@_0GE@JMDGNLMA@RtlFindActivationContextSection@"}
-{"/rva":1297784,"/size":0,"/vaddr":6443748728,"@id":"??_C@_0P@NCPMIHJ@RtlCompactHeap@"}
+{"/rva":1264880,"/size":0,"/vaddr":6443715824,"@id":"??_C@_0GE@JMDGNLMA@RtlFindActivationContextSection@"}
+{"/rva":1297800,"/size":0,"/vaddr":6443748744,"@id":"??_C@_0P@NCPMIHJ@RtlCompactHeap@"}
 {"/rva":35184,"/size":48,"/vaddr":6442486128,"@id":"CsrFreeCaptureBuffer"}
 {"/rva":328920,"/size":88,"/vaddr":6442779864,"@id":"EtwpRemoveRegistrationFromTable"}
 {"/rva":316452,"/size":268,"/vaddr":6442767396,"@id":"IsProgramFilesPath"}
-{"/rva":1488536,"/size":0,"/vaddr":6443939480,"@id":"LdrpAdvapi32DllHandle"}
+{"/rva":1492632,"/size":0,"/vaddr":6443943576,"@id":"LdrpAdvapi32DllHandle"}
 {"/rva":872048,"/size":476,"/vaddr":6443322992,"@id":"LdrpCheckRedirection"}
 {"/rva":83780,"/size":332,"/vaddr":6442534724,"@id":"LdrpInsertModuleToIndexLockHeld"}
 {"/rva":436756,"/size":544,"/vaddr":6442887700,"@id":"LdrpRecordUnloadEvent"}
 {"/rva":936968,"/size":536,"/vaddr":6443387912,"@id":"LdrpResValidateFilePath"}
-{"/rva":1472288,"/size":0,"/vaddr":6443923232,"@id":"LdrpThunkTemplate"}
+{"/rva":1476384,"/size":0,"/vaddr":6443927328,"@id":"LdrpThunkTemplate"}
 {"/rva":645920,"/size":0,"/vaddr":6443096864,"@id":"NtAlertThreadByThreadId"}
 {"/rva":647360,"/size":0,"/vaddr":6443098304,"@id":"NtCompareTokens"}
 {"/rva":644496,"/size":0,"/vaddr":6443095440,"@id":"NtContinue"}
@@ -20,7 +20,7 @@
 {"/rva":144960,"/size":136,"/vaddr":6442595904,"@id":"RtlReAllocateHeap"}
 {"/rva":316192,"/size":100,"/vaddr":6442767136,"@id":"RtlSetThreadErrorMode"}
 {"/rva":874608,"/size":0,"/vaddr":6443325552,"@id":"RtlStatMemoryStream"}
-{"/rva":1478080,"/size":0,"/vaddr":6443929024,"@id":"RtlpDefaultHeapDebuggingOptions"}
+{"/rva":1482176,"/size":0,"/vaddr":6443933120,"@id":"RtlpDefaultHeapDebuggingOptions"}
 {"/rva":1108456,"/size":224,"/vaddr":6443559400,"@id":"RtlpHpVaMgrCtxStart"}
 {"/rva":237716,"/size":956,"/vaddr":6442688660,"@id":"RtlpInheritAcl2"}
 {"/rva":133036,"/size":52,"/vaddr":6442583980,"@id":"RtlpMuiRegFreeLanguageList"}
