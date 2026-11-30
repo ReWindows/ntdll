@@ -2,7 +2,7 @@
 {"/rva":1232056,"/size":0,"/vaddr":6443683000,"@id":"??_C@_1DC@OGGBPDH@?$AAU?$AAs?$AAe?$AAI?$AAm?$AAp?$AAe?$AAr?$AAs?$AAo?$AAn?$AAa?$AAt?$AAe?$AAd?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAM?$AAa?$AAp?$AA?$AA@"}
 {"/rva":1248640,"/size":0,"/vaddr":6443699584,"@id":"??_C@_1EC@EOGKALAO@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AA?5?$AAE?$AAx?$AAi?$AAt@"}
 {"/rva":1282008,"/size":0,"/vaddr":6443732952,"@id":"??_C@_1M@HGOFLOFI@?$AA?$CF?$AAs?$AA_?$AA?$CF?$AAd?$AA?$AA@"}
-{"/rva":1460928,"/size":0,"/vaddr":6443911872,"@id":"LdrpLoaderLockAcquisitionCount"}
+{"/rva":1460896,"/size":0,"/vaddr":6443911840,"@id":"LdrpLoaderLockAcquisitionCount"}
 {"/rva":654512,"/size":0,"/vaddr":6443105456,"@id":"NtMapViewOfSection"}
 {"/rva":663936,"/size":0,"/vaddr":6443114880,"@id":"NtQueryOpenSubKeys"}
 {"/rva":562792,"/size":296,"/vaddr":6443013736,"@id":"PsspWalkInfoClass_PSS_WALK_THREADS"}
@@ -12,10 +12,10 @@
 {"/rva":522800,"/size":928,"/vaddr":6442973744,"@id":"RtlIpv6StringToAddressA"}
 {"/procedure_size":30,"/rva":689350,"/size":30,"/vaddr":6443140294,"@id":"RtlValidateHeap$filt$0"}
 {"/rva":1097356,"/size":80,"/vaddr":6443548300,"@id":"RtlpHpLfhContextLockUnlock"}
-{"/rva":1452816,"/size":0,"/vaddr":6443903760,"@id":"RtlpLeakList"}
-{"/rva":1463136,"/size":0,"/vaddr":6443914080,"@id":"RtlpLockedSectionListLock"}
+{"/rva":1452784,"/size":0,"/vaddr":6443903728,"@id":"RtlpLeakList"}
+{"/rva":1463104,"/size":0,"/vaddr":6443914048,"@id":"RtlpLockedSectionListLock"}
 {"/rva":1068924,"/size":172,"/vaddr":6443519868,"@id":"RtlpLogHeapExtendEvent"}
-{"/rva":1463144,"/size":0,"/vaddr":6443914088,"@id":"RtlpProtectedPoliciesSRWLock"}
+{"/rva":1463112,"/size":0,"/vaddr":6443914056,"@id":"RtlpProtectedPoliciesSRWLock"}
 {"/rva":386552,"/size":252,"/vaddr":6442837496,"@id":"RtlpWaitOnAddress"}
 {"/rva":1116508,"/size":260,"/vaddr":6443567452,"@id":"SbpLookup"}
 {"/rva":656384,"/size":32,"/vaddr":6443107328,"@id":"ZwAccessCheckByType"}

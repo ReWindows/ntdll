@@ -16,8 +16,8 @@
 {"/rva":1015968,"/size":20,"/vaddr":6443466912,"@id":"RtlGetCurrentPeb"}
 {"/procedure_size":25,"/rva":681808,"/size":25,"/vaddr":6443132752,"@id":"RtlImageNtHeaderEx$filt$0"}
 {"/rva":966400,"/size":184,"/vaddr":6443417344,"@id":"RtlInterlockedSetBitRun"}
-{"/rva":1463568,"/size":0,"/vaddr":6443914512,"@id":"RtlpHeapErrorHandlerThreshold"}
-{"/rva":1464392,"/size":0,"/vaddr":6443915336,"@id":"RtlpLeakHeapAddress"}
+{"/rva":1463536,"/size":0,"/vaddr":6443914480,"@id":"RtlpHeapErrorHandlerThreshold"}
+{"/rva":1464360,"/size":0,"/vaddr":6443915304,"@id":"RtlpLeakHeapAddress"}
 {"/rva":1070204,"/size":176,"/vaddr":6443521148,"@id":"RtlpLogHeapSubSegmentFree"}
 {"/rva":982268,"/size":468,"/vaddr":6443433212,"@id":"RtlpSetMachineUILanguagesImmediate"}
 {"/procedure_size":103,"/rva":686201,"/size":103,"/vaddr":6443137145,"@id":"RtlpTpWaitCallback$fin$0"}
