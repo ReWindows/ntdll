@@ -3,6 +3,7 @@
 {"@id":"LdrpGetNtPathFromDosPath","symbol_ids":["LdrpGetNtPathFromDosPath"]}
 {"@id":"LdrpHandleTlsData$filt$0","symbol_ids":["LdrpHandleTlsData$filt$0"]}
 {"@id":"LdrpInitialize","symbol_ids":["LdrpInitialize"]}
+{"@id":"NpQueryInformationProcess","symbol_ids":["NpQueryInformationProcess"]}
 {"@id":"NtCommitEnlistment","symbol_ids":["NtCommitEnlistment","ZwCommitEnlistment"]}
 {"@id":"RtlHpQuerySegmentHeapRoutine","symbol_ids":["RtlHpQuerySegmentHeapRoutine"]}
 {"@id":"RtlQueryAllFeatureConfigurations","symbol_ids":["RtlQueryAllFeatureConfigurations"]}

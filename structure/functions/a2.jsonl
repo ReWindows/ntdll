@@ -2,6 +2,7 @@
 {"@id":"ApiSetpIsFeatureEnabled","symbol_ids":["ApiSetpIsFeatureEnabled"]}
 {"@id":"EtwpEventApiCallback","symbol_ids":["EtwpEventApiCallback"]}
 {"@id":"EtwpReleasePrivateBuffers","symbol_ids":["EtwpReleasePrivateBuffers"]}
+{"@id":"NpFreeVirtualMemory","symbol_ids":["NpFreeVirtualMemory"]}
 {"@id":"NtCreateIoCompletion","symbol_ids":["NtCreateIoCompletion","ZwCreateIoCompletion"]}
 {"@id":"NtOpenDirectoryObject","symbol_ids":["NtOpenDirectoryObject","ZwOpenDirectoryObject"]}
 {"@id":"NtdllDispatchHook_W","symbol_ids":["NtdllDispatchHook_W"]}

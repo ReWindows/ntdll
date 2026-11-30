@@ -2592,7 +2592,7 @@ inline constexpr FieldLayout fields[] = {
     {"_ETHREAD", "UpdateTebApcFill4", 4960U, 1824ULL, false},
     {"_ETHREAD", "UsedByRngState", 1539U, 1896ULL, false},
     {"_ETHREAD", "UpdateTebApcFill5", 4961U, 1824ULL, false},
-    {"_ETHREAD", "UpdateTebSpareByte2", 32U, 1907ULL, false},
+    {"_ETHREAD", "EtwThreadStackRundownPriorityFloorCount", 112U, 1907ULL, false},
     {"_ETHREAD", "HeapData", 34U, 1908ULL, false},
     {"_ETHREAD", "Win32kThreadLock", 35U, 1912ULL, false},
     {"_ETHREAD", "ThreadIndex", 1539U, 1920ULL, false},
