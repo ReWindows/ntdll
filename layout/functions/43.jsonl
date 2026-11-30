@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":691920,"/size":249,"@id":"RtlGetUserInfoHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553664,"/size":144,"@id":"RtlUnlockCurrentThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":276340,"/size":492,"@id":"RtlpHpSegFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1138340,"/size":140,"@id":"RtlpHpStackDbLogStackDbSnapshot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1150116,"/size":92,"@id":"RtlpHpTlLogGCScheduled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148424,"/size":120,"@id":"RtlpReportHeapFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1205852,"/size":156,"@id":"RtlpTpETWCallbackStop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1136804,"/size":140,"@id":"RtlpHpStackDbLogStackDbSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148580,"/size":92,"@id":"RtlpHpTlLogGCScheduled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1146888,"/size":120,"@id":"RtlpReportHeapFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204316,"/size":156,"@id":"RtlpTpETWCallbackStop"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214704,"/size":84,"@id":"TpPostWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647112,"/size":12,"@id":"_filbuf_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":622256,"/size":128,"@id":"_sptype"}

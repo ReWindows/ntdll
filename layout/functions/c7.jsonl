@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1196736,"/size":416,"@id":"EtwTraceEventInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1195200,"/size":416,"@id":"EtwTraceEventInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695072,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445884,"/size":200,"@id":"LdrpInitializeGraphRecurse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474696,"/size":164,"@id":"LdrpInitializeInternal"}
@@ -7,14 +7,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":662128,"/size":32,"@id":"NtOpenTransaction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":652800,"/size":32,"@id":"NtQueryDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350384,"/size":112,"@id":"RtlCompressBufferXpressHuff"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1061200,"/size":16,"@id":"RtlCreateUmsCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1059664,"/size":16,"@id":"RtlCreateUmsCompletionList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693629,"/size":38,"@id":"RtlDispatchAPC$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946096,"/size":104,"@id":"RtlEncodeRemotePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021472,"/size":232,"@id":"RtlLargeIntegerToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":944560,"/size":104,"@id":"RtlEncodeRemotePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1019936,"/size":232,"@id":"RtlLargeIntegerToUnicode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124656,"/size":784,"@id":"RtlQueryEnvironmentVariable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414992,"/size":68,"@id":"RtlpHpMetadataHeapCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1190540,"/size":380,"@id":"RtlpHpSegMgrCommitInitiate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1205540,"/size":156,"@id":"RtlpTpETWCallbackEnqueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1210456,"/size":120,"@id":"StringCchCopyNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1189004,"/size":380,"@id":"RtlpHpSegMgrCommitInitiate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1204004,"/size":156,"@id":"RtlpTpETWCallbackEnqueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1208920,"/size":120,"@id":"StringCchCopyNW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587264,"/size":64,"@id":"_i64toa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587792,"/size":64,"@id":"_i64tow"}

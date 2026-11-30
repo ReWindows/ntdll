@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":662672,"/size":32,"@id":"NtQueryDebugFilterState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666480,"/size":32,"@id":"NtSetVolumeInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653536,"/size":32,"@id":"NtTerminateProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1022640,"/size":368,"@id":"RtlGetSetBootStatusData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964928,"/size":256,"@id":"RtlGrowFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021104,"/size":368,"@id":"RtlGetSetBootStatusData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963392,"/size":256,"@id":"RtlGrowFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301136,"/size":832,"@id":"RtlSwitchedVVI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462484,"/size":168,"@id":"RtlpFcMapSingleBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1140172,"/size":84,"@id":"RtlpHpStackTraceDisable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1138636,"/size":84,"@id":"RtlpHpStackTraceDisable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685972,"/size":29,"@id":"TppCleanupGroupMemberInitialize$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440200,"/size":636,"@id":"WerEscalationReadImageVersionInfoForModuleBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681472,"/size":128,"@id":"__memset_spec_avx_ermsb_repmovsb"}
