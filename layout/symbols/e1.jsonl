@@ -17,7 +17,7 @@
 {"/rva":606608,"/size":16,"/vaddr":6443057552,"@id":"ZwGetContextThread"}
 {"/rva":607488,"/size":16,"/vaddr":6443058432,"@id":"ZwOpenTimer"}
 {"/rva":608384,"/size":16,"/vaddr":6443059328,"@id":"ZwRegisterProtocolAddressInformation"}
-{"/rva":610016,"/size":32,"/vaddr":6443060960,"@id":"ZwWaitLowEventPair"}
+{"/rva":610016,"/size":16,"/vaddr":6443060960,"@id":"ZwWaitLowEventPair"}
 {"/rva":567568,"/size":2344,"/vaddr":6443018512,"@id":"_woutput_l"}
 {"/rva":1345144,"/size":0,"/vaddr":6443796088,"@id":"g_dwLastErrorToBreakOn"}
 {"/rva":1339840,"/size":0,"/vaddr":6443790784,"@id":"pTblPtrs"}

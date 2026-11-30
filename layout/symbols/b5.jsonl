@@ -3,7 +3,7 @@
 {"/rva":1079456,"/size":0,"/vaddr":6443530400,"@id":"??_C@_1CK@HDNFKEDH@?$AAI?$AAN?$AAT?$AAE?$AAR?$AAN?$AAE?$AAT?$AAC?$AAL?$AAI?$AAE?$AAN?$AAT?$AAS?$AAE?$AAR?$AAV?$AAE?$AAR?$AA?$AA@"}
 {"/rva":1161984,"/size":0,"/vaddr":6443612928,"@id":"??_C@_1KC@FOBDNNHK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":58640,"/size":208,"/vaddr":6442509584,"@id":"EtwTraceMessageVa"}
-{"/rva":610608,"/size":0,"/vaddr":6443061552,"@id":"KiUserApcDispatch"}
+{"/rva":610624,"/size":0,"/vaddr":6443061568,"@id":"KiUserApcDispatch"}
 {"/rva":607360,"/size":0,"/vaddr":6443058304,"@id":"NtOpenPartition"}
 {"/rva":304416,"/size":640,"/vaddr":6442755360,"@id":"RtlCapabilityCheck"}
 {"/rva":402048,"/size":88,"/vaddr":6442852992,"@id":"RtlEnumerateGenericTableWithoutSplayingAvl"}
@@ -11,7 +11,7 @@
 {"/procedure_size":30,"/rva":626608,"/size":30,"/vaddr":6443077552,"@id":"RtlpHpAllocWithExceptionProtection$filt$0"}
 {"/rva":409972,"/size":108,"/vaddr":6442860916,"@id":"RtlpHpLfhSubsegmentDecBlockCounts"}
 {"/rva":978668,"/size":432,"/vaddr":6443429612,"@id":"RtlpInitializeStackTraceLog"}
-{"/rva":610224,"/size":64,"/vaddr":6443061168,"@id":"RtlpInterlockedPopEntrySList"}
+{"/rva":610240,"/size":64,"/vaddr":6443061184,"@id":"RtlpInterlockedPopEntrySList"}
 {"/rva":394004,"/size":140,"/vaddr":6442844948,"@id":"RtlpLfhBucketUsageUpdate"}
 {"/rva":980632,"/size":144,"/vaddr":6443431576,"@id":"RtlpLogHeapDecommit"}
 {"/rva":186816,"/size":4352,"/vaddr":6442637760,"@id":"RtlpReAllocateHeap"}
