@@ -1,7 +1,7 @@
 {"/rva":1375704,"/size":0,"/vaddr":6443826648,"@id":"??_C@_08FANNBIHM@?4sb_data@"}
 {"/rva":1339664,"/size":0,"/vaddr":6443790608,"@id":"??_C@_0FP@HCNMCLFE@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?5Assemb@"}
 {"/rva":1334368,"/size":0,"/vaddr":6443785312,"@id":"??_C@_0GG@EFMLCHKL@SXS?3?5?$CFs?$CI?$CJ?5passed?5string?5section@"}
-{"/rva":1188864,"/size":256,"/vaddr":6443639808,"@id":"EtwpDemuxUmTraceHandle"}
+{"/rva":1188880,"/size":256,"/vaddr":6443639824,"@id":"EtwpDemuxUmTraceHandle"}
 {"/rva":964752,"/size":144,"/vaddr":6443415696,"@id":"ImportTablepInsertModuleSorted"}
 {"/rva":1552504,"/size":0,"/vaddr":6444003448,"@id":"LdrpCODScenarioLock"}
 {"/procedure_size":6211,"/rva":252144,"/size":6211,"/vaddr":6442703088,"@id":"LdrpLoadDependentModuleInternal"}
@@ -12,12 +12,12 @@
 {"/rva":928144,"/size":656,"/vaddr":6443379088,"@id":"RtlCloneUserProcess"}
 {"/rva":559776,"/size":160,"/vaddr":6443010720,"@id":"RtlCompressBuffer"}
 {"/rva":925392,"/size":0,"/vaddr":6443376336,"@id":"RtlCopyMemoryStreamTo"}
-{"/rva":1083280,"/size":336,"/vaddr":6443534224,"@id":"RtlEthernetStringToAddressW"}
-{"/rva":985520,"/size":112,"/vaddr":6443436464,"@id":"RtlLocalTimeToSystemTime"}
+{"/rva":1083296,"/size":336,"/vaddr":6443534240,"@id":"RtlEthernetStringToAddressW"}
+{"/rva":985536,"/size":112,"/vaddr":6443436480,"@id":"RtlLocalTimeToSystemTime"}
 {"/rva":527920,"/size":0,"/vaddr":6442978864,"@id":"RtlRandom"}
-{"/procedure_size":247,"/rva":1041864,"/size":247,"/vaddr":6443492808,"@id":"RtlSetUserFlagsHeap$fin$1"}
-{"/rva":1002560,"/size":880,"/vaddr":6443453504,"@id":"RtlpConvertAbsoluteToRelativeSecurityAttribute"}
-{"/rva":1017780,"/size":460,"/vaddr":6443468724,"@id":"RtlpCopyBitMapTailToHead"}
+{"/procedure_size":247,"/rva":1041880,"/size":247,"/vaddr":6443492824,"@id":"RtlSetUserFlagsHeap$fin$1"}
+{"/rva":1002576,"/size":880,"/vaddr":6443453520,"@id":"RtlpConvertAbsoluteToRelativeSecurityAttribute"}
+{"/rva":1017796,"/size":460,"/vaddr":6443468740,"@id":"RtlpCopyBitMapTailToHead"}
 {"/rva":140836,"/size":424,"/vaddr":6442591780,"@id":"RtlpHpSegPageRangeHandleCommit"}
 {"/rva":1554016,"/size":0,"/vaddr":6444004960,"@id":"RtlpLeaksCount"}
 {"/procedure_size":57,"/rva":669188,"/size":57,"/vaddr":6443120132,"@id":"RtlpSetMachineBit"}

@@ -8,13 +8,13 @@
 {"/procedure_size":157,"/rva":435396,"/size":157,"/vaddr":6442886340,"@id":"FindNodeOrParent#1"}
 {"/rva":681952,"/size":0,"/vaddr":6443132896,"@id":"NtPrepareComplete"}
 {"/procedure_size":30,"/rva":704765,"/size":30,"/vaddr":6443155709,"@id":"RtlCreateHeap$filt$0"}
-{"/rva":1061088,"/size":304,"/vaddr":6443512032,"@id":"RtlEnumerateGenericTableLikeADirectory"}
+{"/rva":1061104,"/size":304,"/vaddr":6443512048,"@id":"RtlEnumerateGenericTableLikeADirectory"}
 {"/procedure_size":202,"/rva":668884,"/size":202,"/vaddr":6443119828,"@id":"RtlGetImageFileMachines$filt$0"}
-{"/rva":1060896,"/size":16,"/vaddr":6443511840,"@id":"RtlGetNextUmsListItem"}
+{"/rva":1060912,"/size":16,"/vaddr":6443511856,"@id":"RtlGetNextUmsListItem"}
 {"/rva":50576,"/size":0,"/vaddr":6442501520,"@id":"RtlUnicodeStringToAnsiSize"}
 {"/rva":441504,"/size":80,"/vaddr":6442892448,"@id":"RtlWow64GetCurrentMachine"}
-{"/rva":1026724,"/size":760,"/vaddr":6443477668,"@id":"RtlpAddLanguagesToMultiSZ"}
-{"/rva":1136372,"/size":740,"/vaddr":6443587316,"@id":"RtlpHpStackTraceAllocAdd"}
+{"/rva":1026740,"/size":760,"/vaddr":6443477684,"@id":"RtlpAddLanguagesToMultiSZ"}
+{"/rva":1136388,"/size":740,"/vaddr":6443587332,"@id":"RtlpHpStackTraceAllocAdd"}
 {"/rva":127008,"/size":224,"/vaddr":6442577952,"@id":"TpWaitForTimer"}
 {"/rva":677376,"/size":32,"/vaddr":6443128320,"@id":"ZwCreateEventPair"}
 {"/rva":678336,"/size":32,"/vaddr":6443129280,"@id":"ZwCreateTokenEx"}

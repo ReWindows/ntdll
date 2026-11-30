@@ -6,14 +6,14 @@
 {"/rva":497252,"/size":964,"/vaddr":6442948196,"@id":"CsrpConnectToServer"}
 {"/rva":684576,"/size":0,"/vaddr":6443135520,"@id":"NtSaveMergedKeys"}
 {"/rva":1220616,"/size":172,"/vaddr":6443671560,"@id":"RtlFindLowerBoundInSortedArray"}
-{"/procedure_size":10,"/rva":1114251,"/size":10,"/vaddr":6443565195,"@id":"RtlWow64PushCrossProcessWorkOntoFreeList$filt$0"}
+{"/procedure_size":10,"/rva":1114267,"/size":10,"/vaddr":6443565211,"@id":"RtlWow64PushCrossProcessWorkOntoFreeList$filt$0"}
 {"/rva":889776,"/size":592,"/vaddr":6443340720,"@id":"RtlpInsertEnvironmentHashTableEntry"}
 {"/rva":74472,"/size":304,"/vaddr":6442525416,"@id":"RtlpIsDuplicateAce"}
-{"/rva":1063136,"/size":376,"/vaddr":6443514080,"@id":"RtlpLeakCallbackRoutine"}
+{"/rva":1063152,"/size":376,"/vaddr":6443514096,"@id":"RtlpLeakCallbackRoutine"}
 {"/rva":1635048,"/size":0,"/vaddr":6444085992,"@id":"RtlpProtectedPoliciesActiveCount"}
 {"/rva":958748,"/size":188,"/vaddr":6443409692,"@id":"RtlpWnfETWEventUnsubscribe"}
 {"/rva":673136,"/size":32,"/vaddr":6443124080,"@id":"ZwMapViewOfSection"}
-{"/rva":1128712,"/size":644,"/vaddr":6443579656,"@id":"_RtlpMuiRegLoadInstalledFromKey"}
+{"/rva":1128728,"/size":644,"/vaddr":6443579672,"@id":"_RtlpMuiRegLoadInstalledFromKey"}
 {"/rva":1263536,"/size":0,"/vaddr":6443714480,"@id":"__real@bfc5555555555555"}
 {"/rva":695600,"/size":32,"/vaddr":6443146544,"@id":"setjmp"}
 {"/procedure_size":170,"/rva":555512,"/size":170,"/vaddr":6443006456,"@id":"sxsisol_FreeUnicodeStringBufferAroundUnicodeStrings_Success"}

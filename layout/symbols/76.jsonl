@@ -1,5 +1,5 @@
 {"/rva":1543256,"/size":0,"/vaddr":6443994200,"@id":"ConditionVariableSpinCycleCount"}
-{"/procedure_size":38,"/rva":1190740,"/size":38,"/vaddr":6443641684,"@id":"EtwpTraceUmMessage$fin$1"}
+{"/procedure_size":38,"/rva":1190756,"/size":38,"/vaddr":6443641700,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/rva":319336,"/size":396,"/vaddr":6442770280,"@id":"LdrpAllocateModuleEntry"}
 {"/rva":920892,"/size":260,"/vaddr":6443371836,"@id":"LdrpFusionManifestCodePages"}
 {"/rva":895856,"/size":296,"/vaddr":6443346800,"@id":"LdrpHandleUnprotectedDelayLoad"}
@@ -12,7 +12,7 @@
 {"/rva":920228,"/size":44,"/vaddr":6443371172,"@id":"NtdllpReallocateStringRoutine"}
 {"/rva":543008,"/size":48,"/vaddr":6442993952,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":49,"/rva":706308,"/size":49,"/vaddr":6443157252,"@id":"RtlCreateUnicodeString$fin$0"}
-{"/procedure_size":206,"/rva":1069882,"/size":206,"/vaddr":6443520826,"@id":"RtlDebugFreeHeap$fin$1"}
+{"/procedure_size":206,"/rva":1069898,"/size":206,"/vaddr":6443520842,"@id":"RtlDebugFreeHeap$fin$1"}
 {"/rva":502688,"/size":64,"/vaddr":6442953632,"@id":"RtlEncodePointer"}
 {"/rva":420644,"/size":40,"/vaddr":6442871588,"@id":"RtlULongLongSub"}
 {"/rva":346704,"/size":120,"/vaddr":6442797648,"@id":"RtlUnlockProcessHeapOnProcessTerminate"}
@@ -20,7 +20,7 @@
 {"/rva":342796,"/size":156,"/vaddr":6442793740,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/rva":350796,"/size":272,"/vaddr":6442801740,"@id":"RtlpHpAllocateHeap"}
 {"/rva":1550936,"/size":0,"/vaddr":6444001880,"@id":"RtlpNumberOfProtectedHeaps"}
-{"/rva":1196320,"/size":64,"/vaddr":6443647264,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
+{"/rva":1196336,"/size":64,"/vaddr":6443647280,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
 {"/rva":675136,"/size":32,"/vaddr":6443126080,"@id":"ZwAcquireCrossVmMutant"}
 {"/rva":676576,"/size":32,"/vaddr":6443127520,"@id":"ZwCancelTimer2"}
 {"/rva":680576,"/size":32,"/vaddr":6443131520,"@id":"ZwLockFile"}

@@ -14,7 +14,7 @@
 {"/procedure_size":139,"/rva":711872,"/size":139,"/vaddr":6443162816,"@id":"PssNtValidateDescriptor$filt$0"}
 {"/rva":112856,"/size":136,"/vaddr":6442563800,"@id":"RtlBackoff"}
 {"/rva":436752,"/size":96,"/vaddr":6442887696,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/rva":1055296,"/size":16,"/vaddr":6443506240,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/rva":1055312,"/size":16,"/vaddr":6443506256,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/rva":448304,"/size":76,"/vaddr":6442899248,"@id":"RtlLookupEntryHashTable"}
 {"/rva":301872,"/size":96,"/vaddr":6442752816,"@id":"RtlSetGroupSecurityDescriptor"}
 {"/rva":925504,"/size":16,"/vaddr":6443376448,"@id":"RtlSetMemoryStreamSize"}
@@ -23,7 +23,7 @@
 {"/rva":348584,"/size":224,"/vaddr":6442799528,"@id":"RtlpHpVsContextInitialize"}
 {"/rva":1526120,"/size":0,"/vaddr":6443977064,"@id":"RtlpSecMemListHead"}
 {"/rva":234000,"/size":1728,"/vaddr":6442684944,"@id":"RtlpxVirtualUnwind"}
-{"/rva":1201960,"/size":148,"/vaddr":6443652904,"@id":"SbpParseFuncName"}
+{"/rva":1201976,"/size":148,"/vaddr":6443652920,"@id":"SbpParseFuncName"}
 {"/procedure_size":82,"/rva":703270,"/size":82,"/vaddr":6443154214,"@id":"TpAllocWork$fin$0"}
 {"/rva":112356,"/size":44,"/vaddr":6442563300,"@id":"TppValidateCleanupGroupMember"}
 {"/rva":902928,"/size":40,"/vaddr":6443353872,"@id":"VsmEnclaveTelemetryInitOnce"}

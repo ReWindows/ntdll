@@ -15,9 +15,9 @@
 {"/rva":590336,"/size":464,"/vaddr":6443041280,"@id":"RtlExpandHashTable"}
 {"/rva":583360,"/size":800,"/vaddr":6443034304,"@id":"RtlFindClearBits"}
 {"/rva":577376,"/size":48,"/vaddr":6443028320,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/rva":1112144,"/size":288,"/vaddr":6443563088,"@id":"RtlUnicodeStringToUTF8String"}
+{"/rva":1112160,"/size":288,"/vaddr":6443563104,"@id":"RtlUnicodeStringToUTF8String"}
 {"/procedure_size":101,"/rva":959076,"/size":101,"/vaddr":6443410020,"@id":"RtlWideCharArrayCopyStringWorker#1"}
-{"/rva":1132944,"/size":64,"/vaddr":6443583888,"@id":"RtlpNtCreateKey"}
+{"/rva":1132960,"/size":64,"/vaddr":6443583904,"@id":"RtlpNtCreateKey"}
 {"/rva":115260,"/size":148,"/vaddr":6442566204,"@id":"RtlpQueryInformationActivationContextBasicInformation"}
 {"/rva":529072,"/size":84,"/vaddr":6442980016,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":534352,"/size":112,"/vaddr":6442985296,"@id":"TpCancelAsyncIoOperation"}

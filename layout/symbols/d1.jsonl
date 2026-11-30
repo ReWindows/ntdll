@@ -19,9 +19,9 @@
 {"/rva":1235088,"/size":0,"/vaddr":6443686032,"@id":"RtlpHeapHeaderFieldOffsets"}
 {"/rva":374128,"/size":176,"/vaddr":6442825072,"@id":"RtlpHpLfhSubsegmentSizeBlockInternal"}
 {"/rva":1552016,"/size":0,"/vaddr":6444002960,"@id":"RtlpHpStackTrackingContext"}
-{"/rva":1109984,"/size":224,"/vaddr":6443560928,"@id":"RtlpInitRandomExVector"}
+{"/rva":1110000,"/size":224,"/vaddr":6443560944,"@id":"RtlpInitRandomExVector"}
 {"/rva":511556,"/size":64,"/vaddr":6442962500,"@id":"RtlpUnregisterLockedMemoryZone"}
-{"/rva":1008668,"/size":164,"/vaddr":6443459612,"@id":"RtlpWow64SelectSystem32PathInternal"}
+{"/rva":1008684,"/size":164,"/vaddr":6443459628,"@id":"RtlpWow64SelectSystem32PathInternal"}
 {"/rva":675232,"/size":32,"/vaddr":6443126176,"@id":"ZwAddBootEntry"}
 {"/rva":679232,"/size":32,"/vaddr":6443130176,"@id":"ZwEnumerateTransactionObject"}
 {"/rva":679872,"/size":32,"/vaddr":6443130816,"@id":"ZwGetDevicePowerState"}

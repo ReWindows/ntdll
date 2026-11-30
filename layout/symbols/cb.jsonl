@@ -11,7 +11,7 @@
 {"/rva":677984,"/size":0,"/vaddr":6443128928,"@id":"NtCreateProfileEx"}
 {"/procedure_size":38,"/rva":706264,"/size":38,"/vaddr":6443157208,"@id":"RtlDuplicateUnicodeString$fin$0"}
 {"/rva":390508,"/size":144,"/vaddr":6442841452,"@id":"RtlpHpLfhContextCompact"}
-{"/rva":1212272,"/size":100,"/vaddr":6443663216,"@id":"RtlpStackDbRefCountIncrement"}
+{"/rva":1212288,"/size":100,"/vaddr":6443663232,"@id":"RtlpStackDbRefCountIncrement"}
 {"/procedure_size":88,"/rva":37496,"/size":88,"/vaddr":6442488440,"@id":"StringCopyWorkerW"}
 {"/rva":148080,"/size":496,"/vaddr":6442599024,"@id":"TppIopExecuteCallback"}
 {"/rva":1231008,"/size":0,"/vaddr":6443681952,"@id":"TppJobpCleanupGroupMemberVFuncs"}
@@ -19,6 +19,6 @@
 {"/rva":1330392,"/size":0,"/vaddr":6443781336,"@id":"WNF_WER_SERVICE_START"}
 {"/rva":676640,"/size":32,"/vaddr":6443127584,"@id":"ZwChangeProcessState"}
 {"/rva":680256,"/size":32,"/vaddr":6443131200,"@id":"ZwInitiatePowerAction"}
-{"/rva":1216344,"/size":112,"/vaddr":6443667288,"@id":"_BuildStandardOverlayFilePath"}
+{"/rva":1216360,"/size":112,"/vaddr":6443667304,"@id":"_BuildStandardOverlayFilePath"}
 {"/rva":728886,"/size":158,"/vaddr":6443179830,"@id":"_GetOverlayPackagePathFromKey"}
 {"/rva":729044,"/size":65536,"/vaddr":6443179988,"@id":"_GetOverlayPackageTypeFromKey"}

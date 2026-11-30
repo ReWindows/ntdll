@@ -1,7 +1,7 @@
 {"/rva":1338592,"/size":0,"/vaddr":6443789536,"@id":"??_C@_0FC@JNGLGJPK@SXS?3?5Unable?5to?5open?5assembly?5di@"}
 {"/rva":1256616,"/size":0,"/vaddr":6443707560,"@id":"??_C@_1BM@MFJNAPBB@?$AAS?$AAh?$AAa?$AAr?$AAe?$AAd?$AAS?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":1235040,"/size":0,"/vaddr":6443685984,"@id":"Crc64Ctrl"}
-{"/procedure_size":33,"/rva":1188825,"/size":33,"/vaddr":6443639769,"@id":"EtwpCheckForEnoughStackSpace$filt$0"}
+{"/procedure_size":33,"/rva":1188841,"/size":33,"/vaddr":6443639785,"@id":"EtwpCheckForEnoughStackSpace$filt$0"}
 {"/rva":920340,"/size":212,"/vaddr":6443371284,"@id":"LdrpCaptureCriticalThunks"}
 {"/rva":568452,"/size":68,"/vaddr":6443019396,"@id":"LdrpGetDelayloadAPIInfo"}
 {"/rva":545168,"/size":80,"/vaddr":6442996112,"@id":"LdrpInitParallelLoadingSupport"}
@@ -13,7 +13,7 @@
 {"/rva":932896,"/size":638,"/vaddr":6443383840,"@id":"RtlQueryProcessLockInformation"}
 {"/rva":948208,"/size":32,"/vaddr":6443399152,"@id":"RtlWow64ChangeProcessState"}
 {"/rva":428300,"/size":364,"/vaddr":6442879244,"@id":"RtlpAllocateActivationContextStackFrame"}
-{"/rva":1139356,"/size":252,"/vaddr":6443590300,"@id":"RtlpHpStackTraceSerialize"}
+{"/rva":1139372,"/size":252,"/vaddr":6443590316,"@id":"RtlpHpStackTraceSerialize"}
 {"/rva":1554048,"/size":0,"/vaddr":6444004992,"@id":"RtlpLDCrtPage"}
 {"/rva":62844,"/size":128,"/vaddr":6442513788,"@id":"RtlpValidFilterAclSubjectContext"}
 {"/rva":957920,"/size":16,"/vaddr":6443408864,"@id":"WinSqmCommonDatapointSetString"}
