@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":481472,"/size":192,"@id":"LdrEnumerateLoadedModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5440,"/size":256,"@id":"LdrSetDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261060,"/size":108,"@id":"LdrpAllocateUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832228,"/size":104,"@id":"LdrpCMFRemoveFromStandbyQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832420,"/size":104,"@id":"LdrpCMFRemoveFromStandbyQueue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":100108,"/size":224,"@id":"LdrpFindLoadedDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102348,"/size":1820,"@id":"LdrpResSearchResourceMappedFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630352,"/size":27,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606352,"/size":16,"@id":"NtCancelWaitCompletionPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609344,"/size":16,"@id":"NtQueueApcThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603536,"/size":16,"@id":"NtdllListBoxWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854544,"/size":256,"@id":"RtlFindAceBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854736,"/size":256,"@id":"RtlFindAceBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520576,"/size":16,"@id":"RtlOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488656,"/size":164,"@id":"RtlReleasePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409344,"/size":352,"@id":"RtlSelfRelativeToAbsoluteSD2"}

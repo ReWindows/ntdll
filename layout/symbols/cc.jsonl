@@ -2,7 +2,7 @@
 {"/rva":1100400,"/size":0,"/vaddr":6443551344,"@id":"??_C@_1DI@LIJHLCLN@?$AAK?$AAe?$AAe?$AAp?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AAs?$AAA?$AAl?$AAi?$AAv?$AAe?$AA?$AA@"}
 {"/rva":1158656,"/size":0,"/vaddr":6443609600,"@id":"??_C@_1II@NNAIOKFM@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":12272,"/size":48,"/vaddr":6442463216,"@id":"LdrQueryProcessModuleInformation"}
-{"/rva":772864,"/size":96,"/vaddr":6443223808,"@id":"LdrVerifyImageMatchesChecksum"}
+{"/rva":773056,"/size":96,"/vaddr":6443224000,"@id":"LdrVerifyImageMatchesChecksum"}
 {"/rva":265168,"/size":264,"/vaddr":6442716112,"@id":"LdrpMapViewOfSection"}
 {"/rva":606640,"/size":0,"/vaddr":6443057584,"@id":"NtCreateJobSet"}
 {"/rva":608896,"/size":0,"/vaddr":6443059840,"@id":"NtQueryInformationAtom"}
@@ -16,10 +16,10 @@
 {"/rva":71160,"/size":92,"/vaddr":6442522104,"@id":"RtlpFunctionAddressTableEntry"}
 {"/rva":224356,"/size":332,"/vaddr":6442675300,"@id":"RtlpGetCachedPath"}
 {"/rva":946024,"/size":160,"/vaddr":6443396968,"@id":"RtlpMuiRegCreateStringPool"}
-{"/rva":826580,"/size":106,"/vaddr":6443277524,"@id":"RtlpPlaceActivationContextOnLiveList"}
+{"/rva":826772,"/size":106,"/vaddr":6443277716,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/rva":251728,"/size":84,"/vaddr":6442702672,"@id":"TppWorkCallbackEpilog"}
 {"/procedure_size":12,"/rva":288488,"/size":12,"/vaddr":6442739432,"@id":"ValidateOptionalString"}
 {"/rva":482800,"/size":0,"/vaddr":6442933744,"@id":"WinSqmCheckEscalationSetDWORD"}
 {"/rva":604352,"/size":16,"/vaddr":6443055296,"@id":"ZwEnumerateValueKey"}
 {"/rva":608800,"/size":16,"/vaddr":6443059744,"@id":"ZwQueryBootOptions"}
-{"/rva":552304,"/size":1096,"/vaddr":6443003248,"@id":"sin"}
+{"/rva":552112,"/size":1096,"/vaddr":6443003056,"@id":"sin"}

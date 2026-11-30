@@ -18,7 +18,7 @@
 {"/rva":15336,"/size":452,"/vaddr":6442466280,"@id":"RtlpHpSegHeapAllocate"}
 {"/rva":29028,"/size":516,"/vaddr":6442479972,"@id":"RtlpInitializeHeapSegment"}
 {"/rva":36068,"/size":748,"/vaddr":6442487012,"@id":"RtlpLocalInfoAllocFromCache"}
-{"/procedure_size":48,"/rva":794945,"/size":48,"/vaddr":6443245889,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
+{"/procedure_size":48,"/rva":795137,"/size":48,"/vaddr":6443246081,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/rva":1328672,"/size":0,"/vaddr":6443779616,"@id":"RtlpRandomExConstantVector"}
 {"/rva":1345072,"/size":0,"/vaddr":6443796016,"@id":"RtlpSecMemLock"}
 {"/rva":416640,"/size":976,"/vaddr":6442867584,"@id":"TpTrimPools"}
@@ -27,6 +27,6 @@
 {"/rva":1341200,"/size":0,"/vaddr":6443792144,"@id":"__@@_PchSym_@00@nrmpvimvoUmgwooUwzbglmzUlyquivUznwGEUkxsOlyq@ntdll"}
 {"/rva":1065536,"/size":0,"/vaddr":6443516480,"@id":"__real@3de5e0b2f9a43bb8"}
 {"/rva":1065448,"/size":0,"/vaddr":6443516392,"@id":"__real@8000000000000000"}
-{"/rva":555440,"/size":224,"/vaddr":6443006384,"@id":"memcmp"}
-{"/rva":560656,"/size":208,"/vaddr":6443011600,"@id":"strspn"}
-{"/procedure_size":153,"/rva":558252,"/size":153,"/vaddr":6443009196,"@id":"vscan_fn"}
+{"/rva":555248,"/size":224,"/vaddr":6443006192,"@id":"memcmp"}
+{"/rva":560464,"/size":208,"/vaddr":6443011408,"@id":"strspn"}
+{"/procedure_size":153,"/rva":558060,"/size":153,"/vaddr":6443009004,"@id":"vscan_fn"}

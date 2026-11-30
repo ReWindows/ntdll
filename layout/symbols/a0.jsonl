@@ -20,10 +20,10 @@
 {"/rva":482000,"/size":64,"/vaddr":6442932944,"@id":"RtlLocateLegacyContext"}
 {"/rva":482560,"/size":16,"/vaddr":6442933504,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/rva":426992,"/size":16,"/vaddr":6442877936,"@id":"RtlSetBit"}
-{"/rva":904952,"/size":572,"/vaddr":6443355896,"@id":"RtlpCheckBusyBlockTail"}
+{"/rva":905144,"/size":572,"/vaddr":6443356088,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":286668,"/size":388,"/vaddr":6442737612,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":794552,"/size":168,"/vaddr":6443245496,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
-{"/rva":978312,"/size":56,"/vaddr":6443429256,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":794744,"/size":168,"/vaddr":6443245688,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
+{"/rva":978336,"/size":56,"/vaddr":6443429280,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/procedure_size":39,"/rva":627961,"/size":39,"/vaddr":6443078905,"@id":"RtlpValidateHeapInternal$fin$1"}
 {"/rva":482800,"/size":0,"/vaddr":6442933744,"@id":"SwitchedRtlGetVersion_Current"}
 {"/procedure_size":30,"/rva":634722,"/size":30,"/vaddr":6443085666,"@id":"TpReleaseCleanupGroupMembers$fin$0"}

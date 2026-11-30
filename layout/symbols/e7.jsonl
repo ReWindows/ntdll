@@ -1,7 +1,7 @@
 {"/rva":1096144,"/size":0,"/vaddr":6443547088,"@id":"??_C@_0GF@LOFCHEHI@Process?5initialization?5raised?5ex@"}
 {"/rva":1110960,"/size":0,"/vaddr":6443561904,"@id":"??_C@_0JP@IPHGCGDE@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5informa@"}
 {"/rva":1060240,"/size":0,"/vaddr":6443511184,"@id":"??_C@_1IA@LECPAJIF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":806880,"/size":168,"/vaddr":6443257824,"@id":"AVrfInternalHeapFreeNotification"}
+{"/rva":807072,"/size":168,"/vaddr":6443258016,"@id":"AVrfInternalHeapFreeNotification"}
 {"/rva":42548,"/size":184,"/vaddr":6442493492,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/rva":611488,"/size":0,"/vaddr":6443062432,"@id":"InterlockedPushListSList"}
 {"/rva":111088,"/size":292,"/vaddr":6442562032,"@id":"LdrLoadDll"}
@@ -10,9 +10,9 @@
 {"/rva":1083432,"/size":0,"/vaddr":6443534376,"@id":"Magic10000"}
 {"/rva":609472,"/size":0,"/vaddr":6443060416,"@id":"NtRegisterThreadTerminatePort"}
 {"/rva":603616,"/size":16,"/vaddr":6443054560,"@id":"NtdllImeWndProc_A"}
-{"/rva":914768,"/size":112,"/vaddr":6443365712,"@id":"RtlEthernetAddressToStringA"}
-{"/rva":870112,"/size":256,"/vaddr":6443321056,"@id":"RtlGetProcessPreferredUILanguages"}
-{"/rva":798768,"/size":320,"/vaddr":6443249712,"@id":"RtlNewSecurityGrantedAccess"}
+{"/rva":914960,"/size":112,"/vaddr":6443365904,"@id":"RtlEthernetAddressToStringA"}
+{"/rva":870304,"/size":256,"/vaddr":6443321248,"@id":"RtlGetProcessPreferredUILanguages"}
+{"/rva":798960,"/size":320,"/vaddr":6443249904,"@id":"RtlNewSecurityGrantedAccess"}
 {"/rva":464928,"/size":112,"/vaddr":6442915872,"@id":"RtlSystemTimeToLocalTime"}
 {"/rva":437292,"/size":96,"/vaddr":6442888236,"@id":"RtlpGetLFHContext"}
 {"/rva":519660,"/size":116,"/vaddr":6442970604,"@id":"RtlpTpIoDllUnloaded"}
@@ -20,7 +20,7 @@
 {"/rva":501120,"/size":48,"/vaddr":6442952064,"@id":"TpSetPoolStackInformation"}
 {"/procedure_size":33,"/rva":628222,"/size":33,"/vaddr":6443079166,"@id":"TppWorkerThread$filt$2"}
 {"/rva":604816,"/size":16,"/vaddr":6443055760,"@id":"ZwOpenProcessTokenEx"}
-{"/rva":558595,"/size":0,"/vaddr":6443009539,"@id":"___entry_from_strcat_in_strcpy"}
+{"/rva":558403,"/size":0,"/vaddr":6443009347,"@id":"___entry_from_strcat_in_strcpy"}
 {"/rva":572688,"/size":304,"/vaddr":6443023632,"@id":"_handle_error"}
 {"/rva":581232,"/size":48,"/vaddr":6443032176,"@id":"_i64toa_s"}
 {"/rva":581376,"/size":32,"/vaddr":6443032320,"@id":"_ui64toa_s"}

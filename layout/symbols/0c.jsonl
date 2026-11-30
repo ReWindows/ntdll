@@ -10,7 +10,7 @@
 {"/rva":606800,"/size":0,"/vaddr":6443057744,"@id":"NtCreatePrivateNamespace"}
 {"/rva":611008,"/size":0,"/vaddr":6443061952,"@id":"NtWaitForAlertByThreadId"}
 {"/rva":459552,"/size":48,"/vaddr":6442910496,"@id":"RtlIsDosDeviceName_U"}
-{"/rva":859472,"/size":96,"/vaddr":6443310416,"@id":"RtlResetMemoryBlockLookaside"}
+{"/rva":859664,"/size":96,"/vaddr":6443310608,"@id":"RtlResetMemoryBlockLookaside"}
 {"/rva":353600,"/size":164,"/vaddr":6442804544,"@id":"RtlSetBits"}
 {"/rva":424656,"/size":144,"/vaddr":6442875600,"@id":"RtlpComputeSearchPath"}
 {"/rva":314852,"/size":764,"/vaddr":6442765796,"@id":"RtlpGenerateInheritedAce"}
@@ -19,5 +19,5 @@
 {"/rva":227676,"/size":576,"/vaddr":6442678620,"@id":"RtlpHpSegPageRangeCoalesce"}
 {"/rva":275084,"/size":180,"/vaddr":6442726028,"@id":"SbAtomicCaptureContextGuid"}
 {"/rva":607200,"/size":16,"/vaddr":6443058144,"@id":"ZwDeleteKey"}
-{"/rva":548032,"/size":32,"/vaddr":6442998976,"@id":"_wtol"}
+{"/rva":547840,"/size":32,"/vaddr":6442998784,"@id":"_wtol"}
 {"/rva":1405448,"/size":0,"/vaddr":6443856392,"@id":"g_pfnSE_ShimDllLoaded"}

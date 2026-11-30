@@ -11,7 +11,7 @@
 {"/rva":265136,"/size":32,"/vaddr":6442716080,"@id":"RtlIsCriticalSectionLockedByThread"}
 {"/rva":407392,"/size":36,"/vaddr":6442858336,"@id":"RtlPushFrame"}
 {"/rva":767824,"/size":48,"/vaddr":6443218768,"@id":"RtlQueryThreadProfiling"}
-{"/rva":818080,"/size":836,"/vaddr":6443269024,"@id":"RtlReportSqmEscalation"}
+{"/rva":818272,"/size":836,"/vaddr":6443269216,"@id":"RtlReportSqmEscalation"}
 {"/rva":448448,"/size":1168,"/vaddr":6442899392,"@id":"RtlUpcaseUnicodeToOemN"}
 {"/rva":1331272,"/size":0,"/vaddr":6443782216,"@id":"RtlpDynamicFunctionTableLock"}
 {"/rva":1005428,"/size":204,"/vaddr":6443456372,"@id":"TppAdjustRunningThreadGoal"}
@@ -22,5 +22,5 @@
 {"/rva":610080,"/size":16,"/vaddr":6443061024,"@id":"ZwSetInformationDebugObject"}
 {"/rva":610320,"/size":16,"/vaddr":6443061264,"@id":"ZwSetLowEventPair"}
 {"/rva":545280,"/size":112,"/vaddr":6442996224,"@id":"_strupr_s"}
-{"/rva":545584,"/size":28,"/vaddr":6442996528,"@id":"_vscwprintf"}
+{"/rva":545392,"/size":28,"/vaddr":6442996336,"@id":"_vscwprintf"}
 {"/rva":563120,"/size":12,"/vaddr":6443014064,"@id":"towupper"}

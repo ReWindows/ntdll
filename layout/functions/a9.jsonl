@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123752,"/size":1336,"@id":"LdrpMergeLangFallbackLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604640,"/size":16,"@id":"NtQueryInformationThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604768,"/size":16,"@id":"NtSetEventBoostPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970144,"/size":39,"@id":"RtlDebugQueryTagHeap$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970168,"/size":39,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633472,"/size":30,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347728,"/size":44,"@id":"RtlGetFullPathName_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270704,"/size":304,"@id":"RtlGetVersion"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162236,"/size":148,"@id":"RtlpHpLfhSubsegmentFindEmptyUnits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362188,"/size":24,"@id":"RtlpHpMetadataFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539520,"/size":48,"@id":"UninitUser32Proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":546800,"/size":144,"@id":"_wcsnset_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553568,"/size":240,"@id":"fabs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":546608,"/size":144,"@id":"_wcsnset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553376,"/size":240,"@id":"fabs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65608,"/size":592,"@id":"vDbgPrintExWithPrefixInternal"}

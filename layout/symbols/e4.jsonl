@@ -15,13 +15,13 @@
 {"/rva":610176,"/size":0,"/vaddr":6443061120,"@id":"NtSetInformationToken"}
 {"/rva":482928,"/size":80,"/vaddr":6442933872,"@id":"RtlConvertExclusiveToShared"}
 {"/rva":1323288,"/size":0,"/vaddr":6443774232,"@id":"RtlCriticalSectionList"}
-{"/procedure_size":39,"/rva":971537,"/size":39,"/vaddr":6443422481,"@id":"RtlDebugReAllocateHeap$fin$1"}
+{"/procedure_size":39,"/rva":971561,"/size":39,"/vaddr":6443422505,"@id":"RtlDebugReAllocateHeap$fin$1"}
 {"/rva":30400,"/size":240,"/vaddr":6442481344,"@id":"RtlInitializeResource"}
 {"/rva":54444,"/size":148,"/vaddr":6442505388,"@id":"RtlStringCbCatW"}
 {"/rva":9248,"/size":120,"/vaddr":6442460192,"@id":"RtlTpETWCallbackDequeue"}
 {"/procedure_size":82,"/rva":627596,"/size":82,"/vaddr":6443078540,"@id":"RtlpReAllocateHeap$fin$5"}
-{"/rva":821404,"/size":172,"/vaddr":6443272348,"@id":"WerpEscalationReadUlongFromKey"}
+{"/rva":821596,"/size":172,"/vaddr":6443272540,"@id":"WerpEscalationReadUlongFromKey"}
 {"/rva":606832,"/size":16,"/vaddr":6443057776,"@id":"ZwCreateProfile"}
 {"/rva":1061288,"/size":0,"/vaddr":6443512232,"@id":"__real@3c91a62633145c06"}
-{"/procedure_size":204,"/rva":556464,"/size":204,"/vaddr":6443007408,"@id":"shortsort"}
+{"/procedure_size":204,"/rva":556272,"/size":204,"/vaddr":6443007216,"@id":"shortsort"}
 {"/procedure_size":267,"/rva":581436,"/size":267,"/vaddr":6443032380,"@id":"x64toa_s"}

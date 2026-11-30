@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433840,"/size":80,"@id":"LdrFindEntryForAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773200,"/size":68,"@id":"LdrResolveDelayLoadsFromDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773392,"/size":68,"@id":"LdrResolveDelayLoadsFromDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351540,"/size":64,"@id":"LdrpComputeTlsSizeAndAlignment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442848,"/size":144,"@id":"LdrpFindLoadedDllByMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606816,"/size":16,"@id":"NtCreateProcess"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":415616,"/size":180,"@id":"RtlEnumerateEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55088,"/size":36,"@id":"RtlQueryRegistryValuesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400912,"/size":208,"@id":"RtlReleaseResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":873076,"/size":332,"@id":"RtlpAutoCompleteLanguageFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873268,"/size":332,"@id":"RtlpAutoCompleteLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515796,"/size":48,"@id":"TppItePush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542160,"/size":48,"@id":"isxdigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571152,"/size":133,"@id":"write_string#1"}

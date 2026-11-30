@@ -14,7 +14,7 @@
 {"/rva":609984,"/size":0,"/vaddr":6443060928,"@id":"NtSetDefaultUILanguage"}
 {"/rva":483776,"/size":32,"/vaddr":6442934720,"@id":"RtlGetSecurityDescriptorRMControl"}
 {"/rva":73376,"/size":1888,"/vaddr":6442524320,"@id":"RtlRaiseException"}
-{"/procedure_size":142,"/rva":817919,"/size":142,"/vaddr":6443268863,"@id":"RtlReportExceptionEx$fin$0"}
+{"/procedure_size":142,"/rva":818111,"/size":142,"/vaddr":6443269055,"@id":"RtlReportExceptionEx$fin$0"}
 {"/rva":1339800,"/size":0,"/vaddr":6443790744,"@id":"RtlpFreezeTimeBias"}
 {"/rva":1167424,"/size":0,"/vaddr":6443618368,"@id":"RtlpHeapHeaderFieldOffsets"}
 {"/rva":227464,"/size":168,"/vaddr":6442678408,"@id":"RtlpHpLfhSubsegmentSizeBlockInternal"}
@@ -24,5 +24,5 @@
 {"/rva":605712,"/size":16,"/vaddr":6443056656,"@id":"ZwAddBootEntry"}
 {"/rva":607408,"/size":16,"/vaddr":6443058352,"@id":"ZwEnumerateTransactionObject"}
 {"/rva":607728,"/size":16,"/vaddr":6443058672,"@id":"ZwGetDevicePowerState"}
-{"/procedure_size":155,"/rva":553400,"/size":155,"/vaddr":6443004344,"@id":"sin_piby4"}
+{"/procedure_size":155,"/rva":553208,"/size":155,"/vaddr":6443004152,"@id":"sin_piby4"}
 {"/rva":563632,"/size":80,"/vaddr":6443014576,"@id":"wcsncat"}

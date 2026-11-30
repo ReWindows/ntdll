@@ -5,7 +5,7 @@
 {"/rva":91388,"/size":32,"/vaddr":6442542332,"@id":"LdrpCompareModuleBaseAddresses"}
 {"/rva":606896,"/size":0,"/vaddr":6443057840,"@id":"NtCreateSymbolicLinkObject"}
 {"/rva":607536,"/size":0,"/vaddr":6443058480,"@id":"NtFlushKey"}
-{"/rva":1031652,"/size":92,"/vaddr":6443482596,"@id":"ResCDirectoryPopulate"}
+{"/rva":1031660,"/size":92,"/vaddr":6443482604,"@id":"ResCDirectoryPopulate"}
 {"/rva":395216,"/size":192,"/vaddr":6442846160,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/procedure_size":55,"/rva":631561,"/size":55,"/vaddr":6443082505,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/rva":464832,"/size":96,"/vaddr":6442915776,"@id":"RtlQueryUnbiasedInterruptTime"}
@@ -13,7 +13,7 @@
 {"/rva":1056968,"/size":0,"/vaddr":6443507912,"@id":"RtlpAppPackageAuthority"}
 {"/rva":431532,"/size":148,"/vaddr":6442882476,"@id":"RtlpCommitQueryDebugInfo"}
 {"/rva":44468,"/size":300,"/vaddr":6442495412,"@id":"RtlpCreateSerializationGroup"}
-{"/rva":978488,"/size":32,"/vaddr":6443429432,"@id":"RtlpHeapHandleError"}
+{"/rva":978512,"/size":32,"/vaddr":6443429456,"@id":"RtlpHeapHandleError"}
 {"/rva":1340880,"/size":0,"/vaddr":6443791824,"@id":"RtlpHpMetadataHeapInitVar"}
 {"/rva":520484,"/size":92,"/vaddr":6442971428,"@id":"TppAreNodeWorkersSteadyState"}
 {"/rva":607712,"/size":16,"/vaddr":6443058656,"@id":"ZwGetCurrentProcessorNumberEx"}
@@ -22,4 +22,4 @@
 {"/rva":544928,"/size":16,"/vaddr":6442995872,"@id":"_stricmp"}
 {"/rva":584480,"/size":96,"/vaddr":6443035424,"@id":"_strset_s"}
 {"/rva":594796,"/size":280,"/vaddr":6443045740,"@id":"_swoutput_s"}
-{"/rva":555664,"/size":800,"/vaddr":6443006608,"@id":"qsort"}
+{"/rva":555472,"/size":800,"/vaddr":6443006416,"@id":"qsort"}

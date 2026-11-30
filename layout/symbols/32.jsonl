@@ -3,14 +3,14 @@
 {"/rva":607584,"/size":0,"/vaddr":6443058528,"@id":"NtFlushWriteBuffer"}
 {"/rva":605424,"/size":0,"/vaddr":6443056368,"@id":"NtQueryEvent"}
 {"/rva":612368,"/size":192,"/vaddr":6443063312,"@id":"RtlCaptureContext"}
-{"/rva":899872,"/size":16,"/vaddr":6443350816,"@id":"RtlWeaklyEnumerateEntryHashTable"}
+{"/rva":900064,"/size":16,"/vaddr":6443351008,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/rva":221144,"/size":120,"/vaddr":6442672088,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/rva":423524,"/size":24,"/vaddr":6442874468,"@id":"RtlpGetContextFlagsLocation"}
-{"/rva":984080,"/size":152,"/vaddr":6443435024,"@id":"RtlpHpLargeAllocationDestroy"}
+{"/rva":984112,"/size":152,"/vaddr":6443435056,"@id":"RtlpHpLargeAllocationDestroy"}
 {"/rva":479484,"/size":180,"/vaddr":6442930428,"@id":"RtlpUninitializeAssemblyStorageMap"}
 {"/procedure_size":24,"/rva":629096,"/size":24,"/vaddr":6443080040,"@id":"TppPoolpDereferenceGlobalPool$fin$0"}
 {"/rva":606320,"/size":16,"/vaddr":6443057264,"@id":"ZwCancelSynchronousIoFile"}
 {"/rva":606992,"/size":16,"/vaddr":6443057936,"@id":"ZwCreateTransaction"}
 {"/rva":607296,"/size":16,"/vaddr":6443058240,"@id":"ZwDisableLastKnownGood"}
 {"/rva":1065552,"/size":0,"/vaddr":6443516496,"@id":"__real@3e5ae600b42fdfa7"}
-{"/rva":560608,"/size":48,"/vaddr":6443011552,"@id":"strrchr"}
+{"/rva":560416,"/size":48,"/vaddr":6443011360,"@id":"strrchr"}

@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":604160,"/size":16,"@id":"NtDeviceIoControlFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604800,"/size":16,"@id":"NtOpenThreadTokenEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604112,"/size":16,"@id":"NtWaitForSingleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864896,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865088,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359348,"/size":284,"@id":"RtlSparseBitmapCtxAllocateRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":912332,"/size":164,"@id":"RtlpInitializeLeakDetection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979476,"/size":716,"@id":"RtlpLocateRelatedBlocks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":912524,"/size":164,"@id":"RtlpInitializeLeakDetection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979500,"/size":716,"@id":"RtlpLocateRelatedBlocks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":920604,"/size":484,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221392,"/size":76,"@id":"RtlpWaitCouldDeadlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473840,"/size":80,"@id":"TpSetPoolMaxThreadsSoftLimit"}

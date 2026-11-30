@@ -9,7 +9,7 @@
 {"/rva":608128,"/size":0,"/vaddr":6443059072,"@id":"NtManagePartition"}
 {"/rva":366388,"/size":172,"/vaddr":6442817332,"@id":"PsspCaptureHandleTrace"}
 {"/rva":1012296,"/size":180,"/vaddr":6443463240,"@id":"ResCRuntimeGetCultureID"}
-{"/rva":898736,"/size":512,"/vaddr":6443349680,"@id":"RtlCompareAltitudes"}
+{"/rva":898928,"/size":512,"/vaddr":6443349872,"@id":"RtlCompareAltitudes"}
 {"/rva":949032,"/size":40,"/vaddr":6443399976,"@id":"RtlpMuiRegGrowLanguageList"}
 {"/rva":1334920,"/size":0,"/vaddr":6443785864,"@id":"RtlpTimeoutDisable"}
 {"/rva":1341184,"/size":0,"/vaddr":6443792128,"@id":"RtlpUserPolicies"}
@@ -20,7 +20,7 @@
 {"/rva":606944,"/size":16,"/vaddr":6443057888,"@id":"ZwCreateTimer2"}
 {"/rva":608576,"/size":16,"/vaddr":6443059520,"@id":"ZwOpenTransaction"}
 {"/rva":608976,"/size":16,"/vaddr":6443059920,"@id":"ZwQueryInformationTransaction"}
-{"/rva":1021568,"/size":84,"/vaddr":6443472512,"@id":"_ResCompareString"}
-{"/rva":1022476,"/size":144,"/vaddr":6443473420,"@id":"_ResCreateMutex"}
+{"/rva":1021720,"/size":84,"/vaddr":6443472664,"@id":"_ResCompareString"}
+{"/rva":1022628,"/size":144,"/vaddr":6443473572,"@id":"_ResCreateMutex"}
 {"/rva":542576,"/size":32,"/vaddr":6442993520,"@id":"_ultoa"}
-{"/rva":830608,"/size":36,"/vaddr":6443281552,"@id":"vDbgPrintExWithPrefix"}
+{"/rva":830800,"/size":36,"/vaddr":6443281744,"@id":"vDbgPrintExWithPrefix"}

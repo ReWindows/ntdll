@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606320,"/size":16,"@id":"NtCancelSynchronousIoFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608176,"/size":16,"@id":"NtModifyBootEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495072,"/size":324,"@id":"RtlCompactHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972788,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972864,"/size":104,"@id":"RtlDebugWalkHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972812,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972888,"/size":104,"@id":"RtlDebugWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174992,"/size":288,"@id":"RtlFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488080,"/size":32,"@id":"RtlFreeOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95296,"/size":68,"@id":"RtlImageRvaToSection"}
@@ -19,8 +19,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":962236,"/size":32,"@id":"RtlpHpVirtHeapTableFindById"}
 {"/cfg_edges":[],"/instructions":[],"/rva":962760,"/size":1172,"@id":"RtlpHpVirtHeapTableFindOrCreateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440972,"/size":356,"@id":"RtlpHpVsSubsegmentCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858268,"/size":564,"@id":"RtlpValidRelativeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858460,"/size":564,"@id":"RtlpValidRelativeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5884,"/size":132,"@id":"TppETWCallbackDequeue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":952924,"/size":872,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542016,"/size":48,"@id":"ispunct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":554320,"/size":48,"@id":"iswctype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":554128,"/size":48,"@id":"iswctype"}

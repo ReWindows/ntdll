@@ -6,10 +6,10 @@
 {"/rva":606736,"/size":0,"/vaddr":6443057680,"@id":"NtCreateNamedPipeFile"}
 {"/rva":610448,"/size":0,"/vaddr":6443061392,"@id":"NtSetSystemTime"}
 {"/rva":603792,"/size":16,"/vaddr":6443054736,"@id":"NtdllDispatchDefWindowProc_W"}
-{"/rva":1027156,"/size":1092,"/vaddr":6443478100,"@id":"ResCGetIndexedName"}
-{"/rva":899888,"/size":32,"/vaddr":6443350832,"@id":"RtlCopyExtendedContext"}
+{"/rva":1027308,"/size":1092,"/vaddr":6443478252,"@id":"ResCGetIndexedName"}
+{"/rva":900080,"/size":32,"/vaddr":6443351024,"@id":"RtlCopyExtendedContext"}
 {"/rva":481936,"/size":64,"/vaddr":6442932880,"@id":"RtlGetSearchPath"}
-{"/rva":816272,"/size":272,"/vaddr":6443267216,"@id":"RtlReportException"}
+{"/rva":816464,"/size":272,"/vaddr":6443267408,"@id":"RtlReportException"}
 {"/rva":938640,"/size":736,"/vaddr":6443389584,"@id":"RtlSetProtectedPolicy"}
 {"/rva":941040,"/size":224,"/vaddr":6443391984,"@id":"RtlTraceDatabaseEnumerate"}
 {"/rva":769468,"/size":196,"/vaddr":6443220412,"@id":"RtlpCheckDeviceName"}

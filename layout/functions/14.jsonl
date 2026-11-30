@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":772499,"/size":76,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772691,"/size":76,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":932152,"/size":116,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606672,"/size":16,"@id":"NtCreateKeyedEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":354176,"/size":176,"@id":"RtlClearBits"}
@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":160416,"/size":312,"@id":"RtlDoesFileExists_UstrEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491808,"/size":32,"@id":"RtlEncodeSystemPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479088,"/size":48,"@id":"RtlQueryInformationActiveActivationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800240,"/size":945,"@id":"RtlQueryProcessHeapInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846976,"/size":48,"@id":"RtlSetAttributesSecurityDescriptor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814480,"/size":416,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":984864,"/size":64,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800432,"/size":945,"@id":"RtlQueryProcessHeapInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847168,"/size":48,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814672,"/size":416,"@id":"RtlWow64GetThreadSelectorEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":984872,"/size":64,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344048,"/size":56,"@id":"RtlpInitializeActivationContextStackFrameList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432612,"/size":268,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220500,"/size":408,"@id":"RtlpWaitOnCriticalSection"}

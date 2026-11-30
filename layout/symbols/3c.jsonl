@@ -8,14 +8,14 @@
 {"/rva":409104,"/size":240,"/vaddr":6442860048,"@id":"EtwEventActivityIdControl"}
 {"/rva":40048,"/size":556,"/vaddr":6442490992,"@id":"EtwpFinalizeLogFileHeader"}
 {"/rva":490288,"/size":208,"/vaddr":6442941232,"@id":"EtwpUpdatePrivateEnableInfo"}
-{"/rva":771376,"/size":48,"/vaddr":6443222320,"@id":"LdrFastFailInLoaderCallout"}
+{"/rva":771568,"/size":48,"/vaddr":6443222512,"@id":"LdrFastFailInLoaderCallout"}
 {"/rva":446272,"/size":160,"/vaddr":6442897216,"@id":"LdrGetDllHandleByName"}
 {"/rva":245644,"/size":68,"/vaddr":6442696588,"@id":"LdrpUpdateStatistics"}
 {"/rva":605840,"/size":0,"/vaddr":6443056784,"@id":"NtAllocateReserveObject"}
 {"/rva":1013072,"/size":704,"/vaddr":6443464016,"@id":"ResCRuntimeGetSegmentDataEx"}
 {"/rva":918768,"/size":172,"/vaddr":6443369712,"@id":"RtlIsValidLocaleName"}
 {"/rva":44768,"/size":48,"/vaddr":6442495712,"@id":"RtlUnsubscribeWnfNotificationWithCompletionCallback"}
-{"/procedure_size":33,"/rva":826228,"/size":33,"/vaddr":6443277172,"@id":"RtlpEnsureLiveDeadListsInitialized$fin$0"}
+{"/procedure_size":33,"/rva":826420,"/size":33,"/vaddr":6443277364,"@id":"RtlpEnsureLiveDeadListsInitialized$fin$0"}
 {"/rva":918940,"/size":164,"/vaddr":6443369884,"@id":"RtlpGetAlternateCodePage"}
 {"/rva":453408,"/size":160,"/vaddr":6442904352,"@id":"RtlpMuiRegGetInstalledLangInfoIndex"}
 {"/rva":321928,"/size":344,"/vaddr":6442772872,"@id":"RtlpOwnerAcesPresent"}

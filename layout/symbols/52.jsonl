@@ -11,10 +11,10 @@
 {"/rva":604160,"/size":0,"/vaddr":6443055104,"@id":"NtDeviceIoControlFile"}
 {"/rva":604800,"/size":0,"/vaddr":6443055744,"@id":"NtOpenThreadTokenEx"}
 {"/rva":604112,"/size":0,"/vaddr":6443055056,"@id":"NtWaitForSingleObject"}
-{"/rva":864896,"/size":640,"/vaddr":6443315840,"@id":"RtlNumberOfSetBitsInRange"}
+{"/rva":865088,"/size":640,"/vaddr":6443316032,"@id":"RtlNumberOfSetBitsInRange"}
 {"/rva":359348,"/size":284,"/vaddr":6442810292,"@id":"RtlSparseBitmapCtxAllocateRange"}
-{"/rva":912332,"/size":164,"/vaddr":6443363276,"@id":"RtlpInitializeLeakDetection"}
-{"/rva":979476,"/size":716,"/vaddr":6443430420,"@id":"RtlpLocateRelatedBlocks"}
+{"/rva":912524,"/size":164,"/vaddr":6443363468,"@id":"RtlpInitializeLeakDetection"}
+{"/rva":979500,"/size":716,"/vaddr":6443430444,"@id":"RtlpLocateRelatedBlocks"}
 {"/rva":920604,"/size":484,"/vaddr":6443371548,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/rva":221392,"/size":76,"/vaddr":6442672336,"@id":"RtlpWaitCouldDeadlock"}
 {"/rva":473840,"/size":80,"/vaddr":6442924784,"@id":"TpSetPoolMaxThreadsSoftLimit"}

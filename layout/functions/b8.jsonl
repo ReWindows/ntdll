@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266544,"/size":304,"@id":"LdrInitSecurityCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149116,"/size":564,"@id":"LdrpFindLoadedDllByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497608,"/size":344,"@id":"LdrpInitShimEngine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778212,"/size":168,"@id":"LdrpInitializationFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778404,"/size":168,"@id":"LdrpInitializationFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":604784,"/size":16,"@id":"NtReadFileScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611072,"/size":16,"@id":"NtWaitHighEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603504,"/size":16,"@id":"NtdllEditWndProc_W"}
@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":633014,"/size":29,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416208,"/size":180,"@id":"RtlFindMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130896,"/size":308,"@id":"RtlIntegerToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861047,"/size":58,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861239,"/size":58,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":942320,"/size":16,"@id":"RtlWakeAddressAllNoFence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887264,"/size":832,"@id":"RtlpExtendedHeapInformationGenerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887456,"/size":832,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361908,"/size":40,"@id":"RtlpHpLargeAllocSizeInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17088,"/size":96,"@id":"RtlpUpdateUCRIndexRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852644,"/size":76,"@id":"RtlpValidTrustSubjectContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852836,"/size":76,"@id":"RtlpValidTrustSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249440,"/size":16,"@id":"TpSetTimer"}

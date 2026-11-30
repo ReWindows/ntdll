@@ -5,13 +5,13 @@
 {"/rva":1101920,"/size":0,"/vaddr":6443552864,"@id":"??_C@_0CM@MFBACBPE@DLL?5?$CC?$CFwZ?$CC?5does?5not?5contain?5an?5ex@"}
 {"/rva":1080240,"/size":0,"/vaddr":6443531184,"@id":"??_C@_1O@PNMIMBDD@?$AAC?$AAO?$AAN?$AAI?$AAN?$AA$?$AA?$AA@"}
 {"/rva":278892,"/size":84,"/vaddr":6442729836,"@id":"LdrpDestroyNode"}
-{"/rva":789744,"/size":208,"/vaddr":6443240688,"@id":"LdrpUnlockTlsDelayedReclaimTable"}
+{"/rva":789936,"/size":208,"/vaddr":6443240880,"@id":"LdrpUnlockTlsDelayedReclaimTable"}
 {"/rva":1083488,"/size":0,"/vaddr":6443534432,"@id":"Magic86400000"}
 {"/rva":607936,"/size":0,"/vaddr":6443058880,"@id":"NtIsUILanguageComitted"}
-{"/rva":791680,"/size":1472,"/vaddr":6443242624,"@id":"RtlCreateProcessReflection"}
+{"/rva":791872,"/size":1472,"/vaddr":6443242816,"@id":"RtlCreateProcessReflection"}
 {"/procedure_size":139,"/rva":634137,"/size":139,"/vaddr":6443085081,"@id":"RtlQueueWorkItem$fin$0"}
-{"/procedure_size":75,"/rva":871928,"/size":75,"/vaddr":6443322872,"@id":"RtlStringCopyWorkerW"}
-{"/rva":847300,"/size":36,"/vaddr":6443298244,"@id":"RtlUShortAdd"}
+{"/procedure_size":75,"/rva":872120,"/size":75,"/vaddr":6443323064,"@id":"RtlStringCopyWorkerW"}
+{"/rva":847492,"/size":36,"/vaddr":6443298436,"@id":"RtlUShortAdd"}
 {"/rva":7200,"/size":12,"/vaddr":6442458144,"@id":"RtlWerpReportException"}
 {"/rva":528480,"/size":152,"/vaddr":6442979424,"@id":"RtlpGetInstalledLanguageType"}
 {"/rva":463764,"/size":216,"/vaddr":6442914708,"@id":"RtlpProcessIFEOKeyFilter"}
