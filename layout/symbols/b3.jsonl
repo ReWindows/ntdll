@@ -1,7 +1,7 @@
-{"/rva":1238528,"/size":0,"/vaddr":6443689472,"@id":"??_C@_0CH@CEDPGFOK@?6?$CK?$CK?$CKException?5thrown?5within?5load@"}
-{"/rva":1240832,"/size":0,"/vaddr":6443691776,"@id":"??_C@_0CN@EFLNMJDI@AVRF?3?5Checking?5?$CFws?5for?5duplicate@"}
+{"/rva":1238640,"/size":0,"/vaddr":6443689584,"@id":"??_C@_0CH@CEDPGFOK@?6?$CK?$CK?$CKException?5thrown?5within?5load@"}
+{"/rva":1240944,"/size":0,"/vaddr":6443691888,"@id":"??_C@_0CN@EFLNMJDI@AVRF?3?5Checking?5?$CFws?5for?5duplicate@"}
 {"/rva":1165136,"/size":0,"/vaddr":6443616080,"@id":"??_C@_19LBFLHOKO@?$AAS?$AA?9?$AA1?$AA?9?$AA?$AA@"}
-{"/rva":1228928,"/size":0,"/vaddr":6443679872,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
+{"/rva":1229040,"/size":0,"/vaddr":6443679984,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":1540760,"/size":0,"/vaddr":6443991704,"@id":"AvrfpAPILookupCallbackRoutine"}
 {"/rva":220636,"/size":68,"/vaddr":6442671580,"@id":"CfgAddressToBitState"}
 {"/rva":369252,"/size":108,"/vaddr":6442820196,"@id":"EtwpAddReloggedPartitionInfoEvent"}
@@ -15,12 +15,12 @@
 {"/procedure_size":64,"/rva":684416,"/size":64,"/vaddr":6443135360,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
 {"/rva":293616,"/size":432,"/vaddr":6442744560,"@id":"RtlDeriveCapabilitySidsFromName"}
 {"/rva":672560,"/size":32,"/vaddr":6443123504,"@id":"RtlPrefetchMemoryNonTemporal"}
-{"/rva":952784,"/size":32,"/vaddr":6443403728,"@id":"RtlUpdateClonedSRWLock"}
+{"/rva":953136,"/size":32,"/vaddr":6443404080,"@id":"RtlUpdateClonedSRWLock"}
 {"/procedure_size":61,"/rva":689599,"/size":61,"/vaddr":6443140543,"@id":"RtlpActivateLowFragmentationHeap$fin$0"}
 {"/rva":203856,"/size":272,"/vaddr":6442654800,"@id":"RtlpCrackActivationContextStringSectionHeader"}
 {"/rva":503340,"/size":308,"/vaddr":6442954284,"@id":"RtlpEnumProcessHeaps"}
 {"/rva":417208,"/size":84,"/vaddr":6442868152,"@id":"RtlpHpQueryVA"}
-{"/rva":885240,"/size":96,"/vaddr":6443336184,"@id":"RtlpLockFlsCallbackVector"}
+{"/rva":885288,"/size":96,"/vaddr":6443336232,"@id":"RtlpLockFlsCallbackVector"}
 {"/rva":1147184,"/size":0,"/vaddr":6443598128,"@id":"SlashSystem32SlashString"}
 {"/rva":1466480,"/size":0,"/vaddr":6443917424,"@id":"TppNumberNodes"}
 {"/rva":654176,"/size":32,"/vaddr":6443105120,"@id":"ZwReplyPort"}

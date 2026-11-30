@@ -1,11 +1,11 @@
 {"/rva":1166530,"/size":0,"/vaddr":6443617474,"@id":"??_C@_00CNPNBAHC@?$AA@"}
 {"/rva":1280552,"/size":0,"/vaddr":6443731496,"@id":"??_C@_0BO@DCDHGNFD@heap_failure_entry_corruption?$AA@"}
 {"/rva":1280952,"/size":0,"/vaddr":6443731896,"@id":"??_C@_0CC@KGNKJKHE@heap_failure_listentry_corruptio@"}
-{"/rva":1239648,"/size":0,"/vaddr":6443690592,"@id":"??_C@_0DC@KNAANCLE@AVRF?3?5Verifier?5?4dlls?5must?5not?5ha@"}
-{"/rva":1241312,"/size":0,"/vaddr":6443692256,"@id":"??_C@_0DM@IOOLJHPN@AVRF?3?5Failed?5to?5find?5verifier?4dl@"}
+{"/rva":1239760,"/size":0,"/vaddr":6443690704,"@id":"??_C@_0DC@KNAANCLE@AVRF?3?5Verifier?5?4dlls?5must?5not?5ha@"}
+{"/rva":1241424,"/size":0,"/vaddr":6443692368,"@id":"??_C@_0DM@IOOLJHPN@AVRF?3?5Failed?5to?5find?5verifier?4dl@"}
 {"/rva":1170092,"/size":0,"/vaddr":6443621036,"@id":"??_C@_15EFLNJKHH@?$AA?$CF?$AAu?$AA?$AA@"}
-{"/rva":1229248,"/size":0,"/vaddr":6443680192,"@id":"??_C@_1BM@LMNMHOPK@?$AA?2?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?2?$AA?$AA@"}
-{"/rva":1191952,"/size":0,"/vaddr":6443642896,"@id":"??_C@_1IG@EBKJHDAD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1229360,"/size":0,"/vaddr":6443680304,"@id":"??_C@_1BM@LMNMHOPK@?$AA?2?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?2?$AA?$AA@"}
+{"/rva":1192064,"/size":0,"/vaddr":6443643008,"@id":"??_C@_1IG@EBKJHDAD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":426928,"/size":192,"/vaddr":6442877872,"@id":"EtwEventEnabled"}
 {"/procedure_size":27,"/rva":690502,"/size":27,"/vaddr":6443141446,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/rva":236432,"/size":1136,"/vaddr":6442687376,"@id":"LdrResGetRCConfig"}
@@ -23,7 +23,7 @@
 {"/rva":844616,"/size":120,"/vaddr":6443295560,"@id":"RtlUnicodeStringCopyString"}
 {"/rva":376544,"/size":368,"/vaddr":6442827488,"@id":"RtlWaitForWnfMetaNotification"}
 {"/rva":87404,"/size":948,"/vaddr":6442538348,"@id":"RtlpHpReAllocateHeap"}
-{"/rva":1069200,"/size":184,"/vaddr":6443520144,"@id":"RtlpLogHeapContractEvent"}
+{"/rva":1069552,"/size":184,"/vaddr":6443520496,"@id":"RtlpLogHeapContractEvent"}
 {"/rva":1467320,"/size":0,"/vaddr":6443918264,"@id":"RtlpPerformanceCounterFrequency"}
 {"/rva":503100,"/size":180,"/vaddr":6442954044,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/rva":657104,"/size":32,"/vaddr":6443108048,"@id":"ZwAddAtomEx"}

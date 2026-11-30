@@ -1,6 +1,6 @@
-{"/rva":1231552,"/size":0,"/vaddr":6443682496,"@id":"??_C@_0BK@EBAFJELE@LdrpInitializationFailure?$AA@"}
-{"/rva":1250824,"/size":0,"/vaddr":6443701768,"@id":"??_C@_0CI@FNKIDNED@RtlpProbeAssemblyStorageRootForA@"}
-{"/rva":1189856,"/size":0,"/vaddr":6443640800,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1231664,"/size":0,"/vaddr":6443682608,"@id":"??_C@_0BK@EBAFJELE@LdrpInitializationFailure?$AA@"}
+{"/rva":1250936,"/size":0,"/vaddr":6443701880,"@id":"??_C@_0CI@FNKIDNED@RtlpProbeAssemblyStorageRootForA@"}
+{"/rva":1189968,"/size":0,"/vaddr":6443640912,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":1466544,"/size":0,"/vaddr":6443917488,"@id":"LdrpModuleDatatableLock"}
 {"/rva":588784,"/size":80,"/vaddr":6443039728,"@id":"LdrpValidateUserCallTarget"}
 {"/rva":660144,"/size":0,"/vaddr":6443111088,"@id":"NtCreateWorkerFactory"}
@@ -10,12 +10,12 @@
 {"/rva":666192,"/size":0,"/vaddr":6443117136,"@id":"NtSetContextThread"}
 {"/rva":653280,"/size":16,"/vaddr":6443104224,"@id":"NtdllMDIClientWndProc_W"}
 {"/rva":173272,"/size":72,"/vaddr":6442624216,"@id":"RtlDosPathNameToRelativeNtPathName"}
-{"/rva":942784,"/size":176,"/vaddr":6443393728,"@id":"RtlGetInterruptTimePrecise"}
+{"/rva":943136,"/size":176,"/vaddr":6443394080,"@id":"RtlGetInterruptTimePrecise"}
 {"/rva":312416,"/size":128,"/vaddr":6442763360,"@id":"RtlIsParentOfChildAppContainer"}
 {"/rva":284092,"/size":572,"/vaddr":6442735036,"@id":"RtlpGetDefaultsSubjectContext"}
 {"/procedure_size":30,"/rva":682718,"/size":30,"/vaddr":6443133662,"@id":"RtlpReAllocateHeap$filt$3"}
 {"/rva":1147440,"/size":0,"/vaddr":6443598384,"@id":"TppWaitpTaskVFuncs"}
 {"/rva":660912,"/size":32,"/vaddr":6443111856,"@id":"ZwFilterTokenEx"}
 {"/rva":666544,"/size":32,"/vaddr":6443117488,"@id":"ZwSetInformationEnlistment"}
-{"/rva":1057744,"/size":980,"/vaddr":6443508688,"@id":"_RtlpMuiRegValidateInstalled"}
+{"/rva":1058096,"/size":980,"/vaddr":6443509040,"@id":"_RtlpMuiRegValidateInstalled"}
 {"/rva":1281256,"/size":0,"/vaddr":6443732200,"@id":"szTimeZoneKeyName"}

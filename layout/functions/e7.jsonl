@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":896064,"/size":152,"@id":"AVrfInternalHeapFreeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896112,"/size":152,"@id":"AVrfInternalHeapFreeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330084,"/size":204,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207756,"/size":236,"@id":"GetOverlayFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668992,"/size":80,"@id":"InterlockedPushListSList"}
@@ -8,13 +8,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":854252,"/size":228,"@id":"LdrpResolveDelayloadAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665232,"/size":32,"@id":"NtRegisterThreadTerminatePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653328,"/size":16,"@id":"NtdllImeWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1011952,"/size":112,"@id":"RtlEthernetAddressToStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1012304,"/size":112,"@id":"RtlEthernetAddressToStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570816,"/size":192,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":549664,"/size":32,"@id":"RtlIsMultiUsersInSessionSku"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885952,"/size":304,"@id":"RtlNewSecurityGrantedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886000,"/size":304,"@id":"RtlNewSecurityGrantedAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528160,"/size":112,"@id":"RtlSystemTimeToLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387776,"/size":100,"@id":"RtlpGetLFHContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1086720,"/size":544,"@id":"RtlpHpTlLogVAChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1087072,"/size":544,"@id":"RtlpHpTlLogVAChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570696,"/size":120,"@id":"RtlpTpIoDllUnloaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520396,"/size":76,"@id":"RtlpUpdateHeapRates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207712,"/size":44,"@id":"TpSetPoolStackInformation"}

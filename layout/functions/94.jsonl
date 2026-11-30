@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":898012,"/size":172,"@id":"AVrfpEnableVerifierOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898060,"/size":172,"@id":"AVrfpEnableVerifierOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141344,"/size":40,"@id":"LdrGetDllHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258296,"/size":528,"@id":"LdrpConvertLangFallbackListToMultiSz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553068,"/size":108,"@id":"LdrpLogDllRelocationEtwEvent"}
@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":655744,"/size":32,"@id":"NtQueryAttributesFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668560,"/size":32,"@id":"NtWaitLowEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852736,"/size":16,"@id":"RtlGetUnloadEventTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964336,"/size":96,"@id":"RtlUpperString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1017800,"/size":172,"@id":"RtlpGetLocaleDataKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":964688,"/size":96,"@id":"RtlUpperString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018152,"/size":172,"@id":"RtlpGetLocaleDataKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410148,"/size":144,"@id":"RtlpHpLfhBucketUpdateStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86192,"/size":128,"@id":"RtlpHpSegLfhVsCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409524,"/size":152,"@id":"RtlpHpVaMgrCtxAllocatorFind"}

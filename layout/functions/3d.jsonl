@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141472,"/size":280,"@id":"LdrGetDllHandleEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460376,"/size":296,"@id":"LdrpInsertDataTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029728,"/size":380,"@id":"NormBuffer__RecheckStartCombinations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1030080,"/size":380,"@id":"NormBuffer__RecheckStartCombinations"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661392,"/size":32,"@id":"NtGetCurrentProcessorNumberEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667056,"/size":32,"@id":"NtSetQuotaInformationFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972992,"/size":48,"@id":"RtlQueryRegistryValues"}
+{"/cfg_edges":[],"/instructions":[],"/rva":973344,"/size":48,"@id":"RtlQueryRegistryValues"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691326,"/size":33,"@id":"RtlSetEnvironmentStrings$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122000,"/size":500,"@id":"RtlpHpSegPageRangeAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312784,"/size":80,"@id":"RtlpMuiFreeLangRegistryInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1049268,"/size":120,"@id":"RtlpMuiRegGrowStringPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1073964,"/size":12,"@id":"RtlpProtectReadOnlyHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1049620,"/size":120,"@id":"RtlpMuiRegGrowStringPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074316,"/size":12,"@id":"RtlpProtectReadOnlyHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181808,"/size":64,"@id":"TpWaitForWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551536,"/size":96,"@id":"TppExecuteWaitTimerCallback"}

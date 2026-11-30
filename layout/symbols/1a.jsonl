@@ -1,11 +1,11 @@
 {"/rva":1277112,"/size":0,"/vaddr":6443728056,"@id":"??_C@_0L@KLDLBCKA@2147483647?$AA@"}
 {"/rva":1167144,"/size":0,"/vaddr":6443618088,"@id":"??_C@_1DA@IFMDNCPF@?$AAP?$AAo?$AAr?$AAt?$AAa?$AAb?$AAl?$AAe?$AAO?$AAp?$AAe?$AAr?$AAa?$AAt?$AAi?$AAn?$AAg?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?$AA@"}
-{"/rva":924240,"/size":72,"/vaddr":6443375184,"@id":"LdrGetFileNameFromLoadAsDataTable"}
+{"/rva":924288,"/size":72,"/vaddr":6443375232,"@id":"LdrGetFileNameFromLoadAsDataTable"}
 {"/rva":1463064,"/size":0,"/vaddr":6443914008,"@id":"LdrpAuditIntegrityContinuity"}
 {"/procedure_size":29,"/rva":688508,"/size":29,"/vaddr":6443139452,"@id":"LdrpCorInitialize$fin$0"}
 {"/rva":459032,"/size":144,"/vaddr":6442909976,"@id":"LdrpSendShimEngineInitialNotifications"}
 {"/rva":1458784,"/size":0,"/vaddr":6443909728,"@id":"NlsAnsiCodePage"}
-{"/rva":1030692,"/size":272,"/vaddr":6443481636,"@id":"Normalization__AppendDecomposedChar"}
+{"/rva":1031044,"/size":272,"/vaddr":6443481988,"@id":"Normalization__AppendDecomposedChar"}
 {"/rva":656480,"/size":0,"/vaddr":6443107424,"@id":"NtReadRequestData"}
 {"/rva":667728,"/size":0,"/vaddr":6443118672,"@id":"NtSuspendProcess"}
 {"/rva":653488,"/size":16,"/vaddr":6443104432,"@id":"NtdllDispatchDefWindowProc_A"}
@@ -18,7 +18,7 @@
 {"/rva":497440,"/size":176,"/vaddr":6442948384,"@id":"RtlUnlockModuleSection"}
 {"/rva":672064,"/size":32,"/vaddr":6443123008,"@id":"RtlpGuardSynchronizeRestorePc"}
 {"/rva":4212,"/size":220,"/vaddr":6442455156,"@id":"RtlpHpVsChunkComputeCost"}
-{"/rva":914832,"/size":404,"/vaddr":6443365776,"@id":"RtlpWnfRetryTimerCallback"}
+{"/rva":914880,"/size":404,"/vaddr":6443365824,"@id":"RtlpWnfRetryTimerCallback"}
 {"/procedure_size":16,"/rva":689541,"/size":16,"/vaddr":6443140485,"@id":"RtlpWnfWalkUserSubscriptionList$fin$0"}
 {"/procedure_size":39,"/rva":687303,"/size":39,"/vaddr":6443138247,"@id":"TpAllocIoCompletion$fin$0"}
 {"/rva":196696,"/size":268,"/vaddr":6442647640,"@id":"TppInitializeTimerSubQueue"}

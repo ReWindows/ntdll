@@ -1,6 +1,6 @@
 {"/rva":1283200,"/size":0,"/vaddr":6443734144,"@id":"??_C@_0L@PPENPPKI@TagEntries?$AA@"}
 {"/rva":480816,"/size":96,"/vaddr":6442931760,"@id":"AlpcUnregisterCompletionListWorkerThread"}
-{"/rva":1228768,"/size":0,"/vaddr":6443679712,"@id":"CurDirDllLoadFailureWarning"}
+{"/rva":1228880,"/size":0,"/vaddr":6443679824,"@id":"CurDirDllLoadFailureWarning"}
 {"/rva":555924,"/size":188,"/vaddr":6443006868,"@id":"EtwpPreEnableEventApiCallback"}
 {"/rva":669120,"/size":80,"/vaddr":6443120064,"@id":"KiUserCallForwarder"}
 {"/procedure_size":26,"/rva":684266,"/size":26,"/vaddr":6443135210,"@id":"LdrpInitializeThread$fin$0"}
@@ -9,9 +9,9 @@
 {"/rva":670544,"/size":240,"/vaddr":6443121488,"@id":"RtlCaptureContext2"}
 {"/rva":1277168,"/size":0,"/vaddr":6443728112,"@id":"RtlFatIllegalTable"}
 {"/rva":556880,"/size":32,"/vaddr":6443007824,"@id":"RtlFindMostSignificantBit"}
-{"/rva":971088,"/size":32,"/vaddr":6443422032,"@id":"RtlGetSystemBootStatusEx"}
-{"/rva":1019760,"/size":928,"/vaddr":6443470704,"@id":"RtlHeapTrkInitialize"}
-{"/rva":1033456,"/size":136,"/vaddr":6443484400,"@id":"RtlIsNormalizedString"}
+{"/rva":971440,"/size":32,"/vaddr":6443422384,"@id":"RtlGetSystemBootStatusEx"}
+{"/rva":1020112,"/size":928,"/vaddr":6443471056,"@id":"RtlHeapTrkInitialize"}
+{"/rva":1033808,"/size":136,"/vaddr":6443484752,"@id":"RtlIsNormalizedString"}
 {"/rva":281088,"/size":96,"/vaddr":6442732032,"@id":"RtlSetOwnerSecurityDescriptor"}
 {"/rva":13504,"/size":128,"/vaddr":6442464448,"@id":"RtlWow64GetCurrentCpuArea"}
 {"/rva":1458984,"/size":0,"/vaddr":6443909928,"@id":"RtlpDllSearchPath"}
@@ -22,10 +22,10 @@
 {"/rva":552172,"/size":84,"/vaddr":6443003116,"@id":"RtlpTpTimerQueueRundown"}
 {"/rva":540624,"/size":0,"/vaddr":6442991568,"@id":"RtlpWaitForCriticalSection"}
 {"/rva":181552,"/size":256,"/vaddr":6442632496,"@id":"TpAllocTimer"}
-{"/rva":1112832,"/size":48,"/vaddr":6443563776,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/rva":1113184,"/size":48,"/vaddr":6443564128,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/procedure_size":76,"/rva":685475,"/size":76,"/vaddr":6443136419,"@id":"TpSimpleTryPost$fin$1"}
 {"/rva":660624,"/size":32,"/vaddr":6443111568,"@id":"ZwDrawText"}
-{"/rva":1228417,"/size":0,"/vaddr":6443679361,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":1228529,"/size":0,"/vaddr":6443679473,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":1178160,"/size":0,"/vaddr":6443629104,"@id":"__newcumap"}
 {"/rva":1174944,"/size":0,"/vaddr":6443625888,"@id":"__real@3fbc718839b8c4eb"}
 {"/rva":612800,"/size":48,"/vaddr":6443063744,"@id":"wcstolX"}

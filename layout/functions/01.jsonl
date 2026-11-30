@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658416,"/size":32,"@id":"NtCancelSynchronousIoFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662448,"/size":32,"@id":"NtModifyBootEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572032,"/size":308,"@id":"RtlCompactHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081467,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081544,"/size":104,"@id":"RtlDebugWalkHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081819,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081896,"/size":104,"@id":"RtlDebugWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97856,"/size":1488,"@id":"RtlFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577232,"/size":32,"@id":"RtlFreeOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40000,"/size":68,"@id":"RtlImageRvaToSection"}
@@ -14,11 +14,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":504128,"/size":112,"@id":"RtlTryAcquireSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397156,"/size":116,"@id":"RtlpAddHeapToProtectedList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458032,"/size":56,"@id":"RtlpGetChainHead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1073976,"/size":400,"@id":"RtlpHpTagContextGetTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1074328,"/size":400,"@id":"RtlpHpTagContextGetTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490272,"/size":400,"@id":"RtlpHpVsSubsegmentCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521048,"/size":168,"@id":"RtlpQueueWaitBlockToSRWLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961184,"/size":608,"@id":"RtlpValidRelativeAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1113864,"/size":156,"@id":"TppETWCallbackDequeue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1053872,"/size":872,"@id":"_RtlpMuiRegAddBaseLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961536,"/size":608,"@id":"RtlpValidRelativeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1114216,"/size":156,"@id":"TppETWCallbackDequeue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1054224,"/size":872,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590096,"/size":48,"@id":"ispunct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602704,"/size":48,"@id":"iswctype"}
