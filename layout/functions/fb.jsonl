@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":901648,"/size":292,"@id":"LdrpCompareResourceNamesWithValidation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517064,"/size":100,"@id":"LdrpPinModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196680,"/size":204,"@id":"LdrpWriteBackProtectedDelayLoad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685536,"/size":32,"@id":"NtCommitComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680240,"/size":16,"@id":"NtdllButtonWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685552,"/size":32,"@id":"NtCommitComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680256,"/size":16,"@id":"NtdllButtonWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":978496,"/size":96,"@id":"RtlGetConsoleSessionForegroundProcessId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4704,"/size":216,"@id":"RtlLargeIntegerToChar"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871296,"/size":720,"@id":"RtlQuerySecurityObject"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5168,"/size":272,"@id":"RtlpModuleEnumeratorCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47172,"/size":76,"@id":"RtlpValidateSidBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489176,"/size":264,"@id":"TppCallbackMayRunLongProlog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":630896,"/size":16,"@id":"iswalpha"}
+{"/cfg_edges":[],"/instructions":[],"/rva":631104,"/size":16,"@id":"iswalpha"}

@@ -2,10 +2,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":583808,"/size":336,"@id":"LZNT1FindMatchStandard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182888,"/size":204,"@id":"LdrpGetLoadAsEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543960,"/size":260,"@id":"LdrpSetProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684128,"/size":32,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682928,"/size":32,"@id":"NtReadVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693344,"/size":32,"@id":"NtSetInformationKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1029658,"/size":30,"@id":"RtlDebugZeroHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684144,"/size":32,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682944,"/size":32,"@id":"NtReadVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693360,"/size":32,"@id":"NtSetInformationKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1029594,"/size":30,"@id":"RtlDebugZeroHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13104,"/size":200,"@id":"RtlGetAppContainerParent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271328,"/size":224,"@id":"RtlRunOnceBeginInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":941948,"/size":72,"@id":"RtlStringCchCopyW"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":718595,"/size":26,"@id":"TppCritSetThread$fin$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250392,"/size":160,"@id":"TppInitializeTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541656,"/size":248,"@id":"TppJobpRundownJob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":627728,"/size":288,"@id":"ceil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627936,"/size":288,"@id":"ceil"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618704,"/size":48,"@id":"isalnum"}

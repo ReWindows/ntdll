@@ -1,7 +1,7 @@
 {"/rva":1116384,"/size":0,"/vaddr":6443567328,"@id":"??_C@_1DG@HCPBKMAB@?$AAS?$AAt?$AAa?$AAc?$AAk?$AAT?$AAr?$AAa?$AAc?$AAe?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AAS?$AAi?$AAz?$AAe?$AAI?$AAn?$AAM?$AAb?$AA?$AA@"}
 {"/rva":852128,"/size":16,"/vaddr":6443303072,"@id":"DbgUiConvertStateChangeStructure"}
 {"/rva":1161272,"/size":0,"/vaddr":6443612216,"@id":"EtwpOneSecond"}
-{"/rva":1384208,"/size":0,"/vaddr":6443835152,"@id":"Kernel32ThreadInitThunkFunction"}
+{"/rva":1380112,"/size":0,"/vaddr":6443831056,"@id":"Kernel32ThreadInitThunkFunction"}
 {"/rva":501008,"/size":188,"/vaddr":6442951952,"@id":"LdrEnumerateLoadedModules"}
 {"/rva":5440,"/size":260,"/vaddr":6442456384,"@id":"LdrSetDllDirectory"}
 {"/rva":64728,"/size":108,"/vaddr":6442515672,"@id":"LdrpAllocateUnicodeString"}
@@ -10,9 +10,9 @@
 {"/rva":554704,"/size":144,"/vaddr":6443005648,"@id":"LdrpResReportResourceAccessInternalInitOnce"}
 {"/rva":227880,"/size":1892,"/vaddr":6442678824,"@id":"LdrpResSearchResourceMappedFile"}
 {"/procedure_size":27,"/rva":716504,"/size":27,"/vaddr":6443167448,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
-{"/rva":685504,"/size":0,"/vaddr":6443136448,"@id":"NtCancelWaitCompletionPacket"}
-{"/rva":691712,"/size":0,"/vaddr":6443142656,"@id":"NtQueueApcThreadEx"}
-{"/rva":680400,"/size":16,"/vaddr":6443131344,"@id":"NtdllListBoxWndProc_W"}
+{"/rva":685520,"/size":0,"/vaddr":6443136464,"@id":"NtCancelWaitCompletionPacket"}
+{"/rva":691728,"/size":0,"/vaddr":6443142672,"@id":"NtQueueApcThreadEx"}
+{"/rva":680416,"/size":16,"/vaddr":6443131360,"@id":"NtdllListBoxWndProc_W"}
 {"/rva":924060,"/size":244,"/vaddr":6443375004,"@id":"RtlFindAceBySid"}
 {"/rva":586288,"/size":16,"/vaddr":6443037232,"@id":"RtlOwnerAcesPresent"}
 {"/rva":554976,"/size":176,"/vaddr":6443005920,"@id":"RtlReleasePrivilege"}
@@ -24,5 +24,5 @@
 {"/rva":315760,"/size":36,"/vaddr":6442766704,"@id":"RtlpHpLfhSubsegmentSetOwner"}
 {"/rva":492960,"/size":112,"/vaddr":6442943904,"@id":"TpReleaseIoCompletion"}
 {"/procedure_size":31,"/rva":718564,"/size":31,"/vaddr":6443169508,"@id":"TppCritSetThread$fin$3"}
-{"/rva":1040240,"/size":112,"/vaddr":6443491184,"@id":"TppIopCancelPendingCallbacks"}
+{"/rva":1040192,"/size":112,"/vaddr":6443491136,"@id":"TppIopCancelPendingCallbacks"}
 {"/rva":663392,"/size":144,"/vaddr":6443114336,"@id":"strcpy_s"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1061500,"/size":144,"@id":"BasepInitializeFindFileHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061308,"/size":144,"@id":"BasepInitializeFindFileHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366624,"/size":108,"@id":"EvtIntReportEventAndSourceAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205288,"/size":312,"@id":"LdrpDereferenceModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683632,"/size":32,"@id":"NtCreateFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694496,"/size":32,"@id":"NtSuspendThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1072296,"/size":76,"@id":"ResCDirectoryGetSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683648,"/size":32,"@id":"NtCreateFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694512,"/size":32,"@id":"NtSuspendThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072256,"/size":76,"@id":"ResCDirectoryGetSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710723,"/size":55,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":432,"@id":"RtlDeriveCapabilitySidsFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698416,"/size":32,"@id":"RtlPrefetchMemoryNonTemporal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698432,"/size":32,"@id":"RtlPrefetchMemoryNonTemporal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325376,"/size":44,"@id":"RtlSparseBitmapCtxClearBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563296,"/size":32,"@id":"RtlUpdateClonedSRWLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712582,"/size":61,"@id":"RtlpActivateLowFragmentationHeap$fin$0"}

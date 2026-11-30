@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":695648,"/size":48,"@id":"ExpInterlockedFlushSList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695664,"/size":48,"@id":"ExpInterlockedFlushSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":903872,"/size":12,"@id":"LdrProcessRelocationBlockEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56500,"/size":28,"@id":"LdrpIsSecurityEtwLoggingEnabled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1025732,"/size":192,"@id":"RtlDebugDestroyHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025668,"/size":192,"@id":"RtlDebugDestroyHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331392,"/size":24,"@id":"RtlFlushHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849984,"/size":352,"@id":"RtlReadThreadProfilingData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617056,"/size":128,"@id":"RtlResetNtUserPfn"}
@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4592,"/size":16,"@id":"RtlWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":884672,"/size":48,"@id":"RtlWow64GetThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324816,"/size":84,"@id":"RtlpHpLargeAllocSetExtraPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031976,"/size":124,"@id":"RtlpHpLargeAllocationProtect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031912,"/size":136,"@id":"RtlpHpLargeAllocationProtect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580324,"/size":348,"@id":"RtlpLoadInstallLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41428,"/size":300,"@id":"SHA256Final"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555440,"/size":96,"@id":"TpWaitForIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238576,"/size":80,"@id":"TppCallbackCheckThreadBeforeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1011608,"/size":332,"@id":"_RtlpMuiRegValidatePartialLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":623344,"/size":128,"@id":"_wcslwr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1011560,"/size":332,"@id":"_RtlpMuiRegValidatePartialLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623536,"/size":128,"@id":"_wcslwr_s"}

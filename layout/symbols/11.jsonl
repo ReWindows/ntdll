@@ -3,7 +3,7 @@
 {"/rva":1106608,"/size":0,"/vaddr":6443557552,"@id":"??_C@_0EK@PGMPGCEN@Initializing?5the?5application?5ver@"}
 {"/rva":1187448,"/size":0,"/vaddr":6443638392,"@id":"??_C@_1BG@FHGJKDOD@?$AAG?$AAl?$AAo?$AAb?$AAa?$AAl?$AAT?$AAa?$AAg?$AAs?$AA?$AA@"}
 {"/rva":1116904,"/size":0,"/vaddr":6443567848,"@id":"??_C@_1BK@ECBBGPKI@?$AA?2?$AAK?$AAn?$AAo?$AAw?$AAn?$AAD?$AAl?$AAl?$AAs?$AA3?$AA2?$AA?$AA@"}
-{"/rva":1384160,"/size":0,"/vaddr":6443835104,"@id":"FastPebLock"}
+{"/rva":1380064,"/size":0,"/vaddr":6443831008,"@id":"FastPebLock"}
 {"/rva":89600,"/size":704,"/vaddr":6442540544,"@id":"LdrShutdownThread"}
 {"/rva":88548,"/size":456,"/vaddr":6442539492,"@id":"LdrpApplyFileNameRedirection"}
 {"/rva":84320,"/size":48,"/vaddr":6442535264,"@id":"RtlAddAccessAllowedAce"}
@@ -17,6 +17,6 @@
 {"/procedure_size":33,"/rva":895726,"/size":33,"/vaddr":6443346670,"@id":"RtlpPlaceActivationContextOnLiveList$fin$0"}
 {"/rva":518224,"/size":0,"/vaddr":6442969168,"@id":"RtlxUnicodeStringToAnsiSize"}
 {"/rva":558416,"/size":12,"/vaddr":6443009360,"@id":"SwitchedRtlGetVersion_WinBLUE"}
-{"/rva":682224,"/size":32,"/vaddr":6443133168,"@id":"ZwAccessCheckAndAuditAlarm"}
-{"/rva":685600,"/size":32,"/vaddr":6443136544,"@id":"ZwCommitRegistryTransaction"}
+{"/rva":682240,"/size":32,"/vaddr":6443133184,"@id":"ZwAccessCheckAndAuditAlarm"}
+{"/rva":685616,"/size":32,"/vaddr":6443136560,"@id":"ZwCommitRegistryTransaction"}
 {"/rva":643172,"/size":44,"/vaddr":6443094116,"@id":"_strtoi64"}

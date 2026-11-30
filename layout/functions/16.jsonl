@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461240,"/size":196,"@id":"InitializeUserOrMachineLangList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":861540,"/size":236,"@id":"LdrpInitializeExceptionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60320,"/size":788,"@id":"LdrpSearchPath"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681232,"/size":32,"@id":"NtReleaseSemaphore"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683904,"/size":32,"@id":"NtTraceEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681248,"/size":32,"@id":"NtReleaseSemaphore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683920,"/size":32,"@id":"NtTraceEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338144,"/size":96,"@id":"RtlExitUserThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":940464,"/size":208,"@id":"RtlGetThreadLangIdByIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203728,"/size":48,"@id":"RtlImageNtHeader"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513392,"/size":288,"@id":"RtlImpersonateSelfEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337032,"/size":80,"@id":"RtlpFreeDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554848,"/size":128,"@id":"TpSetPoolMinThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040352,"/size":16,"@id":"TppJobpStopCallbackGeneration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040304,"/size":16,"@id":"TppJobpStopCallbackGeneration"}

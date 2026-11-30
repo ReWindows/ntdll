@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380844,"/size":164,"@id":"EtwpDequeueFreeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681840,"/size":32,"@id":"NtCreateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683696,"/size":32,"@id":"NtWriteRequestData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1072132,"/size":164,"@id":"ResCDirectoryCreateAndPopulate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681856,"/size":32,"@id":"NtCreateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683712,"/size":32,"@id":"NtWriteRequestData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072092,"/size":164,"@id":"ResCDirectoryCreateAndPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":923680,"/size":380,"@id":"RtlAddScopedPolicyIDAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524128,"/size":64,"@id":"RtlGetOwnerSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851136,"/size":520,"@id":"RtlNtPathNameToDosPathName"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":585952,"/size":154,"@id":"RtlpHeapTrkDereferenceStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268456,"/size":96,"@id":"RtlpHpSegUpdateCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":972220,"/size":68,"@id":"RtlpInitializeMap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1001680,"/size":392,"@id":"RtlpMuiRegGetFallbackLanguageInfoByName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699840,"/size":32,"@id":"XSaveCHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636112,"/size":432,"@id":"strncat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1001632,"/size":392,"@id":"RtlpMuiRegGetFallbackLanguageInfoByName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699856,"/size":32,"@id":"XSaveCHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":636304,"/size":432,"@id":"strncat"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":101600,"/size":616,"@id":"LdrpLoadDllInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990608,"/size":48,"@id":"Normalization__GuessCharCountBySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":990556,"/size":52,"@id":"Normalization__GuessCharCountBySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596752,"/size":724,"@id":"RtlDebugFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":899952,"/size":128,"@id":"RtlLookupFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964108,"/size":492,"@id":"RtlpCopyLegacyContextAmd64"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":523072,"/size":416,"@id":"RtlpHpSegSegmentAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116048,"/size":1696,"@id":"RtlpHpVsChunkSplit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37792,"/size":224,"@id":"RtlpLookupCurDirSetting"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1051996,"/size":296,"@id":"RtlpSparseBitmapCtxFindRunsFromNullRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1042524,"/size":208,"@id":"RtlpTpIoDllProcessUnloads"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1051804,"/size":296,"@id":"RtlpSparseBitmapCtxFindRunsFromNullRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1042476,"/size":208,"@id":"RtlpTpIoDllProcessUnloads"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241232,"/size":304,"@id":"TppTimerpExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241536,"/size":464,"@id":"TppWorkCallbackPrologRelease"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706768,"/size":112,"@id":"_get_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706784,"/size":96,"@id":"_get_fpsr"}

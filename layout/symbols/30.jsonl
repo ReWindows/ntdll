@@ -15,9 +15,9 @@
 {"/rva":49920,"/size":16,"/vaddr":6442500864,"@id":"LdrUnloadAlternateResourceModule"}
 {"/rva":860032,"/size":224,"/vaddr":6443310976,"@id":"LdrpConstructModernAppKeyName"}
 {"/rva":549792,"/size":452,"/vaddr":6443000736,"@id":"LdrpCorInitialize"}
-{"/rva":1384264,"/size":0,"/vaddr":6443835208,"@id":"LdrpFatalHardErrorCount"}
+{"/rva":1380168,"/size":0,"/vaddr":6443831112,"@id":"LdrpFatalHardErrorCount"}
 {"/procedure_size":60,"/rva":716438,"/size":60,"/vaddr":6443167382,"@id":"LdrpInitializeNode$filt$1"}
-{"/rva":1388480,"/size":0,"/vaddr":6443839424,"@id":"LdrpUnloadIndex"}
+{"/rva":1384384,"/size":0,"/vaddr":6443835328,"@id":"LdrpUnloadIndex"}
 {"/rva":429040,"/size":296,"/vaddr":6442879984,"@id":"RtlActivateActivationContextEx"}
 {"/rva":976448,"/size":128,"/vaddr":6443427392,"@id":"RtlComputeLfnChecksum"}
 {"/rva":500528,"/size":192,"/vaddr":6442951472,"@id":"RtlNtStatusToDosErrorNoTeb"}
@@ -29,5 +29,5 @@
 {"/rva":534896,"/size":212,"/vaddr":6442985840,"@id":"RtlpInitializeWnf"}
 {"/rva":1082512,"/size":0,"/vaddr":6443533456,"@id":"RtlpTheEmptyActivationContextWrapped"}
 {"/rva":921832,"/size":352,"/vaddr":6443372776,"@id":"RtlpValidLabelSubjectContext"}
-{"/rva":693536,"/size":32,"/vaddr":6443144480,"@id":"ZwSetInformationVirtualMemory"}
-{"/rva":631904,"/size":48,"/vaddr":6443082848,"@id":"longjmp"}
+{"/rva":693552,"/size":32,"/vaddr":6443144496,"@id":"ZwSetInformationVirtualMemory"}
+{"/rva":632096,"/size":48,"/vaddr":6443083040,"@id":"longjmp"}

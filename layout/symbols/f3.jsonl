@@ -6,10 +6,10 @@
 {"/rva":1100912,"/size":0,"/vaddr":6443551856,"@id":"??_C@_1BE@FPBDCMAD@?$AAl?$AAs?$AAa?$AAs?$AAs?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":1161576,"/size":0,"/vaddr":6443612520,"@id":"??_C@_1BG@BIKONGDH@?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA3?$AA2?$AA?2?$AA?$AA@"}
 {"/rva":481616,"/size":96,"/vaddr":6442932560,"@id":"CsrCaptureMessageBuffer"}
-{"/rva":696160,"/size":0,"/vaddr":6443147104,"@id":"KiUserCallbackDispatch"}
+{"/rva":696176,"/size":0,"/vaddr":6443147120,"@id":"KiUserCallbackDispatch"}
 {"/rva":196884,"/size":336,"/vaddr":6442647828,"@id":"LdrpAccessResourceData"}
-{"/rva":691424,"/size":0,"/vaddr":6443142368,"@id":"NtQuerySecurityPolicy"}
-{"/rva":693472,"/size":0,"/vaddr":6443144416,"@id":"NtSetInformationTransaction"}
+{"/rva":691440,"/size":0,"/vaddr":6443142384,"@id":"NtQuerySecurityPolicy"}
+{"/rva":693488,"/size":0,"/vaddr":6443144432,"@id":"NtSetInformationTransaction"}
 {"/rva":31728,"/size":368,"/vaddr":6442482672,"@id":"PssNtFreeSnapshot"}
 {"/rva":1077488,"/size":48,"/vaddr":6443528432,"@id":"RtlFreeMemoryBlockLookaside"}
 {"/rva":930048,"/size":80,"/vaddr":6443380992,"@id":"RtlResetMemoryZone"}
@@ -19,9 +19,9 @@
 {"/rva":326616,"/size":140,"/vaddr":6442777560,"@id":"RtlpSparseBitmapCtxCheckRangeArray"}
 {"/rva":886128,"/size":48,"/vaddr":6443337072,"@id":"RtlpWow64SuspendWorker"}
 {"/procedure_size":65,"/rva":718307,"/size":65,"/vaddr":6443169251,"@id":"TpAllocCleanupGroup$fin$0"}
-{"/rva":689248,"/size":32,"/vaddr":6443140192,"@id":"ZwMapCMFModule"}
-{"/rva":692640,"/size":32,"/vaddr":6443143584,"@id":"ZwSaveKey"}
-{"/rva":694080,"/size":32,"/vaddr":6443145024,"@id":"ZwSetTimerEx"}
+{"/rva":689264,"/size":32,"/vaddr":6443140208,"@id":"ZwMapCMFModule"}
+{"/rva":692656,"/size":32,"/vaddr":6443143600,"@id":"ZwSaveKey"}
+{"/rva":694096,"/size":32,"/vaddr":6443145040,"@id":"ZwSetTimerEx"}
 {"/procedure_size":55,"/rva":953148,"/size":55,"/vaddr":6443404092,"@id":"_MuiRegAllocArray"}
 {"/rva":466644,"/size":348,"/vaddr":6442917588,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}
-{"/rva":1359872,"/size":0,"/vaddr":6443810816,"@id":"_pctype"}
+{"/rva":1355776,"/size":0,"/vaddr":6443806720,"@id":"_pctype"}

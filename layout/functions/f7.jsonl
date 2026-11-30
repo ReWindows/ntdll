@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":900080,"/size":720,"@id":"LdrEnumResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483576,"/size":44,"@id":"LdrpCompareModuleBaseAddressRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562792,"/size":408,"@id":"LdrpGetModuleInfoFromVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685120,"/size":32,"@id":"NtAlpcOpenSenderThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685824,"/size":32,"@id":"NtConnectPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681296,"/size":32,"@id":"NtReplyPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693760,"/size":32,"@id":"NtSetLowWaitHighEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680736,"/size":16,"@id":"NtdllButtonWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685136,"/size":32,"@id":"NtAlpcOpenSenderThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685840,"/size":32,"@id":"NtConnectPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681312,"/size":32,"@id":"NtReplyPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693776,"/size":32,"@id":"NtSetLowWaitHighEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680752,"/size":16,"@id":"NtdllButtonWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26048,"/size":47,"@id":"PsspDumpObject_Event"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69248,"/size":64,"@id":"RtlCreateSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443328,"/size":20,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":958968,"/size":260,"@id":"RtlpGetTagName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":959744,"/size":320,"@id":"RtlpHpRemoteStackSerializeWriter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452024,"/size":284,"@id":"RtlpHpVsFreeChunkInsert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1002072,"/size":308,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1002024,"/size":308,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175752,"/size":116,"@id":"RtlpQueryPhysicalMemoryPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":996916,"/size":76,"@id":"RtlpTraceDatabaseAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":996868,"/size":76,"@id":"RtlpTraceDatabaseAllocate"}

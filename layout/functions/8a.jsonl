@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171632,"/size":160,"@id":"LdrUnlockLoaderLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264688,"/size":396,"@id":"LdrpGetFromMUIMemCache"}
 {"/cfg_edges":[],"/instructions":[],"/rva":861016,"/size":524,"@id":"LdrpInitializeApplicationVerifierPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684672,"/size":32,"@id":"NtAlpcConnectPortEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685632,"/size":32,"@id":"NtCommitTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691168,"/size":32,"@id":"NtQueryMultipleValueKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680256,"/size":16,"@id":"NtdllComboBoxWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680688,"/size":16,"@id":"NtdllDispatchMessage_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680208,"/size":16,"@id":"NtdllSwitchWindowProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684688,"/size":32,"@id":"NtAlpcConnectPortEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685648,"/size":32,"@id":"NtCommitTransaction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691184,"/size":32,"@id":"NtQueryMultipleValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680272,"/size":16,"@id":"NtdllComboBoxWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680704,"/size":16,"@id":"NtdllDispatchMessage_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680224,"/size":16,"@id":"NtdllSwitchWindowProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551376,"/size":384,"@id":"RtlAddAttributeActionToRXact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456464,"/size":512,"@id":"RtlAddGrowableFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868512,"/size":112,"@id":"RtlCreateProcessParameters"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":170408,"/size":84,"@id":"RtlpPerformHeapMaintenance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412852,"/size":116,"@id":"RtlpTpInitializeData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527552,"/size":208,"@id":"TpAllocCleanupGroup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1066772,"/size":506,"@id":"_ResFindNextFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1066580,"/size":506,"@id":"_ResFindNextFileW"}

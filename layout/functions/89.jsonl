@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":343112,"/size":200,"@id":"EtwpSendSessionNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449600,"/size":352,"@id":"LdrQueryModuleInfoFromLdrEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554232,"/size":384,"@id":"Normalization__LoadTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683216,"/size":32,"@id":"NtCreateEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694528,"/size":32,"@id":"NtSystemDebugControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683232,"/size":32,"@id":"NtCreateEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694544,"/size":32,"@id":"NtSystemDebugControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588096,"/size":96,"@id":"RtlAddAuditAccessObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863792,"/size":12,"@id":"RtlCloneMemoryStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443168,"/size":160,"@id":"RtlpApplyLengthFunction"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":891336,"/size":144,"@id":"RtlpWnfETWEventCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713585,"/size":37,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8072,"/size":124,"@id":"TppETWTimerExpiration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":625456,"/size":2000,"@id":"atan2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":625664,"/size":2000,"@id":"atan2"}

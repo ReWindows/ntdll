@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":468400,"/size":96,"@id":"AlpcUnregisterCompletionListWorkerThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695824,"/size":80,"@id":"KiUserCallForwarder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695840,"/size":80,"@id":"KiUserCallForwarder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710591,"/size":26,"@id":"LdrpInitializeThread$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193052,"/size":232,"@id":"LdrpMapDllWithSectionHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693024,"/size":32,"@id":"NtSetDefaultLocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693040,"/size":32,"@id":"NtSetDefaultLocale"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560608,"/size":32,"@id":"RtlFindMostSignificantBit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586640,"/size":800,"@id":"RtlHeapTrkInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11408,"/size":136,"@id":"RtlIsNormalizedString"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":517408,"/size":284,"@id":"RtlpTpTimerCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413656,"/size":88,"@id":"RtlpTpTimerQueueRundown"}
 {"/cfg_edges":[],"/instructions":[],"/rva":239312,"/size":256,"@id":"TpAllocTimer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1041232,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041184,"/size":48,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717417,"/size":76,"@id":"TpSimpleTryPost$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641728,"/size":48,"@id":"wcstolX"}

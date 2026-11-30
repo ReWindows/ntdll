@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":62884,"/size":284,"@id":"LdrpAllocatePlaceHolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74664,"/size":336,"@id":"LdrpFindLoadedDllInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449460,"/size":127,"@id":"LdrpReadMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682544,"/size":32,"@id":"NtOpenFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692480,"/size":32,"@id":"NtRollbackComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043712,"/size":520,"@id":"PssNtFreeRemoteSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682560,"/size":32,"@id":"NtOpenFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692496,"/size":32,"@id":"NtRollbackComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043664,"/size":520,"@id":"PssNtFreeRemoteSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108576,"/size":244,"@id":"RtlHashUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557904,"/size":48,"@id":"RtlMultiByteToUnicodeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460028,"/size":116,"@id":"RtlStringCbLengthW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":995840,"/size":128,"@id":"RtlTraceDatabaseAdd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":995792,"/size":128,"@id":"RtlTraceDatabaseAdd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7280,"/size":144,"@id":"RtlUnlockMemoryZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410304,"/size":240,"@id":"RtlUpdateTimer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572360,"/size":32,"@id":"RtlpCopyLegacyContext"}
@@ -20,5 +20,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":484816,"/size":128,"@id":"RtlpValidateContextFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318344,"/size":804,"@id":"RtlpWalkLFHBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415036,"/size":100,"@id":"TppAlpcpValidateAlpc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1068132,"/size":172,"@id":"_ResOpenFileMapping"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067940,"/size":172,"@id":"_ResOpenFileMapping"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113292,"/size":310,"@id":"sxsisol_CanonicalizeFullPathFileName"}
