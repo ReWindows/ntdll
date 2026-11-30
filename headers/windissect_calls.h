@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1611809682U || rva >= image_size) return nullptr;
+if (live_timestamp != 1614833642U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "e6a7920f64367e6f84ce1d5602c84b01a4bf380e2859308b70e32d798680e268"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "49cfdbbfc63a2380a2ada8f61a2418fba9b62c468ad51f3adb89cb389e4f1328"; }
 
 // RVA 0xAC570; ?SbFilterProcedure_RTL@@YAPEAXPEAX@Z; PDB internal.
 [[nodiscard]] inline void* global_SbFilterProcedure_RTL(void* p0) {
