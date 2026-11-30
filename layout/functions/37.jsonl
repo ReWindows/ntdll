@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1115328,"/size":203,"@id":"EtwEnumerateProcessRegGuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647696,"/size":32,"@id":"NtAddBootEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650800,"/size":32,"@id":"NtCreateWaitablePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115520,"/size":203,"@id":"EtwEnumerateProcessRegGuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647872,"/size":32,"@id":"NtAddBootEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650976,"/size":32,"@id":"NtCreateWaitablePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381660,"/size":68,"@id":"RealPredecessor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536960,"/size":64,"@id":"RtlCompressWorkSpaceSizeXpressHuff"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642336,"/size":24,"@id":"RtlGetNtGlobalFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642368,"/size":24,"@id":"RtlGetNtGlobalFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133088,"/size":68,"@id":"RtlTryEnterCriticalSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1088744,"/size":152,"@id":"RtlpLogHeapAffinitySlotAssign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1088936,"/size":152,"@id":"RtlpLogHeapAffinitySlotAssign"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451560,"/size":344,"@id":"RtlpQuerySecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559612,"/size":260,"@id":"RtlpSysVolTakeOwnership"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415376,"/size":208,"@id":"RtlpWakeSingle"}
