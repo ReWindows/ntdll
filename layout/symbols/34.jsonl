@@ -2,7 +2,7 @@
 {"/rva":1215584,"/size":0,"/vaddr":6443666528,"@id":"??_C@_0DP@PDJEDKDO@Lazy?5DLL?5search?5path?5computation@"}
 {"/rva":1162144,"/size":0,"/vaddr":6443613088,"@id":"??_C@_0FE@CBBCFNBD@Beginning?5execution?5of?5?$CFwZ?5?$CI?$CFwZ?$CJ@"}
 {"/rva":1148016,"/size":0,"/vaddr":6443598960,"@id":"??_C@_1DM@KIMGBAPO@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAO?$AAn?$AAe?$AAC?$AAo?$AAr?$AAe?$AA?9?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAF?$AAa?$AAm?$AAi?$AAl?$AAy?$AAI?$AAD?$AA?$AA@"}
-{"/rva":895816,"/size":276,"/vaddr":6443346760,"@id":"AVrfpDllUnloadNotificationInternal"}
+{"/rva":895992,"/size":276,"/vaddr":6443346936,"@id":"AVrfpDllUnloadNotificationInternal"}
 {"/rva":480624,"/size":60,"/vaddr":6442931568,"@id":"EtwEventSetInformation"}
 {"/procedure_size":24,"/rva":687273,"/size":24,"/vaddr":6443138217,"@id":"EtwpRelogEvent$fin$0"}
 {"/rva":1130736,"/size":0,"/vaddr":6443581680,"@id":"LdrpSuppressedExportOverrideList"}
@@ -10,9 +10,9 @@
 {"/rva":658208,"/size":0,"/vaddr":6443109152,"@id":"NtTerminateThread"}
 {"/rva":586160,"/size":104,"/vaddr":6443037104,"@id":"RtlAreBitsClear"}
 {"/rva":558736,"/size":32,"/vaddr":6443009680,"@id":"RtlCheckTokenMembership"}
-{"/rva":1061964,"/size":262,"/vaddr":6443512908,"@id":"RtlDebugCompactHeap"}
-{"/rva":937248,"/size":800,"/vaddr":6443388192,"@id":"RtlReplaceSidInSd"}
-{"/rva":967168,"/size":1184,"/vaddr":6443418112,"@id":"RtlpCleanupRegistryKeys"}
+{"/rva":1061948,"/size":262,"/vaddr":6443512892,"@id":"RtlDebugCompactHeap"}
+{"/rva":937424,"/size":800,"/vaddr":6443388368,"@id":"RtlReplaceSidInSd"}
+{"/rva":967344,"/size":1184,"/vaddr":6443418288,"@id":"RtlpCleanupRegistryKeys"}
 {"/rva":299844,"/size":148,"/vaddr":6442750788,"@id":"RtlpHpSegSetExtraPresent"}
 {"/rva":1443848,"/size":0,"/vaddr":6443894792,"@id":"RtlpLDNumBlocks"}
 {"/rva":530220,"/size":324,"/vaddr":6442981164,"@id":"RtlpSetSegmentInfo"}

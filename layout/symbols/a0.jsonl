@@ -4,8 +4,8 @@
 {"/rva":1169344,"/size":0,"/vaddr":6443620288,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2?$AA?$AA@"}
 {"/rva":1142368,"/size":0,"/vaddr":6443593312,"@id":"??_C@_1BE@GBAFMKEO@?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":1146864,"/size":0,"/vaddr":6443597808,"@id":"??_C@_1EC@EEAGLMFE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy?$AA?5?$AAE?$AAx?$AAi?$AAt@"}
-{"/rva":916960,"/size":96,"/vaddr":6443367904,"@id":"AlpcRegisterCompletionListWorkerThread"}
-{"/rva":917088,"/size":32,"/vaddr":6443368032,"@id":"AlpcUnregisterCompletionList"}
+{"/rva":917136,"/size":96,"/vaddr":6443368080,"@id":"AlpcRegisterCompletionListWorkerThread"}
+{"/rva":917264,"/size":32,"/vaddr":6443368208,"@id":"AlpcUnregisterCompletionList"}
 {"/rva":413828,"/size":404,"/vaddr":6442864772,"@id":"EtwpCreateFile"}
 {"/rva":414232,"/size":1036,"/vaddr":6442865176,"@id":"EtwpInitLoggerContext"}
 {"/rva":105096,"/size":816,"/vaddr":6442556040,"@id":"EtwpTraceUmEvent"}
@@ -21,10 +21,10 @@
 {"/rva":542400,"/size":52,"/vaddr":6442993344,"@id":"RtlLocateLegacyContext"}
 {"/rva":550720,"/size":8,"/vaddr":6443001664,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/rva":558528,"/size":16,"/vaddr":6443009472,"@id":"RtlSetBit"}
-{"/rva":993992,"/size":560,"/vaddr":6443444936,"@id":"RtlpCheckBusyBlockTail"}
+{"/rva":994168,"/size":560,"/vaddr":6443445112,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":506600,"/size":392,"/vaddr":6442957544,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":944376,"/size":156,"/vaddr":6443395320,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
-{"/rva":1046732,"/size":44,"/vaddr":6443497676,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":944552,"/size":156,"/vaddr":6443395496,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
+{"/rva":1046716,"/size":44,"/vaddr":6443497660,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":552304,"/size":0,"/vaddr":6443003248,"@id":"SwitchedRtlGetVersion_Current"}
 {"/procedure_size":30,"/rva":690473,"/size":30,"/vaddr":6443141417,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
 {"/rva":111728,"/size":68,"/vaddr":6442562672,"@id":"_ResCMapCMFModule"}

@@ -10,11 +10,11 @@
 {"/rva":202016,"/size":656,"/vaddr":6442652960,"@id":"RtlGetFullPathName_UstrEx"}
 {"/rva":313344,"/size":100,"/vaddr":6442764288,"@id":"RtlQueryEnvironmentVariable_U"}
 {"/rva":490000,"/size":604,"/vaddr":6442940944,"@id":"RtlSetUserValueHeap"}
-{"/procedure_size":30,"/rva":1046702,"/size":30,"/vaddr":6443497646,"@id":"RtlpAnalyzeHeapFailure$filt$0"}
-{"/rva":910448,"/size":148,"/vaddr":6443361392,"@id":"RtlpEnsureTailingSlashAndAddToList"}
-{"/rva":1078500,"/size":156,"/vaddr":6443529444,"@id":"RtlpHpLargeAllocReport"}
-{"/rva":670576,"/size":48,"/vaddr":6443121520,"@id":"RtlpInterlockedFlushSList"}
-{"/rva":986144,"/size":204,"/vaddr":6443437088,"@id":"RtlpSetHeapDebuggingInformation"}
+{"/procedure_size":30,"/rva":1046686,"/size":30,"/vaddr":6443497630,"@id":"RtlpAnalyzeHeapFailure$filt$0"}
+{"/rva":910624,"/size":148,"/vaddr":6443361568,"@id":"RtlpEnsureTailingSlashAndAddToList"}
+{"/rva":1078484,"/size":156,"/vaddr":6443529428,"@id":"RtlpHpLargeAllocReport"}
+{"/rva":670608,"/size":48,"/vaddr":6443121552,"@id":"RtlpInterlockedFlushSList"}
+{"/rva":986320,"/size":204,"/vaddr":6443437264,"@id":"RtlpSetHeapDebuggingInformation"}
 {"/rva":1442896,"/size":0,"/vaddr":6443893840,"@id":"TppPoolpGlobalPoolLock"}
 {"/rva":1156536,"/size":0,"/vaddr":6443607480,"@id":"__real@3fc99999999643a3"}
 {"/rva":634416,"/size":48,"/vaddr":6443085360,"@id":"_itow_s"}

@@ -3,7 +3,7 @@
 {"/rva":1147872,"/size":0,"/vaddr":6443598816,"@id":"??_C@_19LBFLHOKO@?$AAS?$AA?9?$AA1?$AA?9?$AA?$AA@"}
 {"/rva":1208304,"/size":0,"/vaddr":6443659248,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":1503872,"/size":0,"/vaddr":6443954816,"@id":"AvrfpAPILookupCallbackRoutine"}
-{"/rva":1108768,"/size":136,"/vaddr":6443559712,"@id":"BasepInitializeFindFileHandle"}
+{"/rva":1108952,"/size":136,"/vaddr":6443559896,"@id":"BasepInitializeFindFileHandle"}
 {"/rva":5464,"/size":60,"/vaddr":6442456408,"@id":"CfgAddressToBitState"}
 {"/rva":92208,"/size":104,"/vaddr":6442543152,"@id":"EvtIntReportEventAndSourceAsync"}
 {"/rva":853568,"/size":124,"/vaddr":6443304512,"@id":"LdrpDeleteEnclave"}
@@ -14,12 +14,12 @@
 {"/rva":584688,"/size":72,"/vaddr":6443035632,"@id":"ResCDirectoryGetSize"}
 {"/procedure_size":64,"/rva":688144,"/size":64,"/vaddr":6443139088,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
 {"/rva":187424,"/size":424,"/vaddr":6442638368,"@id":"RtlDeriveCapabilitySidsFromName"}
-{"/rva":673776,"/size":32,"/vaddr":6443124720,"@id":"RtlPrefetchMemoryNonTemporal"}
-{"/rva":943808,"/size":32,"/vaddr":6443394752,"@id":"RtlUpdateClonedSRWLock"}
+{"/rva":673808,"/size":32,"/vaddr":6443124752,"@id":"RtlPrefetchMemoryNonTemporal"}
+{"/rva":943984,"/size":32,"/vaddr":6443394928,"@id":"RtlUpdateClonedSRWLock"}
 {"/procedure_size":61,"/rva":683458,"/size":61,"/vaddr":6443134402,"@id":"RtlpActivateLowFragmentationHeap$fin$0"}
 {"/rva":512056,"/size":280,"/vaddr":6442963000,"@id":"RtlpCrackActivationContextStringSectionHeader"}
 {"/rva":76052,"/size":268,"/vaddr":6442526996,"@id":"RtlpEnumProcessHeaps"}
-{"/rva":883984,"/size":88,"/vaddr":6443334928,"@id":"RtlpLockFlsCallbackVector"}
+{"/rva":884160,"/size":88,"/vaddr":6443335104,"@id":"RtlpLockFlsCallbackVector"}
 {"/rva":1126928,"/size":0,"/vaddr":6443577872,"@id":"SlashSystem32SlashString"}
 {"/rva":1441940,"/size":0,"/vaddr":6443892884,"@id":"TppNumberNodes"}
 {"/rva":655936,"/size":32,"/vaddr":6443106880,"@id":"ZwReplyPort"}

@@ -15,14 +15,14 @@
 {"/rva":512816,"/size":32,"/vaddr":6442963760,"@id":"RtlQuerySystemTime"}
 {"/rva":448352,"/size":160,"/vaddr":6442899296,"@id":"RtlWow64GetCpuAreaInfo"}
 {"/rva":461688,"/size":56,"/vaddr":6442912632,"@id":"RtlpAtomMapAtomToHandleEntry"}
-{"/rva":1068056,"/size":32,"/vaddr":6443519000,"@id":"RtlpBreakPointHeap"}
+{"/rva":1068040,"/size":32,"/vaddr":6443518984,"@id":"RtlpBreakPointHeap"}
 {"/rva":292184,"/size":940,"/vaddr":6442743128,"@id":"RtlpFindAndCommitPages"}
 {"/rva":402540,"/size":156,"/vaddr":6442853484,"@id":"RtlpHpLfhOwnerCleanup"}
 {"/rva":16448,"/size":188,"/vaddr":6442467392,"@id":"RtlpHpSegContextInitialize"}
 {"/rva":507836,"/size":24,"/vaddr":6442958780,"@id":"RtlpInitializeSecondLevelDir"}
 {"/rva":41712,"/size":368,"/vaddr":6442492656,"@id":"RtlpRemoveUserSubFromNameSub"}
-{"/rva":1000600,"/size":560,"/vaddr":6443451544,"@id":"RtlpScanHeapAllocBlocks"}
-{"/rva":909012,"/size":220,"/vaddr":6443359956,"@id":"RtlpWnfMarkFailure"}
+{"/rva":1000776,"/size":560,"/vaddr":6443451720,"@id":"RtlpScanHeapAllocBlocks"}
+{"/rva":909188,"/size":220,"/vaddr":6443360132,"@id":"RtlpWnfMarkFailure"}
 {"/rva":1131144,"/size":0,"/vaddr":6443582088,"@id":"VrfcoreDllString"}
 {"/rva":660080,"/size":32,"/vaddr":6443111024,"@id":"ZwCallEnclave"}
 {"/rva":660560,"/size":32,"/vaddr":6443111504,"@id":"ZwConnectPort"}

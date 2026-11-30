@@ -7,11 +7,11 @@
 {"/rva":339968,"/size":44,"/vaddr":6442790912,"@id":"LdrpHashUnicodeString"}
 {"/rva":663216,"/size":0,"/vaddr":6443114160,"@id":"NtGetNextThread"}
 {"/rva":666512,"/size":0,"/vaddr":6443117456,"@id":"NtQuerySystemInformationEx"}
-{"/rva":915520,"/size":704,"/vaddr":6443366464,"@id":"RtlComputeImportTableHash"}
+{"/rva":915696,"/size":704,"/vaddr":6443366640,"@id":"RtlComputeImportTableHash"}
 {"/rva":86720,"/size":384,"/vaddr":6442537664,"@id":"RtlDeleteTimerQueueEx"}
 {"/rva":560240,"/size":16,"/vaddr":6443011184,"@id":"RtlEqualWnfChangeStamps"}
 {"/rva":1164000,"/size":0,"/vaddr":6443614944,"@id":"RtlpBucketBlockSizes"}
-{"/rva":998860,"/size":352,"/vaddr":6443449804,"@id":"RtlpCallSecureMemoryCallbacks"}
+{"/rva":999036,"/size":352,"/vaddr":6443449980,"@id":"RtlpCallSecureMemoryCallbacks"}
 {"/rva":490956,"/size":80,"/vaddr":6442941900,"@id":"RtlpInitializeSegmentInfoForBucket"}
 {"/rva":330716,"/size":336,"/vaddr":6442781660,"@id":"RtlpMUIRegPatchLicenseInfortmation"}
 {"/rva":514592,"/size":184,"/vaddr":6442965536,"@id":"RtlpSetRequestedFrontEndHeap"}

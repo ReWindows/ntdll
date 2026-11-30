@@ -1,13 +1,13 @@
 {"/rva":1174056,"/size":0,"/vaddr":6443625000,"@id":"??_C@_0BB@IDNEKPJL@Crc32?5Castagnoli?$AA@"}
 {"/rva":1214776,"/size":0,"/vaddr":6443665720,"@id":"??_C@_0BJ@EIFJOLID@minkernel?2ntdll?2ldrtls?4c?$AA@"}
-{"/rva":927400,"/size":200,"/vaddr":6443378344,"@id":"LdrpArmProcessRelocation"}
-{"/rva":918868,"/size":560,"/vaddr":6443369812,"@id":"LdrpCnvrtShortToLongFileName"}
+{"/rva":927576,"/size":200,"/vaddr":6443378520,"@id":"LdrpArmProcessRelocation"}
+{"/rva":919044,"/size":560,"/vaddr":6443369988,"@id":"LdrpCnvrtShortToLongFileName"}
 {"/rva":1438408,"/size":0,"/vaddr":6443889352,"@id":"LdrpHeap"}
 {"/rva":470160,"/size":656,"/vaddr":6442921104,"@id":"LdrpInitializeNode"}
 {"/rva":1207952,"/size":0,"/vaddr":6443658896,"@id":"LoaderFatalErrorThread"}
 {"/rva":662160,"/size":0,"/vaddr":6443113104,"@id":"NtDeleteValueKey"}
-{"/rva":921008,"/size":192,"/vaddr":6443371952,"@id":"RtlCreateUserProcess"}
-{"/rva":883280,"/size":64,"/vaddr":6443334224,"@id":"RtlIsCurrentThreadAttachExempt"}
+{"/rva":921184,"/size":192,"/vaddr":6443372128,"@id":"RtlCreateUserProcess"}
+{"/rva":883456,"/size":64,"/vaddr":6443334400,"@id":"RtlIsCurrentThreadAttachExempt"}
 {"/rva":304124,"/size":184,"/vaddr":6442755068,"@id":"RtlpCollectFreeBlocks"}
 {"/rva":183728,"/size":128,"/vaddr":6442634672,"@id":"RtlpCreateProcessRegistryInfo"}
 {"/rva":83260,"/size":152,"/vaddr":6442534204,"@id":"RtlpIsSubSegmentReuseThresholdExceeded"}
@@ -16,7 +16,7 @@
 {"/rva":663568,"/size":32,"/vaddr":6443114512,"@id":"ZwIsUILanguageComitted"}
 {"/rva":656384,"/size":32,"/vaddr":6443107328,"@id":"ZwWaitForMultipleObjects32"}
 {"/rva":655808,"/size":32,"/vaddr":6443106752,"@id":"ZwWriteFile"}
-{"/rva":1115500,"/size":104,"/vaddr":6443566444,"@id":"_ResUnmapViewOfFile"}
-{"/rva":1040528,"/size":200,"/vaddr":6443491472,"@id":"_RtlpMuiRegInitAnyLanguage"}
+{"/rva":1115684,"/size":104,"/vaddr":6443566628,"@id":"_ResUnmapViewOfFile"}
+{"/rva":1040512,"/size":200,"/vaddr":6443491456,"@id":"_RtlpMuiRegInitAnyLanguage"}
 {"/rva":1444068,"/size":0,"/vaddr":6443895012,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUnfrUivhxzxsvUifmgrnvUigoUlyquivUznwGEUhgwzucOlyq@muicrun"}
 {"/rva":1156680,"/size":0,"/vaddr":6443607624,"@id":"__real@3e21eeb69037ab78"}

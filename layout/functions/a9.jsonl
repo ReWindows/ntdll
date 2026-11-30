@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":332136,"/size":1396,"@id":"LdrpMergeLangFallbackLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656736,"/size":32,"@id":"NtQueryInformationThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656992,"/size":32,"@id":"NtSetEventBoostPriority"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1065000,"/size":39,"@id":"RtlDebugQueryTagHeap$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1064984,"/size":39,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686391,"/size":30,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":544608,"/size":48,"@id":"RtlGetFullPathName_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31744,"/size":288,"@id":"RtlGetVersion"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456048,"/size":40,"@id":"RtlpHpMetadataFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592128,"/size":48,"@id":"UninitUser32Proc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600032,"/size":144,"@id":"_wcsnset_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":606960,"/size":240,"@id":"fabs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":606976,"/size":240,"@id":"fabs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443908,"/size":584,"@id":"vDbgPrintExWithPrefixInternal"}

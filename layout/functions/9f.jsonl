@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":548536,"/size":104,"@id":"EtwpGetMaxLogger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670432,"/size":16,"@id":"FirstEntrySList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670464,"/size":16,"@id":"FirstEntrySList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140336,"/size":248,"@id":"LdrpFindLoadedDllByNameLockHeld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669488,"/size":32,"@id":"NtTerminateEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655232,"/size":16,"@id":"NtdllHkINLPCWPRETSTRUCT_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649808,"/size":563,"@id":"ReadString#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1109092,"/size":84,"@id":"ResCReleaseInitMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1109276,"/size":84,"@id":"ResCReleaseInitMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556384,"/size":96,"@id":"RtlDestroyMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516736,"/size":48,"@id":"RtlGetControlSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692054,"/size":33,"@id":"RtlQueryWnfStateDataWithExplicitScope$filt$0"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":455540,"/size":40,"@id":"RtlpHpCalculateAllocSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335292,"/size":328,"@id":"RtlpMuiRegGetInstalledLanguageIndexByLangId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685232,"/size":37,"@id":"TppWorkerThread$fin$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":906496,"/size":116,"@id":"WerpCreateCompletionEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906672,"/size":116,"@id":"WerpCreateCompletionEvent"}

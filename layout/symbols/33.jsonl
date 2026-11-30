@@ -7,12 +7,12 @@
 {"/rva":1217592,"/size":0,"/vaddr":6443668536,"@id":"??_C@_0DC@OBKHLHPO@AVRF?3?5internal?5error?3?5New?5thunk?5@"}
 {"/rva":25148,"/size":32,"/vaddr":6442476092,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/rva":668528,"/size":0,"/vaddr":6443119472,"@id":"NtSetIntervalProfile"}
-{"/rva":673312,"/size":128,"/vaddr":6443124256,"@id":"RtlCompareMemory"}
-{"/rva":885744,"/size":16,"/vaddr":6443336688,"@id":"RtlDeCommitDebugInfo"}
+{"/rva":673344,"/size":128,"/vaddr":6443124288,"@id":"RtlCompareMemory"}
+{"/rva":885920,"/size":16,"/vaddr":6443336864,"@id":"RtlDeCommitDebugInfo"}
 {"/rva":441712,"/size":1640,"/vaddr":6442892656,"@id":"RtlFormatMessageEx"}
-{"/rva":885760,"/size":357,"/vaddr":6443336704,"@id":"RtlQueryProcessBackTraceInformation"}
+{"/rva":885936,"/size":357,"/vaddr":6443336880,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/rva":487392,"/size":48,"/vaddr":6442938336,"@id":"RtlRemoveInvertedFunctionTable"}
-{"/rva":961568,"/size":80,"/vaddr":6443412512,"@id":"RtlRestoreSystemBootStatusDefaults"}
+{"/rva":961744,"/size":80,"/vaddr":6443412688,"@id":"RtlRestoreSystemBootStatusDefaults"}
 {"/rva":451336,"/size":148,"/vaddr":6442902280,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":288300,"/size":420,"/vaddr":6442739244,"@id":"RtlpHpSegSizeInternal"}
 {"/rva":498944,"/size":112,"/vaddr":6442949888,"@id":"RtlpOpenBaseImageFileOptionsKeyEx"}
@@ -23,8 +23,8 @@
 {"/rva":528784,"/size":0,"/vaddr":6442979728,"@id":"WinSqmEndSession"}
 {"/rva":660976,"/size":32,"/vaddr":6443111920,"@id":"ZwCreateKeyedEvent"}
 {"/rva":667984,"/size":32,"/vaddr":6443118928,"@id":"ZwSetDefaultUILanguage"}
-{"/procedure_size":88,"/rva":1045700,"/size":88,"/vaddr":6443496644,"@id":"_SafeReallocBlob"}
+{"/procedure_size":88,"/rva":1045684,"/size":88,"/vaddr":6443496628,"@id":"_SafeReallocBlob"}
 {"/rva":618220,"/size":64,"/vaddr":6443069164,"@id":"__except_validate_jump_buffer"}
 {"/rva":634464,"/size":48,"/vaddr":6443085408,"@id":"_ltow_s"}
-{"/rva":653484,"/size":164,"/vaddr":6443104428,"@id":"_ungetwc_nolock"}
+{"/rva":653480,"/size":168,"/vaddr":6443104424,"@id":"_ungetwc_nolock"}
 {"/rva":640048,"/size":144,"/vaddr":6443090992,"@id":"wcscpy_s"}
