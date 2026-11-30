@@ -1,9 +1,9 @@
 {"/rva":1520936,"/size":0,"/vaddr":6443971880,"@id":"??_C@_0BI@BIIJMEDP@minkernel?2ldr?2ldrsnap?4c@"}
 {"/rva":1625800,"/size":0,"/vaddr":6444076744,"@id":"??_C@_0CE@LICJEAIN@Invalid?5CommitSize?5parameter?5?9?5@"}
-{"/rva":1641440,"/size":0,"/vaddr":6444092384,"@id":"??_C@_0CJ@OOBDAJAB@?5?$CK?$CK?$CK?5then?5kb?5to?5get?5the?5faultin@"}
-{"/rva":1660576,"/size":0,"/vaddr":6444111520,"@id":"??_C@_1HM@FADMAHML@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1641360,"/size":0,"/vaddr":6444092304,"@id":"??_C@_0CJ@OOBDAJAB@?5?$CK?$CK?$CK?5then?5kb?5to?5get?5the?5faultin@"}
+{"/rva":1660784,"/size":0,"/vaddr":6444111728,"@id":"??_C@_1HM@FADMAHML@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":825520,"/size":272,"/vaddr":6443276464,"@id":"EtwEventEnabled"}
-{"/rva":1779072,"/size":0,"/vaddr":6444230016,"@id":"Feature_TestValidate__private_descriptor"}
+{"/rva":1779200,"/size":0,"/vaddr":6444230144,"@id":"Feature_TestValidate__private_descriptor"}
 {"/procedure_size":27,"/rva":1462080,"/size":27,"/vaddr":6443913024,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/rva":856880,"/size":1552,"/vaddr":6443307824,"@id":"LdrResGetRCConfig"}
 {"/rva":982508,"/size":116,"/vaddr":6443433452,"@id":"LdrpCompareServiceChecksum"}
@@ -16,7 +16,7 @@
 {"/rva":999360,"/size":224,"/vaddr":6443450304,"@id":"RtlAreBitsSet"}
 {"/rva":1348384,"/size":112,"/vaddr":6443799328,"@id":"RtlCompressBufferXp10"}
 {"/rva":627136,"/size":160,"/vaddr":6443078080,"@id":"RtlExpandEnvironmentStrings_U"}
-{"/rva":1896000,"/size":0,"/vaddr":6444346944,"@id":"RtlSecureMemorySystemRangeStart"}
+{"/rva":1895968,"/size":0,"/vaddr":6444346912,"@id":"RtlSecureMemorySystemRangeStart"}
 {"/rva":932624,"/size":100,"/vaddr":6443383568,"@id":"RtlSetDaclSecurityDescriptor"}
 {"/rva":516896,"/size":560,"/vaddr":6442967840,"@id":"RtlWaitForWnfMetaNotification"}
 {"/rva":1147856,"/size":460,"/vaddr":6443598800,"@id":"RtlpHpReAllocateHeap"}

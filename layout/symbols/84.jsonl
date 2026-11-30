@@ -1,8 +1,8 @@
 {"/rva":1524740,"/size":0,"/vaddr":6443975684,"@id":"??_C@_05PBFMPBMC@ffff?3@"}
 {"/rva":1532736,"/size":0,"/vaddr":6443983680,"@id":"??_C@_0BP@BNDLCAHI@VirtualProtect?5Failed?50x?$CFp?5?$CFx?6@"}
 {"/rva":1543072,"/size":0,"/vaddr":6443994016,"@id":"??_C@_0CI@GIEGGAKA@AVRF?3?5provider?5?$CFws?5is?5not?5a?5DLL@"}
-{"/rva":1660104,"/size":0,"/vaddr":6444111048,"@id":"??_C@_1BI@JCJLLHAP@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAI?$AAP?$AAT@"}
-{"/rva":1892480,"/size":0,"/vaddr":6444343424,"@id":"LdrpLoaderLockAcquisitionCount"}
+{"/rva":1660168,"/size":0,"/vaddr":6444111112,"@id":"??_C@_1BI@JCJLLHAP@?$AA?2?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AA?2?$AAI?$AAP?$AAT@"}
+{"/rva":1892448,"/size":0,"/vaddr":6444343392,"@id":"LdrpLoaderLockAcquisitionCount"}
 {"/rva":1426608,"/size":0,"/vaddr":6443877552,"@id":"NtMapViewOfSection"}
 {"/rva":1436672,"/size":0,"/vaddr":6443887616,"@id":"NtQueryOpenSubKeys"}
 {"/rva":775420,"/size":452,"/vaddr":6443226364,"@id":"PsspWalkInfoClass_PSS_WALK_THREADS"}
@@ -13,7 +13,7 @@
 {"/procedure_size":30,"/rva":1463152,"/size":30,"/vaddr":6443914096,"@id":"RtlValidateHeap$filt$0"}
 {"/rva":1017284,"/size":204,"/vaddr":6443468228,"@id":"RtlpHpLfhContextLockUnlock"}
 {"/rva":1155664,"/size":328,"/vaddr":6443606608,"@id":"RtlpHpVaMgrRangeCommit"}
-{"/rva":1895984,"/size":0,"/vaddr":6444346928,"@id":"RtlpLeakList"}
+{"/rva":1895952,"/size":0,"/vaddr":6444346896,"@id":"RtlpLeakList"}
 {"/rva":1873984,"/size":0,"/vaddr":6444324928,"@id":"RtlpLockedSectionListLock"}
 {"/rva":525504,"/size":184,"/vaddr":6442976448,"@id":"RtlpLogHeapExtendEvent"}
 {"/rva":1873992,"/size":0,"/vaddr":6444324936,"@id":"RtlpProtectedPoliciesSRWLock"}

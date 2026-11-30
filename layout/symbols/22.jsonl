@@ -16,7 +16,7 @@
 {"/rva":290128,"/size":140,"/vaddr":6442741072,"@id":"RtlIsNormalizedString"}
 {"/rva":812544,"/size":80,"/vaddr":6443263488,"@id":"RtlSetOwnerSecurityDescriptor"}
 {"/rva":235664,"/size":624,"/vaddr":6442686608,"@id":"RtlWow64GetCurrentCpuArea"}
-{"/rva":1892512,"/size":0,"/vaddr":6444343456,"@id":"RtlpDllSearchPath"}
+{"/rva":1892480,"/size":0,"/vaddr":6444343424,"@id":"RtlpDllSearchPath"}
 {"/rva":1873552,"/size":0,"/vaddr":6444324496,"@id":"RtlpHpGCTimerInitialized"}
 {"/rva":443496,"/size":740,"/vaddr":6442894440,"@id":"RtlpHpTagQueryTags"}
 {"/rva":1011208,"/size":116,"/vaddr":6443462152,"@id":"RtlpRegisterLockedMemoryZone"}
@@ -28,7 +28,7 @@
 {"/procedure_size":76,"/rva":1464625,"/size":76,"/vaddr":6443915569,"@id":"TpSimpleTryPost$fin$1"}
 {"/rva":1532512,"/size":0,"/vaddr":6443983456,"@id":"WNF_CMFC_FEATURE_CONFIGURATION_CHANGED"}
 {"/rva":1432640,"/size":32,"/vaddr":6443883584,"@id":"ZwDrawText"}
-{"/rva":1694505,"/size":0,"/vaddr":6444145449,"@id":"_TraceLoggingMetadataEnd"}
+{"/rva":1694633,"/size":0,"/vaddr":6444145577,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":1595392,"/size":0,"/vaddr":6444046336,"@id":"__newcumap"}
 {"/rva":1581984,"/size":0,"/vaddr":6444032928,"@id":"__real@3fbc718839b8c4eb"}
 {"/rva":1201200,"/size":48,"/vaddr":6443652144,"@id":"wcstolX"}

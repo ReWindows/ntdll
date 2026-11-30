@@ -1,6 +1,6 @@
 {"/rva":1543344,"/size":0,"/vaddr":6443994288,"@id":"??_C@_0BA@INBNLPDA@_LdrpInitialize@"}
 {"/rva":1537296,"/size":0,"/vaddr":6443988240,"@id":"??_C@_0BH@MDCCNKEN@LdrpComputeLazyDllPath@"}
-{"/rva":1662200,"/size":0,"/vaddr":6444113144,"@id":"??_C@_0BJ@MOOIFPKM@Wow64PrepareForException@"}
+{"/rva":1662184,"/size":0,"/vaddr":6444113128,"@id":"??_C@_0BJ@MOOIFPKM@Wow64PrepareForException@"}
 {"/rva":1549144,"/size":0,"/vaddr":6444000088,"@id":"??_C@_0CJ@NAGLDNBO@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@"}
 {"/rva":1521488,"/size":0,"/vaddr":6443972432,"@id":"??_C@_0ED@KFDANBGF@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
 {"/rva":1531616,"/size":0,"/vaddr":6443982560,"@id":"??_C@_1BI@NCAMIPEM@?$AAr?$AAd?$AAp?$AAi?$AAn?$AAi?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
@@ -9,7 +9,7 @@
 {"/rva":991328,"/size":112,"/vaddr":6443442272,"@id":"EvtIntReportEventAndSourceAsync"}
 {"/rva":369344,"/size":272,"/vaddr":6442820288,"@id":"LdrpDereferenceModule"}
 {"/rva":1114768,"/size":412,"/vaddr":6443565712,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
-{"/rva":1889088,"/size":0,"/vaddr":6444340032,"@id":"LdrpPathLock"}
+{"/rva":1889096,"/size":0,"/vaddr":6444340040,"@id":"LdrpPathLock"}
 {"/rva":1428048,"/size":0,"/vaddr":6443878992,"@id":"NtCreateFile"}
 {"/rva":1440128,"/size":0,"/vaddr":6443891072,"@id":"NtSuspendThread"}
 {"/procedure_size":70,"/rva":1458528,"/size":70,"/vaddr":6443909472,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
@@ -24,6 +24,6 @@
 {"/rva":949440,"/size":144,"/vaddr":6443400384,"@id":"RtlpHpLfhPrivateSlotsCompact"}
 {"/rva":541832,"/size":96,"/vaddr":6442992776,"@id":"RtlpHpQueryVA"}
 {"/rva":1499472,"/size":0,"/vaddr":6443950416,"@id":"SlashSystem32SlashString"}
-{"/rva":1888896,"/size":0,"/vaddr":6444339840,"@id":"TppNumberNodes"}
+{"/rva":1888912,"/size":0,"/vaddr":6444339856,"@id":"TppNumberNodes"}
 {"/rva":1425712,"/size":32,"/vaddr":6443876656,"@id":"ZwReplyPort"}
 {"/rva":1582208,"/size":0,"/vaddr":6444033152,"@id":"__real@3fa5555555555555"}

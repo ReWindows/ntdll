@@ -1,13 +1,13 @@
 {"/rva":1547296,"/size":0,"/vaddr":6443998240,"@id":"??_C@_0BJ@PCCOMMAO@minkernel?2ldr?2ldrdload?4c@"}
 {"/rva":1555232,"/size":0,"/vaddr":6444006176,"@id":"??_C@_0CE@EGBPIMOH@LdrpThreadTokenUnsetMainThreadT@"}
-{"/rva":1640280,"/size":0,"/vaddr":6444091224,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
+{"/rva":1640448,"/size":0,"/vaddr":6444091392,"@id":"??_C@_0CE@HMNCBJMG@This?5failed?5because?5of?5error?5?$CFI@"}
 {"/rva":1626200,"/size":0,"/vaddr":6444077144,"@id":"??_C@_0CO@CCGGHLHH@About?5to?5reallocate?5block?5at?5?$CFp@"}
 {"/rva":1521152,"/size":0,"/vaddr":6443972096,"@id":"??_C@_0DH@GNHBPCPJ@Nonpackaged?5process?5attempted?5t@"}
 {"/rva":1576656,"/size":0,"/vaddr":6444027600,"@id":"??_C@_0O@BJIIKNLL@Crc64?5ReFS?9v1@"}
-{"/rva":1665424,"/size":0,"/vaddr":6444116368,"@id":"??_C@_1EG@CKHAPHHN@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAS?$AAy?$AAs@"}
+{"/rva":1665472,"/size":0,"/vaddr":6444116416,"@id":"??_C@_1EG@CKHAPHHN@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?2?$AAS?$AAy?$AAs@"}
 {"/rva":1864688,"/size":0,"/vaddr":6444315632,"@id":"?g_SbTableEntry_HeapPaddingAndLFHSubsegmentCommitSwitch_RTL@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":987328,"/size":32,"/vaddr":6443438272,"@id":"AlpcGetOutstandingCompletionListMessageCount"}
-{"/rva":1899984,"/size":0,"/vaddr":6444350928,"@id":"CsrProcessId"}
+{"/rva":1899952,"/size":0,"/vaddr":6444350896,"@id":"CsrProcessId"}
 {"/procedure_size":249,"/rva":966320,"/size":249,"/vaddr":6443417264,"@id":"LdrpCheckPagesForTampering"}
 {"/rva":669792,"/size":240,"/vaddr":6443120736,"@id":"LdrpGetImageSize"}
 {"/rva":1890644,"/size":0,"/vaddr":6444341588,"@id":"LdrpHotPatchInitialized"}
@@ -27,7 +27,7 @@
 {"/rva":1398312,"/size":564,"/vaddr":6443849256,"@id":"RtlpHpVsSlotAllocate"}
 {"/rva":800512,"/size":544,"/vaddr":6443251456,"@id":"RtlpInheritAcl"}
 {"/rva":1134572,"/size":176,"/vaddr":6443585516,"@id":"RtlpLogHeapSubSegmentFreeCached"}
-{"/rva":1889016,"/size":0,"/vaddr":6444339960,"@id":"RtlpTpIoTreeLock"}
+{"/rva":1889008,"/size":0,"/vaddr":6444339952,"@id":"RtlpTpIoTreeLock"}
 {"/rva":1425808,"/size":32,"/vaddr":6443876752,"@id":"ZwClose"}
 {"/rva":1430720,"/size":32,"/vaddr":6443881664,"@id":"ZwCreateCrossVmEvent"}
 {"/rva":1433024,"/size":32,"/vaddr":6443883968,"@id":"ZwFlushInstructionCache"}

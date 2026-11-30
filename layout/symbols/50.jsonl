@@ -8,7 +8,7 @@
 {"/procedure_size":29,"/rva":1463503,"/size":29,"/vaddr":6443914447,"@id":"LdrShutdownProcess$fin$1"}
 {"/rva":1499888,"/size":0,"/vaddr":6443950832,"@id":"LdrpLogLevelStateTableShort"}
 {"/rva":637044,"/size":348,"/vaddr":6443087988,"@id":"LdrpQueryAndUpdateVerifierLaunchCounter"}
-{"/rva":1889848,"/size":0,"/vaddr":6444340792,"@id":"LdrpRedirectionByFunctionCalloutFunc"}
+{"/rva":1889872,"/size":0,"/vaddr":6444340816,"@id":"LdrpRedirectionByFunctionCalloutFunc"}
 {"/rva":1145776,"/size":136,"/vaddr":6443596720,"@id":"Normalization__CanCombineWithStartFirstPair"}
 {"/rva":1265024,"/size":32,"/vaddr":6443715968,"@id":"PfxInitialize"}
 {"/rva":1265792,"/size":192,"/vaddr":6443716736,"@id":"RtlCopySidAndAttributesArray"}
@@ -18,13 +18,13 @@
 {"/rva":766608,"/size":228,"/vaddr":6443217552,"@id":"RtlInitializeExtendedContext"}
 {"/rva":1085792,"/size":96,"/vaddr":6443536736,"@id":"RtlIsElevatedRid"}
 {"/rva":1275744,"/size":64,"/vaddr":6443726688,"@id":"RtlSetInformationAcl"}
-{"/rva":1892520,"/size":0,"/vaddr":6444343464,"@id":"RtlpExeSearchPath"}
+{"/rva":1892488,"/size":0,"/vaddr":6444343432,"@id":"RtlpExeSearchPath"}
 {"/rva":397168,"/size":1456,"/vaddr":6442848112,"@id":"RtlpHpSegPageRangeCommit"}
 {"/rva":504176,"/size":212,"/vaddr":6442955120,"@id":"RtlpHpSegSegmentInitialize"}
 {"/rva":1331168,"/size":280,"/vaddr":6443782112,"@id":"RtlpMuiRegAddLanguageByName"}
 {"/rva":1867928,"/size":0,"/vaddr":6444318872,"@id":"RtlpPtrTree"}
 {"/rva":1438240,"/size":32,"/vaddr":6443889184,"@id":"ZwSecureConnectPort"}
-{"/rva":1895864,"/size":0,"/vaddr":6444346808,"@id":"__ft_g_feature_store_change_registration_handle"}
+{"/rva":1895832,"/size":0,"/vaddr":6444346776,"@id":"__ft_g_feature_store_change_registration_handle"}
 {"/rva":1214320,"/size":312,"/vaddr":6443665264,"@id":"_pow_special"}
 {"/rva":1495088,"/size":4048,"/vaddr":6443946032,"@id":"memset$thunk$772440563353939046"}
 {"/rva":1223312,"/size":48,"/vaddr":6443674256,"@id":"sprintf_s"}

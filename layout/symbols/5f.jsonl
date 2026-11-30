@@ -2,12 +2,12 @@
 {"/rva":1627264,"/size":0,"/vaddr":6444078208,"@id":"??_C@_04MLNOPOCC@?$CF?$CF?$CFu@"}
 {"/rva":1627352,"/size":0,"/vaddr":6444078296,"@id":"??_C@_0BB@KJOIODFI@Local?2FT?3lock?3?$CFd@"}
 {"/rva":1540088,"/size":0,"/vaddr":6443991032,"@id":"??_C@_0BK@BGLOJGHF@RtlGetAssemblyStorageRoot@"}
-{"/rva":1663608,"/size":0,"/vaddr":6444114552,"@id":"??_C@_0DD@LANBOHJM@Initializing?5TLS?5slots?5failed?5w@"}
+{"/rva":1663624,"/size":0,"/vaddr":6444114568,"@id":"??_C@_0DD@LANBOHJM@Initializing?5TLS?5slots?5failed?5w@"}
 {"/rva":1600064,"/size":0,"/vaddr":6444051008,"@id":"??_C@_0N@GGGICEJA@This?5?$CB?$DN?5NULL@"}
 {"/rva":289404,"/size":36,"/vaddr":6442740348,"@id":"IdnaMemAlloc"}
 {"/rva":1116272,"/size":260,"/vaddr":6443567216,"@id":"LdrCreateEnclave"}
 {"/rva":1173472,"/size":96,"/vaddr":6443624416,"@id":"LdrpDispatchUserCallTarget"}
-{"/rva":1890696,"/size":0,"/vaddr":6444341640,"@id":"LdrpInitCompleteEvent"}
+{"/rva":1890688,"/size":0,"/vaddr":6444341632,"@id":"LdrpInitCompleteEvent"}
 {"/rva":1103592,"/size":120,"/vaddr":6443554536,"@id":"LdrpResValidateFileHandle"}
 {"/rva":1890672,"/size":0,"/vaddr":6444341616,"@id":"LdrpSchedulerSharedDataListHead"}
 {"/rva":1434752,"/size":0,"/vaddr":6443885696,"@id":"NtOpenEnlistment"}
@@ -17,9 +17,9 @@
 {"/rva":1278400,"/size":180,"/vaddr":6443729344,"@id":"RtlPinAtomInAtomTable"}
 {"/rva":992992,"/size":16,"/vaddr":6443443936,"@id":"RtlTimeFieldsToTime"}
 {"/rva":1148564,"/size":596,"/vaddr":6443599508,"@id":"RtlpHpLfhBucketUpdateAffinityMapping"}
-{"/rva":1896808,"/size":0,"/vaddr":6444347752,"@id":"RtlpModernAppKey"}
-{"/rva":1896393,"/size":0,"/vaddr":6444347337,"@id":"RtlpRaiseExceptionOnPossibleDeadlock"}
-{"/rva":1895872,"/size":0,"/vaddr":6444346816,"@id":"RtlpValidateHeapTagsEnable"}
+{"/rva":1896776,"/size":0,"/vaddr":6444347720,"@id":"RtlpModernAppKey"}
+{"/rva":1896361,"/size":0,"/vaddr":6444347305,"@id":"RtlpRaiseExceptionOnPossibleDeadlock"}
+{"/rva":1895840,"/size":0,"/vaddr":6444346784,"@id":"RtlpValidateHeapTagsEnable"}
 {"/rva":411536,"/size":88,"/vaddr":6442862480,"@id":"TpAdjustBindingCount"}
 {"/rva":1435264,"/size":32,"/vaddr":6443886208,"@id":"ZwOpenSession"}
 {"/rva":1177492,"/size":76,"/vaddr":6443628436,"@id":"__ascii_stricmp"}

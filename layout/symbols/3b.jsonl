@@ -1,16 +1,16 @@
-{"/rva":1664320,"/size":0,"/vaddr":6444115264,"@id":"??_C@_0BD@JDIKDNHA@LdrShutdownProcess@"}
+{"/rva":1664176,"/size":0,"/vaddr":6444115120,"@id":"??_C@_0BD@JDIKDNHA@LdrShutdownProcess@"}
 {"/rva":1521712,"/size":0,"/vaddr":6443972656,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CF@"}
 {"/rva":1540128,"/size":0,"/vaddr":6443991072,"@id":"??_C@_0KB@NKIJHLHC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5@"}
 {"/rva":1525592,"/size":0,"/vaddr":6443976536,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
 {"/rva":1546592,"/size":0,"/vaddr":6443997536,"@id":"??_C@_1BE@NPGPGCB@?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe@"}
 {"/rva":1551880,"/size":0,"/vaddr":6444002824,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":1551776,"/size":0,"/vaddr":6444002720,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg@"}
-{"/rva":1639136,"/size":0,"/vaddr":6444090080,"@id":"??_C@_1GG@IBKEHIBC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
-{"/rva":1645296,"/size":0,"/vaddr":6444096240,"@id":"??_C@_1IC@FCEANDLG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5@"}
+{"/rva":1639232,"/size":0,"/vaddr":6444090176,"@id":"??_C@_1GG@IBKEHIBC@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1645456,"/size":0,"/vaddr":6444096400,"@id":"??_C@_1IC@FCEANDLG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5@"}
 {"/rva":907312,"/size":512,"/vaddr":6443358256,"@id":"ApiSetpSearchForApiSetHost"}
 {"/procedure_size":35,"/rva":1467001,"/size":35,"/vaddr":6443917945,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/rva":750620,"/size":68,"/vaddr":6443201564,"@id":"EtwpFreeStreamIndexMap"}
-{"/rva":1900176,"/size":0,"/vaddr":6444351120,"@id":"Feature_Standalone_24_10_NonSec__private_featureState"}
+{"/rva":1900144,"/size":0,"/vaddr":6444351088,"@id":"Feature_Standalone_24_10_NonSec__private_featureState"}
 {"/rva":934352,"/size":340,"/vaddr":6443385296,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/rva":847456,"/size":288,"/vaddr":6443298400,"@id":"LdrpFindLoadedDllByAddress"}
 {"/rva":870464,"/size":320,"/vaddr":6443321408,"@id":"MD5Update"}
@@ -28,7 +28,7 @@
 {"/rva":1873729,"/size":0,"/vaddr":6444324673,"@id":"RtlpIsDrainRequired"}
 {"/rva":1273072,"/size":96,"/vaddr":6443724016,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":477956,"/size":196,"/vaddr":6442928900,"@id":"RtlpUpdateUCRIndexInsert"}
-{"/rva":1896804,"/size":0,"/vaddr":6444347748,"@id":"SRWLockSpinCycleCount"}
+{"/rva":1896772,"/size":0,"/vaddr":6444347716,"@id":"SRWLockSpinCycleCount"}
 {"/rva":928040,"/size":120,"/vaddr":6443378984,"@id":"SetAssertBufferPtrinPeb"}
 {"/rva":413216,"/size":160,"/vaddr":6442864160,"@id":"TppIopValidateIo"}
 {"/rva":1437472,"/size":32,"/vaddr":6443888416,"@id":"ZwRegisterThreadTerminatePort"}
@@ -37,5 +37,5 @@
 {"/rva":1593640,"/size":0,"/vaddr":6444044584,"@id":"__real@3f2e7517ef6d98f8"}
 {"/rva":1178256,"/size":28,"/vaddr":6443629200,"@id":"_vscprintf"}
 {"/procedure_size":1596,"/rva":1375120,"/size":1596,"/vaddr":6443826064,"@id":"deflate_slow"}
-{"/rva":1895772,"/size":0,"/vaddr":6444346716,"@id":"gSystemLocale"}
+{"/rva":1895740,"/size":0,"/vaddr":6444346684,"@id":"gSystemLocale"}
 {"/rva":1551240,"/size":0,"/vaddr":6444002184,"@id":"szSlashDynamicDst"}

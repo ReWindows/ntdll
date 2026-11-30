@@ -1,12 +1,12 @@
-{"/rva":1644864,"/size":0,"/vaddr":6444095808,"@id":"??_C@_0BN@JKLCHGJG@Stack?5trace?5available?5at?5?$CFp?6@"}
+{"/rva":1644952,"/size":0,"/vaddr":6444095896,"@id":"??_C@_0BN@JKLCHGJG@Stack?5trace?5available?5at?5?$CFp?6@"}
 {"/rva":1522576,"/size":0,"/vaddr":6443973520,"@id":"??_C@_0CH@JMENHKGE@Status?5?$CB?$DN?5STATUS_SXS_SECTION_NO@"}
-{"/rva":1660384,"/size":0,"/vaddr":6444111328,"@id":"??_C@_0FG@HMDLMKJA@Break?5repeatedly?0?5break?5Once?0?5I@"}
+{"/rva":1660448,"/size":0,"/vaddr":6444111392,"@id":"??_C@_0FG@HMDLMKJA@Break?5repeatedly?0?5break?5Once?0?5I@"}
 {"/rva":1550768,"/size":0,"/vaddr":6444001712,"@id":"??_C@_1BC@CEEDJODG@?$AAC?$AAS?$AAR?$AAP?$AAO?$AAR?$AAT?$AA?$CB@"}
 {"/rva":225892,"/size":188,"/vaddr":6442676836,"@id":"LdrpAcquireSchedulerSharedDataSlot"}
 {"/rva":1116532,"/size":240,"/vaddr":6443567476,"@id":"LdrpCreateSoftwareEnclave"}
 {"/rva":1890208,"/size":0,"/vaddr":6444341152,"@id":"LdrpKnownDllPath"}
 {"/procedure_size":136,"/rva":1455824,"/size":136,"/vaddr":6443906768,"@id":"LdrpProtectedCopyMemory$filt$0"}
-{"/rva":1889904,"/size":0,"/vaddr":6444340848,"@id":"LdrpRetryQueue"}
+{"/rva":1889920,"/size":0,"/vaddr":6444340864,"@id":"LdrpRetryQueue"}
 {"/rva":1086496,"/size":176,"/vaddr":6443537440,"@id":"LdrpSetModuleSigningLevel"}
 {"/rva":1431520,"/size":0,"/vaddr":6443882464,"@id":"NtCreateProfile"}
 {"/rva":1436544,"/size":0,"/vaddr":6443887488,"@id":"NtQueryIoRingCapabilities"}
@@ -15,7 +15,7 @@
 {"/rva":971488,"/size":64,"/vaddr":6443422432,"@id":"RtlFreeThreadActivationContextStack"}
 {"/rva":509952,"/size":128,"/vaddr":6442960896,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/rva":537068,"/size":96,"/vaddr":6442988012,"@id":"RtlpHpLargeAllocGetMetadata"}
-{"/rva":1893696,"/size":0,"/vaddr":6444344640,"@id":"RtlpHpLfhPerfFlags"}
+{"/rva":1893664,"/size":0,"/vaddr":6444344608,"@id":"RtlpHpLfhPerfFlags"}
 {"/rva":1341920,"/size":48,"/vaddr":6443792864,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/rva":1251280,"/size":48,"/vaddr":6443702224,"@id":"ShipAssertGetBufferInfo"}
 {"/rva":938272,"/size":56,"/vaddr":6443389216,"@id":"TppCallbackPerformDeferredWork"}

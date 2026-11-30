@@ -8,9 +8,9 @@
 {"/rva":1262560,"/size":48,"/vaddr":6443713504,"@id":"LdrProcessRelocationBlock"}
 {"/rva":889448,"/size":144,"/vaddr":6443340392,"@id":"LdrpCleanupEnclaveLoadState"}
 {"/rva":1080816,"/size":96,"/vaddr":6443531760,"@id":"LdrpCreateLoaderEvents"}
-{"/rva":1892488,"/size":0,"/vaddr":6444343432,"@id":"LdrpCurrentDllInitializer"}
+{"/rva":1892456,"/size":0,"/vaddr":6444343400,"@id":"LdrpCurrentDllInitializer"}
 {"/rva":1416168,"/size":140,"/vaddr":6443867112,"@id":"LdrpFindDelayloadedMethodInDescriptor"}
-{"/rva":1889384,"/size":0,"/vaddr":6444340328,"@id":"LdrpMappingInfoIndex"}
+{"/rva":1889392,"/size":0,"/vaddr":6444340336,"@id":"LdrpMappingInfoIndex"}
 {"/rva":1432928,"/size":0,"/vaddr":6443883872,"@id":"NtFilterTokenEx"}
 {"/rva":1433664,"/size":0,"/vaddr":6443884608,"@id":"NtImpersonateAnonymousToken"}
 {"/rva":950800,"/size":848,"/vaddr":6443401744,"@id":"RtlAcquirePrivilege"}
