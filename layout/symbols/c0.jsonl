@@ -1,11 +1,11 @@
-{"/rva":1183504,"/size":0,"/vaddr":6443634448,"@id":"??_C@_0EC@MBGDCKJD@SXS?3?5Attempt?5to?5translate?5DOS?5pa@"}
-{"/rva":1170000,"/size":0,"/vaddr":6443620944,"@id":"??_C@_0ED@FIHNAPML@Querying?5the?5active?5activation?5c@"}
+{"/rva":1183536,"/size":0,"/vaddr":6443634480,"@id":"??_C@_0EC@MBGDCKJD@SXS?3?5Attempt?5to?5translate?5DOS?5pa@"}
+{"/rva":1170032,"/size":0,"/vaddr":6443620976,"@id":"??_C@_0ED@FIHNAPML@Querying?5the?5active?5activation?5c@"}
 {"/rva":1118992,"/size":0,"/vaddr":6443569936,"@id":"??_C@_1DI@KINILAEE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAM?$AAa?$AAp?$AAp?$AAi?$AAn?$AAg?$AAS?$AAi?$AAz?$AAe?$AA?5?$AAE?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
-{"/rva":1125840,"/size":0,"/vaddr":6443576784,"@id":"??_C@_1GG@PEPDLAMB@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn?$AAg?$AAA?$AAn?$AAd?$AAL@"}
+{"/rva":1125856,"/size":0,"/vaddr":6443576800,"@id":"??_C@_1GG@PEPDLAMB@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn?$AAg?$AAA?$AAn?$AAd?$AAL@"}
 {"/rva":881240,"/size":88,"/vaddr":6443332184,"@id":"AVrfpSetProcessVerifierOptions"}
 {"/rva":549568,"/size":64,"/vaddr":6443000512,"@id":"EtwGetTraceLoggerHandle"}
 {"/rva":374912,"/size":88,"/vaddr":6442825856,"@id":"EtwLogTraceEvent"}
-{"/rva":1165128,"/size":0,"/vaddr":6443616072,"@id":"FatalUserCallbackException"}
+{"/rva":1165160,"/size":0,"/vaddr":6443616104,"@id":"FatalUserCallbackException"}
 {"/rva":182592,"/size":376,"/vaddr":6442633536,"@id":"LdrpGetDataModulePath"}
 {"/rva":227008,"/size":952,"/vaddr":6442677952,"@id":"LdrpResGetResourceDirectory"}
 {"/rva":1035360,"/size":304,"/vaddr":6443486304,"@id":"MD4Update"}
@@ -14,7 +14,7 @@
 {"/rva":498608,"/size":16,"/vaddr":6442949552,"@id":"RtlCopyLuid"}
 {"/rva":915072,"/size":48,"/vaddr":6443366016,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/procedure_size":18,"/rva":718793,"/size":18,"/vaddr":6443169737,"@id":"RtlCreateUserStack$filt$0"}
-{"/rva":1027380,"/size":383,"/vaddr":6443478324,"@id":"RtlDebugSetUserFlagsHeap"}
+{"/rva":1027364,"/size":383,"/vaddr":6443478308,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/rva":112112,"/size":1260,"/vaddr":6442563056,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
 {"/rva":695856,"/size":80,"/vaddr":6443146800,"@id":"RtlInterlockedPushListSList"}
 {"/rva":895792,"/size":48,"/vaddr":6443346736,"@id":"RtlIsActivationContextActive"}
@@ -22,7 +22,7 @@
 {"/rva":971184,"/size":148,"/vaddr":6443422128,"@id":"RtlpGetHeapBlock"}
 {"/rva":1014512,"/size":128,"/vaddr":6443465456,"@id":"RtlpHeapLogRangeCreate"}
 {"/rva":522940,"/size":76,"/vaddr":6442973884,"@id":"RtlpHpSegHeapAddSegment"}
-{"/rva":1020396,"/size":132,"/vaddr":6443471340,"@id":"RtlpLogHeapSubSegmentActivate"}
+{"/rva":1020380,"/size":132,"/vaddr":6443471324,"@id":"RtlpLogHeapSubSegmentActivate"}
 {"/rva":381696,"/size":460,"/vaddr":6442832640,"@id":"RtlpValidateHeapHeaders"}
 {"/rva":6460,"/size":148,"/vaddr":6442457404,"@id":"TppETWTimerSet"}
 {"/rva":681584,"/size":32,"/vaddr":6443132528,"@id":"ZwQueryObject"}

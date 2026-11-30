@@ -1,11 +1,11 @@
-{"/rva":1167448,"/size":0,"/vaddr":6443618392,"@id":"??_C@_0BK@LBKPCGGL@LdrpFindLoadedDllInternal?$AA@"}
-{"/rva":1185168,"/size":0,"/vaddr":6443636112,"@id":"??_C@_0CG@OMJMGNLB@LdrpLoadResourceFromAlternativeM@"}
+{"/rva":1167480,"/size":0,"/vaddr":6443618424,"@id":"??_C@_0BK@LBKPCGGL@LdrpFindLoadedDllInternal?$AA@"}
+{"/rva":1185200,"/size":0,"/vaddr":6443636144,"@id":"??_C@_0CG@OMJMGNLB@LdrpLoadResourceFromAlternativeM@"}
 {"/rva":1117128,"/size":0,"/vaddr":6443568072,"@id":"??_C@_0CM@MLMABMB@Failed?5to?5allocate?5the?5system?5di@"}
-{"/rva":1208576,"/size":0,"/vaddr":6443659520,"@id":"??_C@_0DA@LHPHNAOC@The?5resource?5is?5owned?5exclusivel@"}
-{"/rva":1213408,"/size":0,"/vaddr":6443664352,"@id":"??_C@_0DE@NAFKCGNN@Heap?5block?5at?5?$CFp?5has?5incorrect?5s@"}
-{"/rva":1172080,"/size":0,"/vaddr":6443623024,"@id":"??_C@_0EK@PLBBLDCM@NTDLL?3?5Calling?5thread?5?$CI?$CFX?$CJ?5not?5o@"}
-{"/rva":1213120,"/size":0,"/vaddr":6443664064,"@id":"??_C@_0M@EHEBCDHL@RtlSizeHeap?$AA@"}
-{"/rva":1165784,"/size":0,"/vaddr":6443616728,"@id":"??_C@_1BG@JLPNDPHA@?$AAB?$AAi?$AAn?$AAa?$AAr?$AAy?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":1208608,"/size":0,"/vaddr":6443659552,"@id":"??_C@_0DA@LHPHNAOC@The?5resource?5is?5owned?5exclusivel@"}
+{"/rva":1213440,"/size":0,"/vaddr":6443664384,"@id":"??_C@_0DE@NAFKCGNN@Heap?5block?5at?5?$CFp?5has?5incorrect?5s@"}
+{"/rva":1172112,"/size":0,"/vaddr":6443623056,"@id":"??_C@_0EK@PLBBLDCM@NTDLL?3?5Calling?5thread?5?$CI?$CFX?$CJ?5not?5o@"}
+{"/rva":1213152,"/size":0,"/vaddr":6443664096,"@id":"??_C@_0M@EHEBCDHL@RtlSizeHeap?$AA@"}
+{"/rva":1165816,"/size":0,"/vaddr":6443616760,"@id":"??_C@_1BG@JLPNDPHA@?$AAB?$AAi?$AAn?$AAa?$AAr?$AAy?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
 {"/rva":1106952,"/size":0,"/vaddr":6443557896,"@id":"??_C@_1DC@BNEJKDGJ@?$AAF?$AAr?$AAo?$AAn?$AAt?$AAE?$AAn?$AAd?$AAH?$AAe?$AAa?$AAp?$AAD?$AAe?$AAb?$AAu?$AAg?$AAO?$AAp?$AAt?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":847424,"/size":80,"/vaddr":6443298368,"@id":"CsrVerifyRegion"}
 {"/rva":550736,"/size":64,"/vaddr":6443001680,"@id":"EtwGetTraceEnableFlags"}
@@ -30,4 +30,4 @@
 {"/rva":1082512,"/size":0,"/vaddr":6443533456,"@id":"RtlpTheEmptyActivationContextWrapped"}
 {"/rva":921892,"/size":352,"/vaddr":6443372836,"@id":"RtlpValidLabelSubjectContext"}
 {"/rva":693696,"/size":32,"/vaddr":6443144640,"@id":"ZwSetInformationVirtualMemory"}
-{"/rva":632064,"/size":48,"/vaddr":6443083008,"@id":"longjmp"}
+{"/rva":632256,"/size":48,"/vaddr":6443083200,"@id":"longjmp"}

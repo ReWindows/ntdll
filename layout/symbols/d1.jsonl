@@ -1,11 +1,11 @@
 {"/rva":1118208,"/size":0,"/vaddr":6443569152,"@id":"??_C@_0BK@PLPGIOHA@minkernel?2ntdll?2ldrsnap?4c?$AA@"}
-{"/rva":1207552,"/size":0,"/vaddr":6443658496,"@id":"??_C@_0BO@GHBLPFMO@?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?$AA@"}
-{"/rva":1174224,"/size":0,"/vaddr":6443625168,"@id":"??_C@_0CB@OMNEILAK@AVRF?3?5Chaining?5?$CI?$CFws?3?5?$CFs?$CJ?5to?5?$CFws?6@"}
-{"/rva":1212496,"/size":0,"/vaddr":6443663440,"@id":"??_C@_0CE@LICJEAIN@Invalid?5CommitSize?5parameter?5?9?5?$CF@"}
+{"/rva":1207584,"/size":0,"/vaddr":6443658528,"@id":"??_C@_0BO@GHBLPFMO@?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?9?$CF02X?$AA@"}
+{"/rva":1174256,"/size":0,"/vaddr":6443625200,"@id":"??_C@_0CB@OMNEILAK@AVRF?3?5Chaining?5?$CI?$CFws?3?5?$CFs?$CJ?5to?5?$CFws?6@"}
+{"/rva":1212528,"/size":0,"/vaddr":6443663472,"@id":"??_C@_0CE@LICJEAIN@Invalid?5CommitSize?5parameter?5?9?5?$CF@"}
 {"/rva":1116864,"/size":0,"/vaddr":6443567808,"@id":"??_C@_0CI@GODKKFBD@Failed?5to?5open?5?$CFwZ?5with?5status?50@"}
-{"/rva":1170632,"/size":0,"/vaddr":6443621576,"@id":"??_C@_0CN@LPCLKPOG@Calling?5TLS?5callback?5?$CFp?5for?5DLL?5@"}
-{"/rva":1166952,"/size":0,"/vaddr":6443617896,"@id":"??_C@_1CM@IOKBEILG@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAx?$AAi?$AAt?$AA?$AA@"}
-{"/rva":1119648,"/size":0,"/vaddr":6443570592,"@id":"??_C@_1LE@LDDENGOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1170664,"/size":0,"/vaddr":6443621608,"@id":"??_C@_0CN@LPCLKPOG@Calling?5TLS?5callback?5?$CFp?5for?5DLL?5@"}
+{"/rva":1166984,"/size":0,"/vaddr":6443617928,"@id":"??_C@_1CM@IOKBEILG@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAx?$AAi?$AAt?$AA?$AA@"}
+{"/rva":1119680,"/size":0,"/vaddr":6443570624,"@id":"??_C@_1LE@LDDENGOD@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":1100264,"/size":0,"/vaddr":6443551208,"@id":"CheckHeapFillPattern"}
 {"/rva":173652,"/size":268,"/vaddr":6442624596,"@id":"EtwpAllocateRegistration"}
 {"/procedure_size":22,"/rva":717160,"/size":22,"/vaddr":6443168104,"@id":"LdrGetDllHandleByMapping$filt$0"}
@@ -25,5 +25,5 @@
 {"/rva":684384,"/size":32,"/vaddr":6443135328,"@id":"ZwAddBootEntry"}
 {"/rva":687872,"/size":32,"/vaddr":6443138816,"@id":"ZwEnumerateTransactionObject"}
 {"/rva":688512,"/size":32,"/vaddr":6443139456,"@id":"ZwGetDevicePowerState"}
-{"/procedure_size":155,"/rva":630344,"/size":155,"/vaddr":6443081288,"@id":"sin_piby4"}
+{"/procedure_size":155,"/rva":630536,"/size":155,"/vaddr":6443081480,"@id":"sin_piby4"}
 {"/rva":640704,"/size":80,"/vaddr":6443091648,"@id":"wcsncat"}

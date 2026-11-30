@@ -1,6 +1,6 @@
 {"/rva":1037892,"/size":300,"/vaddr":6443488836,"@id":"EtwpFlushUmLogger"}
 {"/rva":694080,"/size":0,"/vaddr":6443145024,"@id":"NtSetSystemInformation"}
-{"/rva":1026004,"/size":1300,"/vaddr":6443476948,"@id":"RtlDebugReAllocateHeap"}
+{"/rva":1025988,"/size":1300,"/vaddr":6443476932,"@id":"RtlDebugReAllocateHeap"}
 {"/rva":183616,"/size":64,"/vaddr":6442634560,"@id":"RtlGetNtProductType"}
 {"/rva":562608,"/size":216,"/vaddr":6443013552,"@id":"RtlLockBootStatusData"}
 {"/rva":995952,"/size":128,"/vaddr":6443446896,"@id":"RtlTraceDatabaseFind"}
@@ -16,6 +16,6 @@
 {"/rva":684320,"/size":32,"/vaddr":6443135264,"@id":"ZwAccessCheckByTypeResultListAndAuditAlarmByHandle"}
 {"/rva":686784,"/size":32,"/vaddr":6443137728,"@id":"ZwCreateResourceManager"}
 {"/rva":622384,"/size":80,"/vaddr":6443073328,"@id":"_strupr"}
-{"/rva":635312,"/size":160,"/vaddr":6443086256,"@id":"strcat"}
-{"/rva":638576,"/size":192,"/vaddr":6443089520,"@id":"swprintf"}
+{"/rva":635504,"/size":160,"/vaddr":6443086448,"@id":"strcat"}
+{"/rva":622576,"/size":192,"/vaddr":6443073520,"@id":"swprintf"}
 {"/rva":899616,"/size":48,"/vaddr":6443350560,"@id":"vDbgPrintEx"}

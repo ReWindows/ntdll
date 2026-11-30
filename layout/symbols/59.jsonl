@@ -1,9 +1,9 @@
-{"/rva":1213744,"/size":0,"/vaddr":6443664688,"@id":"??_C@_0EM@FJLCOGDC@RtlpGetBitState?$CILookupTable?0?5?$CIUL@"}
-{"/rva":1177744,"/size":0,"/vaddr":6443628688,"@id":"??_C@_0HE@FMALJPDA@SXS?1RTL?3?5Extended?5TOC?5section?5TO@"}
+{"/rva":1213776,"/size":0,"/vaddr":6443664720,"@id":"??_C@_0EM@FJLCOGDC@RtlpGetBitState?$CILookupTable?0?5?$CIUL@"}
+{"/rva":1177776,"/size":0,"/vaddr":6443628720,"@id":"??_C@_0HE@FMALJPDA@SXS?1RTL?3?5Extended?5TOC?5section?5TO@"}
 {"/rva":1099680,"/size":0,"/vaddr":6443550624,"@id":"??_C@_1BE@DIFKJHIG@?$AA?2?$AAr?$AAe?$AAs?$AAc?$AAa?$AAc?$AAh?$AAe?$AA?$AA@"}
 {"/rva":1107208,"/size":0,"/vaddr":6443558152,"@id":"??_C@_1BK@FMACDAIH@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$CF?$AA0?$AA4?$AAd?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":1175632,"/size":0,"/vaddr":6443626576,"@id":"??_C@_1DA@BIDALBLD@?$AAD?$AAo?$AAn?$AAt?$AAI?$AAn?$AAc?$AAl?$AAu?$AAd?$AAe?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
-{"/rva":1164984,"/size":0,"/vaddr":6443615928,"@id":"AppModelLibraryLoadFailureSystemBinary"}
+{"/rva":1175664,"/size":0,"/vaddr":6443626608,"@id":"??_C@_1DA@BIDALBLD@?$AAD?$AAo?$AAn?$AAt?$AAI?$AAn?$AAc?$AAl?$AAu?$AAd?$AAe?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$AA@"}
+{"/rva":1165016,"/size":0,"/vaddr":6443615960,"@id":"AppModelLibraryLoadFailureSystemBinary"}
 {"/rva":1387216,"/size":0,"/vaddr":6443838160,"@id":"CsrServerApiRoutine"}
 {"/rva":854864,"/size":112,"/vaddr":6443305808,"@id":"LdrSetImplicitPathOptions"}
 {"/rva":75080,"/size":240,"/vaddr":6442526024,"@id":"LdrpCallTlsInitializers"}
@@ -17,7 +17,7 @@
 {"/rva":484780,"/size":68,"/vaddr":6442935724,"@id":"RtlpGetLegacyContextLength"}
 {"/rva":929024,"/size":32,"/vaddr":6443379968,"@id":"RtlpHeapFatalExceptionFilter"}
 {"/rva":288396,"/size":100,"/vaddr":6442739340,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
-{"/rva":1185656,"/size":0,"/vaddr":6443636600,"@id":"RtlpRestrictedMapping"}
+{"/rva":1185696,"/size":0,"/vaddr":6443636640,"@id":"RtlpRestrictedMapping"}
 {"/rva":1388472,"/size":0,"/vaddr":6443839416,"@id":"RtlpUnloadEventTraceEx"}
 {"/rva":470320,"/size":112,"/vaddr":6442921264,"@id":"TpSetPoolMaxThreads"}
 {"/rva":246376,"/size":288,"/vaddr":6442697320,"@id":"TppCancelTimer"}
@@ -27,4 +27,4 @@
 {"/rva":683312,"/size":32,"/vaddr":6443134256,"@id":"ZwYieldExecution"}
 {"/rva":618704,"/size":80,"/vaddr":6443069648,"@id":"__iscsym"}
 {"/rva":620688,"/size":48,"/vaddr":6443071632,"@id":"_memccpy"}
-{"/rva":622708,"/size":172,"/vaddr":6443073652,"@id":"_vswprintf_l"}
+{"/rva":622900,"/size":172,"/vaddr":6443073844,"@id":"_vswprintf_l"}

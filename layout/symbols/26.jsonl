@@ -1,5 +1,5 @@
-{"/rva":1212784,"/size":0,"/vaddr":6443663728,"@id":"??_C@_0P@HGJJNGEH@RtlDestroyHeap?$AA@"}
-{"/rva":1128216,"/size":0,"/vaddr":6443579160,"@id":"??_C@_1DA@PDHFOJA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAU?$AAs?$AAe?$AAr?$AA?2?$AA?4?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?$AA@"}
+{"/rva":1212816,"/size":0,"/vaddr":6443663760,"@id":"??_C@_0P@HGJJNGEH@RtlDestroyHeap?$AA@"}
+{"/rva":1128232,"/size":0,"/vaddr":6443579176,"@id":"??_C@_1DA@PDHFOJA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAU?$AAs?$AAe?$AAr?$AA?2?$AA?4?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?$AA@"}
 {"/rva":847504,"/size":528,"/vaddr":6443298448,"@id":"LdrAppxHandleIntegrityFailure"}
 {"/rva":588352,"/size":76,"/vaddr":6443039296,"@id":"RtlAddAccessAllowedObjectAce"}
 {"/rva":425180,"/size":532,"/vaddr":6442876124,"@id":"RtlAddAtomToAtomTableEx"}
@@ -8,13 +8,13 @@
 {"/rva":540112,"/size":304,"/vaddr":6442991056,"@id":"RtlWow64IsWowGuestMachineSupported"}
 {"/rva":424628,"/size":128,"/vaddr":6442875572,"@id":"RtlpFreeAllAtom"}
 {"/rva":981264,"/size":176,"/vaddr":6443432208,"@id":"RtlpGuardIsSuppressedImageRva"}
-{"/rva":1388616,"/size":0,"/vaddr":6443839560,"@id":"RtlpHeapKey"}
+{"/rva":1388600,"/size":0,"/vaddr":6443839544,"@id":"RtlpHeapKey"}
 {"/rva":1034332,"/size":84,"/vaddr":6443485276,"@id":"RtlpMakeXpressCallback"}
 {"/rva":508304,"/size":60,"/vaddr":6442959248,"@id":"VerSetConditionMask"}
 {"/rva":690592,"/size":32,"/vaddr":6443141536,"@id":"ZwPrivilegedServiceAuditAlarm"}
 {"/rva":695072,"/size":32,"/vaddr":6443146016,"@id":"ZwUnlockFile"}
 {"/rva":1470464,"/size":0,"/vaddr":6443921408,"@id":"__guard_dispatch_icall_fptr"}
-{"/rva":624992,"/size":16,"/vaddr":6443075936,"@id":"labs"}
+{"/rva":625184,"/size":16,"/vaddr":6443076128,"@id":"labs"}
 {"/rva":354392,"/size":1384,"/vaddr":6442805336,"@id":"punycode_decode"}
 {"/rva":663952,"/size":240,"/vaddr":6443114896,"@id":"strncpy_s"}
 {"/procedure_size":420,"/rva":894600,"/size":420,"/vaddr":6443345544,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}
