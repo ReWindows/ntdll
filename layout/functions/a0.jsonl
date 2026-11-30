@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":299796,"/size":408,"@id":"EtwpCreateFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300204,"/size":1040,"@id":"EtwpInitLoggerContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330980,"/size":824,"@id":"EtwpTraceUmEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675866,"/size":29,"@id":"LdrShutdownThread$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675930,"/size":29,"@id":"LdrShutdownThread$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400184,"/size":184,"@id":"LdrpValidateIntegrityContinuity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1131856,"/size":688,"@id":"PssNtQuerySnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1131952,"/size":688,"@id":"PssNtQuerySnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417664,"/size":288,"@id":"RtlAcquireResourceShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486240,"/size":192,"@id":"RtlCharToInteger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419280,"/size":144,"@id":"RtlDeleteElementGenericTable"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":531024,"/size":64,"@id":"RtlLocateLegacyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534624,"/size":16,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531088,"/size":16,"@id":"RtlSetBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1010136,"/size":556,"@id":"RtlpCheckBusyBlockTail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1010200,"/size":556,"@id":"RtlpCheckBusyBlockTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304312,"/size":392,"@id":"RtlpCheckRelativeDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081624,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678147,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081720,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678211,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
