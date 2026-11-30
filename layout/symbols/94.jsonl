@@ -8,9 +8,9 @@
 {"/rva":894156,"/size":308,"/vaddr":6443345100,"@id":"LdrpLogDllRelocationEtwEvent"}
 {"/rva":158640,"/size":192,"/vaddr":6442609584,"@id":"LdrpLogInternal"}
 {"/rva":1601912,"/size":0,"/vaddr":6444052856,"@id":"MuiCacheSWRLock"}
-{"/rva":660544,"/size":0,"/vaddr":6443111488,"@id":"NtAlpcImpersonateClientContainerOfPort"}
-{"/rva":658256,"/size":0,"/vaddr":6443109200,"@id":"NtQueryAttributesFile"}
-{"/rva":671808,"/size":0,"/vaddr":6443122752,"@id":"NtWaitLowEventPair"}
+{"/rva":660576,"/size":0,"/vaddr":6443111520,"@id":"NtAlpcImpersonateClientContainerOfPort"}
+{"/rva":658288,"/size":0,"/vaddr":6443109232,"@id":"NtQueryAttributesFile"}
+{"/rva":671840,"/size":0,"/vaddr":6443122784,"@id":"NtWaitLowEventPair"}
 {"/rva":890416,"/size":32,"/vaddr":6443341360,"@id":"RtlGetUnloadEventTrace"}
 {"/rva":1110656,"/size":272,"/vaddr":6443561600,"@id":"RtlSetFeatureConfigurations"}
 {"/rva":1010448,"/size":96,"/vaddr":6443461392,"@id":"RtlUpperString"}
@@ -20,9 +20,9 @@
 {"/rva":420196,"/size":168,"/vaddr":6442871140,"@id":"RtlpHpVaMgrCtxAllocatorFind"}
 {"/rva":1601944,"/size":0,"/vaddr":6444052888,"@id":"RtlpMemoryBlockLookasideLock"}
 {"/rva":41456,"/size":240,"/vaddr":6442492400,"@id":"RtlpMuiRegLoadRegistryInfo"}
-{"/rva":516752,"/size":272,"/vaddr":6442967696,"@id":"SbpRetrieveCompatibilityManifest"}
+{"/rva":516816,"/size":272,"/vaddr":6442967760,"@id":"SbpRetrieveCompatibilityManifest"}
 {"/rva":1277080,"/size":0,"/vaddr":6443728024,"@id":"UserLoaderGuid"}
-{"/rva":658384,"/size":32,"/vaddr":6443109328,"@id":"ZwAdjustPrivilegesToken"}
-{"/rva":660960,"/size":32,"/vaddr":6443111904,"@id":"ZwCancelIoFileEx"}
-{"/rva":669856,"/size":32,"/vaddr":6443120800,"@id":"ZwSetInformationResourceManager"}
-{"/rva":670464,"/size":32,"/vaddr":6443121408,"@id":"ZwSetSystemTime"}
+{"/rva":658416,"/size":32,"/vaddr":6443109360,"@id":"ZwAdjustPrivilegesToken"}
+{"/rva":660992,"/size":32,"/vaddr":6443111936,"@id":"ZwCancelIoFileEx"}
+{"/rva":669888,"/size":32,"/vaddr":6443120832,"@id":"ZwSetInformationResourceManager"}
+{"/rva":670496,"/size":32,"/vaddr":6443121440,"@id":"ZwSetSystemTime"}

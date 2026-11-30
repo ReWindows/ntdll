@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":964752,"/size":32,"@id":"AlpcGetCompletionListLastMessageInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":987876,"/size":172,"@id":"ComputeNameLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964928,"/size":80,"@id":"DbgPrompt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671968,"/size":32,"@id":"DebugPrint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":543296,"/size":48,"@id":"LdrGetProcedureAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672000,"/size":32,"@id":"DebugPrint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543360,"/size":48,"@id":"LdrGetProcedureAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":887792,"/size":176,"@id":"LdrQueryModuleServiceTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181060,"/size":352,"@id":"LdrpFindKnownDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718940,"/size":450,"@id":"LdrpMergeParentBaseLanguagesToList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661024,"/size":32,"@id":"NtCancelTimer2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":656272,"/size":16,"@id":"NtdllGhostWndProcWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624552,"/size":467,"@id":"ReadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661056,"/size":32,"@id":"NtCancelTimer2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656304,"/size":16,"@id":"NtdllGhostWndProcWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624616,"/size":467,"@id":"ReadString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103072,"/size":160,"@id":"RtlAppendUnicodeStringToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46144,"/size":328,"@id":"RtlGetPersistedStateLocation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149712,"/size":264,"@id":"RtlImageNtHeaderEx"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":310192,"/size":68,"@id":"TpAllocPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397344,"/size":108,"@id":"TppCleanupGroupAddMember"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685760,"/size":384,"@id":"__memset_spec_avx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638632,"/size":73,"@id":"write_char#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638696,"/size":73,"@id":"write_char#2"}

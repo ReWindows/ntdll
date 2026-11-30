@@ -2,14 +2,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":377984,"/size":196,"@id":"EtwpGetPrivateLoggerContextByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386012,"/size":192,"@id":"EtwpSendSessionNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4400,"/size":288,"@id":"LdrQueryModuleInfoFromLdrEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580588,"/size":376,"@id":"Normalization__LoadTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658608,"/size":32,"@id":"NtCreateEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671040,"/size":32,"@id":"NtSystemDebugControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580652,"/size":376,"@id":"Normalization__LoadTables"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658640,"/size":32,"@id":"NtCreateEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671072,"/size":32,"@id":"NtSystemDebugControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1001744,"/size":112,"@id":"RtlAddAuditAccessObjectAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922528,"/size":16,"@id":"RtlCloneMemoryStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714656,"/size":48,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675488,"/size":128,"@id":"RtlRaiseNoncontinuableException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":528128,"/size":176,"@id":"RtlpApplyLengthFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675520,"/size":128,"@id":"RtlRaiseNoncontinuableException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":528192,"/size":176,"@id":"RtlpApplyLengthFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057060,"/size":188,"@id":"RtlpCopyExtendedContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1024564,"/size":92,"@id":"RtlpGetBootStatusPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417128,"/size":256,"@id":"RtlpHpMetadataAlloc"}
@@ -17,4 +17,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":956160,"/size":200,"@id":"RtlpWnfETWEventCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689975,"/size":37,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1207788,"/size":160,"@id":"TppETWTimerExpiration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":595728,"/size":1888,"@id":"atan2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":595792,"/size":1888,"@id":"atan2"}

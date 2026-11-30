@@ -5,12 +5,12 @@
 {"/rva":1273148,"/size":0,"/vaddr":6443724092,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":1602200,"/size":0,"/vaddr":6444053144,"@id":"EtwpPrivSessionLock"}
 {"/rva":1684128,"/size":0,"/vaddr":6444135072,"@id":"LdrpMrdataBase"}
-{"/rva":665088,"/size":0,"/vaddr":6443116032,"@id":"NtLockProductActivationKeys"}
-{"/rva":659328,"/size":0,"/vaddr":6443110272,"@id":"NtPowerInformation"}
-{"/rva":548608,"/size":48,"/vaddr":6442999552,"@id":"RtlDestroyProcessParameters"}
-{"/rva":563168,"/size":16,"/vaddr":6443014112,"@id":"RtlDoesFileExists_U"}
+{"/rva":665120,"/size":0,"/vaddr":6443116064,"@id":"NtLockProductActivationKeys"}
+{"/rva":659360,"/size":0,"/vaddr":6443110304,"@id":"NtPowerInformation"}
+{"/rva":548672,"/size":48,"/vaddr":6442999616,"@id":"RtlDestroyProcessParameters"}
+{"/rva":563232,"/size":16,"/vaddr":6443014176,"@id":"RtlDoesFileExists_U"}
 {"/rva":19728,"/size":704,"/vaddr":6442470672,"@id":"RtlFindClearBitsAndSet"}
-{"/rva":517024,"/size":192,"/vaddr":6442967968,"@id":"RtlFindLastBackwardRunClear"}
+{"/rva":517088,"/size":192,"/vaddr":6442968032,"@id":"RtlFindLastBackwardRunClear"}
 {"/rva":437552,"/size":112,"/vaddr":6442888496,"@id":"RtlInsertElementGenericTableAvl"}
 {"/rva":958236,"/size":76,"/vaddr":6443409180,"@id":"RtlpAllocateDirPrefixBlock"}
 {"/rva":211676,"/size":164,"/vaddr":6442662620,"@id":"RtlpGetActivationContextData"}
@@ -19,7 +19,7 @@
 {"/rva":1593312,"/size":0,"/vaddr":6444044256,"@id":"RtlpProcessMemoryMap"}
 {"/rva":317696,"/size":412,"/vaddr":6442768640,"@id":"TpAllocWait"}
 {"/rva":1601008,"/size":0,"/vaddr":6444051952,"@id":"TppHeapTag"}
-{"/rva":668960,"/size":32,"/vaddr":6443119904,"@id":"ZwRollbackRegistryTransaction"}
+{"/rva":668992,"/size":32,"/vaddr":6443119936,"@id":"ZwRollbackRegistryTransaction"}
 {"/rva":1291744,"/size":0,"/vaddr":6443742688,"@id":"__lconv_static_decimal"}
-{"/rva":622628,"/size":636,"/vaddr":6443073572,"@id":"_raise_exc_ex"}
+{"/rva":622692,"/size":636,"/vaddr":6443073636,"@id":"_raise_exc_ex"}
 {"/rva":1602464,"/size":0,"/vaddr":6444053408,"@id":"g_wil_details_recordFeatureUsage"}

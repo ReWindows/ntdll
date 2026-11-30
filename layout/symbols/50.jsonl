@@ -2,7 +2,7 @@
 {"/rva":1329912,"/size":0,"/vaddr":6443780856,"@id":"??_C@_1CK@HJEBELMK@?$AAH?$AAe?$AAa?$AAd?$AA?5?$AAM?$AAo?$AAu?$AAn?$AAt?$AAe?$AAd?$AA?5?$AAD?$AAi@"}
 {"/rva":1602564,"/size":0,"/vaddr":6444053508,"@id":"AVrfpDebug"}
 {"/rva":881376,"/size":112,"/vaddr":6443332320,"@id":"DbgUiIssueRemoteBreakin"}
-{"/rva":672000,"/size":48,"/vaddr":6443122944,"@id":"DebugPrompt"}
+{"/rva":672032,"/size":48,"/vaddr":6443122976,"@id":"DebugPrompt"}
 {"/rva":1203020,"/size":96,"/vaddr":6443653964,"@id":"EtwpShutdownCompression"}
 {"/rva":1203676,"/size":196,"/vaddr":6443654620,"@id":"EtwpWriteRemainingCompressedData"}
 {"/procedure_size":29,"/rva":694430,"/size":29,"/vaddr":6443145374,"@id":"LdrShutdownProcess$fin$1"}
@@ -12,10 +12,10 @@
 {"/rva":988272,"/size":32,"/vaddr":6443439216,"@id":"PfxInitialize"}
 {"/rva":989088,"/size":192,"/vaddr":6443440032,"@id":"RtlCopySidAndAttributesArray"}
 {"/procedure_size":34,"/rva":1070046,"/size":34,"/vaddr":6443520990,"@id":"RtlDebugCreateTagHeap$filt$0"}
-{"/rva":496144,"/size":128,"/vaddr":6442947088,"@id":"RtlDetermineDosPathNameType_U"}
+{"/rva":496208,"/size":128,"/vaddr":6442947152,"@id":"RtlDetermineDosPathNameType_U"}
 {"/procedure_size":279,"/rva":80024,"/size":279,"/vaddr":6442530968,"@id":"RtlGetNeutralFallback"}
 {"/rva":345856,"/size":112,"/vaddr":6442796800,"@id":"RtlInitializeExtendedContext"}
-{"/rva":547696,"/size":96,"/vaddr":6442998640,"@id":"RtlIsElevatedRid"}
+{"/rva":547760,"/size":96,"/vaddr":6442998704,"@id":"RtlIsElevatedRid"}
 {"/rva":1003712,"/size":64,"/vaddr":6443454656,"@id":"RtlSetInformationAcl"}
 {"/procedure_size":54,"/rva":427024,"/size":54,"/vaddr":6442877968,"@id":"RtlUnicodeStringValidateSrcWorker"}
 {"/rva":1594320,"/size":0,"/vaddr":6444045264,"@id":"RtlpExeSearchPath"}
@@ -24,8 +24,8 @@
 {"/rva":1120548,"/size":216,"/vaddr":6443571492,"@id":"RtlpMuiRegAddLanguageByName"}
 {"/rva":1587328,"/size":0,"/vaddr":6444038272,"@id":"RtlpPtrTree"}
 {"/procedure_size":33,"/rva":690436,"/size":33,"/vaddr":6443141380,"@id":"TppWorkerThread$fin$5"}
-{"/rva":669152,"/size":32,"/vaddr":6443120096,"@id":"ZwSecureConnectPort"}
+{"/rva":669184,"/size":32,"/vaddr":6443120128,"@id":"ZwSecureConnectPort"}
 {"/rva":1593208,"/size":0,"/vaddr":6444044152,"@id":"__ft_g_feature_store_change_registration_handle"}
-{"/rva":624272,"/size":280,"/vaddr":6443075216,"@id":"_pow_special"}
+{"/rva":624336,"/size":280,"/vaddr":6443075280,"@id":"_pow_special"}
 {"/rva":1249296,"/size":4080,"/vaddr":6443700240,"@id":"memset$thunk$772440563353939046"}
-{"/rva":633184,"/size":48,"/vaddr":6443084128,"@id":"sprintf_s"}
+{"/rva":633248,"/size":48,"/vaddr":6443084192,"@id":"sprintf_s"}

@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39756,"/size":716,"@id":"LdrpCodeAuthzInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":663936,"/size":32,"@id":"NtFlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665440,"/size":32,"@id":"NtModifyDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663968,"/size":32,"@id":"NtFlushInstructionCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665472,"/size":32,"@id":"NtModifyDriverEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693726,"/size":33,"@id":"RtlCreateTimer$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":553344,"/size":48,"@id":"RtlDecodeSystemPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":574224,"/size":192,"@id":"RtlDestroyAtomTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553408,"/size":48,"@id":"RtlDecodeSystemPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574288,"/size":192,"@id":"RtlDestroyAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724614,"/size":158,"@id":"RtlpFcSendFeatureUsageNotifications"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548692,"/size":124,"@id":"RtlpFreeActivationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548756,"/size":124,"@id":"RtlpFreeActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106136,"/size":488,"@id":"RtlpGenerateInheritAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362224,"/size":544,"@id":"RtlpScanEnvironment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1183888,"/size":396,"@id":"RtlpXfgGetPdbSignature"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":192832,"/size":460,"@id":"SbSelectProcedure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462296,"/size":64,"@id":"SbpFindMatchingContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1207280,"/size":128,"@id":"TppETWPoolThreadMax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612400,"/size":16,"@id":"__NLG_Dispatch2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":589780,"/size":151,"@id":"xtow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612464,"/size":16,"@id":"__NLG_Dispatch2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589844,"/size":151,"@id":"xtow"}

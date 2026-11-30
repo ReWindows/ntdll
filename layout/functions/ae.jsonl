@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":166948,"/size":988,"@id":"LdrpLoadDllInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1104384,"/size":40,"@id":"Normalization__GuessCharCountBySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070496,"/size":915,"@id":"RtlDebugFreeHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":650032,"/size":124,"@id":"RtlLookupFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650096,"/size":124,"@id":"RtlLookupFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1057316,"/size":492,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721696,"/size":80,"@id":"RtlpFcChangeRegistrationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305448,"/size":284,"@id":"RtlpHpSegSegmentAllocate"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":322216,"/size":712,"@id":"TppWorkCallbackPrologRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690568,"/size":33,"@id":"TppWorkerThread$filt$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":951040,"/size":172,"@id":"WerReportExceptionWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683680,"/size":32,"@id":"_get_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683712,"/size":32,"@id":"_get_fpsr"}

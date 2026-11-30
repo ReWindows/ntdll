@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338284,"/size":148,"@id":"?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_SLOT@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341312,"/size":208,"@id":"EtwTraceMessageVa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672448,"/size":144,"@id":"KiUserApcDispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":661120,"/size":32,"@id":"NtChangeThreadState"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665248,"/size":32,"@id":"NtManageHotPatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665984,"/size":32,"@id":"NtOpenPartition"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672480,"/size":144,"@id":"KiUserApcDispatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661152,"/size":32,"@id":"NtChangeThreadState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665280,"/size":32,"@id":"NtManageHotPatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666016,"/size":32,"@id":"NtOpenPartition"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71440,"/size":740,"@id":"RtlCapabilityCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406672,"/size":128,"@id":"RtlEnumerateGenericTableWithoutSplayingAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691488,"/size":74,"@id":"RtlpHpAllocWithExceptionProtection$filt$0"}

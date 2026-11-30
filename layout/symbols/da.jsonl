@@ -6,7 +6,7 @@
 {"/rva":1367784,"/size":0,"/vaddr":6443818728,"@id":"??_C@_1BM@LMNMHOPK@?$AA?2?$AAP?$AAa?$AAc?$AAk?$AAa?$AAg?$AAe?$AAL?$AAi?$AAs?$AAt?$AA?2@"}
 {"/procedure_size":155,"/rva":404696,"/size":155,"/vaddr":6442855640,"@id":"FindNodeOrParent"}
 {"/rva":437980,"/size":180,"/vaddr":6442888924,"@id":"FindNodeOrParent#1"}
-{"/rva":666464,"/size":0,"/vaddr":6443117408,"@id":"NtPrepareComplete"}
+{"/rva":666496,"/size":0,"/vaddr":6443117440,"@id":"NtPrepareComplete"}
 {"/procedure_size":30,"/rva":692330,"/size":30,"/vaddr":6443143274,"@id":"RtlCreateHeap$filt$0"}
 {"/rva":1062640,"/size":304,"/vaddr":6443513584,"@id":"RtlEnumerateGenericTableLikeADirectory"}
 {"/procedure_size":202,"/rva":698274,"/size":202,"/vaddr":6443149218,"@id":"RtlGetImageFileMachines$filt$0"}
@@ -16,5 +16,5 @@
 {"/rva":1027528,"/size":740,"/vaddr":6443478472,"@id":"RtlpAddLanguagesToMultiSZ"}
 {"/rva":1139780,"/size":732,"/vaddr":6443590724,"@id":"RtlpHpStackTraceAllocAdd"}
 {"/rva":194848,"/size":216,"/vaddr":6442645792,"@id":"TpWaitForTimer"}
-{"/rva":661856,"/size":32,"/vaddr":6443112800,"@id":"ZwCreateEventPair"}
-{"/rva":662816,"/size":32,"/vaddr":6443113760,"@id":"ZwCreateTokenEx"}
+{"/rva":661888,"/size":32,"/vaddr":6443112832,"@id":"ZwCreateEventPair"}
+{"/rva":662848,"/size":32,"/vaddr":6443113792,"@id":"ZwCreateTokenEx"}

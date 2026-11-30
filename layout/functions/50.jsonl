@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":881376,"/size":112,"@id":"DbgUiIssueRemoteBreakin"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672000,"/size":48,"@id":"DebugPrompt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672032,"/size":48,"@id":"DebugPrompt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1203020,"/size":96,"@id":"EtwpShutdownCompression"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1203676,"/size":196,"@id":"EtwpWriteRemainingCompressedData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694430,"/size":29,"@id":"LdrShutdownProcess$fin$1"}
@@ -8,15 +8,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":988272,"/size":32,"@id":"PfxInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":989088,"/size":192,"@id":"RtlCopySidAndAttributesArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070046,"/size":34,"@id":"RtlDebugCreateTagHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496144,"/size":128,"@id":"RtlDetermineDosPathNameType_U"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496208,"/size":128,"@id":"RtlDetermineDosPathNameType_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80024,"/size":279,"@id":"RtlGetNeutralFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345856,"/size":112,"@id":"RtlInitializeExtendedContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":547696,"/size":96,"@id":"RtlIsElevatedRid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":547760,"/size":96,"@id":"RtlIsElevatedRid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1003712,"/size":64,"@id":"RtlSetInformationAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427024,"/size":54,"@id":"RtlUnicodeStringValidateSrcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289840,"/size":976,"@id":"RtlpHpSegPageRangeCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422044,"/size":164,"@id":"RtlpHpSegSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1120548,"/size":216,"@id":"RtlpMuiRegAddLanguageByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690436,"/size":33,"@id":"TppWorkerThread$fin$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":624272,"/size":280,"@id":"_pow_special"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633184,"/size":48,"@id":"sprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624336,"/size":280,"@id":"_pow_special"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633248,"/size":48,"@id":"sprintf_s"}
