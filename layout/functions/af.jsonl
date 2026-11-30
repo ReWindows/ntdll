@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":368832,"/size":480,"@id":"EtwpFlushActiveBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526864,"/size":16,"@id":"LdrAccessResource"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690206,"/size":29,"@id":"LdrpAllocateTlsEntry$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659392,"/size":32,"@id":"NtAcquireProcessActivityReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662560,"/size":32,"@id":"NtDeleteAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1142180,"/size":171,"@id":"OpenOrCreateKeyWithFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659376,"/size":32,"@id":"NtAcquireProcessActivityReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662544,"/size":32,"@id":"NtDeleteAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1142300,"/size":171,"@id":"OpenOrCreateKeyWithFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560880,"/size":36,"@id":"RtlAddAccessDeniedAceEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272288,"/size":144,"@id":"RtlCreateUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517776,"/size":196,"@id":"RtlSetHeapInformation"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448064,"/size":144,"@id":"RtlUnlockHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280908,"/size":1188,"@id":"RtlpCopyEffectiveAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1042656,"/size":32,"@id":"RtlpRtlpCtSelfSubscribeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1139024,"/size":276,"@id":"RtlpStackDbEntryCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1139144,"/size":276,"@id":"RtlpStackDbEntryCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182960,"/size":636,"@id":"TppTimerQueueExpiration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181248,"/size":64,"@id":"TppTimerpFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1056320,"/size":464,"@id":"_RtlMuiRegAddLIPParent"}

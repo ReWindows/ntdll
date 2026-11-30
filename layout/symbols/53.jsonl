@@ -4,8 +4,8 @@
 {"/rva":849496,"/size":284,"/vaddr":6443300440,"@id":"LdrpFindOrPrepareEnclaveModule"}
 {"/rva":37892,"/size":204,"/vaddr":6442488836,"@id":"LdrpNameToOrdinal"}
 {"/rva":1466752,"/size":0,"/vaddr":6443917696,"@id":"LdrpRetryingModuleIndex"}
-{"/rva":658096,"/size":0,"/vaddr":6443109040,"@id":"NtClearEvent"}
-{"/rva":670368,"/size":0,"/vaddr":6443121312,"@id":"NtUmsThreadYield"}
+{"/rva":658080,"/size":0,"/vaddr":6443109024,"@id":"NtClearEvent"}
+{"/rva":670352,"/size":0,"/vaddr":6443121296,"@id":"NtUmsThreadYield"}
 {"/rva":442496,"/size":208,"/vaddr":6442893440,"@id":"RtlAnsiCharToUnicodeChar"}
 {"/rva":10160,"/size":176,"/vaddr":6442461104,"@id":"RtlSetSearchPathMode"}
 {"/rva":1147104,"/size":0,"/vaddr":6443598048,"@id":"RtlpDosDevicesPrefix"}
@@ -17,5 +17,5 @@
 {"/rva":1185120,"/size":0,"/vaddr":6443636064,"@id":"__imp_NtQueryValueKey"}
 {"/rva":1170576,"/size":0,"/vaddr":6443621520,"@id":"__real@3c7007887af0cbbc"}
 {"/rva":1174952,"/size":0,"/vaddr":6443625896,"@id":"__real@411e848000000000"}
-{"/rva":1358816,"/size":0,"/vaddr":6443809760,"@id":"g_Feature_1466904891_59803019_FeatureDescriptorDetails"}
+{"/rva":1358840,"/size":0,"/vaddr":6443809784,"@id":"g_Feature_1466904891_59803019_FeatureDescriptorDetails"}
 {"/procedure_size":81,"/rva":617784,"/size":81,"/vaddr":6443068728,"@id":"write_multi_char"}

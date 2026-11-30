@@ -10,8 +10,8 @@
 {"/rva":544316,"/size":436,"/vaddr":6442995260,"@id":"LdrpInitializeImportRedirection"}
 {"/rva":308632,"/size":88,"/vaddr":6442759576,"@id":"LdrpPinNodeRecurse"}
 {"/rva":850928,"/size":460,"/vaddr":6443301872,"@id":"LdrpTryAcquireLoaderLock"}
-{"/rva":668736,"/size":0,"/vaddr":6443119680,"@id":"NtSetHighEventPair"}
-{"/rva":668768,"/size":0,"/vaddr":6443119712,"@id":"NtSetHighWaitLowEventPair"}
+{"/rva":668720,"/size":0,"/vaddr":6443119664,"@id":"NtSetHighEventPair"}
+{"/rva":668752,"/size":0,"/vaddr":6443119696,"@id":"NtSetHighWaitLowEventPair"}
 {"/rva":543328,"/size":80,"/vaddr":6442994272,"@id":"RtlEndEnumerationHashTable"}
 {"/rva":503872,"/size":300,"/vaddr":6442954816,"@id":"RtlQueryHeapInformation"}
 {"/procedure_size":33,"/rva":692767,"/size":33,"/vaddr":6443143711,"@id":"RtlQueryWnfStateData$filt$0"}
@@ -23,6 +23,6 @@
 {"/rva":1468660,"/size":0,"/vaddr":6443919604,"@id":"RtlpValidateHeapHdrsEnable"}
 {"/rva":1086912,"/size":1980,"/vaddr":6443537856,"@id":"RtlpValidateHeapSegment"}
 {"/rva":557376,"/size":100,"/vaddr":6443008320,"@id":"TpWaitForAlpcCompletion"}
-{"/rva":659392,"/size":32,"/vaddr":6443110336,"@id":"ZwAcquireProcessActivityReference"}
-{"/rva":668992,"/size":32,"/vaddr":6443119936,"@id":"ZwSetInformationSymbolicLink"}
+{"/rva":659376,"/size":32,"/vaddr":6443110320,"@id":"ZwAcquireProcessActivityReference"}
+{"/rva":668976,"/size":32,"/vaddr":6443119920,"@id":"ZwSetInformationSymbolicLink"}
 {"/rva":597760,"/size":48,"/vaddr":6443048704,"@id":"_wtoi"}

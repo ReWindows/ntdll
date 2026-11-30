@@ -11,11 +11,11 @@
 {"/rva":237920,"/size":1136,"/vaddr":6442688864,"@id":"LdrResGetRCConfig"}
 {"/rva":530460,"/size":116,"/vaddr":6442981404,"@id":"LdrpCompareServiceChecksum"}
 {"/rva":1463008,"/size":0,"/vaddr":6443913952,"@id":"LdrpDetourExist"}
-{"/rva":660672,"/size":0,"/vaddr":6443111616,"@id":"NtCallEnclave"}
-{"/rva":662624,"/size":0,"/vaddr":6443113568,"@id":"NtDeleteDriverEntry"}
-{"/rva":664544,"/size":0,"/vaddr":6443115488,"@id":"NtMakePermanentObject"}
-{"/rva":657488,"/size":0,"/vaddr":6443108432,"@id":"NtReplyWaitReceivePortEx"}
-{"/rva":668096,"/size":0,"/vaddr":6443119040,"@id":"NtRollbackEnlistment"}
+{"/rva":660656,"/size":0,"/vaddr":6443111600,"@id":"NtCallEnclave"}
+{"/rva":662608,"/size":0,"/vaddr":6443113552,"@id":"NtDeleteDriverEntry"}
+{"/rva":664528,"/size":0,"/vaddr":6443115472,"@id":"NtMakePermanentObject"}
+{"/rva":657472,"/size":0,"/vaddr":6443108416,"@id":"NtReplyWaitReceivePortEx"}
+{"/rva":668080,"/size":0,"/vaddr":6443119024,"@id":"NtRollbackEnlistment"}
 {"/rva":520224,"/size":128,"/vaddr":6442971168,"@id":"RtlAreBitsSet"}
 {"/rva":355200,"/size":128,"/vaddr":6442806144,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/rva":1456928,"/size":0,"/vaddr":6443907872,"@id":"RtlSecureMemorySystemRangeStart"}
@@ -26,8 +26,8 @@
 {"/rva":1072112,"/size":184,"/vaddr":6443523056,"@id":"RtlpLogHeapContractEvent"}
 {"/rva":1467352,"/size":0,"/vaddr":6443918296,"@id":"RtlpPerformanceCounterFrequency"}
 {"/rva":504396,"/size":180,"/vaddr":6442955340,"@id":"RtlpQueryExtendedInformationAllHeaps"}
-{"/rva":659424,"/size":32,"/vaddr":6443110368,"@id":"ZwAddAtomEx"}
-{"/rva":667680,"/size":32,"/vaddr":6443118624,"@id":"ZwRemoveProcessDebug"}
+{"/rva":659408,"/size":32,"/vaddr":6443110352,"@id":"ZwAddAtomEx"}
+{"/rva":667664,"/size":32,"/vaddr":6443118608,"@id":"ZwRemoveProcessDebug"}
 {"/rva":313116,"/size":264,"/vaddr":6442764060,"@id":"_RtlpMuiRegAddNeutralLanguage"}
 {"/rva":1174800,"/size":0,"/vaddr":6443625744,"@id":"__real@397b839a252049c1"}
 {"/rva":592512,"/size":32,"/vaddr":6443043456,"@id":"_ultow"}

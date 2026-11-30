@@ -6,8 +6,8 @@
 {"/rva":507888,"/size":176,"/vaddr":6442958832,"@id":"EtwWriteUMSecurityEvent"}
 {"/rva":1455244,"/size":0,"/vaddr":6443906188,"@id":"EtwpRegistrationCount"}
 {"/rva":914204,"/size":100,"/vaddr":6443365148,"@id":"HashStringToDwordCaseInsensitiveLen"}
-{"/rva":660608,"/size":0,"/vaddr":6443111552,"@id":"NtAssignProcessToJobObject"}
-{"/rva":666624,"/size":0,"/vaddr":6443117568,"@id":"NtQueryInstallUILanguage"}
+{"/rva":660592,"/size":0,"/vaddr":6443111536,"@id":"NtAssignProcessToJobObject"}
+{"/rva":666608,"/size":0,"/vaddr":6443117552,"@id":"NtQueryInstallUILanguage"}
 {"/rva":470304,"/size":64,"/vaddr":6442921248,"@id":"RtlFreeHandle"}
 {"/rva":136160,"/size":260,"/vaddr":6442587104,"@id":"RtlRunOnceExecuteOnce"}
 {"/rva":520480,"/size":96,"/vaddr":6442971424,"@id":"RtlSetAllBits"}
@@ -21,10 +21,10 @@
 {"/rva":963328,"/size":384,"/vaddr":6443414272,"@id":"RtlpValidAttribute"}
 {"/rva":963956,"/size":124,"/vaddr":6443414900,"@id":"RtlpValidCompoundAce"}
 {"/procedure_size":46,"/rva":689829,"/size":46,"/vaddr":6443140773,"@id":"TppAllocAlpcCompletion$fin$0"}
-{"/rva":661312,"/size":32,"/vaddr":6443112256,"@id":"ZwCreateEnclave"}
-{"/rva":663840,"/size":32,"/vaddr":6443114784,"@id":"ZwGetNextThread"}
-{"/rva":659232,"/size":32,"/vaddr":6443110176,"@id":"ZwSetTimer"}
-{"/rva":676384,"/size":0,"/vaddr":6443127328,"@id":"__chkstk"}
+{"/rva":661296,"/size":32,"/vaddr":6443112240,"@id":"ZwCreateEnclave"}
+{"/rva":663824,"/size":32,"/vaddr":6443114768,"@id":"ZwGetNextThread"}
+{"/rva":659216,"/size":32,"/vaddr":6443110160,"@id":"ZwSetTimer"}
+{"/rva":676368,"/size":0,"/vaddr":6443127312,"@id":"__chkstk"}
 {"/rva":640300,"/size":216,"/vaddr":6443091244,"@id":"_safecrt_wctomb_s"}
 {"/procedure_size":632,"/rva":593808,"/size":632,"/vaddr":6443044752,"@id":"_splitpath_helper"}
 {"/rva":1467752,"/size":0,"/vaddr":6443918696,"@id":"g_werEscalationData"}

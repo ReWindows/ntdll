@@ -6,12 +6,12 @@
 {"/rva":40068,"/size":444,"/vaddr":6442491012,"@id":"LdrpGetFromMUIMemCache"}
 {"/rva":863116,"/size":1092,"/vaddr":6443314060,"@id":"LdrpInitializeApplicationVerifierPackage"}
 {"/rva":879480,"/size":228,"/vaddr":6443330424,"@id":"LdrpPayloadRestrictionMitigationsEnabled"}
-{"/rva":659936,"/size":0,"/vaddr":6443110880,"@id":"NtAlpcConnectPortEx"}
-{"/rva":660928,"/size":0,"/vaddr":6443111872,"@id":"NtCommitTransaction"}
-{"/rva":666752,"/size":0,"/vaddr":6443117696,"@id":"NtQueryMultipleValueKey"}
-{"/rva":655424,"/size":16,"/vaddr":6443106368,"@id":"NtdllComboBoxWndProc_A"}
-{"/rva":655856,"/size":16,"/vaddr":6443106800,"@id":"NtdllDispatchMessage_W"}
-{"/rva":655376,"/size":16,"/vaddr":6443106320,"@id":"NtdllSwitchWindowProc_W"}
+{"/rva":659920,"/size":0,"/vaddr":6443110864,"@id":"NtAlpcConnectPortEx"}
+{"/rva":660912,"/size":0,"/vaddr":6443111856,"@id":"NtCommitTransaction"}
+{"/rva":666736,"/size":0,"/vaddr":6443117680,"@id":"NtQueryMultipleValueKey"}
+{"/rva":655408,"/size":16,"/vaddr":6443106352,"@id":"NtdllComboBoxWndProc_A"}
+{"/rva":655840,"/size":16,"/vaddr":6443106784,"@id":"NtdllDispatchMessage_W"}
+{"/rva":655360,"/size":16,"/vaddr":6443106304,"@id":"NtdllSwitchWindowProc_W"}
 {"/rva":537152,"/size":384,"/vaddr":6442988096,"@id":"RtlAddAttributeActionToRXact"}
 {"/rva":456944,"/size":512,"/vaddr":6442907888,"@id":"RtlAddGrowableFunctionTable"}
 {"/rva":887088,"/size":112,"/vaddr":6443338032,"@id":"RtlCreateProcessParameters"}
@@ -21,6 +21,6 @@
 {"/rva":404964,"/size":84,"/vaddr":6442855908,"@id":"RtlpPerformHeapMaintenance"}
 {"/rva":192932,"/size":116,"/vaddr":6442643876,"@id":"RtlpTpInitializeData"}
 {"/rva":532400,"/size":208,"/vaddr":6442983344,"@id":"TpAllocCleanupGroup"}
-{"/rva":666208,"/size":32,"/vaddr":6443117152,"@id":"ZwQueryDirectoryObject"}
+{"/rva":666192,"/size":32,"/vaddr":6443117136,"@id":"ZwQueryDirectoryObject"}
 {"/rva":1185096,"/size":0,"/vaddr":6443636040,"@id":"__imp_ZwClose"}
 {"/rva":1185112,"/size":0,"/vaddr":6443636056,"@id":"__imp_ZwCreateKey"}

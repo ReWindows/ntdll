@@ -10,8 +10,8 @@
 {"/rva":328532,"/size":192,"/vaddr":6442779476,"@id":"EtwpSendSessionNotification"}
 {"/rva":436800,"/size":276,"/vaddr":6442887744,"@id":"LdrQueryModuleInfoFromLdrEntry"}
 {"/rva":540564,"/size":376,"/vaddr":6442991508,"@id":"Normalization__LoadTables"}
-{"/rva":658416,"/size":0,"/vaddr":6443109360,"@id":"NtCreateEvent"}
-{"/rva":670112,"/size":0,"/vaddr":6443121056,"@id":"NtSystemDebugControl"}
+{"/rva":658400,"/size":0,"/vaddr":6443109344,"@id":"NtCreateEvent"}
+{"/rva":670096,"/size":0,"/vaddr":6443121040,"@id":"NtSystemDebugControl"}
 {"/rva":569648,"/size":96,"/vaddr":6443020592,"@id":"RtlAddAuditAccessObjectAce"}
 {"/rva":883456,"/size":0,"/vaddr":6443334400,"@id":"RtlCloneMemoryStream"}
 {"/rva":845216,"/size":48,"/vaddr":6443296160,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
@@ -25,8 +25,8 @@
 {"/procedure_size":37,"/rva":687926,"/size":37,"/vaddr":6443138870,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
 {"/rva":1118156,"/size":160,"/vaddr":6443569100,"@id":"TppETWTimerExpiration"}
 {"/rva":1467472,"/size":0,"/vaddr":6443918416,"@id":"TppPoolpSerializedPoolLock"}
-{"/rva":658672,"/size":32,"/vaddr":6443109616,"@id":"ZwProtectVirtualMemory"}
-{"/rva":666880,"/size":32,"/vaddr":6443117824,"@id":"ZwQueryPortInformationProcess"}
-{"/rva":667264,"/size":32,"/vaddr":6443118208,"@id":"ZwQueryWnfStateNameInformation"}
+{"/rva":658656,"/size":32,"/vaddr":6443109600,"@id":"ZwProtectVirtualMemory"}
+{"/rva":666864,"/size":32,"/vaddr":6443117808,"@id":"ZwQueryPortInformationProcess"}
+{"/rva":667248,"/size":32,"/vaddr":6443118192,"@id":"ZwQueryWnfStateNameInformation"}
 {"/rva":598496,"/size":1872,"/vaddr":6443049440,"@id":"atan2"}
 {"/rva":1467624,"/size":0,"/vaddr":6443918568,"@id":"g_SxsTrackReleaseStacks"}

@@ -1,9 +1,9 @@
 {"/rva":1233984,"/size":0,"/vaddr":6443684928,"@id":"??_C@_1EK@ONFECCIN@?$AAF?$AAa?$AAi?$AAl?$AAe?$AAd?$AA?5?$AAt?$AAo?$AA?5?$AAr?$AAe?$AAt?$AAr?$AAi?$AAe?$AAv?$AAe?$AA?5?$AAs?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AA?5?$AAc?$AAh?$AAe?$AAc?$AAk@"}
 {"/rva":1108848,"/size":560,"/vaddr":6443559792,"@id":"EtwEventWriteString"}
 {"/rva":37420,"/size":472,"/vaddr":6442488364,"@id":"LdrpResolveProcedureAddress"}
-{"/rva":663456,"/size":0,"/vaddr":6443114400,"@id":"NtFlushWriteBuffer"}
-{"/rva":658864,"/size":0,"/vaddr":6443109808,"@id":"NtQueryEvent"}
-{"/rva":672544,"/size":192,"/vaddr":6443123488,"@id":"RtlCaptureContext"}
+{"/rva":663440,"/size":0,"/vaddr":6443114384,"@id":"NtFlushWriteBuffer"}
+{"/rva":658848,"/size":0,"/vaddr":6443109792,"@id":"NtQueryEvent"}
+{"/rva":672528,"/size":192,"/vaddr":6443123472,"@id":"RtlCaptureContext"}
 {"/rva":1003216,"/size":16,"/vaddr":6443454160,"@id":"RtlWeaklyEnumerateEntryHashTable"}
 {"/rva":388324,"/size":124,"/vaddr":6442839268,"@id":"RtlpAddWaitBlockToWaitList"}
 {"/rva":13784,"/size":24,"/vaddr":6442464728,"@id":"RtlpGetContextFlagsLocation"}
@@ -13,8 +13,8 @@
 {"/rva":552252,"/size":176,"/vaddr":6443003196,"@id":"RtlpUninitializeAssemblyStorageMap"}
 {"/rva":337820,"/size":64,"/vaddr":6442788764,"@id":"StringToGuidNoBrackets"}
 {"/procedure_size":24,"/rva":687998,"/size":24,"/vaddr":6443138942,"@id":"TppPoolpDereferenceGlobalPool$fin$0"}
-{"/rva":660736,"/size":32,"/vaddr":6443111680,"@id":"ZwCancelSynchronousIoFile"}
-{"/rva":662272,"/size":32,"/vaddr":6443113216,"@id":"ZwCreateTransaction"}
-{"/rva":662880,"/size":32,"/vaddr":6443113824,"@id":"ZwDisableLastKnownGood"}
+{"/rva":660720,"/size":32,"/vaddr":6443111664,"@id":"ZwCancelSynchronousIoFile"}
+{"/rva":662256,"/size":32,"/vaddr":6443113200,"@id":"ZwCreateTransaction"}
+{"/rva":662864,"/size":32,"/vaddr":6443113808,"@id":"ZwDisableLastKnownGood"}
 {"/rva":1174864,"/size":0,"/vaddr":6443625808,"@id":"__real@3e5ae600b42fdfa7"}
 {"/rva":610304,"/size":64,"/vaddr":6443061248,"@id":"strrchr"}

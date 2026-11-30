@@ -7,7 +7,7 @@
 {"/rva":175976,"/size":108,"/vaddr":6442626920,"@id":"LdrpDynamicShimModule"}
 {"/rva":1439216,"/size":0,"/vaddr":6443890160,"@id":"LdrpTlsList"}
 {"/rva":1163488,"/size":0,"/vaddr":6443614432,"@id":"MS_Windows_AeSwitchBack_Provider"}
-{"/rva":665920,"/size":0,"/vaddr":6443116864,"@id":"NtPrivilegedServiceAuditAlarm"}
+{"/rva":665904,"/size":0,"/vaddr":6443116848,"@id":"NtPrivilegedServiceAuditAlarm"}
 {"/rva":473024,"/size":436,"/vaddr":6442923968,"@id":"RtlAllocateHandle"}
 {"/rva":470384,"/size":240,"/vaddr":6442921328,"@id":"RtlCreateAtomTableEx"}
 {"/rva":470624,"/size":168,"/vaddr":6442921568,"@id":"RtlDeleteAtomFromAtomTable"}
@@ -20,8 +20,8 @@
 {"/rva":565548,"/size":88,"/vaddr":6443016492,"@id":"RtlpUnlockStack"}
 {"/procedure_size":22,"/rva":691557,"/size":22,"/vaddr":6443142501,"@id":"TpCheckTerminateWorker$filt$0"}
 {"/rva":1468608,"/size":0,"/vaddr":6443919552,"@id":"TrkContext"}
-{"/rva":669440,"/size":32,"/vaddr":6443120384,"@id":"ZwSetSystemEnvironmentValue"}
-{"/rva":669856,"/size":32,"/vaddr":6443120800,"@id":"ZwShutdownWorkerFactory"}
+{"/rva":669424,"/size":32,"/vaddr":6443120368,"@id":"ZwSetSystemEnvironmentValue"}
+{"/rva":669840,"/size":32,"/vaddr":6443120784,"@id":"ZwShutdownWorkerFactory"}
 {"/procedure_size":45,"/rva":627644,"/size":45,"/vaddr":6443078588,"@id":"_inc"}
 {"/rva":615568,"/size":2128,"/vaddr":6443066512,"@id":"_output_l"}
 {"/rva":1466396,"/size":0,"/vaddr":6443917340,"@id":"g_ShimsLoading"}

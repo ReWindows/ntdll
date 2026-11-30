@@ -6,10 +6,10 @@
 {"/rva":1286240,"/size":0,"/vaddr":6443737184,"@id":"??_C@_1BE@FPBDCMAD@?$AAl?$AAs?$AAa?$AAs?$AAs?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":1190952,"/size":0,"/vaddr":6443641896,"@id":"??_C@_1BG@BIKONGDH@?$AA?2?$AAS?$AAY?$AAS?$AAT?$AAE?$AAM?$AA3?$AA2?$AA?2?$AA?$AA@"}
 {"/rva":379584,"/size":92,"/vaddr":6442830528,"@id":"CsrCaptureMessageBuffer"}
-{"/rva":671792,"/size":0,"/vaddr":6443122736,"@id":"KiUserCallbackDispatch"}
+{"/rva":671776,"/size":0,"/vaddr":6443122720,"@id":"KiUserCallbackDispatch"}
 {"/rva":83716,"/size":412,"/vaddr":6442534660,"@id":"LdrpAccessResourceData"}
-{"/rva":667008,"/size":0,"/vaddr":6443117952,"@id":"NtQuerySecurityPolicy"}
-{"/rva":669056,"/size":0,"/vaddr":6443120000,"@id":"NtSetInformationTransaction"}
+{"/rva":666992,"/size":0,"/vaddr":6443117936,"@id":"NtQuerySecurityPolicy"}
+{"/rva":669040,"/size":0,"/vaddr":6443119984,"@id":"NtSetInformationTransaction"}
 {"/rva":562464,"/size":272,"/vaddr":6443013408,"@id":"PssNtFreeSnapshot"}
 {"/rva":1143136,"/size":149,"/vaddr":6443594080,"@id":"RtlFreeMemoryBlockLookaside"}
 {"/rva":965264,"/size":80,"/vaddr":6443416208,"@id":"RtlResetMemoryZone"}
@@ -19,9 +19,9 @@
 {"/rva":122752,"/size":320,"/vaddr":6442573696,"@id":"RtlpHpSegFreeRangeInsert"}
 {"/rva":907984,"/size":48,"/vaddr":6443358928,"@id":"RtlpWow64SuspendWorker"}
 {"/procedure_size":65,"/rva":693451,"/size":65,"/vaddr":6443144395,"@id":"TpAllocCleanupGroup$fin$0"}
-{"/rva":664672,"/size":32,"/vaddr":6443115616,"@id":"ZwMapCMFModule"}
-{"/rva":668224,"/size":32,"/vaddr":6443119168,"@id":"ZwSaveKey"}
-{"/rva":669664,"/size":32,"/vaddr":6443120608,"@id":"ZwSetTimerEx"}
+{"/rva":664656,"/size":32,"/vaddr":6443115600,"@id":"ZwMapCMFModule"}
+{"/rva":668208,"/size":32,"/vaddr":6443119152,"@id":"ZwSaveKey"}
+{"/rva":669648,"/size":32,"/vaddr":6443120592,"@id":"ZwSetTimerEx"}
 {"/procedure_size":70,"/rva":989680,"/size":70,"/vaddr":6443440624,"@id":"_MuiRegAllocArray"}
 {"/rva":313536,"/size":336,"/vaddr":6442764480,"@id":"_RtlpMuiRegDeserializeRegistryInfo"}
 {"/rva":1437696,"/size":0,"/vaddr":6443888640,"@id":"_pctype"}

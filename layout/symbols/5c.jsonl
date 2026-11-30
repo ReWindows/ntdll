@@ -7,8 +7,8 @@
 {"/rva":1231536,"/size":0,"/vaddr":6443682480,"@id":"AeSbContextUpdateEvent"}
 {"/rva":144748,"/size":564,"/vaddr":6442595692,"@id":"LdrpInitializeThread"}
 {"/rva":1439176,"/size":0,"/vaddr":6443890120,"@id":"LdrpLoaderLock"}
-{"/rva":658640,"/size":0,"/vaddr":6443109584,"@id":"NtIsProcessInJob"}
-{"/rva":657648,"/size":0,"/vaddr":6443108592,"@id":"NtOpenProcessTokenEx"}
+{"/rva":658624,"/size":0,"/vaddr":6443109568,"@id":"NtIsProcessInJob"}
+{"/rva":657632,"/size":0,"/vaddr":6443108576,"@id":"NtOpenProcessTokenEx"}
 {"/procedure_size":106,"/rva":1128320,"/size":106,"/vaddr":6443579264,"@id":"PsspHandleStreamSizeCalculator"}
 {"/rva":373944,"/size":132,"/vaddr":6442824888,"@id":"RtlCSparseBitmapBitmaskRead"}
 {"/rva":501856,"/size":224,"/vaddr":6442952800,"@id":"RtlConvertDeviceFamilyInfoToString"}

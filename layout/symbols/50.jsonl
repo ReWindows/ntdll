@@ -4,7 +4,7 @@
 {"/rva":1215184,"/size":0,"/vaddr":6443666128,"@id":"??_C@_1CA@FKJOFOEP@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?$AA@"}
 {"/rva":1467744,"/size":0,"/vaddr":6443918688,"@id":"AVrfpDebug"}
 {"/rva":846432,"/size":112,"/vaddr":6443297376,"@id":"DbgUiIssueRemoteBreakin"}
-{"/rva":671072,"/size":48,"/vaddr":6443122016,"@id":"DebugPrompt"}
+{"/rva":671056,"/size":48,"/vaddr":6443122000,"@id":"DebugPrompt"}
 {"/rva":10680,"/size":104,"/vaddr":6442461624,"@id":"EtwpShutdownCompression"}
 {"/rva":10500,"/size":180,"/vaddr":6442461444,"@id":"EtwpWriteRemainingCompressedData"}
 {"/procedure_size":29,"/rva":687286,"/size":29,"/vaddr":6443138230,"@id":"LdrShutdownProcess$fin$1"}
@@ -23,6 +23,6 @@
 {"/rva":86320,"/size":892,"/vaddr":6442537264,"@id":"RtlpHpSegPageRangeCommit"}
 {"/rva":411980,"/size":164,"/vaddr":6442862924,"@id":"RtlpHpSegSegmentInitialize"}
 {"/rva":1047780,"/size":216,"/vaddr":6443498724,"@id":"RtlpMuiRegAddLanguageByName"}
-{"/rva":668320,"/size":32,"/vaddr":6443119264,"@id":"ZwSecureConnectPort"}
+{"/rva":668304,"/size":32,"/vaddr":6443119248,"@id":"ZwSecureConnectPort"}
 {"/rva":626528,"/size":260,"/vaddr":6443077472,"@id":"_pow_special"}
 {"/rva":635328,"/size":48,"/vaddr":6443086272,"@id":"sprintf_s"}

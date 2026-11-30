@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":848572,"/size":128,"@id":"LdrpDeleteEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39416,"/size":268,"@id":"LdrpDereferenceModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":858740,"/size":352,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658832,"/size":32,"@id":"NtCreateFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":670080,"/size":32,"@id":"NtSuspendThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658816,"/size":32,"@id":"NtCreateFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670064,"/size":32,"@id":"NtSuspendThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686720,"/size":64,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295104,"/size":432,"@id":"RtlDeriveCapabilitySidsFromName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674880,"/size":32,"@id":"RtlPrefetchMemoryNonTemporal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674864,"/size":32,"@id":"RtlPrefetchMemoryNonTemporal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":955680,"/size":32,"@id":"RtlUpdateClonedSRWLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":691903,"/size":61,"@id":"RtlpActivateLowFragmentationHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203952,"/size":272,"@id":"RtlpCrackActivationContextStringSectionHeader"}

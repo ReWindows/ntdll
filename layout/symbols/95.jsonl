@@ -4,10 +4,10 @@
 {"/rva":1182632,"/size":0,"/vaddr":6443633576,"@id":"??_C@_1DE@DFJEAAGE@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAE?$AAx?$AAi?$AAt?$AA?$AA@"}
 {"/rva":534352,"/size":144,"/vaddr":6442985296,"@id":"LdrGetDllDirectory"}
 {"/rva":842208,"/size":136,"/vaddr":6443293152,"@id":"LdrpAppxEtwGenericIntegrityFailure"}
-{"/rva":660544,"/size":0,"/vaddr":6443111488,"@id":"NtAlpcSetInformation"}
-{"/rva":661792,"/size":0,"/vaddr":6443112736,"@id":"NtCreatePort"}
-{"/rva":662240,"/size":0,"/vaddr":6443113184,"@id":"NtCreateTokenEx"}
-{"/rva":667680,"/size":0,"/vaddr":6443118624,"@id":"NtRemoveProcessDebug"}
+{"/rva":660528,"/size":0,"/vaddr":6443111472,"@id":"NtAlpcSetInformation"}
+{"/rva":661776,"/size":0,"/vaddr":6443112720,"@id":"NtCreatePort"}
+{"/rva":662224,"/size":0,"/vaddr":6443113168,"@id":"NtCreateTokenEx"}
+{"/rva":667664,"/size":0,"/vaddr":6443118608,"@id":"NtRemoveProcessDebug"}
 {"/rva":468048,"/size":848,"/vaddr":6442918992,"@id":"RtlCreateAndSetSD"}
 {"/procedure_size":54,"/rva":1007946,"/size":54,"/vaddr":6443458890,"@id":"RtlCreateUmsCompletionList$fin$0"}
 {"/rva":219648,"/size":304,"/vaddr":6442670592,"@id":"RtlFlsFree"}
@@ -19,7 +19,7 @@
 {"/rva":565636,"/size":744,"/vaddr":6443016580,"@id":"RtlpMUIEnumerateFolder"}
 {"/rva":181536,"/size":112,"/vaddr":6442632480,"@id":"TpReleaseWork"}
 {"/rva":558368,"/size":64,"/vaddr":6443009312,"@id":"TppWorkCancelPendingCallbacks"}
-{"/rva":663168,"/size":32,"/vaddr":6443114112,"@id":"ZwFilterBootOption"}
-{"/rva":658288,"/size":32,"/vaddr":6443109232,"@id":"ZwQueryDefaultUILanguage"}
-{"/rva":657008,"/size":32,"/vaddr":6443107952,"@id":"ZwSetInformationProcess"}
+{"/rva":663152,"/size":32,"/vaddr":6443114096,"@id":"ZwFilterBootOption"}
+{"/rva":658272,"/size":32,"/vaddr":6443109216,"@id":"ZwQueryDefaultUILanguage"}
+{"/rva":656992,"/size":32,"/vaddr":6443107936,"@id":"ZwSetInformationProcess"}
 {"/procedure_size":80,"/rva":648284,"/size":80,"/vaddr":6443099228,"@id":"_whiteout"}

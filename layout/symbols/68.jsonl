@@ -5,7 +5,7 @@
 {"/rva":562144,"/size":32,"/vaddr":6443013088,"@id":"AlpcRundownCompletionList"}
 {"/rva":271824,"/size":168,"/vaddr":6442722768,"@id":"LdrUnloadDll"}
 {"/rva":1467584,"/size":0,"/vaddr":6443918528,"@id":"LdrpShouldCreateStackTraceDb"}
-{"/rva":667648,"/size":0,"/vaddr":6443118592,"@id":"NtRemoveIoCompletionEx"}
+{"/rva":667632,"/size":0,"/vaddr":6443118576,"@id":"NtRemoveIoCompletionEx"}
 {"/rva":1457248,"/size":0,"/vaddr":6443908192,"@id":"RegistryInfoCritSect"}
 {"/rva":520992,"/size":272,"/vaddr":6442971936,"@id":"RtlFindExportedRoutineByName"}
 {"/rva":291040,"/size":1008,"/vaddr":6442741984,"@id":"RtlIpv6StringToAddressW"}
@@ -16,10 +16,10 @@
 {"/procedure_size":33,"/rva":693663,"/size":33,"/vaddr":6443144607,"@id":"RtlSetEnvironmentStrings$fin$1"}
 {"/rva":446912,"/size":44,"/vaddr":6442897856,"@id":"RtlUpdateClonedCriticalSection"}
 {"/rva":506108,"/size":196,"/vaddr":6442957052,"@id":"RtlpCheckForSameCurdir"}
-{"/rva":676608,"/size":48,"/vaddr":6443127552,"@id":"RtlpExceptionHandler"}
+{"/rva":676592,"/size":48,"/vaddr":6443127536,"@id":"RtlpExceptionHandler"}
 {"/rva":1463360,"/size":0,"/vaddr":6443914304,"@id":"RtlpUnloadEventTrace"}
 {"/procedure_size":110,"/rva":686072,"/size":110,"/vaddr":6443137016,"@id":"TppWorkerThread$fin$10"}
 {"/rva":185324,"/size":116,"/vaddr":6442636268,"@id":"TppWorkpValidateWork"}
-{"/rva":659040,"/size":32,"/vaddr":6443109984,"@id":"ZwSetInformationObject"}
+{"/rva":659024,"/size":32,"/vaddr":6443109968,"@id":"ZwSetInformationObject"}
 {"/rva":596192,"/size":96,"/vaddr":6443047136,"@id":"_wcsicmp"}
 {"/rva":1463184,"/size":0,"/vaddr":6443914128,"@id":"g_pShimEngineModule"}
