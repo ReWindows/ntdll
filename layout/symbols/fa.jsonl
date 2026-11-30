@@ -6,7 +6,7 @@
 {"/rva":450112,"/size":96,"/vaddr":6442901056,"@id":"EtwpRegistrationCompare"}
 {"/rva":331760,"/size":304,"/vaddr":6442782704,"@id":"LdrLockLoaderLock"}
 {"/rva":208384,"/size":128,"/vaddr":6442659328,"@id":"LdrProtectMrdata"}
-{"/rva":889104,"/size":256,"/vaddr":6443340048,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
+{"/rva":889152,"/size":256,"/vaddr":6443340096,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
 {"/rva":71048,"/size":200,"/vaddr":6442521992,"@id":"LdrpAppCompatRedirect"}
 {"/rva":1573632,"/size":0,"/vaddr":6444024576,"@id":"LdrpDllNotificationLock"}
 {"/rva":577248,"/size":288,"/vaddr":6443028192,"@id":"LdrpGetParentLangId"}
@@ -16,13 +16,13 @@
 {"/rva":1331952,"/size":0,"/vaddr":6443782896,"@id":"RtlBaseAceType"}
 {"/rva":530928,"/size":128,"/vaddr":6442981872,"@id":"RtlGetElementGenericTable"}
 {"/rva":492032,"/size":320,"/vaddr":6442942976,"@id":"RtlGetProductInfo"}
-{"/rva":991984,"/size":736,"/vaddr":6443442928,"@id":"RtlNormalizeSecurityDescriptor"}
+{"/rva":992032,"/size":736,"/vaddr":6443442976,"@id":"RtlNormalizeSecurityDescriptor"}
 {"/rva":500768,"/size":80,"/vaddr":6442951712,"@id":"RtlWalkFrameChain"}
 {"/rva":502868,"/size":440,"/vaddr":6442953812,"@id":"RtlpFilterandReplaceConsoleLanguages"}
-{"/rva":1092200,"/size":96,"/vaddr":6443543144,"@id":"RtlpGetFileSize"}
+{"/rva":1092248,"/size":96,"/vaddr":6443543192,"@id":"RtlpGetFileSize"}
 {"/rva":571008,"/size":1176,"/vaddr":6443021952,"@id":"RtlpQueryExtendedHeapInformation"}
-{"/rva":960844,"/size":192,"/vaddr":6443411788,"@id":"RtlpSignalSystemDirsModification"}
-{"/rva":957620,"/size":108,"/vaddr":6443408564,"@id":"RtlpWnfCalculateRetryTime"}
+{"/rva":960892,"/size":192,"/vaddr":6443411836,"@id":"RtlpSignalSystemDirsModification"}
+{"/rva":957668,"/size":108,"/vaddr":6443408612,"@id":"RtlpWnfCalculateRetryTime"}
 {"/procedure_size":33,"/rva":692777,"/size":33,"/vaddr":6443143721,"@id":"TppWorkerThread$filt$4"}
 {"/rva":442420,"/size":60,"/vaddr":6442893364,"@id":"ValidatePointer"}
 {"/rva":1257456,"/size":0,"/vaddr":6443708400,"@id":"Wow64EnvironmentThunkTable"}

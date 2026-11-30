@@ -1,5 +1,5 @@
 {"/rva":1282256,"/size":0,"/vaddr":6443733200,"@id":"??_C@_02MOLJINC@?3?3@"}
-{"/rva":1419256,"/size":0,"/vaddr":6443870200,"@id":"??_C@_0BM@KBPKEJM@heap_failure_buffer_overrun@"}
+{"/rva":1419328,"/size":0,"/vaddr":6443870272,"@id":"??_C@_0BM@KBPKEJM@heap_failure_buffer_overrun@"}
 {"/rva":1387776,"/size":0,"/vaddr":6443838720,"@id":"??_C@_0BO@POGOFHC@?5NumberOfWaitingShared?5?$DN?5?$CFlx?6@"}
 {"/rva":1371016,"/size":0,"/vaddr":6443821960,"@id":"??_C@_0DE@PKMNOJFL@Failed?5to?5allocated?5memory?5for?5@"}
 {"/rva":1374712,"/size":0,"/vaddr":6443825656,"@id":"??_C@_0DP@PIHFAALA@AVRF?3?5?$CFws?3?5pid?50x?$CFX?3?5flags?50x?$CFX@"}
@@ -11,7 +11,7 @@
 {"/rva":664656,"/size":0,"/vaddr":6443115600,"@id":"NtCreateProfileEx"}
 {"/procedure_size":38,"/rva":699921,"/size":38,"/vaddr":6443150865,"@id":"RtlDuplicateUnicodeString$fin$0"}
 {"/rva":392452,"/size":144,"/vaddr":6442843396,"@id":"RtlpHpLfhContextCompact"}
-{"/rva":1235784,"/size":100,"/vaddr":6443686728,"@id":"RtlpStackDbRefCountIncrement"}
+{"/rva":1235832,"/size":100,"/vaddr":6443686776,"@id":"RtlpStackDbRefCountIncrement"}
 {"/procedure_size":88,"/rva":384336,"/size":88,"/vaddr":6442835280,"@id":"StringCopyWorkerW"}
 {"/rva":323376,"/size":560,"/vaddr":6442774320,"@id":"TppIopExecuteCallback"}
 {"/rva":1254688,"/size":0,"/vaddr":6443705632,"@id":"TppJobpCleanupGroupMemberVFuncs"}
@@ -19,6 +19,6 @@
 {"/rva":1376888,"/size":0,"/vaddr":6443827832,"@id":"WNF_WER_SERVICE_START"}
 {"/rva":663280,"/size":32,"/vaddr":6443114224,"@id":"ZwChangeProcessState"}
 {"/rva":666928,"/size":32,"/vaddr":6443117872,"@id":"ZwInitiatePowerAction"}
-{"/rva":1239920,"/size":112,"/vaddr":6443690864,"@id":"_BuildStandardOverlayFilePath"}
+{"/rva":1239968,"/size":112,"/vaddr":6443690912,"@id":"_BuildStandardOverlayFilePath"}
 {"/rva":728932,"/size":158,"/vaddr":6443179876,"@id":"_GetOverlayPackagePathFromKey"}
 {"/rva":729090,"/size":126,"/vaddr":6443180034,"@id":"_GetOverlayPackageTypeFromKey"}

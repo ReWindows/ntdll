@@ -8,13 +8,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659872,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671120,"/size":32,"@id":"NtRollbackEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523680,"/size":72,"@id":"RtlAreBitsSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1160816,"/size":112,"@id":"RtlCompressBufferXp10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1160864,"/size":112,"@id":"RtlCompressBufferXp10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366960,"/size":128,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83584,"/size":112,"@id":"RtlSetDaclSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":879980,"/size":116,"@id":"RtlUnicodeStringCopyString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396048,"/size":368,"@id":"RtlWaitForWnfMetaNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269612,"/size":920,"@id":"RtlpHpReAllocateHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1146864,"/size":184,"@id":"RtlpLogHeapContractEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1146912,"/size":184,"@id":"RtlpLogHeapContractEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572184,"/size":168,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40792,"/size":264,"@id":"_RtlpMuiRegAddNeutralLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589712,"/size":32,"@id":"_ultow"}

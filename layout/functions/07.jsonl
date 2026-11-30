@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":962640,"/size":56,"@id":"ARRAY_FITS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":962688,"/size":56,"@id":"ARRAY_FITS"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651308,"/size":192,"@id":"ApiSetpSearchForHostOverrideIndex_V7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":966592,"/size":16,"@id":"DbgSetDebugFilterState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":966640,"/size":16,"@id":"DbgSetDebugFilterState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206400,"/size":332,"@id":"EtwNotificationRegister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":904576,"/size":192,"@id":"LdrpInitializeCriticalSectionExceptionGlobalMitigation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904624,"/size":192,"@id":"LdrpInitializeCriticalSectionExceptionGlobalMitigation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586496,"/size":80,"@id":"LdrpValidateUserCallTargetES"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659264,"/size":32,"@id":"NtAllocateVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668688,"/size":32,"@id":"NtPrepareEnlistment"}
@@ -12,10 +12,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":559456,"/size":48,"@id":"RtlConvertSRWLockExclusiveToShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445280,"/size":192,"@id":"RtlCopySecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361440,"/size":492,"@id":"RtlCreateEnvironmentEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043359,"/size":215,"@id":"RtlQueryTagHeap$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043407,"/size":215,"@id":"RtlQueryTagHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341584,"/size":32,"@id":"RtlSetLastWin32ErrorAndNtStatusFromNtStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1115168,"/size":128,"@id":"RtlTraceDatabaseDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1115216,"/size":128,"@id":"RtlTraceDatabaseDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586176,"/size":32,"@id":"RtlpEnclaveCallDispatchFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1210384,"/size":96,"@id":"TppWorkerpOuterExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1210432,"/size":96,"@id":"TppWorkerpOuterExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601488,"/size":32,"@id":"iswdigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611248,"/size":80,"@id":"wcsspn"}

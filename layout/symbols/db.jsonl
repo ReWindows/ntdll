@@ -5,8 +5,8 @@
 {"/rva":1376928,"/size":0,"/vaddr":6443827872,"@id":"??_C@_1HG@BODAIHDO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":378476,"/size":276,"/vaddr":6442829420,"@id":"EtwpAllocateTraceBufferPool"}
 {"/rva":674320,"/size":0,"/vaddr":6443125264,"@id":"ExpInterlockedPushEntrySList"}
-{"/rva":888640,"/size":32,"/vaddr":6443339584,"@id":"LdrGetFailureData"}
-{"/rva":898148,"/size":268,"/vaddr":6443349092,"@id":"LdrpLogImportRedirectionTelemetry"}
+{"/rva":888688,"/size":32,"/vaddr":6443339632,"@id":"LdrGetFailureData"}
+{"/rva":898196,"/size":268,"/vaddr":6443349140,"@id":"LdrpLogImportRedirectionTelemetry"}
 {"/rva":1255872,"/size":0,"/vaddr":6443706816,"@id":"NtDllUserStubs"}
 {"/rva":660544,"/size":0,"/vaddr":6443111488,"@id":"NtOpenEvent"}
 {"/rva":673584,"/size":0,"/vaddr":6443124528,"@id":"NtUnloadKey2"}
@@ -14,12 +14,12 @@
 {"/rva":657728,"/size":16,"/vaddr":6443108672,"@id":"NtdllMessageWindowProc_W"}
 {"/rva":525040,"/size":64,"/vaddr":6442975984,"@id":"RtlInitializeGenericTable"}
 {"/rva":489024,"/size":60,"/vaddr":6442939968,"@id":"RtlMapGenericMask"}
-{"/rva":1001040,"/size":505,"/vaddr":6443451984,"@id":"RtlQueryCriticalSectionOwner"}
+{"/rva":1001088,"/size":505,"/vaddr":6443452032,"@id":"RtlQueryCriticalSectionOwner"}
 {"/rva":233936,"/size":1072,"/vaddr":6442684880,"@id":"RtlRbInsertNodeEx"}
 {"/rva":1684200,"/size":0,"/vaddr":6444135144,"@id":"RtlpDynamicFunctionTableTreeMin"}
 {"/procedure_size":272,"/rva":693296,"/size":272,"/vaddr":6443144240,"@id":"RtlpFreeHeap$fin$0"}
 {"/rva":1392488,"/size":0,"/vaddr":6443843432,"@id":"RtlpHpDefaultBrowserPackageName"}
-{"/rva":1194096,"/size":156,"/vaddr":6443645040,"@id":"RtlpHpSegPageRangeComputeLargePageCost"}
+{"/rva":1194144,"/size":156,"/vaddr":6443645088,"@id":"RtlpHpSegPageRangeComputeLargePageCost"}
 {"/rva":568240,"/size":48,"/vaddr":6443019184,"@id":"RtlpMuiRegFreeLanguageConfigList"}
 {"/rva":192804,"/size":92,"/vaddr":6442643748,"@id":"SbGetContextDetailsByGuid"}
 {"/rva":1419984,"/size":0,"/vaddr":6443870928,"@id":"XpressHashFunction"}
@@ -27,5 +27,5 @@
 {"/rva":659680,"/size":32,"/vaddr":6443110624,"@id":"ZwQueryInformationThread"}
 {"/rva":1289224,"/size":0,"/vaddr":6443740168,"@id":"__real@3f80000000000000"}
 {"/rva":639892,"/size":2240,"/vaddr":6443090836,"@id":"_input_s"}
-{"/rva":901480,"/size":12,"/vaddr":6443352424,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertProv"}
+{"/rva":901528,"/size":12,"/vaddr":6443352472,"@id":"_tlgDefineProvider_annotation__Tlgmtaum_hTelemetryAssertProv"}
 {"/rva":598000,"/size":272,"/vaddr":6443048944,"@id":"bsearch_s"}

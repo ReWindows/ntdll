@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":875728,"/size":48,"@id":"CsrCaptureTimeout"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881936,"/size":112,"@id":"DbgUiConnectToDbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881984,"/size":112,"@id":"DbgUiConnectToDbg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185760,"/size":176,"@id":"LdrGetDllFullName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":147040,"/size":2736,"@id":"LdrpSnapModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662288,"/size":32,"@id":"NtAlpcAcceptConnectPort"}
@@ -8,14 +8,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":562096,"/size":16,"@id":"RtlDeregisterWait"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11616,"/size":32,"@id":"RtlGetCurrentPeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690976,"/size":25,"@id":"RtlImageNtHeaderEx$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1020224,"/size":192,"@id":"RtlInterlockedSetBitRun"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1020272,"/size":192,"@id":"RtlInterlockedSetBitRun"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1242036,"/size":116,"@id":"RtlpFcLinearSearchInSortedArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463752,"/size":448,"@id":"RtlpFcUpdateLocalConfiguration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1148600,"/size":176,"@id":"RtlpLogHeapSubSegmentFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1035960,"/size":472,"@id":"RtlpSetMachineUILanguagesImmediate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1148648,"/size":176,"@id":"RtlpLogHeapSubSegmentFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036008,"/size":472,"@id":"RtlpSetMachineUILanguagesImmediate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696167,"/size":100,"@id":"RtlpTpWaitCallback$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51204,"/size":2764,"@id":"SHA256Transform"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325744,"/size":144,"@id":"TpReserveTaskPost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135536,"/size":160,"@id":"_RtlpMuiRegValidateAndGetInstallFallbackBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961453,"/size":27,"@id":"`sxsisol_ExpandEnvironmentStrings_UEx'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1135584,"/size":160,"@id":"_RtlpMuiRegValidateAndGetInstallFallbackBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961501,"/size":27,"@id":"`sxsisol_ExpandEnvironmentStrings_UEx'::`1'::fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118712,"/size":1054,"@id":"sxsisol_SearchActCtxForDllName"}

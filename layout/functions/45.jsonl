@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":544676,"/size":124,"@id":"LdrpInitializeImportRedirection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498076,"/size":88,"@id":"LdrpPinNodeRecurse"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888060,"/size":464,"@id":"LdrpTryAcquireLoaderLock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888108,"/size":464,"@id":"LdrpTryAcquireLoaderLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671760,"/size":32,"@id":"NtSetHighEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671792,"/size":32,"@id":"NtSetHighWaitLowEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207264,"/size":328,"@id":"ProviderHandleInsert"}
@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557792,"/size":64,"@id":"RtlUserFiberStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579456,"/size":32,"@id":"RtlZeroMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288440,"/size":124,"@id":"RtlpHpHeapValidateProtection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1111668,"/size":32,"@id":"RtlpStdLockAcquire"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1081568,"/size":1952,"@id":"RtlpValidateHeapSegment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1111716,"/size":32,"@id":"RtlpStdLockAcquire"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1081616,"/size":1952,"@id":"RtlpValidateHeapSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334864,"/size":112,"@id":"TpWaitForAlpcCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":595120,"/size":48,"@id":"_wtoi"}
