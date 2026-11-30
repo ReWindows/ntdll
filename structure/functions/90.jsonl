@@ -11,6 +11,7 @@
 {"@id":"NtQueryInformationPort","symbol_ids":["NtQueryInformationPort","ZwQueryInformationPort"]}
 {"@id":"NtQueryInformationTransactionManager","symbol_ids":["NtQueryInformationTransactionManager","ZwQueryInformationTransactionManager"]}
 {"@id":"RtlAcquireResourceExclusive","symbol_ids":["RtlAcquireResourceExclusive"]}
+{"@id":"RtlQueryInternalFeatureConfiguration","symbol_ids":["RtlQueryInternalFeatureConfiguration"]}
 {"@id":"RtlpDeCommitFreeBlock","symbol_ids":["RtlpDeCommitFreeBlock"]}
 {"@id":"RtlpDestroyExecutionRequiredRequest","symbol_ids":["RtlpDestroyExecutionRequiredRequest"]}
 {"@id":"RtlpDetermineDosPathNameType4","symbol_ids":["RtlpDetermineDosPathNameType4"]}

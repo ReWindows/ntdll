@@ -1452,6 +1452,7 @@ extern "C" {
 // Export: RtlLogUnexpectedCodepath (ABI unverified)
 // Export: RtlOverwriteFeatureConfigurationBuffer (ABI unverified)
 // Export: RtlQueryAllInternalFeatureConfigurations (ABI unverified)
+// Export: RtlQueryInternalFeatureConfiguration (ABI unverified)
 // Export: RtlSubscribeForFeatureUsageNotification (ABI unverified)
 // Export: RtlUnsubscribeFromFeatureUsageNotifications (ABI unverified)
 // Export: RtlOsDeploymentState (ABI unverified)
