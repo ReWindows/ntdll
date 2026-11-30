@@ -1,13 +1,13 @@
 {"/rva":1232968,"/size":0,"/vaddr":6443683912,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW?$AA@"}
 {"/rva":1232048,"/size":0,"/vaddr":6443682992,"@id":"??_C@_0EH@KJIIAHGN@Building?5shim?5engine?5DLL?5system3@"}
-{"/rva":1286120,"/size":0,"/vaddr":6443737064,"@id":"??_C@_1BG@CLMGIAOK@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAL?$AAa?$AAb?$AAE?$AAx?$AA?$AA@"}
+{"/rva":1286256,"/size":0,"/vaddr":6443737200,"@id":"??_C@_1BG@CLMGIAOK@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAL?$AAa?$AAb?$AAE?$AAx?$AA?$AA@"}
 {"/rva":1213272,"/size":0,"/vaddr":6443664216,"@id":"??_C@_1CC@HNKKPDIO@?$AAP?$AAo?$AAi?$AAn?$AAt?$AA?5?$AAo?$AAf?$AA?5?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AA?$AA@"}
 {"/rva":1164256,"/size":0,"/vaddr":6443615200,"@id":"??_C@_1EE@NILCEPIN@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy?$AA?5?$AAE?$AAn?$AAt?$AAe@"}
 {"/rva":1540756,"/size":0,"/vaddr":6443991700,"@id":"AvrfAppVerifierMode"}
 {"/rva":847680,"/size":32,"/vaddr":6443298624,"@id":"DbgUiGetThreadDebugObject"}
 {"/rva":449288,"/size":284,"/vaddr":6442900232,"@id":"EtwpCreateRegGuidsContext"}
 {"/rva":311124,"/size":300,"/vaddr":6442762068,"@id":"LdrpLoadKnownDll"}
-{"/rva":1458824,"/size":0,"/vaddr":6443909768,"@id":"NlsOemToUnicodeData"}
+{"/rva":1458792,"/size":0,"/vaddr":6443909736,"@id":"NlsOemToUnicodeData"}
 {"/rva":659152,"/size":0,"/vaddr":6443110096,"@id":"NtCreateTimer"}
 {"/rva":661136,"/size":0,"/vaddr":6443112080,"@id":"NtInitiatePowerAction"}
 {"/rva":1014288,"/size":112,"/vaddr":6443465232,"@id":"RtlEthernetAddressToStringW"}
@@ -17,7 +17,7 @@
 {"/rva":223648,"/size":372,"/vaddr":6442674592,"@id":"RtlValidRelativeSecurityDescriptor"}
 {"/rva":316384,"/size":64,"/vaddr":6442767328,"@id":"RtlpAllocateDebugInfo"}
 {"/rva":161148,"/size":116,"/vaddr":6442612092,"@id":"RtlpCreateTraverseNodes"}
-{"/rva":1455592,"/size":0,"/vaddr":6443906536,"@id":"RtlpHpEnvEnableSimulatedLargePageCommit"}
+{"/rva":1455560,"/size":0,"/vaddr":6443906504,"@id":"RtlpHpEnvEnableSimulatedLargePageCommit"}
 {"/rva":974816,"/size":136,"/vaddr":6443425760,"@id":"RtlpQueryTimeZoneKeyNameRoutine"}
 {"/rva":1147936,"/size":0,"/vaddr":6443598880,"@id":"TppWaitpCleanupGroupMemberVFuncs"}
 {"/rva":660528,"/size":32,"/vaddr":6443111472,"@id":"ZwFreezeRegistry"}

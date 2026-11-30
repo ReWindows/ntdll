@@ -8,7 +8,7 @@
 {"/rva":368080,"/size":72,"/vaddr":6442819024,"@id":"DbgPrint"}
 {"/procedure_size":24,"/rva":687166,"/size":24,"/vaddr":6443138110,"@id":"EtwpTraceUmEvent$fin$0"}
 {"/rva":168284,"/size":112,"/vaddr":6442619228,"@id":"LdrpGetNewTlsVector"}
-{"/rva":1458840,"/size":0,"/vaddr":6443909784,"@id":"NlsUnicodeToAnsiData"}
+{"/rva":1458808,"/size":0,"/vaddr":6443909752,"@id":"NlsUnicodeToAnsiData"}
 {"/rva":658224,"/size":0,"/vaddr":6443109168,"@id":"NtCreateDebugObject"}
 {"/rva":662544,"/size":0,"/vaddr":6443113488,"@id":"NtOpenSymbolicLinkObject"}
 {"/rva":452016,"/size":60,"/vaddr":6442902960,"@id":"RtlCheckRegistryKey"}
@@ -18,7 +18,7 @@
 {"/rva":1096804,"/size":232,"/vaddr":6443547748,"@id":"RtlSetLowFragHeapGlobalFlags"}
 {"/rva":222736,"/size":384,"/vaddr":6442673680,"@id":"RtlpNlsGetNameIndex"}
 {"/rva":1214656,"/size":0,"/vaddr":6443665600,"@id":"RtlpStatusTable"}
-{"/rva":1461984,"/size":0,"/vaddr":6443912928,"@id":"RtlpTimeout"}
+{"/rva":1461952,"/size":0,"/vaddr":6443912896,"@id":"RtlpTimeout"}
 {"/rva":160968,"/size":180,"/vaddr":6442611912,"@id":"RtlpTraverseParents"}
 {"/rva":461360,"/size":0,"/vaddr":6442912304,"@id":"TppJobpCallbackEpilog"}
 {"/rva":512184,"/size":280,"/vaddr":6442963128,"@id":"TppPoolUpdateTrimmedWorker"}

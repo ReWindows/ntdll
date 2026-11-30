@@ -1,9 +1,9 @@
-{"/rva":1286712,"/size":0,"/vaddr":6443737656,"@id":"??_C@_08FANNBIHM@?4sb_data?$AA@"}
+{"/rva":1286728,"/size":0,"/vaddr":6443737672,"@id":"??_C@_08FANNBIHM@?4sb_data?$AA@"}
 {"/rva":1163960,"/size":0,"/vaddr":6443614904,"@id":"??_C@_1CC@FPPHGIPD@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAS?$AAt?$AAo?$AAr?$AAe?$AAA?$AAp?$AAp?$AAs?$AA?$AA@"}
 {"/rva":1230360,"/size":0,"/vaddr":6443681304,"@id":"??_C@_1CO@FEOAEHKM@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAn?$AAt?$AAr?$AAy?$AA?$AA@"}
 {"/rva":848048,"/size":256,"/vaddr":6443298992,"@id":"LdrCreateEnclave"}
 {"/rva":588800,"/size":80,"/vaddr":6443039744,"@id":"LdrpDispatchUserCallTarget"}
-{"/rva":1463128,"/size":0,"/vaddr":6443914072,"@id":"LdrpInitCompleteEvent"}
+{"/rva":1463096,"/size":0,"/vaddr":6443914040,"@id":"LdrpInitCompleteEvent"}
 {"/rva":940900,"/size":92,"/vaddr":6443391844,"@id":"LdrpResValidateFileHandle"}
 {"/rva":662000,"/size":0,"/vaddr":6443112944,"@id":"NtOpenEnlistment"}
 {"/rva":662352,"/size":0,"/vaddr":6443113296,"@id":"NtOpenPrivateNamespace"}
@@ -12,9 +12,9 @@
 {"/rva":963536,"/size":192,"/vaddr":6443414480,"@id":"RtlPinAtomInAtomTable"}
 {"/rva":403776,"/size":16,"/vaddr":6442854720,"@id":"RtlTimeFieldsToTime"}
 {"/rva":507748,"/size":424,"/vaddr":6442958692,"@id":"RtlpHpLfhBucketUpdateAffinityMapping"}
-{"/rva":1458880,"/size":0,"/vaddr":6443909824,"@id":"RtlpModernAppKey"}
-{"/rva":1457697,"/size":0,"/vaddr":6443908641,"@id":"RtlpRaiseExceptionOnPossibleDeadlock"}
-{"/rva":1456160,"/size":0,"/vaddr":6443907104,"@id":"RtlpValidateHeapTagsEnable"}
+{"/rva":1458848,"/size":0,"/vaddr":6443909792,"@id":"RtlpModernAppKey"}
+{"/rva":1457665,"/size":0,"/vaddr":6443908609,"@id":"RtlpRaiseExceptionOnPossibleDeadlock"}
+{"/rva":1456128,"/size":0,"/vaddr":6443907072,"@id":"RtlpValidateHeapTagsEnable"}
 {"/rva":314396,"/size":96,"/vaddr":6442765340,"@id":"TpAdjustBindingCount"}
 {"/rva":662512,"/size":32,"/vaddr":6443113456,"@id":"ZwOpenSession"}
 {"/rva":592752,"/size":80,"/vaddr":6443043696,"@id":"__ascii_stricmp"}
