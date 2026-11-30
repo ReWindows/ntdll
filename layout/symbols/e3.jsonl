@@ -7,10 +7,10 @@
 {"/rva":1463088,"/size":0,"/vaddr":6443914032,"@id":"LdrpSystem32"}
 {"/rva":491280,"/size":320,"/vaddr":6442942224,"@id":"RtlDuplicateUnicodeString"}
 {"/rva":47856,"/size":192,"/vaddr":6442498800,"@id":"RtlGetSystemTimePrecise"}
-{"/rva":931952,"/size":560,"/vaddr":6443382896,"@id":"RtlResetRtlTranslations"}
-{"/rva":906824,"/size":312,"/vaddr":6443357768,"@id":"RtlResetStackOverflow"}
+{"/rva":931920,"/size":560,"/vaddr":6443382864,"@id":"RtlResetRtlTranslations"}
+{"/rva":906792,"/size":312,"/vaddr":6443357736,"@id":"RtlResetStackOverflow"}
 {"/rva":470192,"/size":560,"/vaddr":6442921136,"@id":"RtlVerifyVersionInfo"}
-{"/procedure_size":92,"/rva":438500,"/size":92,"/vaddr":6442889444,"@id":"RtlWideCharArrayCopyStringWorker"}
+{"/procedure_size":100,"/rva":908604,"/size":100,"/vaddr":6443359548,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/rva":62892,"/size":1364,"/vaddr":6442513836,"@id":"RtlpCombineAcls"}
 {"/rva":332880,"/size":88,"/vaddr":6442783824,"@id":"RtlpHpLargeWalkHeap"}
 {"/rva":223968,"/size":512,"/vaddr":6442674912,"@id":"RtlpHpSegPageRangeShrink"}

@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":127568,"/size":416,"@id":"LdrpAccessResourceData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653360,"/size":32,"@id":"NtQuerySecurityPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655408,"/size":32,"@id":"NtSetInformationTransaction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1116464,"/size":400,"@id":"PssNtFreeSnapshot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1116416,"/size":400,"@id":"PssNtFreeSnapshot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1143184,"/size":105,"@id":"RtlFreeMemoryBlockLookaside"}
-{"/cfg_edges":[],"/instructions":[],"/rva":952688,"/size":80,"@id":"RtlResetMemoryZone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1033696,"/size":112,"@id":"RtlUdiv128"}
+{"/cfg_edges":[],"/instructions":[],"/rva":952656,"/size":80,"@id":"RtlResetMemoryZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1033648,"/size":112,"@id":"RtlUdiv128"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474432,"/size":96,"@id":"RtlUnlockMemoryBlockLookaside"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015752,"/size":159,"@id":"RtlpHeapTrkHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015704,"/size":159,"@id":"RtlpHeapTrkHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293320,"/size":472,"@id":"RtlpHpAllocVA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222872,"/size":248,"@id":"RtlpHpSegFreeRangeInsert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679627,"/size":65,"@id":"TpAllocCleanupGroup$fin$0"}

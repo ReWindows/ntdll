@@ -5,7 +5,7 @@
 {"/rva":1195384,"/size":0,"/vaddr":6443646328,"@id":"??_C@_1M@IAHDLIKO@?$AAK?$AAi?$AAo?$AAs?$AAk@"}
 {"/rva":657376,"/size":0,"/vaddr":6443108320,"@id":"DbgBreakPointWithStatus"}
 {"/rva":449828,"/size":68,"/vaddr":6442900772,"@id":"GetResourceDirectoryEntry"}
-{"/rva":930172,"/size":68,"/vaddr":6443381116,"@id":"LdrpResSetFilePointer"}
+{"/rva":930140,"/size":68,"/vaddr":6443381084,"@id":"LdrpResSetFilePointer"}
 {"/rva":642528,"/size":0,"/vaddr":6443093472,"@id":"NtMapUserPhysicalPagesScatter"}
 {"/rva":653840,"/size":0,"/vaddr":6443104784,"@id":"NtRecoverTransactionManager"}
 {"/rva":655664,"/size":0,"/vaddr":6443106608,"@id":"NtSetLowEventPair"}
@@ -17,12 +17,12 @@
 {"/rva":490272,"/size":28,"/vaddr":6442941216,"@id":"RtlLengthRequiredSid"}
 {"/rva":567088,"/size":32,"/vaddr":6443018032,"@id":"RtlNormalizeProcessParams"}
 {"/procedure_size":30,"/rva":673715,"/size":30,"/vaddr":6443124659,"@id":"RtlRegisterWait$fin$0"}
-{"/rva":900768,"/size":997,"/vaddr":6443351712,"@id":"RtlReportExceptionHelper"}
+{"/rva":900736,"/size":997,"/vaddr":6443351680,"@id":"RtlReportExceptionHelper"}
 {"/procedure_size":26,"/rva":679839,"/size":26,"/vaddr":6443130783,"@id":"RtlUpdateTimer$fin$1"}
 {"/rva":84340,"/size":332,"/vaddr":6442535284,"@id":"RtlpAddKnownAce"}
-{"/rva":1031084,"/size":260,"/vaddr":6443482028,"@id":"RtlpCtContextInit"}
-{"/rva":1091876,"/size":156,"/vaddr":6443542820,"@id":"RtlpHpUnlockHeapForCloning"}
-{"/procedure_size":27,"/rva":945691,"/size":27,"/vaddr":6443396635,"@id":"RtlpPossibleDeadlock$filt$0"}
+{"/rva":1031036,"/size":260,"/vaddr":6443481980,"@id":"RtlpCtContextInit"}
+{"/rva":1091828,"/size":156,"/vaddr":6443542772,"@id":"RtlpHpUnlockHeapForCloning"}
+{"/procedure_size":27,"/rva":945659,"/size":27,"/vaddr":6443396603,"@id":"RtlpPossibleDeadlock$filt$0"}
 {"/rva":1457216,"/size":0,"/vaddr":6443908160,"@id":"RtlpProcessHeapsListBuffer"}
 {"/procedure_size":29,"/rva":675058,"/size":29,"/vaddr":6443126002,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
 {"/rva":644864,"/size":32,"/vaddr":6443095808,"@id":"ZwApphelpCacheControl"}

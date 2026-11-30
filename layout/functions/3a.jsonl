@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639668,"/size":16,"@id":"?IsEmpty@RTLP_FLS_CALLBACK_ENTRY@@SA_NPEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654608,"/size":32,"@id":"NtSaveKeyEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641760,"/size":16,"@id":"NtdllComboBoxWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1124408,"/size":844,"@id":"PsspCaptureThreadInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1124360,"/size":844,"@id":"PsspCaptureThreadInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373696,"/size":12,"@id":"RtlAddAtomToAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680911,"/size":39,"@id":"RtlCompactHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":94656,"/size":424,"@id":"RtlExpandEnvironmentStrings"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61696,"/size":112,"@id":"RtlIsValidProcessTrustLabelSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400768,"/size":228,"@id":"RtlOemStringToUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28160,"/size":204,"@id":"RtlpDecRefWnfUserSubscription"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015508,"/size":119,"@id":"RtlpHeapTrkFindStack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015460,"/size":119,"@id":"RtlpHeapTrkFindStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86476,"/size":332,"@id":"RtlpSetProcUserMachineLangList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445844,"/size":368,"@id":"SbpUpdateCache"}

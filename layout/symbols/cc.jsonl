@@ -2,7 +2,7 @@
 {"/rva":1285112,"/size":0,"/vaddr":6443736056,"@id":"??_C@_0BA@HKDEHBAO@RtlAllocateHeap@"}
 {"/rva":1242536,"/size":0,"/vaddr":6443693480,"@id":"??_C@_0BP@JECDKHLN@AVRF?3?5?$CI?$CFws?$CJ?5?$CFs?5export?5found?4?5?6@"}
 {"/rva":9952,"/size":48,"/vaddr":6442460896,"@id":"LdrQueryProcessModuleInformation"}
-{"/rva":847168,"/size":96,"/vaddr":6443298112,"@id":"LdrVerifyImageMatchesChecksum"}
+{"/rva":847136,"/size":96,"/vaddr":6443298080,"@id":"LdrVerifyImageMatchesChecksum"}
 {"/rva":647856,"/size":0,"/vaddr":6443098800,"@id":"NtCreateJobSet"}
 {"/rva":652688,"/size":0,"/vaddr":6443103632,"@id":"NtQueryInformationAtom"}
 {"/rva":656240,"/size":0,"/vaddr":6443107184,"@id":"NtSignalAndWaitForSingleObject"}
@@ -10,13 +10,13 @@
 {"/rva":454912,"/size":460,"/vaddr":6442905856,"@id":"RtlCreateMemoryBlockLookaside"}
 {"/rva":1548954,"/size":0,"/vaddr":6443999898,"@id":"RtlGuardAllowSuppressedCalls"}
 {"/rva":544208,"/size":96,"/vaddr":6442995152,"@id":"RtlNumberOfSetBitsUlongPtr"}
-{"/rva":1032016,"/size":320,"/vaddr":6443482960,"@id":"RtlTraceDatabaseCreate"}
+{"/rva":1031968,"/size":320,"/vaddr":6443482912,"@id":"RtlTraceDatabaseCreate"}
 {"/rva":400576,"/size":192,"/vaddr":6442851520,"@id":"RtlUnicodeStringToOemString"}
 {"/rva":492092,"/size":92,"/vaddr":6442943036,"@id":"RtlpFunctionAddressTableEntry"}
 {"/rva":205304,"/size":312,"/vaddr":6442656248,"@id":"RtlpGetCachedPath"}
-{"/rva":1057504,"/size":208,"/vaddr":6443508448,"@id":"RtlpHpStackTraceEtwCallback"}
-{"/rva":1038952,"/size":156,"/vaddr":6443489896,"@id":"RtlpMuiRegCreateStringPool"}
-{"/rva":911900,"/size":111,"/vaddr":6443362844,"@id":"RtlpPlaceActivationContextOnLiveList"}
+{"/rva":1057456,"/size":208,"/vaddr":6443508400,"@id":"RtlpHpStackTraceEtwCallback"}
+{"/rva":1038904,"/size":156,"/vaddr":6443489848,"@id":"RtlpMuiRegCreateStringPool"}
+{"/rva":911868,"/size":111,"/vaddr":6443362812,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/rva":423696,"/size":48,"/vaddr":6442874640,"@id":"TppWorkCallbackEpilog"}
 {"/rva":536512,"/size":0,"/vaddr":6442987456,"@id":"WinSqmCheckEscalationSetDWORD"}
 {"/rva":643040,"/size":32,"/vaddr":6443093984,"@id":"ZwEnumerateValueKey"}

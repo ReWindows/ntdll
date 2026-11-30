@@ -1,12 +1,12 @@
 {"/rva":1170136,"/size":0,"/vaddr":6443621080,"@id":"??_C@_0BD@PCNHNCIN@ApphelpCheckModule@"}
 {"/rva":1284120,"/size":0,"/vaddr":6443735064,"@id":"??_C@_0P@KCAAENCL@SegmentReserve@"}
 {"/rva":1193040,"/size":0,"/vaddr":6443643984,"@id":"??_C@_1DC@DGDLMKCJ@?$AAE?$AAN?$AAT?$AAE?$AAR?$AAP?$AAR?$AAI?$AAS?$AAE?$AAA?$AAU?$AAT?$AAH?$AAE@"}
-{"/rva":1101408,"/size":96,"/vaddr":6443552352,"@id":"EtwCreateTraceInstanceId"}
+{"/rva":1101360,"/size":96,"/vaddr":6443552304,"@id":"EtwCreateTraceInstanceId"}
 {"/rva":86808,"/size":748,"/vaddr":6442537752,"@id":"InitializeTEBUserLangList"}
 {"/rva":644672,"/size":0,"/vaddr":6443095616,"@id":"NtYieldExecution"}
 {"/rva":642192,"/size":16,"/vaddr":6443093136,"@id":"NtdllMDIActivateDlgProc_A"}
-{"/rva":875808,"/size":0,"/vaddr":6443326752,"@id":"RtlCommitMemoryStream"}
-{"/rva":1070220,"/size":254,"/vaddr":6443521164,"@id":"RtlDebugQueryTagHeap"}
+{"/rva":875776,"/size":0,"/vaddr":6443326720,"@id":"RtlCommitMemoryStream"}
+{"/rva":1070172,"/size":254,"/vaddr":6443521116,"@id":"RtlDebugQueryTagHeap"}
 {"/rva":392960,"/size":1312,"/vaddr":6442843904,"@id":"RtlDecompressBufferXpressHuff"}
 {"/rva":414864,"/size":480,"/vaddr":6442865808,"@id":"RtlDeleteFunctionTable"}
 {"/rva":446464,"/size":32,"/vaddr":6442897408,"@id":"RtlGetCurrentTransaction"}
@@ -14,8 +14,8 @@
 {"/rva":374240,"/size":320,"/vaddr":6442825184,"@id":"RtlLookupAtomInAtomTable"}
 {"/rva":545744,"/size":0,"/vaddr":6442996688,"@id":"RtlWow64EnableFsRedirection"}
 {"/rva":459232,"/size":244,"/vaddr":6442910176,"@id":"RtlpAffinitizeSegmentInfoForBucket"}
-{"/rva":938384,"/size":320,"/vaddr":6443389328,"@id":"RtlpCompareKnownAces"}
-{"/rva":1053544,"/size":120,"/vaddr":6443504488,"@id":"RtlpGetModifiedProcessCookie"}
+{"/rva":938352,"/size":320,"/vaddr":6443389296,"@id":"RtlpCompareKnownAces"}
+{"/rva":1053496,"/size":120,"/vaddr":6443504440,"@id":"RtlpGetModifiedProcessCookie"}
 {"/rva":466772,"/size":236,"/vaddr":6442917716,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/procedure_size":37,"/rva":671683,"/size":37,"/vaddr":6443122627,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/rva":128240,"/size":3536,"/vaddr":6442579184,"@id":"RtlpWalkFrameChain"}

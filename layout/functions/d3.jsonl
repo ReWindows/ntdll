@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":657376,"/size":16,"@id":"DbgBreakPointWithStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449828,"/size":68,"@id":"GetResourceDirectoryEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":930172,"/size":68,"@id":"LdrpResSetFilePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":930140,"/size":68,"@id":"LdrpResSetFilePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":642528,"/size":32,"@id":"NtMapUserPhysicalPagesScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653840,"/size":32,"@id":"NtRecoverTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655664,"/size":32,"@id":"NtSetLowEventPair"}
@@ -11,11 +11,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490272,"/size":28,"@id":"RtlLengthRequiredSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567088,"/size":32,"@id":"RtlNormalizeProcessParams"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673715,"/size":30,"@id":"RtlRegisterWait$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":900768,"/size":997,"@id":"RtlReportExceptionHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900736,"/size":997,"@id":"RtlReportExceptionHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679839,"/size":26,"@id":"RtlUpdateTimer$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84340,"/size":332,"@id":"RtlpAddKnownAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031084,"/size":260,"@id":"RtlpCtContextInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1091876,"/size":156,"@id":"RtlpHpUnlockHeapForCloning"}
-{"/cfg_edges":[],"/instructions":[],"/rva":945691,"/size":27,"@id":"RtlpPossibleDeadlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031036,"/size":260,"@id":"RtlpCtContextInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1091828,"/size":156,"@id":"RtlpHpUnlockHeapForCloning"}
+{"/cfg_edges":[],"/instructions":[],"/rva":945659,"/size":27,"@id":"RtlpPossibleDeadlock$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675058,"/size":29,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602144,"/size":112,"@id":"__GSHandlerCheckCommon"}

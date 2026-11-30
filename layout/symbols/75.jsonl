@@ -9,10 +9,10 @@
 {"/rva":1150272,"/size":0,"/vaddr":6443601216,"@id":"RtlDecompressBufferProcs"}
 {"/rva":134540,"/size":144,"/vaddr":6442585484,"@id":"RtlInsertInvertedFunctionTable"}
 {"/rva":512000,"/size":32,"/vaddr":6442962944,"@id":"RtlIsThreadWithinLoaderCallout"}
-{"/rva":979360,"/size":128,"/vaddr":6443430304,"@id":"RtlMultipleAllocateHeap"}
+{"/rva":979312,"/size":128,"/vaddr":6443430256,"@id":"RtlMultipleAllocateHeap"}
 {"/rva":290460,"/size":80,"/vaddr":6442741404,"@id":"RtlpHpExtrasMove"}
-{"/rva":1045408,"/size":232,"/vaddr":6443496352,"@id":"RtlpRefreshCachedUILanguage"}
-{"/rva":1028340,"/size":220,"/vaddr":6443479284,"@id":"RtlpStdExtendUpperWatermark"}
+{"/rva":1045360,"/size":232,"/vaddr":6443496304,"@id":"RtlpRefreshCachedUILanguage"}
+{"/rva":1028292,"/size":220,"/vaddr":6443479236,"@id":"RtlpStdExtendUpperWatermark"}
 {"/rva":1147824,"/size":0,"/vaddr":6443598768,"@id":"TppSimplepCleanupGroupMemberVFuncs"}
 {"/rva":525408,"/size":0,"/vaddr":6442976352,"@id":"WinSqmSetDWORD64"}
 {"/rva":644064,"/size":32,"/vaddr":6443095008,"@id":"ZwOpenFile"}

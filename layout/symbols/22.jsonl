@@ -11,9 +11,9 @@
 {"/rva":659216,"/size":240,"/vaddr":6443110160,"@id":"RtlCaptureContext2"}
 {"/rva":1278192,"/size":0,"/vaddr":6443729136,"@id":"RtlFatIllegalTable"}
 {"/rva":543776,"/size":32,"/vaddr":6442994720,"@id":"RtlFindMostSignificantBit"}
-{"/rva":961920,"/size":32,"/vaddr":6443412864,"@id":"RtlGetSystemBootStatusEx"}
-{"/rva":1013424,"/size":924,"/vaddr":6443464368,"@id":"RtlHeapTrkInitialize"}
-{"/rva":1024560,"/size":136,"/vaddr":6443475504,"@id":"RtlIsNormalizedString"}
+{"/rva":961888,"/size":32,"/vaddr":6443412832,"@id":"RtlGetSystemBootStatusEx"}
+{"/rva":1013376,"/size":924,"/vaddr":6443464320,"@id":"RtlHeapTrkInitialize"}
+{"/rva":1024512,"/size":136,"/vaddr":6443475456,"@id":"RtlIsNormalizedString"}
 {"/rva":65552,"/size":96,"/vaddr":6442516496,"@id":"RtlSetOwnerSecurityDescriptor"}
 {"/rva":419472,"/size":128,"/vaddr":6442870416,"@id":"RtlWow64GetCurrentCpuArea"}
 {"/rva":1459048,"/size":0,"/vaddr":6443909992,"@id":"RtlpDllSearchPath"}
@@ -24,7 +24,7 @@
 {"/rva":535940,"/size":92,"/vaddr":6442986884,"@id":"RtlpTpTimerQueueRundown"}
 {"/rva":525408,"/size":0,"/vaddr":6442976352,"@id":"RtlpWaitForCriticalSection"}
 {"/rva":203680,"/size":248,"/vaddr":6442654624,"@id":"TpAllocTimer"}
-{"/rva":1109392,"/size":48,"/vaddr":6443560336,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/rva":1109344,"/size":48,"/vaddr":6443560288,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/procedure_size":76,"/rva":674874,"/size":76,"/vaddr":6443125818,"@id":"TpSimpleTryPost$fin$1"}
 {"/rva":649296,"/size":32,"/vaddr":6443100240,"@id":"ZwDrawText"}
 {"/rva":1229217,"/size":0,"/vaddr":6443680161,"@id":"_TraceLoggingMetadataEnd"}

@@ -4,16 +4,16 @@
 {"/rva":1164768,"/size":0,"/vaddr":6443615712,"@id":"??_C@_1BI@HJOCIGHC@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAI?$AAd@"}
 {"/rva":1169720,"/size":0,"/vaddr":6443620664,"@id":"??_C@_1CO@CCNEFJGB@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAC?$AAC?$AAo?$AAn?$AAf@"}
 {"/rva":1170400,"/size":0,"/vaddr":6443621344,"@id":"GuidFormat"}
-{"/rva":869976,"/size":204,"/vaddr":6443320920,"@id":"LdrpIsSubstringFound"}
+{"/rva":869944,"/size":204,"/vaddr":6443320888,"@id":"LdrpIsSubstringFound"}
 {"/rva":518692,"/size":92,"/vaddr":6442969636,"@id":"LdrpLogError"}
 {"/rva":651600,"/size":0,"/vaddr":6443102544,"@id":"NtOpenMutant"}
 {"/rva":656912,"/size":0,"/vaddr":6443107856,"@id":"NtUnlockVirtualMemory"}
 {"/rva":419120,"/size":352,"/vaddr":6442870064,"@id":"RtlCopyContext"}
 {"/rva":299424,"/size":3388,"/vaddr":6442750368,"@id":"RtlCreateHeap"}
 {"/rva":551648,"/size":464,"/vaddr":6443002592,"@id":"RtlExpandHashTable"}
-{"/rva":955104,"/size":848,"/vaddr":6443406048,"@id":"RtlFindClearBits"}
+{"/rva":955072,"/size":848,"/vaddr":6443406016,"@id":"RtlFindClearBits"}
 {"/rva":545328,"/size":44,"/vaddr":6442996272,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/procedure_size":100,"/rva":908636,"/size":100,"/vaddr":6443359580,"@id":"RtlWideCharArrayCopyStringWorker#1"}
+{"/procedure_size":92,"/rva":438500,"/size":92,"/vaddr":6442889444,"@id":"RtlWideCharArrayCopyStringWorker#1"}
 {"/rva":564176,"/size":64,"/vaddr":6443015120,"@id":"RtlpNtCreateKey"}
 {"/rva":494176,"/size":96,"/vaddr":6442945120,"@id":"TpAlpcRegisterCompletionList"}
 {"/rva":403280,"/size":112,"/vaddr":6442854224,"@id":"TpCancelAsyncIoOperation"}
@@ -21,4 +21,4 @@
 {"/rva":644832,"/size":32,"/vaddr":6443095776,"@id":"ZwFlushBuffersFile"}
 {"/rva":652304,"/size":32,"/vaddr":6443103248,"@id":"ZwPropagationComplete"}
 {"/rva":631852,"/size":160,"/vaddr":6443082796,"@id":"_sinput_s"}
-{"/procedure_size":333,"/rva":910960,"/size":333,"/vaddr":6443361904,"@id":"sxsisol_RespectDotLocal"}
+{"/procedure_size":333,"/rva":910928,"/size":333,"/vaddr":6443361872,"@id":"sxsisol_RespectDotLocal"}

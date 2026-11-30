@@ -1,7 +1,7 @@
 {"/rva":1237712,"/size":0,"/vaddr":6443688656,"@id":"??_C@_1CM@OODOIMLG@?$AAC?$AAW?$AAD?$AAI?$AAl?$AAl?$AAe?$AAg?$AAa?$AAl?$AAI?$AAn?$AAD?$AAL?$AAL@"}
 {"/rva":1169568,"/size":0,"/vaddr":6443620512,"@id":"??_C@_1EC@PPAOAPLC@?$AAR?$AAt?$AAl?$AAp?$AAR?$AAe?$AAs?$AAU?$AAl?$AAt?$AAi?$AAm?$AAa?$AAt?$AAe@"}
 {"/rva":1190496,"/size":0,"/vaddr":6443641440,"@id":"??_C@_1FA@CKFDAPMK@?$AAH?$AAe?$AAa?$AAp?$AAP?$AAa?$AAd?$AAd?$AAi?$AAn?$AAg?$AAA?$AAn?$AAd?$AAL@"}
-{"/rva":892256,"/size":172,"/vaddr":6443343200,"@id":"AVrfpEnableVerifierOptions"}
+{"/rva":892224,"/size":172,"/vaddr":6443343168,"@id":"AVrfpEnableVerifierOptions"}
 {"/rva":137072,"/size":40,"/vaddr":6442588016,"@id":"LdrGetDllHandle"}
 {"/rva":82504,"/size":528,"/vaddr":6442533448,"@id":"LdrpConvertLangFallbackListToMultiSz"}
 {"/rva":535048,"/size":120,"/vaddr":6442985992,"@id":"LdrpLogDllRelocationEtwEvent"}
@@ -9,9 +9,9 @@
 {"/rva":646608,"/size":0,"/vaddr":6443097552,"@id":"NtAlpcImpersonateClientContainerOfPort"}
 {"/rva":644384,"/size":0,"/vaddr":6443095328,"@id":"NtQueryAttributesFile"}
 {"/rva":657232,"/size":0,"/vaddr":6443108176,"@id":"NtWaitLowEventPair"}
-{"/rva":847264,"/size":16,"/vaddr":6443298208,"@id":"RtlGetUnloadEventTrace"}
-{"/rva":953888,"/size":96,"/vaddr":6443404832,"@id":"RtlUpperString"}
-{"/rva":1011280,"/size":164,"/vaddr":6443462224,"@id":"RtlpGetLocaleDataKey"}
+{"/rva":847232,"/size":16,"/vaddr":6443298176,"@id":"RtlGetUnloadEventTrace"}
+{"/rva":953856,"/size":96,"/vaddr":6443404800,"@id":"RtlUpperString"}
+{"/rva":1011232,"/size":164,"/vaddr":6443462176,"@id":"RtlpGetLocaleDataKey"}
 {"/rva":296980,"/size":144,"/vaddr":6442747924,"@id":"RtlpHpLfhBucketUpdateStats"}
 {"/rva":291696,"/size":288,"/vaddr":6442742640,"@id":"RtlpHpSegLfhVsCommit"}
 {"/rva":315128,"/size":168,"/vaddr":6442766072,"@id":"RtlpHpVaMgrCtxAllocatorFind"}
