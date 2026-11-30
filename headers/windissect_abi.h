@@ -709,7 +709,7 @@ inline constexpr FieldLayout fields[] = {
     {"<unnamed-tag>", "EnableImportAddressFilter", 4221U, 0ULL, false},
     {"<unnamed-tag>", "AuditImportAddressFilter", 4668U, 0ULL, false},
     {"<unnamed-tag>", "DisablePageCombine", 4669U, 0ULL, false},
-    {"<unnamed-tag>", "MemoryDisambiguationDisable", 4670U, 0ULL, false},
+    {"<unnamed-tag>", "SpeculativeStoreBypassDisable", 4670U, 0ULL, false},
     {"<unnamed-tag>", "MasterIrp", 5121U, 0ULL, false},
     {"<unnamed-tag>", "IrpCount", 18U, 0ULL, false},
     {"<unnamed-tag>", "SystemBuffer", 1539U, 0ULL, false},
