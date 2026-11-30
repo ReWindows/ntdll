@@ -11,5 +11,6 @@
 {"@id":"RtlRestoreContext","symbol_ids":["RtlRestoreContext"]}
 {"@id":"RtlRestoreLastWin32Error","symbol_ids":["RtlRestoreLastWin32Error","RtlSetLastWin32Error"]}
 {"@id":"RtlpComputeMergedAcl2","symbol_ids":["RtlpComputeMergedAcl2"]}
+{"@id":"RtlpProtectInvertedFunctionTable","symbol_ids":["RtlpProtectInvertedFunctionTable"]}
 {"@id":"RtlpTpIoCallback","symbol_ids":["RtlpTpIoCallback"]}
 {"@id":"TpReleaseAlpcCompletion","symbol_ids":["TpReleaseAlpcCompletion"]}
