@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":437416,"/size":56,"@id":"LdrpFreeReplacedModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281932,"/size":280,"@id":"LdrpLoadDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":210720,"/size":64,"@id":"LdrpXfgCheckRoutineCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673904,"/size":32,"@id":"NtAddDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676944,"/size":32,"@id":"NtCreateToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672160,"/size":32,"@id":"NtDelayExecution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684080,"/size":32,"@id":"NtSetInformationVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685424,"/size":32,"@id":"NtUnloadKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685744,"/size":32,"@id":"NtWaitForDebugEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":987648,"/size":288,"@id":"PfxInsertPrefix"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674032,"/size":32,"@id":"NtAddDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677072,"/size":32,"@id":"NtCreateToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672288,"/size":32,"@id":"NtDelayExecution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684208,"/size":32,"@id":"NtSetInformationVirtualMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685552,"/size":32,"@id":"NtUnloadKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685872,"/size":32,"@id":"NtWaitForDebugEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987776,"/size":288,"@id":"PfxInsertPrefix"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477776,"/size":264,"@id":"RtlAllocateAndInitializeSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474256,"/size":112,"@id":"RtlGuardCheckImageBase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564192,"/size":224,"@id":"RtlSetEnvironmentStrings"}
@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147988,"/size":92,"@id":"RtlpHpReAllocWithExceptionProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580252,"/size":100,"@id":"RtlpQueryDiskSpeedPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370980,"/size":1264,"@id":"RtlpWnfWalkUserSubscriptionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707123,"/size":29,"@id":"TpAllocPoolInternal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707251,"/size":29,"@id":"TpAllocPoolInternal$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":551564,"/size":272,"@id":"TppPoolpFree"}
