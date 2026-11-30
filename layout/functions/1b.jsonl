@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1027092,"/size":28,"@id":"EtwpProcessInternalNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749040,"/size":32,"@id":"LdrQueryModuleInfoLocalLoaderUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758228,"/size":444,"@id":"LdrpLoadWow64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450016,"/size":32,"@id":"NtRequestWaitReplyPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449376,"/size":32,"@id":"NtSetEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448720,"/size":16,"@id":"NtdllFilteredProcessRedirectingWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448480,"/size":16,"@id":"NtdllGhostWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1450224,"/size":32,"@id":"NtRequestWaitReplyPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449584,"/size":32,"@id":"NtSetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448928,"/size":16,"@id":"NtdllFilteredProcessRedirectingWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448688,"/size":16,"@id":"NtdllGhostWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1025312,"/size":32,"@id":"RtlCopyMappedMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1380684,"/size":48,"@id":"RtlFcpCompareFeatureToFeature"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1380892,"/size":48,"@id":"RtlFcpCompareFeatureToFeature"}
 {"/cfg_edges":[],"/instructions":[],"/rva":955632,"/size":16,"@id":"RtlInitializeConditionVariable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":910896,"/size":800,"@id":"RtlInstallFunctionTableCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1130336,"/size":96,"@id":"RtlIsPartialPlaceholderFileHandle"}
@@ -16,7 +16,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":281472,"/size":192,"@id":"RtlReleaseActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515724,"/size":84,"@id":"RtlpFreeTebLanguageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1167680,"/size":124,"@id":"RtlpHpVaMgrCtxCommit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1349640,"/size":116,"@id":"RtlpMuiRegGetString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1349848,"/size":116,"@id":"RtlpMuiRegGetString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":786064,"/size":592,"@id":"RtlpTimeToTimeFieldsNoLeapSeconds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1476544,"/size":512,"@id":"__memset_spec_alt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1476736,"/size":512,"@id":"__memset_spec_alt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1210288,"/size":64,"@id":"tolower"}

@@ -6,12 +6,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29088,"/size":168,"@id":"LdrGetDllHandleByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1174500,"/size":48,"@id":"LdrpIncludeAlternateForwarders"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478812,"/size":68,"@id":"LdrpUpdateStatistics"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452624,"/size":32,"@id":"NtAllocateReserveObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452832,"/size":32,"@id":"NtAllocateReserveObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":847040,"/size":208,"@id":"RtlAbPostRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":896816,"/size":16,"@id":"RtlInitializeBitMapEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666144,"/size":172,"@id":"RtlIsValidLocaleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1124512,"/size":36,"@id":"RtlUnsubscribeWnfNotificationWithCompletionCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1489808,"/size":20,"@id":"RtlpEnsureLiveDeadListsInitialized$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1490000,"/size":20,"@id":"RtlpEnsureLiveDeadListsInitialized$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669560,"/size":200,"@id":"RtlpGetAlternateCodePage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227812,"/size":60,"@id":"RtlpHpAllocateHeapBackend"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377776,"/size":944,"@id":"RtlpHpLfhSubsegmentDelayFreeProcess"}
@@ -20,4 +20,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435696,"/size":240,"@id":"RtlpVerCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1190208,"/size":16,"@id":"_strnicmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1187456,"/size":32,"@id":"_ui64toa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1385884,"/size":52,"@id":"inflateReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1386092,"/size":52,"@id":"inflateReset"}

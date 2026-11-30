@@ -4,8 +4,8 @@
 {"/rva":1130608,"/size":32,"/vaddr":6443581552,"@id":"AlpcUnregisterCompletionList"}
 {"/rva":413056,"/size":1280,"/vaddr":6442864000,"@id":"EtwpInitLoggerContext"}
 {"/rva":553008,"/size":896,"/vaddr":6443003952,"@id":"EtwpTraceUmEvent"}
-{"/rva":1645844,"/size":0,"/vaddr":6444096788,"@id":"Feature_Arm64RestoreRegistersAroundDllMain_logged_traits"}
-{"/procedure_size":26,"/rva":1484420,"/size":26,"/vaddr":6443935364,"@id":"LdrShutdownThread$fin$1"}
+{"/rva":1645852,"/size":0,"/vaddr":6444096796,"@id":"Feature_Arm64RestoreRegistersAroundDllMain_logged_traits"}
+{"/procedure_size":26,"/rva":1484612,"/size":26,"/vaddr":6443935556,"@id":"LdrShutdownThread$fin$1"}
 {"/rva":1257780,"/size":76,"/vaddr":6443708724,"@id":"LdrpEnclaveFreeModule"}
 {"/rva":1909904,"/size":0,"/vaddr":6444360848,"@id":"LdrpForkConditionVariable"}
 {"/rva":767576,"/size":216,"/vaddr":6443218520,"@id":"LdrpInitializationComplete"}
@@ -25,5 +25,5 @@
 {"/rva":1169588,"/size":52,"/vaddr":6443620532,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":1164452,"/size":332,"/vaddr":6443615396,"@id":"RtlpHpVsContextHandleContention"}
 {"/rva":1098304,"/size":0,"/vaddr":6443549248,"@id":"SwitchedRtlGetVersion_Current"}
-{"/procedure_size":30,"/rva":1487425,"/size":30,"/vaddr":6443938369,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/procedure_size":30,"/rva":1487617,"/size":30,"/vaddr":6443938561,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
 {"/rva":1170100,"/size":332,"/vaddr":6443621044,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}

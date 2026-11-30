@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1018280,"/size":66,"@id":"LZ4HC_reverseCountPattern"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26064,"/size":176,"@id":"LdrpHashUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014164,"/size":140,"@id":"LdrpInitializeSmtDelayedSleepQueryRegistry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1457136,"/size":32,"@id":"NtGetNextThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1460624,"/size":32,"@id":"NtQuerySystemInformationEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1457344,"/size":32,"@id":"NtGetNextThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1460832,"/size":32,"@id":"NtQuerySystemInformationEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1265392,"/size":672,"@id":"RtlComputeImportTableHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1029456,"/size":392,"@id":"RtlDeleteTimerQueueEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1118672,"/size":16,"@id":"RtlEqualWnfChangeStamps"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":329656,"/size":92,"@id":"RtlpInitializeSegmentInfoForBucket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525040,"/size":672,"@id":"RtlpMUIRegPatchLicenseInfortmation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779060,"/size":176,"@id":"RtlpSetRequestedFrontEndHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1486588,"/size":76,"@id":"RtlpTpIoAlloc$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1486780,"/size":76,"@id":"RtlpTpIoAlloc$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1503552,"/size":128,"@id":"ScpCfgValidateUserCallTarget_ES"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1186544,"/size":32,"@id":"__isascii"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1424912,"/size":80,"@id":"EtwCreateTraceInstanceId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1425120,"/size":80,"@id":"EtwCreateTraceInstanceId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168368,"/size":1392,"@id":"InitializeTEBUserLangList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452688,"/size":32,"@id":"NtAllocateUserPhysicalPagesEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1451168,"/size":32,"@id":"NtYieldExecution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448672,"/size":16,"@id":"NtdllMDIActivateDlgProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1329512,"/size":252,"@id":"RtlDebugQueryTagHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452896,"/size":32,"@id":"NtAllocateUserPhysicalPagesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451376,"/size":32,"@id":"NtYieldExecution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448880,"/size":16,"@id":"NtdllMDIActivateDlgProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1329720,"/size":252,"@id":"RtlDebugQueryTagHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":838368,"/size":1472,"@id":"RtlDecompressBufferXpressHuff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":942224,"/size":528,"@id":"RtlDeleteFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":996368,"/size":928,"@id":"RtlFindSetBitsEx"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1035812,"/size":120,"@id":"RtlpGetModifiedProcessCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382912,"/size":656,"@id":"RtlpHpLfhOwnerMoveSubsegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385360,"/size":560,"@id":"RtlpHpLfhPrivateSlotListCompact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1477840,"/size":21,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1478032,"/size":21,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61328,"/size":1088,"@id":"RtlpWalkFrameChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1221008,"/size":16,"@id":"_controlfp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1231792,"/size":32,"@id":"_ui64tow_s"}

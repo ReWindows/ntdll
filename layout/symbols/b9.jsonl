@@ -1,4 +1,4 @@
-{"/rva":1649816,"/size":0,"/vaddr":6444100760,"@id":"??_C@_0DK@GIBJEKFG@Just?5reallocated?5block?5at?5?$CFp?5to@"}
+{"/rva":1649768,"/size":0,"/vaddr":6444100712,"@id":"??_C@_0DK@GIBJEKFG@Just?5reallocated?5block?5at?5?$CFp?5to@"}
 {"/rva":1643376,"/size":0,"/vaddr":6444094320,"@id":"??_C@_0GF@KJOPMKPI@RtlpLocateActivationContextSect@"}
 {"/rva":1574688,"/size":0,"/vaddr":6444025632,"@id":"??_C@_1EA@KEFFBOME@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAP?$AAr?$AAo?$AAd?$AAu?$AAc?$AAt?$AAI@"}
 {"/rva":1553088,"/size":0,"/vaddr":6444004032,"@id":"??_C@_1HG@DLPFCGIL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
@@ -8,15 +8,15 @@
 {"/rva":725136,"/size":480,"/vaddr":6443176080,"@id":"LdrpAllocatePlaceHolder"}
 {"/rva":626256,"/size":568,"/vaddr":6443077200,"@id":"LdrpFindLoadedDllInternal"}
 {"/procedure_size":164,"/rva":742768,"/size":164,"/vaddr":6443193712,"@id":"LdrpReadMemory"}
-{"/rva":1450560,"/size":0,"/vaddr":6443901504,"@id":"NtOpenFile"}
-{"/rva":1459440,"/size":0,"/vaddr":6443910384,"@id":"NtQueryAuxiliaryCounterFrequency"}
-{"/rva":1461584,"/size":0,"/vaddr":6443912528,"@id":"NtRollbackComplete"}
+{"/rva":1450768,"/size":0,"/vaddr":6443901712,"@id":"NtOpenFile"}
+{"/rva":1459648,"/size":0,"/vaddr":6443910592,"@id":"NtQueryAuxiliaryCounterFrequency"}
+{"/rva":1461792,"/size":0,"/vaddr":6443912736,"@id":"NtRollbackComplete"}
 {"/rva":1126688,"/size":560,"/vaddr":6443577632,"@id":"PssNtFreeRemoteSnapshot"}
 {"/rva":1173436,"/size":296,"/vaddr":6443624380,"@id":"RtlGetImageEnclaveConfig"}
 {"/rva":878448,"/size":240,"/vaddr":6443329392,"@id":"RtlHashUnicodeString"}
 {"/rva":730656,"/size":192,"/vaddr":6443181600,"@id":"RtlMultiByteToUnicodeSize"}
 {"/rva":967096,"/size":120,"/vaddr":6443418040,"@id":"RtlStringCbLengthW"}
-{"/rva":1343312,"/size":128,"/vaddr":6443794256,"@id":"RtlTraceDatabaseAdd"}
+{"/rva":1343520,"/size":128,"/vaddr":6443794464,"@id":"RtlTraceDatabaseAdd"}
 {"/rva":572864,"/size":156,"/vaddr":6443023808,"@id":"RtlUnlockMemoryZone"}
 {"/rva":1024992,"/size":272,"/vaddr":6443475936,"@id":"RtlUpdateTimer"}
 {"/rva":902068,"/size":76,"/vaddr":6443353012,"@id":"RtlpCopyLegacyContext"}
@@ -27,5 +27,5 @@
 {"/rva":606656,"/size":2224,"/vaddr":6443057600,"@id":"RtlpWalkLFHBlock"}
 {"/rva":1522408,"/size":0,"/vaddr":6443973352,"@id":"RtlpWin32NtUncRoot"}
 {"/rva":888380,"/size":116,"/vaddr":6443339324,"@id":"TppAlpcpValidateAlpc"}
-{"/rva":1460784,"/size":32,"/vaddr":6443911728,"@id":"ZwQueueApcThreadEx2"}
-{"/procedure_size":57,"/rva":1386236,"/size":57,"/vaddr":6443837180,"@id":"inflateStateCheck"}
+{"/rva":1460992,"/size":32,"/vaddr":6443911936,"@id":"ZwQueueApcThreadEx2"}
+{"/procedure_size":57,"/rva":1386444,"/size":57,"/vaddr":6443837388,"@id":"inflateStateCheck"}

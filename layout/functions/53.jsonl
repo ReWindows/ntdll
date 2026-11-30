@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1172756,"/size":88,"@id":"AVrfpClearVerifiedExports"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715408,"/size":64,"@id":"LdrQueryImageFileExecutionOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724644,"/size":248,"@id":"LdrpFindOrPrepareEnclaveModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1450912,"/size":32,"@id":"NtClearEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1464016,"/size":32,"@id":"NtUmsThreadYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451120,"/size":32,"@id":"NtClearEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1464224,"/size":32,"@id":"NtUmsThreadYield"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834640,"/size":544,"@id":"RtlAnsiCharToUnicodeChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1296528,"/size":896,"@id":"RtlFindClearBitsAndSetEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1296736,"/size":896,"@id":"RtlFindClearBitsAndSetEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":997312,"/size":272,"@id":"RtlSetSearchPathMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281664,"/size":448,"@id":"RtlpFindNextActivationContextSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217812,"/size":76,"@id":"RtlpFreeHeapMetadata"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":211404,"/size":148,"@id":"RtlpHpLfhBucketCleanup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219508,"/size":64,"@id":"RtlpHpVsSubsegmentFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7024,"/size":768,"@id":"RtlpReferenceCurrentDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1326184,"/size":200,"@id":"RtlpValidateContextFlags2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1326392,"/size":200,"@id":"RtlpValidateContextFlags2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582844,"/size":180,"@id":"SignalStartWerSvc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1217048,"/size":81,"@id":"write_multi_char"}

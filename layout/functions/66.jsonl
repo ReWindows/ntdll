@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1450528,"/size":32,"@id":"NtEnumerateKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1456432,"/size":32,"@id":"NtExtendSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461264,"/size":32,"@id":"NtRenameTransactionManager"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1463824,"/size":32,"@id":"NtTerminateJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1481934,"/size":26,"@id":"RtlDeregisterWaitEx$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1450736,"/size":32,"@id":"NtEnumerateKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1456640,"/size":32,"@id":"NtExtendSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1461472,"/size":32,"@id":"NtRenameTransactionManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1464032,"/size":32,"@id":"NtTerminateJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1482126,"/size":26,"@id":"RtlDeregisterWaitEx$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1034320,"/size":32,"@id":"RtlLogStackTrace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1342384,"/size":96,"@id":"RtlRcuReadUnlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1342592,"/size":96,"@id":"RtlRcuReadUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637664,"/size":96,"@id":"RtlUnsubscribeWnfStateChangeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1010208,"/size":80,"@id":"RtlpGetStackTraceAddressEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131108,"/size":652,"@id":"RtlpHpFreeHeapSlow"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216192,"/size":320,"@id":"RtlpHpLfhSubsegmentConstructCommitState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1491520,"/size":64,"@id":"ScpCfgHandleInvalidCallTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1134656,"/size":16,"@id":"WinSqmStartSession"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1400104,"/size":119,"@id":"bi_flush"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1400312,"/size":119,"@id":"bi_flush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1210960,"/size":288,"@id":"wcslen"}

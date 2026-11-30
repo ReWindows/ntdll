@@ -3,12 +3,12 @@
 {"/rva":1675056,"/size":0,"/vaddr":6444126000,"@id":"??_C@_0CF@DGDMADCD@invalid?5code?5?9?9?5missing?5end?9of?9@"}
 {"/rva":1548480,"/size":0,"/vaddr":6443999424,"@id":"??_C@_0EA@OEHGPMAN@?$FL?$CFx?4?$CFx?$FN?5SXS?3?5?$CFs?5?9?5Relative?5redi@"}
 {"/rva":1670288,"/size":0,"/vaddr":6444121232,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt@"}
-{"/rva":1425496,"/size":372,"/vaddr":6443876440,"@id":"EtwpBufferingModeFlush"}
-{"/rva":1913960,"/size":0,"/vaddr":6444364904,"@id":"EtwpMaxLoggers"}
+{"/rva":1425704,"/size":372,"/vaddr":6443876648,"@id":"EtwpBufferingModeFlush"}
+{"/rva":1913964,"/size":0,"/vaddr":6444364908,"@id":"EtwpMaxLoggers"}
 {"/rva":915440,"/size":160,"/vaddr":6443366384,"@id":"LZNT1FindMatchMaximum"}
 {"/rva":294576,"/size":528,"/vaddr":6442745520,"@id":"LdrUnloadAlternateResourceModuleEx"}
 {"/rva":907840,"/size":80,"/vaddr":6443358784,"@id":"LdrpShouldModuleImportBeRedirected"}
-{"/rva":1444272,"/size":36,"/vaddr":6443895216,"@id":"LibLoaderTelemetryInitOnce"}
+{"/rva":1444480,"/size":36,"/vaddr":6443895424,"@id":"LibLoaderTelemetryInitOnce"}
 {"/rva":1914872,"/size":0,"/vaddr":6444365816,"@id":"NormalizationListLock"}
 {"/rva":1019920,"/size":96,"/vaddr":6443470864,"@id":"RtlCrc32"}
 {"/rva":821744,"/size":96,"/vaddr":6443272688,"@id":"RtlRealSuccessor"}
@@ -16,8 +16,8 @@
 {"/rva":1089888,"/size":32,"/vaddr":6443540832,"@id":"RtlpGetCurrentProcessorNumberExUninitialized"}
 {"/rva":1499584,"/size":128,"/vaddr":6443950528,"@id":"ScpCfgValidateUserCallTargetES_Nop"}
 {"/rva":1131780,"/size":76,"/vaddr":6443582724,"@id":"WerpSetProcessFaultInformation"}
-{"/rva":1458320,"/size":32,"/vaddr":6443909264,"@id":"ZwOpenCpuPartition"}
-{"/rva":1461424,"/size":32,"/vaddr":6443912368,"@id":"ZwResetEvent"}
+{"/rva":1458528,"/size":32,"/vaddr":6443909472,"@id":"ZwOpenCpuPartition"}
+{"/rva":1461632,"/size":32,"/vaddr":6443912576,"@id":"ZwResetEvent"}
 {"/rva":1620256,"/size":0,"/vaddr":6444071200,"@id":"__real@3ff8000000000000"}
 {"/rva":1620296,"/size":0,"/vaddr":6444071240,"@id":"__real@bff0000000000000"}
 {"/rva":1231696,"/size":48,"/vaddr":6443682640,"@id":"_i64tow_s"}

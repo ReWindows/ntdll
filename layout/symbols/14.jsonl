@@ -6,12 +6,12 @@
 {"/rva":1019072,"/size":384,"/vaddr":6443470016,"@id":"AppModelPolicy_GetPolicy_Internal"}
 {"/procedure_size":8,"/rva":1206216,"/size":8,"/vaddr":6443657160,"@id":"GetTInputFnL"}
 {"/rva":1888144,"/size":0,"/vaddr":6444339088,"@id":"GlobalRtlNlsState"}
-{"/procedure_size":71,"/rva":1485936,"/size":71,"/vaddr":6443936880,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
+{"/procedure_size":71,"/rva":1486128,"/size":71,"/vaddr":6443937072,"@id":"LdrQueryProcessModuleInformationEx2$fin$0"}
 {"/rva":615728,"/size":416,"/vaddr":6443066672,"@id":"LdrpDecrementModuleLoadCountEx"}
-{"/rva":1910408,"/size":0,"/vaddr":6444361352,"@id":"LdrpRedirectionCalloutFunc"}
-{"/rva":1910400,"/size":0,"/vaddr":6444361344,"@id":"LdrpRedirectionModule"}
-{"/rva":1339188,"/size":116,"/vaddr":6443790132,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
-{"/rva":1454768,"/size":0,"/vaddr":6443905712,"@id":"NtCreateKeyedEvent"}
+{"/rva":1910424,"/size":0,"/vaddr":6444361368,"@id":"LdrpRedirectionCalloutFunc"}
+{"/rva":1910408,"/size":0,"/vaddr":6444361352,"@id":"LdrpRedirectionModule"}
+{"/rva":1339396,"/size":116,"/vaddr":6443790340,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/rva":1454976,"/size":0,"/vaddr":6443905920,"@id":"NtCreateKeyedEvent"}
 {"/rva":210704,"/size":164,"/vaddr":6442661648,"@id":"RtlClearBits"}
 {"/rva":37552,"/size":96,"/vaddr":6442488496,"@id":"RtlDeleteElementGenericTableAvlEx"}
 {"/rva":9920,"/size":336,"/vaddr":6442460864,"@id":"RtlDoesFileExists_UstrEx"}
@@ -19,7 +19,7 @@
 {"/rva":890144,"/size":0,"/vaddr":6443341088,"@id":"RtlOemStringToUnicodeSize"}
 {"/rva":1008800,"/size":48,"/vaddr":6443459744,"@id":"RtlQueryInformationActiveActivationContext"}
 {"/rva":594032,"/size":1536,"/vaddr":6443044976,"@id":"RtlQueryProcessHeapInformation"}
-{"/rva":1284192,"/size":48,"/vaddr":6443735136,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/rva":1284400,"/size":48,"/vaddr":6443735344,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/rva":1103936,"/size":48,"/vaddr":6443554880,"@id":"RtlSetProxiedProcessId"}
 {"/rva":1254496,"/size":432,"/vaddr":6443705440,"@id":"RtlWow64GetThreadSelectorEntry"}
 {"/rva":205840,"/size":0,"/vaddr":6442656784,"@id":"RtlpFreeEnvBlock"}
@@ -30,6 +30,6 @@
 {"/rva":1100000,"/size":64,"/vaddr":6443550944,"@id":"TpCallbackSetEventOnCompletion"}
 {"/rva":454064,"/size":304,"/vaddr":6442905008,"@id":"TppEnqueueTimer"}
 {"/rva":1134656,"/size":16,"/vaddr":6443585600,"@id":"WinSqmStartSessionForPartner"}
-{"/rva":1451392,"/size":32,"/vaddr":6443902336,"@id":"ZwCreateProcessEx"}
+{"/rva":1451600,"/size":32,"/vaddr":6443902544,"@id":"ZwCreateProcessEx"}
 {"/rva":1916448,"/size":0,"/vaddr":6444367392,"@id":"__ft_g_api_info"}
 {"/procedure_size":143,"/rva":1187920,"/size":143,"/vaddr":6443638864,"@id":"x64tow"}
