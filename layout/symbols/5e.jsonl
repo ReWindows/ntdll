@@ -7,7 +7,7 @@
 {"/rva":1164272,"/size":0,"/vaddr":6443615216,"@id":"LoaderFatalErrorProc"}
 {"/rva":684944,"/size":0,"/vaddr":6443135888,"@id":"NtPropagationComplete"}
 {"/rva":687248,"/size":0,"/vaddr":6443138192,"@id":"NtSerializeBoot"}
-{"/rva":1046096,"/size":136,"/vaddr":6443497040,"@id":"ResCRuntimeUnmapSegment"}
+{"/rva":1046112,"/size":136,"/vaddr":6443497056,"@id":"ResCRuntimeUnmapSegment"}
 {"/rva":315984,"/size":272,"/vaddr":6442766928,"@id":"RtlGuardCheckLongJumpTarget"}
 {"/rva":477152,"/size":256,"/vaddr":6442928096,"@id":"RtlLengthSecurityDescriptor"}
 {"/rva":143120,"/size":96,"/vaddr":6442594064,"@id":"RtlLengthSidAsUnicodeString"}
@@ -16,8 +16,8 @@
 {"/procedure_size":232,"/rva":579720,"/size":232,"/vaddr":6443030664,"@id":"RtlpHeapTrkTrackRemove"}
 {"/rva":31056,"/size":208,"/vaddr":6442482000,"@id":"RtlpLoadMachineUIByPolicy"}
 {"/rva":1388792,"/size":0,"/vaddr":6443839736,"@id":"RtlpSystem32Dirs"}
-{"/rva":892980,"/size":108,"/vaddr":6443343924,"@id":"RtlpWnfETWEventPublish"}
+{"/rva":892996,"/size":108,"/vaddr":6443343940,"@id":"RtlpWnfETWEventPublish"}
 {"/rva":534912,"/size":112,"/vaddr":6442985856,"@id":"TpDisassociateCallback"}
 {"/rva":191476,"/size":60,"/vaddr":6442642420,"@id":"TppCompleteThreadData"}
-{"/rva":1062572,"/size":76,"/vaddr":6443513516,"@id":"_ResCFlushMappedView"}
+{"/rva":1062588,"/size":76,"/vaddr":6443513532,"@id":"_ResCFlushMappedView"}
 {"/rva":652516,"/size":0,"/vaddr":6443103460,"@id":"_filbuf"}

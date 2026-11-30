@@ -4,7 +4,7 @@
 {"/rva":1149232,"/size":0,"/vaddr":6443600176,"@id":"??_C@_1BI@LDOCLPCL@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAI?$AAo?$AAT?$AA?$AA@"}
 {"/rva":1383648,"/size":0,"/vaddr":6443834592,"@id":"AVrfpPageHeapStopData"}
 {"/rva":1387248,"/size":0,"/vaddr":6443838192,"@id":"CsrPortHeap"}
-{"/rva":1037408,"/size":48,"/vaddr":6443488352,"@id":"EtwSetMark"}
+{"/rva":1037424,"/size":48,"/vaddr":6443488368,"@id":"EtwSetMark"}
 {"/rva":171348,"/size":140,"/vaddr":6442622292,"@id":"LdrpCallInitRoutine"}
 {"/rva":1388496,"/size":0,"/vaddr":6443839440,"@id":"LdrpDllDirectory"}
 {"/rva":683600,"/size":0,"/vaddr":6443134544,"@id":"NtLockVirtualMemory"}
@@ -12,8 +12,8 @@
 {"/rva":688752,"/size":0,"/vaddr":6443139696,"@id":"NtShutdownWorkerFactory"}
 {"/rva":380924,"/size":664,"/vaddr":6442831868,"@id":"PsspCaptureHandleInformation"}
 {"/rva":571424,"/size":48,"/vaddr":6443022368,"@id":"RtlAddAuditAccessAceEx"}
-{"/rva":963632,"/size":16,"/vaddr":6443414576,"@id":"RtlCreateHashTableEx"}
-{"/rva":1012556,"/size":190,"/vaddr":6443463500,"@id":"RtlReportCriticalFailure"}
+{"/rva":963648,"/size":16,"/vaddr":6443414592,"@id":"RtlCreateHashTableEx"}
+{"/rva":1012572,"/size":190,"/vaddr":6443463516,"@id":"RtlReportCriticalFailure"}
 {"/rva":557152,"/size":112,"/vaddr":6443008096,"@id":"RtlUnlockBootStatusData"}
 {"/rva":436668,"/size":364,"/vaddr":6442887612,"@id":"RtlpCallVectoredHandlers"}
 {"/rva":182520,"/size":120,"/vaddr":6442633464,"@id":"RtlpFindActivationContextSection_CheckParameters"}

@@ -11,11 +11,11 @@
 {"/rva":331088,"/size":336,"/vaddr":6442782032,"@id":"RtlDeleteTimer"}
 {"/rva":501888,"/size":44,"/vaddr":6442952832,"@id":"RtlDosPathNameToNtPathName_U"}
 {"/rva":558912,"/size":40,"/vaddr":6443009856,"@id":"RtlGetUnloadEventTraceEx"}
-{"/rva":1049104,"/size":32,"/vaddr":6443500048,"@id":"RtlSparseBitmapCtxCheckBit"}
+{"/rva":1049120,"/size":32,"/vaddr":6443500064,"@id":"RtlSparseBitmapCtxCheckBit"}
 {"/rva":518808,"/size":228,"/vaddr":6442969752,"@id":"RtlpCreateHashTable"}
 {"/rva":276472,"/size":296,"/vaddr":6442727416,"@id":"RtlpHpSegAllocSizeInternal"}
 {"/rva":690032,"/size":64,"/vaddr":6443140976,"@id":"RtlpInterlockedPushEntrySList"}
-{"/rva":875936,"/size":120,"/vaddr":6443326880,"@id":"RtlpSetProcessDebugInformationRemote"}
+{"/rva":875952,"/size":120,"/vaddr":6443326896,"@id":"RtlpSetProcessDebugInformationRemote"}
 {"/rva":342640,"/size":104,"/vaddr":6442793584,"@id":"TpReleaseJobNotification"}
 {"/rva":679184,"/size":32,"/vaddr":6443130128,"@id":"ZwAlpcCreatePort"}
 {"/rva":636304,"/size":132,"/vaddr":6443087248,"@id":"wcstombs"}

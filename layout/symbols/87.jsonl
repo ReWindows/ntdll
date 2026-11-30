@@ -5,7 +5,7 @@
 {"/rva":285624,"/size":32,"/vaddr":6442736568,"@id":"LdrpCompareModuleBaseAddresses"}
 {"/rva":681168,"/size":0,"/vaddr":6443132112,"@id":"NtCreateSymbolicLinkObject"}
 {"/rva":682448,"/size":0,"/vaddr":6443133392,"@id":"NtFlushKey"}
-{"/rva":1072212,"/size":92,"/vaddr":6443523156,"@id":"ResCDirectoryPopulate"}
+{"/rva":1072228,"/size":92,"/vaddr":6443523172,"@id":"ResCDirectoryPopulate"}
 {"/rva":436336,"/size":192,"/vaddr":6442887280,"@id":"RtlInitializeCriticalSectionAndSpinCount"}
 {"/procedure_size":55,"/rva":712462,"/size":55,"/vaddr":6443163406,"@id":"RtlOemStringToUnicodeString$fin$0"}
 {"/rva":515792,"/size":96,"/vaddr":6442966736,"@id":"RtlQueryUnbiasedInterruptTime"}
@@ -13,11 +13,11 @@
 {"/rva":1102256,"/size":0,"/vaddr":6443553200,"@id":"RtlpAppPackageAuthority"}
 {"/rva":457404,"/size":148,"/vaddr":6442908348,"@id":"RtlpCommitQueryDebugInfo"}
 {"/rva":85688,"/size":296,"/vaddr":6442536632,"@id":"RtlpCreateSerializationGroup"}
-{"/rva":1015080,"/size":32,"/vaddr":6443466024,"@id":"RtlpHeapHandleError"}
+{"/rva":1015096,"/size":32,"/vaddr":6443466040,"@id":"RtlpHeapHandleError"}
 {"/rva":272876,"/size":252,"/vaddr":6442723820,"@id":"RtlpHpLfhSubsegmentCommitBlock"}
 {"/rva":1389464,"/size":0,"/vaddr":6443840408,"@id":"RtlpHpMetadataHeapInitVar"}
 {"/rva":487064,"/size":32,"/vaddr":6442938008,"@id":"RtlpHpTagMappingComparison"}
-{"/rva":1056400,"/size":116,"/vaddr":6443507344,"@id":"RtlpStackDbEntryCleanup"}
+{"/rva":1056416,"/size":116,"/vaddr":6443507360,"@id":"RtlpStackDbEntryCleanup"}
 {"/rva":578936,"/size":84,"/vaddr":6443029880,"@id":"TppAreNodeWorkersSteadyState"}
 {"/rva":682800,"/size":32,"/vaddr":6443133744,"@id":"ZwGetCurrentProcessorNumberEx"}
 {"/rva":687696,"/size":32,"/vaddr":6443138640,"@id":"ZwSetIRTimer"}

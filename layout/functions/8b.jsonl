@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":853808,"/size":16,"@id":"DbgUiConvertStateChangeStructure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853824,"/size":16,"@id":"DbgUiConvertStateChangeStructure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501616,"/size":188,"@id":"LdrEnumerateLoadedModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5440,"/size":260,"@id":"LdrSetDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187916,"/size":116,"@id":"LdrpAllocateUnicodeString"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":679984,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686192,"/size":32,"@id":"NtQueueApcThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674880,"/size":16,"@id":"NtdllListBoxWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924940,"/size":244,"@id":"RtlFindAceBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924956,"/size":244,"@id":"RtlFindAceBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580464,"/size":16,"@id":"RtlOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547680,"/size":176,"@id":"RtlReleasePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464720,"/size":352,"@id":"RtlSelfRelativeToAbsoluteSD2"}
@@ -21,5 +21,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435872,"/size":36,"@id":"RtlpHpLfhSubsegmentSetOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339952,"/size":112,"@id":"TpReleaseIoCompletion"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712931,"/size":31,"@id":"TppCritSetThread$fin$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040160,"/size":112,"@id":"TppIopCancelPendingCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040176,"/size":112,"@id":"TppIopCancelPendingCallbacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":657856,"/size":144,"@id":"strcpy_s"}

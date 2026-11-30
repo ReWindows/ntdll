@@ -4,7 +4,7 @@
 {"/rva":1379392,"/size":0,"/vaddr":6443830336,"@id":"NlsLeadByteInfoTable"}
 {"/rva":419232,"/size":32,"/vaddr":6442870176,"@id":"RtlDestroyEnvironment"}
 {"/rva":554384,"/size":32,"/vaddr":6443005328,"@id":"RtlFindLeastSignificantBit"}
-{"/rva":963664,"/size":64,"/vaddr":6443414608,"@id":"RtlInitStrongEnumerationHashTable"}
+{"/rva":963680,"/size":64,"/vaddr":6443414624,"@id":"RtlInitStrongEnumerationHashTable"}
 {"/rva":170208,"/size":768,"/vaddr":6442621152,"@id":"RtlMultiByteToUnicodeN"}
 {"/rva":282656,"/size":68,"/vaddr":6442733600,"@id":"RtlSectionTableFromVirtualAddress"}
 {"/rva":581952,"/size":112,"/vaddr":6443032896,"@id":"RtlSetHeapDebuggingInformation"}
@@ -16,5 +16,5 @@
 {"/procedure_size":72,"/rva":524888,"/size":72,"/vaddr":6442975832,"@id":"TimeToDaysAndFraction"}
 {"/rva":526696,"/size":104,"/vaddr":6442977640,"@id":"TppPoolRemoveWorker"}
 {"/rva":687952,"/size":32,"/vaddr":6443138896,"@id":"ZwSetInformationTransaction"}
-{"/rva":1061736,"/size":668,"/vaddr":6443512680,"@id":"_ResCCreateMappingExclusive"}
+{"/rva":1061752,"/size":668,"/vaddr":6443512696,"@id":"_ResCCreateMappingExclusive"}
 {"/rva":392120,"/size":268,"/vaddr":6442843064,"@id":"_ResQueryValueKey"}

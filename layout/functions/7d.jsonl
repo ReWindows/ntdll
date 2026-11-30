@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":17952,"/size":200,"@id":"CsrAllocateCaptureBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850432,"/size":320,"@id":"LdrpAppxGetRemediationRegistryKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850448,"/size":320,"@id":"LdrpAppxGetRemediationRegistryKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520428,"/size":148,"@id":"LdrpSectionTableFromVirtualAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682128,"/size":32,"@id":"NtEnumerateDriverEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675008,"/size":16,"@id":"NtdllGhostWndProc_W"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":443716,"/size":256,"@id":"RtlpGetLengthWithoutLastPathElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708064,"/size":30,"@id":"RtlpHpFreeWithExceptionProtection$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274100,"/size":532,"@id":"RtlpHpLfhSubsegmentDecommitPages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1016844,"/size":500,"@id":"RtlpHpStackTraceAllocRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":985380,"/size":1312,"@id":"RtlpIsNameInExpressionPrivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1016860,"/size":500,"@id":"RtlpHpStackTraceAllocRemove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":985396,"/size":1312,"@id":"RtlpIsNameInExpressionPrivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451740,"/size":44,"@id":"RtlpLockAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674085,"/size":30,"@id":"RtlpLogHeapFailure$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463632,"/size":368,"@id":"RtlpTreeDoubleRotateNodes"}

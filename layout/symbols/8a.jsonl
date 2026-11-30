@@ -4,7 +4,7 @@
 {"/rva":1454681,"/size":0,"/vaddr":6443905625,"@id":"AVrfpEnabled"}
 {"/rva":78640,"/size":148,"/vaddr":6442529584,"@id":"LdrUnlockLoaderLock"}
 {"/rva":273388,"/size":388,"/vaddr":6442724332,"@id":"LdrpGetFromMUIMemCache"}
-{"/rva":862472,"/size":524,"/vaddr":6443313416,"@id":"LdrpInitializeApplicationVerifierPackage"}
+{"/rva":862488,"/size":524,"/vaddr":6443313432,"@id":"LdrpInitializeApplicationVerifierPackage"}
 {"/rva":679152,"/size":0,"/vaddr":6443130096,"@id":"NtAlpcConnectPortEx"}
 {"/rva":680112,"/size":0,"/vaddr":6443131056,"@id":"NtCommitTransaction"}
 {"/rva":685648,"/size":0,"/vaddr":6443136592,"@id":"NtQueryMultipleValueKey"}
@@ -13,13 +13,13 @@
 {"/rva":674688,"/size":16,"/vaddr":6443125632,"@id":"NtdllSwitchWindowProc_W"}
 {"/rva":543424,"/size":384,"/vaddr":6442994368,"@id":"RtlAddAttributeActionToRXact"}
 {"/rva":462192,"/size":616,"/vaddr":6442913136,"@id":"RtlAddGrowableFunctionTable"}
-{"/rva":869904,"/size":112,"/vaddr":6443320848,"@id":"RtlCreateProcessParameters"}
-{"/rva":963216,"/size":152,"/vaddr":6443414160,"@id":"RtlDecompressFragment"}
+{"/rva":869920,"/size":112,"/vaddr":6443320864,"@id":"RtlCreateProcessParameters"}
+{"/rva":963232,"/size":152,"/vaddr":6443414176,"@id":"RtlDecompressFragment"}
 {"/rva":554704,"/size":208,"/vaddr":6443005648,"@id":"RtlSetCurrentEnvironment"}
 {"/rva":79632,"/size":84,"/vaddr":6442530576,"@id":"RtlpPerformHeapMaintenance"}
 {"/rva":328400,"/size":116,"/vaddr":6442779344,"@id":"RtlpTpInitializeData"}
 {"/rva":523184,"/size":208,"/vaddr":6442974128,"@id":"TpAllocCleanupGroup"}
 {"/rva":685136,"/size":32,"/vaddr":6443136080,"@id":"ZwQueryDirectoryObject"}
-{"/rva":1066260,"/size":506,"/vaddr":6443517204,"@id":"_ResFindNextFileW"}
+{"/rva":1066276,"/size":506,"/vaddr":6443517220,"@id":"_ResFindNextFileW"}
 {"/rva":1119312,"/size":0,"/vaddr":6443570256,"@id":"__imp_ZwClose"}
 {"/rva":1119328,"/size":0,"/vaddr":6443570272,"@id":"__imp_ZwCreateKey"}

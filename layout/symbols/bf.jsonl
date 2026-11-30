@@ -8,11 +8,11 @@
 {"/rva":683152,"/size":0,"/vaddr":6443134096,"@id":"NtInitializeNlsFiles"}
 {"/rva":686096,"/size":0,"/vaddr":6443137040,"@id":"NtQueryTimerResolution"}
 {"/rva":116400,"/size":80,"/vaddr":6442567344,"@id":"RtlActivateActivationContext"}
-{"/rva":929872,"/size":16,"/vaddr":6443380816,"@id":"RtlExtendMemoryBlockLookaside"}
+{"/rva":929888,"/size":16,"/vaddr":6443380832,"@id":"RtlExtendMemoryBlockLookaside"}
 {"/rva":467488,"/size":20,"/vaddr":6442918432,"@id":"RtlSubAuthoritySid"}
 {"/rva":552384,"/size":32,"/vaddr":6443003328,"@id":"RtlpInvalidatePathCache"}
 {"/rva":109888,"/size":36,"/vaddr":6442560832,"@id":"RtlpSparseBitmapCtxLockExclusive"}
 {"/rva":342496,"/size":48,"/vaddr":6442793440,"@id":"TpAllocAlpcCompletion"}
-{"/rva":1041200,"/size":64,"/vaddr":6443492144,"@id":"TpCallbackReleaseMutexOnCompletion"}
+{"/rva":1041216,"/size":64,"/vaddr":6443492160,"@id":"TpCallbackReleaseMutexOnCompletion"}
 {"/rva":681136,"/size":32,"/vaddr":6443132080,"@id":"ZwCreateSemaphore"}
 {"/rva":634508,"/size":132,"/vaddr":6443085452,"@id":"_vsprintf_l"}
