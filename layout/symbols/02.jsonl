@@ -3,9 +3,9 @@
 {"/rva":1176256,"/size":0,"/vaddr":6443627200,"@id":"??_C@_0EH@NLPJDNNO@SXS?3?5Activation?5context?5data?5at?5@"}
 {"/rva":1178448,"/size":0,"/vaddr":6443629392,"@id":"??_C@_0IC@FONCJIND@SXS?3?5?$CFs?$CI?$CJ?5passed?5string?5section?5@"}
 {"/rva":1126808,"/size":0,"/vaddr":6443577752,"@id":"??_C@_1CG@NMMNPOME@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAW?$AA6?$AA4?$AA3?$AA2?$AA?$AA@"}
-{"/rva":863376,"/size":64,"/vaddr":6443314320,"@id":"LdrpDoDebuggerBreak"}
+{"/rva":863568,"/size":64,"/vaddr":6443314512,"@id":"LdrpDoDebuggerBreak"}
 {"/rva":1375808,"/size":0,"/vaddr":6443826752,"@id":"NlsUnicodeToMbOemData"}
-{"/rva":691232,"/size":0,"/vaddr":6443142176,"@id":"NtSetInformationTransactionManager"}
+{"/rva":691248,"/size":0,"/vaddr":6443142192,"@id":"NtSetInformationTransactionManager"}
 {"/procedure_size":47,"/rva":26880,"/size":47,"/vaddr":6442477824,"@id":"PsspDumpObject_Semaphore"}
 {"/procedure_size":332,"/rva":652612,"/size":332,"/vaddr":6443103556,"@id":"ReadStringDelimited"}
 {"/rva":587696,"/size":32,"/vaddr":6443038640,"@id":"RtlCompressWorkSpaceSizeLZNT1"}
@@ -18,12 +18,12 @@
 {"/rva":1161264,"/size":0,"/vaddr":6443612208,"@id":"RtlProtectedAccess"}
 {"/rva":997648,"/size":80,"/vaddr":6443448592,"@id":"RtlStackTraceHashFunction"}
 {"/rva":223492,"/size":92,"/vaddr":6442674436,"@id":"RtlpCreateHeapEncoding"}
-{"/rva":676440,"/size":88,"/vaddr":6443127384,"@id":"RtlpTrivialFunction"}
+{"/rva":676444,"/size":88,"/vaddr":6443127388,"@id":"RtlpTrivialFunction"}
 {"/rva":526116,"/size":244,"/vaddr":6442977060,"@id":"RtlpUpdateTEBLanguage"}
 {"/rva":87344,"/size":4580,"/vaddr":6442538288,"@id":"SHATransform"}
 {"/rva":1384389,"/size":0,"/vaddr":6443835333,"@id":"SecurityCookieInitialized"}
 {"/rva":435216,"/size":240,"/vaddr":6442886160,"@id":"TpCallbackSendAlpcMessageOnCompletion"}
 {"/rva":1009776,"/size":88,"/vaddr":6443460720,"@id":"_RtlpMuiRegInitPartialLanguage"}
-{"/rva":677372,"/size":180,"/vaddr":6443128316,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":677388,"/size":180,"/vaddr":6443128332,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":546528,"/size":12,"/vaddr":6442997472,"@id":"_guard_check_icall_nop"}
-{"/rva":661744,"/size":288,"/vaddr":6443112688,"@id":"strtok_s"}
+{"/rva":661760,"/size":288,"/vaddr":6443112704,"@id":"strtok_s"}

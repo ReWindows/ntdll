@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":321872,"/size":256,"@id":"LdrpLangFallbackListAppendNode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686496,"/size":32,"@id":"NtIsSystemResumeAutomatic"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686816,"/size":32,"@id":"NtLockRegistryKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692160,"/size":32,"@id":"NtSubscribeWnfStateChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686512,"/size":32,"@id":"NtIsSystemResumeAutomatic"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686832,"/size":32,"@id":"NtLockRegistryKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692176,"/size":32,"@id":"NtSubscribeWnfStateChange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22596,"/size":653,"@id":"PsspWalkHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92272,"/size":288,"@id":"RtlCreateServiceSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531856,"/size":112,"@id":"RtlImageRvaToVa"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":557924,"/size":60,"@id":"RtlpUnwindOpSlots"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712924,"/size":28,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8484,"/size":92,"@id":"TppETWTimerCancelled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621440,"/size":96,"@id":"_wcsset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621632,"/size":96,"@id":"_wcsset_s"}

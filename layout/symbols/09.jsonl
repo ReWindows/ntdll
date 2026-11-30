@@ -10,7 +10,7 @@
 {"/rva":553112,"/size":104,"/vaddr":6443004056,"@id":"LdrpCorProcessImports"}
 {"/procedure_size":29,"/rva":711039,"/size":29,"/vaddr":6443161983,"@id":"LdrpHandleTlsData$filt$0"}
 {"/rva":492360,"/size":60,"/vaddr":6442943304,"@id":"LdrpInitialize"}
-{"/rva":683296,"/size":0,"/vaddr":6443134240,"@id":"NtCommitEnlistment"}
+{"/rva":683312,"/size":0,"/vaddr":6443134256,"@id":"NtCommitEnlistment"}
 {"/rva":1384848,"/size":0,"/vaddr":6443835792,"@id":"RtlCriticalSectionDebugSList"}
 {"/rva":499044,"/size":92,"/vaddr":6442949988,"@id":"RtlHpQuerySegmentHeapRoutine"}
 {"/rva":145856,"/size":440,"/vaddr":6442596800,"@id":"RtlUnicodeToMultiByteN"}
@@ -19,6 +19,6 @@
 {"/procedure_size":484,"/rva":582492,"/size":484,"/vaddr":6443033436,"@id":"RtlpHeapTrkTrackStack"}
 {"/rva":1006860,"/size":112,"/vaddr":6443457804,"@id":"RtlpMuiRegResizeLanguageList"}
 {"/rva":518904,"/size":136,"/vaddr":6442969848,"@id":"RtlpOpenBaseImageFileOptionsKey"}
-{"/rva":691232,"/size":32,"/vaddr":6443142176,"@id":"ZwSetInformationTransactionManager"}
+{"/rva":691248,"/size":32,"/vaddr":6443142192,"@id":"ZwSetInformationTransactionManager"}
 {"/rva":1114520,"/size":0,"/vaddr":6443565464,"@id":"__real@3fe45f306dc9c883"}
 {"/rva":638496,"/size":48,"/vaddr":6443089440,"@id":"wcsnlen"}

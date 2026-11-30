@@ -3,10 +3,10 @@
 {"/rva":1125552,"/size":0,"/vaddr":6443576496,"@id":"??_C@_1EA@JBCBLEE@?$AAR?$AAt?$AAl?$AAp?$AAH?$AAp?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt?$AAD?$AAo?$AAn?$AAt?$AAC?$AAh?$AAa?$AAn?$AAg?$AAe?$AAP?$AAo?$AAl?$AAi?$AAc?$AAy?$AA?$AA@"}
 {"/rva":10940,"/size":112,"/vaddr":6442461884,"@id":"EtwpAddEventToBuffer"}
 {"/rva":1381224,"/size":0,"/vaddr":6443832168,"@id":"LdrpUseImpersonatedDeviceMap"}
-{"/rva":683520,"/size":0,"/vaddr":6443134464,"@id":"NtCompressKey"}
-{"/rva":679376,"/size":0,"/vaddr":6443130320,"@id":"NtQueryValueKey"}
-{"/rva":690080,"/size":0,"/vaddr":6443141024,"@id":"NtResetWriteWatch"}
-{"/rva":692064,"/size":0,"/vaddr":6443143008,"@id":"NtSinglePhaseReject"}
+{"/rva":683536,"/size":0,"/vaddr":6443134480,"@id":"NtCompressKey"}
+{"/rva":679392,"/size":0,"/vaddr":6443130336,"@id":"NtQueryValueKey"}
+{"/rva":690096,"/size":0,"/vaddr":6443141040,"@id":"NtResetWriteWatch"}
+{"/rva":692080,"/size":0,"/vaddr":6443143024,"@id":"NtSinglePhaseReject"}
 {"/rva":17788,"/size":1208,"/vaddr":6442468732,"@id":"PsspDuplicateSnapshotRemoteToRemote"}
 {"/rva":562964,"/size":72,"/vaddr":6443013908,"@id":"ResCCompareCacheIDs"}
 {"/rva":218576,"/size":20,"/vaddr":6442669520,"@id":"RtlDllShutdownInProgress"}
@@ -16,7 +16,7 @@
 {"/rva":983668,"/size":156,"/vaddr":6443434612,"@id":"RtlpGuardIsSuppressedAddress"}
 {"/rva":235292,"/size":580,"/vaddr":6442686236,"@id":"SbUpdateSwitchContextBasedOnDll"}
 {"/rva":1082352,"/size":0,"/vaddr":6443533296,"@id":"TppAlpcpCleanupGroupMemberVFuncs"}
-{"/rva":688448,"/size":32,"/vaddr":6443139392,"@id":"ZwQueryEaFile"}
-{"/rva":688640,"/size":32,"/vaddr":6443139584,"@id":"ZwQueryInformationResourceManager"}
+{"/rva":688464,"/size":32,"/vaddr":6443139408,"@id":"ZwQueryEaFile"}
+{"/rva":688656,"/size":32,"/vaddr":6443139600,"@id":"ZwQueryInformationResourceManager"}
 {"/rva":1010684,"/size":1128,"/vaddr":6443461628,"@id":"_RtlpMuiRegPopulateBaseLanguages"}
-{"/procedure_size":98,"/rva":672272,"/size":98,"/vaddr":6443123216,"@id":"write_string#3"}
+{"/procedure_size":98,"/rva":672288,"/size":98,"/vaddr":6443123232,"@id":"write_string#3"}

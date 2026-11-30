@@ -6,7 +6,7 @@
 {"/rva":1184952,"/size":0,"/vaddr":6443635896,"@id":"??_C@_1DM@OMJKFLCA@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAV?$AAa?$AAl?$AAi?$AAd?$AAa?$AAt?$AAe?$AAF?$AAi?$AAl?$AAe?$AAP?$AAa?$AAt?$AAh?$AA?5?$AAE?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":111720,"/size":368,"/vaddr":6442562664,"@id":"GetLCIDFromLangListNodeWithLICCheck"}
 {"/rva":232404,"/size":108,"/vaddr":6442683348,"@id":"LdrpMakePermanentImageCommit"}
-{"/rva":965392,"/size":16,"/vaddr":6443416336,"@id":"RtlEndWeakEnumerationHashTable"}
+{"/rva":965584,"/size":16,"/vaddr":6443416528,"@id":"RtlEndWeakEnumerationHashTable"}
 {"/rva":107520,"/size":212,"/vaddr":6442558464,"@id":"RtlGetActiveActivationContext"}
 {"/rva":159696,"/size":1124,"/vaddr":6442610640,"@id":"RtlRbRemoveNode"}
 {"/rva":473424,"/size":252,"/vaddr":6442924368,"@id":"RtlStringFromGUIDEx"}
@@ -15,8 +15,8 @@
 {"/rva":1000192,"/size":284,"/vaddr":6443451136,"@id":"RtlpGetWindowsPolicy"}
 {"/rva":1369776,"/size":0,"/vaddr":6443820720,"@id":"RtlpHeapFailureInfo"}
 {"/rva":81216,"/size":236,"/vaddr":6442532160,"@id":"WerpAllocateAndInitializeSid"}
-{"/rva":682016,"/size":32,"/vaddr":6443132960,"@id":"ZwAdjustGroupsToken"}
-{"/rva":686144,"/size":32,"/vaddr":6443137088,"@id":"ZwGetNextProcess"}
-{"/rva":687200,"/size":32,"/vaddr":6443138144,"@id":"ZwNotifyChangeSession"}
+{"/rva":682032,"/size":32,"/vaddr":6443132976,"@id":"ZwAdjustGroupsToken"}
+{"/rva":686160,"/size":32,"/vaddr":6443137104,"@id":"ZwGetNextProcess"}
+{"/rva":687216,"/size":32,"/vaddr":6443138160,"@id":"ZwNotifyChangeSession"}
 {"/rva":617184,"/size":48,"/vaddr":6443068128,"@id":"_ltoa"}
 {"/rva":650952,"/size":220,"/vaddr":6443101896,"@id":"_umatherr"}

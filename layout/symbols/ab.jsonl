@@ -6,12 +6,12 @@
 {"/rva":1040244,"/size":96,"/vaddr":6443491188,"@id":"EtwpFindAndLockBufferForFlushing"}
 {"/rva":81652,"/size":124,"/vaddr":6442532596,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/rva":278944,"/size":352,"/vaddr":6442729888,"@id":"LdrpResCompareResourceNames"}
-{"/rva":682560,"/size":0,"/vaddr":6443133504,"@id":"NtAlpcCreateSecurityContext"}
-{"/rva":682688,"/size":0,"/vaddr":6443133632,"@id":"NtAlpcDeleteSecurityContext"}
-{"/rva":686656,"/size":0,"/vaddr":6443137600,"@id":"NtLoadKey"}
-{"/rva":691008,"/size":0,"/vaddr":6443141952,"@id":"NtSetInformationEnlistment"}
-{"/rva":691808,"/size":0,"/vaddr":6443142752,"@id":"NtSetTimerEx"}
-{"/rva":677840,"/size":16,"/vaddr":6443128784,"@id":"NtdllDesktopWndProc_W"}
+{"/rva":682576,"/size":0,"/vaddr":6443133520,"@id":"NtAlpcCreateSecurityContext"}
+{"/rva":682704,"/size":0,"/vaddr":6443133648,"@id":"NtAlpcDeleteSecurityContext"}
+{"/rva":686672,"/size":0,"/vaddr":6443137616,"@id":"NtLoadKey"}
+{"/rva":691024,"/size":0,"/vaddr":6443141968,"@id":"NtSetInformationEnlistment"}
+{"/rva":691824,"/size":0,"/vaddr":6443142768,"@id":"NtSetTimerEx"}
+{"/rva":677856,"/size":16,"/vaddr":6443128800,"@id":"NtdllDesktopWndProc_W"}
 {"/rva":511696,"/size":16,"/vaddr":6442962640,"@id":"RtlImpersonateSelf"}
 {"/rva":551424,"/size":96,"/vaddr":6443002368,"@id":"RtlRestoreContext"}
 {"/rva":33104,"/size":0,"/vaddr":6442484048,"@id":"RtlRestoreLastWin32Error"}
@@ -21,6 +21,6 @@
 {"/rva":613488,"/size":256,"/vaddr":6443064432,"@id":"RtlpTpIoCallback"}
 {"/rva":410160,"/size":112,"/vaddr":6442861104,"@id":"TpReleaseAlpcCompletion"}
 {"/rva":1082176,"/size":0,"/vaddr":6443533120,"@id":"TppTimerpTaskVFuncs"}
-{"/rva":686016,"/size":32,"/vaddr":6443136960,"@id":"ZwGetCurrentProcessorNumber"}
-{"/rva":687232,"/size":32,"/vaddr":6443138176,"@id":"ZwOpenEnlistment"}
+{"/rva":686032,"/size":32,"/vaddr":6443136976,"@id":"ZwGetCurrentProcessorNumber"}
+{"/rva":687248,"/size":32,"/vaddr":6443138192,"@id":"ZwOpenEnlistment"}
 {"/rva":1373096,"/size":0,"/vaddr":6443824040,"@id":"__@@_PchSym_@00@nrmpvimvoUvgdUmgwooUwzbglmzUlyquivUznwGEUvgdmgwookOlyq@etwntdll"}

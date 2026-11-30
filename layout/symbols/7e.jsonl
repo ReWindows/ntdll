@@ -2,10 +2,10 @@
 {"/rva":1108368,"/size":0,"/vaddr":6443559312,"@id":"??_C@_0EH@EKJPBJHH@Allocating?5a?5data?5table?5entry?5fo@"}
 {"/rva":1174496,"/size":0,"/vaddr":6443625440,"@id":"??_C@_1JI@IDAENJPE@?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAN?$AAT?$AA?2?$AAC@"}
 {"/rva":479280,"/size":436,"/vaddr":6442930224,"@id":"CsrClientConnectToServer"}
-{"/rva":901572,"/size":0,"/vaddr":6443352516,"@id":"ImportTablepInsertFunctionSorted"}
-{"/rva":679792,"/size":0,"/vaddr":6443130736,"@id":"NtOpenThreadToken"}
-{"/rva":692608,"/size":0,"/vaddr":6443143552,"@id":"NtUnloadKeyEx"}
-{"/rva":678288,"/size":16,"/vaddr":6443129232,"@id":"NtdllHkINLPCWPSTRUCT_W"}
+{"/rva":901764,"/size":0,"/vaddr":6443352708,"@id":"ImportTablepInsertFunctionSorted"}
+{"/rva":679808,"/size":0,"/vaddr":6443130752,"@id":"NtOpenThreadToken"}
+{"/rva":692624,"/size":0,"/vaddr":6443143568,"@id":"NtUnloadKeyEx"}
+{"/rva":678304,"/size":16,"/vaddr":6443129248,"@id":"NtdllHkINLPCWPSTRUCT_W"}
 {"/procedure_size":26,"/rva":713023,"/size":26,"/vaddr":6443163967,"@id":"RtlCreateTimerQueue$fin$0"}
 {"/rva":486896,"/size":16,"/vaddr":6442937840,"@id":"RtlInterlockedFlushSList"}
 {"/rva":471920,"/size":112,"/vaddr":6442922864,"@id":"RtlQueryPackageIdentityEx"}
@@ -22,6 +22,6 @@
 {"/rva":1373092,"/size":0,"/vaddr":6443824036,"@id":"__@@_PchSym_@00@nrmpvimvoUgsivzwklloUmgwooUwzbglmzUlyquivUznwGEUgkkOlyq@tp"}
 {"/rva":653008,"/size":2316,"/vaddr":6443103952,"@id":"_input_l"}
 {"/rva":617136,"/size":48,"/vaddr":6443068080,"@id":"_itoa"}
-{"/rva":632400,"/size":272,"/vaddr":6443083344,"@id":"sqrt"}
+{"/rva":632592,"/size":272,"/vaddr":6443083536,"@id":"sqrt"}
 {"/procedure_size":461,"/rva":637056,"/size":461,"/vaddr":6443088000,"@id":"tan_piby4"}
-{"/rva":662864,"/size":272,"/vaddr":6443113808,"@id":"wcsncpy_s"}
+{"/rva":662880,"/size":272,"/vaddr":6443113824,"@id":"wcsncpy_s"}

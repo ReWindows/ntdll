@@ -6,14 +6,14 @@
 {"/rva":562760,"/size":204,"/vaddr":6443013704,"@id":"LdrpCaptureCriticalThunks"}
 {"/rva":504092,"/size":72,"/vaddr":6442955036,"@id":"LdrpGetDelayloadAPIInfo"}
 {"/rva":1450560,"/size":0,"/vaddr":6443901504,"@id":"LdrpMrdataSize"}
-{"/rva":682528,"/size":0,"/vaddr":6443133472,"@id":"NtAlpcCreateSectionView"}
+{"/rva":682544,"/size":0,"/vaddr":6443133488,"@id":"NtAlpcCreateSectionView"}
 {"/rva":563156,"/size":132,"/vaddr":6443014100,"@id":"ResCDirectoryGetEntryCopyAndIndex"}
 {"/rva":455104,"/size":260,"/vaddr":6442906048,"@id":"RtlCleanUpTEBLangLists"}
-{"/rva":875568,"/size":653,"/vaddr":6443326512,"@id":"RtlQueryProcessLockInformation"}
+{"/rva":875760,"/size":653,"/vaddr":6443326704,"@id":"RtlQueryProcessLockInformation"}
 {"/rva":424600,"/size":324,"/vaddr":6442875544,"@id":"RtlpAllocateActivationContextStackFrame"}
 {"/rva":1019740,"/size":164,"/vaddr":6443470684,"@id":"RtlpHpStackTraceSerialize"}
 {"/rva":1389560,"/size":0,"/vaddr":6443840504,"@id":"RtlpLDCrtPage"}
 {"/rva":553728,"/size":0,"/vaddr":6443004672,"@id":"WinSqmCommonDatapointSetString"}
 {"/rva":1115776,"/size":0,"/vaddr":6443566720,"@id":"__real@3fe5c28f5c28f5c3"}
-{"/rva":628784,"/size":48,"/vaddr":6443079728,"@id":"_iswctype_l"}
+{"/rva":628960,"/size":48,"/vaddr":6443079904,"@id":"_iswctype_l"}
 {"/rva":618832,"/size":144,"/vaddr":6443069776,"@id":"_splitpath"}

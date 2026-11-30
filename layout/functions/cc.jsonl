@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441952,"/size":48,"@id":"LdrQueryProcessModuleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858256,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858448,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238468,"/size":248,"@id":"LdrpMapViewOfSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683872,"/size":32,"@id":"NtCreateJobSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688512,"/size":32,"@id":"NtQueryInformationAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692032,"/size":32,"@id":"NtSignalAndWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683888,"/size":32,"@id":"NtCreateJobSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688528,"/size":32,"@id":"NtQueryInformationAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692048,"/size":32,"@id":"NtSignalAndWaitForSingleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434640,"/size":60,"@id":"RtlCopySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536032,"/size":464,"@id":"RtlCreateMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447488,"/size":96,"@id":"RtlNumberOfSetBitsUlongPtr"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96896,"/size":320,"@id":"RtlpGetCachedPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1017664,"/size":164,"@id":"RtlpHpStackDbInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1002232,"/size":160,"@id":"RtlpMuiRegCreateStringPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":898740,"/size":106,"@id":"RtlpPlaceActivationContextOnLiveList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898932,"/size":106,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177568,"/size":64,"@id":"TppWorkCallbackEpilog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383864,"/size":12,"@id":"ValidateOptionalString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626816,"/size":1096,"@id":"sin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626992,"/size":1096,"@id":"sin"}

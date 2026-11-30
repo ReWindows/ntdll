@@ -5,8 +5,8 @@
 {"/rva":1109536,"/size":0,"/vaddr":6443560480,"@id":"??_C@_1BE@JAMMENFH@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$CF?$AA0?$AA4?$AAd?$AA?$AA@"}
 {"/rva":1168032,"/size":0,"/vaddr":6443618976,"@id":"??_C@_1BI@BLOGEHMP@?$AAa?$AAp?$AAp?$AAh?$AAe?$AAl?$AAp?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":1124680,"/size":0,"/vaddr":6443575624,"@id":"??_C@_1DG@GJHPOFBG@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AAe?$AAd?$AAR?$AAt?$AAl?$AAG?$AAe?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA_?$AAW?$AAi?$AAn?$AA8?$AA?$AA@"}
-{"/rva":690400,"/size":0,"/vaddr":6443141344,"@id":"NtSaveKeyEx"}
-{"/rva":678000,"/size":16,"/vaddr":6443128944,"@id":"NtdllComboBoxWndProc_W"}
+{"/rva":690416,"/size":0,"/vaddr":6443141360,"@id":"NtSaveKeyEx"}
+{"/rva":678016,"/size":16,"/vaddr":6443128960,"@id":"NtdllComboBoxWndProc_W"}
 {"/rva":21304,"/size":788,"/vaddr":6442472248,"@id":"PsspCaptureThreadInformation"}
 {"/rva":420400,"/size":12,"/vaddr":6442871344,"@id":"RtlAddAtomToAtomTable"}
 {"/procedure_size":39,"/rva":717433,"/size":39,"/vaddr":6443168377,"@id":"RtlCompactHeap$fin$1"}
@@ -15,10 +15,10 @@
 {"/rva":517440,"/size":464,"/vaddr":6442968384,"@id":"RtlIpv4StringToAddressA"}
 {"/rva":434160,"/size":112,"/vaddr":6442885104,"@id":"RtlIsValidProcessTrustLabelSid"}
 {"/rva":507392,"/size":240,"/vaddr":6442958336,"@id":"RtlOemStringToUnicodeString"}
-{"/rva":1051552,"/size":160,"/vaddr":6443502496,"@id":"RtlSparseBitmapCtxFindSetRuns"}
+{"/rva":1051408,"/size":160,"/vaddr":6443502352,"@id":"RtlSparseBitmapCtxFindSetRuns"}
 {"/rva":413800,"/size":208,"/vaddr":6442864744,"@id":"RtlpDecRefWnfUserSubscription"}
 {"/procedure_size":118,"/rva":984776,"/size":118,"/vaddr":6443435720,"@id":"RtlpHeapTrkFindStack"}
 {"/rva":121064,"/size":344,"/vaddr":6442572008,"@id":"RtlpSetProcUserMachineLangList"}
 {"/rva":226504,"/size":364,"/vaddr":6442677448,"@id":"SbpUpdateCache"}
-{"/rva":687488,"/size":32,"/vaddr":6443138432,"@id":"ZwOpenMutant"}
-{"/rva":691648,"/size":32,"/vaddr":6443142592,"@id":"ZwSetSystemInformation"}
+{"/rva":687504,"/size":32,"/vaddr":6443138448,"@id":"ZwOpenMutant"}
+{"/rva":691664,"/size":32,"/vaddr":6443142608,"@id":"ZwSetSystemInformation"}

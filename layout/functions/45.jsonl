@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":515484,"/size":100,"@id":"LdrpPinNodeRecurse"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362548,"/size":92,"@id":"LdrpTryAcquireLoaderLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690880,"/size":32,"@id":"NtSetHighEventPair"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690912,"/size":32,"@id":"NtSetHighWaitLowEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690896,"/size":32,"@id":"NtSetHighEventPair"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690928,"/size":32,"@id":"NtSetHighWaitLowEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":548096,"/size":72,"@id":"RtlEndEnumerationHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529152,"/size":304,"@id":"RtlQueryHeapInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716062,"/size":33,"@id":"RtlQueryWnfStateData$filt$0"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":996648,"/size":32,"@id":"RtlpStdLockAcquire"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1031584,"/size":1956,"@id":"RtlpValidateHeapSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410000,"/size":112,"@id":"TpWaitForAlpcCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":622448,"/size":48,"@id":"_wtoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":622640,"/size":48,"@id":"_wtoi"}

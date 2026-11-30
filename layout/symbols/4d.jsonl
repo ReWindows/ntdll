@@ -4,7 +4,7 @@
 {"/rva":134320,"/size":256,"/vaddr":6442585264,"@id":"ApiSetpSearchForApiSet"}
 {"/rva":855264,"/size":16,"/vaddr":6443306208,"@id":"DbgUiConvertStateChangeStructureEx"}
 {"/rva":380040,"/size":300,"/vaddr":6442830984,"@id":"LdrpInitializeTls"}
-{"/rva":856428,"/size":248,"/vaddr":6443307372,"@id":"LdrpLogDbgPrint"}
+{"/rva":856620,"/size":248,"/vaddr":6443307564,"@id":"LdrpLogDbgPrint"}
 {"/rva":148800,"/size":288,"/vaddr":6442599744,"@id":"RtlCompareUnicodeStrings"}
 {"/procedure_size":30,"/rva":1030648,"/size":30,"/vaddr":6443481592,"@id":"RtlDebugSetUserValueHeap$filt$0"}
 {"/rva":489984,"/size":100,"/vaddr":6442940928,"@id":"RtlGetAce"}
@@ -21,8 +21,8 @@
 {"/rva":457924,"/size":532,"/vaddr":6442908868,"@id":"RtlpLoadLanguageConfigList"}
 {"/rva":1450624,"/size":0,"/vaddr":6443901568,"@id":"RtlpProtectedPolicies"}
 {"/rva":1384396,"/size":0,"/vaddr":6443835340,"@id":"RtlpSearchPathMode"}
-{"/rva":697120,"/size":320,"/vaddr":6443148064,"@id":"RtlpUmsPrimaryContextWrap"}
+{"/rva":697136,"/size":320,"/vaddr":6443148080,"@id":"RtlpUmsPrimaryContextWrap"}
 {"/rva":368408,"/size":1876,"/vaddr":6442819352,"@id":"RtlpWalkHeap"}
 {"/rva":408752,"/size":232,"/vaddr":6442859696,"@id":"TpWaitForWait"}
 {"/rva":549456,"/size":0,"/vaddr":6443000400,"@id":"WinSqmCheckEscalationSetDWORD64"}
-{"/rva":676152,"/size":0,"/vaddr":6443127096,"@id":"_flsbuf"}
+{"/rva":676168,"/size":0,"/vaddr":6443127112,"@id":"_flsbuf"}

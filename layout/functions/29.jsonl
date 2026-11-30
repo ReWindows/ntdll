@@ -2,11 +2,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":123468,"/size":68,"@id":"LdrpAllocateFileNameBufferIfNeeded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712722,"/size":36,"@id":"LdrpAllocateTls$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250720,"/size":576,"@id":"LdrpGetProcedureAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684832,"/size":32,"@id":"NtDebugActiveProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678112,"/size":16,"@id":"NtdllListBoxWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678448,"/size":16,"@id":"NtdllMDIActivateDlgProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684848,"/size":32,"@id":"NtDebugActiveProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678128,"/size":16,"@id":"NtdllListBoxWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678464,"/size":16,"@id":"NtdllMDIActivateDlgProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572672,"/size":176,"@id":"RtlCompareString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":972400,"/size":288,"@id":"RtlGetElementGenericTableAvl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":972592,"/size":288,"@id":"RtlGetElementGenericTableAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478640,"/size":144,"@id":"RtlInsertEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1023148,"/size":140,"@id":"RtlpLogHeapSubSegmentAllocCached"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607984,"/size":1920,"@id":"RtlpQueryExtendedInformationHeap"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":539968,"/size":64,"@id":"TpWaitForJobNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640176,"/size":8,"@id":"__NLG_Return2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619696,"/size":48,"@id":"_strlwr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658192,"/size":176,"@id":"_vsnwprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658208,"/size":176,"@id":"_vsnwprintf_s"}

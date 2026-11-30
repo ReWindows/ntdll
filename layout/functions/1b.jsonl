@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50192,"/size":304,"@id":"EtwpNotificationThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446112,"/size":32,"@id":"LdrQueryModuleInfoLocalLoaderUnlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482416,"/size":224,"@id":"LdrpLoadWow64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679728,"/size":32,"@id":"NtRequestWaitReplyPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679088,"/size":32,"@id":"NtSetEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678240,"/size":16,"@id":"NtdllGhostWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679744,"/size":32,"@id":"NtRequestWaitReplyPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679104,"/size":32,"@id":"NtSetEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678256,"/size":16,"@id":"NtdllGhostWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552240,"/size":32,"@id":"RtlCopyMappedMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462464,"/size":16,"@id":"RtlInitializeConditionVariable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449600,"/size":640,"@id":"RtlInstallFunctionTableCallback"}
@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":451648,"/size":32,"@id":"RtlpDynamicFunctionTableTreeFindRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1000476,"/size":152,"@id":"RtlpHasMachineUILock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1005112,"/size":116,"@id":"RtlpMuiRegGetString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697568,"/size":32,"@id":"XSaveSHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697584,"/size":32,"@id":"XSaveSHelper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637536,"/size":64,"@id":"tolower"}

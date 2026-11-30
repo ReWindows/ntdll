@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":588864,"/size":544,"@id":"LdrAddDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851520,"/size":352,"@id":"LdrpAppxGetBinaryNameKeyInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":903960,"/size":180,"@id":"LdrpCMFAddToStanbyQueue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684704,"/size":32,"@id":"NtCreateWaitCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685920,"/size":32,"@id":"NtGetCachedSigningLevel"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689376,"/size":32,"@id":"NtQueryWnfStateData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904152,"/size":180,"@id":"LdrpCMFAddToStanbyQueue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684720,"/size":32,"@id":"NtCreateWaitCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685936,"/size":32,"@id":"NtGetCachedSigningLevel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689392,"/size":32,"@id":"NtQueryWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507632,"/size":496,"@id":"RtlOemToUnicodeN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400544,"/size":52,"@id":"RtlWakeConditionVariable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412344,"/size":448,"@id":"RtlpWnfProcessCurrentDescriptor"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553664,"/size":64,"@id":"TppUpdatePoolNodeStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619852,"/size":84,"@id":"__ascii_strnicmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":614968,"/size":216,"@id":"_invalid_parameter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633472,"/size":176,"@id":"strcspn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633664,"/size":176,"@id":"strcspn"}

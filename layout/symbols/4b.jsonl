@@ -7,8 +7,8 @@
 {"/rva":1102648,"/size":0,"/vaddr":6443553592,"@id":"??_C@_1BC@CEEDJODG@?$AAC?$AAS?$AAR?$AAP?$AAO?$AAR?$AAT?$AA?$CB?$AA?$AA@"}
 {"/rva":1102448,"/size":0,"/vaddr":6443553392,"@id":"??_C@_1BI@GOFOEOMC@?$AAs?$AAv?$AAc?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":1380952,"/size":0,"/vaddr":6443831896,"@id":"LdrpThreadPool"}
-{"/rva":687136,"/size":0,"/vaddr":6443138080,"@id":"NtNotifyChangeKey"}
-{"/rva":679440,"/size":0,"/vaddr":6443130384,"@id":"NtQueryInformationProcess"}
+{"/rva":687152,"/size":0,"/vaddr":6443138096,"@id":"NtNotifyChangeKey"}
+{"/rva":679456,"/size":0,"/vaddr":6443130400,"@id":"NtQueryInformationProcess"}
 {"/rva":448272,"/size":384,"/vaddr":6442899216,"@id":"RtlDeleteGrowableFunctionTable"}
 {"/rva":40400,"/size":656,"/vaddr":6442491344,"@id":"RtlIpv6AddressToStringW"}
 {"/rva":1086264,"/size":0,"/vaddr":6443537208,"@id":"RtlNtdllName"}
@@ -20,10 +20,10 @@
 {"/rva":367244,"/size":164,"/vaddr":6442818188,"@id":"RtlpHpLfhOwnerCleanup"}
 {"/rva":518156,"/size":32,"/vaddr":6442969100,"@id":"RtlpInitializeSecondLevelDir"}
 {"/rva":411728,"/size":336,"/vaddr":6442862672,"@id":"RtlpRemoveUserSubFromNameSub"}
-{"/rva":975080,"/size":568,"/vaddr":6443426024,"@id":"RtlpScanHeapAllocBlocks"}
-{"/rva":895088,"/size":224,"/vaddr":6443346032,"@id":"RtlpWnfMarkFailure"}
+{"/rva":975272,"/size":568,"/vaddr":6443426216,"@id":"RtlpScanHeapAllocBlocks"}
+{"/rva":895280,"/size":224,"/vaddr":6443346224,"@id":"RtlpWnfMarkFailure"}
 {"/rva":1086400,"/size":0,"/vaddr":6443537344,"@id":"VrfcoreDllString"}
-{"/rva":683552,"/size":32,"/vaddr":6443134496,"@id":"ZwConnectPort"}
+{"/rva":683568,"/size":32,"/vaddr":6443134512,"@id":"ZwConnectPort"}
 {"/rva":1114288,"/size":0,"/vaddr":6443565232,"@id":"__real@3fc99992b9802d7d"}
 {"/rva":616864,"/size":48,"/vaddr":6443067808,"@id":"isupper"}
 {"/rva":1098720,"/size":0,"/vaddr":6443549664,"@id":"szFirstEntry"}

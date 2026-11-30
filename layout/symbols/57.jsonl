@@ -4,8 +4,8 @@
 {"/rva":87072,"/size":64,"/vaddr":6442538016,"@id":"A_SHAInit"}
 {"/rva":94832,"/size":112,"/vaddr":6442545776,"@id":"FindDirectoryEntry"}
 {"/rva":1381200,"/size":0,"/vaddr":6443832144,"@id":"FlsBitMap"}
-{"/rva":681600,"/size":0,"/vaddr":6443132544,"@id":"NtCancelIoFile"}
-{"/rva":680336,"/size":0,"/vaddr":6443131280,"@id":"NtQueryDirectoryFile"}
+{"/rva":681616,"/size":0,"/vaddr":6443132560,"@id":"NtCancelIoFile"}
+{"/rva":680352,"/size":0,"/vaddr":6443131296,"@id":"NtQueryDirectoryFile"}
 {"/rva":537268,"/size":172,"/vaddr":6442988212,"@id":"RXactpOpenTargetKey"}
 {"/rva":1380072,"/size":0,"/vaddr":6443831016,"@id":"RtlFailedCriticalDebugAllocations"}
 {"/rva":354124,"/size":1232,"/vaddr":6442805068,"@id":"RtlpCoalesceFreeBlocks"}
@@ -13,8 +13,8 @@
 {"/rva":1017128,"/size":112,"/vaddr":6443468072,"@id":"RtlpHeapLogRangeDestroy"}
 {"/rva":367880,"/size":240,"/vaddr":6442818824,"@id":"RtlpHpTagContextFindMapping"}
 {"/rva":1099768,"/size":0,"/vaddr":6443550712,"@id":"RtlpNtAuthority"}
-{"/rva":899004,"/size":656,"/vaddr":6443349948,"@id":"RtlpQueryAssemblyInformationActivationContextDetailedInformation"}
+{"/rva":899196,"/size":656,"/vaddr":6443350140,"@id":"RtlpQueryAssemblyInformationActivationContextDetailedInformation"}
 {"/rva":522864,"/size":128,"/vaddr":6442973808,"@id":"TppPoolAddWorker"}
-{"/rva":692352,"/size":32,"/vaddr":6443143296,"@id":"ZwThawRegistry"}
+{"/rva":692368,"/size":32,"/vaddr":6443143312,"@id":"ZwThawRegistry"}
 {"/rva":1115784,"/size":0,"/vaddr":6443566728,"@id":"__real@3ff1dfcb8caa40b8"}
-{"/rva":659104,"/size":144,"/vaddr":6443110048,"@id":"_strnset_s"}
+{"/rva":659120,"/size":144,"/vaddr":6443110064,"@id":"_strnset_s"}
