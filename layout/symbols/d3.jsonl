@@ -17,7 +17,7 @@
 {"/rva":577120,"/size":192,"/vaddr":6443028064,"@id":"RtlNormalizeProcessParams"}
 {"/procedure_size":30,"/rva":715856,"/size":30,"/vaddr":6443166800,"@id":"RtlRegisterWait$fin$0"}
 {"/rva":30828,"/size":836,"/vaddr":6442481772,"@id":"RtlReportExceptionHelper"}
-{"/rva":1050736,"/size":48,"/vaddr":6443501680,"@id":"RtlSparseBitmapCtxSetBitsEx"}
+{"/rva":1050928,"/size":48,"/vaddr":6443501872,"@id":"RtlSparseBitmapCtxSetBitsEx"}
 {"/procedure_size":26,"/rva":715581,"/size":26,"/vaddr":6443166525,"@id":"RtlUpdateTimer$fin$1"}
 {"/rva":85204,"/size":316,"/vaddr":6442536148,"@id":"RtlpAddKnownAce"}
 {"/procedure_size":27,"/rva":867670,"/size":27,"/vaddr":6443318614,"@id":"RtlpPossibleDeadlock$filt$0"}
@@ -27,5 +27,5 @@
 {"/rva":682816,"/size":32,"/vaddr":6443133760,"@id":"ZwFsControlFile"}
 {"/rva":682208,"/size":32,"/vaddr":6443133152,"@id":"ZwOpenProcess"}
 {"/rva":690064,"/size":32,"/vaddr":6443141008,"@id":"ZwOpenSemaphore"}
-{"/rva":1064588,"/size":800,"/vaddr":6443515532,"@id":"_ResCreateSecurityDescriptor"}
+{"/rva":1064780,"/size":800,"/vaddr":6443515724,"@id":"_ResCreateSecurityDescriptor"}
 {"/rva":642072,"/size":100,"/vaddr":6443093016,"@id":"__GSHandlerCheckCommon"}

@@ -14,7 +14,7 @@
 {"/rva":498640,"/size":16,"/vaddr":6442949584,"@id":"RtlCopyLuid"}
 {"/rva":915312,"/size":48,"/vaddr":6443366256,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/procedure_size":18,"/rva":718729,"/size":18,"/vaddr":6443169673,"@id":"RtlCreateUserStack$filt$0"}
-{"/rva":1028068,"/size":383,"/vaddr":6443479012,"@id":"RtlDebugSetUserFlagsHeap"}
+{"/rva":1028052,"/size":383,"/vaddr":6443478996,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/rva":112096,"/size":1260,"/vaddr":6442563040,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
 {"/rva":695776,"/size":80,"/vaddr":6443146720,"@id":"RtlInterlockedPushListSList"}
 {"/rva":896032,"/size":48,"/vaddr":6443346976,"@id":"RtlIsActivationContextActive"}
@@ -22,7 +22,7 @@
 {"/rva":972064,"/size":148,"/vaddr":6443423008,"@id":"RtlpGetHeapBlock"}
 {"/rva":1015200,"/size":128,"/vaddr":6443466144,"@id":"RtlpHeapLogRangeCreate"}
 {"/rva":522972,"/size":76,"/vaddr":6442973916,"@id":"RtlpHpSegHeapAddSegment"}
-{"/rva":1021084,"/size":132,"/vaddr":6443472028,"@id":"RtlpLogHeapSubSegmentActivate"}
+{"/rva":1021068,"/size":132,"/vaddr":6443472012,"@id":"RtlpLogHeapSubSegmentActivate"}
 {"/rva":381680,"/size":460,"/vaddr":6442832624,"@id":"RtlpValidateHeapHeaders"}
 {"/rva":6460,"/size":148,"/vaddr":6442457404,"@id":"TppETWTimerSet"}
 {"/rva":681504,"/size":32,"/vaddr":6443132448,"@id":"ZwQueryObject"}

@@ -8,7 +8,7 @@
 {"/rva":681056,"/size":0,"/vaddr":6443132000,"@id":"NtAcceptConnectPort"}
 {"/rva":683872,"/size":0,"/vaddr":6443134816,"@id":"NtQuerySystemTime"}
 {"/rva":683328,"/size":0,"/vaddr":6443134272,"@id":"NtQueryVolumeInformationFile"}
-{"/rva":1048460,"/size":104,"/vaddr":6443499404,"@id":"ResCHitsEntryHit"}
+{"/rva":1048660,"/size":104,"/vaddr":6443499604,"@id":"ResCHitsEntryHit"}
 {"/rva":458912,"/size":32,"/vaddr":6442909856,"@id":"RtlAbsoluteToSelfRelativeSD"}
 {"/rva":680000,"/size":80,"/vaddr":6443130944,"@id":"RtlGetCurrentProcessorNumberEx"}
 {"/procedure_size":8,"/rva":969417,"/size":8,"/vaddr":6443420361,"@id":"RtlGetNextUmsListItem$fin$0"}
@@ -16,11 +16,11 @@
 {"/rva":1121840,"/size":0,"/vaddr":6443572784,"@id":"RtlpBucketSizeIndexReuseThreshold"}
 {"/rva":944896,"/size":544,"/vaddr":6443395840,"@id":"RtlpConvertCultureNamesToLCIDs"}
 {"/rva":326052,"/size":44,"/vaddr":6442776996,"@id":"RtlpHpLargeLockAcquire"}
-{"/rva":1024212,"/size":120,"/vaddr":6443475156,"@id":"RtlpHpSegReportPageRange"}
+{"/rva":1024196,"/size":120,"/vaddr":6443475140,"@id":"RtlpHpSegReportPageRange"}
 {"/rva":461900,"/size":356,"/vaddr":6442912844,"@id":"RtlpMuiRegCreateAndLoadRegistryInfo"}
 {"/rva":446832,"/size":48,"/vaddr":6442897776,"@id":"RtlpNonNegativeDecrement"}
 {"/rva":58556,"/size":252,"/vaddr":6442509500,"@id":"RtlpResUltimateFallbackInfo"}
-{"/rva":1057132,"/size":172,"/vaddr":6443508076,"@id":"RtlpStackDbEntryIsEqual"}
+{"/rva":1057324,"/size":172,"/vaddr":6443508268,"@id":"RtlpStackDbEntryIsEqual"}
 {"/rva":1082192,"/size":0,"/vaddr":6443533136,"@id":"TppDirectTaskVFuncs"}
 {"/rva":248676,"/size":180,"/vaddr":6442699620,"@id":"TppPHExtractMin"}
 {"/rva":1385176,"/size":0,"/vaddr":6443836120,"@id":"Wow64Handle"}

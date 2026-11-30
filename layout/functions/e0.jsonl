@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680864,"/size":16,"@id":"NtdllDialogWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26560,"/size":95,"@id":"PsspDumpObject_Section"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366108,"/size":96,"@id":"PsspSampleCounters"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1048184,"/size":92,"@id":"ResCDirectoryGetSegmentName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1048384,"/size":92,"@id":"ResCDirectoryGetSegmentName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":718747,"/size":18,"@id":"RtlCreateUserStack$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026284,"/size":30,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026268,"/size":30,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":968512,"/size":64,"@id":"RtlDeleteUmsThreadContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56592,"/size":80,"@id":"RtlIsCapabilitySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467056,"/size":88,"@id":"RtlIsMultiSessionSku"}
@@ -21,7 +21,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":167320,"/size":84,"@id":"RtlpGetFreeBlockInsidePageBoundaries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361116,"/size":340,"@id":"RtlpGetRegistryHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426064,"/size":304,"@id":"RtlpHashStringToAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1021776,"/size":156,"@id":"RtlpLogHeapSubSegmentInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1021760,"/size":156,"@id":"RtlpLogHeapSubSegmentInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":895564,"/size":270,"@id":"RtlpMoveActCtxToFreeList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557640,"/size":104,"@id":"RtlpRunOnceWaitForInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361044,"/size":72,"@id":"RtlpValidateKeyTrust"}

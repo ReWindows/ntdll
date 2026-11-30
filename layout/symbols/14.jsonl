@@ -15,10 +15,10 @@
 {"/rva":547328,"/size":48,"/vaddr":6442998272,"@id":"RtlQueryInformationActiveActivationContext"}
 {"/rva":613184,"/size":972,"/vaddr":6443064128,"@id":"RtlQueryProcessHeapInformation"}
 {"/rva":916784,"/size":48,"/vaddr":6443367728,"@id":"RtlSetAttributesSecurityDescriptor"}
-{"/rva":1050272,"/size":336,"/vaddr":6443501216,"@id":"RtlSparseBitmapCtxOrBitmap"}
+{"/rva":1050464,"/size":336,"/vaddr":6443501408,"@id":"RtlSparseBitmapCtxOrBitmap"}
 {"/rva":884976,"/size":416,"/vaddr":6443335920,"@id":"RtlWow64GetThreadSelectorEntry"}
 {"/rva":38096,"/size":32,"/vaddr":6442489040,"@id":"RtlpFreeEnvBlock"}
-{"/rva":1032204,"/size":64,"/vaddr":6443483148,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/rva":1032212,"/size":64,"/vaddr":6443483156,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":431696,"/size":56,"/vaddr":6442882640,"@id":"RtlpInitializeActivationContextStackFrameList"}
 {"/rva":478628,"/size":268,"/vaddr":6442929572,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/rva":419644,"/size":408,"/vaddr":6442870588,"@id":"RtlpWaitOnCriticalSection"}
