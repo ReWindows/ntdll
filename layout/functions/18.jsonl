@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553904,"/size":688,"@id":"EtwpRelogEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440076,"/size":56,"@id":"LdrpCallInitRoutineInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1452800,"/size":32,"@id":"NtAllocateLocallyUniqueId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1461536,"/size":32,"@id":"NtReplacePartitionUnit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1463520,"/size":32,"@id":"NtSetTimerResolution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1302608,"/size":368,"@id":"RtlCheckBootStatusIntegrity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1439836,"/size":56,"@id":"LdrpCallInitRoutineInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1452560,"/size":32,"@id":"NtAllocateLocallyUniqueId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1461296,"/size":32,"@id":"NtReplacePartitionUnit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1463280,"/size":32,"@id":"NtSetTimerResolution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1302432,"/size":368,"@id":"RtlCheckBootStatusIntegrity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822336,"/size":2080,"@id":"RtlCompressBufferXpressHuffMax"}
 {"/cfg_edges":[],"/instructions":[],"/rva":913808,"/size":208,"@id":"RtlGetThreadWorkOnBehalfTicket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820160,"/size":384,"@id":"RtlInsertElementGenericTable"}
@@ -18,4 +18,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":258704,"/size":448,"@id":"RtlpImageDirectoryEntryToDataEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528024,"/size":140,"@id":"RtlpMuiRegDupLanguageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475952,"/size":288,"@id":"TpCallbackMayRunLong"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1407332,"/size":364,"@id":"UcpRetrieveCurrentConfigSettings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1407092,"/size":364,"@id":"UcpRetrieveCurrentConfigSettings"}
