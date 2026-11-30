@@ -3477,7 +3477,7 @@ inline constexpr FieldLayout fields[] = {
     {"_KPRCB", "MmCacheReadCount", 4121U, 23788ULL, false},
     {"_KPRCB", "MmCacheIoCount", 4121U, 23792ULL, false},
     {"_KPRCB", "PrcbPad91", 34U, 23796ULL, false},
-    {"_KPRCB", "MmFlushList", 1539U, 23800ULL, false},
+    {"_KPRCB", "MmInternal", 1539U, 23800ULL, false},
     {"_KPRCB", "PowerState", 4543U, 23808ULL, false},
     {"_KPRCB", "HyperPte", 1539U, 24320ULL, false},
     {"_KPRCB", "ScbList", 4297U, 24328ULL, false},
