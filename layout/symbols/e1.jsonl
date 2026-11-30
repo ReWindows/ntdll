@@ -1,5 +1,5 @@
-{"/rva":1207792,"/size":0,"/vaddr":6443658736,"@id":"??_C@_0EB@KBDMMBIN@SXS?3?5Warning?3?5Activation?5context@"}
-{"/rva":1243360,"/size":0,"/vaddr":6443694304,"@id":"??_C@_0GD@NFJCCKFC@The?5stack?5trace?5should?5show?5the?5@"}
+{"/rva":1207808,"/size":0,"/vaddr":6443658752,"@id":"??_C@_0EB@KBDMMBIN@SXS?3?5Warning?3?5Activation?5context@"}
+{"/rva":1243376,"/size":0,"/vaddr":6443694320,"@id":"??_C@_0GD@NFJCCKFC@The?5stack?5trace?5should?5show?5the?5@"}
 {"/rva":129076,"/size":124,"/vaddr":6442580020,"@id":"LdrpGetFileSizeFromLoadAsDataTable"}
 {"/rva":570176,"/size":160,"/vaddr":6443021120,"@id":"LdrpHandleInvalidUserCallTarget"}
 {"/rva":639392,"/size":0,"/vaddr":6443090336,"@id":"NtCreateTransactionManager"}
@@ -8,10 +8,10 @@
 {"/rva":642784,"/size":0,"/vaddr":6443093728,"@id":"NtPlugPlayControl"}
 {"/rva":633744,"/size":0,"/vaddr":6443084688,"@id":"NtQueryObject"}
 {"/rva":643936,"/size":0,"/vaddr":6443094880,"@id":"NtQueryOpenSubKeysEx"}
-{"/rva":1009264,"/size":32,"/vaddr":6443460208,"@id":"RtlReleaseStackTrace"}
+{"/rva":1009168,"/size":32,"/vaddr":6443460112,"@id":"RtlReleaseStackTrace"}
 {"/rva":392092,"/size":164,"/vaddr":6442843036,"@id":"RtlpHpLfhContextCleanup"}
 {"/rva":41568,"/size":176,"/vaddr":6442492512,"@id":"RtlpRegTziFormatToTzi"}
-{"/rva":1015200,"/size":176,"/vaddr":6443466144,"@id":"RtlpTraceDatabaseInternalFind"}
+{"/rva":1015104,"/size":176,"/vaddr":6443466048,"@id":"RtlpTraceDatabaseInternalFind"}
 {"/rva":633872,"/size":32,"/vaddr":6443084816,"@id":"ZwFindAtom"}
 {"/rva":640736,"/size":32,"/vaddr":6443091680,"@id":"ZwGetContextThread"}
 {"/rva":642688,"/size":32,"/vaddr":6443093632,"@id":"ZwOpenTimer"}
@@ -19,5 +19,5 @@
 {"/rva":647968,"/size":48,"/vaddr":6443098912,"@id":"ZwWaitLowEventPair"}
 {"/rva":597920,"/size":2348,"/vaddr":6443048864,"@id":"_woutput_l"}
 {"/rva":1431468,"/size":0,"/vaddr":6443882412,"@id":"g_dwLastErrorToBreakOn"}
-{"/rva":1430184,"/size":0,"/vaddr":6443881128,"@id":"pTblPtrs"}
+{"/rva":1430200,"/size":0,"/vaddr":6443881144,"@id":"pTblPtrs"}
 {"/rva":592912,"/size":48,"/vaddr":6443043856,"@id":"wcscpy"}

@@ -1,6 +1,6 @@
-{"/rva":1158312,"/size":0,"/vaddr":6443609256,"@id":"??_C@_17LIAKHCCP@?$AAC?$AAO?$AAN?$AA?$AA@"}
+{"/rva":1160568,"/size":0,"/vaddr":6443611512,"@id":"??_C@_17LIAKHCCP@?$AAC?$AAO?$AAN?$AA?$AA@"}
 {"/rva":1137720,"/size":0,"/vaddr":6443588664,"@id":"??_C@_1BI@PJKNEKEP@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAp?$AAo?$AAo?$AAl?$AA?$CB?$AA?$AA@"}
-{"/rva":1200640,"/size":0,"/vaddr":6443651584,"@id":"??_C@_1CC@JMFODPIB@?$AA?2?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
+{"/rva":1200656,"/size":0,"/vaddr":6443651600,"@id":"??_C@_1CC@JMFODPIB@?$AA?2?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAu?$AAn?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":29696,"/size":64,"/vaddr":6442480640,"@id":"EtwEventWrite"}
 {"/rva":30528,"/size":1552,"/vaddr":6442481472,"@id":"EtwpWriteToPrivateBuffers"}
 {"/rva":648928,"/size":112,"/vaddr":6443099872,"@id":"KiUserExceptionDispatcher"}
@@ -9,9 +9,9 @@
 {"/rva":641472,"/size":0,"/vaddr":6443092416,"@id":"NtLoadKey2"}
 {"/rva":440544,"/size":832,"/vaddr":6442891488,"@id":"RtlCheckSandboxedToken"}
 {"/rva":531600,"/size":768,"/vaddr":6442982544,"@id":"RtlpHpLargeAlloc"}
-{"/rva":1035644,"/size":260,"/vaddr":6443486588,"@id":"RtlpHpStackTraceAllocFindMapping"}
+{"/rva":1035548,"/size":260,"/vaddr":6443486492,"@id":"RtlpHpStackTraceAllocFindMapping"}
 {"/rva":42684,"/size":1004,"/vaddr":6442493628,"@id":"RtlpQueryRegistryValues"}
-{"/rva":985808,"/size":372,"/vaddr":6443436752,"@id":"RtlpScanProcessVirtualMemory"}
+{"/rva":985712,"/size":372,"/vaddr":6443436656,"@id":"RtlpScanProcessVirtualMemory"}
 {"/rva":279444,"/size":440,"/vaddr":6442730388,"@id":"RtlpValidOwnerSubjectContext"}
 {"/rva":153664,"/size":96,"/vaddr":6442604608,"@id":"TpStartAsyncIoOperation"}
 {"/rva":633232,"/size":32,"/vaddr":6443084176,"@id":"ZwAccessCheck"}

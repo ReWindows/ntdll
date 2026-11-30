@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":870256,"/size":148,"@id":"AVrfInternalHeapFreeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870160,"/size":148,"@id":"AVrfInternalHeapFreeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24384,"/size":208,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267536,"/size":276,"@id":"GetOverlayFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648368,"/size":80,"@id":"InterlockedPushListSList"}
@@ -7,14 +7,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":832240,"/size":224,"@id":"LdrpResolveDelayloadAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644640,"/size":32,"@id":"NtRegisterThreadTerminatePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":632768,"/size":16,"@id":"NtdllImeWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":987248,"/size":112,"@id":"RtlEthernetAddressToStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987152,"/size":112,"@id":"RtlEthernetAddressToStringA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":561904,"/size":192,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535840,"/size":32,"@id":"RtlIsMultiUsersInSessionSku"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860208,"/size":304,"@id":"RtlNewSecurityGrantedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860112,"/size":304,"@id":"RtlNewSecurityGrantedAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514368,"/size":112,"@id":"RtlSystemTimeToLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477156,"/size":88,"@id":"RtlpGetLFHContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057544,"/size":540,"@id":"RtlpHpTlLogVAChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1085584,"/size":115,"@id":"RtlpTpIoDllUnloaded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057448,"/size":540,"@id":"RtlpHpTlLogVAChange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1085488,"/size":115,"@id":"RtlpTpIoDllUnloaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509680,"/size":68,"@id":"RtlpUpdateHeapRates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297504,"/size":48,"@id":"TpSetPoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":601980,"/size":296,"@id":"_handle_error"}

@@ -1,4 +1,4 @@
-{"/rva":1243664,"/size":0,"/vaddr":6443694608,"@id":"??_C@_0EA@FDEEKDFG@?5?$CK?$CK?$CK?5Restarting?5wait?5on?5critsec?5@"}
+{"/rva":1243680,"/size":0,"/vaddr":6443694624,"@id":"??_C@_0EA@FDEEKDFG@?5?$CK?$CK?$CK?5Restarting?5wait?5on?5critsec?5@"}
 {"/rva":637152,"/size":0,"/vaddr":6443088096,"@id":"NtAlpcCreateResourceReserve"}
 {"/rva":640096,"/size":0,"/vaddr":6443091040,"@id":"NtEnumerateBootEntries"}
 {"/rva":646560,"/size":0,"/vaddr":6443097504,"@id":"NtSetSystemEnvironmentValueEx"}
@@ -7,10 +7,10 @@
 {"/procedure_size":70,"/rva":667621,"/size":70,"/vaddr":6443118565,"@id":"RtlGetUserInfoHeap$fin$1"}
 {"/rva":547584,"/size":136,"/vaddr":6442998528,"@id":"RtlUnlockCurrentThread"}
 {"/rva":73464,"/size":280,"/vaddr":6442524408,"@id":"RtlpHpSegFree"}
-{"/rva":1034404,"/size":136,"/vaddr":6443485348,"@id":"RtlpHpStackDbLogStackDbSnapshot"}
-{"/rva":1057160,"/size":84,"/vaddr":6443508104,"@id":"RtlpHpTlLogGCScheduled"}
-{"/rva":1430336,"/size":0,"/vaddr":6443881280,"@id":"RtlpRandomExInit"}
-{"/rva":1044320,"/size":112,"/vaddr":6443495264,"@id":"RtlpReportHeapFailure"}
+{"/rva":1034308,"/size":136,"/vaddr":6443485252,"@id":"RtlpHpStackDbLogStackDbSnapshot"}
+{"/rva":1057064,"/size":84,"/vaddr":6443508008,"@id":"RtlpHpTlLogGCScheduled"}
+{"/rva":1430352,"/size":0,"/vaddr":6443881296,"@id":"RtlpRandomExInit"}
+{"/rva":1044224,"/size":112,"/vaddr":6443495168,"@id":"RtlpReportHeapFailure"}
 {"/rva":8272,"/size":0,"/vaddr":6442459216,"@id":"RtlpTpETWCallbackStop"}
 {"/rva":1426112,"/size":0,"/vaddr":6443877056,"@id":"TlsExpansionBitMap"}
 {"/rva":155600,"/size":76,"/vaddr":6442606544,"@id":"TpPostWork"}

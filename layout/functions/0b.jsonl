@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639968,"/size":32,"@id":"NtDisableLastKnownGood"}
 {"/cfg_edges":[],"/instructions":[],"/rva":643584,"/size":32,"@id":"NtQueryInformationResourceManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647360,"/size":32,"@id":"NtThawTransactions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":946672,"/size":320,"@id":"RtlQueryRegistryValueWithFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":946576,"/size":320,"@id":"RtlQueryRegistryValueWithFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631872,"/size":128,"@id":"RtlRaiseStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1067276,"/size":428,"@id":"RtlpHpOptIntoSegmentHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036292,"/size":112,"@id":"RtlpHpStackTraceConfig"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856592,"/size":880,"@id":"RtlpProcessReflectionStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1014728,"/size":52,"@id":"RtlpTraceDatabaseFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":960780,"/size":70,"@id":"_MuiRegAllocArray#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1067180,"/size":428,"@id":"RtlpHpOptIntoSegmentHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036196,"/size":112,"@id":"RtlpHpStackTraceConfig"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856496,"/size":880,"@id":"RtlpProcessReflectionStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1014632,"/size":52,"@id":"RtlpTraceDatabaseFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":960684,"/size":70,"@id":"_MuiRegAllocArray#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660864,"/size":240,"@id":"memset"}

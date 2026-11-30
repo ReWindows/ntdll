@@ -1,15 +1,15 @@
-{"/rva":1248216,"/size":0,"/vaddr":6443699160,"@id":"??_C@_0P@HGJJNGEH@RtlDestroyHeap?$AA@"}
-{"/rva":1156096,"/size":0,"/vaddr":6443607040,"@id":"??_C@_1DA@PDHFOJA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAU?$AAs?$AAe?$AAr?$AA?2?$AA?4?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?$AA@"}
+{"/rva":1248232,"/size":0,"/vaddr":6443699176,"@id":"??_C@_0P@HGJJNGEH@RtlDestroyHeap?$AA@"}
+{"/rva":1158368,"/size":0,"/vaddr":6443609312,"@id":"??_C@_1DA@PDHFOJA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAU?$AAs?$AAe?$AAr?$AA?2?$AA?4?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AA?$AA@"}
 {"/rva":819712,"/size":520,"/vaddr":6443270656,"@id":"LdrAppxHandleIntegrityFailure"}
-{"/rva":926240,"/size":96,"/vaddr":6443377184,"@id":"RtlAddAccessAllowedObjectAce"}
+{"/rva":926144,"/size":96,"/vaddr":6443377088,"@id":"RtlAddAccessAllowedObjectAce"}
 {"/rva":315624,"/size":520,"/vaddr":6442766568,"@id":"RtlAddAtomToAtomTableEx"}
 {"/rva":492160,"/size":48,"/vaddr":6442943104,"@id":"RtlClearAllBits"}
-{"/rva":900416,"/size":144,"/vaddr":6443351360,"@id":"RtlOpenModernAppOptionsKey"}
+{"/rva":900320,"/size":144,"/vaddr":6443351264,"@id":"RtlOpenModernAppOptionsKey"}
 {"/rva":517136,"/size":276,"/vaddr":6442968080,"@id":"RtlWow64IsWowGuestMachineSupported"}
 {"/rva":315092,"/size":124,"/vaddr":6442766036,"@id":"RtlpFreeAllAtom"}
 {"/rva":1431384,"/size":0,"/vaddr":6443882328,"@id":"RtlpHeapKey"}
-{"/rva":1041164,"/size":116,"/vaddr":6443492108,"@id":"RtlpLogHeapLockEvent"}
-{"/rva":1065056,"/size":80,"/vaddr":6443516000,"@id":"RtlpMakeXpressCallback"}
+{"/rva":1041068,"/size":116,"/vaddr":6443492012,"@id":"RtlpLogHeapLockEvent"}
+{"/rva":1064960,"/size":80,"/vaddr":6443515904,"@id":"RtlpMakeXpressCallback"}
 {"/rva":491856,"/size":64,"/vaddr":6442942800,"@id":"VerSetConditionMask"}
 {"/rva":643008,"/size":32,"/vaddr":6443093952,"@id":"ZwPrivilegedServiceAuditAlarm"}
 {"/rva":647616,"/size":32,"/vaddr":6443098560,"@id":"ZwUnlockFile"}
@@ -17,4 +17,4 @@
 {"/rva":577664,"/size":16,"/vaddr":6443028608,"@id":"labs"}
 {"/rva":429776,"/size":1348,"/vaddr":6442880720,"@id":"punycode_decode"}
 {"/rva":616064,"/size":272,"/vaddr":6443067008,"@id":"strncpy_s"}
-{"/procedure_size":419,"/rva":890812,"/size":419,"/vaddr":6443341756,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}
+{"/procedure_size":419,"/rva":890716,"/size":419,"/vaddr":6443341660,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":892040,"/size":56,"@id":"ARRAY_FITS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":896608,"/size":16,"@id":"DbgSetDebugFilterState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891944,"/size":56,"@id":"ARRAY_FITS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896512,"/size":16,"@id":"DbgSetDebugFilterState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169648,"/size":304,"@id":"EtwNotificationRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570448,"/size":80,"@id":"LdrpValidateUserCallTargetES"}
 {"/cfg_edges":[],"/instructions":[],"/rva":634000,"/size":32,"@id":"NtAllocateVirtualMemory"}
@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":539024,"/size":48,"@id":"RtlConvertSRWLockExclusiveToShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459024,"/size":192,"@id":"RtlCopySecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309856,"/size":504,"@id":"RtlCreateEnvironmentEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":964086,"/size":39,"@id":"RtlQueryTagHeap$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963990,"/size":39,"@id":"RtlQueryTagHeap$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33648,"/size":32,"@id":"RtlSetLastWin32ErrorAndNtStatusFromNtStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1014032,"/size":128,"@id":"RtlTraceDatabaseDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1013936,"/size":128,"@id":"RtlTraceDatabaseDestroy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570144,"/size":32,"@id":"RtlpEnclaveCallDispatchFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1083752,"/size":104,"@id":"TppWorkerpOuterExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1083656,"/size":104,"@id":"TppWorkerpOuterExceptionFilter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583968,"/size":16,"@id":"iswdigit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":593616,"/size":80,"@id":"wcsspn"}
