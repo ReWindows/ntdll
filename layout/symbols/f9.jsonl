@@ -11,9 +11,9 @@
 {"/rva":171408,"/size":240,"/vaddr":6442622352,"@id":"RtlDeleteCriticalSection"}
 {"/rva":466064,"/size":272,"/vaddr":6442917008,"@id":"RtlMultiAppendUnicodeStringBuffer"}
 {"/rva":307136,"/size":160,"/vaddr":6442758080,"@id":"RtlQueryImageFileExecutionOptions"}
-{"/rva":917936,"/size":128,"/vaddr":6443368880,"@id":"RtlSidIsHigherLevel"}
+{"/rva":917744,"/size":128,"/vaddr":6443368688,"@id":"RtlSidIsHigherLevel"}
 {"/rva":175664,"/size":40,"/vaddr":6442626608,"@id":"RtlpGetHeapProtection"}
-{"/procedure_size":110,"/rva":989508,"/size":110,"/vaddr":6443440452,"@id":"RtlpGetLastContiguosBase64Position"}
+{"/procedure_size":110,"/rva":989316,"/size":110,"/vaddr":6443440260,"@id":"RtlpGetLastContiguosBase64Position"}
 {"/rva":1042524,"/size":116,"/vaddr":6443493468,"@id":"RtlpLogHeapUnlockEvent"}
 {"/rva":1017404,"/size":336,"/vaddr":6443468348,"@id":"RtlpMuiRegConfigListAddLanguage"}
 {"/rva":310360,"/size":216,"/vaddr":6442761304,"@id":"RtlpWow64ThunkEnvironment32To64"}
@@ -22,4 +22,4 @@
 {"/rva":635920,"/size":32,"/vaddr":6443086864,"@id":"ZwReadRequestData"}
 {"/rva":646560,"/size":32,"/vaddr":6443097504,"@id":"ZwSetSystemEnvironmentValueEx"}
 {"/rva":571344,"/size":16,"/vaddr":6443022288,"@id":"__toascii"}
-{"/rva":587760,"/size":56,"/vaddr":6443038704,"@id":"sscanf"}
+{"/rva":587952,"/size":56,"/vaddr":6443038896,"@id":"sscanf"}

@@ -3,7 +3,7 @@
 {"/rva":148148,"/size":76,"/vaddr":6442599092,"@id":"EtwpRegistrationCompare"}
 {"/rva":293920,"/size":336,"/vaddr":6442744864,"@id":"LdrLockLoaderLock"}
 {"/rva":154036,"/size":116,"/vaddr":6442604980,"@id":"LdrProtectMrdata"}
-{"/rva":829280,"/size":256,"/vaddr":6443280224,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
+{"/rva":829088,"/size":256,"/vaddr":6443280032,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
 {"/rva":272692,"/size":180,"/vaddr":6442723636,"@id":"LdrpAppCompatRedirect"}
 {"/rva":1402048,"/size":0,"/vaddr":6443852992,"@id":"LdrpDllNotificationLock"}
 {"/rva":519288,"/size":300,"/vaddr":6442970232,"@id":"LdrpGetParentLangId"}
@@ -17,7 +17,7 @@
 {"/rva":202408,"/size":436,"/vaddr":6442653352,"@id":"RtlpFilterandReplaceConsoleLanguages"}
 {"/rva":992916,"/size":88,"/vaddr":6443443860,"@id":"RtlpGetFileSize"}
 {"/rva":392580,"/size":220,"/vaddr":6442843524,"@id":"RtlpQueryExtendedHeapInformation"}
-{"/rva":890532,"/size":184,"/vaddr":6443341476,"@id":"RtlpSignalSystemDirsModification"}
+{"/rva":890340,"/size":184,"/vaddr":6443341284,"@id":"RtlpSignalSystemDirsModification"}
 {"/procedure_size":33,"/rva":662770,"/size":33,"/vaddr":6443113714,"@id":"TppWorkerThread$filt$4"}
 {"/rva":293416,"/size":56,"/vaddr":6442744360,"@id":"ValidatePointer"}
 {"/rva":1117376,"/size":0,"/vaddr":6443568320,"@id":"Wow64EnvironmentThunkTable"}

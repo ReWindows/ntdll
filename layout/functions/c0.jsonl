@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":874048,"/size":80,"@id":"AVrfpSetProcessVerifierOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873856,"/size":80,"@id":"AVrfpSetProcessVerifierOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528928,"/size":80,"@id":"EtwGetTraceLoggerHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6624,"/size":60,"@id":"EtwLogTraceEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267812,"/size":300,"@id":"IsLanguageOverlayBlockedByPolicy"}
@@ -9,13 +9,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1004224,"/size":192,"@id":"NormBuffer__Insert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645056,"/size":32,"@id":"NtRestoreKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488688,"/size":16,"@id":"RtlCopyLuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":916080,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
+{"/cfg_edges":[],"/instructions":[],"/rva":915888,"/size":48,"@id":"RtlCopyLuidAndAttributesArray"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668760,"/size":18,"@id":"RtlCreateUserStack$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1051112,"/size":383,"@id":"RtlDebugSetUserFlagsHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248640,"/size":1504,"@id":"RtlDosApplyFileIsolationRedirection_Ustr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":891904,"/size":40,"@id":"RtlIsActivationContextActive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891712,"/size":40,"@id":"RtlIsActivationContextActive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009200,"/size":64,"@id":"RtlStdDeleteStackDatabase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":983808,"/size":152,"@id":"RtlpGetHeapBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":983616,"/size":152,"@id":"RtlpGetHeapBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1032812,"/size":156,"@id":"RtlpHeapLogRangeCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385972,"/size":68,"@id":"RtlpHpSegHeapAddSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1041508,"/size":160,"@id":"RtlpLogHeapSubSegmentActivate"}

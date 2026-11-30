@@ -1,6 +1,6 @@
 {"/rva":1205288,"/size":0,"/vaddr":6443656232,"@id":"??_C@_0BH@HPOEHLGK@AVRF?3?5chain?3?5dll?3?5?$CFws?6?$AA@"}
 {"/rva":1199856,"/size":0,"/vaddr":6443650800,"@id":"??_C@_0EF@NCEIEIKL@Loading?5WOW64?5image?5management?5D@"}
-{"/procedure_size":29,"/rva":851435,"/size":29,"/vaddr":6443302379,"@id":"LdrpInitializeProcess$fin$0"}
+{"/procedure_size":29,"/rva":851243,"/size":29,"/vaddr":6443302187,"@id":"LdrpInitializeProcess$fin$0"}
 {"/rva":1430552,"/size":0,"/vaddr":6443881496,"@id":"LdrpVchLock"}
 {"/rva":637536,"/size":0,"/vaddr":6443088480,"@id":"NtAlpcQueryInformation"}
 {"/rva":639520,"/size":0,"/vaddr":6443090464,"@id":"NtCreateWnfStateName"}
@@ -9,13 +9,13 @@
 {"/rva":646816,"/size":0,"/vaddr":6443097760,"@id":"NtSetUuidSeed"}
 {"/rva":633264,"/size":0,"/vaddr":6443084208,"@id":"NtWorkerFactoryWorkerReady"}
 {"/rva":524480,"/size":252,"/vaddr":6442975424,"@id":"RXactpCommit"}
-{"/rva":859648,"/size":160,"/vaddr":6443310592,"@id":"RtlCreateUserSecurityObject"}
+{"/rva":859456,"/size":160,"/vaddr":6443310400,"@id":"RtlCreateUserSecurityObject"}
 {"/rva":991764,"/size":316,"/vaddr":6443442708,"@id":"RtlIsValidOemCharacter"}
 {"/procedure_size":87,"/rva":667951,"/size":87,"/vaddr":6443118895,"@id":"RtlUserThreadStart$filt$0"}
-{"/rva":887168,"/size":16,"/vaddr":6443338112,"@id":"RtlWnfCompareChangeStamp"}
-{"/rva":966248,"/size":84,"/vaddr":6443417192,"@id":"RtlpCallInterceptRoutine"}
+{"/rva":886976,"/size":16,"/vaddr":6443337920,"@id":"RtlWnfCompareChangeStamp"}
+{"/rva":966056,"/size":84,"/vaddr":6443417000,"@id":"RtlpCallInterceptRoutine"}
 {"/rva":466336,"/size":176,"/vaddr":6442917280,"@id":"RtlpEnsureBufferSize"}
-{"/rva":968444,"/size":244,"/vaddr":6443419388,"@id":"RtlpGetContainingRange"}
+{"/rva":968252,"/size":244,"/vaddr":6443419196,"@id":"RtlpGetContainingRange"}
 {"/rva":1066688,"/size":28,"/vaddr":6443517632,"@id":"RtlpHpAppCompatEnablePaddingAndLFHSubsegmentCommit"}
 {"/rva":9256,"/size":128,"/vaddr":6442460200,"@id":"TppETWCallbackEnqueue"}
 {"/rva":298140,"/size":48,"/vaddr":6442749084,"@id":"WerpProcessId"}

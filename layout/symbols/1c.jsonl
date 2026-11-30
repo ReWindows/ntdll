@@ -8,7 +8,7 @@
 {"/rva":819600,"/size":32,"/vaddr":6443270544,"@id":"CsrGetProcessId"}
 {"/rva":472044,"/size":456,"/vaddr":6442922988,"@id":"EtwpFlushBuffer"}
 {"/rva":355984,"/size":256,"/vaddr":6442806928,"@id":"LdrpEnableParallelLoading"}
-{"/rva":833216,"/size":688,"/vaddr":6443284160,"@id":"LdrpLogEtwDllSearchResults"}
+{"/rva":833024,"/size":688,"/vaddr":6443283968,"@id":"LdrpLogEtwDllSearchResults"}
 {"/rva":646048,"/size":0,"/vaddr":6443096992,"@id":"NtSetInformationResourceManager"}
 {"/rva":632288,"/size":16,"/vaddr":6443083232,"@id":"NtdllScrollBarWndProc_A"}
 {"/rva":821776,"/size":112,"/vaddr":6443272720,"@id":"RtlDisableThreadProfiling"}
@@ -19,10 +19,10 @@
 {"/rva":1023896,"/size":260,"/vaddr":6443474840,"@id":"RtlpMuiRegResizeStringPool"}
 {"/rva":496228,"/size":192,"/vaddr":6442947172,"@id":"RtlpQueryInformationActivationContextCompatibilityInformation"}
 {"/rva":1130424,"/size":0,"/vaddr":6443581368,"@id":"SystemTraceControlGuid"}
-{"/rva":886144,"/size":168,"/vaddr":6443337088,"@id":"WerReportSQMEvent"}
+{"/rva":885952,"/size":168,"/vaddr":6443336896,"@id":"WerReportSQMEvent"}
 {"/rva":636832,"/size":32,"/vaddr":6443087776,"@id":"ZwAllocateReserveObject"}
 {"/rva":639424,"/size":32,"/vaddr":6443090368,"@id":"ZwCreateUserProcess"}
 {"/rva":644480,"/size":32,"/vaddr":6443095424,"@id":"ZwReadOnlyEnlistment"}
 {"/rva":652992,"/size":96,"/vaddr":6443103936,"@id":"_alloca_probe"}
 {"/rva":1221552,"/size":0,"/vaddr":6443672496,"@id":"crc64Map32_"}
-{"/rva":587328,"/size":160,"/vaddr":6443038272,"@id":"sprintf"}
+{"/rva":587520,"/size":160,"/vaddr":6443038464,"@id":"sprintf"}

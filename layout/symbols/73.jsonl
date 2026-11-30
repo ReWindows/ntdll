@@ -9,7 +9,7 @@
 {"/rva":641184,"/size":0,"/vaddr":6443092128,"@id":"NtInitializeRegistry"}
 {"/rva":642208,"/size":0,"/vaddr":6443093152,"@id":"NtOpenKeyEx"}
 {"/rva":642464,"/size":0,"/vaddr":6443093408,"@id":"NtOpenProcessToken"}
-{"/rva":867008,"/size":12,"/vaddr":6443317952,"@id":"RtlRemoveVectoredContinueHandler"}
+{"/rva":866816,"/size":12,"/vaddr":6443317760,"@id":"RtlRemoveVectoredContinueHandler"}
 {"/rva":174728,"/size":336,"/vaddr":6442625672,"@id":"RtlpCreateUCREntry"}
 {"/rva":1415000,"/size":0,"/vaddr":6443865944,"@id":"RtlpLargestLfhBlock"}
 {"/rva":172940,"/size":224,"/vaddr":6442623884,"@id":"RtlpProtectHeap"}
@@ -18,5 +18,5 @@
 {"/rva":638720,"/size":32,"/vaddr":6443089664,"@id":"ZwCreateLowBoxToken"}
 {"/rva":644448,"/size":32,"/vaddr":6443095392,"@id":"ZwRaiseHardError"}
 {"/rva":646304,"/size":32,"/vaddr":6443097248,"@id":"ZwSetIoCompletion"}
-{"/rva":589952,"/size":32,"/vaddr":6443040896,"@id":"strnlen"}
+{"/rva":590144,"/size":32,"/vaddr":6443041088,"@id":"strnlen"}
 {"/procedure_size":108,"/rva":572340,"/size":108,"/vaddr":6443023284,"@id":"xtoa"}

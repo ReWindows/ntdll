@@ -5,7 +5,7 @@
 {"/rva":1195568,"/size":0,"/vaddr":6443646512,"@id":"AppModelGenericLibraryLoadFailureNoTermination"}
 {"/rva":1079328,"/size":344,"/vaddr":6443530272,"@id":"EtwpAddBinaryInfoEvents"}
 {"/rva":34844,"/size":348,"/vaddr":6442485788,"@id":"EtwpSwitchBuffer"}
-{"/rva":888896,"/size":240,"/vaddr":6443339840,"@id":"LdrUpdatePackageSearchPath"}
+{"/rva":888704,"/size":240,"/vaddr":6443339648,"@id":"LdrUpdatePackageSearchPath"}
 {"/procedure_size":29,"/rva":665545,"/size":29,"/vaddr":6443116489,"@id":"LdrpInitializeNode$fin$0"}
 {"/rva":180328,"/size":116,"/vaddr":6442631272,"@id":"LdrpLogNewDllLoad"}
 {"/rva":16432,"/size":0,"/vaddr":6442467376,"@id":"MatchAll"}
@@ -18,7 +18,7 @@
 {"/rva":997392,"/size":464,"/vaddr":6443448336,"@id":"RtlpHeapTrkInterceptor"}
 {"/rva":378072,"/size":520,"/vaddr":6442829016,"@id":"RtlpInitializeHeapSegment"}
 {"/rva":398864,"/size":964,"/vaddr":6442849808,"@id":"RtlpLocalInfoAllocFromCache"}
-{"/procedure_size":32,"/rva":925849,"/size":32,"/vaddr":6443376793,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
+{"/procedure_size":32,"/rva":925657,"/size":32,"/vaddr":6443376601,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/rva":1419264,"/size":0,"/vaddr":6443870208,"@id":"RtlpRandomExConstantVector"}
 {"/rva":1431392,"/size":0,"/vaddr":6443882336,"@id":"RtlpSecMemLock"}
 {"/rva":520208,"/size":832,"/vaddr":6442971152,"@id":"TpTrimPools"}
@@ -26,6 +26,6 @@
 {"/rva":513920,"/size":0,"/vaddr":6442964864,"@id":"WinSqmAddToStream"}
 {"/rva":1143616,"/size":0,"/vaddr":6443594560,"@id":"__real@3de5e0b2f9a43bb8"}
 {"/rva":1143528,"/size":0,"/vaddr":6443594472,"@id":"__real@8000000000000000"}
-{"/rva":585216,"/size":224,"/vaddr":6443036160,"@id":"memcmp"}
-{"/rva":590224,"/size":208,"/vaddr":6443041168,"@id":"strspn"}
-{"/procedure_size":129,"/rva":587816,"/size":129,"/vaddr":6443038760,"@id":"vscan_fn"}
+{"/rva":585408,"/size":224,"/vaddr":6443036352,"@id":"memcmp"}
+{"/rva":590416,"/size":208,"/vaddr":6443041360,"@id":"strspn"}
+{"/procedure_size":129,"/rva":588008,"/size":129,"/vaddr":6443038952,"@id":"vscan_fn"}

@@ -2,15 +2,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33136,"/size":80,"@id":"EtwpRemoveRegistrationFromTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140124,"/size":316,"@id":"LdrpInsertModuleToIndexLockHeld"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292144,"/size":524,"@id":"LdrpRecordUnloadEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":911360,"/size":528,"@id":"LdrpResValidateFilePath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":911168,"/size":528,"@id":"LdrpResValidateFilePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636768,"/size":32,"@id":"NtAlertThreadByThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638176,"/size":32,"@id":"NtCompareTokens"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635376,"/size":32,"@id":"NtContinue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646336,"/size":32,"@id":"NtSetIoCompletionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603632,"/size":140,"@id":"RaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936224,"/size":96,"@id":"RtlDowncaseUnicodeChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989632,"/size":32,"@id":"RtlFillMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":940224,"/size":928,"@id":"RtlFindSetBitsAndClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":936032,"/size":96,"@id":"RtlDowncaseUnicodeChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989440,"/size":32,"@id":"RtlFillMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":940032,"/size":928,"@id":"RtlFindSetBitsAndClear"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":128,"@id":"RtlReAllocateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308064,"/size":112,"@id":"RtlSetThreadErrorMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070892,"/size":180,"@id":"RtlpHpVaMgrCtxStart"}
@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208108,"/size":52,"@id":"RtlpMuiRegFreeLanguageList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349944,"/size":40,"@id":"TppIteWakeWaiters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569960,"/size":20,"@id":"__report_rangecheckfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":591168,"/size":64,"@id":"strtoul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":591360,"/size":64,"@id":"strtoul"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592960,"/size":48,"@id":"wcschr"}

@@ -10,8 +10,8 @@
 {"/rva":643232,"/size":0,"/vaddr":6443094176,"@id":"NtQueryDebugFilterState"}
 {"/rva":646848,"/size":0,"/vaddr":6443097792,"@id":"NtSetVolumeInformationFile"}
 {"/rva":634640,"/size":0,"/vaddr":6443085584,"@id":"NtTerminateProcess"}
-{"/rva":944704,"/size":352,"/vaddr":6443395648,"@id":"RtlGetSetBootStatusData"}
-{"/rva":896816,"/size":288,"/vaddr":6443347760,"@id":"RtlGrowFunctionTable"}
+{"/rva":944512,"/size":352,"/vaddr":6443395456,"@id":"RtlGetSetBootStatusData"}
+{"/rva":896624,"/size":288,"/vaddr":6443347568,"@id":"RtlGrowFunctionTable"}
 {"/rva":369440,"/size":828,"/vaddr":6442820384,"@id":"RtlSwitchedVVI"}
 {"/rva":651697,"/size":0,"/vaddr":6443102641,"@id":"RtlpExecuteUmsThread"}
 {"/rva":1036308,"/size":80,"/vaddr":6443487252,"@id":"RtlpHpStackTraceDisable"}

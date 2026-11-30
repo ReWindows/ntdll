@@ -1,5 +1,5 @@
 {"/rva":1075312,"/size":412,"/vaddr":6443526256,"@id":"EtwTraceEventInstance"}
-{"/rva":1418286,"/size":0,"/vaddr":6443869230,"@id":"EtwpReplySend"}
+{"/rva":1418294,"/size":0,"/vaddr":6443869238,"@id":"EtwpReplySend"}
 {"/procedure_size":29,"/rva":669945,"/size":29,"/vaddr":6443120889,"@id":"LdrVerifyImageMatchesChecksumEx$filt$0"}
 {"/rva":1137944,"/size":0,"/vaddr":6443588888,"@id":"LdrpComPlusInstallRootName"}
 {"/rva":347416,"/size":208,"/vaddr":6442798360,"@id":"LdrpInitializeGraphRecurse"}
@@ -7,15 +7,15 @@
 {"/rva":642720,"/size":0,"/vaddr":6443093664,"@id":"NtOpenTransaction"}
 {"/rva":633904,"/size":0,"/vaddr":6443084848,"@id":"NtQueryDefaultLocale"}
 {"/rva":410192,"/size":96,"/vaddr":6442861136,"@id":"RtlCompressBufferXpressHuff"}
-{"/rva":979712,"/size":218,"/vaddr":6443430656,"@id":"RtlCreateUmsCompletionList"}
+{"/rva":979520,"/size":218,"/vaddr":6443430464,"@id":"RtlCreateUmsCompletionList"}
 {"/procedure_size":38,"/rva":669249,"/size":38,"/vaddr":6443120193,"@id":"RtlDispatchAPC$fin$0"}
-{"/rva":878160,"/size":96,"/vaddr":6443329104,"@id":"RtlEncodeRemotePointer"}
-{"/rva":943672,"/size":232,"/vaddr":6443394616,"@id":"RtlLargeIntegerToUnicode"}
+{"/rva":877968,"/size":96,"/vaddr":6443328912,"@id":"RtlEncodeRemotePointer"}
+{"/rva":943480,"/size":232,"/vaddr":6443394424,"@id":"RtlLargeIntegerToUnicode"}
 {"/rva":141184,"/size":512,"/vaddr":6442592128,"@id":"RtlQueryEnvironmentVariable"}
 {"/rva":537520,"/size":80,"/vaddr":6442988464,"@id":"RtlpHpMetadataHeapCreate"}
 {"/rva":9256,"/size":0,"/vaddr":6442460200,"@id":"RtlpTpETWCallbackEnqueue"}
-{"/rva":1444104,"/size":0,"/vaddr":6443895048,"@id":"RtlpTpIoRegistered"}
-{"/rva":938000,"/size":0,"/vaddr":6443388944,"@id":"RtlxAnsiStringToUnicodeSize"}
+{"/rva":1444120,"/size":0,"/vaddr":6443895064,"@id":"RtlpTpIoRegistered"}
+{"/rva":937808,"/size":0,"/vaddr":6443388752,"@id":"RtlxAnsiStringToUnicodeSize"}
 {"/rva":1152576,"/size":0,"/vaddr":6443603520,"@id":"SHA256Magic"}
 {"/rva":1086864,"/size":112,"/vaddr":6443537808,"@id":"StringCchCopyNW"}
 {"/rva":638976,"/size":32,"/vaddr":6443089920,"@id":"ZwCreateProcess"}

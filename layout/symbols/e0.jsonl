@@ -11,7 +11,7 @@
 {"/procedure_size":96,"/rva":1088880,"/size":96,"/vaddr":6443539824,"@id":"PsspSampleCounters"}
 {"/procedure_size":18,"/rva":668778,"/size":18,"/vaddr":6443119722,"@id":"RtlCreateUserStack$filt$1"}
 {"/procedure_size":30,"/rva":1049288,"/size":30,"/vaddr":6443500232,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
-{"/rva":980368,"/size":64,"/vaddr":6443431312,"@id":"RtlDeleteUmsThreadContext"}
+{"/rva":980176,"/size":64,"/vaddr":6443431120,"@id":"RtlDeleteUmsThreadContext"}
 {"/rva":191680,"/size":80,"/vaddr":6442642624,"@id":"RtlIsCapabilitySid"}
 {"/rva":279408,"/size":36,"/vaddr":6442730352,"@id":"RtlIsMultiSessionSku"}
 {"/rva":298512,"/size":248,"/vaddr":6442749456,"@id":"RtlLockModuleSection"}
@@ -19,14 +19,14 @@
 {"/rva":488704,"/size":580,"/vaddr":6442939648,"@id":"RtlQueryProcessDebugInformation"}
 {"/procedure_size":39,"/rva":667885,"/size":39,"/vaddr":6443118829,"@id":"RtlValidateHeap$fin$1"}
 {"/rva":130136,"/size":56,"/vaddr":6442581080,"@id":"RtlpCheckHeapSignature"}
-{"/rva":921832,"/size":1416,"/vaddr":6443372776,"@id":"RtlpConvertToAutoInheritSecurityObject"}
+{"/rva":921640,"/size":1416,"/vaddr":6443372584,"@id":"RtlpConvertToAutoInheritSecurityObject"}
 {"/rva":376244,"/size":988,"/vaddr":6442827188,"@id":"RtlpCreateSplitBlock"}
-{"/rva":864328,"/size":40,"/vaddr":6443315272,"@id":"RtlpDeCommitQueryDebugInfo"}
+{"/rva":864136,"/size":40,"/vaddr":6443315080,"@id":"RtlpDeCommitQueryDebugInfo"}
 {"/rva":380224,"/size":76,"/vaddr":6442831168,"@id":"RtlpGetFreeBlockInsidePageBoundaries"}
 {"/rva":44868,"/size":332,"/vaddr":6442495812,"@id":"RtlpGetRegistryHandle"}
 {"/rva":316460,"/size":308,"/vaddr":6442767404,"@id":"RtlpHashStringToAtom"}
 {"/rva":1042340,"/size":184,"/vaddr":6443493284,"@id":"RtlpLogHeapSubSegmentInitialize"}
-{"/rva":891436,"/size":270,"/vaddr":6443342380,"@id":"RtlpMoveActCtxToFreeList"}
+{"/rva":891244,"/size":270,"/vaddr":6443342188,"@id":"RtlpMoveActCtxToFreeList"}
 {"/rva":536172,"/size":96,"/vaddr":6442987116,"@id":"RtlpRunOnceWaitForInit"}
 {"/rva":44800,"/size":68,"/vaddr":6442495744,"@id":"RtlpValidateKeyTrust"}
 {"/rva":1403504,"/size":0,"/vaddr":6443854448,"@id":"ShowSnaps"}

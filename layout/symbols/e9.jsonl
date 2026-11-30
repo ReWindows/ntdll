@@ -1,6 +1,6 @@
 {"/rva":188652,"/size":276,"/vaddr":6442639596,"@id":"LdrMapAndVerifyResourceFile"}
 {"/rva":474592,"/size":820,"/vaddr":6442925536,"@id":"LdrRemoveLoadAsDataTable"}
-{"/rva":834304,"/size":328,"/vaddr":6443285248,"@id":"LdrpLogFatalUserCallbackException"}
+{"/rva":834112,"/size":328,"/vaddr":6443285056,"@id":"LdrpLogFatalUserCallbackException"}
 {"/rva":291836,"/size":308,"/vaddr":6442742780,"@id":"LdrpProcessDetachNode"}
 {"/rva":177380,"/size":92,"/vaddr":6442628324,"@id":"LdrpSignalModuleMapped"}
 {"/rva":1181976,"/size":0,"/vaddr":6443632920,"@id":"LeapYearDaysPrecedingMonth"}
@@ -10,11 +10,11 @@
 {"/rva":633168,"/size":16,"/vaddr":6443084112,"@id":"NtdllStaticWndProcWorker"}
 {"/rva":440432,"/size":112,"/vaddr":6442891376,"@id":"RtlClearThreadWorkOnBehalfTicket"}
 {"/rva":537072,"/size":92,"/vaddr":6442988016,"@id":"RtlDestroyMemoryZone"}
-{"/rva":963456,"/size":112,"/vaddr":6443414400,"@id":"RtlMultipleFreeHeap"}
-{"/rva":878768,"/size":1109,"/vaddr":6443329712,"@id":"RtlReportExceptionEx"}
+{"/rva":963264,"/size":112,"/vaddr":6443414208,"@id":"RtlMultipleFreeHeap"}
+{"/rva":878576,"/size":1109,"/vaddr":6443329520,"@id":"RtlReportExceptionEx"}
 {"/rva":556592,"/size":208,"/vaddr":6443007536,"@id":"RtlSendMsgToSm"}
 {"/procedure_size":79,"/rva":667721,"/size":79,"/vaddr":6443118665,"@id":"RtlSetUserValueHeap$fin$0"}
-{"/rva":891168,"/size":120,"/vaddr":6443342112,"@id":"RtlZombifyActivationContext"}
+{"/rva":890976,"/size":120,"/vaddr":6443341920,"@id":"RtlZombifyActivationContext"}
 {"/rva":550524,"/size":228,"/vaddr":6443001468,"@id":"RtlpCopyXStateChunk"}
 {"/rva":1037184,"/size":508,"/vaddr":6443488128,"@id":"RtlpHpStackTraceHeapSerialize"}
 {"/rva":147224,"/size":100,"/vaddr":6442598168,"@id":"RtlpHpVsFreeChunkRemove"}

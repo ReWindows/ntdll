@@ -2,14 +2,14 @@
 {"/rva":1201576,"/size":0,"/vaddr":6443652520,"@id":"??_C@_0BJ@IGKFNDIP@minkernel?2ntdll?2ldrmap?4c?$AA@"}
 {"/rva":1249984,"/size":0,"/vaddr":6443700928,"@id":"??_C@_0BN@KLOBBEB@Enabling?5heap?5debug?5options?6?$AA@"}
 {"/rva":1220008,"/size":0,"/vaddr":6443670952,"@id":"??_C@_1CM@NLNEHECD@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AAu?$AAr?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":871960,"/size":100,"/vaddr":6443322904,"@id":"AVrfpEnableHeapVerifier"}
+{"/rva":871768,"/size":100,"/vaddr":6443322712,"@id":"AVrfpEnableHeapVerifier"}
 {"/rva":505272,"/size":152,"/vaddr":6442956216,"@id":"LdrpAddNodeServiceTag"}
 {"/procedure_size":27,"/rva":661513,"/size":27,"/vaddr":6443112457,"@id":"LdrpGetFromMUIMemCache$fin$0"}
 {"/rva":66556,"/size":512,"/vaddr":6442517500,"@id":"LdrpResolveForwarder"}
 {"/rva":488272,"/size":96,"/vaddr":6442939216,"@id":"RtlGetSaclSecurityDescriptor"}
 {"/rva":447280,"/size":80,"/vaddr":6442898224,"@id":"RtlQueryPackageIdentity"}
-{"/rva":982128,"/size":48,"/vaddr":6443433072,"@id":"RtlSubtreeSuccessor"}
-{"/rva":918064,"/size":600,"/vaddr":6443369008,"@id":"RtlpCompareKnownObjectAces"}
+{"/rva":981936,"/size":48,"/vaddr":6443432880,"@id":"RtlSubtreeSuccessor"}
+{"/rva":917872,"/size":600,"/vaddr":6443368816,"@id":"RtlpCompareKnownObjectAces"}
 {"/procedure_size":35,"/rva":667556,"/size":35,"/vaddr":6443118500,"@id":"RtlpEnumProcessHeaps$fin$0"}
 {"/rva":1115904,"/size":0,"/vaddr":6443566848,"@id":"RtlpWin32NtRoot"}
 {"/rva":526644,"/size":124,"/vaddr":6442977588,"@id":"TppCallbackSendAndDestroyAlpcMessage"}
@@ -21,6 +21,6 @@
 {"/rva":1139416,"/size":0,"/vaddr":6443590360,"@id":"__real@3fdb2cb05bf9beff"}
 {"/rva":610272,"/size":10,"/vaddr":6443061216,"@id":"_set_fpsr"}
 {"/rva":656384,"/size":160,"/vaddr":6443107328,"@id":"_setjmp"}
-{"/rva":576720,"/size":44,"/vaddr":6443027664,"@id":"_wcstoui64"}
+{"/rva":576912,"/size":44,"/vaddr":6443027856,"@id":"_wcstoui64"}
 {"/rva":1114192,"/size":0,"/vaddr":6443565136,"@id":"g_SbModuleTable_RTL"}
-{"/rva":590432,"/size":92,"/vaddr":6443041376,"@id":"strstr"}
+{"/rva":590624,"/size":92,"/vaddr":6443041568,"@id":"strstr"}

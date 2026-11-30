@@ -9,12 +9,12 @@
 {"/rva":175312,"/size":140,"/vaddr":6442626256,"@id":"RtlpFindUCREntry"}
 {"/rva":1042756,"/size":116,"/vaddr":6443493700,"@id":"RtlpLogHeapWalkEvent"}
 {"/rva":1042872,"/size":892,"/vaddr":6443493816,"@id":"RtlpPrintErrorInformation"}
-{"/rva":884560,"/size":249,"/vaddr":6443335504,"@id":"ShipAssert"}
-{"/rva":884896,"/size":0,"/vaddr":6443335840,"@id":"ShipAssertMsgA"}
+{"/rva":884368,"/size":249,"/vaddr":6443335312,"@id":"ShipAssert"}
+{"/rva":884704,"/size":0,"/vaddr":6443335648,"@id":"ShipAssertMsgA"}
 {"/procedure_size":24,"/rva":667441,"/size":24,"/vaddr":6443118385,"@id":"TppPoolpReferenceGlobalPool$fin$1"}
 {"/rva":16432,"/size":0,"/vaddr":6442467376,"@id":"WinSqmIsOptedIn"}
 {"/rva":638560,"/size":32,"/vaddr":6443089504,"@id":"ZwCreateIoCompletion"}
 {"/rva":640352,"/size":32,"/vaddr":6443091296,"@id":"ZwFlushBuffersFileEx"}
 {"/rva":647200,"/size":32,"/vaddr":6443098144,"@id":"ZwSystemDebugControl"}
 {"/rva":1143560,"/size":0,"/vaddr":6443594504,"@id":"__real@0000000000000000"}
-{"/rva":586368,"/size":960,"/vaddr":6443037312,"@id":"qsort_s"}
+{"/rva":586560,"/size":960,"/vaddr":6443037504,"@id":"qsort_s"}

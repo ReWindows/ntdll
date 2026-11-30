@@ -8,7 +8,7 @@
 {"/rva":1241460,"/size":0,"/vaddr":6443692404,"@id":"??_C@_15IDAJILIG@?$AAh?$AAc?$AA?$AA@"}
 {"/rva":1136520,"/size":0,"/vaddr":6443587464,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1135984,"/size":0,"/vaddr":6443586928,"@id":"GuidFormat"}
-{"/rva":851624,"/size":204,"/vaddr":6443302568,"@id":"LdrpIsSubstringFound"}
+{"/rva":851432,"/size":204,"/vaddr":6443302376,"@id":"LdrpIsSubstringFound"}
 {"/rva":277296,"/size":96,"/vaddr":6442728240,"@id":"LdrpLogError"}
 {"/rva":642336,"/size":0,"/vaddr":6443093280,"@id":"NtOpenMutant"}
 {"/rva":647648,"/size":0,"/vaddr":6443098592,"@id":"NtUnlockVirtualMemory"}
@@ -17,7 +17,7 @@
 {"/rva":563936,"/size":480,"/vaddr":6443014880,"@id":"RtlExpandHashTable"}
 {"/rva":4112,"/size":768,"/vaddr":6442455056,"@id":"RtlFindClearBits"}
 {"/rva":538384,"/size":48,"/vaddr":6442989328,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/procedure_size":100,"/rva":889300,"/size":100,"/vaddr":6443340244,"@id":"RtlWideCharArrayCopyStringWorker#1"}
+{"/procedure_size":100,"/rva":889108,"/size":100,"/vaddr":6443340052,"@id":"RtlWideCharArrayCopyStringWorker#1"}
 {"/rva":1503904,"/size":0,"/vaddr":6443954848,"@id":"RtlpDynamicFunctionTableTree"}
 {"/rva":394676,"/size":212,"/vaddr":6442845620,"@id":"RtlpHpLfhCacheEmpty"}
 {"/rva":1031568,"/size":64,"/vaddr":6443482512,"@id":"RtlpNtCreateKey"}

@@ -2,7 +2,7 @@
 {"/rva":1241144,"/size":0,"/vaddr":6443692088,"@id":"??_C@_0N@GKPKGDBI@?3?$CFu?4?$CFu?4?$CFu?4?$CFu?$AA@"}
 {"/rva":1130440,"/size":0,"/vaddr":6443581384,"@id":"??_C@_15LHNHECKK@?$AA?$CF?$AAx?$AA?$AA@"}
 {"/rva":1179840,"/size":0,"/vaddr":6443630784,"@id":"??_C@_1BE@BDEKEKBI@?$AAW?$AAI?$AAN?$AA?3?$AA?1?$AA?1?$AAP?$AAK?$AAG?$AA?$AA@"}
-{"/rva":1250464,"/size":0,"/vaddr":6443701408,"@id":"??_C@_1HO@HGEJKIOJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
+{"/rva":1250480,"/size":0,"/vaddr":6443701424,"@id":"??_C@_1HO@HGEJKIOJ@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":827100,"/size":212,"/vaddr":6443278044,"@id":"LdrpEnclaveAddForwarderModules"}
 {"/rva":1430152,"/size":0,"/vaddr":6443881096,"@id":"LdrpInvertedFunctionTableSRWLock"}
 {"/rva":271440,"/size":436,"/vaddr":6442722384,"@id":"LdrpReportError"}
@@ -11,7 +11,7 @@
 {"/rva":639680,"/size":0,"/vaddr":6443090624,"@id":"NtDeleteBootEntry"}
 {"/rva":642304,"/size":0,"/vaddr":6443093248,"@id":"NtOpenKeyedEvent"}
 {"/rva":519056,"/size":48,"/vaddr":6442970000,"@id":"RtlAcquireReleaseSRWLockExclusive"}
-{"/rva":945056,"/size":48,"/vaddr":6443396000,"@id":"RtlGetSystemBootStatus"}
+{"/rva":944864,"/size":48,"/vaddr":6443395808,"@id":"RtlGetSystemBootStatus"}
 {"/rva":508320,"/size":16,"/vaddr":6442959264,"@id":"RtlInitializeBitMap"}
 {"/rva":530160,"/size":32,"/vaddr":6442981104,"@id":"RtlIsStateSeparationEnabled"}
 {"/rva":313124,"/size":36,"/vaddr":6442764068,"@id":"RtlpAllocateEnvBlock"}
