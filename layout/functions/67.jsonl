@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119624,"/size":172,"@id":"EtwpFindGuidEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1079972,"/size":780,"@id":"EtwpReceiveReplyDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1079956,"/size":780,"@id":"EtwpReceiveReplyDataBlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662340,"/size":40,"@id":"LdrEnumerateLoadedModules$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665580,"/size":72,"@id":"LdrQueryProcessModuleInformationEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565312,"/size":192,"@id":"LdrRemoveDllDirectory"}
@@ -21,8 +21,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":494320,"/size":232,"@id":"RtlUpcaseUnicodeStringToOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270988,"/size":348,"@id":"RtlpAddWnfUserSubToNameSub"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492996,"/size":172,"@id":"RtlpLocateActivationContextSectionForQuery"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101596,"/size":172,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101580,"/size":172,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658384,"/size":46,"@id":"RtlpWalkFrameChain$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663022,"/size":53,"@id":"TpReleaseCleanupGroupMembers$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1084272,"/size":160,"@id":"TppETWCallbackCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1084256,"/size":160,"@id":"TppETWCallbackCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352680,"/size":108,"@id":"TppInitializeTimerQueue"}

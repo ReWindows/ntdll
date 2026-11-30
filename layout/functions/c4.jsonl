@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457872,"/size":96,"@id":"AlpcGetHeaderSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1079392,"/size":512,"@id":"EtwpUpdateUmLogger"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1079376,"/size":512,"@id":"EtwpUpdateUmLogger"}
 {"/cfg_edges":[],"/instructions":[],"/rva":826240,"/size":128,"@id":"LdrDeleteEnclave"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901712,"/size":16,"@id":"LdrOpenImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":900332,"/size":27,"@id":"LdrpGetAlternateResourceModuleHandleEx$fin$0"}
@@ -13,6 +13,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277796,"/size":140,"@id":"RtlpDecrementWnfSerializationGroup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159564,"/size":372,"@id":"RtlpGetDefaultTrustSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387956,"/size":164,"@id":"RtlpHpVsSubsegmentCleanup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1101864,"/size":160,"@id":"RtlpQueryDiskWriteConstraintPolicyByHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1101848,"/size":160,"@id":"RtlpQueryDiskWriteConstraintPolicyByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568672,"/size":48,"@id":"iscntrl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597484,"/size":73,"@id":"write_char#1"}

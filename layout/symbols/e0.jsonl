@@ -7,8 +7,8 @@
 {"/rva":632896,"/size":0,"/vaddr":6443083840,"@id":"NtCreateProcessEx"}
 {"/rva":641200,"/size":0,"/vaddr":6443092144,"@id":"NtQueryQuotaInformationFile"}
 {"/rva":630304,"/size":16,"/vaddr":6443081248,"@id":"NtdllDialogWndProcWorker"}
-{"/procedure_size":95,"/rva":1094960,"/size":95,"/vaddr":6443545904,"@id":"PsspDumpObject_Section"}
-{"/procedure_size":96,"/rva":1090304,"/size":96,"/vaddr":6443541248,"@id":"PsspSampleCounters"}
+{"/procedure_size":95,"/rva":1094944,"/size":95,"/vaddr":6443545888,"@id":"PsspDumpObject_Section"}
+{"/procedure_size":96,"/rva":1090288,"/size":96,"/vaddr":6443541232,"@id":"PsspSampleCounters"}
 {"/procedure_size":18,"/rva":665965,"/size":18,"/vaddr":6443116909,"@id":"RtlCreateUserStack$filt$1"}
 {"/procedure_size":30,"/rva":1050696,"/size":30,"/vaddr":6443501640,"@id":"RtlDebugGetUserInfoHeap$filt$0"}
 {"/rva":981776,"/size":64,"/vaddr":6443432720,"@id":"RtlDeleteUmsThreadContext"}

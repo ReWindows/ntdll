@@ -4,7 +4,7 @@
 {"/rva":236404,"/size":792,"/vaddr":6442687348,"@id":"LdrpSearchPath"}
 {"/rva":630752,"/size":0,"/vaddr":6443081696,"@id":"NtReleaseSemaphore"}
 {"/rva":633424,"/size":0,"/vaddr":6443084368,"@id":"NtTraceEvent"}
-{"/rva":1072916,"/size":296,"/vaddr":6443523860,"@id":"RtlCSparseBitmapStart"}
+{"/rva":1072916,"/size":280,"/vaddr":6443523860,"@id":"RtlCSparseBitmapStart"}
 {"/rva":463968,"/size":96,"/vaddr":6442914912,"@id":"RtlExitUserThread"}
 {"/rva":950176,"/size":208,"/vaddr":6443401120,"@id":"RtlGetThreadLangIdByIndex"}
 {"/rva":157760,"/size":40,"/vaddr":6442608704,"@id":"RtlImageNtHeader"}
@@ -13,6 +13,6 @@
 {"/rva":1034836,"/size":109,"/vaddr":6443485780,"@id":"RtlpHpHeapHandleError"}
 {"/rva":393192,"/size":312,"/vaddr":6442844136,"@id":"RtlpHpVaMgrCtxFree"}
 {"/rva":344592,"/size":124,"/vaddr":6442795536,"@id":"TpSetPoolMinThreads"}
-{"/rva":1082528,"/size":16,"/vaddr":6443533472,"@id":"TppJobpStopCallbackGeneration"}
+{"/rva":1082512,"/size":16,"/vaddr":6443533456,"@id":"TppJobpStopCallbackGeneration"}
 {"/rva":634864,"/size":32,"/vaddr":6443085808,"@id":"ZwAlpcSetInformation"}
 {"/rva":642576,"/size":32,"/vaddr":6443093520,"@id":"ZwSaveMergedKeys"}

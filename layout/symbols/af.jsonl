@@ -7,7 +7,7 @@
 {"/rva":1116352,"/size":0,"/vaddr":6443567296,"@id":"LdrpMscoreeDllName"}
 {"/rva":633712,"/size":0,"/vaddr":6443084656,"@id":"NtAcquireProcessActivityReference"}
 {"/rva":636848,"/size":0,"/vaddr":6443087792,"@id":"NtDeleteAtom"}
-{"/procedure_size":171,"/rva":1109348,"/size":171,"/vaddr":6443560292,"@id":"OpenOrCreateKeyWithFlags"}
+{"/procedure_size":171,"/rva":1109332,"/size":171,"/vaddr":6443560276,"@id":"OpenOrCreateKeyWithFlags"}
 {"/rva":1130472,"/size":0,"/vaddr":6443581416,"@id":"PrivateLoggerNotificationGuid"}
 {"/rva":535664,"/size":48,"/vaddr":6442986608,"@id":"RtlAddAccessDeniedAceEx"}
 {"/rva":199488,"/size":144,"/vaddr":6442650432,"@id":"RtlCreateUnicodeString"}
@@ -16,7 +16,7 @@
 {"/rva":102176,"/size":232,"/vaddr":6442553120,"@id":"RtlUnlockHeap"}
 {"/rva":197960,"/size":968,"/vaddr":6442648904,"@id":"RtlpCopyEffectiveAce"}
 {"/rva":1014528,"/size":32,"/vaddr":6443465472,"@id":"RtlpRtlpCtSelfSubscribeCallback"}
-{"/rva":1105576,"/size":268,"/vaddr":6443556520,"@id":"RtlpStackDbEntryCreate"}
+{"/rva":1105560,"/size":268,"/vaddr":6443556504,"@id":"RtlpStackDbEntryCreate"}
 {"/rva":139600,"/size":712,"/vaddr":6442590544,"@id":"TppTimerQueueExpiration"}
 {"/rva":354496,"/size":64,"/vaddr":6442805440,"@id":"TppTimerpFree"}
 {"/rva":630720,"/size":32,"/vaddr":6443081664,"@id":"ZwRemoveIoCompletion"}
