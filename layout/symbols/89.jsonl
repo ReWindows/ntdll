@@ -1,7 +1,7 @@
 {"/rva":1205544,"/size":0,"/vaddr":6443656488,"@id":"??_C@_0DH@LBJPEIFD@SXS?3?5Unable?5to?5open?5registry?5ke@"}
-{"/rva":1270768,"/size":0,"/vaddr":6443721712,"@id":"??_C@_0EB@FHMHAEKL@RtlpQueryAssemblyInformationAct@"}
-{"/rva":1271648,"/size":0,"/vaddr":6443722592,"@id":"??_C@_0EJ@LKKLPFHJ@SXS?3?5?$CFs?$CI?$CJ?5?9?5caller?5asked?5to?5use@"}
-{"/rva":1254144,"/size":0,"/vaddr":6443705088,"@id":"??_C@_1BC@PBPPGPAN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
+{"/rva":1270944,"/size":0,"/vaddr":6443721888,"@id":"??_C@_0EB@FHMHAEKL@RtlpQueryAssemblyInformationAct@"}
+{"/rva":1271824,"/size":0,"/vaddr":6443722768,"@id":"??_C@_0EJ@LKKLPFHJ@SXS?3?5?$CFs?$CI?$CJ?5?9?5caller?5asked?5to?5use@"}
+{"/rva":1254320,"/size":0,"/vaddr":6443705264,"@id":"??_C@_1BC@PBPPGPAN@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2@"}
 {"/rva":896368,"/size":56,"/vaddr":6443347312,"@id":"AVrfpIsVerifierProviderDll"}
 {"/rva":1488672,"/size":0,"/vaddr":6443939616,"@id":"AvrfpLoaderEntry"}
 {"/rva":301604,"/size":204,"/vaddr":6442752548,"@id":"EtwpGetPrivateLoggerContextByName"}
@@ -15,7 +15,7 @@
 {"/rva":836704,"/size":48,"/vaddr":6443287648,"@id":"RtlDosLongPathNameToNtPathName_U_WithStatus"}
 {"/rva":663408,"/size":128,"/vaddr":6443114352,"@id":"RtlRaiseNoncontinuableException"}
 {"/rva":518736,"/size":160,"/vaddr":6442969680,"@id":"RtlpApplyLengthFunction"}
-{"/rva":1248896,"/size":0,"/vaddr":6443699840,"@id":"RtlpBitsClearTotal"}
+{"/rva":1249072,"/size":0,"/vaddr":6443700016,"@id":"RtlpBitsClearTotal"}
 {"/rva":1007108,"/size":144,"/vaddr":6443458052,"@id":"RtlpCopyExtendedContext"}
 {"/rva":975748,"/size":88,"/vaddr":6443426692,"@id":"RtlpGetBootStatusPath"}
 {"/rva":31116,"/size":256,"/vaddr":6442482060,"@id":"RtlpHpMetadataAlloc"}
@@ -27,6 +27,6 @@
 {"/rva":647232,"/size":32,"/vaddr":6443098176,"@id":"ZwProtectVirtualMemory"}
 {"/rva":655696,"/size":32,"/vaddr":6443106640,"@id":"ZwQueryPortInformationProcess"}
 {"/rva":656080,"/size":32,"/vaddr":6443107024,"@id":"ZwQueryWnfStateNameInformation"}
-{"/rva":1208960,"/size":0,"/vaddr":6443659904,"@id":"__xmm@abababababababababababababababab"}
+{"/rva":1208976,"/size":0,"/vaddr":6443659920,"@id":"__xmm@abababababababababababababababab"}
 {"/rva":584832,"/size":1856,"/vaddr":6443035776,"@id":"atan2"}
 {"/rva":1496816,"/size":0,"/vaddr":6443947760,"@id":"g_SxsTrackReleaseStacks"}

@@ -1,7 +1,7 @@
 {"/rva":1206128,"/size":0,"/vaddr":6443657072,"@id":"??_C@_1BI@GOFOEOMC@?$AAs?$AAv?$AAc?$AAh?$AAo?$AAs?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":1278200,"/size":0,"/vaddr":6443729144,"@id":"??_C@_1BO@IJHFMHE@?$AAO?$AAs?$AAB?$AAo?$AAo?$AAt?$AAs?$AAt?$AAa?$AAt?$AAP?$AAa?$AAt?$AAh@"}
-{"/rva":1303240,"/size":0,"/vaddr":6443754184,"@id":"??_C@_1DM@IMCLLIIF@?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9@"}
-{"/rva":1260464,"/size":0,"/vaddr":6443711408,"@id":"??_C@_1GM@GJGCOJDE@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":1278376,"/size":0,"/vaddr":6443729320,"@id":"??_C@_1BO@IJHFMHE@?$AAO?$AAs?$AAB?$AAo?$AAo?$AAt?$AAs?$AAt?$AAa?$AAt?$AAP?$AAa?$AAt?$AAh@"}
+{"/rva":1303416,"/size":0,"/vaddr":6443754360,"@id":"??_C@_1DM@IMCLLIIF@?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9?$AA?$CF?$AA0?$AA2?$AAX?$AA?9@"}
+{"/rva":1260640,"/size":0,"/vaddr":6443711584,"@id":"??_C@_1GM@GJGCOJDE@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":262720,"/size":268,"/vaddr":6442713664,"@id":"A_SHAFinal"}
 {"/rva":293792,"/size":176,"/vaddr":6442744736,"@id":"BuildOverlayFilePath"}
 {"/rva":659856,"/size":16,"/vaddr":6443110800,"@id":"DbgUserBreakPoint"}
@@ -11,7 +11,7 @@
 {"/procedure_size":27,"/rva":680949,"/size":27,"/vaddr":6443131893,"@id":"LdrUnloadAlternateResourceModuleEx$fin$0"}
 {"/rva":935608,"/size":180,"/vaddr":6443386552,"@id":"LdrpResReadFile"}
 {"/rva":1577968,"/size":0,"/vaddr":6444028912,"@id":"LdrpVectorHandlerList"}
-{"/rva":1238144,"/size":0,"/vaddr":6443689088,"@id":"NormalYearDayToMonth"}
+{"/rva":1238160,"/size":0,"/vaddr":6443689104,"@id":"NormalYearDayToMonth"}
 {"/rva":651728,"/size":0,"/vaddr":6443102672,"@id":"NtDrawText"}
 {"/rva":1163568,"/size":96,"/vaddr":6443614512,"@id":"RtlAllocateMemoryZone"}
 {"/procedure_size":16,"/rva":1012076,"/size":16,"/vaddr":6443463020,"@id":"RtlDeleteUmsCompletionList$fin$0"}
@@ -22,11 +22,11 @@
 {"/rva":1065760,"/size":708,"/vaddr":6443516704,"@id":"RtlpMuiRegConfigMatchesInstalled"}
 {"/rva":917112,"/size":648,"/vaddr":6443368056,"@id":"RtlpQueryFilesInAssemblyInformationActivationContextDetailedInformation"}
 {"/rva":1025556,"/size":1504,"/vaddr":6443476500,"@id":"RtlpValidateHeap"}
-{"/rva":1212624,"/size":0,"/vaddr":6443663568,"@id":"SidHashByteToIndexLookupTable"}
+{"/rva":1212640,"/size":0,"/vaddr":6443663584,"@id":"SidHashByteToIndexLookupTable"}
 {"/rva":651568,"/size":32,"/vaddr":6443102512,"@id":"ZwDeleteWnfStateData"}
 {"/rva":645408,"/size":32,"/vaddr":6443096352,"@id":"ZwQueryValueKey"}
 {"/rva":658256,"/size":32,"/vaddr":6443109200,"@id":"ZwSetSecurityObject"}
-{"/rva":1311008,"/size":0,"/vaddr":6443761952,"@id":"__xmm@00000000000000010000000000000001"}
+{"/rva":1311184,"/size":0,"/vaddr":6443762128,"@id":"__xmm@00000000000000010000000000000001"}
 {"/rva":547040,"/size":32,"/vaddr":6442997984,"@id":"_errno"}
 {"/rva":583968,"/size":128,"/vaddr":6443034912,"@id":"_wcsupr_s"}
 {"/procedure_size":73,"/rva":626956,"/size":73,"/vaddr":6443077900,"@id":"write_char"}

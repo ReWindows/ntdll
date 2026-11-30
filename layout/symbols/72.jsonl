@@ -1,8 +1,8 @@
-{"/rva":1260352,"/size":0,"/vaddr":6443711296,"@id":"??_C@_0BB@GGNGOJOC@LdrpDetectDetour@"}
-{"/rva":1305752,"/size":0,"/vaddr":6443756696,"@id":"??_C@_0CP@PHIFJIAO@Trace?5database?3?5failed?5to?5relea@"}
-{"/rva":1261296,"/size":0,"/vaddr":6443712240,"@id":"??_C@_0EA@OCPKFPKK@Init?5routine?5?$CFp?5for?5DLL?5?$CC?$CFwZ?$CC?5f@"}
-{"/rva":1213232,"/size":0,"/vaddr":6443664176,"@id":"??_C@_1BK@DBDEIDLH@?$AAK?$AAE?$AAR?$AAN?$AAE?$AAL?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
-{"/rva":1278624,"/size":0,"/vaddr":6443729568,"@id":"??_C@_1DK@EOBOFKDB@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
+{"/rva":1260528,"/size":0,"/vaddr":6443711472,"@id":"??_C@_0BB@GGNGOJOC@LdrpDetectDetour@"}
+{"/rva":1305928,"/size":0,"/vaddr":6443756872,"@id":"??_C@_0CP@PHIFJIAO@Trace?5database?3?5failed?5to?5relea@"}
+{"/rva":1261472,"/size":0,"/vaddr":6443712416,"@id":"??_C@_0EA@OCPKFPKK@Init?5routine?5?$CFp?5for?5DLL?5?$CC?$CFwZ?$CC?5f@"}
+{"/rva":1213248,"/size":0,"/vaddr":6443664192,"@id":"??_C@_1BK@DBDEIDLH@?$AAK?$AAE?$AAR?$AAN?$AAE?$AAL?$AA3?$AA2?$AA?4?$AAD?$AAL?$AAL@"}
+{"/rva":1278928,"/size":0,"/vaddr":6443729872,"@id":"??_C@_1DK@EOBOFKDB@?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe@"}
 {"/rva":891012,"/size":196,"/vaddr":6443341956,"@id":"AVrfDllUnloadNotification"}
 {"/rva":332880,"/size":64,"/vaddr":6442783824,"@id":"DbgPrintEx"}
 {"/rva":335192,"/size":88,"/vaddr":6442786136,"@id":"EtwpGetKmRegHandle"}
@@ -22,9 +22,9 @@
 {"/rva":340644,"/size":36,"/vaddr":6442791588,"@id":"RtlpGetEntireXStateAreaLength"}
 {"/rva":1498048,"/size":0,"/vaddr":6443948992,"@id":"RtlpLDPreviousPage"}
 {"/rva":1485536,"/size":0,"/vaddr":6443936480,"@id":"RtlpRandomExAuxVarY"}
-{"/rva":1251056,"/size":0,"/vaddr":6443702000,"@id":"RtlpSmMessageInfo"}
+{"/rva":1251232,"/size":0,"/vaddr":6443702176,"@id":"RtlpSmMessageInfo"}
 {"/procedure_size":33,"/rva":903264,"/size":33,"/vaddr":6443354208,"@id":"RtlpWow64SuspendThreadWorker"}
 {"/rva":646944,"/size":32,"/vaddr":6443097888,"@id":"ZwAddAtom"}
 {"/procedure_size":113,"/rva":232012,"/size":113,"/vaddr":6442682956,"@id":"_SafeAllocBlob"}
-{"/rva":1206704,"/size":0,"/vaddr":6443657648,"@id":"__imp_NtCreateFile"}
+{"/rva":1206720,"/size":0,"/vaddr":6443657664,"@id":"__imp_NtCreateFile"}
 {"/rva":616944,"/size":28,"/vaddr":6443067888,"@id":"_ultoa_s"}
