@@ -2,12 +2,12 @@
 {"/rva":1186668,"/size":0,"/vaddr":6443637612,"@id":"??_C@_15EODNFOFM@?$AA?$AA?$AA?$AA?$AA?$AA@"}
 {"/rva":1107288,"/size":0,"/vaddr":6443558232,"@id":"??_C@_1O@FMNJGJLP@?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":1387264,"/size":0,"/vaddr":6443838208,"@id":"CsrPortMemoryRemoteDelta"}
-{"/rva":928632,"/size":128,"/vaddr":6443379576,"@id":"EvaluateCurrentStateFromRegistry"}
+{"/rva":928504,"/size":128,"/vaddr":6443379448,"@id":"EvaluateCurrentStateFromRegistry"}
 {"/rva":194780,"/size":68,"/vaddr":6442645724,"@id":"LdrpGenRandom"}
-{"/procedure_size":29,"/rva":710752,"/size":29,"/vaddr":6443161696,"@id":"LdrpLoadDependentModule$fin$0"}
-{"/rva":680256,"/size":16,"/vaddr":6443131200,"@id":"NtdllMessageWindowProc_A"}
-{"/rva":968752,"/size":154,"/vaddr":6443419696,"@id":"RtlEnterUmsSchedulingMode"}
-{"/procedure_size":30,"/rva":717708,"/size":30,"/vaddr":6443168652,"@id":"RtlGetUserInfoHeap$filt$0"}
+{"/procedure_size":29,"/rva":710816,"/size":29,"/vaddr":6443161760,"@id":"LdrpLoadDependentModule$fin$0"}
+{"/rva":680272,"/size":16,"/vaddr":6443131216,"@id":"NtdllMessageWindowProc_A"}
+{"/rva":968624,"/size":154,"/vaddr":6443419568,"@id":"RtlEnterUmsSchedulingMode"}
+{"/procedure_size":30,"/rva":717772,"/size":30,"/vaddr":6443168716,"@id":"RtlGetUserInfoHeap$filt$0"}
 {"/rva":430816,"/size":912,"/vaddr":6442881760,"@id":"RtlpAssemblyStorageMapResolutionDefaultCallback"}
 {"/rva":533432,"/size":40,"/vaddr":6442984376,"@id":"RtlpComputeBackupIndex"}
 {"/rva":166380,"/size":328,"/vaddr":6442617324,"@id":"RtlpHeapRemoveListEntry"}
@@ -17,5 +17,5 @@
 {"/rva":14416,"/size":2148,"/vaddr":6442465360,"@id":"RtlpSetSecurityObject"}
 {"/rva":419604,"/size":56,"/vaddr":6442870548,"@id":"RtlpWaitOnAddressWakeEntireList"}
 {"/rva":1150976,"/size":0,"/vaddr":6443601920,"@id":"SecondsToStartOf1980"}
-{"/rva":688064,"/size":32,"/vaddr":6443139008,"@id":"ZwFlushKey"}
-{"/rva":690144,"/size":32,"/vaddr":6443141088,"@id":"ZwOpenSymbolicLinkObject"}
+{"/rva":688080,"/size":32,"/vaddr":6443139024,"@id":"ZwFlushKey"}
+{"/rva":690160,"/size":32,"/vaddr":6443141104,"@id":"ZwOpenSymbolicLinkObject"}

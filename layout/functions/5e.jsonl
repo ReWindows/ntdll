@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340856,"/size":136,"@id":"EtwpGetPrivateLoggerContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451376,"/size":16,"@id":"LdrQueryModuleInfoLocalLoaderLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690560,"/size":32,"@id":"NtPropagationComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692864,"/size":32,"@id":"NtSerializeBoot"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1046268,"/size":136,"@id":"ResCRuntimeUnmapSegment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690576,"/size":32,"@id":"NtPropagationComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692880,"/size":32,"@id":"NtSerializeBoot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1046332,"/size":136,"@id":"ResCRuntimeUnmapSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236272,"/size":272,"@id":"RtlGuardCheckLongJumpTarget"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476480,"/size":244,"@id":"RtlLengthSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81216,"/size":96,"@id":"RtlLengthSidAsUnicodeString"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":593024,"/size":64,"@id":"RtlSetSecurityObjectEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":585640,"/size":232,"@id":"RtlpHeapTrkTrackRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461680,"/size":208,"@id":"RtlpLoadMachineUIByPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":891844,"/size":108,"@id":"RtlpWnfETWEventPublish"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891716,"/size":108,"@id":"RtlpWnfETWEventPublish"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543184,"/size":108,"@id":"TpDisassociateCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242484,"/size":60,"@id":"TppCompleteThreadData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1062956,"/size":76,"@id":"_ResCFlushMappedView"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678536,"/size":12,"@id":"_filbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1063164,"/size":76,"@id":"_ResCFlushMappedView"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658148,"/size":12,"@id":"_filbuf"}

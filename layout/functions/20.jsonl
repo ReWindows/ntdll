@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":400836,"/size":620,"@id":"CountUTF8ToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1073312,"/size":153,"@id":"ResCSegmentPopulate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1073376,"/size":153,"@id":"ResCSegmentPopulate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90992,"/size":196,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106224,"/size":468,"@id":"RtlFindActivationContextSectionGuid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559584,"/size":28,"@id":"RtlGetExtendedFeaturesMask"}
@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":444732,"/size":144,"@id":"RtlUnicodeStringCat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444876,"/size":136,"@id":"RtlUnicodeStringCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427368,"/size":104,"@id":"RtlpAllocateAtomTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":986949,"/size":64,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":987013,"/size":64,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189188,"/size":356,"@id":"SbpDetermineDllContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550340,"/size":156,"@id":"TppCritResetThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632048,"/size":208,"@id":"mbstowcs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632240,"/size":208,"@id":"mbstowcs"}

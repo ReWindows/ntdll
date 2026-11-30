@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":852192,"/size":16,"@id":"DbgUiConvertStateChangeStructure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852256,"/size":16,"@id":"DbgUiConvertStateChangeStructure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501104,"/size":188,"@id":"LdrEnumerateLoadedModules"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5440,"/size":260,"@id":"LdrSetDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64808,"/size":108,"@id":"LdrpAllocateUnicodeString"}
@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74544,"/size":200,"@id":"LdrpFindLoadedDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":554800,"/size":144,"@id":"LdrpResReportResourceAccessInternalInitOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227960,"/size":1892,"@id":"LdrpResSearchResourceMappedFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716568,"/size":27,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685600,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691808,"/size":32,"@id":"NtQueueApcThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680496,"/size":16,"@id":"NtdllListBoxWndProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":924316,"/size":244,"@id":"RtlFindAceBySid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716632,"/size":27,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685616,"/size":32,"@id":"NtCancelWaitCompletionPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691824,"/size":32,"@id":"NtQueueApcThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680512,"/size":16,"@id":"NtdllListBoxWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924188,"/size":244,"@id":"RtlFindAceBySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586384,"/size":16,"@id":"RtlOwnerAcesPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555072,"/size":176,"@id":"RtlReleasePrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457968,"/size":352,"@id":"RtlSelfRelativeToAbsoluteSD2"}
@@ -20,6 +20,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":259776,"/size":188,"@id":"RtlpGetSystemDefaultUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315840,"/size":36,"@id":"RtlpHpLfhSubsegmentSetOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493056,"/size":112,"@id":"TpReleaseIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718628,"/size":31,"@id":"TppCritSetThread$fin$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1040256,"/size":112,"@id":"TppIopCancelPendingCallbacks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718692,"/size":31,"@id":"TppCritSetThread$fin$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1040320,"/size":112,"@id":"TppIopCancelPendingCallbacks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663488,"/size":144,"@id":"strcpy_s"}
