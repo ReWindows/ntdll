@@ -9,7 +9,7 @@
 {"/rva":272880,"/size":52,"/vaddr":6442723824,"@id":"LdrpFreeUnicodeString"}
 {"/rva":606752,"/size":0,"/vaddr":6443057696,"@id":"NtGetNotificationResourceManager"}
 {"/rva":602624,"/size":16,"/vaddr":6443053568,"@id":"NtdllHkINLPCWPSTRUCT_A"}
-{"/rva":845200,"/size":176,"/vaddr":6443296144,"@id":"PfxRemovePrefix"}
+{"/rva":845392,"/size":176,"/vaddr":6443296336,"@id":"PfxRemovePrefix"}
 {"/procedure_size":149,"/rva":284952,"/size":149,"/vaddr":6442735896,"@id":"ReadUlongFromKey"}
 {"/rva":60984,"/size":160,"/vaddr":6442511928,"@id":"ResCKeDirectoryOpenMapping"}
 {"/procedure_size":76,"/rva":632815,"/size":76,"/vaddr":6443083759,"@id":"RtlRegisterWait$fin$1"}
@@ -17,7 +17,7 @@
 {"/rva":1339076,"/size":0,"/vaddr":6443790020,"@id":"RtlpLockedMemoryZoneCount"}
 {"/procedure_size":30,"/rva":626446,"/size":30,"/vaddr":6443077390,"@id":"RtlpReAllocateHeap$filt$2"}
 {"/rva":1341016,"/size":0,"/vaddr":6443791960,"@id":"RtlpTestHookInit"}
-{"/rva":986096,"/size":91,"/vaddr":6443437040,"@id":"RtlpValidateLFHBlock"}
+{"/rva":986088,"/size":91,"/vaddr":6443437032,"@id":"RtlpValidateLFHBlock"}
 {"/rva":1005760,"/size":128,"/vaddr":6443456704,"@id":"TppDirectUnposted"}
 {"/procedure_size":36,"/rva":287852,"/size":36,"/vaddr":6442738796,"@id":"ValidateStringParameter"}
 {"/rva":375200,"/size":732,"/vaddr":6442826144,"@id":"XpressDoHuffmanPass"}

@@ -5,7 +5,7 @@
 {"/rva":335276,"/size":532,"/vaddr":6442786220,"@id":"RtlAddAtomToAtomTableEx"}
 {"/rva":362304,"/size":44,"/vaddr":6442813248,"@id":"RtlClearAllBits"}
 {"/rva":933784,"/size":88,"/vaddr":6443384728,"@id":"RtlInitializeExceptionLog"}
-{"/rva":835004,"/size":148,"/vaddr":6443285948,"@id":"RtlOpenModernAppOptionsKey"}
+{"/rva":835196,"/size":148,"/vaddr":6443286140,"@id":"RtlOpenModernAppOptionsKey"}
 {"/rva":334724,"/size":128,"/vaddr":6442785668,"@id":"RtlpFreeAllAtom"}
 {"/rva":940300,"/size":164,"/vaddr":6443391244,"@id":"RtlpGuardIsSuppressedImageRva"}
 {"/rva":1341120,"/size":0,"/vaddr":6443792064,"@id":"RtlpHeapKey"}
@@ -18,4 +18,4 @@
 {"/rva":547008,"/size":16,"/vaddr":6442997952,"@id":"labs"}
 {"/rva":386720,"/size":1384,"/vaddr":6442837664,"@id":"punycode_decode"}
 {"/rva":585696,"/size":240,"/vaddr":6443036640,"@id":"strncpy_s"}
-{"/procedure_size":420,"/rva":825300,"/size":420,"/vaddr":6443276244,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}
+{"/procedure_size":420,"/rva":825492,"/size":420,"/vaddr":6443276436,"@id":"sxsisol_ExpandEnvironmentStrings_UEx"}

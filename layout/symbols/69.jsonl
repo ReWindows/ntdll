@@ -7,7 +7,7 @@
 {"/rva":1158588,"/size":0,"/vaddr":6443609532,"@id":"??_C@_15IDAJILIG@?$AAh?$AAc?$AA?$AA@"}
 {"/rva":1056824,"/size":0,"/vaddr":6443507768,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":1058624,"/size":0,"/vaddr":6443509568,"@id":"GuidFormat"}
-{"/rva":788632,"/size":212,"/vaddr":6443239576,"@id":"LdrpIsSubstringFound"}
+{"/rva":788824,"/size":212,"/vaddr":6443239768,"@id":"LdrpIsSubstringFound"}
 {"/rva":481120,"/size":48,"/vaddr":6442932064,"@id":"LdrpLogError"}
 {"/rva":607344,"/size":0,"/vaddr":6443058288,"@id":"NtOpenMutant"}
 {"/rva":609872,"/size":0,"/vaddr":6443060816,"@id":"NtUnlockVirtualMemory"}
@@ -16,7 +16,7 @@
 {"/rva":413600,"/size":464,"/vaddr":6442864544,"@id":"RtlExpandHashTable"}
 {"/rva":4112,"/size":784,"/vaddr":6442455056,"@id":"RtlFindClearBits"}
 {"/rva":492096,"/size":32,"/vaddr":6442943040,"@id":"RtlSetSecurityDescriptorRMControl"}
-{"/procedure_size":100,"/rva":823952,"/size":100,"/vaddr":6443274896,"@id":"RtlWideCharArrayCopyStringWorker#1"}
+{"/procedure_size":100,"/rva":824144,"/size":100,"/vaddr":6443275088,"@id":"RtlWideCharArrayCopyStringWorker#1"}
 {"/rva":35324,"/size":148,"/vaddr":6442486268,"@id":"RtlpHpLfhCacheEmpty"}
 {"/rva":226604,"/size":204,"/vaddr":6442677548,"@id":"RtlpHpLfhSubsegmentSizeBlock"}
 {"/rva":519008,"/size":64,"/vaddr":6442969952,"@id":"RtlpNtCreateKey"}
@@ -27,7 +27,7 @@
 {"/procedure_size":149,"/rva":628636,"/size":149,"/vaddr":6443079580,"@id":"WerEscalationReadImageVersionInfoForModuleBaseSafe$filt$0"}
 {"/rva":604192,"/size":16,"/vaddr":6443055136,"@id":"ZwFlushBuffersFile"}
 {"/rva":607680,"/size":16,"/vaddr":6443058624,"@id":"ZwPropagationComplete"}
-{"/rva":1022456,"/size":300,"/vaddr":6443473400,"@id":"_ResCreateFileMapping"}
-{"/rva":1026420,"/size":188,"/vaddr":6443477364,"@id":"_ResReadFile"}
+{"/rva":1022504,"/size":300,"/vaddr":6443473448,"@id":"_ResCreateFileMapping"}
+{"/rva":1026468,"/size":188,"/vaddr":6443477412,"@id":"_ResReadFile"}
 {"/rva":593656,"/size":100,"/vaddr":6443044600,"@id":"_sinput_s"}
-{"/procedure_size":349,"/rva":825756,"/size":349,"/vaddr":6443276700,"@id":"sxsisol_RespectDotLocal"}
+{"/procedure_size":349,"/rva":825948,"/size":349,"/vaddr":6443276892,"@id":"sxsisol_RespectDotLocal"}

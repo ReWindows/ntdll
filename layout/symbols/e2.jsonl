@@ -9,12 +9,12 @@
 {"/rva":275056,"/size":552,"/vaddr":6442726000,"@id":"LdrUnloadAlternateResourceModuleEx"}
 {"/rva":229920,"/size":240,"/vaddr":6442680864,"@id":"LdrpDecrementModuleLoadCount"}
 {"/rva":1327944,"/size":0,"/vaddr":6443778888,"@id":"NormalizationListLock"}
-{"/rva":901920,"/size":32,"/vaddr":6443352864,"@id":"RtlCrc32"}
+{"/rva":902112,"/size":32,"/vaddr":6443353056,"@id":"RtlCrc32"}
 {"/rva":398640,"/size":76,"/vaddr":6442849584,"@id":"RtlRealSuccessor"}
 {"/rva":961924,"/size":92,"/vaddr":6443412868,"@id":"RtlpHpVirtGetUserInfoHeap"}
 {"/rva":1326176,"/size":0,"/vaddr":6443777120,"@id":"RtlpProtectedHeapsList"}
 {"/rva":25428,"/size":116,"/vaddr":6442476372,"@id":"RtlpRemoveHeapFromProtectedList"}
-{"/procedure_size":30,"/rva":895298,"/size":30,"/vaddr":6443346242,"@id":"RtlpSetUserFlagsHeapInternal$filt$0"}
+{"/procedure_size":30,"/rva":895490,"/size":30,"/vaddr":6443346434,"@id":"RtlpSetUserFlagsHeapInternal$filt$0"}
 {"/rva":608592,"/size":16,"/vaddr":6443059536,"@id":"ZwResetEvent"}
 {"/rva":1061656,"/size":0,"/vaddr":6443512600,"@id":"__real@3ff8000000000000"}
 {"/rva":1061696,"/size":0,"/vaddr":6443512640,"@id":"__real@bff0000000000000"}

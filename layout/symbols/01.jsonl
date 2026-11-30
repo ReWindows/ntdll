@@ -12,8 +12,8 @@
 {"/rva":607120,"/size":0,"/vaddr":6443058064,"@id":"NtModifyBootEntry"}
 {"/rva":612272,"/size":416,"/vaddr":6443063216,"@id":"RcFrameConsolidation"}
 {"/rva":494016,"/size":324,"/vaddr":6442944960,"@id":"RtlCompactHeap"}
-{"/procedure_size":30,"/rva":972940,"/size":30,"/vaddr":6443423884,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/rva":973016,"/size":104,"/vaddr":6443423960,"@id":"RtlDebugWalkHeap"}
+{"/procedure_size":30,"/rva":972916,"/size":30,"/vaddr":6443423860,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/rva":972992,"/size":104,"/vaddr":6443423936,"@id":"RtlDebugWalkHeap"}
 {"/rva":174336,"/size":288,"/vaddr":6442625280,"@id":"RtlFreeHeap"}
 {"/rva":487024,"/size":32,"/vaddr":6442937968,"@id":"RtlFreeOemString"}
 {"/rva":95296,"/size":0,"/vaddr":6442546240,"@id":"RtlImageRvaToSection"}
@@ -26,7 +26,7 @@
 {"/rva":962364,"/size":32,"/vaddr":6443413308,"@id":"RtlpHpVirtHeapTableFindById"}
 {"/rva":962888,"/size":1172,"/vaddr":6443413832,"@id":"RtlpHpVirtHeapTableFindOrCreateHeap"}
 {"/rva":439916,"/size":356,"/vaddr":6442890860,"@id":"RtlpHpVsSubsegmentCreate"}
-{"/rva":858396,"/size":564,"/vaddr":6443309340,"@id":"RtlpValidRelativeAttribute"}
+{"/rva":858588,"/size":564,"/vaddr":6443309532,"@id":"RtlpValidRelativeAttribute"}
 {"/rva":5884,"/size":132,"/vaddr":6442456828,"@id":"TppETWCallbackDequeue"}
 {"/rva":605200,"/size":16,"/vaddr":6443056144,"@id":"ZwAreMappedFilesTheSame"}
 {"/rva":953052,"/size":872,"/vaddr":6443403996,"@id":"_RtlpMuiRegAddBaseLanguage"}

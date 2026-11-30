@@ -5,14 +5,14 @@
 {"/rva":480416,"/size":192,"/vaddr":6442931360,"@id":"LdrEnumerateLoadedModules"}
 {"/rva":5440,"/size":256,"/vaddr":6442456384,"@id":"LdrSetDllDirectory"}
 {"/rva":260404,"/size":108,"/vaddr":6442711348,"@id":"LdrpAllocateUnicodeString"}
-{"/rva":832356,"/size":104,"/vaddr":6443283300,"@id":"LdrpCMFRemoveFromStandbyQueue"}
+{"/rva":832548,"/size":104,"/vaddr":6443283492,"@id":"LdrpCMFRemoveFromStandbyQueue"}
 {"/rva":100108,"/size":224,"/vaddr":6442551052,"@id":"LdrpFindLoadedDll"}
 {"/rva":102348,"/size":1820,"/vaddr":6442553292,"@id":"LdrpResSearchResourceMappedFile"}
 {"/procedure_size":27,"/rva":629264,"/size":27,"/vaddr":6443080208,"@id":"LdrpSetAlternateResourceModuleHandle$fin$0"}
 {"/rva":605296,"/size":0,"/vaddr":6443056240,"@id":"NtCancelWaitCompletionPacket"}
 {"/rva":608288,"/size":0,"/vaddr":6443059232,"@id":"NtQueueApcThreadEx"}
 {"/rva":602480,"/size":16,"/vaddr":6443053424,"@id":"NtdllListBoxWndProc_W"}
-{"/rva":854672,"/size":256,"/vaddr":6443305616,"@id":"RtlFindAceBySid"}
+{"/rva":854864,"/size":256,"/vaddr":6443305808,"@id":"RtlFindAceBySid"}
 {"/rva":519520,"/size":16,"/vaddr":6442970464,"@id":"RtlOwnerAcesPresent"}
 {"/rva":487600,"/size":164,"/vaddr":6442938544,"@id":"RtlReleasePrivilege"}
 {"/rva":408288,"/size":352,"/vaddr":6442859232,"@id":"RtlSelfRelativeToAbsoluteSD2"}

@@ -5,11 +5,11 @@
 {"/rva":282384,"/size":40,"/vaddr":6442733328,"@id":"LdrpFindTlsEntry"}
 {"/rva":92636,"/size":100,"/vaddr":6442543580,"@id":"LdrpInitializeDllPath"}
 {"/rva":607056,"/size":0,"/vaddr":6443058000,"@id":"NtMakeTemporaryObject"}
-{"/procedure_size":39,"/rva":967138,"/size":39,"/vaddr":6443418082,"@id":"RtlDebugAllocateHeap$fin$1"}
+{"/procedure_size":39,"/rva":967114,"/size":39,"/vaddr":6443418058,"@id":"RtlDebugAllocateHeap$fin$1"}
 {"/rva":33200,"/size":256,"/vaddr":6442484144,"@id":"RtlDeleteCriticalSection"}
 {"/rva":427072,"/size":272,"/vaddr":6442878016,"@id":"RtlMultiAppendUnicodeStringBuffer"}
 {"/rva":462240,"/size":136,"/vaddr":6442913184,"@id":"RtlQueryImageFileExecutionOptions"}
-{"/rva":847296,"/size":132,"/vaddr":6443298240,"@id":"RtlSidIsHigherLevel"}
+{"/rva":847488,"/size":132,"/vaddr":6443298432,"@id":"RtlSidIsHigherLevel"}
 {"/rva":225852,"/size":152,"/vaddr":6442676796,"@id":"RtlpGetHeapProtection"}
 {"/rva":944604,"/size":340,"/vaddr":6443395548,"@id":"RtlpMuiRegConfigListAddLanguage"}
 {"/rva":288620,"/size":212,"/vaddr":6442739564,"@id":"RtlpWow64ThunkEnvironment32To64"}

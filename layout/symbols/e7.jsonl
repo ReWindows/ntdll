@@ -1,7 +1,7 @@
 {"/rva":1095904,"/size":0,"/vaddr":6443546848,"@id":"??_C@_0GF@LOFCHEHI@Process?5initialization?5raised?5ex@"}
 {"/rva":1110720,"/size":0,"/vaddr":6443561664,"@id":"??_C@_0JP@IPHGCGDE@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5informa@"}
 {"/rva":1060512,"/size":0,"/vaddr":6443511456,"@id":"??_C@_1IA@LECPAJIF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":807008,"/size":168,"/vaddr":6443257952,"@id":"AVrfInternalHeapFreeNotification"}
+{"/rva":807200,"/size":168,"/vaddr":6443258144,"@id":"AVrfInternalHeapFreeNotification"}
 {"/rva":42548,"/size":184,"/vaddr":6442493492,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/rva":610432,"/size":0,"/vaddr":6443061376,"@id":"InterlockedPushListSList"}
 {"/rva":110432,"/size":292,"/vaddr":6442561376,"@id":"LdrLoadDll"}
@@ -10,9 +10,9 @@
 {"/rva":1083192,"/size":0,"/vaddr":6443534136,"@id":"Magic10000"}
 {"/rva":608416,"/size":0,"/vaddr":6443059360,"@id":"NtRegisterThreadTerminatePort"}
 {"/rva":602560,"/size":16,"/vaddr":6443053504,"@id":"NtdllImeWndProc_A"}
-{"/rva":914896,"/size":112,"/vaddr":6443365840,"@id":"RtlEthernetAddressToStringA"}
-{"/rva":870240,"/size":256,"/vaddr":6443321184,"@id":"RtlGetProcessPreferredUILanguages"}
-{"/rva":798896,"/size":320,"/vaddr":6443249840,"@id":"RtlNewSecurityGrantedAccess"}
+{"/rva":915088,"/size":112,"/vaddr":6443366032,"@id":"RtlEthernetAddressToStringA"}
+{"/rva":870432,"/size":256,"/vaddr":6443321376,"@id":"RtlGetProcessPreferredUILanguages"}
+{"/rva":799088,"/size":320,"/vaddr":6443250032,"@id":"RtlNewSecurityGrantedAccess"}
 {"/rva":463872,"/size":112,"/vaddr":6442914816,"@id":"RtlSystemTimeToLocalTime"}
 {"/rva":436236,"/size":96,"/vaddr":6442887180,"@id":"RtlpGetLFHContext"}
 {"/rva":518604,"/size":116,"/vaddr":6442969548,"@id":"RtlpTpIoDllUnloaded"}

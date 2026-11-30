@@ -3,7 +3,7 @@
 {"/rva":1055080,"/size":0,"/vaddr":6443506024,"@id":"??_C@_19LBFLHOKO@?$AAS?$AA?9?$AA1?$AA?9?$AA?$AA@"}
 {"/rva":1093936,"/size":0,"/vaddr":6443544880,"@id":"??_C@_1BE@JPDJANBF@?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":1405528,"/size":0,"/vaddr":6443856472,"@id":"AvrfpAPILookupCallbackRoutine"}
-{"/rva":1019448,"/size":144,"/vaddr":6443470392,"@id":"BasepInitializeFindFileHandle"}
+{"/rva":1019496,"/size":144,"/vaddr":6443470440,"@id":"BasepInitializeFindFileHandle"}
 {"/rva":58848,"/size":108,"/vaddr":6442509792,"@id":"EvtIntReportEventAndSourceAsync"}
 {"/rva":91420,"/size":304,"/vaddr":6442542364,"@id":"LdrpDereferenceModule"}
 {"/rva":1339648,"/size":0,"/vaddr":6443790592,"@id":"LdrpPathLock"}
@@ -17,7 +17,7 @@
 {"/procedure_size":61,"/rva":624320,"/size":61,"/vaddr":6443075264,"@id":"RtlpActivateLowFragmentationHeap$fin$0"}
 {"/rva":454036,"/size":280,"/vaddr":6442904980,"@id":"RtlpCrackActivationContextStringSectionHeader"}
 {"/rva":34084,"/size":252,"/vaddr":6442485028,"@id":"RtlpEnumProcessHeaps"}
-{"/rva":797384,"/size":96,"/vaddr":6443248328,"@id":"RtlpLockFlsCallbackVector"}
+{"/rva":797576,"/size":96,"/vaddr":6443248520,"@id":"RtlpLockFlsCallbackVector"}
 {"/rva":1050896,"/size":0,"/vaddr":6443501840,"@id":"SlashSystem32SlashString"}
 {"/rva":1339152,"/size":0,"/vaddr":6443790096,"@id":"TppNumberNodes"}
 {"/rva":603184,"/size":16,"/vaddr":6443054128,"@id":"ZwReplyPort"}

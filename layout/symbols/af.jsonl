@@ -6,14 +6,14 @@
 {"/procedure_size":29,"/rva":629229,"/size":29,"/vaddr":6443080173,"@id":"LdrpAllocateTlsEntry$filt$0"}
 {"/rva":1050880,"/size":0,"/vaddr":6443501824,"@id":"LdrpMscoreeDllName"}
 {"/rva":606080,"/size":0,"/vaddr":6443057024,"@id":"NtDeleteAtom"}
-{"/procedure_size":171,"/rva":1018096,"/size":171,"/vaddr":6443469040,"@id":"OpenOrCreateKeyWithFlags"}
+{"/procedure_size":171,"/rva":1018144,"/size":171,"/vaddr":6443469088,"@id":"OpenOrCreateKeyWithFlags"}
 {"/rva":493888,"/size":48,"/vaddr":6442944832,"@id":"RtlAddAccessDeniedAceEx"}
 {"/rva":133968,"/size":144,"/vaddr":6442584912,"@id":"RtlCreateUnicodeString"}
 {"/rva":455600,"/size":144,"/vaddr":6442906544,"@id":"RtlSetHeapInformation"}
-{"/rva":868416,"/size":16,"/vaddr":6443319360,"@id":"RtlSetTimeZoneInformation"}
+{"/rva":868608,"/size":16,"/vaddr":6443319552,"@id":"RtlSetTimeZoneInformation"}
 {"/rva":209120,"/size":256,"/vaddr":6442660064,"@id":"RtlUnlockHeap"}
 {"/rva":315400,"/size":1240,"/vaddr":6442766344,"@id":"RtlpCopyEffectiveAce"}
-{"/rva":965936,"/size":0,"/vaddr":6443416880,"@id":"RtlpHpLargeSparseBmpFree"}
+{"/rva":984496,"/size":0,"/vaddr":6443435440,"@id":"RtlpHpLargeSparseBmpFree"}
 {"/rva":247824,"/size":616,"/vaddr":6442698768,"@id":"TppTimerQueueExpiration"}
 {"/rva":256656,"/size":64,"/vaddr":6442707600,"@id":"TppTimerpFree"}
 {"/rva":603136,"/size":16,"/vaddr":6443054080,"@id":"ZwRemoveIoCompletion"}

@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":830416,"/size":32,"@id":"AlpcGetCompletionListLastMessageInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844512,"/size":144,"@id":"ComputeNameLength"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830592,"/size":64,"@id":"DbgPrompt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830608,"/size":32,"@id":"AlpcGetCompletionListLastMessageInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844704,"/size":144,"@id":"ComputeNameLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830784,"/size":64,"@id":"DbgPrompt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610160,"/size":32,"@id":"DebugPrint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13664,"/size":36,"@id":"LdrGetProcedureAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771568,"/size":164,"@id":"LdrQueryModuleServiceTags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771760,"/size":164,"@id":"LdrQueryModuleServiceTags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261428,"/size":316,"@id":"LdrpFindKnownDll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869504,"/size":464,"@id":"LdrpMergeParentBaseLanguagesToList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869696,"/size":464,"@id":"LdrpMergeParentBaseLanguagesToList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605280,"/size":16,"@id":"NtCancelTimer2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602960,"/size":16,"@id":"NtdllGhostWndProcWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576340,"/size":442,"@id":"ReadString"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30976,"/size":252,"@id":"RtlInitializeCriticalSectionEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504640,"/size":80,"@id":"TpAllocPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513428,"/size":108,"@id":"TppCleanupGroupAddMember"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1025436,"/size":300,"@id":"_ResGetFileAttributesEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1025484,"/size":300,"@id":"_ResGetFileAttributesEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590264,"/size":72,"@id":"write_char#2"}
