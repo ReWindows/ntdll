@@ -10,7 +10,7 @@
 {"/rva":213168,"/size":48,"/vaddr":6442664112,"@id":"LdrControlFlowGuardEnforced"}
 {"/rva":421312,"/size":384,"/vaddr":6442872256,"@id":"LdrpGetDataModulePath"}
 {"/rva":412608,"/size":1044,"/vaddr":6442863552,"@id":"LdrpResGetResourceDirectory"}
-{"/rva":1185904,"/size":320,"/vaddr":6443636848,"@id":"MD4Update"}
+{"/rva":1185936,"/size":320,"/vaddr":6443636880,"@id":"MD4Update"}
 {"/rva":1098080,"/size":200,"/vaddr":6443549024,"@id":"NormBuffer__Insert"}
 {"/rva":680864,"/size":0,"/vaddr":6443131808,"@id":"NtRestoreKey"}
 {"/rva":1008896,"/size":208,"/vaddr":6443459840,"@id":"RtlAreBitsClearEx"}
@@ -28,7 +28,7 @@
 {"/rva":1142552,"/size":148,"/vaddr":6443593496,"@id":"RtlpLogHeapSubSegmentActivate"}
 {"/rva":235248,"/size":1232,"/vaddr":6442686192,"@id":"RtlpUnwindPrologue"}
 {"/rva":1077436,"/size":444,"/vaddr":6443528380,"@id":"RtlpValidateHeapHeaders"}
-{"/rva":1198344,"/size":184,"/vaddr":6443649288,"@id":"TppETWTimerSet"}
+{"/rva":1198376,"/size":184,"/vaddr":6443649320,"@id":"TppETWTimerSet"}
 {"/rva":669008,"/size":32,"/vaddr":6443119952,"@id":"ZwQueryObject"}
 {"/rva":668944,"/size":32,"/vaddr":6443119888,"@id":"ZwSetEvent"}
 {"/rva":683584,"/size":32,"/vaddr":6443134528,"@id":"ZwUnsubscribeWnfStateChange"}

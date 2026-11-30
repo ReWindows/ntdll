@@ -6,14 +6,14 @@
 {"/rva":669552,"/size":0,"/vaddr":6443120496,"@id":"NtQueryInformationToken"}
 {"/rva":683776,"/size":0,"/vaddr":6443134720,"@id":"NtWaitForWorkViaWorkerFactory"}
 {"/rva":1544592,"/size":0,"/vaddr":6443995536,"@id":"NtdllBaseTag"}
-{"/rva":1203680,"/size":384,"/vaddr":6443654624,"@id":"PsspWalkInfoClass_PSS_WALK_HANDLES"}
+{"/rva":1203712,"/size":384,"/vaddr":6443654656,"@id":"PsspWalkInfoClass_PSS_WALK_HANDLES"}
 {"/rva":969184,"/size":48,"/vaddr":6443420128,"@id":"RtlFreeUserFiberShadowStack"}
 {"/rva":1113408,"/size":120,"/vaddr":6443564352,"@id":"RtlWow64PopCrossProcessWorkFromFreeList"}
 {"/rva":1540248,"/size":0,"/vaddr":6443991192,"@id":"RtlpDllSearchPathWithOptions"}
 {"/rva":482668,"/size":132,"/vaddr":6442933612,"@id":"RtlpFcBufferManagerDereferenceBuffers"}
 {"/rva":1539392,"/size":0,"/vaddr":6443990336,"@id":"RtlpProcessHeapsListLock"}
 {"/procedure_size":118,"/rva":699131,"/size":118,"/vaddr":6443150075,"@id":"TppCleanupGroupMemberInitialize$fin$2"}
-{"/rva":1195392,"/size":224,"/vaddr":6443646336,"@id":"TppWorkUnposted"}
+{"/rva":1195424,"/size":224,"/vaddr":6443646368,"@id":"TppWorkUnposted"}
 {"/rva":673344,"/size":32,"/vaddr":6443124288,"@id":"ZwCommitComplete"}
 {"/rva":670800,"/size":32,"/vaddr":6443121744,"@id":"ZwCreateEvent"}
 {"/rva":680544,"/size":32,"/vaddr":6443131488,"@id":"ZwRemoveIoCompletionEx"}

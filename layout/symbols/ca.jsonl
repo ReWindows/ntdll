@@ -1,7 +1,7 @@
 {"/rva":1278560,"/size":0,"/vaddr":6443729504,"@id":"??_C@_0BM@LNANPNJB@TermsrvGetWindowsDirectoryW@"}
 {"/rva":1279488,"/size":0,"/vaddr":6443730432,"@id":"??_C@_1BC@GIBDEHH@?$AAN?$AAo?$AAt?$AAe?$AAb?$AAo?$AAo?$AAk@"}
 {"/rva":1370584,"/size":0,"/vaddr":6443821528,"@id":"??_C@_1BG@CLMGIAOK@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAL?$AAa?$AAb?$AAE?$AAx@"}
-{"/rva":1188164,"/size":69,"/vaddr":6443639108,"@id":"EtwpCheckForEnoughStackSpace"}
+{"/rva":1188196,"/size":69,"/vaddr":6443639140,"@id":"EtwpCheckForEnoughStackSpace"}
 {"/procedure_size":27,"/rva":701577,"/size":27,"/vaddr":6443152521,"@id":"LdrpGetFileSizeFromLoadAsDataTable$fin$0"}
 {"/rva":1543264,"/size":0,"/vaddr":6443994208,"@id":"LdrpLargePageDllKeyHandle"}
 {"/rva":1549248,"/size":0,"/vaddr":6444000192,"@id":"NlsMbOemCodePageTag"}
@@ -14,13 +14,13 @@
 {"/rva":119376,"/size":64,"/vaddr":6442570320,"@id":"RtlLogStackBackTraceEx"}
 {"/rva":471424,"/size":368,"/vaddr":6442922368,"@id":"RtlQueryPackageClaims"}
 {"/rva":328832,"/size":64,"/vaddr":6442779776,"@id":"RtlReleaseRelativeName"}
-{"/rva":1208292,"/size":928,"/vaddr":6443659236,"@id":"RtlStackDbContextSerialize"}
+{"/rva":1208324,"/size":928,"/vaddr":6443659268,"@id":"RtlStackDbContextSerialize"}
 {"/rva":1537472,"/size":0,"/vaddr":6443988416,"@id":"RtlpLowFragHeapRandomData"}
 {"/rva":1021928,"/size":88,"/vaddr":6443472872,"@id":"RtlpRecordBootStatusData"}
 {"/rva":517072,"/size":32,"/vaddr":6442968016,"@id":"RtlpSearchProtectedPolicyEntry"}
 {"/rva":1224744,"/size":0,"/vaddr":6443675688,"@id":"RtlpSlashSlashDot"}
 {"/rva":49792,"/size":48,"/vaddr":6442500736,"@id":"RtlxOemStringToUnicodeSize"}
 {"/procedure_size":28,"/rva":699964,"/size":28,"/vaddr":6443150908,"@id":"TppCleanupGroupRemoveMember$fin$0"}
-{"/rva":1197680,"/size":128,"/vaddr":6443648624,"@id":"TppETWPoolThreadMin"}
+{"/rva":1197712,"/size":128,"/vaddr":6443648656,"@id":"TppETWPoolThreadMin"}
 {"/rva":682880,"/size":32,"/vaddr":6443133824,"@id":"ZwStartProfile"}
 {"/rva":902808,"/size":0,"/vaddr":6443353752,"@id":"_tlgDefineProvider_annotation__TlgRtlpCapChkTraceLoggingProviderProv"}

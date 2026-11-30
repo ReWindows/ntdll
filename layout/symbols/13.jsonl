@@ -12,13 +12,13 @@
 {"/rva":1024672,"/size":1140,"/vaddr":6443475616,"@id":"RtlGetUILanguageInfo"}
 {"/rva":1145696,"/size":256,"/vaddr":6443596640,"@id":"RtlpCreateExecutionRequiredRequest"}
 {"/rva":1175632,"/size":368,"/vaddr":6443626576,"@id":"RtlpFcNotifyFeatureUsageTarget"}
-{"/rva":1182480,"/size":480,"/vaddr":6443633424,"@id":"RtlpHpVsChunkCoalesce"}
+{"/rva":1182516,"/size":480,"/vaddr":6443633460,"@id":"RtlpHpVsChunkCoalesce"}
 {"/rva":542956,"/size":84,"/vaddr":6442993900,"@id":"RtlpLookupPrimaryFunctionEntry"}
 {"/rva":307004,"/size":752,"/vaddr":6442757948,"@id":"RtlpMuiRegAddMultiSzToLangFallbackList"}
 {"/rva":307756,"/size":132,"/vaddr":6442758700,"@id":"RtlpMuiRegGetInstalledLanguageIndex"}
 {"/rva":1132448,"/size":16,"/vaddr":6443583392,"@id":"RtlpNtMakeTemporaryKey"}
 {"/rva":1549808,"/size":0,"/vaddr":6444000752,"@id":"RtlpPtrTreeLock"}
-{"/rva":1213396,"/size":388,"/vaddr":6443664340,"@id":"RtlpStackDbSegmentRemoveRef"}
+{"/rva":1213428,"/size":388,"/vaddr":6443664372,"@id":"RtlpStackDbSegmentRemoveRef"}
 {"/rva":508048,"/size":96,"/vaddr":6442958992,"@id":"TpCaptureCaller"}
 {"/rva":573760,"/size":80,"/vaddr":6443024704,"@id":"TpDisablePoolCallbackChecks"}
 {"/rva":679616,"/size":32,"/vaddr":6443130560,"@id":"ZwQueryMutant"}

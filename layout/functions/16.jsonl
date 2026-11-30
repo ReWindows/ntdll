@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":327124,"/size":828,"@id":"LdrpSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":668816,"/size":32,"@id":"NtReleaseSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671488,"/size":32,"@id":"NtTraceEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1181848,"/size":304,"@id":"RtlCSparseBitmapStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1181884,"/size":304,"@id":"RtlCSparseBitmapStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18592,"/size":96,"@id":"RtlExitUserThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1024464,"/size":208,"@id":"RtlGetThreadLangIdByIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323008,"/size":48,"@id":"RtlImageNtHeader"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358128,"/size":312,"@id":"RtlpHpVaMgrCtxFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218976,"/size":80,"@id":"RtlpSanitizeContextFlags"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560608,"/size":144,"@id":"TpSetPoolMinThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1194304,"/size":32,"@id":"TppJobpStopCallbackGeneration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1194336,"/size":32,"@id":"TppJobpStopCallbackGeneration"}
