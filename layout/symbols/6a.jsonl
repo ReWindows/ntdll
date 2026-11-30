@@ -6,11 +6,11 @@
 {"/rva":684160,"/size":0,"/vaddr":6443135104,"@id":"NtCreateResourceManager"}
 {"/rva":679312,"/size":0,"/vaddr":6443130256,"@id":"NtWriteFileGather"}
 {"/rva":403008,"/size":176,"/vaddr":6442853952,"@id":"RtlDeleteNoSplay"}
-{"/rva":697440,"/size":32,"/vaddr":6443148384,"@id":"RtlFailFast2"}
+{"/rva":697472,"/size":32,"/vaddr":6443148416,"@id":"RtlFailFast2"}
 {"/procedure_size":36,"/rva":977624,"/size":36,"/vaddr":6443428568,"@id":"RtlStringExHandleFillBehindNullW"}
 {"/procedure_size":125,"/rva":43764,"/size":125,"/vaddr":6442494708,"@id":"RtlStringVPrintfWorkerW#1"}
 {"/rva":46432,"/size":116,"/vaddr":6442497376,"@id":"RtlWakeAllConditionVariable"}
-{"/rva":692912,"/size":16,"/vaddr":6443143856,"@id":"RtlpBreakWithStatusInstruction"}
+{"/rva":692944,"/size":16,"/vaddr":6443143888,"@id":"RtlpBreakWithStatusInstruction"}
 {"/rva":516108,"/size":116,"/vaddr":6442967052,"@id":"RtlpTpImpersonate"}
 {"/rva":359396,"/size":168,"/vaddr":6442810340,"@id":"RtlpZeroBlockFromOffset"}
 {"/rva":1044496,"/size":44,"/vaddr":6443495440,"@id":"SbExecuteProcedure"}
