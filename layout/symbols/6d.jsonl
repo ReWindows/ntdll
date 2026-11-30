@@ -10,7 +10,7 @@
 {"/rva":551188,"/size":380,"/vaddr":6443002132,"@id":"EtwpDisableTraceProviders"}
 {"/rva":560364,"/size":112,"/vaddr":6443011308,"@id":"EtwpTraceUmMessage"}
 {"/rva":430416,"/size":40,"/vaddr":6442881360,"@id":"LdrGetProcedureAddressEx"}
-{"/rva":871776,"/size":676,"/vaddr":6443322720,"@id":"LdrpQueryIllegalCWDDevices"}
+{"/rva":871840,"/size":676,"/vaddr":6443322784,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/rva":395680,"/size":208,"/vaddr":6442846624,"@id":"MD5Final"}
 {"/rva":648672,"/size":0,"/vaddr":6443099616,"@id":"NtOpenTimer"}
 {"/rva":639696,"/size":0,"/vaddr":6443090640,"@id":"NtQueryInformationFile"}
@@ -18,7 +18,7 @@
 {"/rva":653472,"/size":0,"/vaddr":6443104416,"@id":"NtUnloadDriver"}
 {"/rva":641008,"/size":0,"/vaddr":6443091952,"@id":"NtWriteVirtualMemory"}
 {"/rva":240128,"/size":320,"/vaddr":6442691072,"@id":"RtlLeaveCriticalSection"}
-{"/rva":1020160,"/size":32,"/vaddr":6443471104,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
+{"/rva":1020224,"/size":32,"/vaddr":6443471168,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
 {"/rva":437248,"/size":352,"/vaddr":6442888192,"@id":"RtlReportSilentProcessExit"}
 {"/rva":456700,"/size":404,"/vaddr":6442907644,"@id":"RtlpMuiRegTryToAppendLanguageName"}
 {"/rva":501520,"/size":288,"/vaddr":6442952464,"@id":"RtlpNtQueryValueKey"}

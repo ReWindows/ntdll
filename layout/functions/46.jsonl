@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":904776,"/size":256,"@id":"GetShipAssertBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904840,"/size":256,"@id":"GetShipAssertBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449248,"/size":180,"@id":"LdrpGenSecurityCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189164,"/size":504,"@id":"LdrpProcessWork"}
-{"/cfg_edges":[],"/instructions":[],"/rva":920112,"/size":212,"@id":"LdrpTraceLoadMUIDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":920176,"/size":212,"@id":"LdrpTraceLoadMUIDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649952,"/size":32,"@id":"NtQueryPortInformationProcess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408336,"/size":56,"@id":"RtlLookupElementGenericTableFullAvl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85568,"/size":608,"@id":"RtlValidAcl"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243760,"/size":64,"@id":"RtlpHpAllocWithExceptionProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321540,"/size":72,"@id":"RtlpHpTagContextFindFreeTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313284,"/size":148,"@id":"RtlpHpVaMgrCtxAllocatorReference"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098220,"/size":64,"@id":"RtlpHpVsChunkSetUnusedBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098284,"/size":64,"@id":"RtlpHpVsChunkSetUnusedBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313892,"/size":1804,"@id":"RtlpLowFragHeapFlushCaches"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193904,"/size":624,"@id":"RtlpTpWorkCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444368,"/size":368,"@id":"RtlpWow64SetContextOnAmd64"}

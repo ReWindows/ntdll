@@ -15,7 +15,7 @@
 {"/rva":652192,"/size":0,"/vaddr":6443103136,"@id":"NtSetInformationVirtualMemory"}
 {"/rva":653504,"/size":0,"/vaddr":6443104448,"@id":"NtUnloadKey"}
 {"/rva":653824,"/size":0,"/vaddr":6443104768,"@id":"NtWaitForDebugEvent"}
-{"/rva":936368,"/size":288,"/vaddr":6443387312,"@id":"PfxInsertPrefix"}
+{"/rva":936432,"/size":288,"/vaddr":6443387376,"@id":"PfxInsertPrefix"}
 {"/rva":441584,"/size":288,"/vaddr":6442892528,"@id":"RtlAllocateAndInitializeSid"}
 {"/rva":469484,"/size":116,"/vaddr":6442920428,"@id":"RtlGuardCheckImageBase"}
 {"/rva":525856,"/size":208,"/vaddr":6442976800,"@id":"RtlSetEnvironmentStrings"}
@@ -23,7 +23,7 @@
 {"/rva":1457184,"/size":0,"/vaddr":6443908128,"@id":"RtlpProtectedHeapsListBuffer"}
 {"/rva":543160,"/size":104,"/vaddr":6442994104,"@id":"RtlpQueryDiskSpeedPolicy"}
 {"/rva":26960,"/size":1200,"/vaddr":6442477904,"@id":"RtlpWnfWalkUserSubscriptionList"}
-{"/procedure_size":29,"/rva":673734,"/size":29,"/vaddr":6443124678,"@id":"TpAllocPoolInternal$fin$0"}
+{"/procedure_size":29,"/rva":673798,"/size":29,"/vaddr":6443124742,"@id":"TpAllocPoolInternal$fin$0"}
 {"/rva":528432,"/size":272,"/vaddr":6442979376,"@id":"TppPoolpFree"}
 {"/rva":1463144,"/size":0,"/vaddr":6443914088,"@id":"UseCOR"}
 {"/rva":643360,"/size":32,"/vaddr":6443094304,"@id":"ZwAlpcImpersonateClientOfPort"}

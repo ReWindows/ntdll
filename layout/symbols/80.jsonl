@@ -13,8 +13,8 @@
 {"/rva":436240,"/size":132,"/vaddr":6442887184,"@id":"RtlUnicodeStringCbCopyStringN"}
 {"/rva":422608,"/size":60,"/vaddr":6442873552,"@id":"RtlpHpGCCallback"}
 {"/rva":286736,"/size":220,"/vaddr":6442737680,"@id":"RtlpHpSegLfhVsDecommit"}
-{"/rva":1028448,"/size":176,"/vaddr":6443479392,"@id":"RtlpInitializeStackTraceDatabase"}
-{"/procedure_size":33,"/rva":670949,"/size":33,"/vaddr":6443121893,"@id":"TppWorkerThread$filt$5"}
+{"/rva":1028512,"/size":176,"/vaddr":6443479456,"@id":"RtlpInitializeStackTraceDatabase"}
+{"/procedure_size":33,"/rva":671013,"/size":33,"/vaddr":6443121957,"@id":"TppWorkerThread$filt$5"}
 {"/rva":650208,"/size":32,"/vaddr":6443101152,"@id":"ZwQuerySystemEnvironmentValueEx"}
 {"/rva":1172888,"/size":0,"/vaddr":6443623832,"@id":"__real@3c7a2b7f222f65e0"}
 {"/rva":1178440,"/size":0,"/vaddr":6443629384,"@id":"__real@3f2d5daf289c385a"}

@@ -5,7 +5,7 @@
 {"/rva":499132,"/size":584,"/vaddr":6442950076,"@id":"LdrpCodeAuthzInitialize"}
 {"/rva":646400,"/size":0,"/vaddr":6443097344,"@id":"NtFlushInstructionCache"}
 {"/rva":647872,"/size":0,"/vaddr":6443098816,"@id":"NtModifyDriverEntry"}
-{"/procedure_size":33,"/rva":670573,"/size":33,"/vaddr":6443121517,"@id":"RtlCreateTimer$fin$0"}
+{"/procedure_size":33,"/rva":670637,"/size":33,"/vaddr":6443121581,"@id":"RtlCreateTimer$fin$0"}
 {"/rva":527792,"/size":48,"/vaddr":6442978736,"@id":"RtlDecodeSystemPointer"}
 {"/rva":446688,"/size":32,"/vaddr":6442897632,"@id":"RtlDeleteBoundaryDescriptor"}
 {"/rva":556624,"/size":180,"/vaddr":6443007568,"@id":"RtlDestroyAtomTable"}
@@ -17,7 +17,7 @@
 {"/rva":124576,"/size":924,"/vaddr":6442575520,"@id":"RtlpxLookupFunctionTable"}
 {"/rva":183968,"/size":496,"/vaddr":6442634912,"@id":"SbSelectProcedure"}
 {"/rva":444084,"/size":60,"/vaddr":6442895028,"@id":"SbpFindMatchingContext"}
-{"/rva":1111712,"/size":128,"/vaddr":6443562656,"@id":"TppETWPoolThreadMax"}
+{"/rva":1111776,"/size":128,"/vaddr":6443562720,"@id":"TppETWPoolThreadMax"}
 {"/rva":643968,"/size":32,"/vaddr":6443094912,"@id":"ZwCommitTransaction"}
 {"/rva":651968,"/size":32,"/vaddr":6443102912,"@id":"ZwSetInformationJobObject"}
 {"/rva":599056,"/size":16,"/vaddr":6443050000,"@id":"__NLG_Dispatch2"}

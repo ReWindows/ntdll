@@ -4,12 +4,12 @@
 {"/rva":1192912,"/size":0,"/vaddr":6443643856,"@id":"??_C@_1CA@DAHKLIGG@?$AAP?$AAI?$AAC?$AAT?$AAU?$AAR?$AAE?$AAS?$AAL?$AAI?$AAB?$AAR?$AAA?$AAR?$AAY@"}
 {"/rva":1194576,"/size":0,"/vaddr":6443645520,"@id":"??_C@_1M@ENKMPMBE@?$AAP?$AAh?$AAo?$AAn?$AAe@"}
 {"/rva":308608,"/size":468,"/vaddr":6442759552,"@id":"CsrClientConnectToServer"}
-{"/rva":915276,"/size":0,"/vaddr":6443366220,"@id":"ImportTablepInsertFunctionSorted"}
-{"/rva":841744,"/size":160,"/vaddr":6443292688,"@id":"LdrIsEnclaveAddress"}
+{"/rva":915340,"/size":0,"/vaddr":6443366284,"@id":"ImportTablepInsertFunctionSorted"}
+{"/rva":841808,"/size":160,"/vaddr":6443292752,"@id":"LdrIsEnclaveAddress"}
 {"/rva":640304,"/size":0,"/vaddr":6443091248,"@id":"NtOpenThreadToken"}
 {"/rva":653568,"/size":0,"/vaddr":6443104512,"@id":"NtUnloadKeyEx"}
 {"/rva":638768,"/size":16,"/vaddr":6443089712,"@id":"NtdllHkINLPCWPSTRUCT_W"}
-{"/procedure_size":26,"/rva":676751,"/size":26,"/vaddr":6443127695,"@id":"RtlCreateTimerQueue$fin$0"}
+{"/procedure_size":26,"/rva":676815,"/size":26,"/vaddr":6443127759,"@id":"RtlCreateTimerQueue$fin$0"}
 {"/rva":448624,"/size":12,"/vaddr":6442899568,"@id":"RtlInterlockedFlushSList"}
 {"/rva":431760,"/size":112,"/vaddr":6442882704,"@id":"RtlQueryPackageIdentityEx"}
 {"/rva":533280,"/size":0,"/vaddr":6442984224,"@id":"RtlReleaseMemoryStream"}
@@ -17,7 +17,7 @@
 {"/rva":383744,"/size":16,"/vaddr":6442834688,"@id":"RtlTimeToTimeFields"}
 {"/rva":439488,"/size":212,"/vaddr":6442890432,"@id":"RtlpComputeDllPath"}
 {"/rva":301320,"/size":684,"/vaddr":6442752264,"@id":"RtlpHpLfhSubsegmentCreate"}
-{"/rva":1098708,"/size":140,"/vaddr":6443549652,"@id":"RtlpHpVsContextFreeList"}
+{"/rva":1098772,"/size":140,"/vaddr":6443549716,"@id":"RtlpHpVsContextFreeList"}
 {"/rva":462856,"/size":296,"/vaddr":6442913800,"@id":"RtlpInsertAssemblyStorageMapEntry"}
 {"/rva":507484,"/size":164,"/vaddr":6442958428,"@id":"TpInitializePackage"}
 {"/rva":218976,"/size":1148,"/vaddr":6442669920,"@id":"TppPrepareDirectParams"}

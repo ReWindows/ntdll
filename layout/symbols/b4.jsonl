@@ -13,14 +13,14 @@
 {"/rva":650144,"/size":0,"/vaddr":6443101088,"@id":"NtQuerySymbolicLinkObject"}
 {"/rva":652672,"/size":0,"/vaddr":6443103616,"@id":"NtSetThreadExecutionState"}
 {"/rva":543440,"/size":16,"/vaddr":6442994384,"@id":"RtlDecompressFragmentNS"}
-{"/procedure_size":50,"/rva":1003986,"/size":50,"/vaddr":6443454930,"@id":"RtlIsNameInUnUpcasedExpression$fin$0"}
-{"/rva":1092036,"/size":320,"/vaddr":6443542980,"@id":"RtlpHpHeapProtect"}
+{"/procedure_size":50,"/rva":1004050,"/size":50,"/vaddr":6443454994,"@id":"RtlIsNameInUnUpcasedExpression$fin$0"}
+{"/rva":1092100,"/size":320,"/vaddr":6443543044,"@id":"RtlpHpHeapProtect"}
 {"/rva":1467224,"/size":0,"/vaddr":6443918168,"@id":"RtlpMemoryZoneLock"}
 {"/rva":30296,"/size":92,"/vaddr":6442481240,"@id":"RtlpOptimizeWaitOnAddressWaitList"}
 {"/rva":450504,"/size":116,"/vaddr":6442901448,"@id":"RtlpProbeUserBufferSafe"}
 {"/rva":534000,"/size":112,"/vaddr":6442984944,"@id":"TppAlpcpFree"}
 {"/rva":474120,"/size":104,"/vaddr":6442925064,"@id":"TppCleanupGroupRemoveMember"}
-{"/rva":1112380,"/size":124,"/vaddr":6443563324,"@id":"TppETWTimerExpirationBegin"}
+{"/rva":1112444,"/size":124,"/vaddr":6443563388,"@id":"TppETWTimerExpirationBegin"}
 {"/rva":653408,"/size":32,"/vaddr":6443104352,"@id":"ZwTranslateFilePath"}
 {"/rva":1172912,"/size":0,"/vaddr":6443623856,"@id":"__real@3f22a75ce41b9f87"}
 {"/rva":578896,"/size":0,"/vaddr":6443029840,"@id":"_strcmpi"}

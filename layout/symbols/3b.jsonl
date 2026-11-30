@@ -2,12 +2,12 @@
 {"/rva":1245664,"/size":0,"/vaddr":6443696608,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CF@"}
 {"/rva":1252720,"/size":0,"/vaddr":6443703664,"@id":"??_C@_0KB@NKIJHLHC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5@"}
 {"/rva":1188528,"/size":0,"/vaddr":6443639472,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
-{"/rva":1288120,"/size":0,"/vaddr":6443739064,"@id":"??_C@_1BE@NPGPGCB@?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe@"}
+{"/rva":1288152,"/size":0,"/vaddr":6443739096,"@id":"??_C@_1BE@NPGPGCB@?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe@"}
 {"/rva":1170784,"/size":0,"/vaddr":6443621728,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":1165448,"/size":0,"/vaddr":6443616392,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":1189104,"/size":0,"/vaddr":6443640048,"@id":"??_C@_1IC@FCEANDLG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5@"}
 {"/rva":152076,"/size":180,"/vaddr":6442603020,"@id":"ApiSetpSearchForApiSetHost"}
-{"/procedure_size":35,"/rva":1101034,"/size":35,"/vaddr":6443551978,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/procedure_size":35,"/rva":1101098,"/size":35,"/vaddr":6443552042,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/rva":553188,"/size":64,"/vaddr":6443004132,"@id":"EtwpFreeStreamIndexMap"}
 {"/rva":535552,"/size":224,"/vaddr":6442986496,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/rva":346000,"/size":272,"/vaddr":6442796944,"@id":"LdrpFindLoadedDllByAddress"}
@@ -23,10 +23,10 @@
 {"/rva":1468864,"/size":0,"/vaddr":6443919808,"@id":"RtlpIsDrainRequired"}
 {"/rva":92668,"/size":148,"/vaddr":6442543612,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/rva":395508,"/size":76,"/vaddr":6442846452,"@id":"RtlpOptimizeConditionVariableWaitList"}
-{"/rva":946288,"/size":96,"/vaddr":6443397232,"@id":"RtlpUnWaitCriticalSection"}
+{"/rva":946352,"/size":96,"/vaddr":6443397296,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":297492,"/size":92,"/vaddr":6442748436,"@id":"RtlpUpdateUCRIndexInsert"}
 {"/rva":1457860,"/size":0,"/vaddr":6443908804,"@id":"SRWLockSpinCycleCount"}
-{"/rva":905032,"/size":120,"/vaddr":6443355976,"@id":"SetAssertBufferPtrinPeb"}
+{"/rva":905096,"/size":120,"/vaddr":6443356040,"@id":"SetAssertBufferPtrinPeb"}
 {"/rva":220124,"/size":84,"/vaddr":6442671068,"@id":"TppCheckForTransactions"}
 {"/rva":402288,"/size":96,"/vaddr":6442853232,"@id":"TppIopValidateIo"}
 {"/rva":650624,"/size":32,"/vaddr":6443101568,"@id":"ZwRegisterThreadTerminatePort"}

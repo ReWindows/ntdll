@@ -2,7 +2,7 @@
 {"/rva":1280344,"/size":0,"/vaddr":6443731288,"@id":"??_C@_0CJ@OOBDAJAB@?5?$CK?$CK?$CK?5then?5kb?5to?5get?5the?5faultin@"}
 {"/rva":1193808,"/size":0,"/vaddr":6443644752,"@id":"??_C@_1HM@FADMAHML@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":343120,"/size":192,"/vaddr":6442794064,"@id":"EtwEventEnabled"}
-{"/procedure_size":27,"/rva":675323,"/size":27,"/vaddr":6443126267,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
+{"/procedure_size":27,"/rva":675387,"/size":27,"/vaddr":6443126331,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/rva":362576,"/size":1120,"/vaddr":6442813520,"@id":"LdrResGetRCConfig"}
 {"/rva":509412,"/size":124,"/vaddr":6442960356,"@id":"LdrpCompareServiceChecksum"}
 {"/rva":1463040,"/size":0,"/vaddr":6443913984,"@id":"LdrpDetourExist"}
@@ -15,10 +15,10 @@
 {"/rva":10432,"/size":128,"/vaddr":6442461376,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/rva":1457104,"/size":0,"/vaddr":6443908048,"@id":"RtlSecureMemorySystemRangeStart"}
 {"/rva":75600,"/size":96,"/vaddr":6442526544,"@id":"RtlSetDaclSecurityDescriptor"}
-{"/rva":839608,"/size":120,"/vaddr":6443290552,"@id":"RtlUnicodeStringCopyString"}
+{"/rva":839672,"/size":120,"/vaddr":6443290616,"@id":"RtlUnicodeStringCopyString"}
 {"/rva":24896,"/size":368,"/vaddr":6442475840,"@id":"RtlWaitForWnfMetaNotification"}
 {"/rva":279572,"/size":532,"/vaddr":6442730516,"@id":"RtlpHpReAllocateHeap"}
-{"/rva":1061880,"/size":184,"/vaddr":6443512824,"@id":"RtlpLogHeapContractEvent"}
+{"/rva":1061944,"/size":184,"/vaddr":6443512888,"@id":"RtlpLogHeapContractEvent"}
 {"/rva":1467368,"/size":0,"/vaddr":6443918312,"@id":"RtlpPerformanceCounterFrequency"}
 {"/rva":422428,"/size":180,"/vaddr":6442873372,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/rva":642464,"/size":32,"/vaddr":6443093408,"@id":"ZwAddAtomEx"}
