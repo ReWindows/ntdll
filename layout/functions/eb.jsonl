@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":644432,"/size":32,"@id":"NtAccessCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":648736,"/size":32,"@id":"NtAlpcOpenSenderProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651232,"/size":32,"@id":"NtDeleteObjectAuditAlarm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":970640,"/size":48,"@id":"RtlNumberOfClearBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644320,"/size":32,"@id":"NtAccessCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648624,"/size":32,"@id":"NtAlpcOpenSenderProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651120,"/size":32,"@id":"NtDeleteObjectAuditAlarm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":970512,"/size":48,"@id":"RtlNumberOfClearBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174624,"/size":3120,"@id":"RtlpAllocateHeapInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272252,"/size":420,"@id":"RtlpCreateWnfNameSubscription"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1160272,"/size":354,"@id":"RtlpFcQueryFeatureConfigurationFromBuffers"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31528,"/size":156,"@id":"RtlpHpConvertCreationFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887840,"/size":160,"@id":"RtlpQueryProcessDebugInformationFromWow64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680367,"/size":63,"@id":"TpAllocPoolInternal$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887712,"/size":160,"@id":"RtlpQueryProcessDebugInformationFromWow64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680239,"/size":63,"@id":"TpAllocPoolInternal$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74780,"/size":692,"@id":"TppCleanupGroupMemberInitialize"}
