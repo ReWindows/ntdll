@@ -8,7 +8,7 @@
 {"/rva":1278488,"/size":0,"/vaddr":6443729432,"@id":"??_C@_1BO@MHOCFOI@?$AAW?$AAi?$AAn?$AA3?$AA2?$AAA?$AAp?$AAp?$AAC?$AAo?$AAm?$AAp?$AAa?$AAt@"}
 {"/rva":1284392,"/size":0,"/vaddr":6443735336,"@id":"??_C@_1CM@LOJPCJHB@?$AAI?$AAn?$AAd?$AAu?$AAs?$AAt?$AAr?$AAi?$AAa?$AAl?$AA?5?$AAA?$AAu?$AAt?$AAo@"}
 {"/rva":592420,"/size":376,"/vaddr":6443043364,"@id":"EtwpDisableTraceProviders"}
-{"/rva":1189884,"/size":832,"/vaddr":6443640828,"@id":"EtwpTraceUmMessage"}
+{"/rva":1189900,"/size":832,"/vaddr":6443640844,"@id":"EtwpTraceUmMessage"}
 {"/rva":470992,"/size":40,"/vaddr":6442921936,"@id":"LdrGetProcedureAddressEx"}
 {"/rva":919604,"/size":624,"/vaddr":6443370548,"@id":"LdrpQueryIllegalCWDDevices"}
 {"/rva":387936,"/size":208,"/vaddr":6442838880,"@id":"MD5Final"}
@@ -19,9 +19,9 @@
 {"/rva":673712,"/size":0,"/vaddr":6443124656,"@id":"NtWriteVirtualMemory"}
 {"/rva":1221536,"/size":0,"/vaddr":6443672480,"@id":"RtlFcpCompareFeatureIdToFeature"}
 {"/rva":243152,"/size":336,"/vaddr":6442694096,"@id":"RtlLeaveCriticalSection"}
-{"/rva":1097472,"/size":48,"/vaddr":6443548416,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
+{"/rva":1097488,"/size":48,"/vaddr":6443548432,"@id":"RtlQueryProcessPlaceholderCompatibilityMode"}
 {"/rva":346304,"/size":352,"/vaddr":6442797248,"@id":"RtlReportSilentProcessExit"}
-{"/rva":1146588,"/size":176,"/vaddr":6443597532,"@id":"RtlpFlsCloneComplete"}
+{"/rva":1146604,"/size":176,"/vaddr":6443597548,"@id":"RtlpFlsCloneComplete"}
 {"/rva":326748,"/size":392,"/vaddr":6442777692,"@id":"RtlpMuiRegTryToAppendLanguageName"}
 {"/rva":539760,"/size":276,"/vaddr":6442990704,"@id":"RtlpNtQueryValueKey"}
 {"/rva":199068,"/size":372,"/vaddr":6442650012,"@id":"RtlpRemoveHeapFromUnprotectedList"}

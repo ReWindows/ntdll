@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":476060,"/size":180,"@id":"ApiSetpSearchForApiSetHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1187019,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1187035,"/size":35,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":594456,"/size":64,"@id":"EtwpFreeStreamIndexMap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":571148,"/size":212,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425920,"/size":256,"@id":"LdrpFindLoadedDllByAddress"}
@@ -9,12 +9,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":384432,"/size":432,"@id":"RtlCutoverTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436096,"/size":160,"@id":"RtlDelete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669424,"/size":16,"@id":"RtlInitializeAtomPackage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988832,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988848,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566068,"/size":192,"@id":"RtlpHpLargeAllocSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723522,"/size":320,"@id":"RtlpInitCodePageTables"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311204,"/size":156,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438764,"/size":76,"@id":"RtlpOptimizeConditionVariableWaitList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":999248,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":999264,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135244,"/size":96,"@id":"RtlpUpdateUCRIndexInsert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":955104,"/size":128,"@id":"SetAssertBufferPtrinPeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92588,"/size":84,"@id":"TppCheckForTransactions"}

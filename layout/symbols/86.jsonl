@@ -7,7 +7,7 @@
 {"/rva":593944,"/size":512,"/vaddr":6443044888,"@id":"EtwpFreeLoggerContext"}
 {"/procedure_size":24,"/rva":704871,"/size":24,"/vaddr":6443155815,"@id":"LdrResolveDelayLoadedAPI$fin$0"}
 {"/procedure_size":27,"/rva":706542,"/size":27,"/vaddr":6443157486,"@id":"LdrUnloadAlternateResourceModuleEx$fin$0"}
-{"/rva":980760,"/size":180,"/vaddr":6443431704,"@id":"LdrpResReadFile"}
+{"/rva":980776,"/size":180,"/vaddr":6443431720,"@id":"LdrpResReadFile"}
 {"/rva":1635312,"/size":0,"/vaddr":6444086256,"@id":"LdrpVectorHandlerList"}
 {"/rva":1285776,"/size":0,"/vaddr":6443736720,"@id":"NormalYearDayToMonth"}
 {"/rva":679072,"/size":0,"/vaddr":6443130016,"@id":"NtDrawText"}
@@ -15,11 +15,11 @@
 {"/rva":293252,"/size":220,"/vaddr":6442744196,"@id":"RtlDetermineDosPathNameType_Ustr"}
 {"/rva":434240,"/size":32,"/vaddr":6442885184,"@id":"RtlEnumerateGenericTableAvl"}
 {"/rva":475904,"/size":112,"/vaddr":6442926848,"@id":"RtlOpenCrossProcessEmulatorWorkConnection"}
-{"/rva":1181628,"/size":160,"/vaddr":6443632572,"@id":"RtlpHpSegMgrVaCtxInsert"}
+{"/rva":1181644,"/size":160,"/vaddr":6443632588,"@id":"RtlpHpSegMgrVaCtxInsert"}
 {"/rva":540036,"/size":204,"/vaddr":6442990980,"@id":"RtlpLoadNlsData"}
-{"/rva":1117520,"/size":728,"/vaddr":6443568464,"@id":"RtlpMuiRegConfigMatchesInstalled"}
+{"/rva":1117536,"/size":728,"/vaddr":6443568480,"@id":"RtlpMuiRegConfigMatchesInstalled"}
 {"/rva":962584,"/size":648,"/vaddr":6443413528,"@id":"RtlpQueryFilesInAssemblyInformationActivationContextDetailedInformation"}
-{"/rva":1076384,"/size":1500,"/vaddr":6443527328,"@id":"RtlpValidateHeap"}
+{"/rva":1076400,"/size":1500,"/vaddr":6443527344,"@id":"RtlpValidateHeap"}
 {"/rva":1277008,"/size":0,"/vaddr":6443727952,"@id":"SidHashByteToIndexLookupTable"}
 {"/rva":678912,"/size":32,"/vaddr":6443129856,"@id":"ZwDeleteWnfStateData"}
 {"/rva":672592,"/size":32,"/vaddr":6443123536,"@id":"ZwQueryValueKey"}

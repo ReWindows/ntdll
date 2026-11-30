@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":687280,"/size":16,"@id":"DbgBreakPoint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707143,"/size":29,"@id":"LdrAddDllDirectory$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":553524,"/size":284,"@id":"LdrEnsureMrdataHeapExists"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1023976,"/size":216,"@id":"LdrpGetMUILangConfigNode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1023992,"/size":216,"@id":"LdrpGetMUILangConfigNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":902376,"/size":280,"@id":"LdrpMakeUnicodeStringFromPathElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679552,"/size":32,"@id":"NtFlushVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682592,"/size":32,"@id":"NtQueryInformationEnlistment"}
@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":949392,"/size":112,"@id":"RtlDecodeRemotePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459104,"/size":992,"@id":"RtlQueueWorkItem"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724896,"/size":80,"@id":"RtlRealPredecessor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1008064,"/size":213,"@id":"RtlUpcaseUnicodeStringToAnsiString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1008080,"/size":213,"@id":"RtlUpcaseUnicodeStringToAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692448,"/size":48,"@id":"RtlpExecuteHandlerForUnwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451336,"/size":504,"@id":"RtlpInitializeUserList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120860,"/size":228,"@id":"RtlpWaitOnAddressWithTimeout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":582064,"/size":64,"@id":"TpCallbackLeaveCriticalSectionOnCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1162716,"/size":1736,"@id":"Xp10ExecuteLz77PassMinMatchLen3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1162732,"/size":1736,"@id":"Xp10ExecuteLz77PassMinMatchLen3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640000,"/size":248,"@id":"_except1"}

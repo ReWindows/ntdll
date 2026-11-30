@@ -7,11 +7,11 @@
 {"/rva":337648,"/size":784,"/vaddr":6442788592,"@id":"LdrpUnloadNode"}
 {"/rva":682432,"/size":0,"/vaddr":6443133376,"@id":"NtQueryDriverEntryOrder"}
 {"/rva":682496,"/size":0,"/vaddr":6443133440,"@id":"NtQueryFullAttributesFile"}
-{"/rva":987968,"/size":32,"/vaddr":6443438912,"@id":"RtlEqualLuid"}
+{"/rva":987984,"/size":32,"/vaddr":6443438928,"@id":"RtlEqualLuid"}
 {"/rva":724020,"/size":476,"/vaddr":6443174964,"@id":"RtlInitializeHeapManager"}
 {"/rva":585520,"/size":1232,"/vaddr":6443036464,"@id":"RtlpComputeCrcInternal"}
 {"/rva":137692,"/size":996,"/vaddr":6442588636,"@id":"RtlpGrowBlockInPlace"}
-{"/procedure_size":211,"/rva":1095000,"/size":211,"/vaddr":6443545944,"@id":"RtlpHeapTrkTrackAdd"}
+{"/procedure_size":211,"/rva":1095016,"/size":211,"/vaddr":6443545960,"@id":"RtlpHeapTrkTrackAdd"}
 {"/rva":161872,"/size":928,"/vaddr":6442612816,"@id":"RtlpHpFreeHeap"}
 {"/rva":362876,"/size":112,"/vaddr":6442813820,"@id":"RtlpHpLfhBucketAddSubsegment"}
 {"/rva":347004,"/size":312,"/vaddr":6442797948,"@id":"RtlpHpLfhContextInitialize"}

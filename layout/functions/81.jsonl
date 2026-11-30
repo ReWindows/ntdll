@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1207192,"/size":43,"@id":"AcquireDebugPrivilege"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1207208,"/size":43,"@id":"AcquireDebugPrivilege"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570896,"/size":252,"@id":"LdrRelocateImageWithBias"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470160,"/size":832,"@id":"LdrpGetShimEngineInterface"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675584,"/size":32,"@id":"NtAllocateUuids"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686880,"/size":32,"@id":"NtUnlockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214896,"/size":132,"@id":"RtlCopyUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":969120,"/size":128,"@id":"RtlCreateUserFiberShadowStack"}
+{"/cfg_edges":[],"/instructions":[],"/rva":969136,"/size":128,"@id":"RtlCreateUserFiberShadowStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578088,"/size":211,"@id":"RtlpBase64Encode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1104540,"/size":460,"@id":"RtlpLogExceptionHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1082164,"/size":158,"@id":"RtlpUpcaseUnicodeStringPrivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1104556,"/size":460,"@id":"RtlpLogExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1082180,"/size":158,"@id":"RtlpUpcaseUnicodeStringPrivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476788,"/size":1268,"@id":"TpAllocPoolInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641652,"/size":52,"@id":"_set_errno_from_matherr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636452,"/size":81,"@id":"write_multi_char#1"}

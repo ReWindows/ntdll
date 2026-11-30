@@ -4,10 +4,10 @@
 {"/rva":1327920,"/size":0,"/vaddr":6443778864,"@id":"??_C@_1BK@OFMFMHJP@?$AAV?$AAi?$AAr?$AAt?$AAu?$AAa?$AAl?$AAA?$AAl?$AAl?$AAo?$AAc@"}
 {"/rva":1372016,"/size":0,"/vaddr":6443822960,"@id":"??_C@_1DI@OBLKKNGH@?$AAK?$AAe?$AAr?$AAn?$AAe?$AAl?$AA?9?$AAM?$AAU?$AAI?$AA?9?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":944396,"/size":140,"/vaddr":6443395340,"@id":"AVrfpSnapAlreadyLoadedDlls"}
-{"/rva":979376,"/size":128,"/vaddr":6443430320,"@id":"LdrResFindResource"}
+{"/rva":979392,"/size":128,"/vaddr":6443430336,"@id":"LdrResFindResource"}
 {"/rva":605600,"/size":272,"/vaddr":6443056544,"@id":"LdrpDispatchUserCallTargetXFG"}
 {"/rva":268920,"/size":1288,"/vaddr":6442719864,"@id":"LdrpLoadResourceFromAlternativeModule"}
-{"/rva":1099824,"/size":72,"/vaddr":6443550768,"@id":"NormBuffer__RewindOutputCharacter"}
+{"/rva":1099840,"/size":72,"/vaddr":6443550784,"@id":"NormBuffer__RewindOutputCharacter"}
 {"/rva":675712,"/size":0,"/vaddr":6443126656,"@id":"NtAlpcConnectPort"}
 {"/rva":590224,"/size":112,"/vaddr":6443041168,"@id":"RtlCapabilityCheckForSingleSessionSku"}
 {"/rva":544976,"/size":72,"/vaddr":6442995920,"@id":"RtlConvertSharedToExclusive"}
@@ -16,9 +16,9 @@
 {"/rva":26688,"/size":384,"/vaddr":6442477632,"@id":"RtlNtStatusToDosError"}
 {"/rva":353972,"/size":168,"/vaddr":6442804916,"@id":"RtlpHpSegMgrAllocate"}
 {"/rva":84764,"/size":412,"/vaddr":6442535708,"@id":"RtlpLogCapabilityCheckLatency"}
-{"/rva":1121608,"/size":536,"/vaddr":6443572552,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
+{"/rva":1121624,"/size":536,"/vaddr":6443572568,"@id":"RtlpMuiRegLangInfoMatchesSpec"}
 {"/procedure_size":104,"/rva":583244,"/size":104,"/vaddr":6443034188,"@id":"RtlpSaveX87State"}
-{"/rva":1195120,"/size":336,"/vaddr":6443646064,"@id":"TpSetDefaultPoolMaxThreads"}
+{"/rva":1195136,"/size":336,"/vaddr":6443646080,"@id":"TpSetDefaultPoolMaxThreads"}
 {"/rva":577424,"/size":96,"/vaddr":6443028368,"@id":"TppTimerpStopCallbackGeneration"}
 {"/rva":677184,"/size":32,"/vaddr":6443128128,"@id":"ZwCreateCrossVmMutant"}
 {"/rva":1552372,"/size":0,"/vaddr":6444003316,"@id":"g_isErrorOriginProviderEnabled"}

@@ -12,7 +12,7 @@
 {"/rva":672848,"/size":0,"/vaddr":6443123792,"@id":"NtImpersonateClientOfPort"}
 {"/rva":457616,"/size":192,"/vaddr":6442908560,"@id":"RtlCreateTimerQueue"}
 {"/rva":487568,"/size":112,"/vaddr":6442938512,"@id":"RtlStringCchPrintfW"}
-{"/procedure_size":10,"/rva":1114777,"/size":10,"/vaddr":6443565721,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList$filt$0"}
+{"/procedure_size":10,"/rva":1114793,"/size":10,"/vaddr":6443565737,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList$filt$0"}
 {"/rva":45024,"/size":108,"/vaddr":6442495968,"@id":"RtlpDiskSpeedInitialize"}
 {"/procedure_size":72,"/rva":703526,"/size":72,"/vaddr":6443154470,"@id":"RtlpHpReAllocWithExceptionProtection$filt$0"}
 {"/rva":512168,"/size":72,"/vaddr":6442963112,"@id":"RtlpLocateModuleSectionInLockedSectionList"}
@@ -20,7 +20,7 @@
 {"/rva":483280,"/size":336,"/vaddr":6442934224,"@id":"RtlpWow64GetContextOnAmd64"}
 {"/rva":128412,"/size":128,"/vaddr":6442579356,"@id":"TppWorkWait"}
 {"/rva":957888,"/size":16,"/vaddr":6443408832,"@id":"WinSqmCommonDatapointSetDWORD64"}
-{"/rva":1153956,"/size":2564,"/vaddr":6443604900,"@id":"Xp10BuildAndWriteHuffmanTables"}
+{"/rva":1153972,"/size":2564,"/vaddr":6443604916,"@id":"Xp10BuildAndWriteHuffmanTables"}
 {"/rva":1523728,"/size":0,"/vaddr":6443974672,"@id":"__initiallocinfo"}
 {"/rva":620048,"/size":32,"/vaddr":6443070992,"@id":"iswlower"}
 {"/rva":592064,"/size":208,"/vaddr":6443043008,"@id":"punycode_encode"}

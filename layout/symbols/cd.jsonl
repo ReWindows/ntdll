@@ -13,7 +13,7 @@
 {"/rva":1548304,"/size":0,"/vaddr":6443999248,"@id":"LdrpWorkCompleteEvent"}
 {"/rva":676256,"/size":0,"/vaddr":6443127200,"@id":"NtAlpcQueryInformationMessage"}
 {"/rva":679936,"/size":0,"/vaddr":6443130880,"@id":"NtGetNextProcess"}
-{"/rva":1105000,"/size":104,"/vaddr":6443555944,"@id":"RtlControlStackTraceDataBase"}
+{"/rva":1105016,"/size":104,"/vaddr":6443555960,"@id":"RtlControlStackTraceDataBase"}
 {"/rva":550144,"/size":144,"/vaddr":6443001088,"@id":"RtlInitializeHeapGC"}
 {"/rva":495932,"/size":284,"/vaddr":6442946876,"@id":"RtlpFreeActivationContextStackFrame"}
 {"/rva":218264,"/size":52,"/vaddr":6442669208,"@id":"RtlpGetStackLimits"}
@@ -21,5 +21,5 @@
 {"/rva":699152,"/size":48,"/vaddr":6443150096,"@id":"RtlpTpWorkCallbackXfgThunk"}
 {"/rva":321684,"/size":40,"/vaddr":6442772628,"@id":"SbGetContextDetailsById"}
 {"/rva":955844,"/size":940,"/vaddr":6443406788,"@id":"WerEscalationLazyInit"}
-{"/rva":1152984,"/size":972,"/vaddr":6443603928,"@id":"Xp10BuildAndWriteHuffmanEncodings"}
+{"/rva":1153000,"/size":972,"/vaddr":6443603944,"@id":"Xp10BuildAndWriteHuffmanEncodings"}
 {"/rva":652960,"/size":96,"/vaddr":6443103904,"@id":"swscanf_s"}

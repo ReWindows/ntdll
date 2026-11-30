@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":479600,"/size":256,"@id":"AlpcFreeCompletionListMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281932,"/size":272,"@id":"ApiSetResolveToHost"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1098088,"/size":48,"@id":"ComposeHangulLV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1098104,"/size":48,"@id":"ComposeHangulLV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498896,"/size":256,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569008,"/size":168,"@id":"EtwEventWriteNoRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":892344,"/size":889,"@id":"LdrQueryProcessModuleInformationEx2"}
@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":325004,"/size":452,"@id":"LdrpResolveDllName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591600,"/size":76,"@id":"NormBuffer__AppendEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677632,"/size":32,"@id":"NtCreateLowBoxToken"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1203792,"/size":180,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1150880,"/size":272,"@id":"RtlCompressBufferLZNT1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1203808,"/size":180,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1150896,"/size":272,"@id":"RtlCompressBufferLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75040,"/size":64,"@id":"RtlEqualSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217936,"/size":64,"@id":"RtlInitAnsiString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":925536,"/size":16,"@id":"RtlWriteMemoryStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286672,"/size":876,"@id":"RtlpFindUnicodeStringInSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1057160,"/size":44,"@id":"RtlpLocateXStateChunk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1197584,"/size":156,"@id":"RtlpTpETWCallbackStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1057176,"/size":44,"@id":"RtlpLocateXStateChunk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1197600,"/size":156,"@id":"RtlpTpETWCallbackStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647920,"/size":312,"@id":"xtow_s"}

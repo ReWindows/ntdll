@@ -18,9 +18,9 @@
 {"/rva":553936,"/size":64,"/vaddr":6443004880,"@id":"RtlLocateLegacyContext"}
 {"/rva":560048,"/size":16,"/vaddr":6443010992,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/rva":565952,"/size":32,"/vaddr":6443016896,"@id":"RtlSetBit"}
-{"/rva":1059148,"/size":556,"/vaddr":6443510092,"@id":"RtlpCheckBusyBlockTail"}
+{"/rva":1059164,"/size":556,"/vaddr":6443510108,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":46076,"/size":388,"/vaddr":6442497020,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":1134072,"/size":48,"/vaddr":6443585016,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":1134088,"/size":48,"/vaddr":6443585032,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":570048,"/size":0,"/vaddr":6443020992,"@id":"SwitchedRtlGetVersion_Current"}
 {"/procedure_size":30,"/rva":707277,"/size":30,"/vaddr":6443158221,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/rva":1169408,"/size":280,"/vaddr":6443620352,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/rva":1169424,"/size":280,"/vaddr":6443620368,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}

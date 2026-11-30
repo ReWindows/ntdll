@@ -5,7 +5,7 @@
 {"/rva":1284440,"/size":0,"/vaddr":6443735384,"@id":"??_C@_1M@IAHDLIKO@?$AAK?$AAi?$AAo?$AAs?$AAk@"}
 {"/rva":687312,"/size":0,"/vaddr":6443138256,"@id":"DbgBreakPointWithStatus"}
 {"/rva":340700,"/size":68,"/vaddr":6442791644,"@id":"GetResourceDirectoryEntry"}
-{"/rva":982704,"/size":68,"/vaddr":6443433648,"@id":"LdrpResSetFilePointer"}
+{"/rva":982720,"/size":68,"/vaddr":6443433664,"@id":"LdrpResSetFilePointer"}
 {"/rva":671952,"/size":0,"/vaddr":6443122896,"@id":"NtMapUserPhysicalPagesScatter"}
 {"/rva":683776,"/size":0,"/vaddr":6443134720,"@id":"NtRecoverTransactionManager"}
 {"/rva":685632,"/size":0,"/vaddr":6443136576,"@id":"NtSetLowEventPair"}
@@ -20,9 +20,9 @@
 {"/rva":951360,"/size":998,"/vaddr":6443402304,"@id":"RtlReportExceptionHelper"}
 {"/procedure_size":26,"/rva":707496,"/size":26,"/vaddr":6443158440,"@id":"RtlUpdateTimer$fin$1"}
 {"/rva":294872,"/size":328,"/vaddr":6442745816,"@id":"RtlpAddKnownAce"}
-{"/rva":1109636,"/size":252,"/vaddr":6443560580,"@id":"RtlpCtContextInit"}
-{"/rva":1178376,"/size":156,"/vaddr":6443629320,"@id":"RtlpHpUnlockHeapForCloning"}
-{"/procedure_size":37,"/rva":999194,"/size":37,"/vaddr":6443450138,"@id":"RtlpPossibleDeadlock$filt$0"}
+{"/rva":1109652,"/size":252,"/vaddr":6443560596,"@id":"RtlpCtContextInit"}
+{"/rva":1178392,"/size":156,"/vaddr":6443629336,"@id":"RtlpHpUnlockHeapForCloning"}
+{"/procedure_size":37,"/rva":999210,"/size":37,"/vaddr":6443450154,"@id":"RtlpPossibleDeadlock$filt$0"}
 {"/rva":1543584,"/size":0,"/vaddr":6443994528,"@id":"RtlpProcessHeapsListBuffer"}
 {"/procedure_size":29,"/rva":702886,"/size":29,"/vaddr":6443153830,"@id":"TppCleanupGroupMemberDestroy$fin$1"}
 {"/rva":674288,"/size":32,"/vaddr":6443125232,"@id":"ZwApphelpCacheControl"}

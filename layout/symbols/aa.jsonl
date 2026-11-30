@@ -2,10 +2,10 @@
 {"/rva":1248376,"/size":0,"/vaddr":6443699320,"@id":"??_C@_1BM@FDCLHDIB@?$AAC?$AAo?$AAn?$AAt?$AAa?$AAi?$AAn?$AAe?$AAr?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":1550624,"/size":0,"/vaddr":6444001568,"@id":"CsrHeap"}
 {"/rva":537224,"/size":184,"/vaddr":6442988168,"@id":"LdrpInitializeSmtDelayedSleep"}
-{"/rva":968236,"/size":492,"/vaddr":6443419180,"@id":"LdrpMUIEtwOutput"}
+{"/rva":968244,"/size":492,"/vaddr":6443419188,"@id":"LdrpMUIEtwOutput"}
 {"/rva":600996,"/size":92,"/vaddr":6443051940,"@id":"Normalization__LoadClassMapExceptions"}
 {"/rva":1553940,"/size":0,"/vaddr":6444004884,"@id":"PossibleDeadlockReportCounter"}
-{"/rva":1036752,"/size":112,"/vaddr":6443487696,"@id":"RtlCmDecodeMemIoResource"}
+{"/rva":1036768,"/size":112,"/vaddr":6443487712,"@id":"RtlCmDecodeMemIoResource"}
 {"/rva":523552,"/size":128,"/vaddr":6442974496,"@id":"RtlDeleteAce"}
 {"/rva":880336,"/size":256,"/vaddr":6443331280,"@id":"RtlEnableThreadProfiling"}
 {"/procedure_size":117,"/rva":952358,"/size":117,"/vaddr":6443403302,"@id":"RtlReportExceptionHelper$fin$0"}
@@ -15,7 +15,7 @@
 {"/rva":365184,"/size":16,"/vaddr":6442816128,"@id":"RtlpHpSegLfhExtendContext"}
 {"/rva":103712,"/size":1008,"/vaddr":6442554656,"@id":"RtlpHpVsContextAllocateInternal"}
 {"/rva":372880,"/size":52,"/vaddr":6442823824,"@id":"RtlpUnWaitCriticalSectionEx"}
-{"/procedure_size":30,"/rva":1149606,"/size":30,"/vaddr":6443600550,"@id":"RtlpValidateLFHBlock$filt$0"}
+{"/procedure_size":30,"/rva":1149622,"/size":30,"/vaddr":6443600566,"@id":"RtlpValidateLFHBlock$filt$0"}
 {"/rva":81796,"/size":228,"/vaddr":6442532740,"@id":"SHA256Update"}
 {"/rva":671952,"/size":32,"/vaddr":6443122896,"@id":"ZwMapUserPhysicalPagesScatter"}
 {"/rva":1264736,"/size":0,"/vaddr":6443715680,"@id":"__real@3f9ab0f4f80a0acf"}

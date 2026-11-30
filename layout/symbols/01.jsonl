@@ -8,9 +8,9 @@
 {"/rva":676544,"/size":0,"/vaddr":6443127488,"@id":"NtCancelSynchronousIoFile"}
 {"/rva":680928,"/size":0,"/vaddr":6443131872,"@id":"NtModifyBootEntry"}
 {"/rva":690352,"/size":480,"/vaddr":6443141296,"@id":"RcFrameConsolidation"}
-{"/rva":1037920,"/size":531,"/vaddr":6443488864,"@id":"RtlCompactHeap"}
-{"/procedure_size":34,"/rva":1075351,"/size":34,"/vaddr":6443526295,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/rva":1075568,"/size":105,"/vaddr":6443526512,"@id":"RtlDebugWalkHeap"}
+{"/rva":1037936,"/size":531,"/vaddr":6443488880,"@id":"RtlCompactHeap"}
+{"/procedure_size":34,"/rva":1075367,"/size":34,"/vaddr":6443526311,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/rva":1075584,"/size":105,"/vaddr":6443526528,"@id":"RtlDebugWalkHeap"}
 {"/rva":688384,"/size":112,"/vaddr":6443139328,"@id":"RtlEnclaveCallDispatcher"}
 {"/rva":161424,"/size":192,"/vaddr":6442612368,"@id":"RtlFreeHeap"}
 {"/rva":598560,"/size":32,"/vaddr":6443049504,"@id":"RtlFreeOemString"}
@@ -23,10 +23,10 @@
 {"/rva":669588,"/size":396,"/vaddr":6443120532,"@id":"RtlpHpTagContextGetTag"}
 {"/rva":502228,"/size":428,"/vaddr":6442953172,"@id":"RtlpHpVsSubsegmentCreate"}
 {"/rva":507140,"/size":212,"/vaddr":6442958084,"@id":"RtlpQueueWaitBlockToSRWLock"}
-{"/rva":1006180,"/size":572,"/vaddr":6443457124,"@id":"RtlpValidRelativeAttribute"}
-{"/rva":1197272,"/size":156,"/vaddr":6443648216,"@id":"TppETWCallbackDequeue"}
+{"/rva":1006196,"/size":572,"/vaddr":6443457140,"@id":"RtlpValidRelativeAttribute"}
+{"/rva":1197288,"/size":156,"/vaddr":6443648232,"@id":"TppETWCallbackDequeue"}
 {"/rva":676384,"/size":32,"/vaddr":6443127328,"@id":"ZwAreMappedFilesTheSame"}
-{"/rva":1126804,"/size":816,"/vaddr":6443577748,"@id":"_RtlpMuiRegAddBaseLanguage"}
+{"/rva":1126820,"/size":816,"/vaddr":6443577764,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/rva":1259200,"/size":0,"/vaddr":6443710144,"@id":"__real@3f9f2d2116f053f2"}
 {"/rva":607296,"/size":48,"/vaddr":6443058240,"@id":"ispunct"}
 {"/rva":620208,"/size":48,"/vaddr":6443071152,"@id":"iswctype"}

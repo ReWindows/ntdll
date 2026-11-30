@@ -3,14 +3,14 @@
 {"/rva":1320864,"/size":0,"/vaddr":6443771808,"@id":"??_C@_19PDKDEACG@?$AAa?$AAp?$AAi?$AA?9@"}
 {"/rva":1340264,"/size":0,"/vaddr":6443791208,"@id":"??_C@_1DM@OMJKFLCA@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAV?$AAa?$AAl?$AAi?$AAd?$AAa?$AAt?$AAe@"}
 {"/rva":516624,"/size":208,"/vaddr":6442967568,"@id":"ApiSetQueryApiSetPresence"}
-{"/rva":1150544,"/size":336,"/vaddr":6443601488,"@id":"LZNT1FindMatchStandard"}
+{"/rva":1150560,"/size":336,"/vaddr":6443601504,"@id":"LZNT1FindMatchStandard"}
 {"/rva":425548,"/size":192,"/vaddr":6442876492,"@id":"LdrpGetLoadAsEntry"}
 {"/rva":561096,"/size":252,"/vaddr":6443012040,"@id":"LdrpSetProtection"}
 {"/rva":675072,"/size":0,"/vaddr":6443126016,"@id":"NtAccessCheckByTypeResultListAndAuditAlarm"}
 {"/rva":673872,"/size":0,"/vaddr":6443124816,"@id":"NtReadVirtualMemory"}
 {"/rva":685248,"/size":0,"/vaddr":6443136192,"@id":"NtSetInformationKey"}
-{"/procedure_size":34,"/rva":1076091,"/size":34,"/vaddr":6443527035,"@id":"RtlDebugZeroHeap$filt$0"}
-{"/rva":988000,"/size":240,"/vaddr":6443438944,"@id":"RtlGetAppContainerParent"}
+{"/procedure_size":34,"/rva":1076107,"/size":34,"/vaddr":6443527051,"@id":"RtlDebugZeroHeap$filt$0"}
+{"/rva":988016,"/size":240,"/vaddr":6443438960,"@id":"RtlGetAppContainerParent"}
 {"/rva":367200,"/size":204,"/vaddr":6442818144,"@id":"RtlRunOnceBeginInitialize"}
 {"/rva":4900,"/size":108,"/vaddr":6442455844,"@id":"RtlStringCchCopyW"}
 {"/rva":1634992,"/size":0,"/vaddr":6444085936,"@id":"RtlpDynamicCallbackTableTreeMax"}
