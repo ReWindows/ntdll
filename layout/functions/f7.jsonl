@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490992,"/size":88,"@id":"AVrfDllLoadNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807368,"/size":264,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807176,"/size":264,"@id":"AVrfOpenCurrentUserImageFileOptionsKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57820,"/size":308,"@id":"EtwpSetProviderTraits"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831552,"/size":720,"@id":"LdrEnumResources"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831360,"/size":720,"@id":"LdrEnumResources"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433064,"/size":56,"@id":"LdrpCompareModuleBaseAddressRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526480,"/size":416,"@id":"LdrpGetModuleInfoFromVirtualMemory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605104,"/size":16,"@id":"NtAlpcOpenSenderThread"}
@@ -14,8 +14,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":401008,"/size":20,"@id":"RtlGetLengthWithoutLastFullDosOrNtPathElement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466720,"/size":32,"@id":"RtlIsProcessorFeaturePresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767456,"/size":128,"@id":"RtlStringCbPrintfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889232,"/size":260,"@id":"RtlpGetTagName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889200,"/size":260,"@id":"RtlpGetTagName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166224,"/size":416,"@id":"RtlpHpVsFreeChunkInsert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":947720,"/size":308,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":947880,"/size":308,"@id":"RtlpMuiRegGetFallbackLanguagesAsMultiSZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20640,"/size":100,"@id":"RtlpQueryPhysicalMemoryPolicy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":941524,"/size":76,"@id":"RtlpTraceDatabaseAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":941684,"/size":76,"@id":"RtlpTraceDatabaseAllocate"}

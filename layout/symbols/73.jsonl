@@ -7,7 +7,7 @@
 {"/rva":606832,"/size":0,"/vaddr":6443057776,"@id":"NtInitializeRegistry"}
 {"/rva":607280,"/size":0,"/vaddr":6443058224,"@id":"NtOpenKeyEx"}
 {"/rva":607408,"/size":0,"/vaddr":6443058352,"@id":"NtOpenProcessToken"}
-{"/rva":805712,"/size":16,"/vaddr":6443256656,"@id":"RtlRemoveVectoredContinueHandler"}
+{"/rva":805520,"/size":16,"/vaddr":6443256464,"@id":"RtlRemoveVectoredContinueHandler"}
 {"/rva":29544,"/size":348,"/vaddr":6442480488,"@id":"RtlpCreateUCREntry"}
 {"/rva":1326184,"/size":0,"/vaddr":6443777128,"@id":"RtlpLargestLfhBlock"}
 {"/rva":24316,"/size":232,"/vaddr":6442475260,"@id":"RtlpProtectHeap"}

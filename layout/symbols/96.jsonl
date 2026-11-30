@@ -1,13 +1,13 @@
 {"/rva":1119440,"/size":0,"/vaddr":6443570384,"@id":"??_C@_0BB@IDNEKPJL@Crc32?5Castagnoli?$AA@"}
 {"/rva":1101816,"/size":0,"/vaddr":6443552760,"@id":"??_C@_0BJ@EIFJOLID@minkernel?2ntdll?2ldrtls?4c?$AA@"}
-{"/rva":835484,"/size":208,"/vaddr":6443286428,"@id":"LdrpArmProcessRelocation"}
-{"/rva":832652,"/size":560,"/vaddr":6443283596,"@id":"LdrpCnvrtShortToLongFileName"}
+{"/rva":835292,"/size":208,"/vaddr":6443286236,"@id":"LdrpArmProcessRelocation"}
+{"/rva":832460,"/size":560,"/vaddr":6443283404,"@id":"LdrpCnvrtShortToLongFileName"}
 {"/rva":1335712,"/size":0,"/vaddr":6443786656,"@id":"LdrpHeap"}
 {"/rva":281428,"/size":704,"/vaddr":6442732372,"@id":"LdrpInitializeNode"}
 {"/rva":1093808,"/size":0,"/vaddr":6443544752,"@id":"LoaderFatalErrorThread"}
 {"/rva":606192,"/size":0,"/vaddr":6443057136,"@id":"NtDeleteValueKey"}
 {"/rva":524128,"/size":248,"/vaddr":6442975072,"@id":"RtlCreateUserProcess"}
-{"/rva":796896,"/size":64,"/vaddr":6443247840,"@id":"RtlIsCurrentThreadAttachExempt"}
+{"/rva":796704,"/size":64,"/vaddr":6443247648,"@id":"RtlIsCurrentThreadAttachExempt"}
 {"/rva":108180,"/size":28,"/vaddr":6442559124,"@id":"RtlULongLongAdd"}
 {"/rva":226004,"/size":192,"/vaddr":6442676948,"@id":"RtlpCollectFreeBlocks"}
 {"/rva":121552,"/size":124,"/vaddr":6442572496,"@id":"RtlpCreateProcessRegistryInfo"}
@@ -19,6 +19,6 @@
 {"/rva":606880,"/size":16,"/vaddr":6443057824,"@id":"ZwIsUILanguageComitted"}
 {"/rva":603408,"/size":16,"/vaddr":6443054352,"@id":"ZwWaitForMultipleObjects32"}
 {"/rva":603120,"/size":16,"/vaddr":6443054064,"@id":"ZwWriteFile"}
-{"/rva":1026296,"/size":112,"/vaddr":6443477240,"@id":"_ResUnmapViewOfFile"}
-{"/rva":953764,"/size":204,"/vaddr":6443404708,"@id":"_RtlpMuiRegInitAnyLanguage"}
+{"/rva":1026456,"/size":112,"/vaddr":6443477400,"@id":"_ResUnmapViewOfFile"}
+{"/rva":953924,"/size":204,"/vaddr":6443404868,"@id":"_RtlpMuiRegInitAnyLanguage"}
 {"/rva":1065800,"/size":0,"/vaddr":6443516744,"@id":"__real@3e21eeb69037ab78"}

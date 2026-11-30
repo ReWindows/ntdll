@@ -4,10 +4,10 @@
 {"/rva":604816,"/size":0,"/vaddr":6443055760,"@id":"NtAllocateUuids"}
 {"/rva":609856,"/size":0,"/vaddr":6443060800,"@id":"NtUnlockFile"}
 {"/rva":129600,"/size":128,"/vaddr":6442580544,"@id":"RtlCopyUnicodeString"}
-{"/rva":935108,"/size":460,"/vaddr":6443386052,"@id":"RtlpLogExceptionHandler"}
-{"/rva":928696,"/size":241,"/vaddr":6443379640,"@id":"RtlpUpcaseUnicodeStringPrivate"}
+{"/rva":935268,"/size":460,"/vaddr":6443386212,"@id":"RtlpLogExceptionHandler"}
+{"/rva":928856,"/size":241,"/vaddr":6443379800,"@id":"RtlpUpcaseUnicodeStringPrivate"}
 {"/rva":505160,"/size":1112,"/vaddr":6442956104,"@id":"TpAllocPoolInternal"}
 {"/rva":1071392,"/size":0,"/vaddr":6443522336,"@id":"__imp_ZwQueryValueKey"}
 {"/rva":1067024,"/size":0,"/vaddr":6443517968,"@id":"__real@3f89999999865ede"}
-{"/rva":575080,"/size":52,"/vaddr":6443026024,"@id":"_set_errno_from_matherr"}
-{"/procedure_size":81,"/rva":590360,"/size":81,"/vaddr":6443041304,"@id":"write_multi_char#1"}
+{"/rva":575064,"/size":52,"/vaddr":6443026008,"@id":"_set_errno_from_matherr"}
+{"/procedure_size":81,"/rva":590344,"/size":81,"/vaddr":6443041288,"@id":"write_multi_char#1"}

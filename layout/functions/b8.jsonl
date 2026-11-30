@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":265888,"/size":304,"@id":"LdrInitSecurityCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148460,"/size":564,"@id":"LdrpFindLoadedDllByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496552,"/size":344,"@id":"LdrpInitShimEngine"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778532,"/size":168,"@id":"LdrpInitializationFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778340,"/size":168,"@id":"LdrpInitializationFailure"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603728,"/size":16,"@id":"NtReadFileScatter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610016,"/size":16,"@id":"NtWaitHighEventPair"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602448,"/size":16,"@id":"NtdllEditWndProc_W"}
@@ -11,10 +11,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":631926,"/size":29,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415152,"/size":180,"@id":"RtlFindMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130240,"/size":308,"@id":"RtlIntegerToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861207,"/size":58,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":942288,"/size":16,"@id":"RtlWakeAddressAllNoFence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887424,"/size":832,"@id":"RtlpExtendedHeapInformationGenerator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861175,"/size":58,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":942448,"/size":16,"@id":"RtlWakeAddressAllNoFence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887392,"/size":832,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/cfg_edges":[],"/instructions":[],"/rva":360852,"/size":40,"@id":"RtlpHpLargeAllocSizeInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17088,"/size":96,"@id":"RtlpUpdateUCRIndexRemove"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852828,"/size":68,"@id":"RtlpValidTrustSubjectContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852772,"/size":76,"@id":"RtlpValidTrustSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248784,"/size":16,"@id":"TpSetTimer"}

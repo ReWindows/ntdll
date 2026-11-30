@@ -4,14 +4,14 @@
 {"/rva":1159024,"/size":0,"/vaddr":6443609968,"@id":"??_C@_1IE@CPEFALAA@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":99792,"/size":292,"/vaddr":6442550736,"@id":"LdrGetDllHandleEx"}
 {"/rva":264156,"/size":276,"/vaddr":6442715100,"@id":"LdrpInsertDataTableEntry"}
-{"/rva":930108,"/size":380,"/vaddr":6443381052,"@id":"NormBuffer__RecheckStartCombinations"}
+{"/rva":930268,"/size":380,"/vaddr":6443381212,"@id":"NormBuffer__RecheckStartCombinations"}
 {"/rva":606656,"/size":0,"/vaddr":6443057600,"@id":"NtGetCurrentProcessorNumberEx"}
 {"/rva":609296,"/size":0,"/vaddr":6443060240,"@id":"NtSetQuotaInformationFile"}
-{"/rva":868384,"/size":48,"/vaddr":6443319328,"@id":"RtlQueryRegistryValues"}
+{"/rva":868352,"/size":48,"/vaddr":6443319296,"@id":"RtlQueryRegistryValues"}
 {"/procedure_size":33,"/rva":631256,"/size":33,"/vaddr":6443082200,"@id":"RtlSetEnvironmentStrings$fin$0"}
 {"/rva":221716,"/size":516,"/vaddr":6442672660,"@id":"RtlpHpSegPageRangeAllocate"}
 {"/rva":293248,"/size":80,"/vaddr":6442744192,"@id":"RtlpMuiFreeLangRegistryInfo"}
-{"/rva":949040,"/size":100,"/vaddr":6443399984,"@id":"RtlpMuiRegGrowStringPool"}
+{"/rva":949200,"/size":100,"/vaddr":6443400144,"@id":"RtlpMuiRegGrowStringPool"}
 {"/rva":512256,"/size":64,"/vaddr":6442963200,"@id":"TpWaitForWork"}
 {"/rva":45088,"/size":96,"/vaddr":6442496032,"@id":"TppExecuteWaitTimerCallback"}
 {"/rva":604016,"/size":16,"/vaddr":6443054960,"@id":"ZwOpenEvent"}

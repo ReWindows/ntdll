@@ -2,7 +2,7 @@
 {"/rva":1103248,"/size":0,"/vaddr":6443554192,"@id":"??_C@_0BF@JHJCBILK@RTL?3?5Resource?5at?5?$CFp?6?$AA@"}
 {"/rva":1099424,"/size":0,"/vaddr":6443550368,"@id":"??_C@_1DC@IJLHIGKN@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAi?$AAo?$AAn?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AA?$AA@"}
 {"/rva":1326072,"/size":0,"/vaddr":6443777016,"@id":"LdrpDllNotificationLock_DEBUG"}
-{"/rva":930028,"/size":80,"/vaddr":6443380972,"@id":"NormBuffer__LastStartBasePair"}
+{"/rva":930188,"/size":80,"/vaddr":6443381132,"@id":"NormBuffer__LastStartBasePair"}
 {"/rva":604624,"/size":0,"/vaddr":6443055568,"@id":"NtAccessCheckByTypeResultListAndAuditAlarmByHandle"}
 {"/rva":373120,"/size":2080,"/vaddr":6442824064,"@id":"RtlCompressBufferXpressHuffStandard"}
 {"/rva":456240,"/size":288,"/vaddr":6442907184,"@id":"RtlGetCurrentDirectory_U"}
@@ -10,12 +10,12 @@
 {"/rva":253744,"/size":1412,"/vaddr":6442704688,"@id":"RtlQueryInformationActivationContext"}
 {"/rva":410096,"/size":40,"/vaddr":6442861040,"@id":"RtlSetCurrentTransaction"}
 {"/procedure_size":55,"/rva":629716,"/size":55,"/vaddr":6443080660,"@id":"RtlUnicodeStringToOemString$fin$0"}
-{"/rva":860944,"/size":263,"/vaddr":6443311888,"@id":"RtlUpcaseUnicodeStringToCountedOemString"}
+{"/rva":860912,"/size":263,"/vaddr":6443311856,"@id":"RtlUpcaseUnicodeStringToCountedOemString"}
 {"/rva":218816,"/size":40,"/vaddr":6442669760,"@id":"RtlpHeapGenerateRandomValue64"}
-{"/rva":889492,"/size":524,"/vaddr":6443340436,"@id":"RtlpHeapPerformCrossProcessQuery"}
-{"/rva":964056,"/size":76,"/vaddr":6443415000,"@id":"RtlpHpVirtLargeTreeInsert"}
+{"/rva":889460,"/size":524,"/vaddr":6443340404,"@id":"RtlpHeapPerformCrossProcessQuery"}
+{"/rva":964216,"/size":76,"/vaddr":6443415160,"@id":"RtlpHpVirtLargeTreeInsert"}
 {"/rva":118128,"/size":104,"/vaddr":6442569072,"@id":"RtlpLangNameInMultiSzString"}
-{"/rva":868600,"/size":740,"/vaddr":6443319544,"@id":"RtlpSetTimeZoneInformationWorker"}
+{"/rva":868568,"/size":740,"/vaddr":6443319512,"@id":"RtlpSetTimeZoneInformationWorker"}
 {"/procedure_size":146,"/rva":632897,"/size":146,"/vaddr":6443083841,"@id":"RtlpTpWorkCallback$fin$0"}
 {"/rva":607568,"/size":16,"/vaddr":6443058512,"@id":"ZwPrePrepareComplete"}
 {"/rva":608496,"/size":16,"/vaddr":6443059440,"@id":"ZwRenameKey"}

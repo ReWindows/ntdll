@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":809632,"/size":56,"@id":"AVrfpIsVerifierProviderDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809440,"/size":56,"@id":"AVrfpIsVerifierProviderDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42128,"/size":144,"@id":"EtwpGetPrivateLoggerContextByName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42920,"/size":200,"@id":"EtwpSendSessionNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429632,"/size":276,"@id":"LdrQueryModuleInfoFromLdrEntry"}
@@ -6,13 +6,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":604144,"/size":16,"@id":"NtCreateEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609664,"/size":16,"@id":"NtSystemDebugControl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473248,"/size":96,"@id":"RtlAddAuditAccessObjectAce"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791728,"/size":12,"@id":"RtlCloneMemoryStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791536,"/size":12,"@id":"RtlCloneMemoryStream"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400832,"/size":176,"@id":"RtlpApplyLengthFunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":900300,"/size":144,"@id":"RtlpCopyExtendedContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":889208,"/size":24,"@id":"RtlpGetHeapWalkEntryOverheadBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":900268,"/size":144,"@id":"RtlpCopyExtendedContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889176,"/size":24,"@id":"RtlpGetHeapWalkEntryOverheadBytes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361764,"/size":104,"@id":"RtlpHpMetadataAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430064,"/size":65,"@id":"RtlpQueryReadVirtualMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822464,"/size":144,"@id":"RtlpWnfETWEventCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822272,"/size":144,"@id":"RtlpWnfETWEventCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627936,"/size":37,"@id":"TppCleanupGroupMemberDestroy$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8916,"/size":124,"@id":"TppETWTimerExpiration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547648,"/size":2000,"@id":"atan2"}

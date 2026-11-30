@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":807200,"/size":168,"@id":"AVrfInternalHeapFreeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807008,"/size":168,"@id":"AVrfInternalHeapFreeNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42548,"/size":184,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610432,"/size":80,"@id":"InterlockedPushListSList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110432,"/size":292,"@id":"LdrLoadDll"}
@@ -6,15 +6,15 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92736,"/size":224,"@id":"LdrpResolveDelayloadAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":608416,"/size":16,"@id":"NtRegisterThreadTerminatePort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602560,"/size":16,"@id":"NtdllImeWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":914928,"/size":112,"@id":"RtlEthernetAddressToStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":870272,"/size":256,"@id":"RtlGetProcessPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799088,"/size":320,"@id":"RtlNewSecurityGrantedAccess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914896,"/size":112,"@id":"RtlEthernetAddressToStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870240,"/size":256,"@id":"RtlGetProcessPreferredUILanguages"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798896,"/size":320,"@id":"RtlNewSecurityGrantedAccess"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463872,"/size":112,"@id":"RtlSystemTimeToLocalTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436236,"/size":96,"@id":"RtlpGetLFHContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518604,"/size":116,"@id":"RtlpTpIoDllUnloaded"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455184,"/size":80,"@id":"RtlpUpdateHeapRates"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500064,"/size":48,"@id":"TpSetPoolStackInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627134,"/size":33,"@id":"TppWorkerThread$filt$2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571648,"/size":304,"@id":"_handle_error"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580208,"/size":48,"@id":"_i64toa_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":580352,"/size":32,"@id":"_ui64toa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571632,"/size":304,"@id":"_handle_error"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580192,"/size":48,"@id":"_i64toa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":580336,"/size":32,"@id":"_ui64toa_s"}

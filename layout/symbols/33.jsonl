@@ -7,9 +7,9 @@
 {"/rva":301172,"/size":40,"/vaddr":6442752116,"@id":"CloseGlobalizationUserSettingsKey"}
 {"/rva":609200,"/size":0,"/vaddr":6443060144,"@id":"NtSetIntervalProfile"}
 {"/rva":612688,"/size":128,"/vaddr":6443063632,"@id":"RtlCompareMemory"}
-{"/rva":800144,"/size":16,"/vaddr":6443251088,"@id":"RtlDeCommitDebugInfo"}
+{"/rva":799952,"/size":16,"/vaddr":6443250896,"@id":"RtlDeCommitDebugInfo"}
 {"/rva":66352,"/size":1472,"/vaddr":6442517296,"@id":"RtlFormatMessageEx"}
-{"/rva":800160,"/size":357,"/vaddr":6443251104,"@id":"RtlQueryProcessBackTraceInformation"}
+{"/rva":799968,"/size":357,"/vaddr":6443250912,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/rva":444284,"/size":212,"/vaddr":6442895228,"@id":"RtlRemoveInvertedFunctionTable"}
 {"/rva":390924,"/size":156,"/vaddr":6442841868,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/rva":516704,"/size":332,"/vaddr":6442967648,"@id":"RtlpTpIoLookup"}
@@ -19,8 +19,8 @@
 {"/rva":481008,"/size":0,"/vaddr":6442931952,"@id":"WinSqmEndSession"}
 {"/rva":605616,"/size":16,"/vaddr":6443056560,"@id":"ZwCreateKeyedEvent"}
 {"/rva":608928,"/size":16,"/vaddr":6443059872,"@id":"ZwSetDefaultUILanguage"}
-{"/procedure_size":75,"/rva":959040,"/size":75,"/vaddr":6443409984,"@id":"_SafeReallocBlob"}
+{"/procedure_size":75,"/rva":959200,"/size":75,"/vaddr":6443410144,"@id":"_SafeReallocBlob"}
 {"/rva":481008,"/size":0,"/vaddr":6442931952,"@id":"__except_validate_jump_buffer"}
-{"/rva":581056,"/size":48,"/vaddr":6443032000,"@id":"_ltow_s"}
+{"/rva":581040,"/size":48,"/vaddr":6443031984,"@id":"_ltow_s"}
 {"/rva":600540,"/size":172,"/vaddr":6443051484,"@id":"_ungetwc_nolock"}
-{"/rva":586656,"/size":144,"/vaddr":6443037600,"@id":"wcscpy_s"}
+{"/rva":586640,"/size":144,"/vaddr":6443037584,"@id":"wcscpy_s"}

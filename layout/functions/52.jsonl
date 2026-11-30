@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":603104,"/size":16,"@id":"NtDeviceIoControlFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603744,"/size":16,"@id":"NtOpenThreadTokenEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603056,"/size":16,"@id":"NtWaitForSingleObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865056,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865024,"/size":640,"@id":"RtlNumberOfSetBitsInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358292,"/size":284,"@id":"RtlSparseBitmapCtxAllocateRange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":912492,"/size":164,"@id":"RtlpInitializeLeakDetection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":979444,"/size":716,"@id":"RtlpLocateRelatedBlocks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":920572,"/size":484,"@id":"RtlpOpenAndMapCustomCultureFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":912460,"/size":164,"@id":"RtlpInitializeLeakDetection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":979604,"/size":716,"@id":"RtlpLocateRelatedBlocks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":920732,"/size":484,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220736,"/size":76,"@id":"RtlpWaitCouldDeadlock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472784,"/size":80,"@id":"TpSetPoolMaxThreadsSoftLimit"}

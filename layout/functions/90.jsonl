@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1018096,"/size":152,"@id":"BaseFormatObjectAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1018256,"/size":152,"@id":"BaseFormatObjectAttributes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52704,"/size":240,"@id":"EtwEventWriteEndScenario"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58440,"/size":60,"@id":"EtwpFreeRegistration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":625672,"/size":29,"@id":"LdrpInitializeThread$fin$1"}
@@ -10,10 +10,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":607936,"/size":16,"@id":"NtQueryInformationTransactionManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399600,"/size":256,"@id":"RtlAcquireResourceExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167352,"/size":2824,"@id":"RtlpDeCommitFreeBlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961044,"/size":76,"@id":"RtlpDestroyExecutionRequiredRequest"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961204,"/size":76,"@id":"RtlpDestroyExecutionRequiredRequest"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401284,"/size":428,"@id":"RtlpDetermineDosPathNameType4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298144,"/size":44,"@id":"RtlpInitializeLangRegistryInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509744,"/size":128,"@id":"RtlpTpRevertCapture"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466752,"/size":288,"@id":"TppSimplepExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627299,"/size":260,"@id":"TppWorkerThread$fin$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":587344,"/size":228,"@id":"wcstok_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":587328,"/size":228,"@id":"wcstok_s"}

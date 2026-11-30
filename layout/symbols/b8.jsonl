@@ -5,7 +5,7 @@
 {"/rva":265888,"/size":304,"/vaddr":6442716832,"@id":"LdrInitSecurityCookie"}
 {"/rva":148460,"/size":564,"/vaddr":6442599404,"@id":"LdrpFindLoadedDllByName"}
 {"/rva":496552,"/size":344,"/vaddr":6442947496,"@id":"LdrpInitShimEngine"}
-{"/rva":778532,"/size":168,"/vaddr":6443229476,"@id":"LdrpInitializationFailure"}
+{"/rva":778340,"/size":168,"/vaddr":6443229284,"@id":"LdrpInitializationFailure"}
 {"/rva":1339008,"/size":0,"/vaddr":6443789952,"@id":"LdrpReleaseActCtxW"}
 {"/rva":603728,"/size":0,"/vaddr":6443054672,"@id":"NtReadFileScatter"}
 {"/rva":610016,"/size":0,"/vaddr":6443060960,"@id":"NtWaitHighEventPair"}
@@ -14,14 +14,14 @@
 {"/procedure_size":29,"/rva":631926,"/size":29,"/vaddr":6443082870,"@id":"RtlDeleteTimerQueueEx$fin$1"}
 {"/rva":415152,"/size":180,"/vaddr":6442866096,"@id":"RtlFindMessage"}
 {"/rva":130240,"/size":308,"/vaddr":6442581184,"@id":"RtlIntegerToUnicode"}
-{"/procedure_size":58,"/rva":861207,"/size":58,"/vaddr":6443312151,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
-{"/rva":942288,"/size":16,"/vaddr":6443393232,"@id":"RtlWakeAddressAllNoFence"}
+{"/procedure_size":58,"/rva":861175,"/size":58,"/vaddr":6443312119,"@id":"RtlUpcaseUnicodeStringToCountedOemString$fin$0"}
+{"/rva":942448,"/size":16,"/vaddr":6443393392,"@id":"RtlWakeAddressAllNoFence"}
 {"/rva":1050120,"/size":0,"/vaddr":6443501064,"@id":"RtlpDosPRNDevice"}
-{"/rva":887424,"/size":832,"/vaddr":6443338368,"@id":"RtlpExtendedHeapInformationGenerator"}
+{"/rva":887392,"/size":832,"/vaddr":6443338336,"@id":"RtlpExtendedHeapInformationGenerator"}
 {"/rva":360852,"/size":40,"/vaddr":6442811796,"@id":"RtlpHpLargeAllocSizeInternal"}
 {"/rva":1340888,"/size":0,"/vaddr":6443791832,"@id":"RtlpHpNullGUID"}
 {"/rva":17088,"/size":96,"/vaddr":6442468032,"@id":"RtlpUpdateUCRIndexRemove"}
-{"/rva":852828,"/size":68,"/vaddr":6443303772,"@id":"RtlpValidTrustSubjectContext"}
+{"/rva":852772,"/size":76,"/vaddr":6443303716,"@id":"RtlpValidTrustSubjectContext"}
 {"/rva":248784,"/size":16,"/vaddr":6442699728,"@id":"TpSetTimer"}
 {"/rva":608144,"/size":16,"/vaddr":6443059088,"@id":"ZwQuerySecurityObject"}
 {"/rva":1069368,"/size":0,"/vaddr":6443520312,"@id":"__real@3ff921fb50000000"}

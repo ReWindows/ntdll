@@ -7,8 +7,8 @@
 {"/rva":608912,"/size":0,"/vaddr":6443059856,"@id":"NtSetDefaultLocale"}
 {"/rva":1158576,"/size":0,"/vaddr":6443609520,"@id":"RtlFatIllegalTable"}
 {"/rva":492352,"/size":32,"/vaddr":6442943296,"@id":"RtlFindMostSignificantBit"}
-{"/rva":921056,"/size":932,"/vaddr":6443372000,"@id":"RtlHeapTrkInitialize"}
-{"/rva":933488,"/size":136,"/vaddr":6443384432,"@id":"RtlIsNormalizedString"}
+{"/rva":921216,"/size":932,"/vaddr":6443372160,"@id":"RtlHeapTrkInitialize"}
+{"/rva":933648,"/size":136,"/vaddr":6443384592,"@id":"RtlIsNormalizedString"}
 {"/rva":320864,"/size":96,"/vaddr":6442771808,"@id":"RtlSetOwnerSecurityDescriptor"}
 {"/rva":1331288,"/size":0,"/vaddr":6443782232,"@id":"RtlpDllSearchPath"}
 {"/rva":479228,"/size":148,"/vaddr":6442930172,"@id":"RtlpRegisterLockedMemoryZone"}
@@ -16,7 +16,7 @@
 {"/rva":513036,"/size":84,"/vaddr":6442963980,"@id":"RtlpTpTimerQueueRundown"}
 {"/rva":481008,"/size":0,"/vaddr":6442931952,"@id":"RtlpWaitForCriticalSection"}
 {"/rva":246832,"/size":256,"/vaddr":6442697776,"@id":"TpAllocTimer"}
-{"/rva":1005904,"/size":48,"/vaddr":6443456848,"@id":"TpCallbackDetectedUnrecoverableError"}
+{"/rva":1006064,"/size":48,"/vaddr":6443457008,"@id":"TpCallbackDetectedUnrecoverableError"}
 {"/procedure_size":76,"/rva":633441,"/size":76,"/vaddr":6443084385,"@id":"TpSimpleTryPost$fin$1"}
 {"/rva":606272,"/size":16,"/vaddr":6443057216,"@id":"ZwDrawText"}
 {"/rva":1345324,"/size":0,"/vaddr":6443796268,"@id":"__@@_PchSym_@00@nrmpvimvoUnfrUivhxzxsvUifmgrnvUigoUlyquivUznwGEUhgwzucOlyq@muicrun"}
