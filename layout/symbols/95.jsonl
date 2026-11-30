@@ -1,6 +1,6 @@
 {"/rva":1297992,"/size":0,"/vaddr":6443748936,"@id":"??_C@_0DG@BIBPEJPF@Free?5Heap?5block?5?$CFp?5modified?5at?5@"}
 {"/rva":1301648,"/size":0,"/vaddr":6443752592,"@id":"??_C@_0EC@DNEJJGPP@Trace?5database?3?5failing?5attempt@"}
-{"/rva":1306352,"/size":0,"/vaddr":6443757296,"@id":"??_C@_19DDLLJDOO@?$AAF?$AAi?$AAl?$AAe@"}
+{"/rva":1306312,"/size":0,"/vaddr":6443757256,"@id":"??_C@_19DDLLJDOO@?$AAF?$AAi?$AAl?$AAe@"}
 {"/rva":1488568,"/size":0,"/vaddr":6443939512,"@id":"Feature_20H2_Enablement__private_featureState"}
 {"/rva":519920,"/size":136,"/vaddr":6442970864,"@id":"LdrGetDllDirectory"}
 {"/rva":833088,"/size":136,"/vaddr":6443284032,"@id":"LdrpAppxEtwGenericIntegrityFailure"}
@@ -9,13 +9,13 @@
 {"/rva":648688,"/size":0,"/vaddr":6443099632,"@id":"NtCreateTokenEx"}
 {"/rva":654192,"/size":0,"/vaddr":6443105136,"@id":"NtRemoveProcessDebug"}
 {"/rva":419968,"/size":736,"/vaddr":6442870912,"@id":"RtlCreateAndSetSD"}
-{"/procedure_size":54,"/rva":1010747,"/size":54,"/vaddr":6443461691,"@id":"RtlCreateUmsCompletionList$fin$0"}
+{"/procedure_size":54,"/rva":1010923,"/size":54,"/vaddr":6443461867,"@id":"RtlCreateUmsCompletionList$fin$0"}
 {"/rva":472416,"/size":16,"/vaddr":6442923360,"@id":"RtlFlsFree"}
 {"/rva":439696,"/size":32,"/vaddr":6442890640,"@id":"RtlPopFrame"}
 {"/rva":463168,"/size":24,"/vaddr":6442914112,"@id":"RtlQueryPerformanceFrequency"}
 {"/rva":337456,"/size":80,"/vaddr":6442788400,"@id":"RtlUserThreadStart"}
 {"/rva":160208,"/size":1628,"/vaddr":6442611152,"@id":"RtlpHpSegReAlloc"}
-{"/rva":1088832,"/size":124,"/vaddr":6443539776,"@id":"RtlpLogHeapCreateEvent"}
+{"/rva":1089008,"/size":124,"/vaddr":6443539952,"@id":"RtlpLogHeapCreateEvent"}
 {"/rva":552092,"/size":748,"/vaddr":6443003036,"@id":"RtlpMUIEnumerateFolder"}
 {"/rva":61824,"/size":104,"/vaddr":6442512768,"@id":"TpReleaseWork"}
 {"/rva":545344,"/size":64,"/vaddr":6442996288,"@id":"TppWorkCancelPendingCallbacks"}

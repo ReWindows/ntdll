@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":472180,"/size":192,"@id":"CompatCachepLookupCdb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":675814,"/size":53,"@id":"EvtIntReportEventWorker$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1043380,"/size":44,"@id":"GetUTF32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1043556,"/size":44,"@id":"GetUTF32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97248,"/size":6560,"@id":"LdrpLoadDependentModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922752,"/size":252,"@id":"LdrpSpecialCacheTypeHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525532,"/size":52,"@id":"NormBuffer__Append"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":572304,"/size":40,"@id":"RtlAddAccessDeniedAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":506976,"/size":160,"@id":"RtlDowncaseUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248832,"/size":48,"@id":"RtlGetSuiteMask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":953136,"/size":32,"@id":"RtlIsCriticalSectionLocked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":953312,"/size":32,"@id":"RtlIsCriticalSectionLocked"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385152,"/size":464,"@id":"RtlValidateHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33308,"/size":708,"@id":"RtlpHpHeapCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29944,"/size":108,"@id":"RtlpHpLfhBucketInitialize"}

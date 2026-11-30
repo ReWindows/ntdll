@@ -7,10 +7,10 @@
 {"/rva":1478144,"/size":0,"/vaddr":6443929088,"@id":"RegistryInfoCritSect"}
 {"/rva":498560,"/size":272,"/vaddr":6442949504,"@id":"RtlFindExportedRoutineByName"}
 {"/rva":56160,"/size":992,"/vaddr":6442507104,"@id":"RtlIpv6StringToAddressW"}
-{"/rva":1028784,"/size":163,"/vaddr":6443479728,"@id":"RtlIsNameInUnUpcasedExpression"}
+{"/rva":1028960,"/size":163,"/vaddr":6443479904,"@id":"RtlIsNameInUnUpcasedExpression"}
 {"/procedure_size":32,"/rva":673475,"/size":32,"/vaddr":6443124419,"@id":"RtlQueryEnvironmentVariable$filt$1"}
 {"/rva":277648,"/size":192,"/vaddr":6442728592,"@id":"RtlRandomEx"}
-{"/procedure_size":75,"/rva":1044897,"/size":75,"/vaddr":6443495841,"@id":"RtlReportFatalFailure$filt$0"}
+{"/procedure_size":75,"/rva":1045073,"/size":75,"/vaddr":6443496017,"@id":"RtlReportFatalFailure$filt$0"}
 {"/procedure_size":33,"/rva":680504,"/size":33,"/vaddr":6443131448,"@id":"RtlSetEnvironmentStrings$fin$1"}
 {"/rva":384928,"/size":48,"/vaddr":6442835872,"@id":"RtlUpdateClonedCriticalSection"}
 {"/rva":381312,"/size":192,"/vaddr":6442832256,"@id":"RtlpCheckForSameCurdir"}

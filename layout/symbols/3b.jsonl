@@ -2,12 +2,12 @@
 {"/rva":1263632,"/size":0,"/vaddr":6443714576,"@id":"??_C@_0FN@CJKFOBLG@SXS?1RTL?3?5Extended?5TOC?5offset?5?$CI?$CF@"}
 {"/rva":1270576,"/size":0,"/vaddr":6443721520,"@id":"??_C@_0KB@NKIJHLHC@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?3?6SXS?3?5@"}
 {"/rva":1206352,"/size":0,"/vaddr":6443657296,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2@"}
-{"/rva":1306312,"/size":0,"/vaddr":6443757256,"@id":"??_C@_1BE@NPGPGCB@?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe@"}
+{"/rva":1306328,"/size":0,"/vaddr":6443757272,"@id":"??_C@_1BE@NPGPGCB@?$AAS?$AAe?$AAm?$AAa?$AAp?$AAh?$AAo?$AAr?$AAe@"}
 {"/rva":1187272,"/size":0,"/vaddr":6443638216,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO@"}
 {"/rva":1188760,"/size":0,"/vaddr":6443639704,"@id":"??_C@_1CK@CDBMDBEP@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg@"}
 {"/rva":1206976,"/size":0,"/vaddr":6443657920,"@id":"??_C@_1IC@FCEANDLG@?$AAA?$AAl?$AAl?$AAo?$AAw?$AAs?$AA?5?$AAg?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AA?5@"}
 {"/rva":105352,"/size":184,"/vaddr":6442556296,"@id":"ApiSetpSearchForApiSetHost"}
-{"/procedure_size":35,"/rva":1114971,"/size":35,"/vaddr":6443565915,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
+{"/procedure_size":35,"/rva":1115147,"/size":35,"/vaddr":6443566091,"@id":"EtwEnumerateProcessRegGuids$fin$0"}
 {"/rva":361688,"/size":64,"/vaddr":6442812632,"@id":"EtwpFreeStreamIndexMap"}
 {"/rva":542072,"/size":212,"/vaddr":6442993016,"@id":"LdrProcessRelocationBlockLongLong"}
 {"/rva":434832,"/size":272,"/vaddr":6442885776,"@id":"LdrpFindLoadedDllByAddress"}
@@ -24,7 +24,7 @@
 {"/rva":1489793,"/size":0,"/vaddr":6443940737,"@id":"RtlpIsDrainRequired"}
 {"/rva":244140,"/size":148,"/vaddr":6442695084,"@id":"RtlpMuiRegGetStringIndexInPool"}
 {"/rva":410360,"/size":88,"/vaddr":6442861304,"@id":"RtlpOptimizeConditionVariableWaitList"}
-{"/rva":954528,"/size":96,"/vaddr":6443405472,"@id":"RtlpUnWaitCriticalSection"}
+{"/rva":954704,"/size":96,"/vaddr":6443405648,"@id":"RtlpUnWaitCriticalSection"}
 {"/rva":60212,"/size":96,"/vaddr":6442511156,"@id":"RtlpUpdateUCRIndexInsert"}
 {"/rva":1478596,"/size":0,"/vaddr":6443929540,"@id":"SRWLockSpinCycleCount"}
 {"/rva":908484,"/size":124,"/vaddr":6443359428,"@id":"SetAssertBufferPtrinPeb"}

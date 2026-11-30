@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":673759,"/size":34,"@id":"LdrpInitializeThread$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647088,"/size":32,"@id":"NtCancelSynchronousIoFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651248,"/size":32,"@id":"NtModifyBootEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":991312,"/size":325,"@id":"RtlCompactHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1024076,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1024152,"/size":105,"@id":"RtlDebugWalkHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":991488,"/size":325,"@id":"RtlCompactHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1024252,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1024328,"/size":105,"@id":"RtlDebugWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149344,"/size":192,"@id":"RtlFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":567904,"/size":32,"@id":"RtlFreeOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211616,"/size":68,"@id":"RtlImageRvaToSection"}
@@ -17,8 +17,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":640676,"/size":396,"@id":"RtlpHpTagContextGetTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463192,"/size":392,"@id":"RtlpHpVsSubsegmentCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347064,"/size":168,"@id":"RtlpQueueWaitBlockToSRWLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":961448,"/size":568,"@id":"RtlpValidRelativeAttribute"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1122956,"/size":156,"@id":"TppETWCallbackDequeue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1073504,"/size":872,"@id":"_RtlpMuiRegAddBaseLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":961624,"/size":568,"@id":"RtlpValidRelativeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1123132,"/size":156,"@id":"TppETWCallbackDequeue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1073680,"/size":872,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576160,"/size":48,"@id":"ispunct"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588704,"/size":48,"@id":"iswctype"}

@@ -8,7 +8,7 @@
 {"/rva":64664,"/size":144,"/vaddr":6442515608,"@id":"LdrpDecrementModuleLoadCountEx"}
 {"/rva":1483640,"/size":0,"/vaddr":6443934584,"@id":"LdrpRedirectionCalloutFunc"}
 {"/rva":1483624,"/size":0,"/vaddr":6443934568,"@id":"LdrpRedirectionModule"}
-{"/rva":1048412,"/size":116,"/vaddr":6443499356,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/rva":1048588,"/size":116,"/vaddr":6443499532,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
 {"/rva":648016,"/size":0,"/vaddr":6443098960,"@id":"NtCreateKeyedEvent"}
 {"/rva":309136,"/size":164,"/vaddr":6442760080,"@id":"RtlClearBits"}
 {"/rva":374752,"/size":92,"/vaddr":6442825696,"@id":"RtlDeleteElementGenericTableAvlEx"}
@@ -17,10 +17,10 @@
 {"/rva":93664,"/size":0,"/vaddr":6442544608,"@id":"RtlOemStringToUnicodeSize"}
 {"/rva":516944,"/size":48,"/vaddr":6442967888,"@id":"RtlQueryInformationActiveActivationContext"}
 {"/rva":883584,"/size":949,"/vaddr":6443334528,"@id":"RtlQueryProcessHeapInformation"}
-{"/rva":945536,"/size":48,"/vaddr":6443396480,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/rva":945712,"/size":48,"/vaddr":6443396656,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/rva":547424,"/size":48,"/vaddr":6442998368,"@id":"RtlSetProxiedProcessId"}
 {"/rva":901024,"/size":416,"/vaddr":6443351968,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/rva":1095152,"/size":64,"/vaddr":6443546096,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/rva":1095328,"/size":64,"/vaddr":6443546272,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":459172,"/size":268,"/vaddr":6442910116,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/rva":406384,"/size":564,"/vaddr":6442857328,"@id":"RtlpWaitOnCriticalSection"}
 {"/rva":545856,"/size":64,"/vaddr":6442996800,"@id":"TpCallbackSetEventOnCompletion"}
