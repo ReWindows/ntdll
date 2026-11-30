@@ -5,11 +5,11 @@
 {"/rva":1504176,"/size":0,"/vaddr":6443955120,"@id":"LdrpMrdataUnprotected"}
 {"/rva":638160,"/size":0,"/vaddr":6443089104,"@id":"NtGetNlsSectionPtr"}
 {"/procedure_size":557,"/rva":1095216,"/size":557,"/vaddr":6443546160,"@id":"PsspHandleDumper"}
-{"/rva":927648,"/size":96,"/vaddr":6443378592,"@id":"RtlAddAccessDeniedObjectAce"}
+{"/rva":927456,"/size":96,"/vaddr":6443378400,"@id":"RtlAddAccessDeniedObjectAce"}
 {"/rva":309916,"/size":284,"/vaddr":6442760860,"@id":"RtlGetAssemblyStorageRoot"}
 {"/rva":509584,"/size":176,"/vaddr":6442960528,"@id":"RtlInterlockedClearBitRun"}
 {"/rva":526208,"/size":80,"/vaddr":6442977152,"@id":"RtlIpv4AddressToStringA"}
-{"/rva":967740,"/size":548,"/vaddr":6443418684,"@id":"RtlpCoalesceHeap"}
+{"/rva":967548,"/size":548,"/vaddr":6443418492,"@id":"RtlpCoalesceHeap"}
 {"/rva":381996,"/size":84,"/vaddr":6442832940,"@id":"RtlpHpVaMgrCtxAllocatorDereference"}
 {"/rva":464064,"/size":68,"/vaddr":6442915008,"@id":"TpCheckTerminateWorker"}
 {"/rva":125464,"/size":164,"/vaddr":6442576408,"@id":"TppCleanupGroupMemberCallbackProlog"}

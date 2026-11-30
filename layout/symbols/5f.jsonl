@@ -3,12 +3,12 @@
 {"/rva":1195384,"/size":0,"/vaddr":6443646328,"@id":"??_C@_1CO@FEOAEHKM@?$AAL?$AAo?$AAa?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAn?$AAt?$AAr?$AAy?$AA?$AA@"}
 {"/rva":826000,"/size":240,"/vaddr":6443276944,"@id":"LdrCreateEnclave"}
 {"/rva":567744,"/size":80,"/vaddr":6443018688,"@id":"LdrpDispatchUserCallTarget"}
-{"/rva":912684,"/size":84,"/vaddr":6443363628,"@id":"LdrpResValidateFileHandle"}
+{"/rva":912492,"/size":84,"/vaddr":6443363436,"@id":"LdrpResValidateFileHandle"}
 {"/rva":639280,"/size":0,"/vaddr":6443090224,"@id":"NtOpenEnlistment"}
 {"/rva":639632,"/size":0,"/vaddr":6443090576,"@id":"NtOpenPrivateNamespace"}
 {"/rva":546800,"/size":16,"/vaddr":6442997744,"@id":"RtlGetFunctionTableListHead"}
-{"/rva":861216,"/size":304,"/vaddr":6443312160,"@id":"RtlNewInstanceSecurityObject"}
-{"/rva":937120,"/size":192,"/vaddr":6443388064,"@id":"RtlPinAtomInAtomTable"}
+{"/rva":861024,"/size":304,"/vaddr":6443311968,"@id":"RtlNewInstanceSecurityObject"}
+{"/rva":936928,"/size":192,"/vaddr":6443387872,"@id":"RtlPinAtomInAtomTable"}
 {"/rva":406928,"/size":544,"/vaddr":6442857872,"@id":"RtlTimeFieldsToTime"}
 {"/rva":515420,"/size":452,"/vaddr":6442966364,"@id":"RtlpHpLfhBucketUpdateAffinityMapping"}
 {"/rva":1421888,"/size":0,"/vaddr":6443872832,"@id":"RtlpModernAppKey"}

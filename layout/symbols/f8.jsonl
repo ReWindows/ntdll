@@ -1,9 +1,9 @@
 {"/rva":1248248,"/size":0,"/vaddr":6443699192,"@id":"??_C@_0CO@DOLLCJPN@Invalid?5allocation?5size?5?9?5?$CFIx?5?$CIe@"}
 {"/rva":1244632,"/size":0,"/vaddr":6443695576,"@id":"??_C@_0DH@CLALMMLF@?$CK?$CK?$CK?5RtlpMuiRegLoadLicInformation@"}
 {"/rva":1196304,"/size":0,"/vaddr":6443647248,"@id":"??_C@_0DP@NBPADFJL@LDR?3MRDATA?3?5Process?5initializati@"}
-{"/rva":876356,"/size":2252,"/vaddr":6443327300,"@id":"AvrfMiniLoadDll"}
+{"/rva":876164,"/size":2252,"/vaddr":6443327108,"@id":"AvrfMiniLoadDll"}
 {"/rva":535720,"/size":244,"/vaddr":6442986664,"@id":"EtwpGenerateFileName"}
-{"/rva":838296,"/size":120,"/vaddr":6443289240,"@id":"InitSecurityCookie"}
+{"/rva":838104,"/size":120,"/vaddr":6443289048,"@id":"InitSecurityCookie"}
 {"/rva":645904,"/size":144,"/vaddr":6443096848,"@id":"KiUserCallbackDispatcherHandler"}
 {"/rva":534156,"/size":68,"/vaddr":6442985100,"@id":"LdrpCorValidateImage"}
 {"/rva":342580,"/size":316,"/vaddr":6442793524,"@id":"LdrpInitializeShimDllDependencies"}
@@ -12,10 +12,10 @@
 {"/procedure_size":139,"/rva":666848,"/size":139,"/vaddr":6443117792,"@id":"PssNtValidateDescriptor$filt$0"}
 {"/rva":137648,"/size":144,"/vaddr":6442588592,"@id":"RtlBackoff"}
 {"/rva":412832,"/size":128,"/vaddr":6442863776,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/rva":976256,"/size":16,"/vaddr":6443427200,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/rva":976064,"/size":16,"/vaddr":6443427008,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/rva":467616,"/size":88,"/vaddr":6442918560,"@id":"RtlLookupEntryHashTable"}
 {"/rva":175120,"/size":96,"/vaddr":6442626064,"@id":"RtlSetGroupSecurityDescriptor"}
-{"/rva":856224,"/size":0,"/vaddr":6443307168,"@id":"RtlSetMemoryStreamSize"}
+{"/rva":856032,"/size":0,"/vaddr":6443306976,"@id":"RtlSetMemoryStreamSize"}
 {"/rva":393504,"/size":84,"/vaddr":6442844448,"@id":"RtlSparseArrayElementAllocated"}
 {"/rva":412704,"/size":48,"/vaddr":6442863648,"@id":"RtlSubtreePredecessor"}
 {"/rva":375216,"/size":180,"/vaddr":6442826160,"@id":"RtlpHpVsContextInitialize"}
@@ -26,5 +26,5 @@
 {"/rva":633088,"/size":32,"/vaddr":6443084032,"@id":"ZwTerminateThread"}
 {"/rva":1418244,"/size":0,"/vaddr":6443869188,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmpvimvoUgsivzwklloUmgwooUwzbglmzUlyquivUznwGEUgkkOlyq@tp"}
 {"/rva":607688,"/size":12,"/vaddr":6443058632,"@id":"_flswbuf"}
-{"/rva":572944,"/size":24,"/vaddr":6443023888,"@id":"_vsnprintf"}
-{"/rva":1430569,"/size":0,"/vaddr":6443881513,"@id":"g_SxsKeepActivationContextsAlive"}
+{"/rva":572752,"/size":24,"/vaddr":6443023696,"@id":"_vsnprintf"}
+{"/rva":1430561,"/size":0,"/vaddr":6443881505,"@id":"g_SxsKeepActivationContextsAlive"}

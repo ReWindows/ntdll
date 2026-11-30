@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":876356,"/size":2252,"@id":"AvrfMiniLoadDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876164,"/size":2252,"@id":"AvrfMiniLoadDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":535720,"/size":244,"@id":"EtwpGenerateFileName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838296,"/size":120,"@id":"InitSecurityCookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838104,"/size":120,"@id":"InitSecurityCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645904,"/size":144,"@id":"KiUserCallbackDispatcherHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":534156,"/size":68,"@id":"LdrpCorValidateImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342580,"/size":316,"@id":"LdrpInitializeShimDllDependencies"}
@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":666848,"/size":139,"@id":"PssNtValidateDescriptor$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137648,"/size":144,"@id":"RtlBackoff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412832,"/size":128,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/cfg_edges":[],"/instructions":[],"/rva":976256,"/size":16,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":976064,"/size":16,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467616,"/size":88,"@id":"RtlLookupEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175120,"/size":96,"@id":"RtlSetGroupSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393504,"/size":84,"@id":"RtlSparseArrayElementAllocated"}
@@ -19,4 +19,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":663549,"/size":82,"@id":"TpAllocWork$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126988,"/size":36,"@id":"TppValidateCleanupGroupMember"}
 {"/cfg_edges":[],"/instructions":[],"/rva":607688,"/size":12,"@id":"_flswbuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":572944,"/size":24,"@id":"_vsnprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":572752,"/size":24,"@id":"_vsnprintf"}

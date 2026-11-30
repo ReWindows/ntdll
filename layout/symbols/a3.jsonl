@@ -4,7 +4,7 @@
 {"/rva":1156072,"/size":0,"/vaddr":6443607016,"@id":"??_C@_19EJGOEFGP@?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
 {"/rva":1078244,"/size":144,"/vaddr":6443529188,"@id":"EtwpGetStackExtendedHeaderItem"}
 {"/rva":99584,"/size":1132,"/vaddr":6442550528,"@id":"LdrGetProcedureAddressForCaller"}
-{"/rva":1430524,"/size":0,"/vaddr":6443881468,"@id":"LdrInitState"}
+{"/rva":1430516,"/size":0,"/vaddr":6443881460,"@id":"LdrInitState"}
 {"/rva":183920,"/size":1948,"/vaddr":6442634864,"@id":"LdrLoadAlternateResourceModuleEx"}
 {"/rva":430988,"/size":52,"/vaddr":6442881932,"@id":"LdrpHandleReplacedModule"}
 {"/procedure_size":29,"/rva":658544,"/size":29,"/vaddr":6443109488,"@id":"LdrpSnapModule$filt$0"}
@@ -13,8 +13,8 @@
 {"/rva":629824,"/size":16,"/vaddr":6443080768,"@id":"NtdllDialogWndProc_W"}
 {"/procedure_size":30,"/rva":1048262,"/size":30,"/vaddr":6443499206,"@id":"RtlDebugCompactHeap$filt$0"}
 {"/procedure_size":30,"/rva":1052903,"/size":30,"/vaddr":6443503847,"@id":"RtlDebugSetUserFlagsHeap$filt$0"}
-{"/rva":890544,"/size":164,"/vaddr":6443341488,"@id":"RtlUnicodeStringCatString"}
-{"/procedure_size":58,"/rva":938563,"/size":58,"/vaddr":6443389507,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
+{"/rva":890352,"/size":164,"/vaddr":6443341296,"@id":"RtlUnicodeStringCatString"}
+{"/procedure_size":58,"/rva":938371,"/size":58,"/vaddr":6443389315,"@id":"RtlUnicodeStringToCountedOemString$fin$0"}
 {"/rva":477240,"/size":144,"/vaddr":6442928184,"@id":"RtlpAllocDeallocQueryBuffer"}
 {"/rva":395192,"/size":728,"/vaddr":6442846136,"@id":"RtlpCSparseBitmapPageDecommit"}
 {"/procedure_size":30,"/rva":664987,"/size":30,"/vaddr":6443115931,"@id":"RtlpProbeUserBufferSafe$filt$0"}
@@ -26,7 +26,7 @@
 {"/rva":642768,"/size":32,"/vaddr":6443093712,"@id":"ZwSetCachedSigningLevel2"}
 {"/rva":1139400,"/size":0,"/vaddr":6443590344,"@id":"__real@3fcc3de43db425c0"}
 {"/rva":607332,"/size":76,"/vaddr":6443058276,"@id":"_fputwc_nolock"}
-{"/rva":581024,"/size":256,"/vaddr":6443031968,"@id":"floor"}
-{"/rva":1430512,"/size":0,"/vaddr":6443881456,"@id":"gCustomCultureRegKey"}
+{"/rva":580832,"/size":256,"/vaddr":6443031776,"@id":"floor"}
+{"/rva":1430504,"/size":0,"/vaddr":6443881448,"@id":"gCustomCultureRegKey"}
 {"/rva":1137176,"/size":0,"/vaddr":6443588120,"@id":"szStandardName"}
-{"/rva":572624,"/size":32,"/vaddr":6443023568,"@id":"vsprintf"}
+{"/rva":572512,"/size":32,"/vaddr":6443023456,"@id":"vsprintf"}

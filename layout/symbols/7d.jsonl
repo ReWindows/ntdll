@@ -11,8 +11,8 @@
 {"/rva":646555,"/size":0,"/vaddr":6443097499,"@id":"RtlCallEnclaveReturn"}
 {"/rva":549872,"/size":192,"/vaddr":6443000816,"@id":"RtlCreateUserProcessEx"}
 {"/rva":1008544,"/size":32,"/vaddr":6443459488,"@id":"RtlKnownExceptionFilter"}
-{"/rva":1430570,"/size":0,"/vaddr":6443881514,"@id":"RtlpCriticalSectionVerifier"}
-{"/rva":1430600,"/size":0,"/vaddr":6443881544,"@id":"RtlpExceptionLog2"}
+{"/rva":1430562,"/size":0,"/vaddr":6443881506,"@id":"RtlpCriticalSectionVerifier"}
+{"/rva":1430592,"/size":0,"/vaddr":6443881536,"@id":"RtlpExceptionLog2"}
 {"/rva":436364,"/size":252,"/vaddr":6442887308,"@id":"RtlpGetLengthWithoutLastPathElement"}
 {"/rva":1419169,"/size":0,"/vaddr":6443870113,"@id":"RtlpHeapInvalidBreakPoint"}
 {"/procedure_size":86,"/rva":659040,"/size":86,"/vaddr":6443109984,"@id":"RtlpHpFreeWithExceptionProtection$filt$0"}

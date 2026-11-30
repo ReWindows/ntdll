@@ -8,11 +8,11 @@
 {"/rva":631648,"/size":0,"/vaddr":6443082592,"@id":"NtOpenProcess"}
 {"/rva":644496,"/size":0,"/vaddr":6443095440,"@id":"NtTestAlert"}
 {"/rva":181212,"/size":360,"/vaddr":6442632156,"@id":"ResourceEntryBinarySearch"}
-{"/rva":976752,"/size":36,"/vaddr":6443427696,"@id":"RtlSetExtendedFeaturesMask"}
+{"/rva":976560,"/size":36,"/vaddr":6443427504,"@id":"RtlSetExtendedFeaturesMask"}
 {"/rva":518272,"/size":40,"/vaddr":6442969216,"@id":"RtlSetThreadPlaceholderCompatibilityMode"}
 {"/rva":276528,"/size":32,"/vaddr":6442727472,"@id":"RtlWakeAddressAll"}
 {"/rva":104512,"/size":156,"/vaddr":6442555456,"@id":"RtlpCheckPseudoEnvironmentVariable"}
-{"/rva":955856,"/size":496,"/vaddr":6443406800,"@id":"RtlpGetDefaultLanguageBaseOrParent"}
+{"/rva":955664,"/size":496,"/vaddr":6443406608,"@id":"RtlpGetDefaultLanguageBaseOrParent"}
 {"/rva":491600,"/size":80,"/vaddr":6442942544,"@id":"RtlpOpenThreadToken"}
 {"/rva":452596,"/size":88,"/vaddr":6442903540,"@id":"RtlpOptimizeSRWLockList"}
 {"/rva":1011804,"/size":220,"/vaddr":6443462748,"@id":"RtlpStdExtendLowerWatermark"}

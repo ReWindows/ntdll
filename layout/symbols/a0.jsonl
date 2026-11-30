@@ -4,8 +4,8 @@
 {"/rva":1153712,"/size":0,"/vaddr":6443604656,"@id":"??_C@_19BKJMDJK@?$AA?2?$AA?2?$AA?4?$AA?2?$AA?$AA@"}
 {"/rva":1130896,"/size":0,"/vaddr":6443581840,"@id":"??_C@_1BE@GBAFMKEO@?$AA?2?$AAS?$AAe?$AAs?$AAs?$AAi?$AAo?$AAn?$AAs?$AA?$AA@"}
 {"/rva":1132160,"/size":0,"/vaddr":6443583104,"@id":"??_C@_1EC@EEAGLMFE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy?$AA?5?$AAE?$AAx?$AAi?$AAt@"}
-{"/rva":897504,"/size":96,"/vaddr":6443348448,"@id":"AlpcRegisterCompletionListWorkerThread"}
-{"/rva":897632,"/size":32,"/vaddr":6443348576,"@id":"AlpcUnregisterCompletionList"}
+{"/rva":897312,"/size":96,"/vaddr":6443348256,"@id":"AlpcRegisterCompletionListWorkerThread"}
+{"/rva":897440,"/size":32,"/vaddr":6443348384,"@id":"AlpcUnregisterCompletionList"}
 {"/rva":294812,"/size":404,"/vaddr":6442745756,"@id":"EtwpCreateFile"}
 {"/rva":295216,"/size":1044,"/vaddr":6442746160,"@id":"EtwpInitLoggerContext"}
 {"/rva":6684,"/size":812,"/vaddr":6442457628,"@id":"EtwpTraceUmEvent"}
@@ -21,9 +21,9 @@
 {"/rva":547968,"/size":64,"/vaddr":6442998912,"@id":"RtlLocateLegacyContext"}
 {"/rva":525712,"/size":8,"/vaddr":6442976656,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/rva":8640,"/size":8,"/vaddr":6442459584,"@id":"RtlSetBit"}
-{"/rva":979972,"/size":560,"/vaddr":6443430916,"@id":"RtlpCheckBusyBlockTail"}
+{"/rva":979780,"/size":560,"/vaddr":6443430724,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":299184,"/size":400,"/vaddr":6442750128,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":926732,"/size":156,"/vaddr":6443377676,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
+{"/rva":926540,"/size":156,"/vaddr":6443377484,"@id":"RtlpDbgPrintCriticalSectionTimeout"}
 {"/rva":1034044,"/size":40,"/vaddr":6443484988,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":16432,"/size":0,"/vaddr":6442467376,"@id":"SwitchedRtlGetVersion_Current"}
 {"/procedure_size":30,"/rva":662992,"/size":30,"/vaddr":6443113936,"@id":"TpReleaseCleanupGroupMembers$fin$0"}

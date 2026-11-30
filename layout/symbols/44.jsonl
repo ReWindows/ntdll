@@ -8,7 +8,7 @@
 {"/rva":552128,"/size":108,"/vaddr":6443003072,"@id":"LdrpSetModuleSigningLevel"}
 {"/rva":636208,"/size":0,"/vaddr":6443087152,"@id":"NtCreateProfile"}
 {"/rva":642320,"/size":0,"/vaddr":6443093264,"@id":"NtRevertContainerImpersonation"}
-{"/rva":861040,"/size":16,"/vaddr":6443311984,"@id":"RtlConvertToAutoInheritSecurityObject"}
+{"/rva":860848,"/size":16,"/vaddr":6443311792,"@id":"RtlConvertToAutoInheritSecurityObject"}
 {"/rva":460864,"/size":48,"/vaddr":6442911808,"@id":"RtlFreeThreadActivationContextStack"}
 {"/rva":272784,"/size":100,"/vaddr":6442723728,"@id":"RtlUnsubscribeWnfNotificationWaitForCompletion"}
 {"/rva":396740,"/size":60,"/vaddr":6442847684,"@id":"RtlpHpLargeAllocGetMetadata"}
@@ -17,10 +17,10 @@
 {"/rva":1035520,"/size":48,"/vaddr":6443486464,"@id":"RtlpHpStackDbAllocRoutine"}
 {"/rva":422504,"/size":128,"/vaddr":6442873448,"@id":"RtlpNormalizeStringWorker"}
 {"/rva":649702,"/size":0,"/vaddr":6443100646,"@id":"RtlpUmsExecuteYieldThreadEnd"}
-{"/rva":886256,"/size":48,"/vaddr":6443337200,"@id":"ShipAssertGetBufferInfo"}
+{"/rva":886064,"/size":48,"/vaddr":6443337008,"@id":"ShipAssertGetBufferInfo"}
 {"/rva":635856,"/size":32,"/vaddr":6443086800,"@id":"ZwCreateKeyTransacted"}
 {"/rva":640528,"/size":32,"/vaddr":6443091472,"@id":"ZwQueryDriverEntryOrder"}
 {"/rva":632448,"/size":32,"/vaddr":6443083392,"@id":"ZwReadVirtualMemory"}
 {"/rva":1148392,"/size":0,"/vaddr":6443599336,"@id":"__imp_NtOpenKey"}
 {"/rva":609280,"/size":320,"/vaddr":6443060224,"@id":"_makepath_s"}
-{"/rva":573504,"/size":96,"/vaddr":6443024448,"@id":"_wcslwr"}
+{"/rva":573312,"/size":96,"/vaddr":6443024256,"@id":"_wcslwr"}

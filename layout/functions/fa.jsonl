@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":119548,"/size":76,"@id":"EtwpRegistrationCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263792,"/size":336,"@id":"LdrLockLoaderLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125348,"/size":116,"@id":"LdrProtectMrdata"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830608,"/size":256,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830416,"/size":256,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242644,"/size":180,"@id":"LdrpAppCompatRedirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516104,"/size":300,"@id":"LdrpGetParentLangId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513488,"/size":48,"@id":"MD5Init"}
@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172424,"/size":436,"@id":"RtlpFilterandReplaceConsoleLanguages"}
 {"/cfg_edges":[],"/instructions":[],"/rva":994324,"/size":88,"@id":"RtlpGetFileSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383060,"/size":220,"@id":"RtlpQueryExtendedHeapInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":891940,"/size":184,"@id":"RtlpSignalSystemDirsModification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891748,"/size":184,"@id":"RtlpSignalSystemDirsModification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659858,"/size":33,"@id":"TppWorkerThread$filt$4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263288,"/size":56,"@id":"ValidatePointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":618204,"/size":106,"@id":"write_string#2"}

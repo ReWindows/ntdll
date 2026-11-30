@@ -1,10 +1,10 @@
 {"/rva":1200592,"/size":0,"/vaddr":6443651536,"@id":"??_C@_0CJ@HBDOFKNO@VerifierActivationFilter?5match?5?$CF@"}
 {"/rva":1178912,"/size":0,"/vaddr":6443629856,"@id":"??_C@_1CI@MKBKMNBL@?$AAB?$AAu?$AAi?$AAl?$AAd?$AAi?$AAn?$AAg?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAm?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":872740,"/size":216,"/vaddr":6443323684,"@id":"AVrfpDllLoadNotificationInternal"}
-{"/rva":975920,"/size":44,"/vaddr":6443426864,"@id":"ChkSum"}
+{"/rva":872548,"/size":216,"/vaddr":6443323492,"@id":"AVrfpDllLoadNotificationInternal"}
+{"/rva":975728,"/size":44,"/vaddr":6443426672,"@id":"ChkSum"}
 {"/rva":1193376,"/size":0,"/vaddr":6443644320,"@id":"HeapSnapshotSnap"}
 {"/rva":122992,"/size":36,"/vaddr":6442573936,"@id":"LdrGetDllPath"}
-{"/rva":899972,"/size":360,"/vaddr":6443350916,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
+{"/rva":899780,"/size":360,"/vaddr":6443350724,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
 {"/rva":1421280,"/size":0,"/vaddr":6443872224,"@id":"NlsMbAnsiCodePageTables"}
 {"/rva":634288,"/size":0,"/vaddr":6443085232,"@id":"NtAlpcCreatePort"}
 {"/rva":640880,"/size":0,"/vaddr":6443091824,"@id":"NtQueryInformationWorkerFactory"}
@@ -12,7 +12,7 @@
 {"/rva":521184,"/size":48,"/vaddr":6442972128,"@id":"RtlApplyRXactNoFlush"}
 {"/rva":530768,"/size":80,"/vaddr":6442981712,"@id":"RtlQueryWnfMetaNotification"}
 {"/procedure_size":70,"/rva":659216,"/size":70,"/vaddr":6443110160,"@id":"RtlpAllocateHeap$fin$0"}
-{"/rva":954992,"/size":532,"/vaddr":6443405936,"@id":"RtlpConvertLCIDsToCultureNames"}
+{"/rva":954800,"/size":532,"/vaddr":6443405744,"@id":"RtlpConvertLCIDsToCultureNames"}
 {"/rva":378196,"/size":104,"/vaddr":6442829140,"@id":"RtlpHpVaMgrRangeSplit"}
 {"/rva":309712,"/size":204,"/vaddr":6442760656,"@id":"RtlpValidateActivationContextData"}
 {"/rva":143236,"/size":444,"/vaddr":6442594180,"@id":"TppSingleTimerExpiration"}
@@ -20,5 +20,5 @@
 {"/rva":639120,"/size":32,"/vaddr":6443090064,"@id":"ZwNotifyChangeDirectoryFile"}
 {"/rva":642448,"/size":32,"/vaddr":6443093392,"@id":"ZwRollbackTransaction"}
 {"/rva":570688,"/size":224,"/vaddr":6443021632,"@id":"_snwprintf"}
-{"/rva":1430720,"/size":0,"/vaddr":6443881664,"@id":"g_SxsCurrentDeadActivationContexts"}
-{"/rva":1430728,"/size":0,"/vaddr":6443881672,"@id":"g_SxsFreeActivationContexts"}
+{"/rva":1430704,"/size":0,"/vaddr":6443881648,"@id":"g_SxsCurrentDeadActivationContexts"}
+{"/rva":1430712,"/size":0,"/vaddr":6443881656,"@id":"g_SxsFreeActivationContexts"}

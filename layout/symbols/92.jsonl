@@ -2,7 +2,7 @@
 {"/rva":1242704,"/size":0,"/vaddr":6443693648,"@id":"??_C@_0GN@CEMLJLGA@This?5means?5the?5data?5could?5not?5be@"}
 {"/rva":1130440,"/size":0,"/vaddr":6443581384,"@id":"??_C@_0O@BAFDFOCI@RtlUnlockHeap?$AA@"}
 {"/rva":1130016,"/size":0,"/vaddr":6443580960,"@id":"??_C@_1HG@LDHOILNO@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc@"}
-{"/rva":852880,"/size":160,"/vaddr":6443303824,"@id":"LdrpInitializeProcessWrapperFilter"}
+{"/rva":852688,"/size":160,"/vaddr":6443303632,"@id":"LdrpInitializeProcessWrapperFilter"}
 {"/rva":452432,"/size":144,"/vaddr":6442903376,"@id":"LdrpQueueWork"}
 {"/rva":643280,"/size":0,"/vaddr":6443094224,"@id":"NtSetInformationSymbolicLink"}
 {"/rva":1418264,"/size":0,"/vaddr":6443869208,"@id":"PrivateLoggerNotificationEntry"}
@@ -10,7 +10,7 @@
 {"/rva":487920,"/size":52,"/vaddr":6442938864,"@id":"RtlDestroyQueryDebugBuffer"}
 {"/rva":510736,"/size":0,"/vaddr":6442961680,"@id":"RtlInitMemoryStream"}
 {"/rva":558496,"/size":340,"/vaddr":6443009440,"@id":"RtlNumberOfSetBits"}
-{"/rva":978544,"/size":1209,"/vaddr":6443429488,"@id":"RtlZeroHeap"}
+{"/rva":978352,"/size":1209,"/vaddr":6443429296,"@id":"RtlZeroHeap"}
 {"/rva":103600,"/size":400,"/vaddr":6442554544,"@id":"RtlpAllocateUserBlock"}
 {"/rva":373508,"/size":148,"/vaddr":6442824452,"@id":"RtlpDestroyHeapSegment"}
 {"/procedure_size":237,"/rva":999768,"/size":237,"/vaddr":6443450712,"@id":"RtlpHeapTrkReportResult"}

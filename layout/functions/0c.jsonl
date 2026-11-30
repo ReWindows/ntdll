@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":636144,"/size":32,"@id":"NtCreatePrivateNamespace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645008,"/size":32,"@id":"NtWaitForAlertByThreadId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230624,"/size":48,"@id":"RtlIsDosDeviceName_U"}
-{"/cfg_edges":[],"/instructions":[],"/rva":937456,"/size":96,"@id":"RtlResetMemoryBlockLookaside"}
+{"/cfg_edges":[],"/instructions":[],"/rva":937264,"/size":96,"@id":"RtlResetMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323488,"/size":156,"@id":"RtlSetBits"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440816,"/size":144,"@id":"RtlpComputeSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195644,"/size":684,"@id":"RtlpGenerateInheritedAce"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":563408,"/size":304,"@id":"RtlpGetVolumeHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116040,"/size":776,"@id":"RtlpHpSegPageRangeCoalesce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453888,"/size":192,"@id":"SbAtomicCaptureContextGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575040,"/size":32,"@id":"_wtol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574848,"/size":32,"@id":"_wtol"}

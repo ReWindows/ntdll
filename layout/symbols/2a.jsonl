@@ -7,11 +7,11 @@
 {"/rva":644944,"/size":0,"/vaddr":6443095888,"@id":"NtUpdateWnfStateData"}
 {"/rva":1090888,"/size":340,"/vaddr":6443541832,"@id":"PsspCaptureIptTrace"}
 {"/rva":414076,"/size":180,"/vaddr":6442865020,"@id":"RebalanceNode"}
-{"/rva":928400,"/size":384,"/vaddr":6443379344,"@id":"RtlAddCompoundAce"}
+{"/rva":928208,"/size":384,"/vaddr":6443379152,"@id":"RtlAddCompoundAce"}
 {"/rva":393588,"/size":572,"/vaddr":6442844532,"@id":"RtlCSparseBitmapFindBitSetCapped"}
-{"/rva":945760,"/size":352,"/vaddr":6443396704,"@id":"RtlCreateBootStatusDataFile"}
+{"/rva":945568,"/size":352,"/vaddr":6443396512,"@id":"RtlCreateBootStatusDataFile"}
 {"/rva":319504,"/size":464,"/vaddr":6442770448,"@id":"RtlFlsAlloc"}
-{"/rva":856224,"/size":0,"/vaddr":6443307168,"@id":"RtlReadOutOfProcessMemoryStream"}
+{"/rva":856032,"/size":0,"/vaddr":6443306976,"@id":"RtlReadOutOfProcessMemoryStream"}
 {"/rva":99088,"/size":496,"/vaddr":6442550032,"@id":"RtlpEnterCriticalSectionContended"}
 {"/rva":1034516,"/size":160,"/vaddr":6443485460,"@id":"RtlpHeapLogRangeRelease"}
 {"/rva":1114720,"/size":0,"/vaddr":6443565664,"@id":"RtlpLegacyApplicationCapabilityNames"}
@@ -23,4 +23,4 @@
 {"/rva":1144944,"/size":0,"/vaddr":6443595888,"@id":"__real@3fd7d50f6638564a"}
 {"/rva":1404656,"/size":0,"/vaddr":6443855600,"@id":"_matherr_flag"}
 {"/rva":568768,"/size":48,"/vaddr":6443019712,"@id":"isgraph"}
-{"/rva":586992,"/size":368,"/vaddr":6443037936,"@id":"strncpy"}
+{"/rva":586800,"/size":368,"/vaddr":6443037744,"@id":"strncpy"}

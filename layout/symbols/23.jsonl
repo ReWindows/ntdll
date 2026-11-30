@@ -1,11 +1,11 @@
 {"/rva":1213920,"/size":0,"/vaddr":6443664864,"@id":"??_C@_0CC@KAFENPMP@RtlpInsertAssemblyStorageMapEntr@"}
 {"/rva":287056,"/size":628,"/vaddr":6442738000,"@id":"EtwpEventWriteFull"}
-{"/rva":899312,"/size":32,"/vaddr":6443350256,"@id":"LdrFindResourceDirectory_U"}
+{"/rva":899120,"/size":32,"/vaddr":6443350064,"@id":"LdrFindResourceDirectory_U"}
 {"/rva":525060,"/size":124,"/vaddr":6442976004,"@id":"LdrpInitializePerUserWindowsDirectory"}
 {"/rva":644912,"/size":0,"/vaddr":6443095856,"@id":"NtUnsubscribeWnfStateChange"}
 {"/rva":509216,"/size":96,"/vaddr":6442960160,"@id":"RtlCreateTagHeap"}
 {"/rva":425308,"/size":84,"/vaddr":6442876252,"@id":"RtlFindMessageInTable"}
-{"/rva":987936,"/size":144,"/vaddr":6443438880,"@id":"RtlFlushNonVolatileMemory"}
+{"/rva":987744,"/size":144,"/vaddr":6443438688,"@id":"RtlFlushNonVolatileMemory"}
 {"/rva":511968,"/size":176,"/vaddr":6442962912,"@id":"RtlRegisterThreadWithCsrss"}
 {"/rva":1015808,"/size":48,"/vaddr":6443466752,"@id":"RtlTraceDatabaseLock"}
 {"/rva":234928,"/size":232,"/vaddr":6442685872,"@id":"RtlUpcaseUnicodeString"}
@@ -14,7 +14,7 @@
 {"/rva":530320,"/size":192,"/vaddr":6442981264,"@id":"RtlpInitializeStaticCriticalSection"}
 {"/rva":340852,"/size":332,"/vaddr":6442791796,"@id":"TppBarrierAdjust"}
 {"/rva":14608,"/size":96,"/vaddr":6442465552,"@id":"TppETWPoolCreate"}
-{"/rva":888544,"/size":32,"/vaddr":6443339488,"@id":"WinSqmGetInstrumentationProperty"}
+{"/rva":888352,"/size":32,"/vaddr":6443339296,"@id":"WinSqmGetInstrumentationProperty"}
 {"/rva":633520,"/size":32,"/vaddr":6443084464,"@id":"ZwCancelTimer"}
 {"/rva":635664,"/size":32,"/vaddr":6443086608,"@id":"ZwCreateEnlistment"}
 {"/rva":1028512,"/size":824,"/vaddr":6443479456,"@id":"_RtlpMuiRegLoadInstalled"}

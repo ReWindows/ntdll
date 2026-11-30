@@ -8,12 +8,12 @@
 {"/rva":630384,"/size":16,"/vaddr":6443081328,"@id":"NtdllImeWndProcWorker"}
 {"/procedure_size":51,"/rva":1094880,"/size":51,"/vaddr":6443545824,"@id":"PsspDumpObject_Process"}
 {"/rva":541876,"/size":288,"/vaddr":6442992820,"@id":"PsspWalkInfoClass_PSS_WALK_AUXILIARY_PAGES"}
-{"/rva":981680,"/size":59,"/vaddr":6443432624,"@id":"RtlDeleteUmsCompletionList"}
+{"/rva":981488,"/size":59,"/vaddr":6443432432,"@id":"RtlDeleteUmsCompletionList"}
 {"/rva":519808,"/size":112,"/vaddr":6442970752,"@id":"RtlGetThreadErrorMode"}
 {"/rva":530656,"/size":80,"/vaddr":6442981600,"@id":"RtlIsPackageSid"}
-{"/rva":964432,"/size":304,"/vaddr":6443415376,"@id":"RtlLockHeapManagerForCloning"}
-{"/rva":856224,"/size":0,"/vaddr":6443307168,"@id":"RtlReadMemoryStream"}
-{"/procedure_size":85,"/rva":979783,"/size":85,"/vaddr":6443430727,"@id":"RtlZeroHeap$fin$1"}
+{"/rva":964240,"/size":304,"/vaddr":6443415184,"@id":"RtlLockHeapManagerForCloning"}
+{"/rva":856032,"/size":0,"/vaddr":6443306976,"@id":"RtlReadMemoryStream"}
+{"/procedure_size":85,"/rva":979591,"/size":85,"/vaddr":6443430535,"@id":"RtlZeroHeap$fin$1"}
 {"/rva":646672,"/size":128,"/vaddr":6443097616,"@id":"RtlpCaptureContext"}
 {"/rva":387264,"/size":20,"/vaddr":6442838208,"@id":"RtlpFlushHeapsCallback"}
 {"/rva":52984,"/size":472,"/vaddr":6442503928,"@id":"RtlpFreeUserBlock"}

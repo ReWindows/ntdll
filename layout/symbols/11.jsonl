@@ -11,10 +11,10 @@
 {"/procedure_size":30,"/rva":662933,"/size":30,"/vaddr":6443113877,"@id":"RtlDeleteTimerQueueEx$fin$0"}
 {"/rva":168352,"/size":96,"/vaddr":6442619296,"@id":"RtlFindAceByType"}
 {"/rva":17888,"/size":0,"/vaddr":6442468832,"@id":"RtlGuardRestoreContext"}
-{"/rva":951736,"/size":264,"/vaddr":6443402680,"@id":"RtlUnicodeStringToLcid"}
+{"/rva":951544,"/size":264,"/vaddr":6443402488,"@id":"RtlUnicodeStringToLcid"}
 {"/rva":26384,"/size":432,"/vaddr":6442477328,"@id":"RtlpLookupFunctionEntryForStackWalks"}
-{"/procedure_size":33,"/rva":893259,"/size":33,"/vaddr":6443344203,"@id":"RtlpPlaceActivationContextOnLiveList$fin$0"}
-{"/rva":939456,"/size":0,"/vaddr":6443390400,"@id":"RtlxUnicodeStringToAnsiSize"}
+{"/procedure_size":33,"/rva":893067,"/size":33,"/vaddr":6443344011,"@id":"RtlpPlaceActivationContextOnLiveList$fin$0"}
+{"/rva":939264,"/size":0,"/vaddr":6443390208,"@id":"RtlxUnicodeStringToAnsiSize"}
 {"/rva":536224,"/size":16,"/vaddr":6442987168,"@id":"SwitchedRtlGetVersion_WinBLUE"}
 {"/rva":631744,"/size":32,"/vaddr":6443082688,"@id":"ZwAccessCheckAndAuditAlarm"}
 {"/rva":635216,"/size":32,"/vaddr":6443086160,"@id":"ZwCommitRegistryTransaction"}

@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":661015,"/size":34,"@id":"LdrpInitializeThread$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":635056,"/size":32,"@id":"NtCancelSynchronousIoFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639056,"/size":32,"@id":"NtModifyBootEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":963312,"/size":337,"@id":"RtlCompactHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":963120,"/size":337,"@id":"RtlCompactHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1053683,"/size":30,"@id":"RtlDebugSizeHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1053752,"/size":104,"@id":"RtlDebugWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66080,"/size":1520,"@id":"RtlFreeHeap"}
@@ -17,8 +17,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1046276,"/size":396,"@id":"RtlpHpTagContextGetTag"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466912,"/size":336,"@id":"RtlpHpVsSubsegmentCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507180,"/size":164,"@id":"RtlpQueueWaitBlockToSRWLock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":936120,"/size":584,"@id":"RtlpValidRelativeAttribute"}
+{"/cfg_edges":[],"/instructions":[],"/rva":935928,"/size":584,"@id":"RtlpValidRelativeAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9128,"/size":128,"@id":"TppETWCallbackDequeue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1026784,"/size":864,"@id":"_RtlpMuiRegAddBaseLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568912,"/size":48,"@id":"ispunct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581520,"/size":48,"@id":"iswctype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581328,"/size":48,"@id":"iswctype"}

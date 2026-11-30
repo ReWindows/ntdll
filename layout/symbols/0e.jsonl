@@ -1,8 +1,8 @@
 {"/rva":1240576,"/size":0,"/vaddr":6443691520,"@id":"??_C@_0EE@GJNIHOMM@ZwAllocateVirtualMemory?5failed?5?$CF@"}
 {"/rva":1157448,"/size":0,"/vaddr":6443608392,"@id":"??_C@_1CE@PJKAPEDB@?$AAS?$AAa?$AAf?$AAe?$AAD?$AAl?$AAl?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAM?$AAo?$AAd?$AAe?$AA?$AA@"}
 {"/rva":1131632,"/size":0,"/vaddr":6443582576,"@id":"??_C@_1IC@DEDEABDL@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi?$AAn?$AAe?$AA?2?$AAH?$AAA?$AAR?$AAD?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAD?$AAE?$AAS?$AAC?$AAR@"}
-{"/rva":868428,"/size":220,"/vaddr":6443319372,"@id":"AVrfCallAPILookupCallback"}
-{"/rva":871972,"/size":260,"/vaddr":6443322916,"@id":"AVrfpAppendCurrentUserSid"}
+{"/rva":868236,"/size":220,"/vaddr":6443319180,"@id":"AVrfCallAPILookupCallback"}
+{"/rva":871780,"/size":260,"/vaddr":6443322724,"@id":"AVrfpAppendCurrentUserSid"}
 {"/rva":1138648,"/size":0,"/vaddr":6443589592,"@id":"LdrFatalInitError"}
 {"/procedure_size":29,"/rva":662200,"/size":29,"/vaddr":6443113144,"@id":"LdrUnlockLoaderLock$filt$0"}
 {"/rva":630496,"/size":0,"/vaddr":6443081440,"@id":"NtAcceptConnectPort"}
@@ -10,10 +10,10 @@
 {"/rva":632768,"/size":0,"/vaddr":6443083712,"@id":"NtQueryVolumeInformationFile"}
 {"/rva":450848,"/size":32,"/vaddr":6442901792,"@id":"RtlAbsoluteToSelfRelativeSD"}
 {"/rva":648800,"/size":96,"/vaddr":6443099744,"@id":"RtlGetCurrentProcessorNumberEx"}
-{"/procedure_size":8,"/rva":982762,"/size":8,"/vaddr":6443433706,"@id":"RtlGetNextUmsListItem$fin$0"}
-{"/rva":965648,"/size":822,"/vaddr":6443416592,"@id":"RtlSetUserFlagsHeap"}
+{"/procedure_size":8,"/rva":982570,"/size":8,"/vaddr":6443433514,"@id":"RtlGetNextUmsListItem$fin$0"}
+{"/rva":965456,"/size":822,"/vaddr":6443416400,"@id":"RtlSetUserFlagsHeap"}
 {"/rva":1148416,"/size":0,"/vaddr":6443599360,"@id":"RtlpBucketSizeIndexReuseThreshold"}
-{"/rva":954464,"/size":528,"/vaddr":6443405408,"@id":"RtlpConvertCultureNamesToLCIDs"}
+{"/rva":954272,"/size":528,"/vaddr":6443405216,"@id":"RtlpConvertCultureNamesToLCIDs"}
 {"/rva":1072804,"/size":112,"/vaddr":6443523748,"@id":"RtlpHpSegReportPageRange"}
 {"/rva":445012,"/size":348,"/vaddr":6442895956,"@id":"RtlpMuiRegCreateAndLoadRegistryInfo"}
 {"/rva":435968,"/size":48,"/vaddr":6442886912,"@id":"RtlpNonNegativeDecrement"}

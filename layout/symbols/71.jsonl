@@ -14,12 +14,12 @@
 {"/procedure_size":49,"/rva":665788,"/size":49,"/vaddr":6443116732,"@id":"RtlDowncaseUnicodeString$fin$0"}
 {"/rva":171296,"/size":288,"/vaddr":6442622240,"@id":"RtlGetParentLocaleName"}
 {"/rva":414880,"/size":176,"/vaddr":6442865824,"@id":"RtlInitializeCriticalSection"}
-{"/rva":964976,"/size":422,"/vaddr":6443415920,"@id":"RtlQueryTagHeap"}
-{"/rva":938304,"/size":259,"/vaddr":6443389248,"@id":"RtlUnicodeStringToCountedOemString"}
+{"/rva":964784,"/size":422,"/vaddr":6443415728,"@id":"RtlQueryTagHeap"}
+{"/rva":938112,"/size":259,"/vaddr":6443389056,"@id":"RtlUnicodeStringToCountedOemString"}
 {"/rva":170824,"/size":112,"/vaddr":6442621768,"@id":"RtlpCheckMuiMultiStringSafe"}
 {"/rva":544936,"/size":84,"/vaddr":6442995880,"@id":"RtlpUnlockStack"}
 {"/procedure_size":22,"/rva":665334,"/size":22,"/vaddr":6443116278,"@id":"TpCheckTerminateWorker$filt$0"}
-{"/rva":1431552,"/size":0,"/vaddr":6443882496,"@id":"TrkContext"}
+{"/rva":1431536,"/size":0,"/vaddr":6443882480,"@id":"TrkContext"}
 {"/rva":643728,"/size":32,"/vaddr":6443094672,"@id":"ZwSetSystemEnvironmentValue"}
 {"/rva":644144,"/size":32,"/vaddr":6443095088,"@id":"ZwShutdownWorkerFactory"}
 {"/procedure_size":38,"/rva":604732,"/size":38,"/vaddr":6443055676,"@id":"_inc"}

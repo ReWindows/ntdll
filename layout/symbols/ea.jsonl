@@ -5,12 +5,12 @@
 {"/rva":1136784,"/size":0,"/vaddr":6443587728,"@id":"??_C@_1BG@LDBNICEA@?$AAD?$AAe?$AAv?$AAi?$AAc?$AAe?$AAF?$AAo?$AAr?$AAm?$AA?$AA@"}
 {"/rva":1178528,"/size":0,"/vaddr":6443629472,"@id":"??_C@_1CA@HBCEJNBI@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AA7?$AA0?$AA6?$AA7?$AA3?$AA2?$AA9?$AA?$AA@"}
 {"/procedure_size":38,"/rva":658312,"/size":38,"/vaddr":6443109256,"@id":"EtwpTraceUmEvent$fin$1"}
-{"/rva":838680,"/size":312,"/vaddr":6443289624,"@id":"LdrpCheckAppDirType"}
-{"/rva":834400,"/size":144,"/vaddr":6443285344,"@id":"LdrpIsCODServiceEnabled"}
+{"/rva":838488,"/size":312,"/vaddr":6443289432,"@id":"LdrpCheckAppDirType"}
+{"/rva":834208,"/size":144,"/vaddr":6443285152,"@id":"LdrpIsCODServiceEnabled"}
 {"/rva":483852,"/size":164,"/vaddr":6442934796,"@id":"LdrpParseForwarderDescription"}
 {"/rva":531840,"/size":212,"/vaddr":6442982784,"@id":"LdrpProtectAndRelocateImage"}
 {"/rva":631008,"/size":0,"/vaddr":6443081952,"@id":"NtOpenKey"}
-{"/rva":976512,"/size":240,"/vaddr":6443427456,"@id":"RtlLocateExtendedFeature2"}
+{"/rva":976320,"/size":240,"/vaddr":6443427264,"@id":"RtlLocateExtendedFeature2"}
 {"/rva":439380,"/size":264,"/vaddr":6442890324,"@id":"RtlStringCbPrintfExW"}
 {"/procedure_size":325,"/rva":1000580,"/size":325,"/vaddr":6443451524,"@id":"RtlpHeapTrkTrackRemoveHeap"}
 {"/rva":1072584,"/size":220,"/vaddr":6443523528,"@id":"RtlpHpSegProtect"}

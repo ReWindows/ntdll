@@ -1,8 +1,8 @@
 {"/rva":1194368,"/size":0,"/vaddr":6443645312,"@id":"??_C@_0BC@BHGIGKLK@LdrGetDllHandleEx?$AA@"}
 {"/rva":1198560,"/size":0,"/vaddr":6443649504,"@id":"??_C@_1CK@PBPNFNEK@?$AAD?$AAe?$AAb?$AAu?$AAg?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AAH?$AAe?$AAa?$AAp?$AAO?$AAn?$AAl?$AAy?$AA?$AA@"}
 {"/rva":1081832,"/size":248,"/vaddr":6443532776,"@id":"EtwpTrackDebugIdForSession"}
-{"/rva":834196,"/size":96,"/vaddr":6443285140,"@id":"LdrpEventAddAnsiString"}
-{"/rva":855768,"/size":128,"/vaddr":6443306712,"@id":"LdrpFatalExceptionFilter"}
+{"/rva":834004,"/size":96,"/vaddr":6443284948,"@id":"LdrpEventAddAnsiString"}
+{"/rva":855576,"/size":128,"/vaddr":6443306520,"@id":"LdrpFatalExceptionFilter"}
 {"/rva":1504464,"/size":0,"/vaddr":6443955408,"@id":"LdrpInvertedFunctionTable"}
 {"/rva":1421920,"/size":0,"/vaddr":6443872864,"@id":"LoadAsDataCrits"}
 {"/rva":629776,"/size":16,"/vaddr":6443080720,"@id":"NtdllComboListBoxProc_A"}
@@ -17,6 +17,6 @@
 {"/rva":301188,"/size":188,"/vaddr":6442752132,"@id":"RtlpInitEnvironmentBlock"}
 {"/rva":528224,"/size":128,"/vaddr":6442979168,"@id":"RtlpLockStack"}
 {"/rva":1415056,"/size":0,"/vaddr":6443866000,"@id":"RtlpOptimalFlushMethod"}
-{"/rva":935972,"/size":148,"/vaddr":6443386916,"@id":"RtlpValidObjectAce"}
+{"/rva":935780,"/size":148,"/vaddr":6443386724,"@id":"RtlpValidObjectAce"}
 {"/rva":510736,"/size":0,"/vaddr":6442961680,"@id":"WinSqmSetIfMaxDWORD"}
 {"/rva":631392,"/size":32,"/vaddr":6443082336,"@id":"ZwFreeVirtualMemory"}

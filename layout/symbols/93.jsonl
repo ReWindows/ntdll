@@ -7,12 +7,12 @@
 {"/procedure_size":30,"/rva":1051022,"/size":30,"/vaddr":6443501966,"@id":"RtlDebugQueryTagHeap$filt$0"}
 {"/rva":249232,"/size":48,"/vaddr":6442700176,"@id":"RtlInitializeSid"}
 {"/rva":549616,"/size":256,"/vaddr":6443000560,"@id":"RtlRemovePrivileges"}
-{"/rva":951528,"/size":208,"/vaddr":6443402472,"@id":"RtlStringCchCatW"}
-{"/rva":983432,"/size":104,"/vaddr":6443434376,"@id":"RtlpDetachThreadFromUmsCompletionList"}
-{"/rva":970096,"/size":76,"/vaddr":6443421040,"@id":"RtlpGetExtraStuffPointerUnsafe"}
+{"/rva":951336,"/size":208,"/vaddr":6443402280,"@id":"RtlStringCchCatW"}
+{"/rva":983240,"/size":104,"/vaddr":6443434184,"@id":"RtlpDetachThreadFromUmsCompletionList"}
+{"/rva":969904,"/size":76,"/vaddr":6443420848,"@id":"RtlpGetExtraStuffPointerUnsafe"}
 {"/rva":1043076,"/size":168,"/vaddr":6443494020,"@id":"RtlpLogHeapSubSegmentAlloc"}
 {"/rva":1403480,"/size":0,"/vaddr":6443854424,"@id":"TppCleanupGroupMemberpNoPoolList"}
-{"/rva":885332,"/size":48,"/vaddr":6443336276,"@id":"WerpThreadId"}
+{"/rva":885140,"/size":48,"/vaddr":6443336084,"@id":"WerpThreadId"}
 {"/rva":636272,"/size":32,"/vaddr":6443087216,"@id":"ZwCreateRegistryTransaction"}
 {"/rva":631456,"/size":32,"/vaddr":6443082400,"@id":"ZwReleaseMutant"}
 {"/rva":645072,"/size":32,"/vaddr":6443096016,"@id":"ZwWaitForKeyedEvent"}

@@ -10,9 +10,9 @@
 {"/rva":629680,"/size":16,"/vaddr":6443080624,"@id":"NtdllSwitchWindowProc_A"}
 {"/rva":531056,"/size":32,"/vaddr":6442982000,"@id":"RtlAllocateWnfSerializationGroup"}
 {"/rva":198928,"/size":192,"/vaddr":6442649872,"@id":"RtlEqualPrefixSid"}
-{"/rva":937744,"/size":384,"/vaddr":6443388688,"@id":"RtlFindUnicodeSubstring"}
+{"/rva":937552,"/size":384,"/vaddr":6443388496,"@id":"RtlFindUnicodeSubstring"}
 {"/rva":501648,"/size":64,"/vaddr":6442952592,"@id":"RtlGetGroupSecurityDescriptor"}
-{"/rva":962704,"/size":160,"/vaddr":6443413648,"@id":"RtlIoDecodeMemIoResource"}
+{"/rva":962512,"/size":160,"/vaddr":6443413456,"@id":"RtlIoDecodeMemIoResource"}
 {"/rva":377968,"/size":228,"/vaddr":6442828912,"@id":"RtlpHpVaMgrRangeCoalesce"}
 {"/rva":1041112,"/size":156,"/vaddr":6443492056,"@id":"RtlpLogHeapAffinityManagerEnable"}
 {"/rva":1414940,"/size":0,"/vaddr":6443865884,"@id":"RtlpUnloadEventTraceExSize"}
@@ -21,7 +21,7 @@
 {"/rva":1026244,"/size":80,"/vaddr":6443477188,"@id":"ValidateRegistrLangType"}
 {"/rva":633936,"/size":32,"/vaddr":6443084880,"@id":"ZwAlertThread"}
 {"/rva":638352,"/size":32,"/vaddr":6443089296,"@id":"ZwInitializeNlsFiles"}
-{"/rva":1324160,"/size":0,"/vaddr":6443775104,"@id":"_setjmpexused"}
-{"/rva":574080,"/size":48,"/vaddr":6443025024,"@id":"_wcstoi64"}
-{"/rva":578464,"/size":1056,"/vaddr":6443029408,"@id":"cos"}
+{"/rva":1324144,"/size":0,"/vaddr":6443775088,"@id":"_setjmpexused"}
+{"/rva":573888,"/size":48,"/vaddr":6443024832,"@id":"_wcstoi64"}
+{"/rva":578272,"/size":1056,"/vaddr":6443029216,"@id":"cos"}
 {"/rva":591648,"/size":64,"/vaddr":6443042592,"@id":"wcstoul"}
