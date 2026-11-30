@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":641248,"/size":32,"@id":"NtIsSystemResumeAutomatic"}
 {"/cfg_edges":[],"/instructions":[],"/rva":641600,"/size":32,"@id":"NtLockRegistryKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647104,"/size":32,"@id":"NtSubscribeWnfStateChange"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1094540,"/size":687,"@id":"PsspWalkHandleTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1094572,"/size":687,"@id":"PsspWalkHandleTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280048,"/size":288,"@id":"RtlCreateServiceSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512496,"/size":112,"@id":"RtlImageRvaToVa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498768,"/size":32,"@id":"RtlReleasePebLock"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16240,"/size":56,"@id":"RtlpUnwindOpSlots"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665843,"/size":28,"@id":"TpReleaseCleanupGroupMembers$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10888,"/size":100,"@id":"TppETWTimerCancelled"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576576,"/size":96,"@id":"_wcsset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576784,"/size":96,"@id":"_wcsset_s"}

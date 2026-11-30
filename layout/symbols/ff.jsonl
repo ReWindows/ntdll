@@ -8,7 +8,7 @@
 {"/rva":18416,"/size":120,"/vaddr":6442469360,"@id":"EtwEventEnabled"}
 {"/procedure_size":27,"/rva":668124,"/size":27,"/vaddr":6443119068,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/rva":342448,"/size":1128,"/vaddr":6442793392,"@id":"LdrResGetRCConfig"}
-{"/rva":515036,"/size":116,"/vaddr":6442965980,"@id":"LdrpCompareServiceChecksum"}
+{"/rva":515052,"/size":116,"/vaddr":6442965996,"@id":"LdrpCompareServiceChecksum"}
 {"/rva":1426048,"/size":0,"/vaddr":6443876992,"@id":"LdrpDetourExist"}
 {"/rva":637792,"/size":0,"/vaddr":6443088736,"@id":"NtCallEnclave"}
 {"/rva":639712,"/size":0,"/vaddr":6443090656,"@id":"NtDeleteDriverEntry"}
@@ -22,11 +22,11 @@
 {"/rva":823284,"/size":124,"/vaddr":6443274228,"@id":"RtlUnicodeStringCopyString"}
 {"/rva":300256,"/size":368,"/vaddr":6442751200,"@id":"RtlWaitForWnfMetaNotification"}
 {"/rva":74352,"/size":1456,"/vaddr":6442525296,"@id":"RtlpHpReAllocateHeap"}
-{"/rva":1040380,"/size":176,"/vaddr":6443491324,"@id":"RtlpLogHeapContractEvent"}
+{"/rva":1040412,"/size":176,"/vaddr":6443491356,"@id":"RtlpLogHeapContractEvent"}
 {"/rva":393508,"/size":172,"/vaddr":6442844452,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/rva":636544,"/size":32,"/vaddr":6443087488,"@id":"ZwAddAtomEx"}
 {"/rva":644768,"/size":32,"/vaddr":6443095712,"@id":"ZwRemoveProcessDebug"}
 {"/rva":457856,"/size":256,"/vaddr":6442908800,"@id":"_RtlpMuiRegAddNeutralLanguage"}
 {"/rva":1143824,"/size":0,"/vaddr":6443594768,"@id":"__real@397b839a252049c1"}
-{"/rva":572608,"/size":28,"/vaddr":6443023552,"@id":"_ultow"}
+{"/rva":572624,"/size":28,"/vaddr":6443023568,"@id":"_ultow"}
 {"/rva":1429548,"/size":0,"/vaddr":6443880492,"@id":"gDefaultLocaleId"}

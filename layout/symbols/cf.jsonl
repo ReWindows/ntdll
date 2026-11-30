@@ -13,10 +13,10 @@
 {"/rva":299856,"/size":268,"/vaddr":6442750800,"@id":"RtlCreateVirtualAccountSid"}
 {"/rva":499008,"/size":656,"/vaddr":6442949952,"@id":"RtlGetUserPreferredUILanguages"}
 {"/procedure_size":27,"/rva":861637,"/size":27,"/vaddr":6443312581,"@id":"RtlQueryProcessBackTraceInformation$fin$0"}
-{"/rva":1058052,"/size":80,"/vaddr":6443508996,"@id":"RtlSetLFHDebuggingInformation"}
+{"/rva":1058084,"/size":80,"/vaddr":6443509028,"@id":"RtlSetLFHDebuggingInformation"}
 {"/rva":112736,"/size":496,"/vaddr":6442563680,"@id":"RtlSizeHeap"}
 {"/rva":327784,"/size":128,"/vaddr":6442778728,"@id":"RtlValidateUserCallTarget"}
-{"/rva":919600,"/size":2104,"/vaddr":6443370544,"@id":"RtlpConvertAclToAutoInherit"}
+{"/rva":919632,"/size":2104,"/vaddr":6443370576,"@id":"RtlpConvertAclToAutoInherit"}
 {"/rva":1401824,"/size":0,"/vaddr":6443852768,"@id":"RtlpDebugPageHeapTable"}
 {"/rva":1114128,"/size":0,"/vaddr":6443565072,"@id":"RtlpDosCONINDevice"}
 {"/rva":384996,"/size":36,"/vaddr":6442835940,"@id":"RtlpHpMetadataHeapCtxGet"}
@@ -28,4 +28,4 @@
 {"/rva":637632,"/size":32,"/vaddr":6443088576,"@id":"ZwAlpcSendWaitReceivePort"}
 {"/rva":648000,"/size":48,"/vaddr":6443098944,"@id":"ZwLoadKey3"}
 {"/rva":647296,"/size":32,"/vaddr":6443098240,"@id":"ZwTestAlert"}
-{"/rva":606184,"/size":124,"/vaddr":6443057128,"@id":"_ctrlfp"}
+{"/rva":606200,"/size":124,"/vaddr":6443057144,"@id":"_ctrlfp"}

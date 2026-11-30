@@ -13,9 +13,9 @@
 {"/rva":640288,"/size":0,"/vaddr":6443091232,"@id":"NtFilterToken"}
 {"/rva":644160,"/size":0,"/vaddr":6443095104,"@id":"NtQuerySymbolicLinkObject"}
 {"/rva":646688,"/size":0,"/vaddr":6443097632,"@id":"NtSetThreadExecutionState"}
-{"/rva":542880,"/size":16,"/vaddr":6442993824,"@id":"RtlDecompressFragmentNS"}
-{"/procedure_size":50,"/rva":1001970,"/size":50,"/vaddr":6443452914,"@id":"RtlIsNameInUnUpcasedExpression$fin$0"}
-{"/rva":1066936,"/size":308,"/vaddr":6443517880,"@id":"RtlpHpHeapProtect"}
+{"/rva":542896,"/size":16,"/vaddr":6442993840,"@id":"RtlDecompressFragmentNS"}
+{"/procedure_size":50,"/rva":1002002,"/size":50,"/vaddr":6443452946,"@id":"RtlIsNameInUnUpcasedExpression$fin$0"}
+{"/rva":1066968,"/size":308,"/vaddr":6443517912,"@id":"RtlpHpHeapProtect"}
 {"/rva":1430184,"/size":0,"/vaddr":6443881128,"@id":"RtlpMemoryZoneLock"}
 {"/rva":302368,"/size":96,"/vaddr":6442753312,"@id":"RtlpOptimizeWaitOnAddressWaitList"}
 {"/rva":407420,"/size":112,"/vaddr":6442858364,"@id":"RtlpProbeUserBufferSafe"}
@@ -24,4 +24,4 @@
 {"/rva":10164,"/size":108,"/vaddr":6442461108,"@id":"TppETWTimerExpirationBegin"}
 {"/rva":647424,"/size":32,"/vaddr":6443098368,"@id":"ZwTranslateFilePath"}
 {"/rva":1139632,"/size":0,"/vaddr":6443590576,"@id":"__real@3f22a75ce41b9f87"}
-{"/rva":574544,"/size":0,"/vaddr":6443025488,"@id":"_strcmpi"}
+{"/rva":574560,"/size":0,"/vaddr":6443025504,"@id":"_strcmpi"}

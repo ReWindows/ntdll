@@ -2,7 +2,7 @@
 {"/rva":1248616,"/size":0,"/vaddr":6443699560,"@id":"??_C@_0DJ@LMJEAJHB@Just?5allocated?5block?5at?5?$CFp?5for?50@"}
 {"/rva":1182008,"/size":0,"/vaddr":6443632952,"@id":"??_C@_1BG@EIECPFI@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAO?$AAn?$AAe?$AA?5?$AAX?$AA?$AA@"}
 {"/rva":1241472,"/size":0,"/vaddr":6443692416,"@id":"??_C@_1CK@LFMCBOGA@?$AA?3?$AA?3?$AAf?$AAf?$AAf?$AAf?$AA?3?$AA0?$AA?3?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?4?$AA?$CF?$AAu?$AA?$AA@"}
-{"/rva":1080284,"/size":204,"/vaddr":6443531228,"@id":"EtwpFindDebugId"}
+{"/rva":1080316,"/size":204,"/vaddr":6443531260,"@id":"EtwpFindDebugId"}
 {"/rva":147920,"/size":228,"/vaddr":6442598864,"@id":"EtwpInsertRegistration"}
 {"/rva":648231,"/size":0,"/vaddr":6443099175,"@id":"ExpInterlockedPopEntrySListResume"}
 {"/rva":1402392,"/size":0,"/vaddr":6443853336,"@id":"LdrpDllNotificationList"}
@@ -10,13 +10,13 @@
 {"/rva":241904,"/size":544,"/vaddr":6442692848,"@id":"RtlAnsiStringToUnicodeString"}
 {"/rva":492480,"/size":16,"/vaddr":6442943424,"@id":"RtlCreateHashTable"}
 {"/rva":470032,"/size":260,"/vaddr":6442920976,"@id":"RtlDeactivateActivationContext"}
-{"/rva":1100664,"/size":472,"/vaddr":6443551608,"@id":"RtlStackDbContextCleanup"}
-{"/rva":1007264,"/size":976,"/vaddr":6443458208,"@id":"RtlUnhandledExceptionFilter2"}
-{"/rva":913600,"/size":512,"/vaddr":6443364544,"@id":"RtlUpcaseUnicodeToCustomCPN"}
+{"/rva":1100696,"/size":472,"/vaddr":6443551640,"@id":"RtlStackDbContextCleanup"}
+{"/rva":1007296,"/size":976,"/vaddr":6443458240,"@id":"RtlUnhandledExceptionFilter2"}
+{"/rva":913632,"/size":512,"/vaddr":6443364576,"@id":"RtlUpcaseUnicodeToCustomCPN"}
 {"/procedure_size":97,"/rva":889272,"/size":97,"/vaddr":6443340216,"@id":"RtlpAddForwarderPath"}
 {"/rva":1132032,"/size":0,"/vaddr":6443582976,"@id":"RtlpCheckTokenCapabilityGenericMapping"}
 {"/rva":1419944,"/size":0,"/vaddr":6443870888,"@id":"RtlpHpGCInterval"}
-{"/rva":1033632,"/size":416,"/vaddr":6443484576,"@id":"RtlpHpPerHeapStackTraceCleanup"}
+{"/rva":1033664,"/size":416,"/vaddr":6443484608,"@id":"RtlpHpPerHeapStackTraceCleanup"}
 {"/rva":69960,"/size":148,"/vaddr":6442520904,"@id":"RtlpHpTagReAllocateHeap"}
 {"/rva":889588,"/size":816,"/vaddr":6443340532,"@id":"RtlpLookupSafeCurDirList"}
 {"/rva":447848,"/size":332,"/vaddr":6442898792,"@id":"RtlpQueryPackageIdentityAttributes"}

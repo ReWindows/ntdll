@@ -7,13 +7,13 @@
 {"/rva":637632,"/size":0,"/vaddr":6443088576,"@id":"NtAlpcSendWaitReceivePort"}
 {"/rva":635152,"/size":0,"/vaddr":6443086096,"@id":"NtDuplicateObject"}
 {"/rva":640384,"/size":0,"/vaddr":6443091328,"@id":"NtFlushInstallUILanguage"}
-{"/rva":549488,"/size":48,"/vaddr":6443000432,"@id":"PssNtFreeWalkMarker"}
-{"/procedure_size":394,"/rva":621532,"/size":394,"/vaddr":6443072476,"@id":"ReadStringDelimited#1"}
+{"/rva":549504,"/size":48,"/vaddr":6443000448,"@id":"PssNtFreeWalkMarker"}
+{"/procedure_size":394,"/rva":621548,"/size":394,"/vaddr":6443072492,"@id":"ReadStringDelimited#1"}
 {"/rva":441712,"/size":336,"/vaddr":6442892656,"@id":"RtlAddProcessTrustLabelAce"}
-{"/rva":979872,"/size":210,"/vaddr":6443430816,"@id":"RtlCreateUmsThreadContext"}
-{"/rva":1083840,"/size":16,"/vaddr":6443534784,"@id":"RtlDeleteTimerQueue"}
+{"/rva":979904,"/size":210,"/vaddr":6443430848,"@id":"RtlCreateUmsThreadContext"}
+{"/rva":1083872,"/size":16,"/vaddr":6443534816,"@id":"RtlDeleteTimerQueue"}
 {"/rva":313424,"/size":128,"/vaddr":6442764368,"@id":"RtlGetCurrentUmsThread"}
-{"/rva":556800,"/size":80,"/vaddr":6443007744,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
+{"/rva":556816,"/size":80,"/vaddr":6443007760,"@id":"RtlGetLengthWithoutTrailingPathSeperators"}
 {"/rva":858640,"/size":304,"/vaddr":6443309584,"@id":"RtlPrepareForProcessCloning"}
 {"/procedure_size":114,"/rva":35348,"/size":114,"/vaddr":6442486292,"@id":"RtlStringCopyWorkerW#1"}
 {"/rva":451856,"/size":148,"/vaddr":6442902800,"@id":"RtlpGetDirPath"}
@@ -21,4 +21,4 @@
 {"/rva":401516,"/size":708,"/vaddr":6442852460,"@id":"RtlpHpSegWalk"}
 {"/procedure_size":66,"/rva":668209,"/size":66,"/vaddr":6443119153,"@id":"RtlpTpTimerCallback$fin$0"}
 {"/rva":634736,"/size":32,"/vaddr":6443085680,"@id":"ZwOpenThreadTokenEx"}
-{"/rva":609892,"/size":24,"/vaddr":6443060836,"@id":"_get_printf_count_output"}
+{"/rva":609908,"/size":24,"/vaddr":6443060852,"@id":"_get_printf_count_output"}

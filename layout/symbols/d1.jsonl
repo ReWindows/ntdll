@@ -12,7 +12,7 @@
 {"/rva":1426032,"/size":0,"/vaddr":6443876976,"@id":"LdrpWorkQueue"}
 {"/rva":642976,"/size":0,"/vaddr":6443093920,"@id":"NtPrivilegeObjectAuditAlarm"}
 {"/rva":645728,"/size":0,"/vaddr":6443096672,"@id":"NtSetDefaultUILanguage"}
-{"/rva":538624,"/size":32,"/vaddr":6442989568,"@id":"RtlGetSecurityDescriptorRMControl"}
+{"/rva":538640,"/size":32,"/vaddr":6442989584,"@id":"RtlGetSecurityDescriptorRMControl"}
 {"/rva":48000,"/size":2112,"/vaddr":6442498944,"@id":"RtlRaiseException"}
 {"/procedure_size":114,"/rva":879749,"/size":114,"/vaddr":6443330693,"@id":"RtlReportExceptionEx$fin$0"}
 {"/rva":388660,"/size":24,"/vaddr":6442839604,"@id":"RtlpCSparseBitmapUnlock"}
@@ -20,11 +20,11 @@
 {"/rva":1119408,"/size":0,"/vaddr":6443570352,"@id":"RtlpHeapHeaderFieldOffsets"}
 {"/rva":70412,"/size":148,"/vaddr":6442521356,"@id":"RtlpHpLfhSubsegmentSizeBlockInternal"}
 {"/rva":1430240,"/size":0,"/vaddr":6443881184,"@id":"RtlpHpStackTrackingContext"}
-{"/rva":1013264,"/size":224,"/vaddr":6443464208,"@id":"RtlpInitRandomExVector"}
+{"/rva":1013296,"/size":224,"/vaddr":6443464240,"@id":"RtlpInitRandomExVector"}
 {"/rva":299788,"/size":68,"/vaddr":6442750732,"@id":"RtlpUnregisterLockedMemoryZone"}
-{"/rva":937712,"/size":160,"/vaddr":6443388656,"@id":"RtlpWow64SelectSystem32PathInternal"}
+{"/rva":937744,"/size":160,"/vaddr":6443388688,"@id":"RtlpWow64SelectSystem32PathInternal"}
 {"/rva":636576,"/size":32,"/vaddr":6443087520,"@id":"ZwAddBootEntry"}
 {"/rva":640192,"/size":32,"/vaddr":6443091136,"@id":"ZwEnumerateTransactionObject"}
 {"/rva":640832,"/size":32,"/vaddr":6443091776,"@id":"ZwGetDevicePowerState"}
-{"/procedure_size":155,"/rva":583200,"/size":155,"/vaddr":6443034144,"@id":"sin_piby4"}
-{"/rva":593184,"/size":80,"/vaddr":6443044128,"@id":"wcsncat"}
+{"/procedure_size":155,"/rva":583408,"/size":155,"/vaddr":6443034352,"@id":"sin_piby4"}
+{"/rva":593200,"/size":80,"/vaddr":6443044144,"@id":"wcsncat"}

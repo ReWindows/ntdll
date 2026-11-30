@@ -15,7 +15,7 @@
 {"/rva":641792,"/size":0,"/vaddr":6443092736,"@id":"NtMapUserPhysicalPages"}
 {"/rva":651264,"/size":288,"/vaddr":6443102208,"@id":"RtlCopyMemoryNonTemporal"}
 {"/rva":251456,"/size":2688,"/vaddr":6442702400,"@id":"RtlGetFullPathName_Ustr"}
-{"/rva":533632,"/size":32,"/vaddr":6442984576,"@id":"RtlGetTokenNamedObjectPath"}
+{"/rva":533648,"/size":32,"/vaddr":6442984592,"@id":"RtlGetTokenNamedObjectPath"}
 {"/rva":310768,"/size":2356,"/vaddr":6442761712,"@id":"RtlSetEnvironmentVar"}
 {"/rva":484688,"/size":16,"/vaddr":6442935632,"@id":"RtlSubAuthorityCountSid"}
 {"/rva":396540,"/size":60,"/vaddr":6442847484,"@id":"RtlpEstimateAllocatedSize"}
@@ -25,4 +25,4 @@
 {"/rva":635504,"/size":32,"/vaddr":6443086448,"@id":"ZwAddAtom"}
 {"/procedure_size":131,"/rva":207976,"/size":131,"/vaddr":6442658920,"@id":"_SafeAllocBlob"}
 {"/rva":1150824,"/size":0,"/vaddr":6443601768,"@id":"__imp_NtCreateFile"}
-{"/rva":610656,"/size":20,"/vaddr":6443061600,"@id":"_ultoa_s"}
+{"/rva":610672,"/size":20,"/vaddr":6443061616,"@id":"_ultoa_s"}

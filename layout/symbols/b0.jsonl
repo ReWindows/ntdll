@@ -10,13 +10,13 @@
 {"/rva":1421832,"/size":0,"/vaddr":6443872776,"@id":"NlsOemToUnicodeData"}
 {"/rva":639232,"/size":0,"/vaddr":6443090176,"@id":"NtCreateTimer"}
 {"/rva":641216,"/size":0,"/vaddr":6443092160,"@id":"NtInitiatePowerAction"}
-{"/rva":987616,"/size":112,"/vaddr":6443438560,"@id":"RtlEthernetAddressToStringW"}
-{"/rva":539440,"/size":48,"/vaddr":6442990384,"@id":"RtlSecondsSince1970ToTime"}
+{"/rva":987648,"/size":112,"/vaddr":6443438592,"@id":"RtlEthernetAddressToStringW"}
+{"/rva":539456,"/size":48,"/vaddr":6442990400,"@id":"RtlSecondsSince1970ToTime"}
 {"/rva":37088,"/size":276,"/vaddr":6442488032,"@id":"RtlStringCchPrintfExW"}
 {"/rva":484704,"/size":348,"/vaddr":6442935648,"@id":"RtlValidRelativeSecurityDescriptor"}
 {"/rva":148728,"/size":72,"/vaddr":6442599672,"@id":"RtlpAllocateDebugInfo"}
 {"/rva":325996,"/size":108,"/vaddr":6442776940,"@id":"RtlpCreateTraverseNodes"}
-{"/rva":946848,"/size":128,"/vaddr":6443397792,"@id":"RtlpQueryTimeZoneKeyNameRoutine"}
+{"/rva":946880,"/size":128,"/vaddr":6443397824,"@id":"RtlpQueryTimeZoneKeyNameRoutine"}
 {"/rva":1114448,"/size":0,"/vaddr":6443565392,"@id":"TppWaitpCleanupGroupMemberVFuncs"}
 {"/rva":640608,"/size":32,"/vaddr":6443091552,"@id":"ZwFreezeRegistry"}
 {"/rva":640992,"/size":32,"/vaddr":6443091936,"@id":"ZwGetNotificationResourceManager"}

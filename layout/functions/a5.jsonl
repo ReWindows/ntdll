@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66556,"/size":512,"@id":"LdrpResolveForwarder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488272,"/size":96,"@id":"RtlGetSaclSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447280,"/size":80,"@id":"RtlQueryPackageIdentity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":982000,"/size":48,"@id":"RtlSubtreeSuccessor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":917936,"/size":600,"@id":"RtlpCompareKnownObjectAces"}
+{"/cfg_edges":[],"/instructions":[],"/rva":982032,"/size":48,"@id":"RtlSubtreeSuccessor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917968,"/size":600,"@id":"RtlpCompareKnownObjectAces"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667620,"/size":35,"@id":"RtlpEnumProcessHeaps$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526644,"/size":124,"@id":"TppCallbackSendAndDestroyAlpcMessage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":610272,"/size":10,"@id":"_set_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526660,"/size":124,"@id":"TppCallbackSendAndDestroyAlpcMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610288,"/size":10,"@id":"_set_fpsr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":656416,"/size":160,"@id":"_setjmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576720,"/size":44,"@id":"_wcstoui64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":590432,"/size":92,"@id":"strstr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576928,"/size":44,"@id":"_wcstoui64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":590640,"/size":92,"@id":"strstr"}
