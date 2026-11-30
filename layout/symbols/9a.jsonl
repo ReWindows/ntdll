@@ -1,11 +1,11 @@
-{"/rva":1267968,"/size":0,"/vaddr":6443718912,"@id":"??_C@_0FF@CJICNIOA@SXS?1RTL?3?5Activation?5context?5dat@"}
-{"/rva":1273264,"/size":0,"/vaddr":6443724208,"@id":"??_C@_0JM@GFEOADIB@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?6SXS?3?5?5@"}
+{"/rva":1267984,"/size":0,"/vaddr":6443718928,"@id":"??_C@_0FF@CJICNIOA@SXS?1RTL?3?5Activation?5context?5dat@"}
+{"/rva":1273280,"/size":0,"/vaddr":6443724224,"@id":"??_C@_0JM@GFEOADIB@SXS?3?5?$CFs?$CI?$CJ?5bad?5parameters?6SXS?3?5?5@"}
 {"/rva":1203352,"/size":0,"/vaddr":6443654296,"@id":"??_C@_1BI@EDFDBMAD@?$AAf?$AAo?$AAr?$AAw?$AAa?$AAr?$AAd?$AAe?$AAr?$AAs?$AA?$DL@"}
-{"/rva":1256392,"/size":0,"/vaddr":6443707336,"@id":"??_C@_1CM@IOKBEILG@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP@"}
-{"/rva":1206272,"/size":0,"/vaddr":6443657216,"@id":"??_C@_1GM@MBFKIMOI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
+{"/rva":1256408,"/size":0,"/vaddr":6443707352,"@id":"??_C@_1CM@IOKBEILG@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP@"}
+{"/rva":1206288,"/size":0,"/vaddr":6443657232,"@id":"??_C@_1GM@MBFKIMOI@?$AAh?$AAt?$AAt?$AAp?$AA?3?$AA?1?$AA?1?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?4@"}
 {"/rva":328448,"/size":64,"/vaddr":6442779392,"@id":"EtwEventWrite"}
 {"/rva":329292,"/size":1620,"/vaddr":6442780236,"@id":"EtwpWriteToPrivateBuffers"}
-{"/rva":1494184,"/size":0,"/vaddr":6443945128,"@id":"HotPatchSpareGlobal1"}
+{"/rva":1494152,"/size":0,"/vaddr":6443945096,"@id":"HotPatchSpareGlobal1"}
 {"/rva":660640,"/size":112,"/vaddr":6443111584,"@id":"KiUserExceptionDispatcher"}
 {"/rva":359400,"/size":976,"/vaddr":6442810344,"@id":"LdrResFallbackLangList"}
 {"/rva":651600,"/size":0,"/vaddr":6443102544,"@id":"NtDisplayString"}
@@ -18,7 +18,7 @@
 {"/rva":1017504,"/size":364,"/vaddr":6443468448,"@id":"RtlpScanProcessVirtualMemory"}
 {"/rva":515408,"/size":448,"/vaddr":6442966352,"@id":"RtlpValidOwnerSubjectContext"}
 {"/rva":75744,"/size":120,"/vaddr":6442526688,"@id":"TpStartAsyncIoOperation"}
-{"/rva":1483904,"/size":0,"/vaddr":6443934848,"@id":"TppPoolpDefaultPoolCpuSets"}
+{"/rva":1483872,"/size":0,"/vaddr":6443934816,"@id":"TppPoolpDefaultPoolCpuSets"}
 {"/rva":644576,"/size":32,"/vaddr":6443095520,"@id":"ZwAccessCheck"}
 {"/rva":652656,"/size":32,"/vaddr":6443103600,"@id":"ZwImpersonateAnonymousToken"}
 {"/rva":655888,"/size":32,"/vaddr":6443106832,"@id":"ZwQuerySystemInformationEx"}

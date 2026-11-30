@@ -1,11 +1,11 @@
-{"/rva":1300280,"/size":0,"/vaddr":6443751224,"@id":"??_C@_0BA@NHOKOPHO@?$CFp?5?5?$CF?916Ix?5?5?$CFId@"}
-{"/rva":1299696,"/size":0,"/vaddr":6443750640,"@id":"??_C@_0EE@GJNIHOMM@ZwAllocateVirtualMemory?5failed?5@"}
-{"/rva":1271456,"/size":0,"/vaddr":6443722400,"@id":"??_C@_0FB@JFJNJHFC@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5meani@"}
-{"/rva":1268640,"/size":0,"/vaddr":6443719584,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return@"}
-{"/rva":1269168,"/size":0,"/vaddr":6443720112,"@id":"??_C@_0HI@DJGEPBCL@SXS?3?5String?5hash?5table?5entry?5at@"}
-{"/rva":1254312,"/size":0,"/vaddr":6443705256,"@id":"??_C@_1BC@KHIEHEMG@?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
+{"/rva":1300320,"/size":0,"/vaddr":6443751264,"@id":"??_C@_0BA@NHOKOPHO@?$CFp?5?5?$CF?916Ix?5?5?$CFId@"}
+{"/rva":1299616,"/size":0,"/vaddr":6443750560,"@id":"??_C@_0EE@GJNIHOMM@ZwAllocateVirtualMemory?5failed?5@"}
+{"/rva":1271472,"/size":0,"/vaddr":6443722416,"@id":"??_C@_0FB@JFJNJHFC@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5meani@"}
+{"/rva":1268656,"/size":0,"/vaddr":6443719600,"@id":"??_C@_0GF@HOGCPDBP@SXS?3?5?$CFs?$CI?$CJ?5flags?5contains?5return@"}
+{"/rva":1269184,"/size":0,"/vaddr":6443720128,"@id":"??_C@_0HI@DJGEPBCL@SXS?3?5String?5hash?5table?5entry?5at@"}
+{"/rva":1254328,"/size":0,"/vaddr":6443705272,"@id":"??_C@_1BC@KHIEHEMG@?$AAS?$AAy?$AAs?$AAW?$AAO?$AAW?$AA6?$AA4@"}
 {"/rva":921424,"/size":76,"/vaddr":6443372368,"@id":"LdrGetFileNameFromLoadAsDataTable"}
-{"/rva":1492088,"/size":0,"/vaddr":6443943032,"@id":"LdrpAuditIntegrityContinuity"}
+{"/rva":1492056,"/size":0,"/vaddr":6443943000,"@id":"LdrpAuditIntegrityContinuity"}
 {"/procedure_size":29,"/rva":682863,"/size":29,"/vaddr":6443133807,"@id":"LdrpCorInitialize$fin$0"}
 {"/rva":445204,"/size":144,"/vaddr":6442896148,"@id":"LdrpSendShimEngineInitialNotifications"}
 {"/rva":1480652,"/size":0,"/vaddr":6443931596,"@id":"NlsAnsiCodePage"}
@@ -20,7 +20,7 @@
 {"/rva":547680,"/size":120,"/vaddr":6442998624,"@id":"RtlInitializeCorrelationVector"}
 {"/rva":295584,"/size":16,"/vaddr":6442746528,"@id":"RtlQueryTimeZoneInformation"}
 {"/rva":388064,"/size":176,"/vaddr":6442839008,"@id":"RtlUnlockModuleSection"}
-{"/rva":1485664,"/size":0,"/vaddr":6443936608,"@id":"RtlpFcProcessManager"}
+{"/rva":1485632,"/size":0,"/vaddr":6443936576,"@id":"RtlpFcProcessManager"}
 {"/rva":663296,"/size":16,"/vaddr":6443114240,"@id":"RtlpGuardSynchronizeRestorePc"}
 {"/rva":418964,"/size":220,"/vaddr":6442869908,"@id":"RtlpHpVsChunkComputeCost"}
 {"/rva":570528,"/size":396,"/vaddr":6443021472,"@id":"RtlpWnfRetryTimerCallback"}
@@ -30,4 +30,4 @@
 {"/rva":649584,"/size":32,"/vaddr":6443100528,"@id":"ZwCompareTokens"}
 {"/rva":649904,"/size":32,"/vaddr":6443100848,"@id":"ZwCreateDirectoryObject"}
 {"/rva":651376,"/size":32,"/vaddr":6443102320,"@id":"ZwDeleteObjectAuditAlarm"}
-{"/rva":1497064,"/size":0,"/vaddr":6443948008,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}
+{"/rva":1497048,"/size":0,"/vaddr":6443947992,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}

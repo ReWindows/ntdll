@@ -1,10 +1,10 @@
 {"/rva":1205160,"/size":0,"/vaddr":6443656104,"@id":"??_C@_0BK@BANEDJFB@minkernel?2ntdll?2ldrutil?4c@"}
-{"/rva":1257496,"/size":0,"/vaddr":6443708440,"@id":"??_C@_0BL@DKCENBBM@LdrpGetShimEngineInterface@"}
-{"/rva":1301296,"/size":0,"/vaddr":6443752240,"@id":"??_C@_0DA@DLAAMBNJ@Specified?5HeapBase?5?$CI?$CFp?$CJ?5invalid@"}
-{"/rva":1271280,"/size":0,"/vaddr":6443722224,"@id":"??_C@_0EB@LBMIFKFE@SXS?3?5?$CFs?$CI?$CJ?5found?5activation?5cont@"}
+{"/rva":1257512,"/size":0,"/vaddr":6443708456,"@id":"??_C@_0BL@DKCENBBM@LdrpGetShimEngineInterface@"}
+{"/rva":1301336,"/size":0,"/vaddr":6443752280,"@id":"??_C@_0DA@DLAAMBNJ@Specified?5HeapBase?5?$CI?$CFp?$CJ?5invalid@"}
+{"/rva":1271296,"/size":0,"/vaddr":6443722240,"@id":"??_C@_0EB@LBMIFKFE@SXS?3?5?$CFs?$CI?$CJ?5found?5activation?5cont@"}
 {"/rva":389780,"/size":0,"/vaddr":6442840724,"@id":"?RtlpFlsDataCleanup@@YAXPEAU_RTLP_FLS_CONTEXT@@PEAU_RTLP_FLS_DATA@@K@Z"}
-{"/rva":1254376,"/size":0,"/vaddr":6443705320,"@id":"AppModelLibraryLoadFailureSystemBinary"}
-{"/rva":1494056,"/size":0,"/vaddr":6443945000,"@id":"CsrServerApiRoutine"}
+{"/rva":1254392,"/size":0,"/vaddr":6443705336,"@id":"AppModelLibraryLoadFailureSystemBinary"}
+{"/rva":1494024,"/size":0,"/vaddr":6443944968,"@id":"CsrServerApiRoutine"}
 {"/rva":845312,"/size":112,"/vaddr":6443296256,"@id":"LdrSetImplicitPathOptions"}
 {"/rva":105080,"/size":232,"/vaddr":6442556024,"@id":"LdrpCallTlsInitializers"}
 {"/rva":93192,"/size":472,"/vaddr":6442544136,"@id":"LdrpLoadForwardedDll"}
@@ -17,7 +17,7 @@
 {"/rva":1036656,"/size":120,"/vaddr":6443487600,"@id":"RtlpGetCustomCultureData"}
 {"/rva":340036,"/size":76,"/vaddr":6442790980,"@id":"RtlpGetLegacyContextLength"}
 {"/rva":149216,"/size":128,"/vaddr":6442600160,"@id":"RtlpHpConvertFlagsToSegmentFlags"}
-{"/rva":1495432,"/size":0,"/vaddr":6443946376,"@id":"RtlpUnloadEventTraceEx"}
+{"/rva":1495400,"/size":0,"/vaddr":6443946344,"@id":"RtlpUnloadEventTraceEx"}
 {"/rva":404480,"/size":112,"/vaddr":6442855424,"@id":"TpSetPoolMaxThreads"}
 {"/rva":76980,"/size":300,"/vaddr":6442527924,"@id":"TppCancelTimer"}
 {"/rva":647600,"/size":32,"/vaddr":6443098544,"@id":"ZwPowerInformation"}

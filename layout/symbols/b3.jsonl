@@ -1,15 +1,15 @@
 {"/rva":1202160,"/size":0,"/vaddr":6443653104,"@id":"??_C@_0BA@INBNLPDA@_LdrpInitialize@"}
-{"/rva":1262752,"/size":0,"/vaddr":6443713696,"@id":"??_C@_0BH@MDCCNKEN@LdrpComputeLazyDllPath@"}
+{"/rva":1262768,"/size":0,"/vaddr":6443713712,"@id":"??_C@_0BH@MDCCNKEN@LdrpComputeLazyDllPath@"}
 {"/rva":1213704,"/size":0,"/vaddr":6443664648,"@id":"??_C@_0BJ@MOOIFPKM@Wow64PrepareForException@"}
-{"/rva":1300032,"/size":0,"/vaddr":6443750976,"@id":"??_C@_0CJ@NAGLDNBO@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@"}
-{"/rva":1309824,"/size":0,"/vaddr":6443760768,"@id":"??_C@_0ED@KFDANBGF@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
+{"/rva":1299984,"/size":0,"/vaddr":6443750928,"@id":"??_C@_0CJ@NAGLDNBO@?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9?9@"}
+{"/rva":1309904,"/size":0,"/vaddr":6443760848,"@id":"??_C@_0ED@KFDANBGF@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5ret@"}
 {"/rva":1577640,"/size":0,"/vaddr":6444028584,"@id":"AvrfpAPILookupCallbackRoutine"}
 {"/rva":345240,"/size":68,"/vaddr":6442796184,"@id":"CfgAddressToBitState"}
 {"/rva":327200,"/size":112,"/vaddr":6442778144,"@id":"EvtIntReportEventAndSourceAsync"}
 {"/rva":840572,"/size":132,"/vaddr":6443291516,"@id":"LdrpDeleteEnclave"}
 {"/rva":197348,"/size":272,"/vaddr":6442648292,"@id":"LdrpDereferenceModule"}
 {"/rva":850532,"/size":380,"/vaddr":6443301476,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
-{"/rva":1496256,"/size":0,"/vaddr":6443947200,"@id":"LdrpPathLock"}
+{"/rva":1496240,"/size":0,"/vaddr":6443947184,"@id":"LdrpPathLock"}
 {"/rva":647296,"/size":0,"/vaddr":6443098240,"@id":"NtCreateFile"}
 {"/rva":658832,"/size":0,"/vaddr":6443109776,"@id":"NtSuspendThread"}
 {"/procedure_size":64,"/rva":676160,"/size":64,"/vaddr":6443127104,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
@@ -21,6 +21,6 @@
 {"/rva":479916,"/size":296,"/vaddr":6442930860,"@id":"RtlpEnumProcessHeaps"}
 {"/rva":14228,"/size":84,"/vaddr":6442465172,"@id":"RtlpHpQueryVA"}
 {"/rva":1167856,"/size":0,"/vaddr":6443618800,"@id":"SlashSystem32SlashString"}
-{"/rva":1495640,"/size":0,"/vaddr":6443946584,"@id":"TppNumberNodes"}
+{"/rva":1495608,"/size":0,"/vaddr":6443946552,"@id":"TppNumberNodes"}
 {"/rva":644960,"/size":32,"/vaddr":6443095904,"@id":"ZwReplyPort"}
 {"/rva":1198216,"/size":0,"/vaddr":6443649160,"@id":"__real@3fa5555555555555"}

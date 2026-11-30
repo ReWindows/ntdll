@@ -1,4 +1,4 @@
-{"/rva":1485908,"/size":0,"/vaddr":6443936852,"@id":"ConditionVariableSpinCycleCount"}
+{"/rva":1485876,"/size":0,"/vaddr":6443936820,"@id":"ConditionVariableSpinCycleCount"}
 {"/procedure_size":38,"/rva":1119395,"/size":38,"/vaddr":6443570339,"@id":"EtwpTraceUmMessage$fin$1"}
 {"/rva":443488,"/size":384,"/vaddr":6442894432,"@id":"LdrpAllocateModuleEntry"}
 {"/rva":557276,"/size":240,"/vaddr":6443008220,"@id":"LdrpHandleUnprotectedDelayLoad"}
@@ -18,7 +18,7 @@
 {"/rva":198144,"/size":1488,"/vaddr":6442649088,"@id":"RtlUnwindEx"}
 {"/rva":281708,"/size":156,"/vaddr":6442732652,"@id":"RtlpExtendFrontEndUsageArray"}
 {"/rva":30572,"/size":272,"/vaddr":6442481516,"@id":"RtlpHpAllocateHeap"}
-{"/rva":1495584,"/size":0,"/vaddr":6443946528,"@id":"RtlpNumberOfProtectedHeaps"}
+{"/rva":1495552,"/size":0,"/vaddr":6443946496,"@id":"RtlpNumberOfProtectedHeaps"}
 {"/rva":1122864,"/size":64,"/vaddr":6443573808,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
 {"/rva":647856,"/size":32,"/vaddr":6443098800,"@id":"ZwAcquireCrossVmMutant"}
 {"/rva":649296,"/size":32,"/vaddr":6443100240,"@id":"ZwCancelTimer2"}
