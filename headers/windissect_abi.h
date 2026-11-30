@@ -3560,7 +3560,7 @@ inline constexpr FieldLayout fields[] = {
     {"_KPRCB", "BpbTrappedIbpbOnReturn", 4518U, 1746ULL, false},
     {"_KPRCB", "BpbTrappedIbpbOnTrap", 4519U, 1746ULL, false},
     {"_KPRCB", "BpbTrappedIbpbOnRetpolineExit", 4520U, 1746ULL, false},
-    {"_KPRCB", "BpbtrappedBpbStateReserved", 4521U, 1746ULL, false},
+    {"_KPRCB", "BpbTrappedBpbStateReserved", 4521U, 1746ULL, false},
     {"_KPRCB", "BpbRetpolineState", 32U, 1747ULL, false},
     {"_KPRCB", "BpbRunningNonRetpolineCode", 4414U, 1747ULL, false},
     {"_KPRCB", "BpbIndirectCallsSafe", 4512U, 1747ULL, false},
