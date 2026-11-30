@@ -9,7 +9,7 @@
 {"/rva":842964,"/size":128,"/vaddr":6443293908,"@id":"LdrpDeleteEnclave"}
 {"/rva":112376,"/size":268,"/vaddr":6442563320,"@id":"LdrpDereferenceModule"}
 {"/rva":852884,"/size":352,"/vaddr":6443303828,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
-{"/rva":1467088,"/size":0,"/vaddr":6443918032,"@id":"LdrpPathLock"}
+{"/rva":1467072,"/size":0,"/vaddr":6443918016,"@id":"LdrpPathLock"}
 {"/rva":641888,"/size":0,"/vaddr":6443092832,"@id":"NtCreateFile"}
 {"/rva":653168,"/size":0,"/vaddr":6443104112,"@id":"NtSuspendThread"}
 {"/procedure_size":64,"/rva":668768,"/size":64,"/vaddr":6443119712,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
@@ -21,6 +21,6 @@
 {"/rva":422684,"/size":308,"/vaddr":6442873628,"@id":"RtlpEnumProcessHeaps"}
 {"/rva":327920,"/size":84,"/vaddr":6442778864,"@id":"RtlpHpQueryVA"}
 {"/rva":1147456,"/size":0,"/vaddr":6443598400,"@id":"SlashSystem32SlashString"}
-{"/rva":1466492,"/size":0,"/vaddr":6443917436,"@id":"TppNumberNodes"}
+{"/rva":1466484,"/size":0,"/vaddr":6443917428,"@id":"TppNumberNodes"}
 {"/rva":639552,"/size":32,"/vaddr":6443090496,"@id":"ZwReplyPort"}
 {"/rva":1177224,"/size":0,"/vaddr":6443628168,"@id":"__real@3fa5555555555555"}
