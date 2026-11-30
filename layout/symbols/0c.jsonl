@@ -6,11 +6,11 @@
 {"/procedure_size":86,"/rva":713979,"/size":86,"/vaddr":6443164923,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
 {"/rva":75384,"/size":40,"/vaddr":6442526328,"@id":"LdrpLogDllState"}
 {"/rva":522672,"/size":176,"/vaddr":6442973616,"@id":"LdrpReleaseTlsEntry"}
-{"/rva":676208,"/size":0,"/vaddr":6443127152,"@id":"NtCallbackReturn"}
-{"/rva":681568,"/size":0,"/vaddr":6443132512,"@id":"NtCreatePrivateNamespace"}
-{"/rva":690048,"/size":0,"/vaddr":6443140992,"@id":"NtWaitForAlertByThreadId"}
+{"/rva":676192,"/size":0,"/vaddr":6443127136,"@id":"NtCallbackReturn"}
+{"/rva":681552,"/size":0,"/vaddr":6443132496,"@id":"NtCreatePrivateNamespace"}
+{"/rva":690032,"/size":0,"/vaddr":6443140976,"@id":"NtWaitForAlertByThreadId"}
 {"/rva":504368,"/size":48,"/vaddr":6442955312,"@id":"RtlIsDosDeviceName_U"}
-{"/rva":893552,"/size":96,"/vaddr":6443344496,"@id":"RtlResetMemoryBlockLookaside"}
+{"/rva":893744,"/size":96,"/vaddr":6443344688,"@id":"RtlResetMemoryBlockLookaside"}
 {"/rva":268912,"/size":164,"/vaddr":6442719856,"@id":"RtlSetBits"}
 {"/rva":470304,"/size":144,"/vaddr":6442921248,"@id":"RtlpComputeSearchPath"}
 {"/rva":394628,"/size":732,"/vaddr":6442845572,"@id":"RtlpGenerateInheritedAce"}
@@ -18,6 +18,6 @@
 {"/rva":562020,"/size":288,"/vaddr":6443012964,"@id":"RtlpGetVolumeHandle"}
 {"/rva":364132,"/size":564,"/vaddr":6442815076,"@id":"RtlpHpSegPageRangeCoalesce"}
 {"/rva":467876,"/size":180,"/vaddr":6442918820,"@id":"SbAtomicCaptureContextGuid"}
-{"/rva":682368,"/size":32,"/vaddr":6443133312,"@id":"ZwDeleteKey"}
+{"/rva":682352,"/size":32,"/vaddr":6443133296,"@id":"ZwDeleteKey"}
 {"/rva":620000,"/size":32,"/vaddr":6443070944,"@id":"_wtol"}
 {"/rva":1397256,"/size":0,"/vaddr":6443848200,"@id":"g_pfnSE_ShimDllLoaded"}

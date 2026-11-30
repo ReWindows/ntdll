@@ -6,8 +6,8 @@
 {"/procedure_size":29,"/rva":713891,"/size":29,"/vaddr":6443164835,"@id":"LdrVerifyImageMatchesChecksumEx$filt$1"}
 {"/rva":486048,"/size":368,"/vaddr":6442936992,"@id":"LdrpFindLoadedDllByMappingFile"}
 {"/rva":115676,"/size":1336,"/vaddr":6442566620,"@id":"LdrpMergeLangFallbackLists"}
-{"/rva":677232,"/size":0,"/vaddr":6443128176,"@id":"NtQueryInformationThread"}
-{"/rva":677488,"/size":0,"/vaddr":6443128432,"@id":"NtSetEventBoostPriority"}
+{"/rva":677216,"/size":0,"/vaddr":6443128160,"@id":"NtQueryInformationThread"}
+{"/rva":677472,"/size":0,"/vaddr":6443128416,"@id":"NtSetEventBoostPriority"}
 {"/procedure_size":39,"/rva":980292,"/size":39,"/vaddr":6443431236,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/procedure_size":30,"/rva":705442,"/size":30,"/vaddr":6443156386,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/rva":269184,"/size":44,"/vaddr":6442720128,"@id":"RtlGetFullPathName_U"}
@@ -18,7 +18,7 @@
 {"/rva":370116,"/size":48,"/vaddr":6442821060,"@id":"RtlpHpMetadataFree"}
 {"/rva":611488,"/size":48,"/vaddr":6443062432,"@id":"UninitUser32Proc"}
 {"/rva":1118048,"/size":0,"/vaddr":6443568992,"@id":"XpressHighBitIndexTable"}
-{"/rva":681888,"/size":32,"/vaddr":6443132832,"@id":"ZwCreateToken"}
+{"/rva":681872,"/size":32,"/vaddr":6443132816,"@id":"ZwCreateToken"}
 {"/rva":618768,"/size":144,"/vaddr":6443069712,"@id":"_wcsnset_s"}
 {"/rva":625552,"/size":240,"/vaddr":6443076496,"@id":"fabs"}
 {"/rva":301464,"/size":600,"/vaddr":6442752408,"@id":"vDbgPrintExWithPrefixInternal"}

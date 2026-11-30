@@ -6,12 +6,12 @@
 {"/rva":823024,"/size":96,"/vaddr":6443273968,"@id":"DbgUiDebugActiveProcess"}
 {"/rva":283896,"/size":364,"/vaddr":6442734840,"@id":"EtwpAllocateFreeBuffers"}
 {"/rva":452760,"/size":160,"/vaddr":6442903704,"@id":"LdrpFreeLoadContext"}
-{"/rva":868480,"/size":204,"/vaddr":6443319424,"@id":"LdrpGetMappingFromCacheEntry"}
+{"/rva":868672,"/size":204,"/vaddr":6443319616,"@id":"LdrpGetMappingFromCacheEntry"}
 {"/rva":197932,"/size":324,"/vaddr":6442648876,"@id":"LdrpPrepareImportAddressTableForSnap"}
-{"/rva":871612,"/size":728,"/vaddr":6443322556,"@id":"LdrpResMapFile"}
-{"/rva":872528,"/size":1592,"/vaddr":6443323472,"@id":"LdrpResSearchResourceHandle"}
+{"/rva":871804,"/size":728,"/vaddr":6443322748,"@id":"LdrpResMapFile"}
+{"/rva":872720,"/size":1592,"/vaddr":6443323664,"@id":"LdrpResSearchResourceHandle"}
 {"/rva":1327144,"/size":0,"/vaddr":6443778088,"@id":"LoadAsDataTable"}
-{"/rva":682752,"/size":0,"/vaddr":6443133696,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
+{"/rva":682736,"/size":0,"/vaddr":6443133680,"@id":"NtEnumerateSystemEnvironmentValuesEx"}
 {"/rva":105200,"/size":172,"/vaddr":6442556144,"@id":"RtlAppendUnicodeToString"}
 {"/rva":447232,"/size":144,"/vaddr":6442898176,"@id":"RtlLookupElementGenericTableAvl"}
 {"/rva":341936,"/size":76,"/vaddr":6442792880,"@id":"RtlSubscribeWnfStateChangeNotification"}

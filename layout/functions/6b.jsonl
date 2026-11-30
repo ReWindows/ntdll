@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":951544,"/size":192,"@id":"NormBuffer__SortBeforeSameClass"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893520,"/size":16,"@id":"RtlAddIntegrityLabelToBoundaryDescriptor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893712,"/size":16,"@id":"RtlAddIntegrityLabelToBoundaryDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714638,"/size":30,"@id":"RtlDebugFreeHeap$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":893648,"/size":256,"@id":"RtlExtendMemoryZone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893840,"/size":256,"@id":"RtlExtendMemoryZone"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547184,"/size":32,"@id":"RtlGetLastWin32Error"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194352,"/size":100,"@id":"RtlReleasePath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542752,"/size":448,"@id":"RtlSetProcessPreferredUILanguages"}
-{"/cfg_edges":[],"/instructions":[],"/rva":909040,"/size":112,"@id":"RtlpGetMultiStringLength"}
+{"/cfg_edges":[],"/instructions":[],"/rva":909232,"/size":112,"@id":"RtlpGetMultiStringLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369804,"/size":32,"@id":"RtlpHpLargeLockReleaseShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362844,"/size":316,"@id":"RtlpHpSegAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366768,"/size":636,"@id":"RtlpHpSegHeapCreate"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":575312,"/size":128,"@id":"StringCchCopyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":637528,"/size":16,"@id":"__pctype_func"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615424,"/size":48,"@id":"_local_unwind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698368,"/size":160,"@id":"_setjmpex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698352,"/size":160,"@id":"_setjmpex"}

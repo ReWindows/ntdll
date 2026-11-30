@@ -9,10 +9,10 @@
 {"/rva":1137520,"/size":0,"/vaddr":6443588464,"@id":"??_C@_0EB@KIOPJLPB@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5invali@"}
 {"/rva":1075216,"/size":0,"/vaddr":6443526160,"@id":"??_C@_0M@BBFBOFBP@RtlFreeHeap?$AA@"}
 {"/rva":1055528,"/size":0,"/vaddr":6443506472,"@id":"??_C@_1BA@NOKOJJED@?$AAA?$AAp?$AAi?$AAP?$AAo?$AAr?$AAt?$AA?$AA@"}
-{"/rva":690322,"/size":0,"/vaddr":6443141266,"@id":"DbgBreakPointWithStatusEnd"}
+{"/rva":690306,"/size":0,"/vaddr":6443141250,"@id":"DbgBreakPointWithStatusEnd"}
 {"/rva":13540,"/size":212,"/vaddr":6442464484,"@id":"EtwpProviderArrivalCallback"}
 {"/rva":531168,"/size":0,"/vaddr":6442982112,"@id":"LdrStandardizeSystemPath"}
-{"/rva":677616,"/size":0,"/vaddr":6443128560,"@id":"NtQueryPerformanceCounter"}
+{"/rva":677600,"/size":0,"/vaddr":6443128544,"@id":"NtQueryPerformanceCounter"}
 {"/rva":274064,"/size":576,"/vaddr":6442725008,"@id":"RtlCreateQueryDebugBuffer"}
 {"/rva":538112,"/size":128,"/vaddr":6442989056,"@id":"RtlTestAndPublishWnfStateData"}
 {"/procedure_size":58,"/rva":708085,"/size":58,"/vaddr":6443159029,"@id":"RtlUnicodeStringToAnsiString$fin$0"}
@@ -24,5 +24,5 @@
 {"/rva":529516,"/size":84,"/vaddr":6442980460,"@id":"TpPoolReferenceExistingGlobalPool"}
 {"/rva":1005460,"/size":88,"/vaddr":6443456404,"@id":"TppETWPoolClose"}
 {"/rva":540448,"/size":288,"/vaddr":6442991392,"@id":"TppJobpExecuteCallback"}
-{"/rva":682528,"/size":32,"/vaddr":6443133472,"@id":"ZwDeleteWnfStateName"}
-{"/rva":676176,"/size":32,"/vaddr":6443127120,"@id":"ZwWaitForSingleObject"}
+{"/rva":682512,"/size":32,"/vaddr":6443133456,"@id":"ZwDeleteWnfStateName"}
+{"/rva":676160,"/size":32,"/vaddr":6443127104,"@id":"ZwWaitForSingleObject"}

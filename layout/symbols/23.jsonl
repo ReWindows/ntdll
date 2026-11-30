@@ -1,8 +1,8 @@
 {"/rva":1138672,"/size":0,"/vaddr":6443589616,"@id":"??_C@_0CC@KAFENPMP@RtlpInsertAssemblyStorageMapEntr@"}
 {"/rva":302356,"/size":620,"/vaddr":6442753300,"@id":"EtwpEventWriteFull"}
-{"/rva":867232,"/size":32,"/vaddr":6443318176,"@id":"LdrFindResourceDirectory_U"}
+{"/rva":867424,"/size":32,"/vaddr":6443318368,"@id":"LdrFindResourceDirectory_U"}
 {"/rva":531004,"/size":116,"/vaddr":6442981948,"@id":"LdrpInitializePerUserWindowsDirectory"}
-{"/rva":689952,"/size":0,"/vaddr":6443140896,"@id":"NtUnsubscribeWnfStateChange"}
+{"/rva":689936,"/size":0,"/vaddr":6443140880,"@id":"NtUnsubscribeWnfStateChange"}
 {"/rva":323328,"/size":96,"/vaddr":6442774272,"@id":"RtlCreateTagHeap"}
 {"/rva":458820,"/size":92,"/vaddr":6442909764,"@id":"RtlFindMessageInTable"}
 {"/rva":517504,"/size":192,"/vaddr":6442968448,"@id":"RtlRegisterThreadWithCsrss"}
@@ -12,8 +12,8 @@
 {"/rva":534888,"/size":168,"/vaddr":6442985832,"@id":"RtlpInitializeStaticCriticalSection"}
 {"/rva":17076,"/size":336,"/vaddr":6442468020,"@id":"TppBarrierAdjust"}
 {"/rva":14452,"/size":88,"/vaddr":6442465396,"@id":"TppETWPoolCreate"}
-{"/rva":857264,"/size":32,"/vaddr":6443308208,"@id":"WinSqmGetInstrumentationProperty"}
-{"/rva":679136,"/size":32,"/vaddr":6443130080,"@id":"ZwCancelTimer"}
-{"/rva":681088,"/size":32,"/vaddr":6443132032,"@id":"ZwCreateEnlistment"}
+{"/rva":857456,"/size":32,"/vaddr":6443308400,"@id":"WinSqmGetInstrumentationProperty"}
+{"/rva":679120,"/size":32,"/vaddr":6443130064,"@id":"ZwCancelTimer"}
+{"/rva":681072,"/size":32,"/vaddr":6443132016,"@id":"ZwCreateEnlistment"}
 {"/rva":971784,"/size":836,"/vaddr":6443422728,"@id":"_RtlpMuiRegLoadInstalled"}
-{"/rva":659312,"/size":96,"/vaddr":6443110256,"@id":"vswprintf_s"}
+{"/rva":659280,"/size":96,"/vaddr":6443110224,"@id":"vswprintf_s"}

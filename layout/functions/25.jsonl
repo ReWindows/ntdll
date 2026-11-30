@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":949752,"/size":48,"@id":"ComposeHangulLV"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334160,"/size":288,"@id":"CsrCaptureMessageMultiUnicodeStringsInPlace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540816,"/size":176,"@id":"EtwEventWriteNoRegistration"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824116,"/size":895,"@id":"LdrQueryProcessModuleInformationEx2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824308,"/size":895,"@id":"LdrQueryProcessModuleInformationEx2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":592336,"/size":64,"@id":"LdrpInitializeNlsInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53240,"/size":680,"@id":"LdrpResolveDllName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439912,"/size":68,"@id":"NormBuffer__AppendEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681344,"/size":32,"@id":"NtCreateLowBoxToken"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681328,"/size":32,"@id":"NtCreateLowBoxToken"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577476,"/size":188,"@id":"PsspQueryInfoClass_PSS_QUERY_PROCESS_INFORMATION"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564736,"/size":244,"@id":"RtlCompressBufferLZNT1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384496,"/size":64,"@id":"RtlEqualSid"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":91452,"/size":916,"@id":"RtlpFindUnicodeStringInSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":542188,"/size":52,"@id":"RtlpLocateXStateChunk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4736,"/size":120,"@id":"RtlpTpETWCallbackStart"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654488,"/size":290,"@id":"xtow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654456,"/size":290,"@id":"xtow_s"}

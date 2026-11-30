@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28024,"/size":40,"@id":"CloseGlobalizationUserSettingsKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688544,"/size":32,"@id":"NtSetIntervalProfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692864,"/size":128,"@id":"RtlCompareMemory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839296,"/size":16,"@id":"RtlDeCommitDebugInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688528,"/size":32,"@id":"NtSetIntervalProfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692848,"/size":128,"@id":"RtlCompareMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839488,"/size":16,"@id":"RtlDeCommitDebugInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305344,"/size":1472,"@id":"RtlFormatMessageEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839312,"/size":357,"@id":"RtlQueryProcessBackTraceInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839504,"/size":357,"@id":"RtlQueryProcessBackTraceInformation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493596,"/size":212,"@id":"RtlRemoveInvertedFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454132,"/size":156,"@id":"RtlUnicodeStringCbCatStringN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580576,"/size":332,"@id":"RtlpTpIoLookup"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24788,"/size":268,"@id":"TppPoolUpdateNodeRelation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572724,"/size":60,"@id":"ValidateStd3Range"}
 {"/cfg_edges":[],"/instructions":[],"/rva":976176,"/size":75,"@id":"_SafeReallocBlob"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654080,"/size":48,"@id":"_ltow_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673564,"/size":172,"@id":"_ungetwc_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659680,"/size":144,"@id":"wcscpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654048,"/size":48,"@id":"_ltow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673560,"/size":172,"@id":"_ungetwc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659648,"/size":144,"@id":"wcscpy_s"}

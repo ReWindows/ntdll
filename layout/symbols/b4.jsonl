@@ -8,9 +8,9 @@
 {"/rva":1330640,"/size":0,"/vaddr":6443781584,"@id":"LdrpKnownDllDirectoryHandle"}
 {"/rva":1122136,"/size":0,"/vaddr":6443573080,"@id":"LoadFailureOperational"}
 {"/rva":1106584,"/size":0,"/vaddr":6443557528,"@id":"Magic10000000"}
-{"/rva":682880,"/size":0,"/vaddr":6443133824,"@id":"NtFilterToken"}
-{"/rva":686496,"/size":0,"/vaddr":6443137440,"@id":"NtQuerySymbolicLinkObject"}
-{"/rva":688960,"/size":0,"/vaddr":6443139904,"@id":"NtSetThreadExecutionState"}
+{"/rva":682864,"/size":0,"/vaddr":6443133808,"@id":"NtFilterToken"}
+{"/rva":686480,"/size":0,"/vaddr":6443137424,"@id":"NtQuerySymbolicLinkObject"}
+{"/rva":688944,"/size":0,"/vaddr":6443139888,"@id":"NtSetThreadExecutionState"}
 {"/rva":702992,"/size":16,"/vaddr":6443153936,"@id":"RtlDecompressFragmentNS"}
 {"/rva":1335864,"/size":0,"/vaddr":6443786808,"@id":"RtlpMemoryZoneLock"}
 {"/rva":479644,"/size":88,"/vaddr":6442930588,"@id":"RtlpOptimizeWaitOnAddressWaitList"}
@@ -18,6 +18,6 @@
 {"/rva":441936,"/size":92,"/vaddr":6442892880,"@id":"TppAlpcpFree"}
 {"/rva":37248,"/size":112,"/vaddr":6442488192,"@id":"TppCleanupGroupRemoveMember"}
 {"/rva":9760,"/size":88,"/vaddr":6442460704,"@id":"TppETWTimerExpirationBegin"}
-{"/rva":689664,"/size":32,"/vaddr":6443140608,"@id":"ZwTranslateFilePath"}
+{"/rva":689648,"/size":32,"/vaddr":6443140592,"@id":"ZwTranslateFilePath"}
 {"/rva":1062064,"/size":0,"/vaddr":6443513008,"@id":"__real@3f22a75ce41b9f87"}
 {"/rva":616896,"/size":0,"/vaddr":6443067840,"@id":"_strcmpi"}

@@ -2,9 +2,9 @@
 {"/rva":822288,"/size":48,"/vaddr":6443273232,"@id":"DbgUiContinue"}
 {"/rva":562656,"/size":256,"/vaddr":6443013600,"@id":"EtwEventWriteStartScenario"}
 {"/rva":60492,"/size":132,"/vaddr":6442511436,"@id":"LdrpNotifyLoadOfGraph"}
-{"/rva":677936,"/size":0,"/vaddr":6443128880,"@id":"NtCloseObjectAuditAlarm"}
-{"/rva":689184,"/size":0,"/vaddr":6443140128,"@id":"NtShutdownSystem"}
-{"/rva":1026052,"/size":996,"/vaddr":6443476996,"@id":"ResCGetName"}
+{"/rva":677920,"/size":0,"/vaddr":6443128864,"@id":"NtCloseObjectAuditAlarm"}
+{"/rva":689168,"/size":0,"/vaddr":6443140112,"@id":"NtShutdownSystem"}
+{"/rva":1025900,"/size":996,"/vaddr":6443476844,"@id":"ResCGetName"}
 {"/rva":415264,"/size":352,"/vaddr":6442866208,"@id":"RtlAddAce"}
 {"/rva":462692,"/size":300,"/vaddr":6442913636,"@id":"RtlpConsoleFallbackNameFromLocaleName"}
 {"/rva":941580,"/size":276,"/vaddr":6443392524,"@id":"RtlpGetCustomCultureDataFromFile"}
@@ -15,4 +15,4 @@
 {"/rva":1066112,"/size":0,"/vaddr":6443517056,"@id":"__real@3e45798ee2308c3a"}
 {"/rva":1070056,"/size":0,"/vaddr":6443521000,"@id":"_d_max"}
 {"/rva":618128,"/size":28,"/vaddr":6443069072,"@id":"_vsnwprintf"}
-{"/rva":670960,"/size":2516,"/vaddr":6443121904,"@id":"_winput_s"}
+{"/rva":670928,"/size":2516,"/vaddr":6443121872,"@id":"_winput_s"}

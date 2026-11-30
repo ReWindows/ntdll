@@ -2,11 +2,11 @@
 {"/rva":1073824,"/size":0,"/vaddr":6443524768,"@id":"??_C@_1BI@NBFJGDDD@?$AAO?$AAb?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?$DN?$AA?$CF?$AA4?$AAu?$AA?$AA@"}
 {"/rva":1104336,"/size":0,"/vaddr":6443555280,"@id":"??_C@_1CE@DLJEHEL@?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?4?$AAU?$AAn?$AAi?$AAv?$AAe?$AAr?$AAs?$AAa?$AAl?$AA?$AA@"}
 {"/procedure_size":29,"/rva":710729,"/size":29,"/vaddr":6443161673,"@id":"LdrLockLoaderLock$filt$0"}
-{"/rva":675440,"/size":16,"/vaddr":6443126384,"@id":"NtdllComboListBoxProc_W"}
+{"/rva":675424,"/size":16,"/vaddr":6443126368,"@id":"NtdllComboListBoxProc_W"}
 {"/rva":280132,"/size":612,"/vaddr":6442731076,"@id":"PsspCaptureAuxiliaryPages"}
-{"/rva":1028056,"/size":220,"/vaddr":6443479000,"@id":"ResCFreeCultureMap"}
+{"/rva":1027912,"/size":220,"/vaddr":6443478856,"@id":"ResCFreeCultureMap"}
 {"/rva":404368,"/size":220,"/vaddr":6442855312,"@id":"RtlEnumerateBoundaryDescriptorEntries"}
-{"/rva":903120,"/size":1152,"/vaddr":6443354064,"@id":"RtlGetUILanguageInfo"}
+{"/rva":903312,"/size":1152,"/vaddr":6443354256,"@id":"RtlGetUILanguageInfo"}
 {"/rva":976864,"/size":256,"/vaddr":6443427808,"@id":"RtlpCreateExecutionRequiredRequest"}
 {"/rva":126496,"/size":516,"/vaddr":6442577440,"@id":"RtlpHpVsChunkCoalesce"}
 {"/rva":957612,"/size":84,"/vaddr":6443408556,"@id":"RtlpLookupPrimaryFunctionEntry"}
@@ -15,5 +15,5 @@
 {"/rva":976272,"/size":16,"/vaddr":6443427216,"@id":"RtlpNtMakeTemporaryKey"}
 {"/rva":504880,"/size":96,"/vaddr":6442955824,"@id":"TpCaptureCaller"}
 {"/rva":541584,"/size":80,"/vaddr":6442992528,"@id":"TpDisablePoolCallbackChecks"}
-{"/rva":686240,"/size":32,"/vaddr":6443137184,"@id":"ZwQueryMutant"}
+{"/rva":686224,"/size":32,"/vaddr":6443137168,"@id":"ZwQueryMutant"}
 {"/rva":613888,"/size":48,"/vaddr":6443064832,"@id":"islower"}

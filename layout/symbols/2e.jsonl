@@ -8,8 +8,8 @@
 {"/procedure_size":29,"/rva":711660,"/size":29,"/vaddr":6443162604,"@id":"LdrpInitializeNode$fin$0"}
 {"/rva":533456,"/size":0,"/vaddr":6442984400,"@id":"MatchAll"}
 {"/rva":952072,"/size":76,"/vaddr":6443403016,"@id":"Normalization__CanCombineWithStartBase"}
-{"/rva":677360,"/size":0,"/vaddr":6443128304,"@id":"NtAccessCheckAndAuditAlarm"}
-{"/rva":687776,"/size":0,"/vaddr":6443138720,"@id":"NtSetBootEntryOrder"}
+{"/rva":677344,"/size":0,"/vaddr":6443128288,"@id":"NtAccessCheckAndAuditAlarm"}
+{"/rva":687760,"/size":0,"/vaddr":6443138704,"@id":"NtSetBootEntryOrder"}
 {"/procedure_size":121,"/rva":568704,"/size":121,"/vaddr":6443019648,"@id":"PsspDumpObject_Thread"}
 {"/rva":305172,"/size":20,"/vaddr":6442756116,"@id":"RtlBeginReadTickLock"}
 {"/rva":954976,"/size":16,"/vaddr":6443405920,"@id":"RtlLogStackBackTrace"}
@@ -18,7 +18,7 @@
 {"/rva":365976,"/size":452,"/vaddr":6442816920,"@id":"RtlpHpSegHeapAllocate"}
 {"/rva":358808,"/size":516,"/vaddr":6442809752,"@id":"RtlpInitializeHeapSegment"}
 {"/rva":325576,"/size":748,"/vaddr":6442776520,"@id":"RtlpLocalInfoAllocFromCache"}
-{"/procedure_size":48,"/rva":835169,"/size":48,"/vaddr":6443286113,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
+{"/procedure_size":48,"/rva":835361,"/size":48,"/vaddr":6443286305,"@id":"RtlpNotOwnerCriticalSection$filt$0"}
 {"/rva":1324640,"/size":0,"/vaddr":6443775584,"@id":"RtlpRandomExConstantVector"}
 {"/rva":1340064,"/size":0,"/vaddr":6443791008,"@id":"RtlpSecMemLock"}
 {"/rva":425264,"/size":976,"/vaddr":6442876208,"@id":"TpTrimPools"}

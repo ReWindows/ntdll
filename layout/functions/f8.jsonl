@@ -1,16 +1,16 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":849416,"/size":2120,"@id":"AvrfMiniLoadDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849608,"/size":2120,"@id":"AvrfMiniLoadDll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1001268,"/size":252,"@id":"EtwpGenerateFileName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":550332,"/size":132,"@id":"InitSecurityCookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690928,"/size":144,"@id":"KiUserCallbackDispatcherHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690912,"/size":144,"@id":"KiUserCallbackDispatcherHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541832,"/size":56,"@id":"LdrpCorValidateImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527984,"/size":240,"@id":"LdrpInitializeShimDllDependencies"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118160,"/size":356,"@id":"LdrpLangFallbackListFindNode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198256,"/size":2896,"@id":"LdrpSearchResourceSection_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713746,"/size":139,"@id":"PssNtValidateDescriptor$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1015360,"/size":184,"@id":"ResCDirectoryValidate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1015208,"/size":184,"@id":"ResCDirectoryValidate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429312,"/size":132,"@id":"RtlBackoff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442816,"/size":128,"@id":"RtlEnumerateGenericTableWithoutSplaying"}
-{"/cfg_edges":[],"/instructions":[],"/rva":925984,"/size":16,"@id":"RtlInitWeakEnumerationHashTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926176,"/size":16,"@id":"RtlInitWeakEnumerationHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":457664,"/size":92,"@id":"RtlLookupEntryHashTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400752,"/size":96,"@id":"RtlSetGroupSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449488,"/size":48,"@id":"RtlSubtreePredecessor"}
@@ -18,5 +18,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1006780,"/size":164,"@id":"SbpParseFuncName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706790,"/size":82,"@id":"TpAllocWork$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45860,"/size":40,"@id":"TppValidateCleanupGroupMember"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653168,"/size":16,"@id":"_flswbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653140,"/size":16,"@id":"_flswbuf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":617920,"/size":28,"@id":"_vsnprintf"}

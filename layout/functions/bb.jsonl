@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":506928,"/size":588,"@id":"LdrpCodeAuthzInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869624,"/size":120,"@id":"LdrpUnmapCMFSegmentIfUnreferenced"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683008,"/size":32,"@id":"NtFlushInstructionCache"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684416,"/size":32,"@id":"NtModifyDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869816,"/size":120,"@id":"LdrpUnmapCMFSegmentIfUnreferenced"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682992,"/size":32,"@id":"NtFlushInstructionCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684400,"/size":32,"@id":"NtModifyDriverEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":705754,"/size":33,"@id":"RtlCreateTimer$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":539216,"/size":48,"@id":"RtlDecodeSystemPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":892912,"/size":224,"@id":"RtlDestroyAtomTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893104,"/size":224,"@id":"RtlDestroyAtomTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531708,"/size":128,"@id":"RtlpFreeActivationContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394160,"/size":468,"@id":"RtlpGenerateInheritAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328484,"/size":100,"@id":"RtlpHpTagFree"}

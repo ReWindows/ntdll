@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":73004,"/size":624,"@id":"LdrpLoadDllInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":952908,"/size":40,"@id":"Normalization__GuessCharCountBySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600320,"/size":712,"@id":"RtlDebugFreeHeap"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866416,"/size":128,"@id":"RtlLookupFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":926524,"/size":492,"@id":"RtlpCopyLegacyContextAmd64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866608,"/size":128,"@id":"RtlLookupFunctionTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":926716,"/size":492,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358144,"/size":116,"@id":"RtlpHeapListCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365564,"/size":412,"@id":"RtlpHpSegSegmentAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173344,"/size":1968,"@id":"RtlpHpVsChunkSplit"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39360,"/size":304,"@id":"TppTimerpExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40340,"/size":396,"@id":"TppWorkCallbackPrologRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708936,"/size":33,"@id":"TppWorkerThread$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701808,"/size":80,"@id":"_get_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701792,"/size":96,"@id":"_get_fpsr"}

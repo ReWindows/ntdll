@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":442944,"/size":48,"@id":"LdrQueryProcessModuleInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825376,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825568,"/size":96,"@id":"LdrVerifyImageMatchesChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59952,"/size":264,"@id":"LdrpMapViewOfSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681248,"/size":32,"@id":"NtCreateJobSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685824,"/size":32,"@id":"NtQueryInformationAtom"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689248,"/size":32,"@id":"NtSignalAndWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681232,"/size":32,"@id":"NtCreateJobSet"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685808,"/size":32,"@id":"NtQueryInformationAtom"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689232,"/size":32,"@id":"NtSignalAndWaitForSingleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401952,"/size":64,"@id":"RtlCopySid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":464,"@id":"RtlCreateMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322384,"/size":96,"@id":"RtlNumberOfSetBitsUlongPtr"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":496092,"/size":100,"@id":"RtlpFunctionAddressTableEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195380,"/size":300,"@id":"RtlpGetCachedPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964136,"/size":160,"@id":"RtlpMuiRegCreateStringPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862132,"/size":106,"@id":"RtlpPlaceActivationContextOnLiveList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862324,"/size":106,"@id":"RtlpPlaceActivationContextOnLiveList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185280,"/size":96,"@id":"TppWorkCallbackEpilog"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317336,"/size":12,"@id":"ValidateOptionalString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":624288,"/size":1096,"@id":"sin"}
