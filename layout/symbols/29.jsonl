@@ -1,10 +1,10 @@
-{"/rva":1284928,"/size":0,"/vaddr":6443735872,"@id":"??_C@_0DD@MHHHEDI@Heap?5block?5at?5?$CFp?5has?5corrupted?5P@"}
+{"/rva":1284944,"/size":0,"/vaddr":6443735888,"@id":"??_C@_0DD@MHHHEDI@Heap?5block?5at?5?$CFp?5has?5corrupted?5P@"}
 {"/rva":1190384,"/size":0,"/vaddr":6443641328,"@id":"??_C@_1BI@LLJGJDCD@?$AAM?$AAS?$AAC?$AAO?$AAR?$AAE?$AAE?$AA?4?$AAD?$AAL?$AAL?$AA?$AA@"}
-{"/rva":1285912,"/size":0,"/vaddr":6443736856,"@id":"??_C@_1CE@DBBJFFBK@?$AAr?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAb?$AAr?$AAo?$AAk?$AAe?$AAr?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":1285928,"/size":0,"/vaddr":6443736872,"@id":"??_C@_1CE@DBBJFFBK@?$AAr?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAb?$AAr?$AAo?$AAk?$AAe?$AAr?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":1165504,"/size":0,"/vaddr":6443616448,"@id":"??_C@_1HK@BCFBOMIG@?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?5?$AAP?$AAa?$AAn?$AAe?$AAl?$AA?2?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?2?$AAM?$AAu?$AAi?$AAC?$AAa?$AAc?$AAh?$AAe?$AAd?$AA?2@"}
 {"/rva":1167840,"/size":0,"/vaddr":6443618784,"@id":"??_C@_1IG@IDLMENCF@?$AAC?$AAl?$AAe?$AAa?$AAn?$AAu?$AAp?$AA?5?$AAG?$AAr?$AAo?$AAu?$AAp?$AA?$AA?$AAI?$AAO?$AA?$AA?$AAA?$AAl?$AAp?$AAc?$AA?$AA?$AAP?$AAo?$AAo?$AAl?$AA?$AA?$AAT?$AAi?$AAm?$AAe?$AAr@"}
-{"/rva":1455216,"/size":0,"/vaddr":6443906160,"@id":"EtwpRegistrationSequence"}
-{"/rva":1467200,"/size":0,"/vaddr":6443918144,"@id":"InitRegistryInfoCritSect"}
+{"/rva":1455212,"/size":0,"/vaddr":6443906156,"@id":"EtwpRegistrationSequence"}
+{"/rva":1467168,"/size":0,"/vaddr":6443918112,"@id":"InitRegistryInfoCritSect"}
 {"/rva":555776,"/size":48,"/vaddr":6443006720,"@id":"LdrQueryInLoadOrderModuleList"}
 {"/rva":157076,"/size":76,"/vaddr":6442608020,"@id":"LdrpAllocateFileNameBufferIfNeeded"}
 {"/procedure_size":36,"/rva":687860,"/size":36,"/vaddr":6443138804,"@id":"LdrpAllocateTls$filt$0"}
@@ -21,7 +21,7 @@
 {"/rva":427516,"/size":340,"/vaddr":6442878460,"@id":"RtlpHpSegContextCompact"}
 {"/rva":1070780,"/size":176,"/vaddr":6443521724,"@id":"RtlpLogHeapSubSegmentAllocCached"}
 {"/rva":511504,"/size":488,"/vaddr":6442962448,"@id":"RtlpQueryExtendedInformationHeap"}
-{"/rva":1467568,"/size":0,"/vaddr":6443918512,"@id":"RtlpTpIoDllNotificationCookie"}
+{"/rva":1467536,"/size":0,"/vaddr":6443918480,"@id":"RtlpTpIoDllNotificationCookie"}
 {"/rva":1117672,"/size":188,"/vaddr":6443568616,"@id":"SbpResolveBasedOnName"}
 {"/rva":207360,"/size":64,"/vaddr":6442658304,"@id":"TpWaitForJobNotification"}
 {"/rva":659600,"/size":32,"/vaddr":6443110544,"@id":"ZwCreateProfileEx"}
