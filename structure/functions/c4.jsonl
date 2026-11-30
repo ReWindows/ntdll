@@ -8,7 +8,7 @@
 {"@id":"NtSetWnfProcessNotificationEvent","symbol_ids":["NtSetWnfProcessNotificationEvent","ZwSetWnfProcessNotificationEvent"]}
 {"@id":"OpenGlobalizationUserSettingsKey","symbol_ids":["OpenGlobalizationUserSettingsKey"]}
 {"@id":"RtlAcquirePebLock","symbol_ids":["RtlAcquirePebLock"]}
-{"@id":"RtlDebugWalkHeap$filt$0","symbol_ids":["RtlDebugWalkHeap$filt$0"]}
+{"@id":"RtlDebugWalkHeap$filt$0","symbol_ids":["RtlDebugWalkHeap$filt$0","RtlpHpHeapHandleError$filt$0","RtlpHpSegGetDescriptorValidateSafe$filt$0"]}
 {"@id":"RtlRunEncodeUnicodeString","symbol_ids":["RtlRunEncodeUnicodeString"]}
 {"@id":"RtlpDecrementWnfSerializationGroup","symbol_ids":["RtlpDecrementWnfSerializationGroup"]}
 {"@id":"RtlpGetDefaultTrustSubjectContext","symbol_ids":["RtlpGetDefaultTrustSubjectContext"]}
