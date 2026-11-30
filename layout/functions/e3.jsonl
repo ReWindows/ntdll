@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":518688,"/size":320,"@id":"RtlDuplicateUnicodeString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67632,"/size":192,"@id":"RtlGetSystemTimePrecise"}
-{"/cfg_edges":[],"/instructions":[],"/rva":988096,"/size":16,"@id":"RtlResetRtlTranslations"}
-{"/cfg_edges":[],"/instructions":[],"/rva":957720,"/size":312,"@id":"RtlResetStackOverflow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":988160,"/size":16,"@id":"RtlResetRtlTranslations"}
+{"/cfg_edges":[],"/instructions":[],"/rva":957784,"/size":312,"@id":"RtlResetStackOverflow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545424,"/size":496,"@id":"RtlVerifyVersionInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426844,"/size":93,"@id":"RtlWideCharArrayCopyStringWorker"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77356,"/size":1608,"@id":"RtlpCombineAcls"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":407916,"/size":88,"@id":"RtlpHpLargeWalkHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214040,"/size":520,"@id":"RtlpHpSegPageRangeShrink"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7756,"/size":228,"@id":"RtlpWow64OpenThreadProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679440,"/size":32,"@id":"XRestoreSHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687872,"/size":384,"@id":"__memset_spec_avx_ermsb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679504,"/size":32,"@id":"XRestoreSHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687936,"/size":384,"@id":"__memset_spec_avx_ermsb"}
