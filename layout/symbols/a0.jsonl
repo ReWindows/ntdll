@@ -1,11 +1,11 @@
 {"/rva":1247656,"/size":0,"/vaddr":6443698600,"@id":"??_C@_0CP@JAFLHHOF@RTL?3?5ERROR_MR_MID_NOT_FOUND?5is?5@"}
-{"/rva":1324384,"/size":0,"/vaddr":6443775328,"@id":"??_C@_1DC@IJLHIGKN@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt@"}
+{"/rva":1324368,"/size":0,"/vaddr":6443775312,"@id":"??_C@_1DC@IJLHIGKN@?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt@"}
 {"/rva":501056,"/size":100,"/vaddr":6442952000,"@id":"AlpcRegisterCompletionListWorkerThread"}
 {"/rva":581520,"/size":32,"/vaddr":6443032464,"@id":"AlpcUnregisterCompletionList"}
 {"/rva":35788,"/size":408,"/vaddr":6442486732,"@id":"EtwpCreateFile"}
 {"/rva":43048,"/size":1024,"/vaddr":6442493992,"@id":"EtwpInitLoggerContext"}
 {"/rva":583268,"/size":816,"/vaddr":6443034212,"@id":"EtwpTraceUmEvent"}
-{"/procedure_size":29,"/rva":704932,"/size":29,"/vaddr":6443155876,"@id":"LdrShutdownThread$fin$1"}
+{"/procedure_size":29,"/rva":704740,"/size":29,"/vaddr":6443155684,"@id":"LdrShutdownThread$fin$1"}
 {"/rva":1551856,"/size":0,"/vaddr":6444002800,"@id":"LdrpForkConditionVariable"}
 {"/rva":503668,"/size":96,"/vaddr":6442954612,"@id":"LdrpInitializationComplete"}
 {"/rva":9340,"/size":132,"/vaddr":6442460284,"@id":"LdrpValidateIntegrityContinuity"}
@@ -18,9 +18,9 @@
 {"/rva":552864,"/size":64,"/vaddr":6443003808,"@id":"RtlLocateLegacyContext"}
 {"/rva":558976,"/size":16,"/vaddr":6443009920,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/rva":564880,"/size":32,"/vaddr":6443015824,"@id":"RtlSetBit"}
-{"/rva":1060076,"/size":556,"/vaddr":6443511020,"@id":"RtlpCheckBusyBlockTail"}
+{"/rva":1059260,"/size":556,"/vaddr":6443510204,"@id":"RtlpCheckBusyBlockTail"}
 {"/rva":46076,"/size":388,"/vaddr":6442497020,"@id":"RtlpCheckRelativeDrive"}
-{"/rva":1135000,"/size":48,"/vaddr":6443585944,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/rva":1134184,"/size":48,"/vaddr":6443585128,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/rva":568976,"/size":0,"/vaddr":6443019920,"@id":"SwitchedRtlGetVersion_Current"}
-{"/procedure_size":30,"/rva":706381,"/size":30,"/vaddr":6443157325,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/rva":1170336,"/size":280,"/vaddr":6443621280,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/procedure_size":30,"/rva":706189,"/size":30,"/vaddr":6443157133,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/rva":1169520,"/size":280,"/vaddr":6443620464,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
