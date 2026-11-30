@@ -4,7 +4,7 @@
 {"/rva":1107264,"/size":0,"/vaddr":6443558208,"@id":"??_C@_0FP@MHJEMPFN@Walking?5the?5import?5tables?5of?5the@"}
 {"/rva":1098856,"/size":0,"/vaddr":6443549800,"@id":"??_C@_1CA@FOECMPGO@?$AAV?$AAS?$AA_?$AAV?$AAE?$AAR?$AAS?$AAI?$AAO?$AAN?$AA_?$AAI?$AAN?$AAF?$AAO?$AA?$AA@"}
 {"/rva":435284,"/size":620,"/vaddr":6442886228,"@id":"CountUTF8ToUnicode"}
-{"/rva":1076880,"/size":153,"/vaddr":6443527824,"@id":"ResCSegmentPopulate"}
+{"/rva":1077088,"/size":153,"/vaddr":6443528032,"@id":"ResCSegmentPopulate"}
 {"/rva":163264,"/size":196,"/vaddr":6442614208,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/rva":174336,"/size":468,"/vaddr":6442625280,"@id":"RtlFindActivationContextSectionGuid"}
 {"/rva":558640,"/size":28,"/vaddr":6443009584,"@id":"RtlGetExtendedFeaturesMask"}
@@ -14,9 +14,9 @@
 {"/rva":457208,"/size":104,"/vaddr":6442908152,"@id":"RtlpAllocateAtomTableEntry"}
 {"/rva":1158224,"/size":0,"/vaddr":6443609168,"@id":"RtlpRunTable"}
 {"/rva":1388744,"/size":0,"/vaddr":6443839688,"@id":"RtlpTpIoTree"}
-{"/procedure_size":64,"/rva":990677,"/size":64,"/vaddr":6443441621,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
+{"/procedure_size":64,"/rva":990885,"/size":64,"/vaddr":6443441829,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/rva":61112,"/size":356,"/vaddr":6442512056,"@id":"SbpDetermineDllContext"}
 {"/rva":547132,"/size":148,"/vaddr":6442998076,"@id":"TppCritResetThread"}
-{"/rva":684432,"/size":32,"/vaddr":6443135376,"@id":"ZwAlpcRevokeSecurityContext"}
-{"/rva":681120,"/size":32,"/vaddr":6443132064,"@id":"ZwImpersonateClientOfPort"}
+{"/rva":684448,"/size":32,"/vaddr":6443135392,"@id":"ZwAlpcRevokeSecurityContext"}
+{"/rva":681136,"/size":32,"/vaddr":6443132080,"@id":"ZwImpersonateClientOfPort"}
 {"/rva":631168,"/size":208,"/vaddr":6443082112,"@id":"mbstowcs"}
