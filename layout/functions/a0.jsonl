@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35788,"/size":408,"@id":"EtwpCreateFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43048,"/size":1024,"@id":"EtwpInitLoggerContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583764,"/size":816,"@id":"EtwpTraceUmEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705316,"/size":29,"@id":"LdrShutdownThread$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705380,"/size":29,"@id":"LdrShutdownThread$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504148,"/size":96,"@id":"LdrpInitializationComplete"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9340,"/size":132,"@id":"LdrpValidateIntegrityContinuity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573344,"/size":160,"@id":"PssNtQuerySnapshot"}
@@ -15,9 +15,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":553344,"/size":64,"@id":"RtlLocateLegacyContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559456,"/size":16,"@id":"RtlRemoveVectoredExceptionHandler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565360,"/size":32,"@id":"RtlSetBit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1060652,"/size":556,"@id":"RtlpCheckBusyBlockTail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1061052,"/size":556,"@id":"RtlpCheckBusyBlockTail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46076,"/size":388,"@id":"RtlpCheckRelativeDrive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1135704,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1136104,"/size":48,"@id":"RtlpGetHeapInterceptorIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569456,"/size":16,"@id":"SwitchedRtlGetVersion_Current"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706765,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1171040,"/size":280,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706829,"/size":30,"@id":"TpReleaseCleanupGroupMembers$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1171440,"/size":280,"@id":"Xp10ValidateFrameHeaderAndFillParameters"}

@@ -1,4 +1,4 @@
-{"/rva":1366184,"/size":0,"/vaddr":6443817128,"@id":"??_C@_0BB@GKGFCBGK@PseudoTagEntries@"}
+{"/rva":1366216,"/size":0,"/vaddr":6443817160,"@id":"??_C@_0BB@GKGFCBGK@PseudoTagEntries@"}
 {"/rva":1257608,"/size":0,"/vaddr":6443708552,"@id":"??_C@_0BC@EEALMMAA@LdrpRelocateImage@"}
 {"/rva":1327064,"/size":0,"/vaddr":6443778008,"@id":"??_C@_0BF@FNOHIELI@RegisterEventSourceW@"}
 {"/rva":1339816,"/size":0,"/vaddr":6443790760,"@id":"??_C@_1CO@GNDGOBAE@?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAA?$AAu?$AAd?$AAi?$AAt@"}
@@ -11,15 +11,15 @@
 {"/rva":559052,"/size":132,"/vaddr":6443009996,"@id":"EtwpTrackRegBinaryInfo"}
 {"/rva":1550776,"/size":0,"/vaddr":6444001720,"@id":"LdrpCreateActCtxLanguageW"}
 {"/rva":1548288,"/size":0,"/vaddr":6443999232,"@id":"LdrpWorkCompleteEvent"}
-{"/rva":675792,"/size":0,"/vaddr":6443126736,"@id":"NtAlpcQueryInformationMessage"}
-{"/rva":679440,"/size":0,"/vaddr":6443130384,"@id":"NtGetNextProcess"}
-{"/rva":1106632,"/size":104,"/vaddr":6443557576,"@id":"RtlControlStackTraceDataBase"}
+{"/rva":675888,"/size":0,"/vaddr":6443126832,"@id":"NtAlpcQueryInformationMessage"}
+{"/rva":679536,"/size":0,"/vaddr":6443130480,"@id":"NtGetNextProcess"}
+{"/rva":1107032,"/size":104,"/vaddr":6443557976,"@id":"RtlControlStackTraceDataBase"}
 {"/rva":549552,"/size":144,"/vaddr":6443000496,"@id":"RtlInitializeHeapGC"}
 {"/rva":495340,"/size":284,"/vaddr":6442946284,"@id":"RtlpFreeActivationContextStackFrame"}
 {"/rva":218872,"/size":52,"/vaddr":6442669816,"@id":"RtlpGetStackLimits"}
 {"/rva":508248,"/size":360,"/vaddr":6442959192,"@id":"RtlpOpenImageFileOptionsKeyEx"}
-{"/rva":698608,"/size":80,"/vaddr":6443149552,"@id":"RtlpTpWorkCallbackXfgThunk"}
+{"/rva":698704,"/size":48,"/vaddr":6443149648,"@id":"RtlpTpWorkCallbackXfgThunk"}
 {"/rva":322292,"/size":40,"/vaddr":6442773236,"@id":"SbGetContextDetailsById"}
-{"/rva":957348,"/size":940,"/vaddr":6443408292,"@id":"WerEscalationLazyInit"}
-{"/rva":1154616,"/size":972,"/vaddr":6443605560,"@id":"Xp10BuildAndWriteHuffmanEncodings"}
+{"/rva":957748,"/size":940,"/vaddr":6443408692,"@id":"WerEscalationLazyInit"}
+{"/rva":1155016,"/size":972,"/vaddr":6443605960,"@id":"Xp10BuildAndWriteHuffmanEncodings"}
 {"/rva":652384,"/size":96,"/vaddr":6443103328,"@id":"swscanf_s"}
