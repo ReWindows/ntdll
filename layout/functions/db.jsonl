@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21504,"/size":268,"@id":"EtwpAllocateTraceBufferPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654256,"/size":64,"@id":"ExpInterlockedPushEntrySList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654240,"/size":64,"@id":"ExpInterlockedPushEntrySList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845936,"/size":16,"@id":"LdrGetFailureData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":851844,"/size":268,"@id":"LdrpLogImportRedirectionTelemetry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871212,"/size":40,"@id":"LdrpOverrideExportSuppression"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641216,"/size":32,"@id":"NtOpenEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653552,"/size":32,"@id":"NtUnloadKey2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638800,"/size":16,"@id":"NtdllHkINLPCWPRETSTRUCT_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638400,"/size":16,"@id":"NtdllMessageWindowProc_W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":508672,"/size":64,"@id":"RtlInitializeGenericTable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641200,"/size":32,"@id":"NtOpenEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653536,"/size":32,"@id":"NtUnloadKey2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638784,"/size":16,"@id":"NtdllHkINLPCWPRETSTRUCT_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638384,"/size":16,"@id":"NtdllMessageWindowProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508656,"/size":64,"@id":"RtlInitializeGenericTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75408,"/size":96,"@id":"RtlMapGenericMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":944800,"/size":480,"@id":"RtlQueryCriticalSectionOwner"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229952,"/size":1072,"@id":"RtlRbInsertNodeEx"}
@@ -15,5 +15,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1096216,"/size":152,"@id":"RtlpHpSegPageRangeComputeLargePageCost"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24416,"/size":44,"@id":"RtlpMuiRegFreeLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183872,"/size":96,"@id":"SbGetContextDetailsByGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":626220,"/size":2416,"@id":"_input_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":585008,"/size":272,"@id":"bsearch_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626204,"/size":2416,"@id":"_input_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584992,"/size":272,"@id":"bsearch_s"}

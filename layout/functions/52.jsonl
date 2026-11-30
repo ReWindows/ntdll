@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":543008,"/size":80,"@id":"AlpcRegisterCompletionList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":344128,"/size":640,"@id":"CountUnicodeToUTF8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":518416,"/size":64,"@id":"LdrSetDefaultDllDirectories"}
-{"/cfg_edges":[],"/instructions":[],"/rva":642640,"/size":32,"@id":"NtAlertResumeThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639392,"/size":32,"@id":"NtDeviceIoControlFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":647376,"/size":32,"@id":"NtLoadEnclaveData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640672,"/size":32,"@id":"NtOpenThreadTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639296,"/size":32,"@id":"NtWaitForSingleObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":542992,"/size":80,"@id":"AlpcRegisterCompletionList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344112,"/size":640,"@id":"CountUnicodeToUTF8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518400,"/size":64,"@id":"LdrSetDefaultDllDirectories"}
+{"/cfg_edges":[],"/instructions":[],"/rva":642624,"/size":32,"@id":"NtAlertResumeThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639376,"/size":32,"@id":"NtDeviceIoControlFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647360,"/size":32,"@id":"NtLoadEnclaveData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640656,"/size":32,"@id":"NtOpenThreadTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639280,"/size":32,"@id":"NtWaitForSingleObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":959040,"/size":632,"@id":"RtlNumberOfSetBitsInRange"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1035040,"/size":531,"@id":"RtlWow64PushCrossProcessWorkOntoWorkList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1055808,"/size":40,"@id":"RtlpHpStackDbFreeRoutine"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1060504,"/size":740,"@id":"RtlpLocateRelatedBlocks"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1012804,"/size":636,"@id":"RtlpOpenAndMapCustomCultureFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223360,"/size":80,"@id":"RtlpWaitCouldDeadlock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522112,"/size":80,"@id":"TpSetPoolMaxThreadsSoftLimit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522096,"/size":80,"@id":"TpSetPoolMaxThreadsSoftLimit"}

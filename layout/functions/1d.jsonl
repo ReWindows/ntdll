@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":916688,"/size":80,"@id":"DbgPrintReturnControlC"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24572,"/size":228,"@id":"EtwpInsertGuidEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570736,"/size":272,"@id":"LdrResRelease"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570480,"/size":112,"@id":"LdrSetMUICacheType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570720,"/size":272,"@id":"LdrResRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570464,"/size":112,"@id":"LdrSetMUICacheType"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113648,"/size":1856,"@id":"LdrpHandleProtectedDelayload"}
-{"/cfg_edges":[],"/instructions":[],"/rva":364032,"/size":1180,"@id":"LdrpSetAlternateResourceModuleHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364016,"/size":1180,"@id":"LdrpSetAlternateResourceModuleHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676716,"/size":29,"@id":"LdrpTouchThreadStack$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639456,"/size":32,"@id":"NtRemoveIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382432,"/size":80,"@id":"RtlComputeCrc32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":639440,"/size":32,"@id":"NtRemoveIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382416,"/size":80,"@id":"RtlComputeCrc32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1070646,"/size":39,"@id":"RtlDebugGetUserInfoHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153808,"/size":1456,"@id":"RtlDosSearchPath_Ustr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1078020,"/size":144,"@id":"RtlHpInitializeHeapManager"}
@@ -14,5 +14,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":281008,"/size":20,"@id":"RtlpHpSegLfhVsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261248,"/size":48,"@id":"RtlpHpStackLoggingEnabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1042848,"/size":1388,"@id":"RtlpMuiRegLoadLicInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523732,"/size":76,"@id":"TpDereferenceGlobalPool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575056,"/size":464,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523716,"/size":76,"@id":"TpDereferenceGlobalPool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575040,"/size":464,"@id":"__C_specific_handler"}

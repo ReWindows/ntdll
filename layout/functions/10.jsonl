@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1020612,"/size":68,"@id":"CanComposeHangul"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1103696,"/size":204,"@id":"EtwpGetUmProcessImageInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":677887,"/size":27,"@id":"LdrFlushAlternateResourceModules$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":638288,"/size":16,"@id":"NtdllMenuWndProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":570240,"/size":100,"@id":"RtlDeleteRegistryValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638272,"/size":16,"@id":"NtdllMenuWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":570224,"/size":100,"@id":"RtlDeleteRegistryValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105776,"/size":136,"@id":"RtlLockHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93256,"/size":100,"@id":"RtlStringCchLengthW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":949696,"/size":1312,"@id":"RtlpConvertRelativeToAbsoluteSecurityAttribute"}
@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":240,"@id":"RtlpLoadUserUIByPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1001736,"/size":360,"@id":"RtlpPushPageDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226684,"/size":492,"@id":"TppCleanupGroupMemberDestroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":576224,"/size":32,"@id":"_atoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579644,"/size":84,"@id":"_vscprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576208,"/size":32,"@id":"_atoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579628,"/size":84,"@id":"_vscprintf_helper"}

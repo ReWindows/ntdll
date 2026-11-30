@@ -1,7 +1,7 @@
 {"/rva":1194792,"/size":0,"/vaddr":6443645736,"@id":"??_C@_1CK@HJEBELMK@?$AAH?$AAe?$AAa?$AAd?$AA?5?$AAM?$AAo?$AAu?$AAn?$AAt?$AAe?$AAd?$AA?5?$AAD?$AAi@"}
 {"/rva":1467860,"/size":0,"/vaddr":6443918804,"@id":"AVrfpDebug"}
 {"/rva":840736,"/size":112,"/vaddr":6443291680,"@id":"DbgUiIssueRemoteBreakin"}
-{"/rva":654128,"/size":48,"/vaddr":6443105072,"@id":"DebugPrompt"}
+{"/rva":654112,"/size":48,"/vaddr":6443105056,"@id":"DebugPrompt"}
 {"/rva":1107624,"/size":92,"/vaddr":6443558568,"@id":"EtwpShutdownCompression"}
 {"/rva":1108276,"/size":188,"/vaddr":6443559220,"@id":"EtwpWriteRemainingCompressedData"}
 {"/procedure_size":29,"/rva":674349,"/size":29,"/vaddr":6443125293,"@id":"LdrShutdownProcess$fin$1"}
@@ -14,13 +14,13 @@
 {"/rva":192672,"/size":128,"/vaddr":6442643616,"@id":"RtlDetermineDosPathNameType_U"}
 {"/procedure_size":278,"/rva":77832,"/size":278,"/vaddr":6442528776,"@id":"RtlGetNeutralFallback"}
 {"/rva":134400,"/size":96,"/vaddr":6442585344,"@id":"RtlInitializeExtendedContext"}
-{"/rva":534160,"/size":96,"/vaddr":6442985104,"@id":"RtlIsElevatedRid"}
+{"/rva":534144,"/size":96,"/vaddr":6442985088,"@id":"RtlIsElevatedRid"}
 {"/rva":948752,"/size":64,"/vaddr":6443399696,"@id":"RtlSetInformationAcl"}
 {"/procedure_size":53,"/rva":170248,"/size":53,"/vaddr":6442621192,"@id":"RtlUnicodeStringValidateSrcWorker"}
 {"/rva":1459056,"/size":0,"/vaddr":6443910000,"@id":"RtlpExeSearchPath"}
 {"/rva":290512,"/size":884,"/vaddr":6442741456,"@id":"RtlpHpSegPageRangeCommit"}
 {"/rva":317256,"/size":164,"/vaddr":6442768200,"@id":"RtlpHpSegSegmentInitialize"}
 {"/rva":1038072,"/size":216,"/vaddr":6443489016,"@id":"RtlpMuiRegAddLanguageByName"}
-{"/rva":651408,"/size":32,"/vaddr":6443102352,"@id":"ZwSecureConnectPort"}
-{"/rva":610848,"/size":260,"/vaddr":6443061792,"@id":"_pow_special"}
-{"/rva":619648,"/size":48,"/vaddr":6443070592,"@id":"sprintf_s"}
+{"/rva":651392,"/size":32,"/vaddr":6443102336,"@id":"ZwSecureConnectPort"}
+{"/rva":610832,"/size":260,"/vaddr":6443061776,"@id":"_pow_special"}
+{"/rva":619632,"/size":48,"/vaddr":6443070576,"@id":"sprintf_s"}
