@@ -1,7 +1,7 @@
 {"/rva":1272272,"/size":0,"/vaddr":6443723216,"@id":"??_C@_0BD@GNGEMOED@LdrpResolveDllName@"}
 {"/rva":1382880,"/size":0,"/vaddr":6443833824,"@id":"??_C@_0ED@NELNFADP@Second?5initialization?5stack?5tra@"}
 {"/rva":1416112,"/size":0,"/vaddr":6443867056,"@id":"??_C@_0EM@FJLCOGDC@RtlpGetBitState?$CILookupTable?0?5?$CIU@"}
-{"/rva":976620,"/size":224,"/vaddr":6443427564,"@id":"LdrpArmProcessRelocation"}
+{"/rva":976844,"/size":224,"/vaddr":6443427788,"@id":"LdrpArmProcessRelocation"}
 {"/rva":964876,"/size":568,"/vaddr":6443415820,"@id":"LdrpCnvrtShortToLongFileName"}
 {"/rva":1590304,"/size":0,"/vaddr":6444041248,"@id":"LdrpHeap"}
 {"/rva":446100,"/size":756,"/vaddr":6442897044,"@id":"LdrpInitializeNode"}
@@ -13,13 +13,13 @@
 {"/rva":126176,"/size":136,"/vaddr":6442577120,"@id":"RtlpCreateProcessRegistryInfo"}
 {"/rva":405240,"/size":168,"/vaddr":6442856184,"@id":"RtlpIsSubSegmentReuseThresholdExceeded"}
 {"/rva":1585120,"/size":0,"/vaddr":6444036064,"@id":"RtlpPropStoreEntriesActiveCount"}
-{"/rva":1325320,"/size":0,"/vaddr":6443776264,"@id":"SecondsToStartOf1970"}
+{"/rva":1325336,"/size":0,"/vaddr":6443776280,"@id":"SecondsToStartOf1970"}
 {"/rva":1593993,"/size":0,"/vaddr":6444044937,"@id":"VSMEnclaveProvidersRegistered"}
 {"/rva":652480,"/size":32,"/vaddr":6443103424,"@id":"ZwDuplicateObject"}
 {"/rva":659056,"/size":32,"/vaddr":6443110000,"@id":"ZwIsUILanguageComitted"}
 {"/rva":659632,"/size":32,"/vaddr":6443110576,"@id":"ZwMapViewOfSectionEx"}
 {"/rva":651392,"/size":32,"/vaddr":6443102336,"@id":"ZwWaitForMultipleObjects32"}
 {"/rva":650816,"/size":32,"/vaddr":6443101760,"@id":"ZwWriteFile"}
-{"/rva":1235500,"/size":112,"/vaddr":6443686444,"@id":"_AppendStandardOverlayFilePath"}
-{"/rva":1128740,"/size":204,"/vaddr":6443579684,"@id":"_RtlpMuiRegInitAnyLanguage"}
+{"/rva":1235724,"/size":112,"/vaddr":6443686668,"@id":"_AppendStandardOverlayFilePath"}
+{"/rva":1128964,"/size":204,"/vaddr":6443579908,"@id":"_RtlpMuiRegInitAnyLanguage"}
 {"/rva":1284168,"/size":0,"/vaddr":6443735112,"@id":"__real@3e21eeb69037ab78"}

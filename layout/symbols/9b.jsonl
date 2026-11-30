@@ -2,7 +2,7 @@
 {"/rva":1378304,"/size":0,"/vaddr":6443829248,"@id":"??_C@_0EO@HNPDHLBL@SXS?3?5Assembly?5storage?5root?5loca@"}
 {"/rva":1361404,"/size":0,"/vaddr":6443812348,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
 {"/rva":1273488,"/size":0,"/vaddr":6443724432,"@id":"??_C@_19PBHPHAE@?$AA?$CF?$AA?$CF?$AA?$CF?$AAu@"}
-{"/rva":1324200,"/size":0,"/vaddr":6443775144,"@id":"??_C@_1BM@LGINBDBN@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAe?$AAs?$AA?5?$AAX@"}
+{"/rva":1324216,"/size":0,"/vaddr":6443775160,"@id":"??_C@_1BM@LGINBDBN@?$AAX?$AAb?$AAo?$AAx?$AA?5?$AAS?$AAe?$AAr?$AAi?$AAe?$AAs?$AA?5?$AAX@"}
 {"/rva":555888,"/size":16,"/vaddr":6443006832,"@id":"AlpcMaxAllowedMessageLength"}
 {"/rva":307744,"/size":176,"/vaddr":6442758688,"@id":"EtwpRegisterTpNotificationOnce"}
 {"/rva":650976,"/size":0,"/vaddr":6443101920,"@id":"NtSetInformationThread"}
@@ -11,15 +11,15 @@
 {"/rva":91840,"/size":192,"/vaddr":6442542784,"@id":"RtlEqualPrefixSid"}
 {"/rva":548848,"/size":208,"/vaddr":6442999792,"@id":"RtlFindUnicodeSubstring"}
 {"/rva":521264,"/size":64,"/vaddr":6442972208,"@id":"RtlGetGroupSecurityDescriptor"}
-{"/rva":1036368,"/size":176,"/vaddr":6443487312,"@id":"RtlIoDecodeMemIoResource"}
+{"/rva":1036592,"/size":176,"/vaddr":6443487536,"@id":"RtlIoDecodeMemIoResource"}
 {"/rva":411108,"/size":276,"/vaddr":6442862052,"@id":"RtlpHpVaMgrRangeCoalesce"}
-{"/rva":1142276,"/size":140,"/vaddr":6443593220,"@id":"RtlpLogHeapAffinityManagerEnable"}
+{"/rva":1142500,"/size":140,"/vaddr":6443593444,"@id":"RtlpLogHeapAffinityManagerEnable"}
 {"/rva":1595672,"/size":0,"/vaddr":6444046616,"@id":"RtlpPropStoreLock"}
 {"/rva":931308,"/size":84,"/vaddr":6443382252,"@id":"RtlpSetProcessBacktraces"}
 {"/rva":1579088,"/size":0,"/vaddr":6444030032,"@id":"RtlpUnloadEventTraceExSize"}
 {"/rva":1250368,"/size":0,"/vaddr":6443701312,"@id":"TppSimplepTaskVFuncs"}
 {"/rva":217216,"/size":3084,"/vaddr":6442668160,"@id":"TppWorkerThread"}
-{"/rva":1127384,"/size":76,"/vaddr":6443578328,"@id":"ValidateRegistrLangType"}
+{"/rva":1127608,"/size":76,"/vaddr":6443578552,"@id":"ValidateRegistrLangType"}
 {"/rva":654096,"/size":32,"/vaddr":6443105040,"@id":"ZwAlertThread"}
 {"/rva":658928,"/size":32,"/vaddr":6443109872,"@id":"ZwInitializeNlsFiles"}
 {"/rva":1484272,"/size":0,"/vaddr":6443935216,"@id":"_setjmpexused"}

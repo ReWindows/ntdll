@@ -9,7 +9,7 @@
 {"/rva":652992,"/size":0,"/vaddr":6443103936,"@id":"NtApphelpCacheControl"}
 {"/rva":655824,"/size":0,"/vaddr":6443106768,"@id":"NtCopyFileChunk"}
 {"/rva":657168,"/size":0,"/vaddr":6443108112,"@id":"NtCreateUserProcess"}
-{"/rva":1184692,"/size":100,"/vaddr":6443635636,"@id":"RtlHpHeapManagerStart"}
+{"/rva":1184916,"/size":100,"/vaddr":6443635860,"@id":"RtlHpHeapManagerStart"}
 {"/rva":182160,"/size":32,"/vaddr":6442633104,"@id":"RtlIsCriticalSectionLockedByThread"}
 {"/rva":424800,"/size":36,"/vaddr":6442875744,"@id":"RtlPushFrame"}
 {"/rva":872576,"/size":48,"/vaddr":6443323520,"@id":"RtlQueryThreadProfiling"}
@@ -18,7 +18,7 @@
 {"/rva":1586000,"/size":0,"/vaddr":6444036944,"@id":"RtlpDynamicFunctionTableLock"}
 {"/rva":396304,"/size":176,"/vaddr":6442847248,"@id":"RtlpFcStartSubscriptionManager"}
 {"/rva":412680,"/size":140,"/vaddr":6442863624,"@id":"RtlpHpLfhBucketAllocateSlot"}
-{"/rva":1204460,"/size":156,"/vaddr":6443655404,"@id":"TppETWCallbackStop"}
+{"/rva":1204684,"/size":156,"/vaddr":6443655628,"@id":"TppETWCallbackStop"}
 {"/rva":953376,"/size":16,"/vaddr":6443404320,"@id":"WinSqmEventEnabled"}
 {"/rva":582672,"/size":32,"/vaddr":6443033616,"@id":"WinSqmStartSqmOptinListener"}
 {"/rva":663952,"/size":32,"/vaddr":6443114896,"@id":"ZwSetInformationDebugObject"}

@@ -1,6 +1,6 @@
 {"/rva":1369000,"/size":0,"/vaddr":6443819944,"@id":"??_C@_1BK@HPELFPNB@?$AAH?$AAa?$AAn?$AAd?$AAl?$AAe?$AAT?$AAr?$AAa?$AAc?$AAe?$AAs@"}
-{"/rva":1299400,"/size":0,"/vaddr":6443750344,"@id":"??_C@_1CG@HMNDLOFD@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
-{"/rva":1300864,"/size":0,"/vaddr":6443751808,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":1299416,"/size":0,"/vaddr":6443750360,"@id":"??_C@_1CG@HMNDLOFD@?$AAC?$AAo?$AAm?$AAm?$AAo?$AAn?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi@"}
+{"/rva":1300880,"/size":0,"/vaddr":6443751824,"@id":"??_C@_1IG@HDHPCFON@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":339024,"/size":960,"/vaddr":6442789968,"@id":"EvtIntReportEventWorker"}
 {"/rva":185688,"/size":292,"/vaddr":6442636632,"@id":"LdrpPrepareModuleForExecution"}
 {"/rva":662128,"/size":0,"/vaddr":6443113072,"@id":"NtQuerySystemEnvironmentValue"}
@@ -9,10 +9,10 @@
 {"/rva":1253448,"/size":0,"/vaddr":6443704392,"@id":"RtlDecompressBufferProcs"}
 {"/rva":179148,"/size":112,"/vaddr":6442630092,"@id":"RtlInsertInvertedFunctionTable"}
 {"/rva":547536,"/size":48,"/vaddr":6442998480,"@id":"RtlIsThreadWithinLoaderCallout"}
-{"/rva":1038544,"/size":128,"/vaddr":6443489488,"@id":"RtlMultipleAllocateHeap"}
+{"/rva":1038768,"/size":128,"/vaddr":6443489712,"@id":"RtlMultipleAllocateHeap"}
 {"/rva":670832,"/size":96,"/vaddr":6443121776,"@id":"RtlRaiseExceptionForReturnAddressHijack"}
-{"/rva":1127152,"/size":232,"/vaddr":6443578096,"@id":"RtlpRefreshCachedUILanguage"}
-{"/rva":1107080,"/size":212,"/vaddr":6443558024,"@id":"RtlpStdExtendUpperWatermark"}
+{"/rva":1127376,"/size":232,"/vaddr":6443578320,"@id":"RtlpRefreshCachedUILanguage"}
+{"/rva":1107304,"/size":212,"/vaddr":6443558248,"@id":"RtlpStdExtendUpperWatermark"}
 {"/rva":1250384,"/size":0,"/vaddr":6443701328,"@id":"TppSimplepCleanupGroupMemberVFuncs"}
 {"/rva":953472,"/size":16,"/vaddr":6443404416,"@id":"WinSqmSetDWORD64"}
 {"/rva":652192,"/size":32,"/vaddr":6443103136,"@id":"ZwOpenFile"}

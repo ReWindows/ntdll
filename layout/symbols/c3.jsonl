@@ -2,7 +2,7 @@
 {"/rva":1288800,"/size":0,"/vaddr":6443739744,"@id":"??_C@_0CI@GODKKFBD@Failed?5to?5open?5?$CFwZ?5with?5status?5@"}
 {"/rva":1271744,"/size":0,"/vaddr":6443722688,"@id":"??_C@_1DI@KINILAEE@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAG?$AAe?$AAt?$AAM?$AAa?$AAp?$AAp?$AAi@"}
 {"/rva":1381728,"/size":0,"/vaddr":6443832672,"@id":"??_C@_1EC@EOGKALAO@?$AAL?$AAd?$AAr?$AAp?$AAR?$AAe?$AAs?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAR?$AAe@"}
-{"/rva":1300448,"/size":0,"/vaddr":6443751392,"@id":"??_C@_1HG@GFIGAPAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1300464,"/size":0,"/vaddr":6443751408,"@id":"??_C@_1HG@GFIGAPAF@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":1594256,"/size":0,"/vaddr":6444045200,"@id":"AVrfpHandleTraces"}
 {"/rva":667072,"/size":0,"/vaddr":6443118016,"@id":"KiUserExceptionDispatch"}
 {"/rva":1589056,"/size":0,"/vaddr":6444040000,"@id":"LdrpFailureData"}
@@ -11,12 +11,12 @@
 {"/rva":659728,"/size":0,"/vaddr":6443110672,"@id":"NtNotifyChangeDirectoryFile"}
 {"/rva":196560,"/size":96,"/vaddr":6442647504,"@id":"ProviderHandleLookup"}
 {"/rva":564208,"/size":48,"/vaddr":6443015152,"@id":"RtlClearBit"}
-{"/rva":1066472,"/size":756,"/vaddr":6443517416,"@id":"RtlDebugCreateHeap"}
-{"/rva":1043872,"/size":548,"/vaddr":6443494816,"@id":"RtlpExtendedHeapInformationWorkerThread"}
-{"/rva":1106608,"/size":16,"/vaddr":6443557552,"@id":"RtlpGetStackTraceAddress"}
+{"/rva":1066696,"/size":756,"/vaddr":6443517640,"@id":"RtlDebugCreateHeap"}
+{"/rva":1044096,"/size":548,"/vaddr":6443495040,"@id":"RtlpExtendedHeapInformationWorkerThread"}
+{"/rva":1106832,"/size":16,"/vaddr":6443557776,"@id":"RtlpGetStackTraceAddress"}
 {"/rva":1676352,"/size":0,"/vaddr":6444127296,"@id":"RtlpUnwindHistoryTable"}
-{"/rva":1181868,"/size":2408,"/vaddr":6443632812,"@id":"RtlpXfgTlLogFailure"}
-{"/rva":1203308,"/size":164,"/vaddr":6443654252,"@id":"TppExceptionFilter"}
+{"/rva":1182092,"/size":2408,"/vaddr":6443633036,"@id":"RtlpXfgTlLogFailure"}
+{"/rva":1203532,"/size":164,"/vaddr":6443654476,"@id":"TppExceptionFilter"}
 {"/rva":648968,"/size":260,"/vaddr":6443099912,"@id":"TppQueryMaximumGroupCount"}
 {"/rva":1691656,"/size":0,"/vaddr":6444142600,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":587472,"/size":48,"/vaddr":6443038416,"@id":"_itow"}

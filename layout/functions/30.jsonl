@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":580068,"/size":460,"@id":"LdrpCorInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689942,"/size":63,"@id":"LdrpInitializeNode$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478928,"/size":328,"@id":"RtlActivateActivationContextEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1084928,"/size":112,"@id":"RtlComputeLfnChecksum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1085152,"/size":112,"@id":"RtlComputeLfnChecksum"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527664,"/size":80,"@id":"RtlContinueLongJump"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487968,"/size":240,"@id":"RtlNtStatusToDosErrorNoTeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545376,"/size":12,"@id":"RtlNumberGenericTableElements"}
@@ -17,6 +17,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":943600,"/size":32,"@id":"RtlQueueApcWow64Thread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507584,"/size":96,"@id":"RtlpDeleteData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326736,"/size":212,"@id":"RtlpInitializeWnf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":996396,"/size":356,"@id":"RtlpValidLabelSubjectContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":996620,"/size":356,"@id":"RtlpValidLabelSubjectContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600416,"/size":48,"@id":"longjmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874660,"/size":244,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}
