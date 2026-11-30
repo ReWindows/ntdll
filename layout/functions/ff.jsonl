@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1472880,"/size":27,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":894016,"/size":1552,"@id":"LdrResGetRCConfig"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1014092,"/size":116,"@id":"LdrpCompareServiceChecksum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1443936,"/size":32,"@id":"NtCallEnclave"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1446208,"/size":32,"@id":"NtDeleteDriverEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1448192,"/size":32,"@id":"NtMakePermanentObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440624,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1451936,"/size":32,"@id":"NtRollbackEnlistment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1443952,"/size":32,"@id":"NtCallEnclave"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1446224,"/size":32,"@id":"NtDeleteDriverEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1448208,"/size":32,"@id":"NtMakePermanentObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440640,"/size":32,"@id":"NtReplyWaitReceivePortEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451952,"/size":32,"@id":"NtRollbackEnlistment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1030656,"/size":224,"@id":"RtlAreBitsSet"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1367104,"/size":112,"@id":"RtlCompressBufferXp10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1367120,"/size":112,"@id":"RtlCompressBufferXp10"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609248,"/size":160,"@id":"RtlExpandEnvironmentStrings_U"}
 {"/cfg_edges":[],"/instructions":[],"/rva":964096,"/size":100,"@id":"RtlSetDaclSecurityDescriptor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":638464,"/size":548,"@id":"RtlWaitForWnfMetaNotification"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":453496,"/size":196,"@id":"RtlpLogHeapContractEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466124,"/size":340,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707936,"/size":464,"@id":"_RtlpMuiRegAddNeutralLanguage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1197264,"/size":32,"@id":"_ultow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1197280,"/size":32,"@id":"_ultow"}

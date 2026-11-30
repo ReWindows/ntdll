@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":934376,"/size":312,"@id":"LdrpHandleUnprotectedDelayLoad"}
 {"/cfg_edges":[],"/instructions":[],"/rva":620416,"/size":548,"@id":"LdrpIsVerifierActivationFilterMatched"}
 {"/cfg_edges":[],"/instructions":[],"/rva":925440,"/size":368,"@id":"LdrpLogVerifyAlternateResourceModuleWithServiceChecksumFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1444352,"/size":32,"@id":"NtCompareSigningLevels"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1439856,"/size":32,"@id":"NtEnumerateValueKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449728,"/size":32,"@id":"NtPulseEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1454272,"/size":32,"@id":"NtTraceControl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1182416,"/size":32,"@id":"NtdllpReallocateStringRoutine"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1444368,"/size":32,"@id":"NtCompareSigningLevels"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1439872,"/size":32,"@id":"NtEnumerateValueKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449744,"/size":32,"@id":"NtPulseEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1454288,"/size":32,"@id":"NtTraceControl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1182432,"/size":32,"@id":"NtdllpReallocateStringRoutine"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1020048,"/size":48,"@id":"RtlCheckForOrphanedCriticalSections"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469152,"/size":52,"@id":"RtlCreateUnicodeString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475895,"/size":39,"@id":"RtlDebugFreeHeap$fin$1"}
@@ -17,5 +17,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":555388,"/size":156,"@id":"RtlUnlockProcessHeapOnProcessTerminate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131504,"/size":3296,"@id":"RtlUnwindEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79472,"/size":156,"@id":"RtlpExtendFrontEndUsageArray"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1419168,"/size":64,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1404492,"/size":272,"@id":"_tr_stored_block"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1419184,"/size":64,"@id":"TpCallbackReleaseSemaphoreOnCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1404508,"/size":272,"@id":"_tr_stored_block"}

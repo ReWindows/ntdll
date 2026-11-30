@@ -10,8 +10,8 @@
 {"/rva":16464,"/size":464,"/vaddr":6442467408,"@id":"LdrpDrainWorkQueue"}
 {"/procedure_size":29,"/rva":1473200,"/size":29,"/vaddr":6443924144,"@id":"LdrpLoadDependentModuleInternal$fin$0"}
 {"/rva":1902288,"/size":0,"/vaddr":6444353232,"@id":"LdrpWorkQueue"}
-{"/rva":1449568,"/size":0,"/vaddr":6443900512,"@id":"NtPrivilegeObjectAuditAlarm"}
-{"/rva":1452480,"/size":0,"/vaddr":6443903424,"@id":"NtSetDefaultUILanguage"}
+{"/rva":1449584,"/size":0,"/vaddr":6443900528,"@id":"NtPrivilegeObjectAuditAlarm"}
+{"/rva":1452496,"/size":0,"/vaddr":6443903440,"@id":"NtSetDefaultUILanguage"}
 {"/rva":1125152,"/size":48,"/vaddr":6443576096,"@id":"RtlGetSecurityDescriptorRMControl"}
 {"/rva":123232,"/size":736,"/vaddr":6442574176,"@id":"RtlRaiseException"}
 {"/procedure_size":114,"/rva":1480388,"/size":114,"/vaddr":6443931332,"@id":"RtlReportExceptionEx$fin$0"}
@@ -24,9 +24,9 @@
 {"/rva":645200,"/size":228,"/vaddr":6443096144,"@id":"RtlpInitRandomExVector"}
 {"/rva":866284,"/size":64,"/vaddr":6443317228,"@id":"RtlpUnregisterLockedMemoryZone"}
 {"/rva":820236,"/size":292,"/vaddr":6443271180,"@id":"RtlpWow64SelectSystem32PathInternal"}
-{"/rva":1442624,"/size":32,"/vaddr":6443893568,"@id":"ZwAddBootEntry"}
-{"/rva":1446720,"/size":32,"/vaddr":6443897664,"@id":"ZwEnumerateTransactionObject"}
-{"/rva":1447360,"/size":32,"/vaddr":6443898304,"@id":"ZwGetDevicePowerState"}
+{"/rva":1442640,"/size":32,"/vaddr":6443893584,"@id":"ZwAddBootEntry"}
+{"/rva":1446736,"/size":32,"/vaddr":6443897680,"@id":"ZwEnumerateTransactionObject"}
+{"/rva":1447376,"/size":32,"/vaddr":6443898320,"@id":"ZwGetDevicePowerState"}
 {"/rva":1983264,"/size":0,"/vaddr":6444434208,"@id":"g_LdrpWow64SuspendLocalProcess"}
-{"/procedure_size":154,"/rva":1207968,"/size":154,"/vaddr":6443658912,"@id":"sin_piby4"}
-{"/rva":1220624,"/size":112,"/vaddr":6443671568,"@id":"wcsncat"}
+{"/procedure_size":154,"/rva":1207984,"/size":154,"/vaddr":6443658928,"@id":"sin_piby4"}
+{"/rva":1220640,"/size":112,"/vaddr":6443671584,"@id":"wcsncat"}

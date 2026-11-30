@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243824,"/size":80,"@id":"EtwEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1480001,"/size":30,"@id":"LdrVerifyImageMatchesChecksumEx$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28212,"/size":84,"@id":"LdrpUnmapModule"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1449664,"/size":32,"@id":"NtPropagationFailed"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440496,"/size":32,"@id":"NtSetInformationFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1449680,"/size":32,"@id":"NtPropagationFailed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440512,"/size":32,"@id":"NtSetInformationFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217504,"/size":112,"@id":"RtlAcquireSRWLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1027296,"/size":736,"@id":"RtlCreateUserStack"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1009936,"/size":288,"@id":"RtlIpv6AddressToStringExA"}
@@ -11,9 +11,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1040880,"/size":32,"@id":"RtlTryAcquirePebLock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":824908,"/size":88,"@id":"RtlpDereferenceAtom"}
 {"/cfg_edges":[],"/instructions":[],"/rva":924272,"/size":76,"@id":"RtlpGetBlockInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1313524,"/size":356,"@id":"RtlpGetCompleteLanguageFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1313540,"/size":356,"@id":"RtlpGetCompleteLanguageFallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739564,"/size":132,"@id":"RtlpMuiRegCreateLanguageConfigList"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1002144,"/size":608,"@id":"TppCritSetThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1260400,"/size":16,"@id":"_flsbuf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1260416,"/size":16,"@id":"_flsbuf_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1463472,"/size":224,"@id":"strcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1219904,"/size":64,"@id":"wcscat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1219920,"/size":64,"@id":"wcscat"}

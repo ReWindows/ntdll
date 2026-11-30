@@ -7,8 +7,8 @@
 {"/rva":1155868,"/size":180,"/vaddr":6443606812,"@id":"LdrpMapDllPatchImage"}
 {"/rva":1904832,"/size":0,"/vaddr":6444355776,"@id":"LdrpOriginalAppPackagesPath"}
 {"/rva":1009248,"/size":120,"/vaddr":6443460192,"@id":"LdrpThreadTokenSetMainThreadToken"}
-{"/rva":1451200,"/size":0,"/vaddr":6443902144,"@id":"NtReadOnlyEnlistment"}
-{"/rva":1442368,"/size":0,"/vaddr":6443893312,"@id":"NtSetTimer"}
+{"/rva":1451216,"/size":0,"/vaddr":6443902160,"@id":"NtReadOnlyEnlistment"}
+{"/rva":1442384,"/size":0,"/vaddr":6443893328,"@id":"NtSetTimer"}
 {"/procedure_size":76,"/rva":1472544,"/size":76,"/vaddr":6443923488,"@id":"RtlCreateTimer$fin$1"}
 {"/rva":1145808,"/size":112,"/vaddr":6443596752,"@id":"RtlDestroyHandleTable"}
 {"/rva":931984,"/size":112,"/vaddr":6443382928,"@id":"RtlGetEnabledExtendedFeatures"}
@@ -17,8 +17,8 @@
 {"/rva":568044,"/size":356,"/vaddr":6443018988,"@id":"RtlpHpVsSubsegmentWalk"}
 {"/rva":705248,"/size":444,"/vaddr":6443156192,"@id":"RtlpMuiRegGetFallbackLanguageInfoByLangId"}
 {"/rva":936736,"/size":512,"/vaddr":6443387680,"@id":"RtlpSetupExtendedBlock"}
-{"/rva":1339600,"/size":32,"/vaddr":6443790544,"@id":"UserDiagnosticProviderCallback"}
-{"/rva":1446656,"/size":32,"/vaddr":6443897600,"@id":"ZwEnumerateDriverEntries"}
-{"/rva":1450592,"/size":32,"/vaddr":6443901536,"@id":"ZwQueryOpenSubKeys"}
-{"/rva":1359268,"/size":380,"/vaddr":6443810212,"@id":"_RtlpRemovePendingDeleteLanguages"}
+{"/rva":1339616,"/size":32,"/vaddr":6443790560,"@id":"UserDiagnosticProviderCallback"}
+{"/rva":1446672,"/size":32,"/vaddr":6443897616,"@id":"ZwEnumerateDriverEntries"}
+{"/rva":1450608,"/size":32,"/vaddr":6443901552,"@id":"ZwQueryOpenSubKeys"}
+{"/rva":1359284,"/size":380,"/vaddr":6443810228,"@id":"_RtlpRemovePendingDeleteLanguages"}
 {"/rva":489676,"/size":116,"/vaddr":6442940620,"@id":"_StartPathWithLongPathPrefixIfNeeded"}

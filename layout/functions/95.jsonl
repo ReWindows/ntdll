@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":789840,"/size":144,"@id":"LdrGetDllDirectory"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1260744,"/size":168,"@id":"LdrpAppxEtwGenericIntegrityFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1443808,"/size":32,"@id":"NtAlpcSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1445312,"/size":32,"@id":"NtCreatePort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1445824,"/size":32,"@id":"NtCreateTokenEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1451520,"/size":32,"@id":"NtRemoveProcessDebug"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1260760,"/size":168,"@id":"LdrpAppxEtwGenericIntegrityFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1443824,"/size":32,"@id":"NtAlpcSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1445328,"/size":32,"@id":"NtCreatePort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1445840,"/size":32,"@id":"NtCreateTokenEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1451536,"/size":32,"@id":"NtRemoveProcessDebug"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531312,"/size":944,"@id":"RtlCreateAndSetSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1122640,"/size":32,"@id":"RtlFlsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":971680,"/size":32,"@id":"RtlPopFrame"}
@@ -16,4 +16,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1121444,"/size":1004,"@id":"RtlpMUIEnumerateFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269440,"/size":312,"@id":"TpReleaseWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327888,"/size":192,"@id":"TppWorkCancelPendingCallbacks"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1257836,"/size":81,"@id":"_whiteout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1257852,"/size":81,"@id":"_whiteout"}

@@ -3,12 +3,12 @@
 {"/rva":1658784,"/size":0,"/vaddr":6444109728,"@id":"??_C@_1CA@EOGMNDBN@?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk@"}
 {"/rva":1909928,"/size":0,"/vaddr":6444360872,"@id":"AVrfpEnabledSystemWide"}
 {"/rva":796776,"/size":284,"/vaddr":6443247720,"@id":"EtwpAddInstanceIdToLogFileName"}
-{"/rva":1260680,"/size":44,"/vaddr":6443711624,"@id":"ExecuteHotpatchTestRuntimeFunction"}
-{"/rva":1454976,"/size":0,"/vaddr":6443905920,"@id":"ExpInterlockedPopEntrySList"}
+{"/rva":1260696,"/size":44,"/vaddr":6443711640,"@id":"ExecuteHotpatchTestRuntimeFunction"}
+{"/rva":1454992,"/size":0,"/vaddr":6443905936,"@id":"ExpInterlockedPopEntrySList"}
 {"/rva":1912592,"/size":0,"/vaddr":6444363536,"@id":"Feature_Servicing_LoaderSnapsBuffer__private_featureState"}
 {"/rva":859936,"/size":800,"/vaddr":6443310880,"@id":"LdrpBuildSystem32FileName"}
 {"/rva":54608,"/size":1804,"/vaddr":6442505552,"@id":"LdrpLogDelayLoadTrigger"}
-{"/rva":1447360,"/size":0,"/vaddr":6443898304,"@id":"NtGetDevicePowerState"}
+{"/rva":1447376,"/size":0,"/vaddr":6443898320,"@id":"NtGetDevicePowerState"}
 {"/rva":832688,"/size":128,"/vaddr":6443283632,"@id":"PssNtDuplicateSnapshot"}
 {"/rva":1015184,"/size":48,"/vaddr":6443466128,"@id":"RtlDeleteSecurityObject"}
 {"/rva":963072,"/size":752,"/vaddr":6443414016,"@id":"RtlFindClearRuns"}
@@ -19,8 +19,8 @@
 {"/procedure_size":27,"/rva":1477456,"/size":27,"/vaddr":6443928400,"@id":"RtlpSetProcUserMachineLangList$fin$0"}
 {"/rva":1885968,"/size":0,"/vaddr":6444336912,"@id":"RtlpTempBlocks"}
 {"/rva":1483200,"/size":128,"/vaddr":6443934144,"@id":"ScpCfgValidateUserCallTargetES"}
-{"/rva":1446688,"/size":32,"/vaddr":6443897632,"@id":"ZwEnumerateSystemEnvironmentValuesEx"}
-{"/rva":1451424,"/size":32,"/vaddr":6443902368,"@id":"ZwReleaseKeyedEvent"}
+{"/rva":1446704,"/size":32,"/vaddr":6443897648,"@id":"ZwEnumerateSystemEnvironmentValuesEx"}
+{"/rva":1451440,"/size":32,"/vaddr":6443902384,"@id":"ZwReleaseKeyedEvent"}
 {"/rva":1519384,"/size":0,"/vaddr":6443970328,"@id":"__guard_eh_cont_table"}
 {"/rva":1600040,"/size":0,"/vaddr":6444050984,"@id":"__real@3fb5555555555557"}
 {"/rva":1545200,"/size":0,"/vaddr":6443996144,"@id":"szDaylightBias"}

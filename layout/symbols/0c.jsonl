@@ -8,11 +8,11 @@
 {"/procedure_size":94,"/rva":1480031,"/size":94,"/vaddr":6443930975,"@id":"LdrVerifyImageMatchesChecksumEx$fin$3"}
 {"/rva":41968,"/size":208,"/vaddr":6442492912,"@id":"LdrpLogDllState"}
 {"/rva":920940,"/size":196,"/vaddr":6443371884,"@id":"LdrpReleaseTlsEntry"}
-{"/rva":1439408,"/size":0,"/vaddr":6443890352,"@id":"NtCallbackReturn"}
-{"/rva":1445344,"/size":0,"/vaddr":6443896288,"@id":"NtCreatePrivateNamespace"}
-{"/rva":1454688,"/size":0,"/vaddr":6443905632,"@id":"NtWaitForAlertByThreadId"}
+{"/rva":1439424,"/size":0,"/vaddr":6443890368,"@id":"NtCallbackReturn"}
+{"/rva":1445360,"/size":0,"/vaddr":6443896304,"@id":"NtCreatePrivateNamespace"}
+{"/rva":1454704,"/size":0,"/vaddr":6443905648,"@id":"NtWaitForAlertByThreadId"}
 {"/rva":962672,"/size":80,"/vaddr":6443413616,"@id":"RtlIsDosDeviceName_U"}
-{"/rva":1298416,"/size":96,"/vaddr":6443749360,"@id":"RtlResetMemoryBlockLookaside"}
+{"/rva":1298432,"/size":96,"/vaddr":6443749376,"@id":"RtlResetMemoryBlockLookaside"}
 {"/rva":60912,"/size":176,"/vaddr":6442511856,"@id":"RtlSetBits"}
 {"/rva":1120304,"/size":192,"/vaddr":6443571248,"@id":"RtlpComputeSearchPath"}
 {"/rva":523664,"/size":1216,"/vaddr":6442974608,"@id":"RtlpGenerateInheritedAce"}
@@ -22,7 +22,7 @@
 {"/rva":1054352,"/size":192,"/vaddr":6443505296,"@id":"RtlpHpLfhContextTlsCleanup"}
 {"/rva":401536,"/size":1072,"/vaddr":6442852480,"@id":"RtlpHpSegPageRangeCoalesce"}
 {"/rva":1495680,"/size":48,"/vaddr":6443946624,"@id":"ScpCfgICallHandler_ES"}
-{"/rva":1444544,"/size":32,"/vaddr":6443895488,"@id":"ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
-{"/rva":1446272,"/size":32,"/vaddr":6443897216,"@id":"ZwDeleteKey"}
-{"/rva":1202688,"/size":32,"/vaddr":6443653632,"@id":"_wtol"}
+{"/rva":1444560,"/size":32,"/vaddr":6443895504,"@id":"ZwConvertBetweenAuxiliaryCounterAndPerformanceCounter"}
+{"/rva":1446288,"/size":32,"/vaddr":6443897232,"@id":"ZwDeleteKey"}
+{"/rva":1202704,"/size":32,"/vaddr":6443653648,"@id":"_wtol"}
 {"/rva":1983176,"/size":0,"/vaddr":6444434120,"@id":"g_pfnSE_ShimDllLoaded"}

@@ -5,12 +5,12 @@
 {"/rva":1117856,"/size":108,"/vaddr":6443568800,"@id":"LdrpInitializeHotPatching"}
 {"/rva":1983008,"/size":0,"/vaddr":6444433952,"@id":"LdrpMrdataHeap"}
 {"/procedure_size":26,"/rva":1478619,"/size":26,"/vaddr":6443929563,"@id":"LdrpProcessDetachNode$fin$1"}
-{"/rva":1448032,"/size":0,"/vaddr":6443898976,"@id":"NtLoadKeyEx"}
+{"/rva":1448048,"/size":0,"/vaddr":6443898992,"@id":"NtLoadKeyEx"}
 {"/rva":324512,"/size":876,"/vaddr":6442775456,"@id":"RtlDeactivateActivationContextUnsafeFast"}
 {"/procedure_size":26,"/rva":1471539,"/size":26,"/vaddr":6443922483,"@id":"RtlDeleteTimer$fin$1"}
 {"/rva":1112000,"/size":84,"/vaddr":6443562944,"@id":"RtlGetExePath"}
 {"/rva":641456,"/size":224,"/vaddr":6443092400,"@id":"RtlQueryWnfStateDataWithExplicitScope"}
-{"/rva":1305360,"/size":112,"/vaddr":6443756304,"@id":"RtlSetAllBitsEx"}
+{"/rva":1305376,"/size":112,"/vaddr":6443756320,"@id":"RtlSetAllBitsEx"}
 {"/rva":687604,"/size":512,"/vaddr":6443138548,"@id":"RtlpFindActivationContextSection_FillOutReturnedData"}
 {"/rva":1025096,"/size":200,"/vaddr":6443476040,"@id":"RtlpHpFindImageNameInList"}
 {"/rva":1906016,"/size":0,"/vaddr":6444356960,"@id":"RtlpHpHeapVaCallbacksRegistrar"}
@@ -20,5 +20,5 @@
 {"/rva":266160,"/size":0,"/vaddr":6442717104,"@id":"TppAlpcpCallbackEpilog"}
 {"/rva":1902760,"/size":0,"/vaddr":6444353704,"@id":"UseWOW64"}
 {"/rva":1142416,"/size":16,"/vaddr":6443593360,"@id":"WinSqmSetEscalationInfo"}
-{"/rva":1441360,"/size":32,"/vaddr":6443892304,"@id":"ZwDuplicateToken"}
-{"/rva":1218224,"/size":48,"/vaddr":6443669168,"@id":"strtolX"}
+{"/rva":1441376,"/size":32,"/vaddr":6443892320,"@id":"ZwDuplicateToken"}
+{"/rva":1218240,"/size":48,"/vaddr":6443669184,"@id":"strtolX"}

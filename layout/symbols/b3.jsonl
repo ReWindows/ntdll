@@ -10,12 +10,12 @@
 {"/rva":325456,"/size":260,"/vaddr":6442776400,"@id":"LdrpDereferenceModule"}
 {"/rva":927312,"/size":412,"/vaddr":6443378256,"@id":"LdrpLogMapAndVerifyResourceFileFailure"}
 {"/rva":1901400,"/size":0,"/vaddr":6444352344,"@id":"LdrpPathLock"}
-{"/rva":1441968,"/size":0,"/vaddr":6443892912,"@id":"NtCreateFile"}
-{"/rva":1454048,"/size":0,"/vaddr":6443904992,"@id":"NtSuspendThread"}
+{"/rva":1441984,"/size":0,"/vaddr":6443892928,"@id":"NtCreateFile"}
+{"/rva":1454064,"/size":0,"/vaddr":6443905008,"@id":"NtSuspendThread"}
 {"/procedure_size":70,"/rva":1473120,"/size":70,"/vaddr":6443924064,"@id":"RtlAnsiStringToUnicodeString$fin$0"}
 {"/rva":669680,"/size":832,"/vaddr":6443120624,"@id":"RtlDeriveCapabilitySidsFromName"}
 {"/rva":887424,"/size":80,"/vaddr":6443338368,"@id":"RtlFlsGetValue2"}
-{"/rva":1456736,"/size":32,"/vaddr":6443907680,"@id":"RtlPrefetchMemoryNonTemporal"}
+{"/rva":1456752,"/size":32,"/vaddr":6443907696,"@id":"RtlPrefetchMemoryNonTemporal"}
 {"/rva":1151088,"/size":32,"/vaddr":6443602032,"@id":"RtlUpdateClonedSRWLock"}
 {"/procedure_size":66,"/rva":1467884,"/size":66,"/vaddr":6443918828,"@id":"RtlpActivateLowFragmentationHeap$fin$0"}
 {"/rva":1111460,"/size":540,"/vaddr":6443562404,"@id":"RtlpCrackActivationContextStringSectionHeader"}
@@ -25,5 +25,5 @@
 {"/rva":945440,"/size":96,"/vaddr":6443396384,"@id":"RtlpHpQueryVA"}
 {"/rva":1512096,"/size":0,"/vaddr":6443963040,"@id":"SlashSystem32SlashString"}
 {"/rva":1901216,"/size":0,"/vaddr":6444352160,"@id":"TppNumberNodes"}
-{"/rva":1439632,"/size":32,"/vaddr":6443890576,"@id":"ZwReplyPort"}
+{"/rva":1439648,"/size":32,"/vaddr":6443890592,"@id":"ZwReplyPort"}
 {"/rva":1598848,"/size":0,"/vaddr":6444049792,"@id":"__real@3fa5555555555555"}

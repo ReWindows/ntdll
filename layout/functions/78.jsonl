@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1275856,"/size":16,"@id":"DbgQueryDebugFilterState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1275872,"/size":16,"@id":"DbgQueryDebugFilterState"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853344,"/size":560,"@id":"LdrLoadEnclaveModule"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779684,"/size":1708,"@id":"Normalization__IsNormalized"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1444320,"/size":32,"@id":"NtCompareObjects"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1380000,"/size":112,"@id":"RtlCompressBufferLz4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1444336,"/size":32,"@id":"NtCompareObjects"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1380016,"/size":112,"@id":"RtlCompressBufferLz4"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9728,"/size":84,"@id":"RtlDoesFileExists_UEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":645796,"/size":40,"@id":"RtlIsAnyDebuggerPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822912,"/size":528,"@id":"RtlQueryAtomInAtomTable"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":568880,"/size":208,"@id":"RtlpHpVsChunkSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781392,"/size":448,"@id":"RtlpValidateAsciiStd3AndLength"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1470576,"/size":24,"@id":"TppPoolpReferenceGlobalPool$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1240048,"/size":24,"@id":"_matherr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1202720,"/size":16,"@id":"abs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1399636,"/size":468,"@id":"crc32_sse42_simd_"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1240064,"/size":24,"@id":"_matherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1202736,"/size":16,"@id":"abs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1399652,"/size":468,"@id":"crc32_sse42_simd_"}

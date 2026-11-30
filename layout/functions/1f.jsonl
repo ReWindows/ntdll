@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":246512,"/size":1232,"@id":"EtwpProviderArrivalCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440816,"/size":32,"@id":"NtQueryPerformanceCounter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440832,"/size":32,"@id":"NtQueryPerformanceCounter"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1035232,"/size":688,"@id":"RtlCreateQueryDebugBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1135680,"/size":16,"@id":"RtlSetBitEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1181432,"/size":372,"@id":"RtlStackDbStackRemove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1181448,"/size":372,"@id":"RtlStackDbStackRemove"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1011584,"/size":192,"@id":"RtlTestAndPublishWnfStateData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1475248,"/size":70,"@id":"RtlUnicodeStringToAnsiString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":599920,"/size":124,"@id":"RtlpGetBlockSizeEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449192,"/size":168,"@id":"RtlpHpLfhSubsegmentFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1183152,"/size":108,"@id":"RtlpHpStackTraceHeapGetContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1183168,"/size":108,"@id":"RtlpHpStackTraceHeapGetContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208544,"/size":1760,"@id":"RtlpHpTagFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1154948,"/size":176,"@id":"RtlpLogHeapCommit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":886896,"/size":528,"@id":"RtlpTimeFieldsToTimeNoLeapSeconds"}
@@ -15,4 +15,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":942352,"/size":144,"@id":"TppETWPoolClose"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906096,"/size":784,"@id":"TppJobpExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1507344,"/size":16,"@id":"_guard_check_icall$thunk$15021643654165956172"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1397464,"/size":116,"@id":"flush_pending"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1397480,"/size":116,"@id":"flush_pending"}

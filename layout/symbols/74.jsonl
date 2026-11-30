@@ -6,13 +6,13 @@
 {"/rva":565164,"/size":128,"/vaddr":6443016108,"@id":"?ChunkAllocate@?$RTL_BINARY_ARRAY@URTLP_FLS_CALLBACK_ENTRY@@$07$03@@SAPEAURTL_BINARY_ARRAY_CHUNK@1@PEAU1@K@Z"}
 {"/rva":1112236,"/size":152,"/vaddr":6443563180,"@id":"EtwpIsPrivateLoggerOn"}
 {"/rva":1902328,"/size":0,"/vaddr":6444353272,"@id":"LdrpTlsHeap"}
-{"/rva":1445248,"/size":0,"/vaddr":6443896192,"@id":"NtCreatePagingFile"}
-{"/rva":1447008,"/size":0,"/vaddr":6443897952,"@id":"NtFlushProcessWriteBuffers"}
-{"/rva":1441872,"/size":0,"/vaddr":6443892816,"@id":"NtResumeThread"}
-{"/rva":1452512,"/size":0,"/vaddr":6443903456,"@id":"NtSetDriverEntryOrder"}
-{"/rva":1306112,"/size":16,"/vaddr":6443757056,"@id":"RtlBarrierForDelete"}
+{"/rva":1445264,"/size":0,"/vaddr":6443896208,"@id":"NtCreatePagingFile"}
+{"/rva":1447024,"/size":0,"/vaddr":6443897968,"@id":"NtFlushProcessWriteBuffers"}
+{"/rva":1441888,"/size":0,"/vaddr":6443892832,"@id":"NtResumeThread"}
+{"/rva":1452528,"/size":0,"/vaddr":6443903472,"@id":"NtSetDriverEntryOrder"}
+{"/rva":1306128,"/size":16,"/vaddr":6443757072,"@id":"RtlBarrierForDelete"}
 {"/procedure_size":39,"/rva":1476045,"/size":39,"/vaddr":6443926989,"@id":"RtlDebugSizeHeap$fin$1"}
-{"/rva":1334096,"/size":304,"/vaddr":6443785040,"@id":"RtlEthernetStringToAddressA"}
+{"/rva":1334112,"/size":304,"/vaddr":6443785056,"@id":"RtlEthernetStringToAddressA"}
 {"/rva":994656,"/size":144,"/vaddr":6443445600,"@id":"RtlHpHeapManagerInitialize"}
 {"/rva":596592,"/size":84,"/vaddr":6443047536,"@id":"RtlInitUnicodeStringEx"}
 {"/rva":1042704,"/size":300,"/vaddr":6443493648,"@id":"RtlSidHashLookup"}
@@ -20,5 +20,5 @@
 {"/rva":1885864,"/size":0,"/vaddr":6444336808,"@id":"RtlpGlobalTagHeap"}
 {"/rva":953424,"/size":224,"/vaddr":6443404368,"@id":"RtlpHpStackTraceRemoveStack"}
 {"/rva":708716,"/size":244,"/vaddr":6443159660,"@id":"RtlpMuiRegGetLanguageSpec"}
-{"/rva":1440848,"/size":32,"/vaddr":6443891792,"@id":"ZwEnumerateKey"}
-{"/procedure_size":551,"/rva":1217604,"/size":551,"/vaddr":6443668548,"@id":"strtoxlX"}
+{"/rva":1440864,"/size":32,"/vaddr":6443891808,"@id":"ZwEnumerateKey"}
+{"/procedure_size":551,"/rva":1217620,"/size":551,"/vaddr":6443668564,"@id":"strtoxlX"}

@@ -12,13 +12,13 @@
 {"/rva":700568,"/size":232,"/vaddr":6443151512,"@id":"RtlpGetUserLocaleName"}
 {"/rva":440224,"/size":160,"/vaddr":6442891168,"@id":"RtlpHpLfhSubsegmentPrefetchRange"}
 {"/rva":1880256,"/size":0,"/vaddr":6444331200,"@id":"RtlpIsFlushRequired"}
-{"/rva":1339472,"/size":128,"/vaddr":6443790416,"@id":"RtlpLogSetLastWin32ErrorEvent"}
+{"/rva":1339488,"/size":128,"/vaddr":6443790432,"@id":"RtlpLogSetLastWin32ErrorEvent"}
 {"/rva":153712,"/size":224,"/vaddr":6442604656,"@id":"RtlpNotOwnerCriticalSection"}
 {"/rva":612360,"/size":808,"/vaddr":6443063304,"@id":"RtlpQueryPseudoEnvironmentVariable"}
 {"/rva":1907776,"/size":0,"/vaddr":6444358720,"@id":"RtlpRcuState"}
 {"/rva":852232,"/size":668,"/vaddr":6443303176,"@id":"RtlpSubSegmentDebugInitialize"}
 {"/rva":958108,"/size":220,"/vaddr":6443409052,"@id":"WerpEscalationIsWMRSendStringSet"}
-{"/rva":1179220,"/size":84,"/vaddr":6443630164,"@id":"WerpIsProcessNative"}
+{"/rva":1179236,"/size":84,"/vaddr":6443630180,"@id":"WerpIsProcessNative"}
 {"/rva":1680792,"/size":0,"/vaddr":6444131736,"@id":"__imp_NtClose"}
 {"/rva":1537296,"/size":0,"/vaddr":6443988240,"@id":"__xmm@00000000fffffff000000000fffffff0"}
-{"/rva":1229288,"/size":424,"/vaddr":6443680232,"@id":"_wchartodigit"}
+{"/rva":1229304,"/size":424,"/vaddr":6443680248,"@id":"_wchartodigit"}

@@ -8,13 +8,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":531248,"/size":64,"@id":"RtlCreateAcl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":765088,"/size":576,"@id":"RtlCutoverTimeToSystemTime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279024,"/size":176,"@id":"RtlDelete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1286416,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1286432,"/size":272,"@id":"RtlMapSecurityErrorToNtStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1006044,"/size":52,"@id":"RtlULongLongMult"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569088,"/size":240,"@id":"RtlpHpLargeAllocSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98576,"/size":368,"@id":"RtlpInitCodePageTables"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1292864,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1292880,"/size":96,"@id":"RtlpUnWaitCriticalSection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77380,"/size":196,"@id":"RtlpUpdateUCRIndexInsert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":958328,"/size":120,"@id":"SetAssertBufferPtrinPeb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":933248,"/size":160,"@id":"TppIopValidateIo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1200000,"/size":28,"@id":"_vscprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1393840,"/size":1596,"@id":"deflate_slow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1200016,"/size":28,"@id":"_vscprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1393856,"/size":1596,"@id":"deflate_slow"}

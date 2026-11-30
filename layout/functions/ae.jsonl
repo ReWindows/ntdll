@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":782924,"/size":52,"@id":"Normalization__GuessCharCountBySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":541500,"/size":728,"@id":"RtlDebugFreeHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131360,"/size":144,"@id":"RtlLookupFunctionTable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1188636,"/size":496,"@id":"RtlpCopyLegacyContextAmd64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1188652,"/size":496,"@id":"RtlpCopyLegacyContextAmd64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1110688,"/size":64,"@id":"RtlpFcChangeRegistrationCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443936,"/size":360,"@id":"RtlpHpSegSegmentAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408048,"/size":3312,"@id":"RtlpHpVsChunkSplit"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":239520,"/size":688,"@id":"TppTimerpExecuteCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325824,"/size":2064,"@id":"TppWorkCallbackPrologRelease"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1473383,"/size":33,"@id":"TppWorkerThread$filt$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1272848,"/size":176,"@id":"WerReportExceptionWorker"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1239936,"/size":16,"@id":"_get_fpsr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1272864,"/size":176,"@id":"WerReportExceptionWorker"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1239952,"/size":16,"@id":"_get_fpsr"}

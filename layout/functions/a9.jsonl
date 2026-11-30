@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":199504,"/size":3520,"@id":"EtwpAddLogHeaderToLogFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1292448,"/size":48,"@id":"Feature_Servicing_AutoBoostUsermodeHandleFixes__private_IsEnabledNoReportingNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1292464,"/size":48,"@id":"Feature_Servicing_AutoBoostUsermodeHandleFixes__private_IsEnabledNoReportingNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1479972,"/size":29,"@id":"LdrVerifyImageMatchesChecksumEx$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27540,"/size":72,"@id":"LdrpCompareModuleName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":845352,"/size":452,"@id":"LdrpFindLoadedDllByMappingFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":716224,"/size":1536,"@id":"LdrpMergeLangFallbackLists"}
 {"/cfg_edges":[],"/instructions":[],"/rva":822544,"/size":96,"@id":"NLS_UPCASE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440432,"/size":32,"@id":"NtQueryInformationThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1440688,"/size":32,"@id":"NtSetEventBoostPriority"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440448,"/size":32,"@id":"NtQueryInformationThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1440704,"/size":32,"@id":"NtSetEventBoostPriority"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1480919,"/size":39,"@id":"RtlDebugQueryTagHeap$fin$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1469920,"/size":30,"@id":"RtlDeregisterWaitEx$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588736,"/size":140,"@id":"RtlGetFullPathName_U"}
@@ -15,8 +15,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1146820,"/size":204,"@id":"RtlQueryVolumeDiskSpeedPolicy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":736352,"/size":64,"@id":"RtlValidSid"}
 {"/cfg_edges":[],"/instructions":[],"/rva":563152,"/size":376,"@id":"RtlpHpMetadataFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1191056,"/size":48,"@id":"UninitUser32Proc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1201472,"/size":144,"@id":"_wcsnset_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1208128,"/size":256,"@id":"fabs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1191072,"/size":48,"@id":"UninitUser32Proc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1201488,"/size":144,"@id":"_wcsnset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1208144,"/size":256,"@id":"fabs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":987752,"/size":172,"@id":"vDbgPrintExWithPrefixInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696844,"/size":144,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
