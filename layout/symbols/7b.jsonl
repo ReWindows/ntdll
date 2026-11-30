@@ -6,9 +6,9 @@
 {"/rva":1116528,"/size":0,"/vaddr":6443567472,"@id":"??_C@_1BBA@OHHIPMLA@?$AA?$CB?$AAP?$AAr?$AAo?$AAc?$AAe?$AAs?$AAs?$AA?$AA?$AAC?$AAS?$AAR?$AAS?$AAS?$AA?5?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AA?$AA?$AAL?$AAD?$AAR?$AA?5?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa@"}
 {"/rva":1214552,"/size":0,"/vaddr":6443665496,"@id":"??_C@_1BM@GGIHPLEN@?$AAR?$AAe?$AAd?$AAi?$AAr?$AAe?$AAc?$AAt?$AAe?$AAd?$AAK?$AAe?$AAy?$AA?$AA@"}
 {"/rva":520240,"/size":0,"/vaddr":6442971184,"@id":"LdrQueryImageFileExecutionOptionsEx"}
-{"/rva":1454648,"/size":0,"/vaddr":6443905592,"@id":"LdrpMrdataHeap"}
+{"/rva":1450552,"/size":0,"/vaddr":6443901496,"@id":"LdrpMrdataHeap"}
 {"/procedure_size":26,"/rva":709885,"/size":26,"/vaddr":6443160829,"@id":"LdrpProcessDetachNode$fin$1"}
-{"/rva":688992,"/size":0,"/vaddr":6443139936,"@id":"NtLoadKeyEx"}
+{"/rva":689008,"/size":0,"/vaddr":6443139952,"@id":"NtLoadKeyEx"}
 {"/rva":382488,"/size":196,"/vaddr":6442833432,"@id":"ResCGetRegistryLatestIndex"}
 {"/rva":100096,"/size":372,"/vaddr":6442551040,"@id":"RtlDeactivateActivationContextUnsafeFast"}
 {"/procedure_size":26,"/rva":715645,"/size":26,"/vaddr":6443166589,"@id":"RtlDeleteTimer$fin$1"}
@@ -20,7 +20,7 @@
 {"/rva":562120,"/size":456,"/vaddr":6443013064,"@id":"RtlpMuiRegValidateConfigNode"}
 {"/procedure_size":27,"/rva":719408,"/size":27,"/vaddr":6443170352,"@id":"RtlpTpIoDllLoaded$fin$0"}
 {"/rva":120768,"/size":32,"/vaddr":6442571712,"@id":"TppAlpcpCallbackEpilog"}
-{"/rva":1385152,"/size":0,"/vaddr":6443836096,"@id":"UseWOW64"}
+{"/rva":1381056,"/size":0,"/vaddr":6443832000,"@id":"UseWOW64"}
 {"/rva":555872,"/size":16,"/vaddr":6443006816,"@id":"WinSqmSetEscalationInfo"}
-{"/rva":683024,"/size":32,"/vaddr":6443133968,"@id":"ZwDuplicateToken"}
-{"/rva":638304,"/size":48,"/vaddr":6443089248,"@id":"strtolX"}
+{"/rva":683040,"/size":32,"/vaddr":6443133984,"@id":"ZwDuplicateToken"}
+{"/rva":638496,"/size":48,"/vaddr":6443089440,"@id":"strtolX"}

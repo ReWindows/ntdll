@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":900832,"/size":72,"@id":"LdrGetFileNameFromLoadAsDataTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719032,"/size":29,"@id":"LdrpCorInitialize$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515736,"/size":144,"@id":"LdrpSendShimEngineInitialNotifications"}
-{"/cfg_edges":[],"/instructions":[],"/rva":989088,"/size":268,"@id":"Normalization__AppendDecomposedChar"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683600,"/size":32,"@id":"NtReadRequestData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694464,"/size":32,"@id":"NtSuspendProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680640,"/size":16,"@id":"NtdllDispatchDefWindowProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680448,"/size":16,"@id":"NtdllStaticWndProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":989036,"/size":268,"@id":"Normalization__AppendDecomposedChar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683616,"/size":32,"@id":"NtReadRequestData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694480,"/size":32,"@id":"NtSuspendProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680656,"/size":16,"@id":"NtdllDispatchDefWindowProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680464,"/size":16,"@id":"NtdllStaticWndProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":1077264,"/size":224,"@id":"RtlAllocateMemoryBlockLookaside"}
 {"/cfg_edges":[],"/instructions":[],"/rva":533584,"/size":124,"@id":"RtlCheckHeldCriticalSections"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334736,"/size":92,"@id":"RtlDecodePointer"}

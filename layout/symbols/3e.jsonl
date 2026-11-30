@@ -9,7 +9,7 @@
 {"/rva":335288,"/size":84,"/vaddr":6442786232,"@id":"EtwpSynchronizeWithLogger"}
 {"/rva":473144,"/size":148,"/vaddr":6442924088,"@id":"LdrpBuildForwarderLink"}
 {"/rva":51752,"/size":120,"/vaddr":6442502696,"@id":"LdrpLogDllStateEx2"}
-{"/rva":681264,"/size":0,"/vaddr":6443132208,"@id":"NtReplyWaitReceivePort"}
+{"/rva":681280,"/size":0,"/vaddr":6443132224,"@id":"NtReplyWaitReceivePort"}
 {"/procedure_size":121,"/rva":26672,"/size":121,"/vaddr":6442477616,"@id":"PsspDumpObject_Mutant"}
 {"/procedure_size":410,"/rva":675236,"/size":410,"/vaddr":6443126180,"@id":"ReadStringDelimited#2"}
 {"/rva":582208,"/size":176,"/vaddr":6443033152,"@id":"RtlApplyRXact"}
@@ -19,11 +19,11 @@
 {"/rva":412240,"/size":612,"/vaddr":6442863184,"@id":"RtlRegisterWait"}
 {"/rva":450944,"/size":304,"/vaddr":6442901888,"@id":"RtlWow64GetProcessMachines"}
 {"/rva":176368,"/size":200,"/vaddr":6442627312,"@id":"RtlpAddDebugInfoToCriticalSection"}
-{"/rva":1388596,"/size":0,"/vaddr":6443839540,"@id":"RtlpDisableBreakOnFailureCookie"}
+{"/rva":1384500,"/size":0,"/vaddr":6443835444,"@id":"RtlpDisableBreakOnFailureCookie"}
 {"/rva":171452,"/size":180,"/vaddr":6442622396,"@id":"RtlpInitializeLowFragHeap"}
 {"/rva":539824,"/size":256,"/vaddr":6442990768,"@id":"RtlpNtEnumerateSubKey"}
 {"/rva":431984,"/size":736,"/vaddr":6442882928,"@id":"RtlpProbeAssemblyStorageRootForAssembly"}
 {"/rva":411536,"/size":80,"/vaddr":6442862480,"@id":"TpTimerOutstandingCallbackCount"}
 {"/rva":542496,"/size":92,"/vaddr":6442993440,"@id":"TppJobpFree"}
-{"/rva":682800,"/size":32,"/vaddr":6443133744,"@id":"ZwCloseObjectAuditAlarm"}
-{"/rva":689344,"/size":32,"/vaddr":6443140288,"@id":"ZwModifyDriverEntry"}
+{"/rva":682816,"/size":32,"/vaddr":6443133760,"@id":"ZwCloseObjectAuditAlarm"}
+{"/rva":689360,"/size":32,"/vaddr":6443140304,"@id":"ZwModifyDriverEntry"}

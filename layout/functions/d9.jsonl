@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":710311,"/size":60,"@id":"LdrpCallTlsInitializers$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369064,"/size":344,"@id":"LdrpGetMUIFromCMFSegment"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235536,"/size":512,"@id":"LdrpResGetMappingSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687296,"/size":32,"@id":"NtDeleteKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691104,"/size":32,"@id":"NtQueryIoCompletion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692832,"/size":32,"@id":"NtSetBootOptions"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680496,"/size":16,"@id":"NtdllImeWndProc_W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687312,"/size":32,"@id":"NtDeleteKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691120,"/size":32,"@id":"NtQueryIoCompletion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692848,"/size":32,"@id":"NtSetBootOptions"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680512,"/size":16,"@id":"NtdllImeWndProc_W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":300,"@id":"ReportExceptionInternal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":908480,"/size":1456,"@id":"RtlConsoleMultiByteToUnicodeN"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410592,"/size":352,"@id":"RtlDeregisterWaitEx"}
@@ -16,8 +16,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":290624,"/size":2784,"@id":"RtlpHpFreeWithExceptionProtection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333800,"/size":436,"@id":"RtlpHpLargeReAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715141,"/size":41,"@id":"RtlpQueryPseudoEnvironmentVariable$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678800,"/size":512,"@id":"RtlpUnwindEpilogue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678804,"/size":524,"@id":"RtlpUnwindEpilogue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486880,"/size":48,"@id":"RtlpValidateSDOffsetAndSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493072,"/size":48,"@id":"TppIopCallbackEpilog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":652400,"/size":104,"@id":"_handle_qnan1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652384,"/size":104,"@id":"_handle_qnan1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664880,"/size":272,"@id":"wcsncat_s"}

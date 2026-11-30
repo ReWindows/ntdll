@@ -4,11 +4,11 @@
 {"/rva":102488,"/size":136,"/vaddr":6442553432,"@id":"LdrProtectMrdata"}
 {"/rva":447136,"/size":192,"/vaddr":6442898080,"@id":"LdrQueryModuleInfoFromLdrEntry32"}
 {"/rva":57364,"/size":172,"/vaddr":6442508308,"@id":"LdrpAppCompatRedirect"}
-{"/rva":1361216,"/size":0,"/vaddr":6443812160,"@id":"LdrpDllNotificationLock"}
+{"/rva":1357120,"/size":0,"/vaddr":6443808064,"@id":"LdrpDllNotificationLock"}
 {"/rva":558472,"/size":312,"/vaddr":6443009416,"@id":"LdrpGetParentLangId"}
 {"/rva":541040,"/size":48,"/vaddr":6442991984,"@id":"MD5Init"}
-{"/rva":680800,"/size":16,"/vaddr":6443131744,"@id":"NtdllEditWndProcWorker"}
-{"/rva":1049204,"/size":148,"/vaddr":6443500148,"@id":"ResCSegmentCreateMapping"}
+{"/rva":680816,"/size":16,"/vaddr":6443131760,"@id":"NtdllEditWndProcWorker"}
+{"/rva":1049004,"/size":148,"/vaddr":6443499948,"@id":"ResCSegmentCreateMapping"}
 {"/rva":531616,"/size":16,"/vaddr":6442982560,"@id":"RtlAreAllAccessesGranted"}
 {"/rva":1161664,"/size":0,"/vaddr":6443612608,"@id":"RtlBaseAceType"}
 {"/rva":518320,"/size":148,"/vaddr":6442969264,"@id":"RtlGetElementGenericTable"}
@@ -23,8 +23,8 @@
 {"/procedure_size":33,"/rva":711381,"/size":33,"/vaddr":6443162325,"@id":"TppWorkerThread$filt$4"}
 {"/rva":49748,"/size":60,"/vaddr":6442500692,"@id":"ValidatePointer"}
 {"/rva":1085152,"/size":0,"/vaddr":6443536096,"@id":"Wow64EnvironmentThunkTable"}
-{"/rva":688960,"/size":32,"/vaddr":6443139904,"@id":"ZwLoadKey2"}
-{"/rva":689792,"/size":32,"/vaddr":6443140736,"@id":"ZwOpenObjectAuditAlarm"}
-{"/rva":692160,"/size":32,"/vaddr":6443143104,"@id":"ZwRenameTransactionManager"}
+{"/rva":688976,"/size":32,"/vaddr":6443139920,"@id":"ZwLoadKey2"}
+{"/rva":689808,"/size":32,"/vaddr":6443140752,"@id":"ZwOpenObjectAuditAlarm"}
+{"/rva":692176,"/size":32,"/vaddr":6443143120,"@id":"ZwRenameTransactionManager"}
 {"/rva":1187552,"/size":0,"/vaddr":6443638496,"@id":"crc64Mult_"}
-{"/procedure_size":128,"/rva":645540,"/size":128,"/vaddr":6443096484,"@id":"write_string#2"}
+{"/procedure_size":128,"/rva":645524,"/size":128,"/vaddr":6443096468,"@id":"write_string#2"}

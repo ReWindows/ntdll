@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":513888,"/size":176,"@id":"EtwWriteUMSecurityEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888876,"/size":100,"@id":"HashStringToDwordCaseInsensitiveLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685344,"/size":32,"@id":"NtAssignProcessToJobObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691040,"/size":32,"@id":"NtQueryInstallUILanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685360,"/size":32,"@id":"NtAssignProcessToJobObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691056,"/size":32,"@id":"NtQueryInstallUILanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424816,"/size":64,"@id":"RtlFreeHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173840,"/size":268,"@id":"RtlRunOnceExecuteOnce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529248,"/size":96,"@id":"RtlSetAllBits"}
@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":927028,"/size":372,"@id":"RtlpValidAttribute"}
 {"/cfg_edges":[],"/instructions":[],"/rva":927648,"/size":124,"@id":"RtlpValidCompoundAce"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715966,"/size":46,"@id":"TppAllocAlpcCompletion$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699744,"/size":96,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699760,"/size":96,"@id":"__chkstk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667904,"/size":216,"@id":"_safecrt_wctomb_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":621248,"/size":632,"@id":"_splitpath_helper"}

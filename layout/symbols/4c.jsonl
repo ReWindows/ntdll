@@ -1,7 +1,7 @@
 {"/rva":1169952,"/size":0,"/vaddr":6443620896,"@id":"??_C@_0BD@PNOCAGJO@LdrpInitializeNode?$AA@"}
 {"/procedure_size":22,"/rva":717786,"/size":22,"/vaddr":6443168730,"@id":"LdrGetDllHandleByName$filt$0"}
 {"/rva":449440,"/size":20,"/vaddr":6442900384,"@id":"LdrQueryNextListEntry"}
-{"/rva":1384272,"/size":0,"/vaddr":6443835216,"@id":"LdrpKnownDllDirectoryHandle32"}
+{"/rva":1380176,"/size":0,"/vaddr":6443831120,"@id":"LdrpKnownDllDirectoryHandle32"}
 {"/rva":272272,"/size":48,"/vaddr":6442723216,"@id":"RtlFreeUnicodeString"}
 {"/rva":183600,"/size":64,"/vaddr":6442634544,"@id":"RtlGetCurrentServiceSessionId"}
 {"/rva":937488,"/size":36,"/vaddr":6443388432,"@id":"RtlInitBarrier"}
@@ -11,9 +11,9 @@
 {"/procedure_size":361,"/rva":982124,"/size":361,"/vaddr":6443433068,"@id":"RtlpHeapTrkDumpOutstandingAllocs"}
 {"/rva":415136,"/size":36,"/vaddr":6442866080,"@id":"TpAllocAlpcCompletionEx"}
 {"/rva":499732,"/size":140,"/vaddr":6442950676,"@id":"TpBindFileToDirect"}
-{"/rva":689216,"/size":32,"/vaddr":6443140160,"@id":"ZwManagePartition"}
-{"/rva":692864,"/size":32,"/vaddr":6443143808,"@id":"ZwSetCachedSigningLevel"}
-{"/rva":682768,"/size":32,"/vaddr":6443133712,"@id":"ZwWriteVirtualMemory"}
+{"/rva":689232,"/size":32,"/vaddr":6443140176,"@id":"ZwManagePartition"}
+{"/rva":692880,"/size":32,"/vaddr":6443143824,"@id":"ZwSetCachedSigningLevel"}
+{"/rva":682784,"/size":32,"/vaddr":6443133728,"@id":"ZwWriteVirtualMemory"}
 {"/rva":859280,"/size":160,"/vaddr":6443310224,"@id":"_TlgWrite"}
 {"/rva":1107920,"/size":0,"/vaddr":6443558864,"@id":"__real@3fd12bcb0a9169f3"}
 {"/rva":617536,"/size":336,"/vaddr":6443068480,"@id":"__report_gsfailure"}

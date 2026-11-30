@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":892736,"/size":224,"@id":"LdrRemoveDllDirectory"}
 {"/cfg_edges":[],"/instructions":[],"/rva":605176,"/size":1788,"@id":"LdrpInitializeExecutionOptions"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508332,"/size":484,"@id":"LdrpQuerySxSMUIFile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692992,"/size":32,"@id":"NtSetDefaultHardErrorPort"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680128,"/size":16,"@id":"NtdllDefWindowProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693008,"/size":32,"@id":"NtSetDefaultHardErrorPort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680144,"/size":16,"@id":"NtdllDefWindowProc_A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490388,"/size":1772,"@id":"RtlCompressBufferXpressLzStandard"}
 {"/cfg_edges":[],"/instructions":[],"/rva":965616,"/size":32,"@id":"RtlCrc64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":981500,"/size":80,"@id":"RtlGuardGrantSuppressedCallAccess"}
@@ -13,7 +13,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":580672,"/size":128,"@id":"RtlSetProcessIsCritical"}
 {"/cfg_edges":[],"/instructions":[],"/rva":956222,"/size":30,"@id":"RtlSetUserFlagsHeap$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437856,"/size":356,"@id":"RtlUnicodeStringToInteger"}
-{"/cfg_edges":[],"/instructions":[],"/rva":995168,"/size":80,"@id":"RtlUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":995120,"/size":80,"@id":"RtlUnwind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":930777,"/size":55,"@id":"RtlUpcaseUnicodeStringToAnsiString$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":509808,"/size":248,"@id":"RtlUpcaseUnicodeStringToOemString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169236,"/size":332,"@id":"RtlpAddWnfUserSubToNameSub"}
@@ -22,5 +22,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":552336,"/size":176,"@id":"RtlpQueryDiskSpacePolicyByHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712928,"/size":46,"@id":"RtlpWalkFrameChain$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715303,"/size":53,"@id":"TpReleaseCleanupGroupMembers$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1042028,"/size":132,"@id":"TppETWCallbackCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1041980,"/size":132,"@id":"TppETWCallbackCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471696,"/size":112,"@id":"TppInitializeTimerQueue"}

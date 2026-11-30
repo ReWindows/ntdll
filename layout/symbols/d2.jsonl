@@ -3,10 +3,10 @@
 {"/rva":1213824,"/size":0,"/vaddr":6443664768,"@id":"??_C@_0ED@JIMNPJPL@ThreadPool?3?5callback?5?$CFp?$CI?$CFp?$CJ?5retu@"}
 {"/rva":1172336,"/size":0,"/vaddr":6443623280,"@id":"??_C@_0ED@NELNFADP@Second?5initialization?5stack?5trac@"}
 {"/rva":1164728,"/size":0,"/vaddr":6443615672,"@id":"??_C@_1DI@FJENBGDK@?$AAP?$AAr?$AAe?$AAf?$AAe?$AAr?$AAr?$AAe?$AAd?$AAU?$AAI?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AAs?$AAP?$AAe?$AAn?$AAd?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":1389536,"/size":0,"/vaddr":6443840480,"@id":"EtwpProvLock"}
+{"/rva":1385440,"/size":0,"/vaddr":6443836384,"@id":"EtwpProvLock"}
 {"/rva":546528,"/size":128,"/vaddr":6442997472,"@id":"LdrFindResourceEx_U"}
-{"/rva":683504,"/size":0,"/vaddr":6443134448,"@id":"NtQuerySection"}
-{"/rva":1044588,"/size":452,"/vaddr":6443495532,"@id":"ResCKeCreateRuntimeView"}
+{"/rva":683520,"/size":0,"/vaddr":6443134464,"@id":"NtQuerySection"}
+{"/rva":1044540,"/size":452,"/vaddr":6443495484,"@id":"ResCKeCreateRuntimeView"}
 {"/rva":557152,"/size":64,"/vaddr":6443008096,"@id":"RtlCopyString"}
 {"/rva":557472,"/size":104,"/vaddr":6443008416,"@id":"RtlDeleteHashTable"}
 {"/rva":484320,"/size":128,"/vaddr":6442935264,"@id":"RtlGetExtendedContextLength"}
@@ -14,8 +14,8 @@
 {"/rva":553952,"/size":68,"/vaddr":6443004896,"@id":"RtlpCopyMappedMemoryEx"}
 {"/rva":30076,"/size":496,"/vaddr":6442481020,"@id":"WerpGlobalFlagsForProcess"}
 {"/rva":567880,"/size":984,"/vaddr":6443018824,"@id":"XpressBuildHuffmanDecodingTable"}
-{"/rva":681488,"/size":32,"/vaddr":6443132432,"@id":"ZwOpenKey"}
-{"/rva":692416,"/size":32,"/vaddr":6443143360,"@id":"ZwResumeProcess"}
-{"/rva":694432,"/size":32,"/vaddr":6443145376,"@id":"ZwSubscribeWnfStateChange"}
+{"/rva":681504,"/size":32,"/vaddr":6443132448,"@id":"ZwOpenKey"}
+{"/rva":692432,"/size":32,"/vaddr":6443143376,"@id":"ZwResumeProcess"}
+{"/rva":694448,"/size":32,"/vaddr":6443145392,"@id":"ZwSubscribeWnfStateChange"}
 {"/rva":667816,"/size":88,"/vaddr":6443118760,"@id":"_safecrt_mbtowc"}
-{"/rva":638416,"/size":0,"/vaddr":6443089360,"@id":"_swprintf"}
+{"/rva":622416,"/size":0,"/vaddr":6443073360,"@id":"_swprintf"}

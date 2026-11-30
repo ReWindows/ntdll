@@ -2,7 +2,7 @@
 {"/rva":1208592,"/size":0,"/vaddr":6443659536,"@id":"??_C@_0DB@LDKEGGKM@?6?6?5?$CK?$CK?$CK?5Critical?5Section?5Timeout?5@"}
 {"/rva":1124744,"/size":0,"/vaddr":6443575688,"@id":"??_C@_1BK@LCHAKNFP@?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?5?$AAb?$AAl?$AAu?$AAe?$AA?$AA@"}
 {"/rva":1184920,"/size":0,"/vaddr":6443635864,"@id":"??_C@_1M@NKPEOBAN@?$AAT?$AAy?$AAp?$AAe?$AA?3?$AA?$AA@"}
-{"/rva":988892,"/size":196,"/vaddr":6443439836,"@id":"NormBuffer__SortBeforeSameClass"}
+{"/rva":988840,"/size":196,"/vaddr":6443439784,"@id":"NormBuffer__SortBeforeSameClass"}
 {"/rva":929632,"/size":16,"/vaddr":6443380576,"@id":"RtlAddIntegrityLabelToBoundaryDescriptor"}
 {"/procedure_size":30,"/rva":715066,"/size":30,"/vaddr":6443166010,"@id":"RtlDebugFreeHeap$filt$0"}
 {"/rva":929792,"/size":256,"/vaddr":6443380736,"@id":"RtlExtendMemoryZone"}
@@ -12,13 +12,13 @@
 {"/rva":559568,"/size":416,"/vaddr":6443010512,"@id":"RtlSetProcessPreferredUILanguages"}
 {"/rva":946592,"/size":112,"/vaddr":6443397536,"@id":"RtlpGetMultiStringLength"}
 {"/rva":325016,"/size":32,"/vaddr":6442775960,"@id":"RtlpHpLargeLockReleaseShared"}
-{"/rva":1388656,"/size":0,"/vaddr":6443839600,"@id":"RtlpHpMetadataHeap"}
+{"/rva":1384560,"/size":0,"/vaddr":6443835504,"@id":"RtlpHpMetadataHeap"}
 {"/rva":255868,"/size":352,"/vaddr":6442706812,"@id":"RtlpHpSegAlloc"}
 {"/rva":521248,"/size":676,"/vaddr":6442972192,"@id":"RtlpHpSegHeapCreate"}
-{"/rva":1000192,"/size":96,"/vaddr":6443451136,"@id":"RtlpMuiRegCreateLanguages"}
+{"/rva":1000144,"/size":96,"/vaddr":6443451088,"@id":"RtlpMuiRegCreateLanguages"}
 {"/procedure_size":349,"/rva":386796,"/size":349,"/vaddr":6442837740,"@id":"ScanHexFormat"}
 {"/rva":888976,"/size":124,"/vaddr":6443339920,"@id":"StringCchCopyW"}
-{"/rva":690176,"/size":32,"/vaddr":6443141120,"@id":"ZwOpenTransactionManager"}
+{"/rva":690192,"/size":32,"/vaddr":6443141136,"@id":"ZwOpenTransactionManager"}
 {"/rva":642592,"/size":16,"/vaddr":6443093536,"@id":"__pctype_func"}
 {"/rva":620480,"/size":48,"/vaddr":6443071424,"@id":"_local_unwind"}
-{"/rva":703328,"/size":160,"/vaddr":6443154272,"@id":"_setjmpex"}
+{"/rva":703344,"/size":160,"/vaddr":6443154288,"@id":"_setjmpex"}

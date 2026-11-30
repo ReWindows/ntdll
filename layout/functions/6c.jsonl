@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":881952,"/size":180,"@id":"AVrfpVerifierStopInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487272,"/size":264,"@id":"LdrpFindDllActivationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687456,"/size":32,"@id":"NtDeleteWnfStateName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688544,"/size":32,"@id":"NtGetWriteWatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687472,"/size":32,"@id":"NtDeleteWnfStateName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688560,"/size":32,"@id":"NtGetWriteWatch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538384,"/size":68,"@id":"RtlAbortRXact"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1028512,"/size":328,"@id":"RtlDebugSetUserValueHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1028448,"/size":328,"@id":"RtlDebugSetUserValueHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":568864,"/size":992,"@id":"RtlDecompressBufferXpressLz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458400,"/size":448,"@id":"RtlSelfRelativeToAbsoluteSD"}
 {"/cfg_edges":[],"/instructions":[],"/rva":922336,"/size":128,"@id":"RtlTryConvertSRWLockSharedToExclusiveOrRelease"}
@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":170980,"/size":472,"@id":"RtlpCreateLowFragHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265404,"/size":164,"@id":"RtlpMuiRegGetOrAddString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":715904,"/size":56,"@id":"TppAlpcpFree$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649460,"/size":185,"@id":"_exception_enabled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649444,"/size":185,"@id":"_exception_enabled"}
 {"/cfg_edges":[],"/instructions":[],"/rva":619936,"/size":48,"@id":"_ltow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657828,"/size":28,"@id":"wctomb_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657812,"/size":28,"@id":"wctomb_s"}

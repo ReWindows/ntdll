@@ -4,8 +4,8 @@
 {"/rva":1102408,"/size":0,"/vaddr":6443553352,"@id":"??_C@_1BC@EHCEHCFN@?$AAC?$AAA?$AAP?$AAT?$AAU?$AAR?$AAE?$AA?$AA?$AA?$AA@"}
 {"/rva":879800,"/size":812,"/vaddr":6443330744,"@id":"AVrfpLoadAndInitializeProvider"}
 {"/rva":102216,"/size":168,"/vaddr":6442553160,"@id":"LdrpFastpthReloadedDll"}
-{"/rva":693632,"/size":0,"/vaddr":6443144576,"@id":"NtSetIoCompletion"}
-{"/rva":693696,"/size":0,"/vaddr":6443144640,"@id":"NtSetLdtEntries"}
+{"/rva":693648,"/size":0,"/vaddr":6443144592,"@id":"NtSetIoCompletion"}
+{"/rva":693712,"/size":0,"/vaddr":6443144656,"@id":"NtSetLdtEntries"}
 {"/procedure_size":29,"/rva":718707,"/size":29,"/vaddr":6443169651,"@id":"RtlCheckHeldCriticalSections$fin$0"}
 {"/rva":13632,"/size":736,"/vaddr":6442464576,"@id":"RtlComputePrivatizedDllName_U"}
 {"/rva":533920,"/size":208,"/vaddr":6442984864,"@id":"RtlCreateBoundaryDescriptor"}
@@ -14,7 +14,7 @@
 {"/rva":435300,"/size":532,"/vaddr":6442886244,"@id":"RtlpGetMUIRedirectedFilePath"}
 {"/rva":891696,"/size":136,"/vaddr":6443342640,"@id":"RtlpWnfETWEventSubscribe"}
 {"/rva":584660,"/size":100,"/vaddr":6443035604,"@id":"TppQueueRemoveHead"}
-{"/rva":682256,"/size":32,"/vaddr":6443133200,"@id":"ZwUnmapViewOfSection"}
+{"/rva":682272,"/size":32,"/vaddr":6443133216,"@id":"ZwUnmapViewOfSection"}
 {"/rva":1163856,"/size":0,"/vaddr":6443614800,"@id":"_TraceLoggingMetadata"}
 {"/rva":1099144,"/size":0,"/vaddr":6443550088,"@id":"szDaylightStart"}
 {"/rva":664560,"/size":176,"/vaddr":6443115504,"@id":"wcscat_s"}

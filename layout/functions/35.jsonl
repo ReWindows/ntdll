@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":1047612,"/size":200,"@id":"??$StackPush@H@@YAHHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1036304,"/size":96,"@id":"EtwCreateTraceInstanceId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1047412,"/size":200,"@id":"??$StackPush@H@@YAHHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1036256,"/size":96,"@id":"EtwCreateTraceInstanceId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75280,"/size":760,"@id":"InitializeTEBUserLangList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683152,"/size":32,"@id":"NtYieldExecution"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680704,"/size":16,"@id":"NtdllMDIActivateDlgProc_A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1026344,"/size":254,"@id":"RtlDebugQueryTagHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683168,"/size":32,"@id":"NtYieldExecution"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680720,"/size":16,"@id":"NtdllMDIActivateDlgProc_A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1026280,"/size":254,"@id":"RtlDebugQueryTagHeap"}
 {"/cfg_edges":[],"/instructions":[],"/rva":566560,"/size":1320,"@id":"RtlDecompressBufferXpressHuff"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452992,"/size":496,"@id":"RtlDeleteFunctionTable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487536,"/size":24,"@id":"RtlGetCurrentTransaction"}
@@ -16,5 +16,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":712992,"/size":37,"@id":"RtlpLookupFunctionEntryForStackWalks$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206464,"/size":4048,"@id":"RtlpWalkFrameChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711480,"/size":33,"@id":"TppWorkerThread$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649336,"/size":16,"@id":"_controlfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":649320,"/size":16,"@id":"_controlfp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659184,"/size":32,"@id":"_ui64tow_s"}

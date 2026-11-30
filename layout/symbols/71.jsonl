@@ -5,9 +5,9 @@
 {"/rva":372352,"/size":80,"/vaddr":6442823296,"@id":"EtwEventWriteEx"}
 {"/rva":476680,"/size":328,"/vaddr":6442927624,"@id":"LdrpCondenseGraphRecurse"}
 {"/rva":186084,"/size":108,"/vaddr":6442637028,"@id":"LdrpDynamicShimModule"}
-{"/rva":1361296,"/size":0,"/vaddr":6443812240,"@id":"LdrpTlsList"}
+{"/rva":1357200,"/size":0,"/vaddr":6443808144,"@id":"LdrpTlsList"}
 {"/rva":1097200,"/size":0,"/vaddr":6443548144,"@id":"MS_Windows_AeSwitchBack_Provider"}
-{"/rva":690432,"/size":0,"/vaddr":6443141376,"@id":"NtPrivilegedServiceAuditAlarm"}
+{"/rva":690448,"/size":0,"/vaddr":6443141392,"@id":"NtPrivilegedServiceAuditAlarm"}
 {"/rva":426832,"/size":440,"/vaddr":6442877776,"@id":"RtlAllocateHandle"}
 {"/rva":423824,"/size":208,"/vaddr":6442874768,"@id":"RtlCreateAtomTableEx"}
 {"/rva":424880,"/size":168,"/vaddr":6442875824,"@id":"RtlDeleteAtomFromAtomTable"}
@@ -19,9 +19,9 @@
 {"/rva":67064,"/size":120,"/vaddr":6442518008,"@id":"RtlpCheckMuiMultiStringSafe"}
 {"/rva":9264,"/size":88,"/vaddr":6442460208,"@id":"RtlpUnlockStack"}
 {"/procedure_size":22,"/rva":714637,"/size":22,"/vaddr":6443165581,"@id":"TpCheckTerminateWorker$filt$0"}
-{"/rva":1393720,"/size":0,"/vaddr":6443844664,"@id":"TrkContext"}
-{"/rva":693856,"/size":32,"/vaddr":6443144800,"@id":"ZwSetSystemEnvironmentValue"}
-{"/rva":694272,"/size":32,"/vaddr":6443145216,"@id":"ZwShutdownWorkerFactory"}
-{"/procedure_size":38,"/rva":655240,"/size":38,"/vaddr":6443106184,"@id":"_inc"}
-{"/rva":643248,"/size":2124,"/vaddr":6443094192,"@id":"_output_l"}
-{"/rva":1388518,"/size":0,"/vaddr":6443839462,"@id":"g_ShimsLoading"}
+{"/rva":1389624,"/size":0,"/vaddr":6443840568,"@id":"TrkContext"}
+{"/rva":693872,"/size":32,"/vaddr":6443144816,"@id":"ZwSetSystemEnvironmentValue"}
+{"/rva":694288,"/size":32,"/vaddr":6443145232,"@id":"ZwShutdownWorkerFactory"}
+{"/procedure_size":38,"/rva":655224,"/size":38,"/vaddr":6443106168,"@id":"_inc"}
+{"/rva":643232,"/size":2124,"/vaddr":6443094176,"@id":"_output_l"}
+{"/rva":1384422,"/size":0,"/vaddr":6443835366,"@id":"g_ShimsLoading"}
