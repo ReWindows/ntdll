@@ -1,7 +1,7 @@
 {"/rva":1368648,"/size":0,"/vaddr":6443819592,"@id":"??_C@_03CNODDBJO@?3?$CFu@"}
 {"/rva":1341640,"/size":0,"/vaddr":6443792584,"@id":"??_C@_0DP@HMPPJKDA@Thread?5is?5in?5a?5state?5in?5which?5i@"}
 {"/rva":1375560,"/size":0,"/vaddr":6443826504,"@id":"??_C@_1O@PAJNNBDG@?$AA?2?$AA?$DP?$AA?$DP?$AA?2?$AA?$CF?$AAs@"}
-{"/rva":1319696,"/size":0,"/vaddr":6443770640,"@id":"AeSbContextUpdateEvent"}
+{"/rva":1319808,"/size":0,"/vaddr":6443770752,"@id":"AeSbContextUpdateEvent"}
 {"/rva":261052,"/size":628,"/vaddr":6442711996,"@id":"LdrpInitializeThread"}
 {"/rva":1524576,"/size":0,"/vaddr":6443975520,"@id":"LdrpLoaderLock"}
 {"/rva":673472,"/size":0,"/vaddr":6443124416,"@id":"NtIsProcessInJob"}
@@ -13,12 +13,12 @@
 {"/rva":422544,"/size":48,"/vaddr":6442873488,"@id":"RtlDosPathNameToRelativeNtPathName_U"}
 {"/rva":479264,"/size":224,"/vaddr":6442930208,"@id":"RtlGUIDFromString"}
 {"/rva":474208,"/size":256,"/vaddr":6442925152,"@id":"RtlIntegerToChar"}
-{"/rva":1097984,"/size":16,"/vaddr":6443548928,"@id":"RtlInterlockedPushListSListEx"}
+{"/rva":1098192,"/size":16,"/vaddr":6443549136,"@id":"RtlInterlockedPushListSListEx"}
 {"/rva":930064,"/size":384,"/vaddr":6443381008,"@id":"RtlWow64LogMessageInEventLogger"}
 {"/rva":1341904,"/size":0,"/vaddr":6443792848,"@id":"RtlpBitsClearHigh"}
 {"/rva":518624,"/size":0,"/vaddr":6442969568,"@id":"RtlpCompareActivationContextGuidSectionEntryByGuid"}
 {"/rva":365008,"/size":292,"/vaddr":6442815952,"@id":"RtlpHpHeapExtendContext"}
-{"/rva":1125204,"/size":100,"/vaddr":6443576148,"@id":"RtlpMuiRegResizeLanguages"}
+{"/rva":1125412,"/size":100,"/vaddr":6443576356,"@id":"RtlpMuiRegResizeLanguages"}
 {"/rva":298532,"/size":204,"/vaddr":6442749476,"@id":"RtlpMuiRegTryToAppendLanguageToMuiszFromLangList"}
 {"/rva":1539696,"/size":0,"/vaddr":6443990640,"@id":"RtlpUnloadEventTraceExNumber"}
 {"/rva":552736,"/size":0,"/vaddr":6443003680,"@id":"WinSqmSetDWORD"}

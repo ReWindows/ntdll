@@ -6,14 +6,14 @@
 {"/procedure_size":48,"/rva":727936,"/size":48,"/vaddr":6443178880,"@id":"PsspDumpObject_Semaphore"}
 {"/procedure_size":359,"/rva":656480,"/size":359,"/vaddr":6443107424,"@id":"ReadStringDelimited"}
 {"/rva":588432,"/size":64,"/vaddr":6443039376,"@id":"RtlCompressWorkSpaceSizeLZNT1"}
-{"/procedure_size":206,"/rva":1074613,"/size":206,"/vaddr":6443525557,"@id":"RtlDebugSetUserFlagsHeap$fin$1"}
+{"/procedure_size":206,"/rva":1074821,"/size":206,"/vaddr":6443525765,"@id":"RtlDebugSetUserFlagsHeap$fin$1"}
 {"/rva":550880,"/size":152,"/vaddr":6443001824,"@id":"RtlDecompressBufferEx"}
-{"/rva":1080992,"/size":96,"/vaddr":6443531936,"@id":"RtlDoesNameContainWildCards"}
+{"/rva":1081200,"/size":96,"/vaddr":6443532144,"@id":"RtlDoesNameContainWildCards"}
 {"/rva":553232,"/size":88,"/vaddr":6443004176,"@id":"RtlGetCompressionWorkSpaceSize"}
 {"/rva":466736,"/size":16,"/vaddr":6442917680,"@id":"RtlGetDeviceFamilyInfoEnum"}
 {"/rva":434192,"/size":48,"/vaddr":6442885136,"@id":"RtlLookupElementGenericTable"}
-{"/rva":1276960,"/size":0,"/vaddr":6443727904,"@id":"RtlProtectedAccess"}
-{"/rva":1110928,"/size":80,"/vaddr":6443561872,"@id":"RtlStackTraceHashFunction"}
+{"/rva":1277072,"/size":0,"/vaddr":6443728016,"@id":"RtlProtectedAccess"}
+{"/rva":1111136,"/size":80,"/vaddr":6443562080,"@id":"RtlStackTraceHashFunction"}
 {"/rva":192700,"/size":92,"/vaddr":6442643644,"@id":"RtlpCreateHeapEncoding"}
 {"/rva":483904,"/size":220,"/vaddr":6442934848,"@id":"RtlpFcBufferManagerUpdateBuffers"}
 {"/rva":494504,"/size":104,"/vaddr":6442945448,"@id":"RtlpInitializeThreadActivationContextStack"}
@@ -22,7 +22,7 @@
 {"/rva":1552345,"/size":0,"/vaddr":6444003289,"@id":"SecurityCookieInitialized"}
 {"/rva":446080,"/size":240,"/vaddr":6442897024,"@id":"TpCallbackSendAlpcMessageOnCompletion"}
 {"/rva":676208,"/size":32,"/vaddr":6443127152,"@id":"ZwCopyFileChunk"}
-{"/rva":1129116,"/size":92,"/vaddr":6443580060,"@id":"_RtlpMuiRegInitPartialLanguage"}
+{"/rva":1129324,"/size":92,"/vaddr":6443580268,"@id":"_RtlpMuiRegInitPartialLanguage"}
 {"/rva":669648,"/size":144,"/vaddr":6443120592,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":603744,"/size":32,"/vaddr":6443054688,"@id":"_guard_check_icall_nop"}
 {"/rva":651376,"/size":368,"/vaddr":6443102320,"@id":"strtok_s"}

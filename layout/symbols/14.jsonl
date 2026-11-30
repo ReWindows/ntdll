@@ -1,5 +1,5 @@
 {"/rva":1250040,"/size":0,"/vaddr":6443700984,"@id":"??_C@_0BC@BHGIGKLK@LdrGetDllHandleEx@"}
-{"/rva":1335488,"/size":0,"/vaddr":6443786432,"@id":"??_C@_0DD@MLGDJLGG@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5inval@"}
+{"/rva":1335600,"/size":0,"/vaddr":6443786544,"@id":"??_C@_0DD@MLGDJLGG@SXS?3?5?$CFs?$CI?$CJ?5?9?5Caller?5passed?5inval@"}
 {"/rva":1365216,"/size":0,"/vaddr":6443816160,"@id":"??_C@_0EG@CGCCBHGF@RtlpHeapFreeVirtualMemory?5faile@"}
 {"/rva":1256640,"/size":0,"/vaddr":6443707584,"@id":"??_C@_1BC@EHCEHCFN@?$AAC?$AAA?$AAP?$AAT?$AAU?$AAR?$AAE?$AA?$AA@"}
 {"/rva":1256688,"/size":0,"/vaddr":6443707632,"@id":"??_C@_1IG@IDLMENCF@?$AAC?$AAl?$AAe?$AAa?$AAn?$AAu?$AAp?$AA?5?$AAG?$AAr?$AAo?$AAu?$AAp?$AA?$AA?$AAI@"}
@@ -9,7 +9,7 @@
 {"/rva":337332,"/size":124,"/vaddr":6442788276,"@id":"LdrpDecrementModuleLoadCountEx"}
 {"/rva":1548240,"/size":0,"/vaddr":6443999184,"@id":"LdrpRedirectionCalloutFunc"}
 {"/rva":1548224,"/size":0,"/vaddr":6443999168,"@id":"LdrpRedirectionModule"}
-{"/rva":1102184,"/size":116,"/vaddr":6443553128,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
+{"/rva":1102392,"/size":116,"/vaddr":6443553336,"@id":"Normalization__GetSecondDecomposedCharPlane0"}
 {"/rva":676688,"/size":0,"/vaddr":6443127632,"@id":"NtCreateKeyedEvent"}
 {"/rva":500736,"/size":176,"/vaddr":6442951680,"@id":"RtlClearBits"}
 {"/rva":391632,"/size":104,"/vaddr":6442842576,"@id":"RtlDeleteElementGenericTableAvlEx"}
@@ -18,10 +18,10 @@
 {"/rva":49952,"/size":0,"/vaddr":6442500896,"@id":"RtlOemStringToUnicodeSize"}
 {"/rva":555248,"/size":64,"/vaddr":6443006192,"@id":"RtlQueryInformationActiveActivationContext"}
 {"/rva":932448,"/size":1144,"/vaddr":6443383392,"@id":"RtlQueryProcessHeapInformation"}
-{"/rva":992048,"/size":48,"/vaddr":6443442992,"@id":"RtlSetAttributesSecurityDescriptor"}
+{"/rva":992256,"/size":48,"/vaddr":6443443200,"@id":"RtlSetAttributesSecurityDescriptor"}
 {"/rva":580544,"/size":48,"/vaddr":6443031488,"@id":"RtlSetProxiedProcessId"}
 {"/rva":949264,"/size":416,"/vaddr":6443400208,"@id":"RtlWow64GetThreadSelectorEntry"}
-{"/rva":1149224,"/size":60,"/vaddr":6443600168,"@id":"RtlpGetLowFragHeapMetadataSize"}
+{"/rva":1149432,"/size":60,"/vaddr":6443600376,"@id":"RtlpGetLowFragHeapMetadataSize"}
 {"/rva":481936,"/size":272,"/vaddr":6442932880,"@id":"RtlpLowFragHeapAllocateFromZone"}
 {"/rva":119840,"/size":900,"/vaddr":6442570784,"@id":"RtlpWaitOnCriticalSection"}
 {"/rva":566224,"/size":52,"/vaddr":6443017168,"@id":"TpCallbackSetEventOnCompletion"}

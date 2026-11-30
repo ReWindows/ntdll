@@ -1,4 +1,4 @@
-{"/rva":1322112,"/size":0,"/vaddr":6443773056,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule@"}
+{"/rva":1322224,"/size":0,"/vaddr":6443773168,"@id":"??_C@_0BF@PIAKJMOE@LdrLoadEnclaveModule@"}
 {"/rva":1372136,"/size":0,"/vaddr":6443823080,"@id":"??_C@_0CG@MGBGEMDE@heap_failure_virtual_block_corr@"}
 {"/rva":945980,"/size":192,"/vaddr":6443396924,"@id":"AVrfpVerifierStopInitialize"}
 {"/procedure_size":315,"/rva":487232,"/size":315,"/vaddr":6442938176,"@id":"LdrpFindDllActivationContext"}
@@ -6,10 +6,10 @@
 {"/rva":678032,"/size":0,"/vaddr":6443128976,"@id":"NtDeleteWnfStateName"}
 {"/rva":679152,"/size":0,"/vaddr":6443130096,"@id":"NtGetWriteWatch"}
 {"/rva":548688,"/size":72,"/vaddr":6442999632,"@id":"RtlAbortRXact"}
-{"/rva":1074828,"/size":530,"/vaddr":6443525772,"@id":"RtlDebugSetUserValueHeap"}
+{"/rva":1075036,"/size":530,"/vaddr":6443525980,"@id":"RtlDebugSetUserValueHeap"}
 {"/rva":375040,"/size":976,"/vaddr":6442825984,"@id":"RtlDecompressBufferXpressLz"}
 {"/rva":465360,"/size":448,"/vaddr":6442916304,"@id":"RtlSelfRelativeToAbsoluteSD"}
-{"/rva":998272,"/size":128,"/vaddr":6443449216,"@id":"RtlTryConvertSRWLockSharedToExclusiveOrRelease"}
+{"/rva":998480,"/size":128,"/vaddr":6443449424,"@id":"RtlTryConvertSRWLockSharedToExclusiveOrRelease"}
 {"/procedure_size":80,"/rva":438920,"/size":80,"/vaddr":6442889864,"@id":"RtlWideCharArrayCopyWorker"}
 {"/rva":340924,"/size":484,"/vaddr":6442791868,"@id":"RtlpCreateLowFragHeap"}
 {"/rva":307372,"/size":160,"/vaddr":6442758316,"@id":"RtlpMuiRegGetOrAddString"}

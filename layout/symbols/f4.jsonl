@@ -2,9 +2,9 @@
 {"/rva":1341528,"/size":0,"/vaddr":6443792472,"@id":"??_C@_0BK@FJIJAMGM@Critical?5section?5address?4@"}
 {"/rva":1257520,"/size":0,"/vaddr":6443708464,"@id":"??_C@_0BM@PGJKCBEM@LdrpProtectAndRelocateImage@"}
 {"/rva":1268208,"/size":0,"/vaddr":6443719152,"@id":"??_C@_0EJ@NDHFJHMH@Querying?5the?5known?5DLL?5director@"}
-{"/rva":1282616,"/size":0,"/vaddr":6443733560,"@id":"??_C@_1BG@NDKGHADL@?$AA_?$AA_?$AAA?$AAP?$AAP?$AAD?$AAI?$AAR?$AA_?$AA_@"}
+{"/rva":1282728,"/size":0,"/vaddr":6443733672,"@id":"??_C@_1BG@NDKGHADL@?$AA_?$AA_?$AAA?$AAP?$AAP?$AAD?$AAI?$AAR?$AA_?$AA_@"}
 {"/rva":1253960,"/size":0,"/vaddr":6443704904,"@id":"??_C@_1DI@OBGMOLJJ@?$AAL?$AAd?$AAr?$AAR?$AAe?$AAs?$AAF?$AAa?$AAl?$AAl?$AAb?$AAa?$AAc?$AAk?$AAL@"}
-{"/rva":1319712,"/size":0,"/vaddr":6443770656,"@id":"DeprecatedDll"}
+{"/rva":1319824,"/size":0,"/vaddr":6443770768,"@id":"DeprecatedDll"}
 {"/rva":20288,"/size":552,"/vaddr":6442471232,"@id":"EtwEventWriteTransfer"}
 {"/rva":45596,"/size":228,"/vaddr":6442496540,"@id":"GetModuleFullPathName"}
 {"/rva":437824,"/size":148,"/vaddr":6442888768,"@id":"LdrpFreeLoadContextOfNode"}
@@ -17,7 +17,7 @@
 {"/rva":684528,"/size":0,"/vaddr":6443135472,"@id":"NtSetInformationVirtualMemory"}
 {"/rva":685872,"/size":0,"/vaddr":6443136816,"@id":"NtUnloadKey"}
 {"/rva":686192,"/size":0,"/vaddr":6443137136,"@id":"NtWaitForDebugEvent"}
-{"/rva":987712,"/size":288,"/vaddr":6443438656,"@id":"PfxInsertPrefix"}
+{"/rva":987920,"/size":288,"/vaddr":6443438864,"@id":"PfxInsertPrefix"}
 {"/rva":478128,"/size":264,"/vaddr":6442929072,"@id":"RtlAllocateAndInitializeSid"}
 {"/rva":474608,"/size":112,"/vaddr":6442925552,"@id":"RtlGuardCheckImageBase"}
 {"/rva":564544,"/size":224,"/vaddr":6443015488,"@id":"RtlSetEnvironmentStrings"}

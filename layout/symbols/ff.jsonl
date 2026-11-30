@@ -1,6 +1,6 @@
 {"/rva":1366560,"/size":0,"/vaddr":6443817504,"@id":"??_C@_0CE@LICJEAIN@Invalid?5CommitSize?5parameter?5?9?5@"}
 {"/rva":1370824,"/size":0,"/vaddr":6443821768,"@id":"??_C@_0CJ@OOBDAJAB@?5?$CK?$CK?$CK?5then?5kb?5to?5get?5the?5faultin@"}
-{"/rva":1282832,"/size":0,"/vaddr":6443733776,"@id":"??_C@_1HM@FADMAHML@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
+{"/rva":1282944,"/size":0,"/vaddr":6443733888,"@id":"??_C@_1HM@FADMAHML@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":19184,"/size":240,"/vaddr":6442470128,"@id":"EtwEventEnabled"}
 {"/procedure_size":27,"/rva":706282,"/size":27,"/vaddr":6443157226,"@id":"LdrRemoveLoadAsDataTable$fin$0"}
 {"/rva":420896,"/size":1136,"/vaddr":6442871840,"@id":"LdrResGetRCConfig"}
@@ -12,14 +12,14 @@
 {"/rva":672320,"/size":0,"/vaddr":6443123264,"@id":"NtReplyWaitReceivePortEx"}
 {"/rva":683472,"/size":0,"/vaddr":6443134416,"@id":"NtRollbackEnlistment"}
 {"/rva":541392,"/size":64,"/vaddr":6442992336,"@id":"RtlAreBitsSet"}
-{"/rva":1152912,"/size":112,"/vaddr":6443603856,"@id":"RtlCompressBufferXp10"}
+{"/rva":1153120,"/size":112,"/vaddr":6443604064,"@id":"RtlCompressBufferXp10"}
 {"/rva":209088,"/size":128,"/vaddr":6442660032,"@id":"RtlExpandEnvironmentStrings_U"}
-{"/rva":1543408,"/size":0,"/vaddr":6443994352,"@id":"RtlSecureMemorySystemRangeStart"}
+{"/rva":1543392,"/size":0,"/vaddr":6443994336,"@id":"RtlSecureMemorySystemRangeStart"}
 {"/rva":316960,"/size":112,"/vaddr":6442767904,"@id":"RtlSetDaclSecurityDescriptor"}
 {"/rva":882504,"/size":116,"/vaddr":6443333448,"@id":"RtlUnicodeStringCopyString"}
 {"/rva":366096,"/size":368,"/vaddr":6442817040,"@id":"RtlWaitForWnfMetaNotification"}
 {"/rva":187360,"/size":908,"/vaddr":6442638304,"@id":"RtlpHpReAllocateHeap"}
-{"/rva":1142596,"/size":184,"/vaddr":6443593540,"@id":"RtlpLogHeapContractEvent"}
+{"/rva":1142804,"/size":184,"/vaddr":6443593748,"@id":"RtlpLogHeapContractEvent"}
 {"/rva":1552120,"/size":0,"/vaddr":6444003064,"@id":"RtlpPerformanceCounterFrequency"}
 {"/rva":513808,"/size":176,"/vaddr":6442964752,"@id":"RtlpQueryExtendedInformationAllHeaps"}
 {"/rva":674288,"/size":32,"/vaddr":6443125232,"@id":"ZwAddAtomEx"}

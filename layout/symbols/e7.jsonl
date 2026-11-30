@@ -1,5 +1,5 @@
-{"/rva":1280696,"/size":0,"/vaddr":6443731640,"@id":"??_C@_07KCOHIFOP@WARNING@"}
-{"/rva":1325864,"/size":0,"/vaddr":6443776808,"@id":"??_C@_0BF@GHEGJLKJ@LdrpCheckRedirection@"}
+{"/rva":1280808,"/size":0,"/vaddr":6443731752,"@id":"??_C@_07KCOHIFOP@WARNING@"}
+{"/rva":1325976,"/size":0,"/vaddr":6443776920,"@id":"??_C@_0BF@GHEGJLKJ@LdrpCheckRedirection@"}
 {"/rva":941232,"/size":164,"/vaddr":6443392176,"@id":"AVrfInternalHeapFreeNotification"}
 {"/rva":32596,"/size":204,"/vaddr":6442483540,"@id":"EtwpGetUmLoggerInfoFromContext"}
 {"/rva":686688,"/size":0,"/vaddr":6443137632,"@id":"InterlockedPushListSList"}
@@ -7,16 +7,16 @@
 {"/rva":411056,"/size":144,"/vaddr":6442862000,"@id":"LdrResFindResourceDirectory"}
 {"/rva":902632,"/size":224,"/vaddr":6443353576,"@id":"LdrpLogVsmEnclaveLdrDeleteEnclaveTelemetry"}
 {"/rva":897080,"/size":244,"/vaddr":6443348024,"@id":"LdrpResolveDelayloadAddress"}
-{"/rva":1285048,"/size":0,"/vaddr":6443735992,"@id":"Magic10000"}
+{"/rva":1285160,"/size":0,"/vaddr":6443736104,"@id":"Magic10000"}
 {"/rva":682928,"/size":0,"/vaddr":6443133872,"@id":"NtRegisterThreadTerminatePort"}
 {"/rva":670480,"/size":16,"/vaddr":6443121424,"@id":"NtdllImeWndProc_A"}
-{"/rva":1083456,"/size":112,"/vaddr":6443534400,"@id":"RtlEthernetAddressToStringA"}
+{"/rva":1083664,"/size":112,"/vaddr":6443534608,"@id":"RtlEthernetAddressToStringA"}
 {"/rva":594784,"/size":188,"/vaddr":6443045728,"@id":"RtlGetProcessPreferredUILanguages"}
 {"/rva":543552,"/size":32,"/vaddr":6442994496,"@id":"RtlIsMultiUsersInSessionSku"}
 {"/rva":930928,"/size":304,"/vaddr":6443381872,"@id":"RtlNewSecurityGrantedAccess"}
 {"/rva":540256,"/size":100,"/vaddr":6442991200,"@id":"RtlSystemTimeToLocalTime"}
 {"/rva":499204,"/size":100,"/vaddr":6442950148,"@id":"RtlpGetLFHContext"}
-{"/rva":1148828,"/size":308,"/vaddr":6443599772,"@id":"RtlpHpTlLogVAChange"}
+{"/rva":1149036,"/size":308,"/vaddr":6443599980,"@id":"RtlpHpTlLogVAChange"}
 {"/rva":727784,"/size":116,"/vaddr":6443178728,"@id":"RtlpTpIoDllUnloaded"}
 {"/rva":537848,"/size":88,"/vaddr":6442988792,"@id":"RtlpUpdateHeapRates"}
 {"/rva":6688,"/size":304,"/vaddr":6442457632,"@id":"RtlpWow64SuspendThread"}

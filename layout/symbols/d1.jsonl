@@ -1,9 +1,9 @@
 {"/rva":1364832,"/size":0,"/vaddr":6443815776,"@id":"??_C@_0BD@NIMLHKID@?$CIUCRBlock?5?$CB?$DN?5NULL?$CJ@"}
 {"/rva":1256496,"/size":0,"/vaddr":6443707440,"@id":"??_C@_0EC@CEPGMLAL@Probing?5for?5the?5manifest?5of?5DLL@"}
 {"/rva":1255992,"/size":0,"/vaddr":6443706936,"@id":"??_C@_17JJNMJOBL@?$AA?$CF?$AAw?$AAZ@"}
-{"/rva":1283768,"/size":0,"/vaddr":6443734712,"@id":"??_C@_19CDJGIDMD@?$AAP?$AAu?$AAc?$AAk@"}
+{"/rva":1283880,"/size":0,"/vaddr":6443734824,"@id":"??_C@_19CDJGIDMD@?$AAP?$AAu?$AAc?$AAk@"}
 {"/rva":1256664,"/size":0,"/vaddr":6443707608,"@id":"??_C@_1BI@PJKNEKEP@?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAp?$AAo?$AAo?$AAl?$AA?$CB@"}
-{"/rva":1270344,"/size":0,"/vaddr":6443721288,"@id":"CheckHeapFillPattern"}
+{"/rva":1270456,"/size":0,"/vaddr":6443721400,"@id":"CheckHeapFillPattern"}
 {"/rva":91312,"/size":264,"/vaddr":6442542256,"@id":"EtwpAllocateRegistration"}
 {"/procedure_size":22,"/rva":705467,"/size":22,"/vaddr":6443156411,"@id":"LdrGetDllHandleByMapping$filt$0"}
 {"/rva":333120,"/size":444,"/vaddr":6442784064,"@id":"LdrpDrainWorkQueue"}
@@ -19,9 +19,9 @@
 {"/rva":1235088,"/size":0,"/vaddr":6443686032,"@id":"RtlpHeapHeaderFieldOffsets"}
 {"/rva":373936,"/size":176,"/vaddr":6442824880,"@id":"RtlpHpLfhSubsegmentSizeBlockInternal"}
 {"/rva":1552032,"/size":0,"/vaddr":6444002976,"@id":"RtlpHpStackTrackingContext"}
-{"/rva":1110704,"/size":224,"/vaddr":6443561648,"@id":"RtlpInitRandomExVector"}
+{"/rva":1110912,"/size":224,"/vaddr":6443561856,"@id":"RtlpInitRandomExVector"}
 {"/rva":510484,"/size":64,"/vaddr":6442961428,"@id":"RtlpUnregisterLockedMemoryZone"}
-{"/rva":1009388,"/size":164,"/vaddr":6443460332,"@id":"RtlpWow64SelectSystem32PathInternal"}
+{"/rva":1009596,"/size":164,"/vaddr":6443460540,"@id":"RtlpWow64SelectSystem32PathInternal"}
 {"/rva":674320,"/size":32,"/vaddr":6443125264,"@id":"ZwAddBootEntry"}
 {"/rva":678320,"/size":32,"/vaddr":6443129264,"@id":"ZwEnumerateTransactionObject"}
 {"/rva":678960,"/size":32,"/vaddr":6443129904,"@id":"ZwGetDevicePowerState"}

@@ -1,12 +1,12 @@
 {"/rva":1258816,"/size":0,"/vaddr":6443709760,"@id":"??_C@_0BH@IDCMGDMD@User32?5init?5not?5called@"}
-{"/rva":1331176,"/size":0,"/vaddr":6443782120,"@id":"??_C@_0BL@JBLJBBML@Status?5?$CB?$DN?5STATUS_NOT_FOUND@"}
-{"/rva":1323064,"/size":0,"/vaddr":6443774008,"@id":"??_C@_0CC@KEOGGFBA@LdrpInitializeShimDllDependenci@"}
+{"/rva":1331288,"/size":0,"/vaddr":6443782232,"@id":"??_C@_0BL@JBLJBBML@Status?5?$CB?$DN?5STATUS_NOT_FOUND@"}
+{"/rva":1323176,"/size":0,"/vaddr":6443774120,"@id":"??_C@_0CC@KEOGGFBA@LdrpInitializeShimDllDependenci@"}
 {"/rva":1344856,"/size":0,"/vaddr":6443795800,"@id":"??_C@_1BI@DBNLEFLG@?$AAw?$AAi?$AAn?$AAi?$AAn?$AAi?$AAt?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":1371392,"/size":0,"/vaddr":6443822336,"@id":"??_C@_1KC@FOBDNNHK@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAa?$AAc?$AAh?$AAi@"}
 {"/rva":942436,"/size":220,"/vaddr":6443393380,"@id":"AVrfpDllLoadNotificationInternal"}
-{"/rva":1055356,"/size":52,"/vaddr":6443506300,"@id":"ChkSum"}
-{"/rva":1133952,"/size":20,"/vaddr":6443584896,"@id":"HeapCommitFailAvoidTriageRules"}
-{"/rva":1319856,"/size":0,"/vaddr":6443770800,"@id":"HeapSnapshotSnap"}
+{"/rva":1055564,"/size":52,"/vaddr":6443506508,"@id":"ChkSum"}
+{"/rva":1134160,"/size":20,"/vaddr":6443585104,"@id":"HeapCommitFailAvoidTriageRules"}
+{"/rva":1319968,"/size":0,"/vaddr":6443770912,"@id":"HeapSnapshotSnap"}
 {"/rva":121808,"/size":44,"/vaddr":6442572752,"@id":"LdrGetDllPath"}
 {"/rva":968564,"/size":362,"/vaddr":6443419508,"@id":"LdrpGetAlternateResourceModuleHandleEx"}
 {"/rva":674864,"/size":0,"/vaddr":6443125808,"@id":"NtAlpcCreatePort"}
@@ -15,7 +15,7 @@
 {"/rva":548640,"/size":48,"/vaddr":6442999584,"@id":"RtlApplyRXactNoFlush"}
 {"/rva":567856,"/size":80,"/vaddr":6443018800,"@id":"RtlQueryWnfMetaNotification"}
 {"/procedure_size":215,"/rva":703648,"/size":215,"/vaddr":6443154592,"@id":"RtlpAllocateHeap$fin$0"}
-{"/rva":1030336,"/size":536,"/vaddr":6443481280,"@id":"RtlpConvertLCIDsToCultureNames"}
+{"/rva":1030544,"/size":536,"/vaddr":6443481488,"@id":"RtlpConvertLCIDsToCultureNames"}
 {"/rva":352352,"/size":116,"/vaddr":6442803296,"@id":"RtlpHpVaMgrRangeSplit"}
 {"/rva":429416,"/size":216,"/vaddr":6442880360,"@id":"RtlpValidateActivationContextData"}
 {"/rva":126652,"/size":356,"/vaddr":6442577596,"@id":"TppSingleTimerExpiration"}

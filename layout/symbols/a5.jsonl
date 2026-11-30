@@ -1,7 +1,7 @@
 {"/rva":1367784,"/size":0,"/vaddr":6443818728,"@id":"??_C@_0DE@GLPAAFC@Heap?5block?5at?5?$CFp?5is?5not?5last?5bl@"}
-{"/rva":1332560,"/size":0,"/vaddr":6443783504,"@id":"??_C@_0HE@FMALJPDA@SXS?1RTL?3?5Extended?5TOC?5section?5T@"}
-{"/rva":1279816,"/size":0,"/vaddr":6443730760,"@id":"??_C@_17LIAKHCCP@?$AAC?$AAO?$AAN@"}
-{"/rva":1324032,"/size":0,"/vaddr":6443774976,"@id":"??_C@_1BM@PHBMAMOE@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAl?$AAa?$AAg?$AAs@"}
+{"/rva":1332672,"/size":0,"/vaddr":6443783616,"@id":"??_C@_0HE@FMALJPDA@SXS?1RTL?3?5Extended?5TOC?5section?5T@"}
+{"/rva":1279928,"/size":0,"/vaddr":6443730872,"@id":"??_C@_17LIAKHCCP@?$AAC?$AAO?$AAN@"}
+{"/rva":1324144,"/size":0,"/vaddr":6443775088,"@id":"??_C@_1BM@PHBMAMOE@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAl?$AAa?$AAg?$AAs@"}
 {"/rva":943084,"/size":108,"/vaddr":6443394028,"@id":"AVrfpEnableHeapVerifier"}
 {"/rva":688316,"/size":0,"/vaddr":6443139260,"@id":"CcSaveNVContext2"}
 {"/rva":525072,"/size":160,"/vaddr":6442976016,"@id":"LdrpAddNodeServiceTag"}
@@ -9,12 +9,12 @@
 {"/procedure_size":953,"/rva":258896,"/size":953,"/vaddr":6442709840,"@id":"LdrpResolveForwarder"}
 {"/rva":519056,"/size":96,"/vaddr":6442970000,"@id":"RtlGetSaclSecurityDescriptor"}
 {"/rva":472688,"/size":96,"/vaddr":6442923632,"@id":"RtlQueryPackageIdentity"}
-{"/rva":1061696,"/size":40,"/vaddr":6443512640,"@id":"RtlSubtreeSuccessor"}
-{"/rva":992416,"/size":600,"/vaddr":6443443360,"@id":"RtlpCompareKnownObjectAces"}
+{"/rva":1061904,"/size":40,"/vaddr":6443512848,"@id":"RtlSubtreeSuccessor"}
+{"/rva":992624,"/size":600,"/vaddr":6443443568,"@id":"RtlpCompareKnownObjectAces"}
 {"/procedure_size":228,"/rva":709251,"/size":228,"/vaddr":6443160195,"@id":"RtlpEnumProcessHeaps$fin$0"}
 {"/rva":366916,"/size":92,"/vaddr":6442817860,"@id":"RtlpFcEnsureSubscriptionManagerStarted"}
 {"/rva":486732,"/size":116,"/vaddr":6442937676,"@id":"RtlpGetImageBaseViaQueryVirtualMemory"}
-{"/rva":1089008,"/size":228,"/vaddr":6443539952,"@id":"RtlpGetProcessCodepagesForLocale"}
+{"/rva":1089216,"/size":228,"/vaddr":6443540160,"@id":"RtlpGetProcessCodepagesForLocale"}
 {"/rva":1230560,"/size":0,"/vaddr":6443681504,"@id":"RtlpWin32NtRoot"}
 {"/rva":557076,"/size":124,"/vaddr":6443008020,"@id":"TppCallbackSendAndDestroyAlpcMessage"}
 {"/rva":674352,"/size":32,"/vaddr":6443125296,"@id":"ZwAddDriverEntry"}
