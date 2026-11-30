@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":513688,"/size":904,"@id":"LdrpGetShimEngineInterface"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682464,"/size":32,"@id":"NtAllocateUuids"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692832,"/size":32,"@id":"NtUnlockFile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514216,"/size":904,"@id":"LdrpGetShimEngineInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682640,"/size":32,"@id":"NtAllocateUuids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693008,"/size":32,"@id":"NtUnlockFile"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85680,"/size":128,"@id":"RtlCopyUnicodeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":990752,"/size":460,"@id":"RtlpLogExceptionHandler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":985380,"/size":241,"@id":"RtlpUpcaseUnicodeStringPrivate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468820,"/size":1132,"@id":"TpAllocPoolInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651092,"/size":52,"@id":"_set_errno_from_matherr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":645936,"/size":81,"@id":"write_multi_char#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":991280,"/size":460,"@id":"RtlpLogExceptionHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":985908,"/size":241,"@id":"RtlpUpcaseUnicodeStringPrivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468660,"/size":1132,"@id":"TpAllocPoolInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651268,"/size":52,"@id":"_set_errno_from_matherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646112,"/size":81,"@id":"write_multi_char#1"}
