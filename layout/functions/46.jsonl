@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":904356,"/size":256,"@id":"GetShipAssertBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207592,"/size":180,"@id":"LdrpGenSecurityCookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398348,"/size":504,"@id":"LdrpProcessWork"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919084,"/size":216,"@id":"LdrpTraceLoadMUIDll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645232,"/size":32,"@id":"NtQueryPortInformationProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386064,"/size":64,"@id":"RtlLookupElementGenericTableFullAvl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170112,"/size":416,"@id":"RtlValidAcl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104016,"/size":8400,"@id":"RtlpAllocateHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98928,"/size":64,"@id":"RtlpHpAllocWithExceptionProtection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20192,"/size":72,"@id":"RtlpHpTagContextFindFreeTag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29536,"/size":152,"@id":"RtlpHpVaMgrCtxAllocatorReference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458348,"/size":60,"@id":"RtlpHpVsChunkSetUnusedBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12276,"/size":1820,"@id":"RtlpLowFragHeapFlushCaches"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273520,"/size":624,"@id":"RtlpTpWorkCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452880,"/size":368,"@id":"RtlpWow64SetContextOnAmd64"}

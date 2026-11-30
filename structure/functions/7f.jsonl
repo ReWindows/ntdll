@@ -1,0 +1,14 @@
+{"@id":"LdrGetKnownDllSectionHandle","symbol_ids":["LdrGetKnownDllSectionHandle"]}
+{"@id":"LdrQueryModuleInfoLocalLoaderLock32","symbol_ids":["LdrQueryModuleInfoLocalLoaderLock32","LdrQueryModuleInfoLocalLoaderUnlock32","LdrStandardizeSystemPath","RtlDebugPrintTimes","RtlEndStrongEnumerationHashTable","RtlFinalReleaseOutOfProcessMemoryStream","RtlInitMemoryStream","RtlInitOutOfProcessMemoryStream","RtlpHpAppCompatDontChangePolicy","RtlpWaitForCriticalSection","TpDbgSetLogRoutine","WinSqmAddToAverageDWORD","WinSqmAddToStream","WinSqmAddToStreamEx","WinSqmEndSession","WinSqmIncrementDWORD","WinSqmSetDWORD","WinSqmSetDWORD64","WinSqmSetIfMaxDWORD","WinSqmSetIfMinDWORD","WinSqmSetString","__misaligned_access"]}
+{"@id":"NtContinueEx","symbol_ids":["NtContinueEx","ZwContinueEx"]}
+{"@id":"NtCreateEnlistment","symbol_ids":["NtCreateEnlistment","ZwCreateEnlistment"]}
+{"@id":"NtCreateThread","symbol_ids":["NtCreateThread","ZwCreateThread"]}
+{"@id":"RtlConvertLCIDToString","symbol_ids":["RtlConvertLCIDToString"]}
+{"@id":"RtlCreateProcessParametersEx","symbol_ids":["RtlCreateProcessParametersEx"]}
+{"@id":"RtlFnToFxFrame","symbol_ids":["RtlFnToFxFrame"]}
+{"@id":"RtlSecondsSince1980ToTime","symbol_ids":["RtlSecondsSince1980ToTime"]}
+{"@id":"RtlSleepConditionVariableSRW","symbol_ids":["RtlSleepConditionVariableSRW"]}
+{"@id":"RtlWriteRegistryValue","symbol_ids":["RtlWriteRegistryValue"]}
+{"@id":"RtlpMuiRegTryToAppendLangId","symbol_ids":["RtlpMuiRegTryToAppendLangId"]}
+{"@id":"RtlpQueryDiskSpacePolicy","symbol_ids":["RtlpQueryDiskSpacePolicy"]}
+{"@id":"isprint","symbol_ids":["isprint"]}
