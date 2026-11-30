@@ -4,7 +4,7 @@
 {"/rva":462328,"/size":120,"/vaddr":6442913272,"@id":"LdrLogNewDataDllLoad"}
 {"/rva":1504176,"/size":0,"/vaddr":6443955120,"@id":"LdrpMrdataUnprotected"}
 {"/rva":638160,"/size":0,"/vaddr":6443089104,"@id":"NtGetNlsSectionPtr"}
-{"/procedure_size":557,"/rva":1095232,"/size":557,"/vaddr":6443546176,"@id":"PsspHandleDumper"}
+{"/procedure_size":557,"/rva":1095216,"/size":557,"/vaddr":6443546160,"@id":"PsspHandleDumper"}
 {"/rva":927648,"/size":96,"/vaddr":6443378592,"@id":"RtlAddAccessDeniedObjectAce"}
 {"/rva":309916,"/size":284,"/vaddr":6442760860,"@id":"RtlGetAssemblyStorageRoot"}
 {"/rva":509584,"/size":176,"/vaddr":6442960528,"@id":"RtlInterlockedClearBitRun"}
@@ -13,6 +13,6 @@
 {"/rva":381996,"/size":84,"/vaddr":6442832940,"@id":"RtlpHpVaMgrCtxAllocatorDereference"}
 {"/rva":464064,"/size":68,"/vaddr":6442915008,"@id":"TpCheckTerminateWorker"}
 {"/rva":125464,"/size":164,"/vaddr":6442576408,"@id":"TppCleanupGroupMemberCallbackProlog"}
-{"/rva":1084224,"/size":32,"/vaddr":6443535168,"@id":"TppReportExceptionFilter"}
+{"/rva":1084208,"/size":32,"/vaddr":6443535152,"@id":"TppReportExceptionFilter"}
 {"/rva":1143584,"/size":0,"/vaddr":6443594528,"@id":"__real@3ba3198a2e037073"}
 {"/rva":566784,"/size":32,"/vaddr":6443017728,"@id":"__security_check_cookie"}

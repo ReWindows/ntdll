@@ -14,7 +14,7 @@
 {"/rva":497080,"/size":324,"/vaddr":6442948024,"@id":"LdrpLogCFGModuleInfoTelemetry"}
 {"/rva":632000,"/size":0,"/vaddr":6443082944,"@id":"NtQueryPerformanceCounter"}
 {"/rva":305280,"/size":576,"/vaddr":6442756224,"@id":"RtlCreateQueryDebugBuffer"}
-{"/rva":1105060,"/size":392,"/vaddr":6443556004,"@id":"RtlStackDbStackRemove"}
+{"/rva":1105044,"/size":392,"/vaddr":6443555988,"@id":"RtlStackDbStackRemove"}
 {"/rva":532960,"/size":144,"/vaddr":6442983904,"@id":"RtlTestAndPublishWnfStateData"}
 {"/procedure_size":64,"/rva":660896,"/size":64,"/vaddr":6443111840,"@id":"RtlUnicodeStringToAnsiString$fin$0"}
 {"/rva":304680,"/size":104,"/vaddr":6442755624,"@id":"RtlpGetBlockSizeEx"}
@@ -23,7 +23,7 @@
 {"/rva":1041556,"/size":168,"/vaddr":6443492500,"@id":"RtlpLogHeapCommit"}
 {"/rva":1444128,"/size":0,"/vaddr":6443895072,"@id":"RtlpTpIoRegisteredLock"}
 {"/rva":266412,"/size":76,"/vaddr":6442717356,"@id":"TpPoolReferenceExistingGlobalPool"}
-{"/rva":1084432,"/size":116,"/vaddr":6443535376,"@id":"TppETWPoolClose"}
+{"/rva":1084416,"/size":116,"/vaddr":6443535360,"@id":"TppETWPoolClose"}
 {"/rva":338192,"/size":368,"/vaddr":6442789136,"@id":"TppJobpExecuteCallback"}
 {"/rva":634128,"/size":32,"/vaddr":6443085072,"@id":"ZwAllocateVirtualMemoryEx"}
 {"/rva":637136,"/size":32,"/vaddr":6443088080,"@id":"ZwDeleteWnfStateName"}

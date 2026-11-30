@@ -3,7 +3,7 @@
 {"/rva":1210416,"/size":0,"/vaddr":6443661360,"@id":"??_C@_0FO@OFLDABFF@SXS?3?5?$CFs?$CI?$CJ?5found?5assembly?5informa@"}
 {"/rva":457808,"/size":64,"/vaddr":6442908752,"@id":"AlpcGetMessageAttribute"}
 {"/rva":1193168,"/size":0,"/vaddr":6443644112,"@id":"AppModelGenericLibraryLoadFailureNoTermination"}
-{"/rva":1080752,"/size":344,"/vaddr":6443531696,"@id":"EtwpAddBinaryInfoEvents"}
+{"/rva":1080736,"/size":344,"/vaddr":6443531680,"@id":"EtwpAddBinaryInfoEvents"}
 {"/rva":292076,"/size":348,"/vaddr":6442743020,"@id":"EtwpSwitchBuffer"}
 {"/rva":890304,"/size":240,"/vaddr":6443341248,"@id":"LdrUpdatePackageSearchPath"}
 {"/procedure_size":29,"/rva":662841,"/size":29,"/vaddr":6443113785,"@id":"LdrpInitializeNode$fin$0"}
@@ -12,7 +12,7 @@
 {"/rva":1007656,"/size":68,"/vaddr":6443458600,"@id":"Normalization__CanCombineWithStartBase"}
 {"/rva":631744,"/size":0,"/vaddr":6443082688,"@id":"NtAccessCheckAndAuditAlarm"}
 {"/rva":642672,"/size":0,"/vaddr":6443093616,"@id":"NtSetBootEntryOrder"}
-{"/procedure_size":121,"/rva":1095104,"/size":121,"/vaddr":6443546048,"@id":"PsspDumpObject_Thread"}
+{"/procedure_size":121,"/rva":1095088,"/size":121,"/vaddr":6443546032,"@id":"PsspDumpObject_Thread"}
 {"/rva":1010528,"/size":16,"/vaddr":6443461472,"@id":"RtlLogStackBackTrace"}
 {"/rva":272720,"/size":32,"/vaddr":6442723664,"@id":"RtlWakeAddressSingle"}
 {"/rva":998800,"/size":464,"/vaddr":6443449744,"@id":"RtlpHeapTrkInterceptor"}

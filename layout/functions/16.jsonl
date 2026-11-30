@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":236404,"/size":792,"@id":"LdrpSearchPath"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630752,"/size":32,"@id":"NtReleaseSemaphore"}
 {"/cfg_edges":[],"/instructions":[],"/rva":633424,"/size":32,"@id":"NtTraceEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1072916,"/size":296,"@id":"RtlCSparseBitmapStart"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1072916,"/size":280,"@id":"RtlCSparseBitmapStart"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463968,"/size":96,"@id":"RtlExitUserThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":950176,"/size":208,"@id":"RtlGetThreadLangIdByIndex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157760,"/size":40,"@id":"RtlImageNtHeader"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":1034836,"/size":109,"@id":"RtlpHpHeapHandleError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393192,"/size":312,"@id":"RtlpHpVaMgrCtxFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344592,"/size":124,"@id":"TpSetPoolMinThreads"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1082528,"/size":16,"@id":"TppJobpStopCallbackGeneration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1082512,"/size":16,"@id":"TppJobpStopCallbackGeneration"}

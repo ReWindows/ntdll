@@ -2,7 +2,7 @@
 {"/rva":1194424,"/size":0,"/vaddr":6443645368,"@id":"??_C@_1BE@MCHPLFCF@?$AA?2?$AAs?$AAy?$AAs?$AAt?$AAe?$AAm?$AA3?$AA2?$AA?$AA@"}
 {"/rva":1195280,"/size":0,"/vaddr":6443646224,"@id":"??_C@_1CO@MHPIJHGD@?$AAF?$AAi?$AAn?$AAd?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AA?5?$AAA?$AAP?$AAI?$AA?5?$AAe?$AAn?$AAt?$AAr?$AAy?$AA?$AA@"}
 {"/rva":1207072,"/size":0,"/vaddr":6443658016,"@id":"??_C@_1KM@DAAALKCE@?$AA?2?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAr?$AAy?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt@"}
-{"/rva":1077872,"/size":96,"/vaddr":6443528816,"@id":"EtwpFindAndLockBufferForFlushing"}
+{"/rva":1077856,"/size":96,"/vaddr":6443528800,"@id":"EtwpFindAndLockBufferForFlushing"}
 {"/rva":266488,"/size":120,"/vaddr":6442717432,"@id":"LdrpRemoveAlternateModuleCacheItem"}
 {"/rva":331768,"/size":360,"/vaddr":6442782712,"@id":"LdrpResCompareResourceNames"}
 {"/rva":634416,"/size":0,"/vaddr":6443085360,"@id":"NtAlpcCreateSecurityContext"}
@@ -18,7 +18,7 @@
 {"/rva":543664,"/size":120,"/vaddr":6442994608,"@id":"RtlWow64GetSharedInfoProcess"}
 {"/rva":1418624,"/size":0,"/vaddr":6443869568,"@id":"RtlpAffinityState"}
 {"/rva":920376,"/size":760,"/vaddr":6443371320,"@id":"RtlpComputeMergedAcl2"}
-{"/rva":1086080,"/size":328,"/vaddr":6443537024,"@id":"RtlpTpIoCallback"}
+{"/rva":1086064,"/size":328,"/vaddr":6443537008,"@id":"RtlpTpIoCallback"}
 {"/rva":345504,"/size":112,"/vaddr":6442796448,"@id":"TpReleaseAlpcCompletion"}
 {"/rva":1115872,"/size":0,"/vaddr":6443566816,"@id":"TppTimerpTaskVFuncs"}
 {"/rva":637968,"/size":32,"/vaddr":6443088912,"@id":"ZwGetCurrentProcessorNumber"}

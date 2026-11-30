@@ -6,7 +6,7 @@
 {"/rva":1157888,"/size":0,"/vaddr":6443608832,"@id":"??_C@_1CK@OLLBFPKD@?$AAN?$AAU?$AAM?$AAB?$AAE?$AAR?$AA_?$AAO?$AAF?$AA_?$AAP?$AAR?$AAO?$AAC?$AAE?$AAS?$AAS?$AAO?$AAR?$AAS?$AA?$AA@"}
 {"/rva":639568,"/size":0,"/vaddr":6443090512,"@id":"NtOpenObjectAuditAlarm"}
 {"/rva":630384,"/size":16,"/vaddr":6443081328,"@id":"NtdllImeWndProcWorker"}
-{"/procedure_size":51,"/rva":1094896,"/size":51,"/vaddr":6443545840,"@id":"PsspDumpObject_Process"}
+{"/procedure_size":51,"/rva":1094880,"/size":51,"/vaddr":6443545824,"@id":"PsspDumpObject_Process"}
 {"/rva":541876,"/size":288,"/vaddr":6442992820,"@id":"PsspWalkInfoClass_PSS_WALK_AUXILIARY_PAGES"}
 {"/rva":981680,"/size":59,"/vaddr":6443432624,"@id":"RtlDeleteUmsCompletionList"}
 {"/rva":519808,"/size":112,"/vaddr":6442970752,"@id":"RtlGetThreadErrorMode"}
@@ -20,5 +20,5 @@
 {"/rva":310200,"/size":712,"/vaddr":6442761144,"@id":"RtlpGetActivationContextDataStorageMapAndRosterHeader"}
 {"/rva":115500,"/size":184,"/vaddr":6442566444,"@id":"RtlpHpSegPageRangeSplit"}
 {"/rva":269328,"/size":96,"/vaddr":6442720272,"@id":"RtlpUnregisterLockedMemoryBlockLookaside"}
-{"/rva":1083632,"/size":64,"/vaddr":6443534576,"@id":"TpCallbackSendPendingAlpcMessage"}
+{"/rva":1083616,"/size":64,"/vaddr":6443534560,"@id":"TpCallbackSendPendingAlpcMessage"}
 {"/rva":637840,"/size":32,"/vaddr":6443088784,"@id":"ZwFreezeTransactions"}
