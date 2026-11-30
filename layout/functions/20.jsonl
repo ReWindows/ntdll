@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":372064,"/size":592,"@id":"CountUTF8ToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871328,"/size":132,"@id":"LdrpIsNlsUtf8Process"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871072,"/size":132,"@id":"LdrpIsNlsUtf8Process"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104704,"/size":188,"@id":"RtlActivateActivationContextUnsafeFast"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118144,"/size":480,"@id":"RtlFindActivationContextSectionGuid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1006880,"/size":32,"@id":"RtlGetExtendedFeaturesMask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1006608,"/size":32,"@id":"RtlGetExtendedFeaturesMask"}
 {"/cfg_edges":[],"/instructions":[],"/rva":572224,"/size":416,"@id":"RtlInitializeRXact"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434792,"/size":144,"@id":"RtlUnicodeStringCat"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434936,"/size":136,"@id":"RtlUnicodeStringCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367680,"/size":96,"@id":"RtlpAllocateAtomTableEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1031382,"/size":58,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1031086,"/size":58,"@id":"RtlpUpcaseUnicodeStringPrivate$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252436,"/size":368,"@id":"SbpDetermineDllContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322996,"/size":160,"@id":"TppCritResetThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":591296,"/size":224,"@id":"mbstowcs"}

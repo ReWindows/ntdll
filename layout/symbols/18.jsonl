@@ -5,11 +5,11 @@
 {"/rva":1259552,"/size":0,"/vaddr":6443710496,"@id":"??_C@_1EA@FCPODFOD@?$AAB?$AAr?$AAe?$AAa?$AAk?$AAO?$AAn?$AAI?$AAn?$AAi?$AAt?$AAi?$AAa?$AAl?$AAi@"}
 {"/rva":1303496,"/size":0,"/vaddr":6443754440,"@id":"??_C@_1M@BMHNFIME@?$AAe?$AAn?$AA?9?$AAU?$AAS@"}
 {"/rva":331804,"/size":348,"/vaddr":6442782748,"@id":"EtwpRelogEvent"}
-{"/rva":648160,"/size":0,"/vaddr":6443099104,"@id":"NtAllocateLocallyUniqueId"}
-{"/rva":656544,"/size":0,"/vaddr":6443107488,"@id":"NtReplacePartitionUnit"}
-{"/rva":658432,"/size":0,"/vaddr":6443109376,"@id":"NtSetTimerResolution"}
-{"/rva":973952,"/size":352,"/vaddr":6443424896,"@id":"RtlCheckBootStatusIntegrity"}
-{"/rva":1101396,"/size":1800,"/vaddr":6443552340,"@id":"RtlCompressBufferXpressHuffMax"}
+{"/rva":647920,"/size":0,"/vaddr":6443098864,"@id":"NtAllocateLocallyUniqueId"}
+{"/rva":656304,"/size":0,"/vaddr":6443107248,"@id":"NtReplacePartitionUnit"}
+{"/rva":658192,"/size":0,"/vaddr":6443109136,"@id":"NtSetTimerResolution"}
+{"/rva":973680,"/size":352,"/vaddr":6443424624,"@id":"RtlCheckBootStatusIntegrity"}
+{"/rva":1101092,"/size":1800,"/vaddr":6443552036,"@id":"RtlCompressBufferXpressHuffMax"}
 {"/rva":444096,"/size":128,"/vaddr":6442895040,"@id":"RtlGetThreadWorkOnBehalfTicket"}
 {"/rva":419424,"/size":112,"/vaddr":6442870368,"@id":"RtlInsertElementGenericTable"}
 {"/rva":367056,"/size":48,"/vaddr":6442818000,"@id":"RtlIsValidHandle"}
@@ -17,7 +17,7 @@
 {"/rva":108916,"/size":108,"/vaddr":6442559860,"@id":"RtlpDosPathNameToRelativeNtPathName_U"}
 {"/rva":153360,"/size":1264,"/vaddr":6442604304,"@id":"RtlpFreeHeapInternal"}
 {"/rva":125992,"/size":652,"/vaddr":6442576936,"@id":"RtlpHeapFindListLookupEntry"}
-{"/rva":1498176,"/size":0,"/vaddr":6443949120,"@id":"RtlpHpHeapManager"}
+{"/rva":1498144,"/size":0,"/vaddr":6443949088,"@id":"RtlpHpHeapManager"}
 {"/rva":506596,"/size":196,"/vaddr":6442957540,"@id":"RtlpHpHeapReportCounters"}
 {"/rva":148448,"/size":768,"/vaddr":6442599392,"@id":"RtlpHpSizeHeap"}
 {"/rva":31684,"/size":68,"/vaddr":6442482628,"@id":"RtlpHpTaggableHeap"}
@@ -26,6 +26,6 @@
 {"/rva":496896,"/size":144,"/vaddr":6442947840,"@id":"RtlpMuiRegDupLanguageList"}
 {"/rva":462704,"/size":104,"/vaddr":6442913648,"@id":"TpCallbackMayRunLong"}
 {"/rva":1172680,"/size":0,"/vaddr":6443623624,"@id":"VerifierDllString"}
-{"/rva":648704,"/size":32,"/vaddr":6443099648,"@id":"ZwAlpcDeleteSectionView"}
-{"/rva":653184,"/size":32,"/vaddr":6443104128,"@id":"ZwLockVirtualMemory"}
-{"/rva":659584,"/size":32,"/vaddr":6443110528,"@id":"ZwWaitHighEventPair"}
+{"/rva":648464,"/size":32,"/vaddr":6443099408,"@id":"ZwAlpcDeleteSectionView"}
+{"/rva":652944,"/size":32,"/vaddr":6443103888,"@id":"ZwLockVirtualMemory"}
+{"/rva":659344,"/size":32,"/vaddr":6443110288,"@id":"ZwWaitHighEventPair"}
