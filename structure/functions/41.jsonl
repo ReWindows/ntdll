@@ -7,6 +7,7 @@
 {"@id":"NtTerminateProcess","symbol_ids":["NtTerminateProcess","ZwTerminateProcess"]}
 {"@id":"RtlGetSetBootStatusData","symbol_ids":["RtlGetSetBootStatusData"]}
 {"@id":"RtlGrowFunctionTable","symbol_ids":["RtlGrowFunctionTable"]}
+{"@id":"RtlReAllocateHeap$filt$0","symbol_ids":["RtlReAllocateHeap$filt$0"]}
 {"@id":"RtlSwitchedVVI","symbol_ids":["RtlSwitchedVVI"]}
 {"@id":"RtlpFcMapSingleBuffer","symbol_ids":["RtlpFcMapSingleBuffer"]}
 {"@id":"RtlpHpStackTraceDisable","symbol_ids":["RtlpHpStackTraceDisable"]}
